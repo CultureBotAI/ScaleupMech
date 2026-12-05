@@ -1,6 +1,6 @@
 # ScaleupMech
 
-ScaleupMech curates organism- and strain-level evidence about transferring cultivation between scales: reported titer, rate and yield, oxygen transfer (OTR and kLa), scale-down models and media at scale. The repository is private for now. This scaffold contains no scientific seed records; reviewed records arrive in a separate PR.
+ScaleupMech curates organism- and strain-level evidence about transferring cultivation between scales: reported titer, rate and yield, oxygen transfer (OTR and kLa), scale-down models and media at scale. The [public project site](https://culturebotai.github.io/ScaleupMech/) links to the schema, review documentation and record directory. This scaffold contains no scientific seed records; reviewed records arrive in a separate PR.
 
 Each record preserves named experimental conditions, the source-reported biological identity, measurement units and denominator/basis, and explicit limitations. Nominal vessel volume, working volume, initial medium, inoculum and final broth are distinct observations. Reported measurements are kept separate from model predictions; experimental scale-down systems do not establish an observed manufacturing-scale transfer. Comparisons reference actual condition and measurement identifiers and preserve the source's comparability statement. Missing values, strain information and unsupported comparisons remain explicit gaps.
 
