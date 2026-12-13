@@ -1,0 +1,397 @@
+{
+  "id": "ScaleupMech:ganoderma-lucidum-ma2025-laccase-scale-context",
+  "name": "Ganoderma lucidum, strain unreported: Ma 2025 laccase scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Two actual reactor programs retain source fermenter designations and two experimental laccase-activity summaries. The organism is reported without a strain label. Loading/control changes, source conflicts, undefined fill and endpoint times limit cross-scale interpretation.",
+  "organism": {
+    "reported_name": "Ganoderma lucidum",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+        "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+        "claim": "The paper identifies a Ganoderma lucidum strain preserved in the authors' laboratory. It provides no strain designation, collection accession or verified taxonomy identifier. This record preserves that reported species and explicitly records missing strain information; it does not assign a strain number from other cited Ganoderma studies.",
+        "locator": "Section 3.1 Strains, original p. 3; title/abstract p. 1",
+        "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Sequential empirical reactor optimization at the source-designated 200 L and 1200 L scales. Retained outcomes are a three-trial validation mean and the later industrial summary, with no new cross-scale ratio, comparison or economic-model content.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+        "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+        "claim": "The Introduction assigns screening and response-surface optimization to a 200 L fermenter and subsequent liquid-loading optimization to a 1200 L industrial fermenter. The equipment list names these two fermenter sizes. Their capacity-versus-working-volume role is not explicitly defined, and the retained values are reactor designations. The response-surface program uses a stated medium-volume ratio of 0.4 after screening, while the later optimization targets 0.6; neither ratio is multiplied into a new cultivation-volume measurement. The separate economic calculation of 720 L is not evidence of an independently measured culture fill.",
+        "locator": "Introduction closing paragraph, pp. 2–3; Section 3.3, p. 3; Sections 3.9 and 4.1, p. 4; Section 4.4, pp. 6–7; Section 4.6, pp. 8–9",
+        "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+        "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+        "claim": "For the optimized conditions adjusted to 30 °C, ventilation ratio 0.66 and 100 rpm, Section 4.3 reports an average laccase activity of 214,185.2 U/L from three parallel fermenter trials. The preceding 221,129.7 U/L is a model prediction and is excluded. The reported within-5% deviation describes agreement with prediction, not a replicate SD or confidence interval. The Abstract calls the experimental value a maximum, whereas Results and Conclusion identify an average; this record follows the explicit three-trial average and retains that wording difference. The validation paragraph does not print a separate sampling time for this mean.",
+        "locator": "Section 4.3 paragraph spanning pp. 4–5, especially the validation paragraph on p. 5; Abstract p. 1; Conclusion p. 9; 200 L program assignment in Introduction pp. 2–3",
+        "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+        "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+        "claim": "The Conclusion reports enzyme activity 153,483 U/L after addressing foam and increasing the liquid-loading ratio to 0.6 in the industrial program. Sections 3.9 and 4.4 identify the latter as actual 1200 L fermenter experiments. Figure 3c plots activity against antifoam dosage and includes the selected 0.08% arm, but it gives no exact numeric bar label or numeric uncertainty for the prose value. The retained number is transcribed from the Conclusion, not digitized from the bar or calculated from the earlier mean.",
+        "locator": "Sections 3.9 and 4.4, pp. 4 and 6–7; actual Figure 3c and caption, p. 7; Conclusion p. 9",
+        "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+        "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+        "claim": "The paper connects actual optimization programs at 200 L and 1200 L using the reported laboratory-maintained G. lucidum and laccase assay. It changes liquid loading and foam-control conditions, and does not establish matched sampling clocks or a cross-scale statistical comparison of the two selected prose activities. Its 70.5% and 10.5-fold statements concern the loading/optimization experiment and are not used to calculate a ratio between the selected endpoints. SCALE_CONTEXT retains the two observations without asserting controlled scale equivalence or a scale effect.",
+        "locator": "Introduction closing paragraph, pp. 2–3; Sections 3.9, 4.3 and 4.4, pp. 4–7; Conclusion p. 9",
+        "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "ma2025-200l-validation",
+      "name": "Actual 200 L program: optimized-condition validation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Three parallel fermenter validation trials following the response-surface program assigned by the Introduction to the 200 L fermenter. The observed mean is separate from its model prediction and other numbered screening runs.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "200",
+            "qualifier": "REPORTED",
+            "value": 200,
+            "unit": "L",
+            "basis": "Source fermenter designation for the optimization program; nominal capacity and actual liquid fill are not explicitly distinguished.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+                "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+                "claim": "The Introduction assigns screening and response-surface optimization to a 200 L fermenter and subsequent liquid-loading optimization to a 1200 L industrial fermenter. The equipment list names these two fermenter sizes. Their capacity-versus-working-volume role is not explicitly defined, and the retained values are reactor designations. The response-surface program uses a stated medium-volume ratio of 0.4 after screening, while the later optimization targets 0.6; neither ratio is multiplied into a new cultivation-volume measurement. The separate economic calculation of 720 L is not evidence of an independently measured culture fill.",
+                "locator": "Introduction closing paragraph, pp. 2–3; Section 3.3, p. 3; Sections 3.9 and 4.1, p. 4; Section 4.4, pp. 6–7; Section 4.6, pp. 8–9",
+                "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source laccase-production formulation based on yeast extract, corn steep liquor, wheat bran and tobacco stem powder with minerals/vitamin B1. The exact formulation is not reconciled with the later economic table.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+            "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+            "claim": "Section 3.2 describes the laccase production medium as based on yeast extract, corn steep liquor, wheat bran, tobacco stem powder, mineral salts and vitamin B1, and states that this formulation is used at the shake-flask and scale-up stages. The selected contexts concern the reactor experiments, not seed or shake-flask volumes. The methods recipe and the separate economic table are not assumed interchangeable; the former states wheat bran 31.6 g/L while the latter gives 31.0 g/L. This record does not reconstruct a reconciled recipe.",
+            "locator": "Section 3.2 and Section 3.4, p. 3; Table 4, p. 8",
+            "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+          "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+          "claim": "The paper identifies a Ganoderma lucidum strain preserved in the authors' laboratory. It provides no strain designation, collection accession or verified taxonomy identifier. This record preserves that reported species and explicitly records missing strain information; it does not assign a strain number from other cited Ganoderma studies.",
+          "locator": "Section 3.1 Strains, original p. 3; title/abstract p. 1",
+          "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+          "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+          "claim": "The Introduction assigns screening and response-surface optimization to a 200 L fermenter and subsequent liquid-loading optimization to a 1200 L industrial fermenter. The equipment list names these two fermenter sizes. Their capacity-versus-working-volume role is not explicitly defined, and the retained values are reactor designations. The response-surface program uses a stated medium-volume ratio of 0.4 after screening, while the later optimization targets 0.6; neither ratio is multiplied into a new cultivation-volume measurement. The separate economic calculation of 720 L is not evidence of an independently measured culture fill.",
+          "locator": "Introduction closing paragraph, pp. 2–3; Section 3.3, p. 3; Sections 3.9 and 4.1, p. 4; Section 4.4, pp. 6–7; Section 4.6, pp. 8–9",
+          "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+          "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+          "claim": "Laccase activity is an empirical ABTS oxidation assay on crude enzyme solution obtained by filtering fermentation broth through a 0.22 micrometre membrane. The assay measures absorbance at 420 nm after 5 min at 45 °C in pH-3 buffer, and the source prints an equation using assay volume, enzyme-solution volume, time and the extinction coefficient. The retained U/L values are analytical activities of this enzyme solution, not protein mass concentrations, total reactor activities or fermentation productivity. The method says experiments are triplicate and each sample is assayed three times; the two replicate levels must not be merged.",
+          "locator": "Section 3.5 and actual assay equation, p. 3",
+          "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+          "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+          "claim": "For the optimized conditions adjusted to 30 °C, ventilation ratio 0.66 and 100 rpm, Section 4.3 reports an average laccase activity of 214,185.2 U/L from three parallel fermenter trials. The preceding 221,129.7 U/L is a model prediction and is excluded. The reported within-5% deviation describes agreement with prediction, not a replicate SD or confidence interval. The Abstract calls the experimental value a maximum, whereas Results and Conclusion identify an average; this record follows the explicit three-trial average and retains that wording difference. The validation paragraph does not print a separate sampling time for this mean.",
+          "locator": "Section 4.3 paragraph spanning pp. 4–5, especially the validation paragraph on p. 5; Abstract p. 1; Conclusion p. 9; 200 L program assignment in Introduction pp. 2–3",
+          "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    {
+      "condition_id": "ma2025-1200l-loading-optimization",
+      "name": "Actual 1200 L program: liquid-loading and foam optimization",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Industrial fermenter optimization summarized at liquid-loading ratio 0.6. The source reports an empirical enzyme activity but conflicting aeration rates/control windows prevent one uniquely verified operating protocol.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "1200",
+            "qualifier": "REPORTED",
+            "value": 1200,
+            "unit": "L",
+            "basis": "Source industrial-fermenter designation; working volume, instantaneous culture fill and final broth volume are not independently established for this selected outcome.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+                "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+                "claim": "The Introduction assigns screening and response-surface optimization to a 200 L fermenter and subsequent liquid-loading optimization to a 1200 L industrial fermenter. The equipment list names these two fermenter sizes. Their capacity-versus-working-volume role is not explicitly defined, and the retained values are reactor designations. The response-surface program uses a stated medium-volume ratio of 0.4 after screening, while the later optimization targets 0.6; neither ratio is multiplied into a new cultivation-volume measurement. The separate economic calculation of 720 L is not evidence of an independently measured culture fill.",
+                "locator": "Introduction closing paragraph, pp. 2–3; Section 3.3, p. 3; Sections 3.9 and 4.1, p. 4; Section 4.4, pp. 6–7; Section 4.6, pp. 8–9",
+                "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source scale-up laccase-production medium with antifoam optimization. The assay/medium context is retained with the stated method-versus-economic-table discrepancies, without adopting a reconstructed common formulation.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+            "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+            "claim": "Section 3.2 describes the laccase production medium as based on yeast extract, corn steep liquor, wheat bran, tobacco stem powder, mineral salts and vitamin B1, and states that this formulation is used at the shake-flask and scale-up stages. The selected contexts concern the reactor experiments, not seed or shake-flask volumes. The methods recipe and the separate economic table are not assumed interchangeable; the former states wheat bran 31.6 g/L while the latter gives 31.0 g/L. This record does not reconstruct a reconciled recipe.",
+            "locator": "Section 3.2 and Section 3.4, p. 3; Table 4, p. 8",
+            "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+            "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+            "claim": "The industrial operating descriptions conflict: Section 4.4 and Figure 3a describe a selected 0.3 VVM aeration treatment during 24–48 h; the Conclusion instead states aeration 0.2 during 36–54 h. Both describe 80 rpm and antifoam 0.08%, while the economic table prints an antifoam ratio of 0.08 per mille. Those alternatives are not silently reconciled into one verified protocol. These control windows are not endpoint sampling times. Figure 2 and adjacent 96 h outcomes concern named response-surface runs rather than the selected validation mean or the industrial summary.",
+            "locator": "Section 4.4, pp. 6–7; actual Figures 2 and 3 and captions, p. 7; Table 4, p. 8; Conclusion p. 9; Section 4.3, p. 5",
+            "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+          "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+          "claim": "The paper identifies a Ganoderma lucidum strain preserved in the authors' laboratory. It provides no strain designation, collection accession or verified taxonomy identifier. This record preserves that reported species and explicitly records missing strain information; it does not assign a strain number from other cited Ganoderma studies.",
+          "locator": "Section 3.1 Strains, original p. 3; title/abstract p. 1",
+          "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+          "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+          "claim": "The Introduction assigns screening and response-surface optimization to a 200 L fermenter and subsequent liquid-loading optimization to a 1200 L industrial fermenter. The equipment list names these two fermenter sizes. Their capacity-versus-working-volume role is not explicitly defined, and the retained values are reactor designations. The response-surface program uses a stated medium-volume ratio of 0.4 after screening, while the later optimization targets 0.6; neither ratio is multiplied into a new cultivation-volume measurement. The separate economic calculation of 720 L is not evidence of an independently measured culture fill.",
+          "locator": "Introduction closing paragraph, pp. 2–3; Section 3.3, p. 3; Sections 3.9 and 4.1, p. 4; Section 4.4, pp. 6–7; Section 4.6, pp. 8–9",
+          "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+          "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+          "claim": "Laccase activity is an empirical ABTS oxidation assay on crude enzyme solution obtained by filtering fermentation broth through a 0.22 micrometre membrane. The assay measures absorbance at 420 nm after 5 min at 45 °C in pH-3 buffer, and the source prints an equation using assay volume, enzyme-solution volume, time and the extinction coefficient. The retained U/L values are analytical activities of this enzyme solution, not protein mass concentrations, total reactor activities or fermentation productivity. The method says experiments are triplicate and each sample is assayed three times; the two replicate levels must not be merged.",
+          "locator": "Section 3.5 and actual assay equation, p. 3",
+          "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+          "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+          "claim": "The Conclusion reports enzyme activity 153,483 U/L after addressing foam and increasing the liquid-loading ratio to 0.6 in the industrial program. Sections 3.9 and 4.4 identify the latter as actual 1200 L fermenter experiments. Figure 3c plots activity against antifoam dosage and includes the selected 0.08% arm, but it gives no exact numeric bar label or numeric uncertainty for the prose value. The retained number is transcribed from the Conclusion, not digitized from the bar or calculated from the earlier mean.",
+          "locator": "Sections 3.9 and 4.4, pp. 4 and 6–7; actual Figure 3c and caption, p. 7; Conclusion p. 9",
+          "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+          "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+          "claim": "The industrial operating descriptions conflict: Section 4.4 and Figure 3a describe a selected 0.3 VVM aeration treatment during 24–48 h; the Conclusion instead states aeration 0.2 during 36–54 h. Both describe 80 rpm and antifoam 0.08%, while the economic table prints an antifoam ratio of 0.08 per mille. Those alternatives are not silently reconciled into one verified protocol. These control windows are not endpoint sampling times. Figure 2 and adjacent 96 h outcomes concern named response-surface runs rather than the selected validation mean or the industrial summary.",
+          "locator": "Section 4.4, pp. 6–7; actual Figures 2 and 3 and captions, p. 7; Table 4, p. 8; Conclusion p. 9; Section 4.3, p. 5",
+          "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "ma2025-200l-observed-laccase-mean",
+      "condition_id": "ma2025-200l-validation",
+      "endpoint": "OTHER",
+      "name": "Mean empirical laccase activity in optimized-condition validation",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "214,185.2",
+        "qualifier": "REPORTED",
+        "value": 214185.2,
+        "unit": "U/L",
+        "basis": "Source-reported mean analytical laccase activity of filtered fermentation-broth enzyme solution from three parallel fermenter trials. Activity is obtained using the ABTS assay and printed equation; it is not the model prediction, protein titer or a volumetric fermentation production rate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+            "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+            "claim": "Laccase activity is an empirical ABTS oxidation assay on crude enzyme solution obtained by filtering fermentation broth through a 0.22 micrometre membrane. The assay measures absorbance at 420 nm after 5 min at 45 °C in pH-3 buffer, and the source prints an equation using assay volume, enzyme-solution volume, time and the extinction coefficient. The retained U/L values are analytical activities of this enzyme solution, not protein mass concentrations, total reactor activities or fermentation productivity. The method says experiments are triplicate and each sample is assayed three times; the two replicate levels must not be merged.",
+            "locator": "Section 3.5 and actual assay equation, p. 3",
+            "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+            "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+            "claim": "For the optimized conditions adjusted to 30 °C, ventilation ratio 0.66 and 100 rpm, Section 4.3 reports an average laccase activity of 214,185.2 U/L from three parallel fermenter trials. The preceding 221,129.7 U/L is a model prediction and is excluded. The reported within-5% deviation describes agreement with prediction, not a replicate SD or confidence interval. The Abstract calls the experimental value a maximum, whereas Results and Conclusion identify an average; this record follows the explicit three-trial average and retains that wording difference. The validation paragraph does not print a separate sampling time for this mean.",
+            "locator": "Section 4.3 paragraph spanning pp. 4–5, especially the validation paragraph on p. 5; Abstract p. 1; Conclusion p. 9; 200 L program assignment in Introduction pp. 2–3",
+            "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+          }
+        ]
+      },
+      "sampling_context": "Exact validation-mean sampling time and numeric replicate dispersion are unreported. The 96 h clock for separately named screening runs and the within-5% prediction deviation are not assigned as this mean's time or uncertainty. The Abstract maximum wording differs from the explicit Results/Conclusion average."
+    },
+    {
+      "measurement_id": "ma2025-1200l-reported-laccase-activity",
+      "condition_id": "ma2025-1200l-loading-optimization",
+      "endpoint": "OTHER",
+      "name": "Empirical laccase activity reported after industrial loading optimization",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "153,483",
+        "qualifier": "REPORTED",
+        "value": 153483,
+        "unit": "U/L",
+        "basis": "Source-reported analytical laccase activity of filtered fermentation-broth enzyme solution in the industrial loading-optimization summary. This is an assay-based empirical activity, not a number reconstructed from a percentage, figure or culture volume.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+            "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+            "claim": "Laccase activity is an empirical ABTS oxidation assay on crude enzyme solution obtained by filtering fermentation broth through a 0.22 micrometre membrane. The assay measures absorbance at 420 nm after 5 min at 45 °C in pH-3 buffer, and the source prints an equation using assay volume, enzyme-solution volume, time and the extinction coefficient. The retained U/L values are analytical activities of this enzyme solution, not protein mass concentrations, total reactor activities or fermentation productivity. The method says experiments are triplicate and each sample is assayed three times; the two replicate levels must not be merged.",
+            "locator": "Section 3.5 and actual assay equation, p. 3",
+            "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+            "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+            "claim": "The Conclusion reports enzyme activity 153,483 U/L after addressing foam and increasing the liquid-loading ratio to 0.6 in the industrial program. Sections 3.9 and 4.4 identify the latter as actual 1200 L fermenter experiments. Figure 3c plots activity against antifoam dosage and includes the selected 0.08% arm, but it gives no exact numeric bar label or numeric uncertainty for the prose value. The retained number is transcribed from the Conclusion, not digitized from the bar or calculated from the earlier mean.",
+            "locator": "Sections 3.9 and 4.4, pp. 4 and 6–7; actual Figure 3c and caption, p. 7; Conclusion p. 9",
+            "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+            "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+            "claim": "The industrial operating descriptions conflict: Section 4.4 and Figure 3a describe a selected 0.3 VVM aeration treatment during 24–48 h; the Conclusion instead states aeration 0.2 during 36–54 h. Both describe 80 rpm and antifoam 0.08%, while the economic table prints an antifoam ratio of 0.08 per mille. Those alternatives are not silently reconciled into one verified protocol. These control windows are not endpoint sampling times. Figure 2 and adjacent 96 h outcomes concern named response-surface runs rather than the selected validation mean or the industrial summary.",
+            "locator": "Section 4.4, pp. 6–7; actual Figures 2 and 3 and captions, p. 7; Table 4, p. 8; Conclusion p. 9; Section 4.3, p. 5",
+            "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+          }
+        ]
+      },
+      "sampling_context": "Conclusion endpoint with no separately printed sampling time, numeric SD or unambiguous run-specific replicate count. General Methods describe triplicate experiments and three assays per sample; Figure 3 error bars are not numerically transcribed. Conflicting foam-control windows and aeration settings remain unresolved and are not converted to an endpoint clock."
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "limitations": [
+    "The source gives no strain designation, collection accession or independently grounded taxonomic identifier. Species identity alone does not establish equivalence with other Ganoderma records.",
+    "Fermenter sizes are reported designations. Their nominal-versus-working roles, initial medium, inoculum and final broth amounts are unresolved for the selected endpoints. Loading ratios are not multiplied into new volume observations, and the economic 720 L calculation is excluded.",
+    "The 200 L assignment follows the Introduction's explicit program description; the validation paragraph itself does not repeat the fermenter size. The experimental mean is separate from the RSM prediction and other numbered runs.",
+    "Abstract maximum wording and Results/Conclusion average wording coexist for 214,185.2 U/L. The explicit three-trial average is retained without inventing a numerical SD; prediction deviation is not replicate variability.",
+    "The industrial result is printed in the Conclusion, while its aeration rate and foam window conflict with the Results and actual Figure 3. No uniquely reconciled operating protocol is claimed.",
+    "Exact sampling times for the two selected prose activities are unreported. Screening-run 96 h times, foam-control windows, five-day flask incubation and economic-cycle assumptions are not endpoint clocks.",
+    "The method distinguishes experimental triplicates and repeated assays, but run-specific independent replication and numerical dispersion for the industrial summary are not established. Figure 3 error bars are not used to fabricate uncertainty.",
+    "Activities represent filtered-broth crude-enzyme ABTS assays with a printed analytical equation. They are not direct protein mass, fermentation volumetric productivity, whole-vessel enzyme totals or purified-enzyme properties.",
+    "Methods versus economic-table wheat-bran and antifoam descriptions differ. A common medium label does not establish identical loading, oxygenation, material history or a controlled scale comparison.",
+    "The primary retained Methods/Results/Conclusion and actual Figures 2/3 were inspected; supplementary screening tables, cited full protocols and comprehensive model/economic validation are outside this record. No PISCES match is inferred."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+      "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+      "claim": "The paper identifies a Ganoderma lucidum strain preserved in the authors' laboratory. It provides no strain designation, collection accession or verified taxonomy identifier. This record preserves that reported species and explicitly records missing strain information; it does not assign a strain number from other cited Ganoderma studies.",
+      "locator": "Section 3.1 Strains, original p. 3; title/abstract p. 1",
+      "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+      "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+      "claim": "The Introduction assigns screening and response-surface optimization to a 200 L fermenter and subsequent liquid-loading optimization to a 1200 L industrial fermenter. The equipment list names these two fermenter sizes. Their capacity-versus-working-volume role is not explicitly defined, and the retained values are reactor designations. The response-surface program uses a stated medium-volume ratio of 0.4 after screening, while the later optimization targets 0.6; neither ratio is multiplied into a new cultivation-volume measurement. The separate economic calculation of 720 L is not evidence of an independently measured culture fill.",
+      "locator": "Introduction closing paragraph, pp. 2–3; Section 3.3, p. 3; Sections 3.9 and 4.1, p. 4; Section 4.4, pp. 6–7; Section 4.6, pp. 8–9",
+      "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+      "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+      "claim": "Section 3.2 describes the laccase production medium as based on yeast extract, corn steep liquor, wheat bran, tobacco stem powder, mineral salts and vitamin B1, and states that this formulation is used at the shake-flask and scale-up stages. The selected contexts concern the reactor experiments, not seed or shake-flask volumes. The methods recipe and the separate economic table are not assumed interchangeable; the former states wheat bran 31.6 g/L while the latter gives 31.0 g/L. This record does not reconstruct a reconciled recipe.",
+      "locator": "Section 3.2 and Section 3.4, p. 3; Table 4, p. 8",
+      "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+      "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+      "claim": "Laccase activity is an empirical ABTS oxidation assay on crude enzyme solution obtained by filtering fermentation broth through a 0.22 micrometre membrane. The assay measures absorbance at 420 nm after 5 min at 45 °C in pH-3 buffer, and the source prints an equation using assay volume, enzyme-solution volume, time and the extinction coefficient. The retained U/L values are analytical activities of this enzyme solution, not protein mass concentrations, total reactor activities or fermentation productivity. The method says experiments are triplicate and each sample is assayed three times; the two replicate levels must not be merged.",
+      "locator": "Section 3.5 and actual assay equation, p. 3",
+      "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+      "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+      "claim": "For the optimized conditions adjusted to 30 °C, ventilation ratio 0.66 and 100 rpm, Section 4.3 reports an average laccase activity of 214,185.2 U/L from three parallel fermenter trials. The preceding 221,129.7 U/L is a model prediction and is excluded. The reported within-5% deviation describes agreement with prediction, not a replicate SD or confidence interval. The Abstract calls the experimental value a maximum, whereas Results and Conclusion identify an average; this record follows the explicit three-trial average and retains that wording difference. The validation paragraph does not print a separate sampling time for this mean.",
+      "locator": "Section 4.3 paragraph spanning pp. 4–5, especially the validation paragraph on p. 5; Abstract p. 1; Conclusion p. 9; 200 L program assignment in Introduction pp. 2–3",
+      "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+      "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+      "claim": "The Conclusion reports enzyme activity 153,483 U/L after addressing foam and increasing the liquid-loading ratio to 0.6 in the industrial program. Sections 3.9 and 4.4 identify the latter as actual 1200 L fermenter experiments. Figure 3c plots activity against antifoam dosage and includes the selected 0.08% arm, but it gives no exact numeric bar label or numeric uncertainty for the prose value. The retained number is transcribed from the Conclusion, not digitized from the bar or calculated from the earlier mean.",
+      "locator": "Sections 3.9 and 4.4, pp. 4 and 6–7; actual Figure 3c and caption, p. 7; Conclusion p. 9",
+      "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+      "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+      "claim": "The industrial operating descriptions conflict: Section 4.4 and Figure 3a describe a selected 0.3 VVM aeration treatment during 24–48 h; the Conclusion instead states aeration 0.2 during 36–54 h. Both describe 80 rpm and antifoam 0.08%, while the economic table prints an antifoam ratio of 0.08 per mille. Those alternatives are not silently reconciled into one verified protocol. These control windows are not endpoint sampling times. Figure 2 and adjacent 96 h outcomes concern named response-surface runs rather than the selected validation mean or the industrial summary.",
+      "locator": "Section 4.4, pp. 6–7; actual Figures 2 and 3 and captions, p. 7; Table 4, p. 8; Conclusion p. 9; Section 4.3, p. 5",
+      "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+      "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+      "claim": "The paper connects actual optimization programs at 200 L and 1200 L using the reported laboratory-maintained G. lucidum and laccase assay. It changes liquid loading and foam-control conditions, and does not establish matched sampling clocks or a cross-scale statistical comparison of the two selected prose activities. Its 70.5% and 10.5-fold statements concern the loading/optimization experiment and are not used to calculate a ratio between the selected endpoints. SCALE_CONTEXT retains the two observations without asserting controlled scale equivalence or a scale effect.",
+      "locator": "Introduction closing paragraph, pp. 2–3; Sections 3.9, 4.3 and 4.4, pp. 4–7; Conclusion p. 9",
+      "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2025.1631687",
+      "title": "Ma et al. (2025). Optimization of the scale-up production process for high-yield laccase from white-rot fungi",
+      "claim": "The original publication gives DOI 10.3389/fbioe.2025.1631687 and copyright 2025 Ma and colleagues with a CC BY notice. The publisher article-specific Copyright link resolves to Creative Commons Attribution 4.0. Source registration and eventual Drive publication are separate from primary scientific support; neither a local download nor an unfinished publication attempt establishes completed sharing.",
+      "locator": "Original title/copyright page, p. 1; publisher full-page Copyright notice and its versioned licence link",
+      "source_license": "CC BY 4.0; original first-page CC BY notice and the publisher article-specific Copyright link to https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "Source laboratory-maintained G. lucidum lacks a strain designation/accession; no mapping is inferred."
+    },
+    {
+      "scope": "volumes",
+      "reason": "Actual cultivation fill and nominal-versus-working roles of the two reactor designations are unresolved for the selected observations."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Exact endpoint clocks, experimental dispersion and the industrial run-specific replicate hierarchy require original data."
+    },
+    {
+      "scope": "media",
+      "reason": "Method/economic-table discrepancies and conflicting industrial control descriptions prevent one reconciled protocol."
+    },
+    {
+      "scope": "comparability",
+      "reason": "No matched-time cross-scale test or controlled comparison is established for the selected empirical summaries."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only external PISCES resource was established."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T17:22:08Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Curate Ma2025 Ganoderma laccase scale context",
+      "history_file": "history/records/ganoderma-lucidum-ma2025-laccase-scale-context/2026-12-13T172208Z-codex-researcher-9c28e1.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T17:36:31Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Clarify actual applied CREATE provenance for issue 51",
+      "history_file": "history/records/ganoderma-lucidum-ma2025-laccase-scale-context/2026-12-13T173631Z-codex-researcher-448d6f.yaml"
+    }
+  ]
+}
