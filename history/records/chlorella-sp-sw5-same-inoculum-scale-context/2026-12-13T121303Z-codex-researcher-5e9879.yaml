@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/chlorella-sp-sw5-same-inoculum-scale-context.yaml",
+    "slug": "chlorella-sp-sw5-same-inoculum-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T121303Z-codex-researcher-5e9879",
+    "timestamp": "2026-12-13T12:13:03Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Scope SW5 lipid comparison to its shared week-six observations",
+      "details": "Resolve issue 28 in three fields: state the common week-six lipid sampling and dry-biomass denominator, and scope the attached evidence to lipid-specific support. Preserve within-volume statistical and physical-control limits, all six quantities, and the entire growth comparison."
+    }
+  ]
+}

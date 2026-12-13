@@ -466,7 +466,7 @@
       ],
       "endpoint": "OTHER",
       "comparability": "NOT_ESTABLISHED",
-      "comparability_basis": "The selected actual cultures share source strain SW5 and reported initial 10⁶ cells/mL, with similar maintenance conditions and the same analytical framework. However, source significance tests and letter groupings are within-volume inoculum comparisons. Unresolved nitrate basis, incomplete physical controls and growth-rate time windows prevent establishing a matched between-scale comparison. Shared endpoint names and units alone do not establish comparability.",
+      "comparability_basis": "The selected SW5 cultures share the reported initial concentration 10⁶ cells/mL. Both selected lipid-content observations are extracted-lipid mass fractions of dry biomass explicitly reported at week 6 in Tables 1 and 2, using the same source analytical framework. Source significance tests and letter groupings compare inoculum levels within each volume. Unresolved nitrate basis and incomplete physical controls prevent establishing a matched between-scale comparison; common sampling week and denominator do not alone establish equivalence or a scale-only effect.",
       "interpretation": "The two week-6 lipid content quantities are retained as source-reported scale context. No new difference, ratio, statistical test, equivalence margin or isolated volume effect is calculated. These are source calculations from actual cultures, not manufacturing predictions.",
       "evidence": [
         {
@@ -479,8 +479,8 @@
         {
           "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
           "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
-          "claim": "The study investigates inoculum concentrations at actual 2 L and 5 L culture volumes and discusses general differences between systems. The retained same-inoculum rows are context for scale-dependent cultivation outcomes. Its inferential tests concern inoculum effects within each volume; exact growth-rate windows, the nitrate basis and full physical controls are unresolved. The chosen pair does not establish statistically matched scale comparability or a scale-only causal effect.",
-          "locator": "Section 3 (s3), first, second, fourth and sixth paragraphs; Sections 2.1–2.3 and 2.6; Tables 1 and 2",
+          "claim": "The selected lipid-content values for the 10⁶ cells/mL rows in the actual 2 L and 5 L cultures are source-calculated extracted-lipid mass fractions of dry biomass. Tables 1 and 2 explicitly assign both lipid-content observations to week 6. The source tests inoculum effects separately within each volume; no between-scale test of this selected pair is reported. Nitrate stock-versus-medium basis and complete physical-control equivalence remain unresolved, so the pair supplies context without demonstrated statistical comparability or a scale-only causal effect.",
+          "locator": "Tables 1 and 2, 10⁶ cells/mL rows, lipid content (% DW) headers and week-6 footnotes Tfn1/Tfn2; Section 2.4 (s2-4), Equation 3; Section 2.6 (s2-6); Section 3 (s3), first, fourth and sixth paragraphs",
           "source_license": "CC-BY-4.0"
         },
         {
@@ -637,6 +637,13 @@
       "action": "CREATE",
       "summary": "Curate SW5 same-inoculum growth and lipid scale context",
       "history_file": "history/records/chlorella-sp-sw5-same-inoculum-scale-context/2026-12-13T115123Z-codex-discover-yeast-fungal-a6884d.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T12:13:03Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Scope SW5 lipid comparison to its shared week-six observations",
+      "history_file": "history/records/chlorella-sp-sw5-same-inoculum-scale-context/2026-12-13T121303Z-codex-researcher-5e9879.yaml"
     }
   ]
 }
