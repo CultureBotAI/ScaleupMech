@@ -1,0 +1,679 @@
+{
+  "id": "ScaleupMech:porphyridium-purpureum-sag1380-1c-march-batch-scale-context",
+  "name": "Porphyridium purpureum SAG 1380-1C March pilot batch productivity scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Three contemporaneous source-reported March 2018 pilot batches at total cultivation volumes of 350, 350 and 500 L retain their author-calculated biomass productivities. Different pH settings, unresolved batch provenance and a main-versus-supplement start-date discrepancy prevent a matched scale-effect interpretation.",
+  "organism": {
+    "reported_name": "Porphyridium purpureum",
+    "strain_label": "SAG 1380-1C",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+        "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+        "claim": "The culture is explicitly Porphyridium purpureum (SAG 1380-1C), purchased from SAG, University of Göttingen. The selected pilot cultures belong to this reported strain. The article mentions the former species name P. cruentum as background; no independent taxonomy equivalence or accession remapping is added.",
+        "locator": "Materials and methods: Microalga strain and culture conditions, first paragraph; Introduction, reported former name",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "A narrow three-batch context from a two-year greenhouse cultivation study. These selected March rows are actual cultures; the full 1500 L configuration, earlier seed stages, other periods, other studies, nutrient-use estimates and CO2 calculations are outside the selected outcome set.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+        "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+        "claim": "The abstract reports actual batch cultivation in total volumes of 350, 500, 1000 or 1500 L. Table 1 assigns the selected March rows to R3 350 L, R4 350 L and R1 500 L. Methods describes R1 as a 1500 L reactor composed of separately usable 500 L units; the selected R1 batch uses the reported 500 L configuration. That total cultivation amount is retained without treating the full 1500 L system as the selected batch volume or adding components to infer a working amount.",
+        "locator": "Abstract; Materials and methods: Horizontal tubular multilayer photobioreactors, first paragraph; Operating procedure of the photobioreactor, first paragraph; Table 1, three March 2018 rows",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+        "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+        "claim": "The source reports 28 successful pilot batches across a two-year study and analyzes conditions across batches. The selected contemporaneous March rows use different pH settings and reactor configurations. Table 1 footnotes say batches without the lab-inoculum marker began after harvest of a previous batch or transfer from a 350 L reactor; they do not identify a specific donor for each selected March row. General partial harvest of 50 to 80% followed by fresh-medium replacement does not establish an exact inoculum amount for these rows. Statistical analysis concerns daily growth, temperatures and PAR across batches; no equivalence or isolated volume effect for the three selected batch Pv values is established.",
+        "locator": "Materials and methods: Operating procedure of the photobioreactor, first paragraph; Statistical analysis; Results: Growth of P. purpureum and N, P usage at pilot-scale; Table 1 caption/footnotes; Discussion of interacting greenhouse parameters",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+        "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+        "claim": "Main Table 1 identifies all three selected rows as 3–13 March 2018, whereas Supplemental Table 1 identifies corresponding R3/R4/R1 rows as 2–13 March 2018. The selected Pv literals agree across these tables: 0.120, 0.110 and 0.044, respectively. This start-date discrepancy is not reconciled and no elapsed day count or productivity is recomputed. Supplemental Table 1 reports 63.6±18.0 for average daily PAR and 19.0±1.1 for average ambient temperature in these rows; these uncertainty terms are not uncertainties for Pv. The selected Pv cells have no numerical uncertainty term.",
+        "locator": "Main Table 1, three March 2018 rows and caption; Supplemental Table 1, corresponding 2–13 March 2018 R3/R4/R1 rows and column headers",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "r3-march-2018",
+      "name": "R3 350 L March greenhouse batch, pH 8",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Source-labelled R3 pilot batch at pH setpoint 8, under the general brackish-medium greenhouse protocol. Main Table 1 dates this row 3–13 March 2018 and the supplement dates it 2–13 March 2018. The total cultivation volume is 350 L. The selected source row has supplemental artificial light; no exact donor culture, inoculum amount or constant culture-temperature trajectory is inferred.",
+      "volumes": [
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "quantity": {
+            "reported_value": "350",
+            "qualifier": "REPORTED",
+            "value": 350,
+            "unit": "L",
+            "basis": "Source total cultivation volume for the selected R3 batch configuration; not an inferred initial, final, nominal or summed working amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+                "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+                "claim": "The abstract reports actual batch cultivation in total volumes of 350, 500, 1000 or 1500 L. Table 1 assigns the selected March rows to R3 350 L, R4 350 L and R1 500 L. Methods describes R1 as a 1500 L reactor composed of separately usable 500 L units; the selected R1 batch uses the reported 500 L configuration. That total cultivation amount is retained without treating the full 1500 L system as the selected batch volume or adding components to infer a working amount.",
+                "locator": "Abstract; Materials and methods: Horizontal tubular multilayer photobioreactors, first paragraph; Operating procedure of the photobioreactor, first paragraph; Table 1, three March 2018 rows",
+                "source_license": "CC-BY-4.0"
+              },
+              {
+                "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+                "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+                "claim": "Table 1 reports the R3 350 L March row with pH 8 and volumetric biomass productivity Pv 0.120 g L−1 day−1. The corresponding Supplemental Table 1 Pv entry agrees, although its start-date label differs. This is the reported whole-batch calculated rate, with no numerical uncertainty in the selected cell.",
+                "locator": "Table 1, 3–13 March 2018 R3 350 L row, pH and Pv (Eq.1) columns; Supplemental Table 1, 2–13 March 2018 corresponding row, Pv column",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source SAG-based brackish medium and general pilot nutrient-replenishment policy; precise selected-row feed additions remain unspecified.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Pilot cultures use the source brackish medium sterilized by 0.2 μm filtration: 252 mg L−1 HNO3, 22 mg L−1 H3PO4, 248 mg L−1 KOH, 6.3 mg L−1 Fe-DTPA, 42 pg L−1 CuSO4·5H2O, 2.8 µg L−1 ZnSO4, 7.2 µg L−1 MnSO4, 4.3 µg L−1 Na2MoO4, 40.1 µg L−1 Na2B4O7, 0.2 g L−1 NaHCO3, 3.5 g L−1 MgSO4·7H2O, 11.8 g L−1 NaCl and 0.315 g L−1 CaCl2·2H2O. Vitamin B12 at 0.5 mg L−1 is added at the initial pilot culture start, not afterwards. HNO3 and H3PO4 are replenished when needed from concentration measurements. This is the reported general pilot recipe and replenishment policy, not a reconstructed row-specific nutrient feed log.",
+            "locator": "Materials and methods: Microalga strain and culture conditions, pilot-medium formulation and vitamin/replenishment paragraphs, PDF p.2096",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Table 1 reports the R3 350 L March row with pH 8 and volumetric biomass productivity Pv 0.120 g L−1 day−1. The corresponding Supplemental Table 1 Pv entry agrees, although its start-date label differs. This is the reported whole-batch calculated rate, with no numerical uncertainty in the selected cell.",
+          "locator": "Table 1, 3–13 March 2018 R3 350 L row, pH and Pv (Eq.1) columns; Supplemental Table 1, 2–13 March 2018 corresponding row, Pv column",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "The cultures use horizontal tubular multilayer reactors in a greenhouse in Geel, Belgium. A centrifugal pump at 900 rpm circulates culture; filtered ambient air provides mixing and CO2 is injected on demand for pH control. Table 1 reports pH setpoints 8, 8.5 and 10 for the selected R3, R4 and R1 rows, respectively. All three rows carry the artificial-lighting asterisk and show average PAR 63.6 µmol photons m−2 s−1 and average ambient temperature 19.0 °C. Ambient greenhouse temperature is not culture temperature. The general artificial-light protocol lengthens the day to approximately 14–16 h; exact run-specific light distribution and gas-flow histories are not established by those averages.",
+          "locator": "Materials and methods: Horizontal tubular multilayer photobioreactors; Operating procedure of the photobioreactor, mixing/pH and greenhouse-control paragraphs; Table 1, three March rows and asterisk footnote; Discussion: Growth of P. purpureum and N, P usage at pilot-scale, ambient-versus-culture-temperature paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Growth is followed by online turbidity every 30 min, converted to dry weight with a previously established source correlation, together with manual dry-weight measurements at batch start, end and during culture. Manual samples are filtered onto 0.45 µm glass microfiber membranes, dried at 70 °C for 24 h, placed in a desiccator and weighed. Pilot cultures are explicitly non-axenic, although cultures with excessive contamination are excluded. Volumetric biomass productivity Pv is source-calculated by Equation 1 from end minus start biomass concentration divided by that batch cultivation time. The selected results are author-calculated rates from actual cultures, not model predictions, directly measured rates or new calculations by this record.",
+          "locator": "Materials and methods: Determination of microalgal growth, complete subsection across PDF pp.2096–2097; Calculations, Equation 1 and immediately following definitions, p.2098; Table 1 caption; Results: Growth of P. purpureum and N, P usage at pilot-scale, paragraph beginning “The two longest non-stop growth periods”, contamination exclusion and cultivation halt, PDF p.2100",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Main Table 1 identifies all three selected rows as 3–13 March 2018, whereas Supplemental Table 1 identifies corresponding R3/R4/R1 rows as 2–13 March 2018. The selected Pv literals agree across these tables: 0.120, 0.110 and 0.044, respectively. This start-date discrepancy is not reconciled and no elapsed day count or productivity is recomputed. Supplemental Table 1 reports 63.6±18.0 for average daily PAR and 19.0±1.1 for average ambient temperature in these rows; these uncertainty terms are not uncertainties for Pv. The selected Pv cells have no numerical uncertainty term.",
+          "locator": "Main Table 1, three March 2018 rows and caption; Supplemental Table 1, corresponding 2–13 March 2018 R3/R4/R1 rows and column headers",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://static-content.springer.com/esm/art%3A10.1007%2Fs10811-023-03045-5/MediaObjects/10811_2023_3045_MOESM3_ESM.docx",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Supplemental Table 1 labels the corresponding selected rows 2–13 March 2018 and repeats Pv as 0.120, 0.110 and 0.044 for R3 350 L, R4 350 L and R1 500 L. The pH values are taken from main Table 1; despite the supplementary caption mentioning pH, the inspected supplementary table has no pH column. Its DW-start entries differ between these rows, without a unit printed in that column; they are not imported as new concentration measurements. Its selected R1 light-yield value differs from the main table, so that endpoint is excluded from this narrow productivity context.",
+          "locator": "Supplemental Table 1, caption, complete column headers and three March rows",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "The source reports 28 successful pilot batches across a two-year study and analyzes conditions across batches. The selected contemporaneous March rows use different pH settings and reactor configurations. Table 1 footnotes say batches without the lab-inoculum marker began after harvest of a previous batch or transfer from a 350 L reactor; they do not identify a specific donor for each selected March row. General partial harvest of 50 to 80% followed by fresh-medium replacement does not establish an exact inoculum amount for these rows. Statistical analysis concerns daily growth, temperatures and PAR across batches; no equivalence or isolated volume effect for the three selected batch Pv values is established.",
+          "locator": "Materials and methods: Operating procedure of the photobioreactor, first paragraph; Statistical analysis; Results: Growth of P. purpureum and N, P usage at pilot-scale; Table 1 caption/footnotes; Discussion of interacting greenhouse parameters",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "r4-march-2018",
+      "name": "R4 350 L March greenhouse batch, pH 8.5",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Source-labelled R4 pilot batch at pH setpoint 8.5, under the general brackish-medium greenhouse protocol. Main Table 1 dates this row 3–13 March 2018 and the supplement dates it 2–13 March 2018. The total cultivation volume is 350 L. The selected source row has supplemental artificial light; no exact donor culture, inoculum amount or constant culture-temperature trajectory is inferred.",
+      "volumes": [
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "quantity": {
+            "reported_value": "350",
+            "qualifier": "REPORTED",
+            "value": 350,
+            "unit": "L",
+            "basis": "Source total cultivation volume for the selected R4 batch configuration; not an inferred initial, final, nominal or summed working amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+                "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+                "claim": "The abstract reports actual batch cultivation in total volumes of 350, 500, 1000 or 1500 L. Table 1 assigns the selected March rows to R3 350 L, R4 350 L and R1 500 L. Methods describes R1 as a 1500 L reactor composed of separately usable 500 L units; the selected R1 batch uses the reported 500 L configuration. That total cultivation amount is retained without treating the full 1500 L system as the selected batch volume or adding components to infer a working amount.",
+                "locator": "Abstract; Materials and methods: Horizontal tubular multilayer photobioreactors, first paragraph; Operating procedure of the photobioreactor, first paragraph; Table 1, three March 2018 rows",
+                "source_license": "CC-BY-4.0"
+              },
+              {
+                "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+                "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+                "claim": "Table 1 reports the R4 350 L March row with pH 8.5 and volumetric biomass productivity Pv 0.110 g L−1 day−1. The corresponding Supplemental Table 1 Pv entry agrees, although its start-date label differs. This is the reported whole-batch calculated rate, with no numerical uncertainty in the selected cell.",
+                "locator": "Table 1, 3–13 March 2018 R4 350 L row, pH and Pv (Eq.1) columns; Supplemental Table 1, 2–13 March 2018 corresponding row, Pv column",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source SAG-based brackish medium and general pilot nutrient-replenishment policy; precise selected-row feed additions remain unspecified.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Pilot cultures use the source brackish medium sterilized by 0.2 μm filtration: 252 mg L−1 HNO3, 22 mg L−1 H3PO4, 248 mg L−1 KOH, 6.3 mg L−1 Fe-DTPA, 42 pg L−1 CuSO4·5H2O, 2.8 µg L−1 ZnSO4, 7.2 µg L−1 MnSO4, 4.3 µg L−1 Na2MoO4, 40.1 µg L−1 Na2B4O7, 0.2 g L−1 NaHCO3, 3.5 g L−1 MgSO4·7H2O, 11.8 g L−1 NaCl and 0.315 g L−1 CaCl2·2H2O. Vitamin B12 at 0.5 mg L−1 is added at the initial pilot culture start, not afterwards. HNO3 and H3PO4 are replenished when needed from concentration measurements. This is the reported general pilot recipe and replenishment policy, not a reconstructed row-specific nutrient feed log.",
+            "locator": "Materials and methods: Microalga strain and culture conditions, pilot-medium formulation and vitamin/replenishment paragraphs, PDF p.2096",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Table 1 reports the R4 350 L March row with pH 8.5 and volumetric biomass productivity Pv 0.110 g L−1 day−1. The corresponding Supplemental Table 1 Pv entry agrees, although its start-date label differs. This is the reported whole-batch calculated rate, with no numerical uncertainty in the selected cell.",
+          "locator": "Table 1, 3–13 March 2018 R4 350 L row, pH and Pv (Eq.1) columns; Supplemental Table 1, 2–13 March 2018 corresponding row, Pv column",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "The cultures use horizontal tubular multilayer reactors in a greenhouse in Geel, Belgium. A centrifugal pump at 900 rpm circulates culture; filtered ambient air provides mixing and CO2 is injected on demand for pH control. Table 1 reports pH setpoints 8, 8.5 and 10 for the selected R3, R4 and R1 rows, respectively. All three rows carry the artificial-lighting asterisk and show average PAR 63.6 µmol photons m−2 s−1 and average ambient temperature 19.0 °C. Ambient greenhouse temperature is not culture temperature. The general artificial-light protocol lengthens the day to approximately 14–16 h; exact run-specific light distribution and gas-flow histories are not established by those averages.",
+          "locator": "Materials and methods: Horizontal tubular multilayer photobioreactors; Operating procedure of the photobioreactor, mixing/pH and greenhouse-control paragraphs; Table 1, three March rows and asterisk footnote; Discussion: Growth of P. purpureum and N, P usage at pilot-scale, ambient-versus-culture-temperature paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Growth is followed by online turbidity every 30 min, converted to dry weight with a previously established source correlation, together with manual dry-weight measurements at batch start, end and during culture. Manual samples are filtered onto 0.45 µm glass microfiber membranes, dried at 70 °C for 24 h, placed in a desiccator and weighed. Pilot cultures are explicitly non-axenic, although cultures with excessive contamination are excluded. Volumetric biomass productivity Pv is source-calculated by Equation 1 from end minus start biomass concentration divided by that batch cultivation time. The selected results are author-calculated rates from actual cultures, not model predictions, directly measured rates or new calculations by this record.",
+          "locator": "Materials and methods: Determination of microalgal growth, complete subsection across PDF pp.2096–2097; Calculations, Equation 1 and immediately following definitions, p.2098; Table 1 caption; Results: Growth of P. purpureum and N, P usage at pilot-scale, paragraph beginning “The two longest non-stop growth periods”, contamination exclusion and cultivation halt, PDF p.2100",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Main Table 1 identifies all three selected rows as 3–13 March 2018, whereas Supplemental Table 1 identifies corresponding R3/R4/R1 rows as 2–13 March 2018. The selected Pv literals agree across these tables: 0.120, 0.110 and 0.044, respectively. This start-date discrepancy is not reconciled and no elapsed day count or productivity is recomputed. Supplemental Table 1 reports 63.6±18.0 for average daily PAR and 19.0±1.1 for average ambient temperature in these rows; these uncertainty terms are not uncertainties for Pv. The selected Pv cells have no numerical uncertainty term.",
+          "locator": "Main Table 1, three March 2018 rows and caption; Supplemental Table 1, corresponding 2–13 March 2018 R3/R4/R1 rows and column headers",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://static-content.springer.com/esm/art%3A10.1007%2Fs10811-023-03045-5/MediaObjects/10811_2023_3045_MOESM3_ESM.docx",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Supplemental Table 1 labels the corresponding selected rows 2–13 March 2018 and repeats Pv as 0.120, 0.110 and 0.044 for R3 350 L, R4 350 L and R1 500 L. The pH values are taken from main Table 1; despite the supplementary caption mentioning pH, the inspected supplementary table has no pH column. Its DW-start entries differ between these rows, without a unit printed in that column; they are not imported as new concentration measurements. Its selected R1 light-yield value differs from the main table, so that endpoint is excluded from this narrow productivity context.",
+          "locator": "Supplemental Table 1, caption, complete column headers and three March rows",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "The source reports 28 successful pilot batches across a two-year study and analyzes conditions across batches. The selected contemporaneous March rows use different pH settings and reactor configurations. Table 1 footnotes say batches without the lab-inoculum marker began after harvest of a previous batch or transfer from a 350 L reactor; they do not identify a specific donor for each selected March row. General partial harvest of 50 to 80% followed by fresh-medium replacement does not establish an exact inoculum amount for these rows. Statistical analysis concerns daily growth, temperatures and PAR across batches; no equivalence or isolated volume effect for the three selected batch Pv values is established.",
+          "locator": "Materials and methods: Operating procedure of the photobioreactor, first paragraph; Statistical analysis; Results: Growth of P. purpureum and N, P usage at pilot-scale; Table 1 caption/footnotes; Discussion of interacting greenhouse parameters",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "r1-march-2018",
+      "name": "R1 500 L March greenhouse batch, pH 10",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Source-labelled R1 pilot batch at pH setpoint 10, under the general brackish-medium greenhouse protocol. Main Table 1 dates this row 3–13 March 2018 and the supplement dates it 2–13 March 2018. The total cultivation volume is 500 L. The selected source row has supplemental artificial light; no exact donor culture, inoculum amount or constant culture-temperature trajectory is inferred.",
+      "volumes": [
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "quantity": {
+            "reported_value": "500",
+            "qualifier": "REPORTED",
+            "value": 500,
+            "unit": "L",
+            "basis": "Source total cultivation volume for the selected R1 batch configuration; not an inferred initial, final, nominal or summed working amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+                "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+                "claim": "The abstract reports actual batch cultivation in total volumes of 350, 500, 1000 or 1500 L. Table 1 assigns the selected March rows to R3 350 L, R4 350 L and R1 500 L. Methods describes R1 as a 1500 L reactor composed of separately usable 500 L units; the selected R1 batch uses the reported 500 L configuration. That total cultivation amount is retained without treating the full 1500 L system as the selected batch volume or adding components to infer a working amount.",
+                "locator": "Abstract; Materials and methods: Horizontal tubular multilayer photobioreactors, first paragraph; Operating procedure of the photobioreactor, first paragraph; Table 1, three March 2018 rows",
+                "source_license": "CC-BY-4.0"
+              },
+              {
+                "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+                "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+                "claim": "Table 1 reports the R1 500 L March row with pH 10 and volumetric biomass productivity Pv 0.044 g L−1 day−1. The corresponding Supplemental Table 1 Pv entry agrees, although its start-date label differs. This is the reported whole-batch calculated rate, with no numerical uncertainty in the selected cell.",
+                "locator": "Table 1, 3–13 March 2018 R1 500 L row, pH and Pv (Eq.1) columns; Supplemental Table 1, 2–13 March 2018 corresponding row, Pv column",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source SAG-based brackish medium and general pilot nutrient-replenishment policy; precise selected-row feed additions remain unspecified.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Pilot cultures use the source brackish medium sterilized by 0.2 μm filtration: 252 mg L−1 HNO3, 22 mg L−1 H3PO4, 248 mg L−1 KOH, 6.3 mg L−1 Fe-DTPA, 42 pg L−1 CuSO4·5H2O, 2.8 µg L−1 ZnSO4, 7.2 µg L−1 MnSO4, 4.3 µg L−1 Na2MoO4, 40.1 µg L−1 Na2B4O7, 0.2 g L−1 NaHCO3, 3.5 g L−1 MgSO4·7H2O, 11.8 g L−1 NaCl and 0.315 g L−1 CaCl2·2H2O. Vitamin B12 at 0.5 mg L−1 is added at the initial pilot culture start, not afterwards. HNO3 and H3PO4 are replenished when needed from concentration measurements. This is the reported general pilot recipe and replenishment policy, not a reconstructed row-specific nutrient feed log.",
+            "locator": "Materials and methods: Microalga strain and culture conditions, pilot-medium formulation and vitamin/replenishment paragraphs, PDF p.2096",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Table 1 reports the R1 500 L March row with pH 10 and volumetric biomass productivity Pv 0.044 g L−1 day−1. The corresponding Supplemental Table 1 Pv entry agrees, although its start-date label differs. This is the reported whole-batch calculated rate, with no numerical uncertainty in the selected cell.",
+          "locator": "Table 1, 3–13 March 2018 R1 500 L row, pH and Pv (Eq.1) columns; Supplemental Table 1, 2–13 March 2018 corresponding row, Pv column",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "The cultures use horizontal tubular multilayer reactors in a greenhouse in Geel, Belgium. A centrifugal pump at 900 rpm circulates culture; filtered ambient air provides mixing and CO2 is injected on demand for pH control. Table 1 reports pH setpoints 8, 8.5 and 10 for the selected R3, R4 and R1 rows, respectively. All three rows carry the artificial-lighting asterisk and show average PAR 63.6 µmol photons m−2 s−1 and average ambient temperature 19.0 °C. Ambient greenhouse temperature is not culture temperature. The general artificial-light protocol lengthens the day to approximately 14–16 h; exact run-specific light distribution and gas-flow histories are not established by those averages.",
+          "locator": "Materials and methods: Horizontal tubular multilayer photobioreactors; Operating procedure of the photobioreactor, mixing/pH and greenhouse-control paragraphs; Table 1, three March rows and asterisk footnote; Discussion: Growth of P. purpureum and N, P usage at pilot-scale, ambient-versus-culture-temperature paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Growth is followed by online turbidity every 30 min, converted to dry weight with a previously established source correlation, together with manual dry-weight measurements at batch start, end and during culture. Manual samples are filtered onto 0.45 µm glass microfiber membranes, dried at 70 °C for 24 h, placed in a desiccator and weighed. Pilot cultures are explicitly non-axenic, although cultures with excessive contamination are excluded. Volumetric biomass productivity Pv is source-calculated by Equation 1 from end minus start biomass concentration divided by that batch cultivation time. The selected results are author-calculated rates from actual cultures, not model predictions, directly measured rates or new calculations by this record.",
+          "locator": "Materials and methods: Determination of microalgal growth, complete subsection across PDF pp.2096–2097; Calculations, Equation 1 and immediately following definitions, p.2098; Table 1 caption; Results: Growth of P. purpureum and N, P usage at pilot-scale, paragraph beginning “The two longest non-stop growth periods”, contamination exclusion and cultivation halt, PDF p.2100",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Main Table 1 identifies all three selected rows as 3–13 March 2018, whereas Supplemental Table 1 identifies corresponding R3/R4/R1 rows as 2–13 March 2018. The selected Pv literals agree across these tables: 0.120, 0.110 and 0.044, respectively. This start-date discrepancy is not reconciled and no elapsed day count or productivity is recomputed. Supplemental Table 1 reports 63.6±18.0 for average daily PAR and 19.0±1.1 for average ambient temperature in these rows; these uncertainty terms are not uncertainties for Pv. The selected Pv cells have no numerical uncertainty term.",
+          "locator": "Main Table 1, three March 2018 rows and caption; Supplemental Table 1, corresponding 2–13 March 2018 R3/R4/R1 rows and column headers",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://static-content.springer.com/esm/art%3A10.1007%2Fs10811-023-03045-5/MediaObjects/10811_2023_3045_MOESM3_ESM.docx",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Supplemental Table 1 labels the corresponding selected rows 2–13 March 2018 and repeats Pv as 0.120, 0.110 and 0.044 for R3 350 L, R4 350 L and R1 500 L. The pH values are taken from main Table 1; despite the supplementary caption mentioning pH, the inspected supplementary table has no pH column. Its DW-start entries differ between these rows, without a unit printed in that column; they are not imported as new concentration measurements. Its selected R1 light-yield value differs from the main table, so that endpoint is excluded from this narrow productivity context.",
+          "locator": "Supplemental Table 1, caption, complete column headers and three March rows",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "The source reports 28 successful pilot batches across a two-year study and analyzes conditions across batches. The selected contemporaneous March rows use different pH settings and reactor configurations. Table 1 footnotes say batches without the lab-inoculum marker began after harvest of a previous batch or transfer from a 350 L reactor; they do not identify a specific donor for each selected March row. General partial harvest of 50 to 80% followed by fresh-medium replacement does not establish an exact inoculum amount for these rows. Statistical analysis concerns daily growth, temperatures and PAR across batches; no equivalence or isolated volume effect for the three selected batch Pv values is established.",
+          "locator": "Materials and methods: Operating procedure of the photobioreactor, first paragraph; Statistical analysis; Results: Growth of P. purpureum and N, P usage at pilot-scale; Table 1 caption/footnotes; Discussion of interacting greenhouse parameters",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "r3-march-2018-productivity",
+      "condition_id": "r3-march-2018",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Batch volumetric biomass productivity",
+      "quantity": {
+        "reported_value": "0.120",
+        "qualifier": "REPORTED",
+        "value": 0.12,
+        "unit": "g L−1 day−1",
+        "basis": "Source Equation 1: end minus start biomass dry-weight concentration divided by cultivation time, per litre per day. This is the reported batch calculation; no new rate or duration is calculated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Table 1 reports the R3 350 L March row with pH 8 and volumetric biomass productivity Pv 0.120 g L−1 day−1. The corresponding Supplemental Table 1 Pv entry agrees, although its start-date label differs. This is the reported whole-batch calculated rate, with no numerical uncertainty in the selected cell.",
+            "locator": "Table 1, 3–13 March 2018 R3 350 L row, pH and Pv (Eq.1) columns; Supplemental Table 1, 2–13 March 2018 corresponding row, Pv column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Growth is followed by online turbidity every 30 min, converted to dry weight with a previously established source correlation, together with manual dry-weight measurements at batch start, end and during culture. Manual samples are filtered onto 0.45 µm glass microfiber membranes, dried at 70 °C for 24 h, placed in a desiccator and weighed. Pilot cultures are explicitly non-axenic, although cultures with excessive contamination are excluded. Volumetric biomass productivity Pv is source-calculated by Equation 1 from end minus start biomass concentration divided by that batch cultivation time. The selected results are author-calculated rates from actual cultures, not model predictions, directly measured rates or new calculations by this record.",
+            "locator": "Materials and methods: Determination of microalgal growth, complete subsection across PDF pp.2096–2097; Calculations, Equation 1 and immediately following definitions, p.2098; Table 1 caption; Results: Growth of P. purpureum and N, P usage at pilot-scale, paragraph beginning “The two longest non-stop growth periods”, contamination exclusion and cultivation halt, PDF p.2100",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Main Table 1 identifies all three selected rows as 3–13 March 2018, whereas Supplemental Table 1 identifies corresponding R3/R4/R1 rows as 2–13 March 2018. The selected Pv literals agree across these tables: 0.120, 0.110 and 0.044, respectively. This start-date discrepancy is not reconciled and no elapsed day count or productivity is recomputed. Supplemental Table 1 reports 63.6±18.0 for average daily PAR and 19.0±1.1 for average ambient temperature in these rows; these uncertainty terms are not uncertainties for Pv. The selected Pv cells have no numerical uncertainty term.",
+            "locator": "Main Table 1, three March 2018 rows and caption; Supplemental Table 1, corresponding 2–13 March 2018 R3/R4/R1 rows and column headers",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://static-content.springer.com/esm/art%3A10.1007%2Fs10811-023-03045-5/MediaObjects/10811_2023_3045_MOESM3_ESM.docx",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Supplemental Table 1 labels the corresponding selected rows 2–13 March 2018 and repeats Pv as 0.120, 0.110 and 0.044 for R3 350 L, R4 350 L and R1 500 L. The pH values are taken from main Table 1; despite the supplementary caption mentioning pH, the inspected supplementary table has no pH column. Its DW-start entries differ between these rows, without a unit printed in that column; they are not imported as new concentration measurements. Its selected R1 light-yield value differs from the main table, so that endpoint is excluded from this narrow productivity context.",
+            "locator": "Supplemental Table 1, caption, complete column headers and three March rows",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Main Table 1 reports 3–13 March 2018; Supplemental Table 1 reports 2–13 March 2018 for the corresponding row. The value is a batch endpoint calculation, not a single-time observed concentration. No Pv uncertainty or whole-reactor replication count is supplied in these selected cells; environmental SDs are not assigned to the productivity."
+    },
+    {
+      "measurement_id": "r4-march-2018-productivity",
+      "condition_id": "r4-march-2018",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Batch volumetric biomass productivity",
+      "quantity": {
+        "reported_value": "0.110",
+        "qualifier": "REPORTED",
+        "value": 0.11,
+        "unit": "g L−1 day−1",
+        "basis": "Source Equation 1: end minus start biomass dry-weight concentration divided by cultivation time, per litre per day. This is the reported batch calculation; no new rate or duration is calculated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Table 1 reports the R4 350 L March row with pH 8.5 and volumetric biomass productivity Pv 0.110 g L−1 day−1. The corresponding Supplemental Table 1 Pv entry agrees, although its start-date label differs. This is the reported whole-batch calculated rate, with no numerical uncertainty in the selected cell.",
+            "locator": "Table 1, 3–13 March 2018 R4 350 L row, pH and Pv (Eq.1) columns; Supplemental Table 1, 2–13 March 2018 corresponding row, Pv column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Growth is followed by online turbidity every 30 min, converted to dry weight with a previously established source correlation, together with manual dry-weight measurements at batch start, end and during culture. Manual samples are filtered onto 0.45 µm glass microfiber membranes, dried at 70 °C for 24 h, placed in a desiccator and weighed. Pilot cultures are explicitly non-axenic, although cultures with excessive contamination are excluded. Volumetric biomass productivity Pv is source-calculated by Equation 1 from end minus start biomass concentration divided by that batch cultivation time. The selected results are author-calculated rates from actual cultures, not model predictions, directly measured rates or new calculations by this record.",
+            "locator": "Materials and methods: Determination of microalgal growth, complete subsection across PDF pp.2096–2097; Calculations, Equation 1 and immediately following definitions, p.2098; Table 1 caption; Results: Growth of P. purpureum and N, P usage at pilot-scale, paragraph beginning “The two longest non-stop growth periods”, contamination exclusion and cultivation halt, PDF p.2100",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Main Table 1 identifies all three selected rows as 3–13 March 2018, whereas Supplemental Table 1 identifies corresponding R3/R4/R1 rows as 2–13 March 2018. The selected Pv literals agree across these tables: 0.120, 0.110 and 0.044, respectively. This start-date discrepancy is not reconciled and no elapsed day count or productivity is recomputed. Supplemental Table 1 reports 63.6±18.0 for average daily PAR and 19.0±1.1 for average ambient temperature in these rows; these uncertainty terms are not uncertainties for Pv. The selected Pv cells have no numerical uncertainty term.",
+            "locator": "Main Table 1, three March 2018 rows and caption; Supplemental Table 1, corresponding 2–13 March 2018 R3/R4/R1 rows and column headers",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://static-content.springer.com/esm/art%3A10.1007%2Fs10811-023-03045-5/MediaObjects/10811_2023_3045_MOESM3_ESM.docx",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Supplemental Table 1 labels the corresponding selected rows 2–13 March 2018 and repeats Pv as 0.120, 0.110 and 0.044 for R3 350 L, R4 350 L and R1 500 L. The pH values are taken from main Table 1; despite the supplementary caption mentioning pH, the inspected supplementary table has no pH column. Its DW-start entries differ between these rows, without a unit printed in that column; they are not imported as new concentration measurements. Its selected R1 light-yield value differs from the main table, so that endpoint is excluded from this narrow productivity context.",
+            "locator": "Supplemental Table 1, caption, complete column headers and three March rows",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Main Table 1 reports 3–13 March 2018; Supplemental Table 1 reports 2–13 March 2018 for the corresponding row. The value is a batch endpoint calculation, not a single-time observed concentration. No Pv uncertainty or whole-reactor replication count is supplied in these selected cells; environmental SDs are not assigned to the productivity."
+    },
+    {
+      "measurement_id": "r1-march-2018-productivity",
+      "condition_id": "r1-march-2018",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Batch volumetric biomass productivity",
+      "quantity": {
+        "reported_value": "0.044",
+        "qualifier": "REPORTED",
+        "value": 0.044,
+        "unit": "g L−1 day−1",
+        "basis": "Source Equation 1: end minus start biomass dry-weight concentration divided by cultivation time, per litre per day. This is the reported batch calculation; no new rate or duration is calculated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Table 1 reports the R1 500 L March row with pH 10 and volumetric biomass productivity Pv 0.044 g L−1 day−1. The corresponding Supplemental Table 1 Pv entry agrees, although its start-date label differs. This is the reported whole-batch calculated rate, with no numerical uncertainty in the selected cell.",
+            "locator": "Table 1, 3–13 March 2018 R1 500 L row, pH and Pv (Eq.1) columns; Supplemental Table 1, 2–13 March 2018 corresponding row, Pv column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Growth is followed by online turbidity every 30 min, converted to dry weight with a previously established source correlation, together with manual dry-weight measurements at batch start, end and during culture. Manual samples are filtered onto 0.45 µm glass microfiber membranes, dried at 70 °C for 24 h, placed in a desiccator and weighed. Pilot cultures are explicitly non-axenic, although cultures with excessive contamination are excluded. Volumetric biomass productivity Pv is source-calculated by Equation 1 from end minus start biomass concentration divided by that batch cultivation time. The selected results are author-calculated rates from actual cultures, not model predictions, directly measured rates or new calculations by this record.",
+            "locator": "Materials and methods: Determination of microalgal growth, complete subsection across PDF pp.2096–2097; Calculations, Equation 1 and immediately following definitions, p.2098; Table 1 caption; Results: Growth of P. purpureum and N, P usage at pilot-scale, paragraph beginning “The two longest non-stop growth periods”, contamination exclusion and cultivation halt, PDF p.2100",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Main Table 1 identifies all three selected rows as 3–13 March 2018, whereas Supplemental Table 1 identifies corresponding R3/R4/R1 rows as 2–13 March 2018. The selected Pv literals agree across these tables: 0.120, 0.110 and 0.044, respectively. This start-date discrepancy is not reconciled and no elapsed day count or productivity is recomputed. Supplemental Table 1 reports 63.6±18.0 for average daily PAR and 19.0±1.1 for average ambient temperature in these rows; these uncertainty terms are not uncertainties for Pv. The selected Pv cells have no numerical uncertainty term.",
+            "locator": "Main Table 1, three March 2018 rows and caption; Supplemental Table 1, corresponding 2–13 March 2018 R3/R4/R1 rows and column headers",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://static-content.springer.com/esm/art%3A10.1007%2Fs10811-023-03045-5/MediaObjects/10811_2023_3045_MOESM3_ESM.docx",
+            "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+            "claim": "Supplemental Table 1 labels the corresponding selected rows 2–13 March 2018 and repeats Pv as 0.120, 0.110 and 0.044 for R3 350 L, R4 350 L and R1 500 L. The pH values are taken from main Table 1; despite the supplementary caption mentioning pH, the inspected supplementary table has no pH column. Its DW-start entries differ between these rows, without a unit printed in that column; they are not imported as new concentration measurements. Its selected R1 light-yield value differs from the main table, so that endpoint is excluded from this narrow productivity context.",
+            "locator": "Supplemental Table 1, caption, complete column headers and three March rows",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Main Table 1 reports 3–13 March 2018; Supplemental Table 1 reports 2–13 March 2018 for the corresponding row. The value is a batch endpoint calculation, not a single-time observed concentration. No Pv uncertainty or whole-reactor replication count is supplied in these selected cells; environmental SDs are not assigned to the productivity."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "r3-350l-to-r1-500l-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "r3-march-2018",
+        "r1-march-2018"
+      ],
+      "measurement_ids": [
+        "r3-march-2018-productivity",
+        "r1-march-2018-productivity"
+      ],
+      "endpoint": "VOLUMETRIC_RATE",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The source reports the same strain in contemporaneous March batch rows at different total cultivation volumes and summarizes their productivity in one table. Distinct pH settings, reactor configurations, unresolved exact donor/run lineage and inconsistent start-date labels prevent a matched quantitative scale-effect comparison. Shared units and period labels alone are not a comparability claim.",
+      "interpretation": "Retain these two source-calculated batch productivities as cultivation-scale context. No difference, ratio, statistical equivalence, donor transfer or causal volume effect is inferred.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "The abstract reports actual batch cultivation in total volumes of 350, 500, 1000 or 1500 L. Table 1 assigns the selected March rows to R3 350 L, R4 350 L and R1 500 L. Methods describes R1 as a 1500 L reactor composed of separately usable 500 L units; the selected R1 batch uses the reported 500 L configuration. That total cultivation amount is retained without treating the full 1500 L system as the selected batch volume or adding components to infer a working amount.",
+          "locator": "Abstract; Materials and methods: Horizontal tubular multilayer photobioreactors, first paragraph; Operating procedure of the photobioreactor, first paragraph; Table 1, three March 2018 rows",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "The cultures use horizontal tubular multilayer reactors in a greenhouse in Geel, Belgium. A centrifugal pump at 900 rpm circulates culture; filtered ambient air provides mixing and CO2 is injected on demand for pH control. Table 1 reports pH setpoints 8, 8.5 and 10 for the selected R3, R4 and R1 rows, respectively. All three rows carry the artificial-lighting asterisk and show average PAR 63.6 µmol photons m−2 s−1 and average ambient temperature 19.0 °C. Ambient greenhouse temperature is not culture temperature. The general artificial-light protocol lengthens the day to approximately 14–16 h; exact run-specific light distribution and gas-flow histories are not established by those averages.",
+          "locator": "Materials and methods: Horizontal tubular multilayer photobioreactors; Operating procedure of the photobioreactor, mixing/pH and greenhouse-control paragraphs; Table 1, three March rows and asterisk footnote; Discussion: Growth of P. purpureum and N, P usage at pilot-scale, ambient-versus-culture-temperature paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Growth is followed by online turbidity every 30 min, converted to dry weight with a previously established source correlation, together with manual dry-weight measurements at batch start, end and during culture. Manual samples are filtered onto 0.45 µm glass microfiber membranes, dried at 70 °C for 24 h, placed in a desiccator and weighed. Pilot cultures are explicitly non-axenic, although cultures with excessive contamination are excluded. Volumetric biomass productivity Pv is source-calculated by Equation 1 from end minus start biomass concentration divided by that batch cultivation time. The selected results are author-calculated rates from actual cultures, not model predictions, directly measured rates or new calculations by this record.",
+          "locator": "Materials and methods: Determination of microalgal growth, complete subsection across PDF pp.2096–2097; Calculations, Equation 1 and immediately following definitions, p.2098; Table 1 caption; Results: Growth of P. purpureum and N, P usage at pilot-scale, paragraph beginning “The two longest non-stop growth periods”, contamination exclusion and cultivation halt, PDF p.2100",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Main Table 1 identifies all three selected rows as 3–13 March 2018, whereas Supplemental Table 1 identifies corresponding R3/R4/R1 rows as 2–13 March 2018. The selected Pv literals agree across these tables: 0.120, 0.110 and 0.044, respectively. This start-date discrepancy is not reconciled and no elapsed day count or productivity is recomputed. Supplemental Table 1 reports 63.6±18.0 for average daily PAR and 19.0±1.1 for average ambient temperature in these rows; these uncertainty terms are not uncertainties for Pv. The selected Pv cells have no numerical uncertainty term.",
+          "locator": "Main Table 1, three March 2018 rows and caption; Supplemental Table 1, corresponding 2–13 March 2018 R3/R4/R1 rows and column headers",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "The source reports 28 successful pilot batches across a two-year study and analyzes conditions across batches. The selected contemporaneous March rows use different pH settings and reactor configurations. Table 1 footnotes say batches without the lab-inoculum marker began after harvest of a previous batch or transfer from a 350 L reactor; they do not identify a specific donor for each selected March row. General partial harvest of 50 to 80% followed by fresh-medium replacement does not establish an exact inoculum amount for these rows. Statistical analysis concerns daily growth, temperatures and PAR across batches; no equivalence or isolated volume effect for the three selected batch Pv values is established.",
+          "locator": "Materials and methods: Operating procedure of the photobioreactor, first paragraph; Statistical analysis; Results: Growth of P. purpureum and N, P usage at pilot-scale; Table 1 caption/footnotes; Discussion of interacting greenhouse parameters",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "r4-350l-to-r1-500l-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "r4-march-2018",
+        "r1-march-2018"
+      ],
+      "measurement_ids": [
+        "r4-march-2018-productivity",
+        "r1-march-2018-productivity"
+      ],
+      "endpoint": "VOLUMETRIC_RATE",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The source reports the same strain in contemporaneous March batch rows at different total cultivation volumes and summarizes their productivity in one table. Distinct pH settings, reactor configurations, unresolved exact donor/run lineage and inconsistent start-date labels prevent a matched quantitative scale-effect comparison. Shared units and period labels alone are not a comparability claim.",
+      "interpretation": "Retain these two source-calculated batch productivities as cultivation-scale context. No difference, ratio, statistical equivalence, donor transfer or causal volume effect is inferred.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "The abstract reports actual batch cultivation in total volumes of 350, 500, 1000 or 1500 L. Table 1 assigns the selected March rows to R3 350 L, R4 350 L and R1 500 L. Methods describes R1 as a 1500 L reactor composed of separately usable 500 L units; the selected R1 batch uses the reported 500 L configuration. That total cultivation amount is retained without treating the full 1500 L system as the selected batch volume or adding components to infer a working amount.",
+          "locator": "Abstract; Materials and methods: Horizontal tubular multilayer photobioreactors, first paragraph; Operating procedure of the photobioreactor, first paragraph; Table 1, three March 2018 rows",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "The cultures use horizontal tubular multilayer reactors in a greenhouse in Geel, Belgium. A centrifugal pump at 900 rpm circulates culture; filtered ambient air provides mixing and CO2 is injected on demand for pH control. Table 1 reports pH setpoints 8, 8.5 and 10 for the selected R3, R4 and R1 rows, respectively. All three rows carry the artificial-lighting asterisk and show average PAR 63.6 µmol photons m−2 s−1 and average ambient temperature 19.0 °C. Ambient greenhouse temperature is not culture temperature. The general artificial-light protocol lengthens the day to approximately 14–16 h; exact run-specific light distribution and gas-flow histories are not established by those averages.",
+          "locator": "Materials and methods: Horizontal tubular multilayer photobioreactors; Operating procedure of the photobioreactor, mixing/pH and greenhouse-control paragraphs; Table 1, three March rows and asterisk footnote; Discussion: Growth of P. purpureum and N, P usage at pilot-scale, ambient-versus-culture-temperature paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Growth is followed by online turbidity every 30 min, converted to dry weight with a previously established source correlation, together with manual dry-weight measurements at batch start, end and during culture. Manual samples are filtered onto 0.45 µm glass microfiber membranes, dried at 70 °C for 24 h, placed in a desiccator and weighed. Pilot cultures are explicitly non-axenic, although cultures with excessive contamination are excluded. Volumetric biomass productivity Pv is source-calculated by Equation 1 from end minus start biomass concentration divided by that batch cultivation time. The selected results are author-calculated rates from actual cultures, not model predictions, directly measured rates or new calculations by this record.",
+          "locator": "Materials and methods: Determination of microalgal growth, complete subsection across PDF pp.2096–2097; Calculations, Equation 1 and immediately following definitions, p.2098; Table 1 caption; Results: Growth of P. purpureum and N, P usage at pilot-scale, paragraph beginning “The two longest non-stop growth periods”, contamination exclusion and cultivation halt, PDF p.2100",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "Main Table 1 identifies all three selected rows as 3–13 March 2018, whereas Supplemental Table 1 identifies corresponding R3/R4/R1 rows as 2–13 March 2018. The selected Pv literals agree across these tables: 0.120, 0.110 and 0.044, respectively. This start-date discrepancy is not reconciled and no elapsed day count or productivity is recomputed. Supplemental Table 1 reports 63.6±18.0 for average daily PAR and 19.0±1.1 for average ambient temperature in these rows; these uncertainty terms are not uncertainties for Pv. The selected Pv cells have no numerical uncertainty term.",
+          "locator": "Main Table 1, three March 2018 rows and caption; Supplemental Table 1, corresponding 2–13 March 2018 R3/R4/R1 rows and column headers",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+          "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+          "claim": "The source reports 28 successful pilot batches across a two-year study and analyzes conditions across batches. The selected contemporaneous March rows use different pH settings and reactor configurations. Table 1 footnotes say batches without the lab-inoculum marker began after harvest of a previous batch or transfer from a 350 L reactor; they do not identify a specific donor for each selected March row. General partial harvest of 50 to 80% followed by fresh-medium replacement does not establish an exact inoculum amount for these rows. Statistical analysis concerns daily growth, temperatures and PAR across batches; no equivalence or isolated volume effect for the three selected batch Pv values is established.",
+          "locator": "Materials and methods: Operating procedure of the photobioreactor, first paragraph; Statistical analysis; Results: Growth of P. purpureum and N, P usage at pilot-scale; Table 1 caption/footnotes; Discussion of interacting greenhouse parameters",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The main and supplemental selected rows start on 3 March and 2 March 2018, respectively, and both end on 13 March. Preserve both source labels without deriving a duration or recalculating the reported rates.",
+    "Selected total cultivation volumes are distinct from nominal vessel capacity, initial-medium amount, inoculum dose and final-broth volume. The R1 system can use different modular configurations; only the reported 500 L March configuration is selected.",
+    "pH differs among all three rows (8, 8.5, 10). Common average ambient temperature and PAR do not establish matched culture temperature, light exposure, gas delivery, inoculum history or analytical comparability.",
+    "Each selected Pv is a source-calculated batch rate with no numerical uncertainty in its table cell. PAR and temperature SD terms describe environmental observations, not uncertainty or replicate counts for biomass productivity. No whole-reactor replicate count or statistical equivalence is inferred.",
+    "Turbidity-based dry-weight estimates and manual dry-weight measurements are combined; exact contribution to each selected endpoint calculation is unresolved. Non-axenic culture and the stated contamination screening remain part of the source assay context.",
+    "Batch-origin footnotes do not identify the precise donor/recipient lineage of the selected March rows. General harvest/replenishment fractions are not converted into absolute inoculum or working volumes.",
+    "Supplemental Table 1 has additional differences in nonselected columns, including the selected R1 light yield; no correction or alternative value for those excluded endpoints is inferred. Its DW-start column lacks an explicit printed unit and is excluded.",
+    "Supplementary daily-growth statistics, CO2-utilization estimates, cross-study tables and later periods are not used to claim a matched experimental scale transfer for these three rows."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+      "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+      "claim": "The culture is explicitly Porphyridium purpureum (SAG 1380-1C), purchased from SAG, University of Göttingen. The selected pilot cultures belong to this reported strain. The article mentions the former species name P. cruentum as background; no independent taxonomy equivalence or accession remapping is added.",
+      "locator": "Materials and methods: Microalga strain and culture conditions, first paragraph; Introduction, reported former name",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+      "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+      "claim": "The abstract reports actual batch cultivation in total volumes of 350, 500, 1000 or 1500 L. Table 1 assigns the selected March rows to R3 350 L, R4 350 L and R1 500 L. Methods describes R1 as a 1500 L reactor composed of separately usable 500 L units; the selected R1 batch uses the reported 500 L configuration. That total cultivation amount is retained without treating the full 1500 L system as the selected batch volume or adding components to infer a working amount.",
+      "locator": "Abstract; Materials and methods: Horizontal tubular multilayer photobioreactors, first paragraph; Operating procedure of the photobioreactor, first paragraph; Table 1, three March 2018 rows",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+      "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+      "claim": "Pilot cultures use the source brackish medium sterilized by 0.2 μm filtration: 252 mg L−1 HNO3, 22 mg L−1 H3PO4, 248 mg L−1 KOH, 6.3 mg L−1 Fe-DTPA, 42 pg L−1 CuSO4·5H2O, 2.8 µg L−1 ZnSO4, 7.2 µg L−1 MnSO4, 4.3 µg L−1 Na2MoO4, 40.1 µg L−1 Na2B4O7, 0.2 g L−1 NaHCO3, 3.5 g L−1 MgSO4·7H2O, 11.8 g L−1 NaCl and 0.315 g L−1 CaCl2·2H2O. Vitamin B12 at 0.5 mg L−1 is added at the initial pilot culture start, not afterwards. HNO3 and H3PO4 are replenished when needed from concentration measurements. This is the reported general pilot recipe and replenishment policy, not a reconstructed row-specific nutrient feed log.",
+      "locator": "Materials and methods: Microalga strain and culture conditions, pilot-medium formulation and vitamin/replenishment paragraphs, PDF p.2096",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+      "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+      "claim": "The cultures use horizontal tubular multilayer reactors in a greenhouse in Geel, Belgium. A centrifugal pump at 900 rpm circulates culture; filtered ambient air provides mixing and CO2 is injected on demand for pH control. Table 1 reports pH setpoints 8, 8.5 and 10 for the selected R3, R4 and R1 rows, respectively. All three rows carry the artificial-lighting asterisk and show average PAR 63.6 µmol photons m−2 s−1 and average ambient temperature 19.0 °C. Ambient greenhouse temperature is not culture temperature. The general artificial-light protocol lengthens the day to approximately 14–16 h; exact run-specific light distribution and gas-flow histories are not established by those averages.",
+      "locator": "Materials and methods: Horizontal tubular multilayer photobioreactors; Operating procedure of the photobioreactor, mixing/pH and greenhouse-control paragraphs; Table 1, three March rows and asterisk footnote; Discussion: Growth of P. purpureum and N, P usage at pilot-scale, ambient-versus-culture-temperature paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+      "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+      "claim": "Growth is followed by online turbidity every 30 min, converted to dry weight with a previously established source correlation, together with manual dry-weight measurements at batch start, end and during culture. Manual samples are filtered onto 0.45 µm glass microfiber membranes, dried at 70 °C for 24 h, placed in a desiccator and weighed. Pilot cultures are explicitly non-axenic, although cultures with excessive contamination are excluded. Volumetric biomass productivity Pv is source-calculated by Equation 1 from end minus start biomass concentration divided by that batch cultivation time. The selected results are author-calculated rates from actual cultures, not model predictions, directly measured rates or new calculations by this record.",
+      "locator": "Materials and methods: Determination of microalgal growth, complete subsection across PDF pp.2096–2097; Calculations, Equation 1 and immediately following definitions, p.2098; Table 1 caption; Results: Growth of P. purpureum and N, P usage at pilot-scale, paragraph beginning “The two longest non-stop growth periods”, contamination exclusion and cultivation halt, PDF p.2100",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+      "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+      "claim": "Main Table 1 identifies all three selected rows as 3–13 March 2018, whereas Supplemental Table 1 identifies corresponding R3/R4/R1 rows as 2–13 March 2018. The selected Pv literals agree across these tables: 0.120, 0.110 and 0.044, respectively. This start-date discrepancy is not reconciled and no elapsed day count or productivity is recomputed. Supplemental Table 1 reports 63.6±18.0 for average daily PAR and 19.0±1.1 for average ambient temperature in these rows; these uncertainty terms are not uncertainties for Pv. The selected Pv cells have no numerical uncertainty term.",
+      "locator": "Main Table 1, three March 2018 rows and caption; Supplemental Table 1, corresponding 2–13 March 2018 R3/R4/R1 rows and column headers",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://static-content.springer.com/esm/art%3A10.1007%2Fs10811-023-03045-5/MediaObjects/10811_2023_3045_MOESM3_ESM.docx",
+      "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+      "claim": "Supplemental Table 1 labels the corresponding selected rows 2–13 March 2018 and repeats Pv as 0.120, 0.110 and 0.044 for R3 350 L, R4 350 L and R1 500 L. The pH values are taken from main Table 1; despite the supplementary caption mentioning pH, the inspected supplementary table has no pH column. Its DW-start entries differ between these rows, without a unit printed in that column; they are not imported as new concentration measurements. Its selected R1 light-yield value differs from the main table, so that endpoint is excluded from this narrow productivity context.",
+      "locator": "Supplemental Table 1, caption, complete column headers and three March rows",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+      "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+      "claim": "The source reports 28 successful pilot batches across a two-year study and analyzes conditions across batches. The selected contemporaneous March rows use different pH settings and reactor configurations. Table 1 footnotes say batches without the lab-inoculum marker began after harvest of a previous batch or transfer from a 350 L reactor; they do not identify a specific donor for each selected March row. General partial harvest of 50 to 80% followed by fresh-medium replacement does not establish an exact inoculum amount for these rows. Statistical analysis concerns daily growth, temperatures and PAR across batches; no equivalence or isolated volume effect for the three selected batch Pv values is established.",
+      "locator": "Materials and methods: Operating procedure of the photobioreactor, first paragraph; Statistical analysis; Results: Growth of P. purpureum and N, P usage at pilot-scale; Table 1 caption/footnotes; Discussion of interacting greenhouse parameters",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+      "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+      "claim": "Table 1 reports the R3 350 L March row with pH 8 and volumetric biomass productivity Pv 0.120 g L−1 day−1. The corresponding Supplemental Table 1 Pv entry agrees, although its start-date label differs. This is the reported whole-batch calculated rate, with no numerical uncertainty in the selected cell.",
+      "locator": "Table 1, 3–13 March 2018 R3 350 L row, pH and Pv (Eq.1) columns; Supplemental Table 1, 2–13 March 2018 corresponding row, Pv column",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+      "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+      "claim": "Table 1 reports the R4 350 L March row with pH 8.5 and volumetric biomass productivity Pv 0.110 g L−1 day−1. The corresponding Supplemental Table 1 Pv entry agrees, although its start-date label differs. This is the reported whole-batch calculated rate, with no numerical uncertainty in the selected cell.",
+      "locator": "Table 1, 3–13 March 2018 R4 350 L row, pH and Pv (Eq.1) columns; Supplemental Table 1, 2–13 March 2018 corresponding row, Pv column",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-023-03045-5",
+      "title": "Schoeters et al. (2023). Pilot-scale cultivation of the red alga Porphyridium purpureum over a two-year period in a greenhouse",
+      "claim": "Table 1 reports the R1 500 L March row with pH 10 and volumetric biomass productivity Pv 0.044 g L−1 day−1. The corresponding Supplemental Table 1 Pv entry agrees, although its start-date label differs. This is the reported whole-batch calculated rate, with no numerical uncertainty in the selected cell.",
+      "locator": "Table 1, 3–13 March 2018 R1 500 L row, pH and Pv (Eq.1) columns; Supplemental Table 1, 2–13 March 2018 corresponding row, Pv column",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "reason": "Initial-medium, separate inoculum, nominal capacity and final-broth volumes for the selected March batches are not resolved beyond the reported total cultivation configuration."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The main/supplement start date differs, selected Pv uncertainties and full-reactor replication are unspecified, and the precise manual-versus-turbidity basis of each batch endpoint is unresolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Different pH, geometry and unresolved inoculum/run lineage prevent attributing the selected productivity differences to cultivation volume alone."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource mapping was established for this selected source."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T11:12:51Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Curate SAG 1380-1C March pilot batch scale context",
+      "history_file": "history/records/porphyridium-purpureum-sag1380-1c-march-batch-scale-context/2026-12-13T111251Z-codex-researcher-61428f.yaml"
+    }
+  ]
+}
