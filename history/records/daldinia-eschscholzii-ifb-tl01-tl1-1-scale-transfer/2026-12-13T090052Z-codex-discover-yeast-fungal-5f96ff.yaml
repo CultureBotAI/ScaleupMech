@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/daldinia-eschscholzii-ifb-tl01-tl1-1-scale-transfer.yaml",
+    "slug": "daldinia-eschscholzii-ifb-tl01-tl1-1-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T090052Z-codex-discover-yeast-fungal-5f96ff",
+    "timestamp": "2026-12-13T09:00:52Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add Daldinia IFB-TL01 TL1-1 scale-transfer evidence",
+      "details": "Preserve four observed production conditions, exact titers and seed-versus-production volume boundaries from the CC-BY primary study; retain changed controls, incomplete recipe, timing and assay-calibration limits without a matched scale-effect claim."
+    }
+  ]
+}
