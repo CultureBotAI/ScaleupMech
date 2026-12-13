@@ -1,0 +1,517 @@
+{
+  "id": "ScaleupMech:aspergillus-oryzae-iii3-5c1-rml-scale-transfer",
+  "name": "Aspergillus oryzae III3-5C-1 RML activity scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "The source-selected high-yield A. oryzae III3-5C-1 was cultivated in 5 L and 50 L bioreactors using a morphology-control strategy. The paired 144 h activity values preserve the authors’ directional comparison, the separate initial working volume and the larger-run reported-value discrepancy.",
+  "organism": {
+    "reported_name": "Aspergillus oryzae",
+    "strain_label": "CGMCC3.16200 (III3-5C-1)",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/bioengineering9110610",
+        "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+        "claim": "The paper identifies original Aspergillus oryzae CGMCC18825 separately from the high-yield A. oryzae labelled CGMCC3.16200 (III3-5C-1), obtained by ARTP mutagenesis. Results selects III3-5C-1 for the 5 L verification and subsequent 50 L scale-up. This record preserves that paper attribution; it does not establish an independently verified collection deposit, detailed genotype or equivalence between the two CGMCC identifiers. Rhizomucor miehei names the lipase source, not the cultivated host in these selected runs.",
+        "locator": "Section 2.1 first paragraph, p. 2; Section 3.3 selection paragraph, p. 8; Section 3.4 first paragraph, p. 9; Introduction and title.",
+        "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Actual cultivation of the high-yield lipase-producing host under staged nitrogen supply and an optimized agitation schedule. Experimental RML activity is separate from the calculated total activity and morphology/oxygen-transfer interpretation.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/bioengineering9110610",
+        "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+        "claim": "The paper identifies original Aspergillus oryzae CGMCC18825 separately from the high-yield A. oryzae labelled CGMCC3.16200 (III3-5C-1), obtained by ARTP mutagenesis. Results selects III3-5C-1 for the 5 L verification and subsequent 50 L scale-up. This record preserves that paper attribution; it does not establish an independently verified collection deposit, detailed genotype or equivalence between the two CGMCC identifiers. Rhizomucor miehei names the lipase source, not the cultivated host in these selected runs.",
+        "locator": "Section 2.1 first paragraph, p. 2; Section 3.3 selection paragraph, p. 8; Section 3.4 first paragraph, p. 9; Introduction and title.",
+        "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/bioengineering9110610",
+        "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+        "claim": "The selected mutant verifies the optimized nitrogen-supply and agitation strategy. The 5 L protocol states 28 °C for 144 h, 1 vvm, initial agitation 300 rpm and samples every 24 h. Section 2.2 describes 10% initial nitrogen source (3 g/L), remaining nitrogen fed intermittently, and the optimized Mode 2 agitation schedule. Figure A1 shows an experimental schedule; the figure label Model 2 is not a computational prediction. Section 2.1 describes the 50 L medium, sterilization, cultivation conditions and process control as similar to 5 L, and Section 3.4 reports a 144 h cultivation. Similar does not establish every setting or feed amount as identical: the 150 mL feeding aliquot from the optimization protocol is not assigned to 50 L. Actual Figure 6E and Appendix Figure A1 show the respective agitation schedules.",
+        "locator": "Sections 2.1–2.2, pp. 2–3; Section 3.2.2, pp. 7–8; Section 3.3, pp. 8–9; Section 3.4 paragraph, pp. 9–10; actual Figure 6E, p. 10, and Appendix Figure A1, p. 12.",
+        "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/bioengineering9110610",
+        "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+        "claim": "The base fermentation medium contains corn dextrin, soybean peptone, yeast extract, defoamer and phosphate/magnesium salts. Nitrogen supply was modified to establish the selected strategy, with 10% (3 g/L) reported initially and the remainder supplied intermittently. The source calls the 50 L medium and process control similar to those at 5 L. This record preserves the staged supply without calculating a combined nitrogen concentration, imposing identical feed volumes across scales or treating the unmodified base recipe as the final optimized formulation.",
+        "locator": "Section 2.1 initial medium and 50 L protocol, pp. 2–3; Section 2.2 nitrogen-supply optimization, p. 3; Sections 3.3–3.4 strategy verification, pp. 8–10.",
+        "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/bioengineering9110610",
+        "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+        "claim": "RML activity was experimentally assayed on diluted fermentation supernatant with p-nitrophenyl palmitate, a boiled sample blank, a 37 °C reaction for 15 min and absorbance at 410 nm. Section 2.3 describes three parallel assays. These U/mL values are empirical enzymatic activities, not protein mass concentrations or model predictions. The inspected activity Methods does not define one catalytic U or give a complete activity-conversion equation; the cited Wang (2012) thesis was not inspected. Section 2.5 separately calculates total RML activity from activity and working volume; that total and any inferred fill are excluded.",
+        "locator": "Section 2.3 first paragraph, p. 3; Section 2.5 Equation (1) and working-volume definition, p. 4; reference 24, p. 13.",
+        "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/bioengineering9110610",
+        "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+        "claim": "Section 3.4 explicitly compares the selected high-yield strain after scale-up with the 5 L result and reports 72% higher RML activity at 50 L. The percentage is attributed to the authors and is not recalculated here; the adjacent 56% increase concerns protein concentration. Both selected endpoints belong to actual 144 h reactor cultivations using the verified morphology-control strategy. The paper describes the medium/control as similar and discusses different pellet characteristics and oxygen-uptake profiles. Its suggestion that oxygen supply and shear could improve morphology remains an author interpretation; no measured shear difference or isolated vessel-volume cause is established here. The observed directional comparison is retained without a new ratio, equivalence claim or unreported activity hypothesis test.",
+        "locator": "Section 3.4 paragraph spanning pp. 9–10; Section 3.3 activity paragraph, p. 9; Section 2.1 final protocol sentence, p. 3; actual Figure 5B, p. 9, and Figure 6A/C–F, p. 10.",
+        "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/bioengineering9110610",
+        "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+        "claim": "The record excludes original-strain flask and bioreactor optimization, mutant flask screening/subculture comparisons, protein and biomass concentrations, pellet metrics, OUR, total activity and their derived fold changes as native measurements. In particular, effective final working-volume observations for original-strain optimization are not transferred to the selected mutant or the 50 L culture. Neither the source labels Mode/Model 1/2 nor its qualitative scale-up interpretation establish a simulated cultivation.",
+        "locator": "Sections 3.1–3.3 and Tables 1–4, pp. 4–9; Section 2.5 Equation (1), p. 4; Figure 5A/C/D, p. 9; Figure 6B–F, p. 10; Appendix Figure A1, p. 12; Conclusions, p. 11.",
+        "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "iii3-5c1-5l-optimized",
+      "name": "III3-5C-1 optimized 5 L cultivation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Selected high-yield mutant verifies the morphology-control strategy in the source-designated 5 L bioreactor, with 2.5 L initial working volume and separately reported 10% inoculum. The protocol gives 28 °C, 144 h, 1 vvm and an optimized agitation schedule beginning at 300 rpm.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "5",
+            "value": 5,
+            "unit": "L",
+            "qualifier": "REPORTED",
+            "basis": "Source bioreactor size designation, distinct from the explicitly reported initial working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/bioengineering9110610",
+                "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+                "claim": "Section 2.1 identifies a 5 L bioreactor and explicitly states an initial working volume of 2.5 L, with a separately reported 10% inoculum. It also identifies a 50 L bioreactor but does not separately state its working fill. The 5 L and 50 L equipment designations are retained without imposing an unstated nominal-versus-filled role; 2.5 L is specifically the initial working volume. No absolute inoculum, final fill or scale ratio is calculated. The 250 mL flask/50 mL working amount belongs to the separate flask protocol and is not assigned to either selected reactor culture.",
+                "locator": "Section 2.1 shake-flask and bioreactor protocol, pp. 2–3, especially the initial-working-volume sentence on p. 2; Sections 3.3–3.4, pp. 8–10.",
+                "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "2.5",
+            "value": 2.5,
+            "unit": "L",
+            "qualifier": "REPORTED",
+            "basis": "Explicit initial working volume in the 5 L bioreactor, not a final fill or an inoculum-plus-medium sum.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/bioengineering9110610",
+                "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+                "claim": "Section 2.1 identifies a 5 L bioreactor and explicitly states an initial working volume of 2.5 L, with a separately reported 10% inoculum. It also identifies a 50 L bioreactor but does not separately state its working fill. The 5 L and 50 L equipment designations are retained without imposing an unstated nominal-versus-filled role; 2.5 L is specifically the initial working volume. No absolute inoculum, final fill or scale ratio is calculated. The 250 mL flask/50 mL working amount belongs to the separate flask protocol and is not assigned to either selected reactor culture.",
+                "locator": "Section 2.1 shake-flask and bioreactor protocol, pp. 2–3, especially the initial-working-volume sentence on p. 2; Sections 3.3–3.4, pp. 8–10.",
+                "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source base medium with optimized staged nitrogen supply; the original unmodified recipe is not assigned as the final operating formulation.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/bioengineering9110610",
+            "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+            "claim": "The base fermentation medium contains corn dextrin, soybean peptone, yeast extract, defoamer and phosphate/magnesium salts. Nitrogen supply was modified to establish the selected strategy, with 10% (3 g/L) reported initially and the remainder supplied intermittently. The source calls the 50 L medium and process control similar to those at 5 L. This record preserves the staged supply without calculating a combined nitrogen concentration, imposing identical feed volumes across scales or treating the unmodified base recipe as the final optimized formulation.",
+            "locator": "Section 2.1 initial medium and 50 L protocol, pp. 2–3; Section 2.2 nitrogen-supply optimization, p. 3; Sections 3.3–3.4 strategy verification, pp. 8–10.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/bioengineering9110610",
+            "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+            "claim": "The selected mutant verifies the optimized nitrogen-supply and agitation strategy. The 5 L protocol states 28 °C for 144 h, 1 vvm, initial agitation 300 rpm and samples every 24 h. Section 2.2 describes 10% initial nitrogen source (3 g/L), remaining nitrogen fed intermittently, and the optimized Mode 2 agitation schedule. Figure A1 shows an experimental schedule; the figure label Model 2 is not a computational prediction. Section 2.1 describes the 50 L medium, sterilization, cultivation conditions and process control as similar to 5 L, and Section 3.4 reports a 144 h cultivation. Similar does not establish every setting or feed amount as identical: the 150 mL feeding aliquot from the optimization protocol is not assigned to 50 L. Actual Figure 6E and Appendix Figure A1 show the respective agitation schedules.",
+            "locator": "Sections 2.1–2.2, pp. 2–3; Section 3.2.2, pp. 7–8; Section 3.3, pp. 8–9; Section 3.4 paragraph, pp. 9–10; actual Figure 6E, p. 10, and Appendix Figure A1, p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "The paper identifies original Aspergillus oryzae CGMCC18825 separately from the high-yield A. oryzae labelled CGMCC3.16200 (III3-5C-1), obtained by ARTP mutagenesis. Results selects III3-5C-1 for the 5 L verification and subsequent 50 L scale-up. This record preserves that paper attribution; it does not establish an independently verified collection deposit, detailed genotype or equivalence between the two CGMCC identifiers. Rhizomucor miehei names the lipase source, not the cultivated host in these selected runs.",
+          "locator": "Section 2.1 first paragraph, p. 2; Section 3.3 selection paragraph, p. 8; Section 3.4 first paragraph, p. 9; Introduction and title.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "Section 2.1 identifies a 5 L bioreactor and explicitly states an initial working volume of 2.5 L, with a separately reported 10% inoculum. It also identifies a 50 L bioreactor but does not separately state its working fill. The 5 L and 50 L equipment designations are retained without imposing an unstated nominal-versus-filled role; 2.5 L is specifically the initial working volume. No absolute inoculum, final fill or scale ratio is calculated. The 250 mL flask/50 mL working amount belongs to the separate flask protocol and is not assigned to either selected reactor culture.",
+          "locator": "Section 2.1 shake-flask and bioreactor protocol, pp. 2–3, especially the initial-working-volume sentence on p. 2; Sections 3.3–3.4, pp. 8–10.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "The selected mutant verifies the optimized nitrogen-supply and agitation strategy. The 5 L protocol states 28 °C for 144 h, 1 vvm, initial agitation 300 rpm and samples every 24 h. Section 2.2 describes 10% initial nitrogen source (3 g/L), remaining nitrogen fed intermittently, and the optimized Mode 2 agitation schedule. Figure A1 shows an experimental schedule; the figure label Model 2 is not a computational prediction. Section 2.1 describes the 50 L medium, sterilization, cultivation conditions and process control as similar to 5 L, and Section 3.4 reports a 144 h cultivation. Similar does not establish every setting or feed amount as identical: the 150 mL feeding aliquot from the optimization protocol is not assigned to 50 L. Actual Figure 6E and Appendix Figure A1 show the respective agitation schedules.",
+          "locator": "Sections 2.1–2.2, pp. 2–3; Section 3.2.2, pp. 7–8; Section 3.3, pp. 8–9; Section 3.4 paragraph, pp. 9–10; actual Figure 6E, p. 10, and Appendix Figure A1, p. 12.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "Section 3.3 gives final RML activity of 320.0 U/mL for III3-5C-1 in the 5 L bioreactor. The 5 L Methods specifies 144 h, and actual Figure 5B shows the selected high-yield strain time series with the original strain separately identified. The exact activity comes from the prose; no graph value is digitized. The caption defines mean ± SD with n = 3 per group and timepoint, and visible error bars are present, but no numeric SD accompanies this selected prose value. The stated increase over the original strain is a within-scale strain comparison and is not reused as the scale-transfer effect.",
+          "locator": "Section 3.3 paragraph following Figure 5, p. 9; Section 2.1 144 h protocol, p. 2; actual Figure 5B and full caption, p. 9; Conclusions, p. 11.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "Section 2.5 states triplicate experiments and mean values with standard deviations, with one-way ANOVA followed by Duncan analysis at p = 0.05. Figure 5 and Figure 6 captions specify n = 3 per group and timepoint; Section 2.3 separately states three parallel activity assays. The source does not clearly separate the independent full-reactor run count from analytical parallels for the retained two means. Actual Figure 6 places cross-scale significance symbols on pellet concentration/diameter panels C/D; those symbols are not transferred to the activity endpoint in panel A. No numerical error interval or cross-scale activity significance is inferred.",
+          "locator": "Section 2.3 activity assay, p. 3; Section 2.5 final paragraph, p. 4; actual Figure 5B/full caption, p. 9, and Figure 6A/C/D/full caption, p. 10.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        }
+      ]
+    },
+    {
+      "condition_id": "iii3-5c1-50l-scaleup",
+      "name": "III3-5C-1 50 L scale-up cultivation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual 144 h cultivation of the selected high-yield strain in the source-designated 50 L bioreactor. The source describes medium, cultivation and control as similar to 5 L; working fill and exact scale-specific feed volumes remain unreported in the retained protocol.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "50",
+            "value": 50,
+            "unit": "L",
+            "qualifier": "REPORTED",
+            "basis": "Source 50 L bioreactor designation; no separate working fill is stated in the retained protocol.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/bioengineering9110610",
+                "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+                "claim": "Section 2.1 identifies a 5 L bioreactor and explicitly states an initial working volume of 2.5 L, with a separately reported 10% inoculum. It also identifies a 50 L bioreactor but does not separately state its working fill. The 5 L and 50 L equipment designations are retained without imposing an unstated nominal-versus-filled role; 2.5 L is specifically the initial working volume. No absolute inoculum, final fill or scale ratio is calculated. The 250 mL flask/50 mL working amount belongs to the separate flask protocol and is not assigned to either selected reactor culture.",
+                "locator": "Section 2.1 shake-flask and bioreactor protocol, pp. 2–3, especially the initial-working-volume sentence on p. 2; Sections 3.3–3.4, pp. 8–10.",
+                "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source describes medium and process control as similar to the optimized 5 L strategy; exact cross-scale feed equivalence is not inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/bioengineering9110610",
+            "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+            "claim": "The base fermentation medium contains corn dextrin, soybean peptone, yeast extract, defoamer and phosphate/magnesium salts. Nitrogen supply was modified to establish the selected strategy, with 10% (3 g/L) reported initially and the remainder supplied intermittently. The source calls the 50 L medium and process control similar to those at 5 L. This record preserves the staged supply without calculating a combined nitrogen concentration, imposing identical feed volumes across scales or treating the unmodified base recipe as the final optimized formulation.",
+            "locator": "Section 2.1 initial medium and 50 L protocol, pp. 2–3; Section 2.2 nitrogen-supply optimization, p. 3; Sections 3.3–3.4 strategy verification, pp. 8–10.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/bioengineering9110610",
+            "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+            "claim": "The selected mutant verifies the optimized nitrogen-supply and agitation strategy. The 5 L protocol states 28 °C for 144 h, 1 vvm, initial agitation 300 rpm and samples every 24 h. Section 2.2 describes 10% initial nitrogen source (3 g/L), remaining nitrogen fed intermittently, and the optimized Mode 2 agitation schedule. Figure A1 shows an experimental schedule; the figure label Model 2 is not a computational prediction. Section 2.1 describes the 50 L medium, sterilization, cultivation conditions and process control as similar to 5 L, and Section 3.4 reports a 144 h cultivation. Similar does not establish every setting or feed amount as identical: the 150 mL feeding aliquot from the optimization protocol is not assigned to 50 L. Actual Figure 6E and Appendix Figure A1 show the respective agitation schedules.",
+            "locator": "Sections 2.1–2.2, pp. 2–3; Section 3.2.2, pp. 7–8; Section 3.3, pp. 8–9; Section 3.4 paragraph, pp. 9–10; actual Figure 6E, p. 10, and Appendix Figure A1, p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "The paper identifies original Aspergillus oryzae CGMCC18825 separately from the high-yield A. oryzae labelled CGMCC3.16200 (III3-5C-1), obtained by ARTP mutagenesis. Results selects III3-5C-1 for the 5 L verification and subsequent 50 L scale-up. This record preserves that paper attribution; it does not establish an independently verified collection deposit, detailed genotype or equivalence between the two CGMCC identifiers. Rhizomucor miehei names the lipase source, not the cultivated host in these selected runs.",
+          "locator": "Section 2.1 first paragraph, p. 2; Section 3.3 selection paragraph, p. 8; Section 3.4 first paragraph, p. 9; Introduction and title.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "Section 2.1 identifies a 5 L bioreactor and explicitly states an initial working volume of 2.5 L, with a separately reported 10% inoculum. It also identifies a 50 L bioreactor but does not separately state its working fill. The 5 L and 50 L equipment designations are retained without imposing an unstated nominal-versus-filled role; 2.5 L is specifically the initial working volume. No absolute inoculum, final fill or scale ratio is calculated. The 250 mL flask/50 mL working amount belongs to the separate flask protocol and is not assigned to either selected reactor culture.",
+          "locator": "Section 2.1 shake-flask and bioreactor protocol, pp. 2–3, especially the initial-working-volume sentence on p. 2; Sections 3.3–3.4, pp. 8–10.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "The selected mutant verifies the optimized nitrogen-supply and agitation strategy. The 5 L protocol states 28 °C for 144 h, 1 vvm, initial agitation 300 rpm and samples every 24 h. Section 2.2 describes 10% initial nitrogen source (3 g/L), remaining nitrogen fed intermittently, and the optimized Mode 2 agitation schedule. Figure A1 shows an experimental schedule; the figure label Model 2 is not a computational prediction. Section 2.1 describes the 50 L medium, sterilization, cultivation conditions and process control as similar to 5 L, and Section 3.4 reports a 144 h cultivation. Similar does not establish every setting or feed amount as identical: the 150 mL feeding aliquot from the optimization protocol is not assigned to 50 L. Actual Figure 6E and Appendix Figure A1 show the respective agitation schedules.",
+          "locator": "Sections 2.1–2.2, pp. 2–3; Section 3.2.2, pp. 7–8; Section 3.3, pp. 8–9; Section 3.4 paragraph, pp. 9–10; actual Figure 6E, p. 10, and Appendix Figure A1, p. 12.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "Section 3.4 gives RML activity of 550.4 U/mL after 144 h in the 50 L bioreactor using the selected high-yield strain. Actual Figure 6A is the 50 L activity profile and shows error bars; the exact retained value comes from prose. Abstract, Discussion and Conclusion instead report 550.0 U/mL. The record retains 550.4 from the scale-up Results and records the alternate 550.0 without rounding one into the other or adding a third measurement. The Figure 6 caption defines mean ± SD, n = 3 per group and timepoint; no numeric SD is supplied beside the selected Results value.",
+          "locator": "Section 3.4 first paragraph, pp. 9–10, with 550.4 and 144 h on p. 9; actual Figure 6A and full caption, p. 10; alternate 550.0 in Abstract, p. 1, Discussion, p. 11, and Conclusions, p. 11.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "Section 2.5 states triplicate experiments and mean values with standard deviations, with one-way ANOVA followed by Duncan analysis at p = 0.05. Figure 5 and Figure 6 captions specify n = 3 per group and timepoint; Section 2.3 separately states three parallel activity assays. The source does not clearly separate the independent full-reactor run count from analytical parallels for the retained two means. Actual Figure 6 places cross-scale significance symbols on pellet concentration/diameter panels C/D; those symbols are not transferred to the activity endpoint in panel A. No numerical error interval or cross-scale activity significance is inferred.",
+          "locator": "Section 2.3 activity assay, p. 3; Section 2.5 final paragraph, p. 4; actual Figure 5B/full caption, p. 9, and Figure 6A/C/D/full caption, p. 10.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "iii3-5c1-5l-rml-144h",
+      "condition_id": "iii3-5c1-5l-optimized",
+      "endpoint": "OTHER",
+      "name": "RML activity",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "320.0",
+        "value": 320.0,
+        "unit": "U/mL",
+        "qualifier": "REPORTED",
+        "basis": "Final experimental supernatant lipase activity for III3-5C-1 in the 5 L verification run. The native unit is preserved; this is neither protein mass nor the calculated total RML activity.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/bioengineering9110610",
+            "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+            "claim": "Section 3.3 gives final RML activity of 320.0 U/mL for III3-5C-1 in the 5 L bioreactor. The 5 L Methods specifies 144 h, and actual Figure 5B shows the selected high-yield strain time series with the original strain separately identified. The exact activity comes from the prose; no graph value is digitized. The caption defines mean ± SD with n = 3 per group and timepoint, and visible error bars are present, but no numeric SD accompanies this selected prose value. The stated increase over the original strain is a within-scale strain comparison and is not reused as the scale-transfer effect.",
+            "locator": "Section 3.3 paragraph following Figure 5, p. 9; Section 2.1 144 h protocol, p. 2; actual Figure 5B and full caption, p. 9; Conclusions, p. 11.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/bioengineering9110610",
+            "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+            "claim": "RML activity was experimentally assayed on diluted fermentation supernatant with p-nitrophenyl palmitate, a boiled sample blank, a 37 °C reaction for 15 min and absorbance at 410 nm. Section 2.3 describes three parallel assays. These U/mL values are empirical enzymatic activities, not protein mass concentrations or model predictions. The inspected activity Methods does not define one catalytic U or give a complete activity-conversion equation; the cited Wang (2012) thesis was not inspected. Section 2.5 separately calculates total RML activity from activity and working volume; that total and any inferred fill are excluded.",
+            "locator": "Section 2.3 first paragraph, p. 3; Section 2.5 Equation (1) and working-volume definition, p. 4; reference 24, p. 13.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/bioengineering9110610",
+            "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+            "claim": "Section 2.5 states triplicate experiments and mean values with standard deviations, with one-way ANOVA followed by Duncan analysis at p = 0.05. Figure 5 and Figure 6 captions specify n = 3 per group and timepoint; Section 2.3 separately states three parallel activity assays. The source does not clearly separate the independent full-reactor run count from analytical parallels for the retained two means. Actual Figure 6 places cross-scale significance symbols on pellet concentration/diameter panels C/D; those symbols are not transferred to the activity endpoint in panel A. No numerical error interval or cross-scale activity significance is inferred.",
+            "locator": "Section 2.3 activity assay, p. 3; Section 2.5 final paragraph, p. 4; actual Figure 5B/full caption, p. 9, and Figure 6A/C/D/full caption, p. 10.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "sampling_context": "Final activity under the 144 h 5 L protocol, with offline samples every 24 h. Figure 5B identifies the high-yield series; caption mean ± SD and n = 3 per group/timepoint, with visible error bars but no numeric SD attached to this prose value. Independent reactor-run count is not separately resolved."
+    },
+    {
+      "measurement_id": "iii3-5c1-50l-rml-144h",
+      "condition_id": "iii3-5c1-50l-scaleup",
+      "endpoint": "OTHER",
+      "name": "RML activity",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "550.4",
+        "value": 550.4,
+        "unit": "U/mL",
+        "qualifier": "REPORTED",
+        "basis": "Experimental supernatant lipase activity after 144 h in the 50 L scale-up, transcribed from Section 3.4. Abstract/Discussion/Conclusion instead print 550.0 U/mL; no reconciliation or third measurement is calculated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/bioengineering9110610",
+            "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+            "claim": "Section 3.4 gives RML activity of 550.4 U/mL after 144 h in the 50 L bioreactor using the selected high-yield strain. Actual Figure 6A is the 50 L activity profile and shows error bars; the exact retained value comes from prose. Abstract, Discussion and Conclusion instead report 550.0 U/mL. The record retains 550.4 from the scale-up Results and records the alternate 550.0 without rounding one into the other or adding a third measurement. The Figure 6 caption defines mean ± SD, n = 3 per group and timepoint; no numeric SD is supplied beside the selected Results value.",
+            "locator": "Section 3.4 first paragraph, pp. 9–10, with 550.4 and 144 h on p. 9; actual Figure 6A and full caption, p. 10; alternate 550.0 in Abstract, p. 1, Discussion, p. 11, and Conclusions, p. 11.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/bioengineering9110610",
+            "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+            "claim": "RML activity was experimentally assayed on diluted fermentation supernatant with p-nitrophenyl palmitate, a boiled sample blank, a 37 °C reaction for 15 min and absorbance at 410 nm. Section 2.3 describes three parallel assays. These U/mL values are empirical enzymatic activities, not protein mass concentrations or model predictions. The inspected activity Methods does not define one catalytic U or give a complete activity-conversion equation; the cited Wang (2012) thesis was not inspected. Section 2.5 separately calculates total RML activity from activity and working volume; that total and any inferred fill are excluded.",
+            "locator": "Section 2.3 first paragraph, p. 3; Section 2.5 Equation (1) and working-volume definition, p. 4; reference 24, p. 13.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/bioengineering9110610",
+            "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+            "claim": "Section 2.5 states triplicate experiments and mean values with standard deviations, with one-way ANOVA followed by Duncan analysis at p = 0.05. Figure 5 and Figure 6 captions specify n = 3 per group and timepoint; Section 2.3 separately states three parallel activity assays. The source does not clearly separate the independent full-reactor run count from analytical parallels for the retained two means. Actual Figure 6 places cross-scale significance symbols on pellet concentration/diameter panels C/D; those symbols are not transferred to the activity endpoint in panel A. No numerical error interval or cross-scale activity significance is inferred.",
+            "locator": "Section 2.3 activity assay, p. 3; Section 2.5 final paragraph, p. 4; actual Figure 5B/full caption, p. 9, and Figure 6A/C/D/full caption, p. 10.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "sampling_context": "After 144 h, explicitly stated in Section 3.4. Figure 6A is the 50 L activity series; its caption gives mean ± SD and n = 3 per group/timepoint. Visible bars are not digitized, and an independent full-reactor run count is not separately established."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "iii3-5c1-5l-to-50l-rml",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "iii3-5c1-5l-optimized",
+        "iii3-5c1-50l-scaleup"
+      ],
+      "measurement_ids": [
+        "iii3-5c1-5l-rml-144h",
+        "iii3-5c1-50l-rml-144h"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Section 3.4 explicitly reports 72% higher 50 L RML activity than the selected high-yield 5 L result after strategy verification; both retained outcomes are at 144 h. This is the source-reported activity increase, not a newly calculated percentage; the adjacent 56% refers to protein concentration. Similar media/control and actual cultivation support the source comparison without proving exact matched conditions. The alternate 550.0 report, assay-unit gap and replication/statistical limits remain explicit.",
+      "interpretation": "Retain the source-reported directional increase in the empirical RML assay. No new ratio, cross-scale activity p-value, equivalence or isolated vessel-volume cause is inferred; the oxygen/shear explanation remains the authors’ interpretation.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "The paper identifies original Aspergillus oryzae CGMCC18825 separately from the high-yield A. oryzae labelled CGMCC3.16200 (III3-5C-1), obtained by ARTP mutagenesis. Results selects III3-5C-1 for the 5 L verification and subsequent 50 L scale-up. This record preserves that paper attribution; it does not establish an independently verified collection deposit, detailed genotype or equivalence between the two CGMCC identifiers. Rhizomucor miehei names the lipase source, not the cultivated host in these selected runs.",
+          "locator": "Section 2.1 first paragraph, p. 2; Section 3.3 selection paragraph, p. 8; Section 3.4 first paragraph, p. 9; Introduction and title.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "Section 3.3 gives final RML activity of 320.0 U/mL for III3-5C-1 in the 5 L bioreactor. The 5 L Methods specifies 144 h, and actual Figure 5B shows the selected high-yield strain time series with the original strain separately identified. The exact activity comes from the prose; no graph value is digitized. The caption defines mean ± SD with n = 3 per group and timepoint, and visible error bars are present, but no numeric SD accompanies this selected prose value. The stated increase over the original strain is a within-scale strain comparison and is not reused as the scale-transfer effect.",
+          "locator": "Section 3.3 paragraph following Figure 5, p. 9; Section 2.1 144 h protocol, p. 2; actual Figure 5B and full caption, p. 9; Conclusions, p. 11.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "Section 3.4 gives RML activity of 550.4 U/mL after 144 h in the 50 L bioreactor using the selected high-yield strain. Actual Figure 6A is the 50 L activity profile and shows error bars; the exact retained value comes from prose. Abstract, Discussion and Conclusion instead report 550.0 U/mL. The record retains 550.4 from the scale-up Results and records the alternate 550.0 without rounding one into the other or adding a third measurement. The Figure 6 caption defines mean ± SD, n = 3 per group and timepoint; no numeric SD is supplied beside the selected Results value.",
+          "locator": "Section 3.4 first paragraph, pp. 9–10, with 550.4 and 144 h on p. 9; actual Figure 6A and full caption, p. 10; alternate 550.0 in Abstract, p. 1, Discussion, p. 11, and Conclusions, p. 11.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "RML activity was experimentally assayed on diluted fermentation supernatant with p-nitrophenyl palmitate, a boiled sample blank, a 37 °C reaction for 15 min and absorbance at 410 nm. Section 2.3 describes three parallel assays. These U/mL values are empirical enzymatic activities, not protein mass concentrations or model predictions. The inspected activity Methods does not define one catalytic U or give a complete activity-conversion equation; the cited Wang (2012) thesis was not inspected. Section 2.5 separately calculates total RML activity from activity and working volume; that total and any inferred fill are excluded.",
+          "locator": "Section 2.3 first paragraph, p. 3; Section 2.5 Equation (1) and working-volume definition, p. 4; reference 24, p. 13.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "Section 2.5 states triplicate experiments and mean values with standard deviations, with one-way ANOVA followed by Duncan analysis at p = 0.05. Figure 5 and Figure 6 captions specify n = 3 per group and timepoint; Section 2.3 separately states three parallel activity assays. The source does not clearly separate the independent full-reactor run count from analytical parallels for the retained two means. Actual Figure 6 places cross-scale significance symbols on pellet concentration/diameter panels C/D; those symbols are not transferred to the activity endpoint in panel A. No numerical error interval or cross-scale activity significance is inferred.",
+          "locator": "Section 2.3 activity assay, p. 3; Section 2.5 final paragraph, p. 4; actual Figure 5B/full caption, p. 9, and Figure 6A/C/D/full caption, p. 10.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/bioengineering9110610",
+          "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+          "claim": "Section 3.4 explicitly compares the selected high-yield strain after scale-up with the 5 L result and reports 72% higher RML activity at 50 L. The percentage is attributed to the authors and is not recalculated here; the adjacent 56% increase concerns protein concentration. Both selected endpoints belong to actual 144 h reactor cultivations using the verified morphology-control strategy. The paper describes the medium/control as similar and discusses different pellet characteristics and oxygen-uptake profiles. Its suggestion that oxygen supply and shear could improve morphology remains an author interpretation; no measured shear difference or isolated vessel-volume cause is established here. The observed directional comparison is retained without a new ratio, equivalence claim or unreported activity hypothesis test.",
+          "locator": "Section 3.4 paragraph spanning pp. 9–10; Section 3.3 activity paragraph, p. 9; Section 2.1 final protocol sentence, p. 3; actual Figure 5B, p. 9, and Figure 6A/C–F, p. 10.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "III3-5C-1 and CGMCC3.16200 are retained as the paper labels for the selected high-yield A. oryzae. Original CGMCC18825 is a separate source-labelled strain. No independent collection identity, genotype, deposit relationship or taxonomy synonym was established.",
+    "The paper gives 5 L and 50 L bioreactor designations and explicitly gives 2.5 L as the initial working volume in 5 L. No separate working fill is stated for 50 L in the retained Methods, and no fill ratio, absolute inoculum amount or final volume is reconstructed.",
+    "The selected strategy modifies the base nitrogen recipe and agitation. The 50 L Methods says conditions/control were similar to 5 L; that does not prove identical media, feed aliquots or all operating settings. The smaller-protocol 150 mL feed amount is not assigned to the larger reactor.",
+    "The retained endpoint is an experimental supernatant lipase activity in U/mL. The main Methods describes the p-NPP assay but does not define one U or its full conversion equation; the referenced Wang2012 thesis was not independently read. No catalytic-unit definition, protein-mass conversion or purified-product titer is invented.",
+    "Results Section 3.4 gives 550.4 U/mL at 144 h, while Abstract, Discussion and Conclusion give 550.0 U/mL. Both source formulations are preserved; the Results value is the selected quantity.",
+    "General triplicate, caption n = 3 and three-parallel assay statements are separately retained. They do not unambiguously establish three independent full-reactor runs for each selected mean. Figures have error bars, but numeric SDs are not provided beside the selected prose values and are not digitized.",
+    "The source explicitly describes higher activity at 50 L, supporting a directional observed comparison. Figure 6 significance marks concern morphology panels; no cross-scale activity significance, equivalence or isolated volume effect is inferred. The proposed oxygen/shear explanation remains attributed interpretation.",
+    "Original-strain optimization and mutant flask screening are not additional conditions in this selected reactor pair. Total activity, final-volume observations, protein/DCW, pellet, OUR and within-scale strain ratios remain excluded from native measurements.",
+    "This record covers the retained cultivation pair and its supporting passages/figures, not a comprehensive validation of every claim, cited study or ancillary endpoint in the publication."
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "III3-5C-1 and CGMCC3.16200 are retained as the paper labels for the selected high-yield A. oryzae. Original CGMCC18825 is a separate source-labelled strain. No independent collection identity, genotype, deposit relationship or taxonomy synonym was established."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "iii3-5c1-50l-scaleup",
+      "reason": "The paper gives 5 L and 50 L bioreactor designations and explicitly gives 2.5 L as the initial working volume in 5 L. No separate working fill is stated for 50 L in the retained Methods, and no fill ratio, absolute inoculum amount or final volume is reconstructed."
+    },
+    {
+      "scope": "media",
+      "reason": "The selected strategy modifies the base nitrogen recipe and agitation. The 50 L Methods says conditions/control were similar to 5 L; that does not prove identical media, feed aliquots or all operating settings. The smaller-protocol 150 mL feed amount is not assigned to the larger reactor."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The retained endpoint is an experimental supernatant lipase activity in U/mL. The main Methods describes the p-NPP assay but does not define one U or its full conversion equation; the referenced Wang2012 thesis was not independently read. No catalytic-unit definition, protein-mass conversion or purified-product titer is invented. General triplicate, caption n = 3 and three-parallel assay statements are separately retained. They do not unambiguously establish three independent full-reactor runs for each selected mean. Figures have error bars, but numeric SDs are not provided beside the selected prose values and are not digitized."
+    },
+    {
+      "scope": "measurements",
+      "reason": "Results Section 3.4 gives 550.4 U/mL at 144 h, while Abstract, Discussion and Conclusion give 550.0 U/mL. Both source formulations are preserved; the Results value is the selected quantity."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source explicitly describes higher activity at 50 L, supporting a directional observed comparison. Figure 6 significance marks concern morphology panels; no cross-scale activity significance, equivalence or isolated volume effect is inferred. The proposed oxygen/shear explanation remains attributed interpretation."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource mapping was established."
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/bioengineering9110610",
+      "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+      "claim": "The paper identifies original Aspergillus oryzae CGMCC18825 separately from the high-yield A. oryzae labelled CGMCC3.16200 (III3-5C-1), obtained by ARTP mutagenesis. Results selects III3-5C-1 for the 5 L verification and subsequent 50 L scale-up. This record preserves that paper attribution; it does not establish an independently verified collection deposit, detailed genotype or equivalence between the two CGMCC identifiers. Rhizomucor miehei names the lipase source, not the cultivated host in these selected runs.",
+      "locator": "Section 2.1 first paragraph, p. 2; Section 3.3 selection paragraph, p. 8; Section 3.4 first paragraph, p. 9; Introduction and title.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/bioengineering9110610",
+      "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+      "claim": "Section 2.1 identifies a 5 L bioreactor and explicitly states an initial working volume of 2.5 L, with a separately reported 10% inoculum. It also identifies a 50 L bioreactor but does not separately state its working fill. The 5 L and 50 L equipment designations are retained without imposing an unstated nominal-versus-filled role; 2.5 L is specifically the initial working volume. No absolute inoculum, final fill or scale ratio is calculated. The 250 mL flask/50 mL working amount belongs to the separate flask protocol and is not assigned to either selected reactor culture.",
+      "locator": "Section 2.1 shake-flask and bioreactor protocol, pp. 2–3, especially the initial-working-volume sentence on p. 2; Sections 3.3–3.4, pp. 8–10.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/bioengineering9110610",
+      "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+      "claim": "The selected mutant verifies the optimized nitrogen-supply and agitation strategy. The 5 L protocol states 28 °C for 144 h, 1 vvm, initial agitation 300 rpm and samples every 24 h. Section 2.2 describes 10% initial nitrogen source (3 g/L), remaining nitrogen fed intermittently, and the optimized Mode 2 agitation schedule. Figure A1 shows an experimental schedule; the figure label Model 2 is not a computational prediction. Section 2.1 describes the 50 L medium, sterilization, cultivation conditions and process control as similar to 5 L, and Section 3.4 reports a 144 h cultivation. Similar does not establish every setting or feed amount as identical: the 150 mL feeding aliquot from the optimization protocol is not assigned to 50 L. Actual Figure 6E and Appendix Figure A1 show the respective agitation schedules.",
+      "locator": "Sections 2.1–2.2, pp. 2–3; Section 3.2.2, pp. 7–8; Section 3.3, pp. 8–9; Section 3.4 paragraph, pp. 9–10; actual Figure 6E, p. 10, and Appendix Figure A1, p. 12.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/bioengineering9110610",
+      "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+      "claim": "The base fermentation medium contains corn dextrin, soybean peptone, yeast extract, defoamer and phosphate/magnesium salts. Nitrogen supply was modified to establish the selected strategy, with 10% (3 g/L) reported initially and the remainder supplied intermittently. The source calls the 50 L medium and process control similar to those at 5 L. This record preserves the staged supply without calculating a combined nitrogen concentration, imposing identical feed volumes across scales or treating the unmodified base recipe as the final optimized formulation.",
+      "locator": "Section 2.1 initial medium and 50 L protocol, pp. 2–3; Section 2.2 nitrogen-supply optimization, p. 3; Sections 3.3–3.4 strategy verification, pp. 8–10.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/bioengineering9110610",
+      "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+      "claim": "RML activity was experimentally assayed on diluted fermentation supernatant with p-nitrophenyl palmitate, a boiled sample blank, a 37 °C reaction for 15 min and absorbance at 410 nm. Section 2.3 describes three parallel assays. These U/mL values are empirical enzymatic activities, not protein mass concentrations or model predictions. The inspected activity Methods does not define one catalytic U or give a complete activity-conversion equation; the cited Wang (2012) thesis was not inspected. Section 2.5 separately calculates total RML activity from activity and working volume; that total and any inferred fill are excluded.",
+      "locator": "Section 2.3 first paragraph, p. 3; Section 2.5 Equation (1) and working-volume definition, p. 4; reference 24, p. 13.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/bioengineering9110610",
+      "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+      "claim": "Section 3.3 gives final RML activity of 320.0 U/mL for III3-5C-1 in the 5 L bioreactor. The 5 L Methods specifies 144 h, and actual Figure 5B shows the selected high-yield strain time series with the original strain separately identified. The exact activity comes from the prose; no graph value is digitized. The caption defines mean ± SD with n = 3 per group and timepoint, and visible error bars are present, but no numeric SD accompanies this selected prose value. The stated increase over the original strain is a within-scale strain comparison and is not reused as the scale-transfer effect.",
+      "locator": "Section 3.3 paragraph following Figure 5, p. 9; Section 2.1 144 h protocol, p. 2; actual Figure 5B and full caption, p. 9; Conclusions, p. 11.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/bioengineering9110610",
+      "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+      "claim": "Section 3.4 gives RML activity of 550.4 U/mL after 144 h in the 50 L bioreactor using the selected high-yield strain. Actual Figure 6A is the 50 L activity profile and shows error bars; the exact retained value comes from prose. Abstract, Discussion and Conclusion instead report 550.0 U/mL. The record retains 550.4 from the scale-up Results and records the alternate 550.0 without rounding one into the other or adding a third measurement. The Figure 6 caption defines mean ± SD, n = 3 per group and timepoint; no numeric SD is supplied beside the selected Results value.",
+      "locator": "Section 3.4 first paragraph, pp. 9–10, with 550.4 and 144 h on p. 9; actual Figure 6A and full caption, p. 10; alternate 550.0 in Abstract, p. 1, Discussion, p. 11, and Conclusions, p. 11.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/bioengineering9110610",
+      "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+      "claim": "Section 2.5 states triplicate experiments and mean values with standard deviations, with one-way ANOVA followed by Duncan analysis at p = 0.05. Figure 5 and Figure 6 captions specify n = 3 per group and timepoint; Section 2.3 separately states three parallel activity assays. The source does not clearly separate the independent full-reactor run count from analytical parallels for the retained two means. Actual Figure 6 places cross-scale significance symbols on pellet concentration/diameter panels C/D; those symbols are not transferred to the activity endpoint in panel A. No numerical error interval or cross-scale activity significance is inferred.",
+      "locator": "Section 2.3 activity assay, p. 3; Section 2.5 final paragraph, p. 4; actual Figure 5B/full caption, p. 9, and Figure 6A/C/D/full caption, p. 10.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/bioengineering9110610",
+      "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+      "claim": "Section 3.4 explicitly compares the selected high-yield strain after scale-up with the 5 L result and reports 72% higher RML activity at 50 L. The percentage is attributed to the authors and is not recalculated here; the adjacent 56% increase concerns protein concentration. Both selected endpoints belong to actual 144 h reactor cultivations using the verified morphology-control strategy. The paper describes the medium/control as similar and discusses different pellet characteristics and oxygen-uptake profiles. Its suggestion that oxygen supply and shear could improve morphology remains an author interpretation; no measured shear difference or isolated vessel-volume cause is established here. The observed directional comparison is retained without a new ratio, equivalence claim or unreported activity hypothesis test.",
+      "locator": "Section 3.4 paragraph spanning pp. 9–10; Section 3.3 activity paragraph, p. 9; Section 2.1 final protocol sentence, p. 3; actual Figure 5B, p. 9, and Figure 6A/C–F, p. 10.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/bioengineering9110610",
+      "title": "Li et al. (2022). Optimization of the Fermentative Production of Rhizomucor miehei Lipase in Aspergillus oryzae by Controlling Morphology",
+      "claim": "The record excludes original-strain flask and bioreactor optimization, mutant flask screening/subculture comparisons, protein and biomass concentrations, pellet metrics, OUR, total activity and their derived fold changes as native measurements. In particular, effective final working-volume observations for original-strain optimization are not transferred to the selected mutant or the 50 L culture. Neither the source labels Mode/Model 1/2 nor its qualitative scale-up interpretation establish a simulated cultivation.",
+      "locator": "Sections 3.1–3.3 and Tables 1–4, pp. 4–9; Section 2.5 Equation (1), p. 4; Figure 5A/C/D, p. 9; Figure 6B–F, p. 10; Appendix Figure A1, p. 12; Conclusions, p. 11.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice, https://creativecommons.org/licenses/by/4.0/."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T18:16:42Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Add cultivation-scale evidence for source-reported A. oryzae CGMCC3.16200 (III3-5C-1)",
+      "history_file": "history/records/aspergillus-oryzae-iii3-5c1-rml-scale-transfer/2026-12-13T181642Z-codex-discover-yeast-fungal-a3e94f.yaml"
+    }
+  ]
+}
