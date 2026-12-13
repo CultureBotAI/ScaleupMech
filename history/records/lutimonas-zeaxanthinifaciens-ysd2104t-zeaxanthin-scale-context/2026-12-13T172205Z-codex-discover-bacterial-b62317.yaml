@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/lutimonas-zeaxanthinifaciens-ysd2104t-zeaxanthin-scale-context.yaml",
+    "slug": "lutimonas-zeaxanthinifaciens-ysd2104t-zeaxanthin-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T172205Z-codex-discover-bacterial-b62317",
+    "timestamp": "2026-12-13T17:22:05Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate YSD2104T zeaxanthin scale context",
+      "details": "Retain two actual optimized-medium cultures, separate nominal flask/reactor and working volumes, and two source-reported experimental HPLC titers. Preserve the unreported extract-to-culture conversion, flask biological versus reactor technical replication, distinct clocks, missing flask fill and no cross-scale comparison. Bacterial authored the draft; fungal independently read retained primary Methods and Results and viewed actual Figures 4 and 5 and Table 2 with all five quantities and 38 evidence placements passing. Root executes this dry-run only."
+    }
+  ]
+}
