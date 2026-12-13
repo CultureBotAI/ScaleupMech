@@ -604,7 +604,7 @@
         "pyruvic-acid-titer-50l"
       ],
       "endpoint": "TITER",
-      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
       "comparability_basis": "The 50-L Results explicitly compares with the 5-L process, and Table 3 provides the two spent-yeast-cell-dry-powder seed-nitrogen columns for the same 4H2 strain. Both represent observed batches with the shared seed strategy and reported temperature/pH setup. Duration, pressure and agitation/aeration differ; comparability is the source's endpoint/process comparison and does not establish an isolated scale effect or equal-time outcome.",
       "interpretation": "The authors report that pyruvic acid concentration increased on transfer from the optimized 5-L batch to the 50-L batch. The exact Table 3 values are preserved with their separate 70-h and 95-h batch contexts. No new ratio, difference, statistical significance or rate is calculated.",
       "evidence": [
@@ -650,7 +650,7 @@
         "pyruvic-acid-yield-50l"
       ],
       "endpoint": "YIELD",
-      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
       "comparability_basis": "The 50-L Results explicitly compares with the 5-L process, and Table 3 provides the two spent-yeast-cell-dry-powder seed-nitrogen columns for the same 4H2 strain. Both represent observed batches with the shared seed strategy and reported temperature/pH setup. Duration, pressure and agitation/aeration differ; comparability is the source's endpoint/process comparison and does not establish an isolated scale effect or equal-time outcome. The source identifies glucose as the yield substrate but leaves calculation and denominator accounting incompletely defined.",
       "interpretation": "The authors report that yield of pyruvic acid on glucose increased on transfer from the optimized 5-L batch to the 50-L batch. The exact Table 3 values are preserved with their separate 70-h and 95-h batch contexts. No new ratio, difference, statistical significance or rate is calculated.",
       "evidence": [
@@ -696,7 +696,7 @@
         "pyruvic-acid-productivity-50l"
       ],
       "endpoint": "VOLUMETRIC_RATE",
-      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
       "comparability_basis": "The 50-L Results explicitly compares with the 5-L process, and Table 3 provides the two spent-yeast-cell-dry-powder seed-nitrogen columns for the same 4H2 strain. Both represent observed batches with the shared seed strategy and reported temperature/pH setup. Duration, pressure and agitation/aeration differ; comparability is the source's endpoint/process comparison and does not establish an isolated scale effect or equal-time outcome.",
       "interpretation": "The authors report that pyruvic acid productivity decreased on transfer from the optimized 5-L batch to the 50-L batch. The exact Table 3 values are preserved with their separate 70-h and 95-h batch contexts. No new ratio, difference, statistical significance or rate is calculated.",
       "evidence": [
@@ -824,6 +824,13 @@
       "action": "CREATE",
       "summary": "Add Candida glabrata 4H2 pyruvic-acid scale transfer",
       "history_file": "history/records/candida-glabrata-4h2-pyruvic-acid-scale-transfer/2026-12-13T085050Z-codex-discover-yeast-fungal-47e42b.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T13:18:56Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Align 4H2 comparison selectors with source-reported endpoint directions",
+      "history_file": "history/records/candida-glabrata-4h2-pyruvic-acid-scale-transfer/2026-12-13T131856Z-codex-researcher-54d734.yaml"
     }
   ]
 }
