@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/metschnikowia-pulcherrima-ncyc4331-batch-lipid-scale-transfer.yaml",
+    "slug": "metschnikowia-pulcherrima-ncyc4331-batch-lipid-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T132255Z-codex-researcher-e95e6d",
+    "timestamp": "2026-12-13T13:22:55Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Align NCYC 4331 concentration comparisons with source-reported directions",
+      "details": "Issue 33: change only the dry-cell-weight and lipid concentration comparison selectors to SOURCE_REPORTED_DIFFERENT. Retain the source assessment of similar overall kinetics and lipid profiles, all reported quantities and limits, and the separate source-calculated productivity comparison without change. No new significance, causal claim, percentage or conversion is introduced."
+    }
+  ]
+}

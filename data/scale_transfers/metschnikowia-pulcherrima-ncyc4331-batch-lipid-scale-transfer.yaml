@@ -512,7 +512,7 @@
         "batch-50l-phosphoric-dcw"
       ],
       "endpoint": "BIOMASS",
-      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
       "comparability_basis": "The source explicitly compares the same NCYC 4331 strain in phosphoric-acid-controlled batch culture at 2 and 50 L working volume, using common temperature, pH, DO, nutrient and inoculation conditions and constant vvm. Table 1 binds the selected maxima and productivity to these actual conditions. The source describes similar overall scale performance, with higher 50-L biomass and slightly higher lipid concentration. This is source-reported process/endpoint comparability; differences in water source, replication, sampling and maxima timing prevent interpreting it as a statistical equivalence test or an isolated scale effect.",
       "interpretation": "The selected table results describe actual cultivation at both scales. The authors’ general assessment of similar scale performance is retained as context, while each maximum and calculated productivity remains tied to its own condition and source-defined time basis. No new fold change or ratio is calculated.",
       "evidence": [
@@ -565,7 +565,7 @@
         "batch-50l-phosphoric-lipid"
       ],
       "endpoint": "TITER",
-      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
       "comparability_basis": "The source explicitly compares the same NCYC 4331 strain in phosphoric-acid-controlled batch culture at 2 and 50 L working volume, using common temperature, pH, DO, nutrient and inoculation conditions and constant vvm. Table 1 binds the selected maxima and productivity to these actual conditions. The source describes similar overall scale performance, with higher 50-L biomass and slightly higher lipid concentration. This is source-reported process/endpoint comparability; differences in water source, replication, sampling and maxima timing prevent interpreting it as a statistical equivalence test or an isolated scale effect.",
       "interpretation": "The selected table results describe actual cultivation at both scales. The authors’ general assessment of similar scale performance is retained as context, while each maximum and calculated productivity remains tied to its own condition and source-defined time basis. No new fold change or ratio is calculated.",
       "evidence": [
@@ -788,6 +788,13 @@
       "action": "EDIT",
       "summary": "Correct NCYC4331 batch-control source paragraph locators",
       "history_file": "history/records/metschnikowia-pulcherrima-ncyc4331-batch-lipid-scale-transfer/2026-12-13T105121Z-codex-researcher-acba4c.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T13:22:55Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Align NCYC 4331 concentration comparisons with source-reported directions",
+      "history_file": "history/records/metschnikowia-pulcherrima-ncyc4331-batch-lipid-scale-transfer/2026-12-13T132255Z-codex-researcher-e95e6d.yaml"
     }
   ]
 }
