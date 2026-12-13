@@ -1,0 +1,301 @@
+{
+  "id": "ScaleupMech:saccharomyces-cerevisiae-rh6829-cholesterol",
+  "name": "Saccharomyces cerevisiae RH6829 glucose-fed cholesterol production in 5-L and 50-L bioreactors",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Wang and colleagues report cholesterol production by S. cerevisiae RH6829 in 5-L and 50-L bioreactors. This record represents the glucose-only fed-batch comparison: 302.72 mg/l and 330.11 mg/l, respectively. The separate 5-L glucose-plus-citric-acid feeding result is not used as the scale-transfer comparator. Reactor sizes are retained as nominal vessel volumes; working volumes are not established by the inspected paper. The 50-L Methods and Figure 5E disagree on the medium label, which remains unresolved; Figure 5C identifies the 5-L glucose-only arm as M10.",
+  "organism": {
+    "reported_name": "Saccharomyces cerevisiae",
+    "strain_label": "RH6829",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.4014/jmb.2106.06026",
+        "title": "Wang et al. (2022). Development of a High-Titer Culture Medium for the Production of Cholesterol by Engineered Saccharomyces cerevisiae and Its Fed-Batch Cultivation Strategy",
+        "claim": "The strain used is S. cerevisiae RH6829, supplied by Zhang Yan-Sheng's team from Shanghai University.",
+        "locator": "Materials and Methods, Strain and Media (PMC9628975, sec3)",
+        "source_license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Observed glucose-fed cholesterol fermentation by engineered S. cerevisiae RH6829; the authors explicitly describe transfer from a 5-L to a 50-L reactor and compare the glucose-fed conditions. This is cultivation evidence, with no process flowsheet or economic model.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.4014/jmb.2106.06026",
+        "title": "Wang et al. (2022). Development of a High-Titer Culture Medium for the Production of Cholesterol by Engineered Saccharomyces cerevisiae and Its Fed-Batch Cultivation Strategy",
+        "claim": "Results distinguish glucose feeding from glucose plus citric acid feeding and explicitly compare glucose-fed fermentation in 5-L and 50-L reactors.",
+        "locator": "Results and Discussion, Batch and Fed-Batch Fermentation in 5-L & 50-L Bioreactors (PMC9628975, sec15), Figure 5C-E",
+        "source_license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "glucose-fed-5l",
+      "name": "5-L glucose-only fed-batch culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Figure 5C identifies the 5-L glucose-fed condition, with 100 ml of 500 g/l glucose added every 12 h. The article separately describes glucose-plus-citric-acid feeding with joint stirring-speed/dissolved-oxygen control in Figure 5D; that intensified condition is not conflated with this condition.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5-L",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Nominal bioreactor size as described by the authors; not a reported working or final culture volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.4014/jmb.2106.06026",
+                "title": "Wang et al. (2022). Development of a High-Titer Culture Medium for the Production of Cholesterol by Engineered Saccharomyces cerevisiae and Its Fed-Batch Cultivation Strategy",
+                "claim": "The glucose-fed culture was conducted in a 5-L bioreactor.",
+                "locator": "Figure 5C caption; Materials and Methods, Batch and Fed-Batch Fermentation in 5-L Bioreactor (PMC9628975, sec7)",
+                "source_license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Figure 5C identifies the glucose-only 5-L arm as medium M10. Table 1 lists M10 as glucose 60, corn steep liquor 20, K2HPO4 3, MgSO4 1.5, CaCl2 0.83 and ZnSO4 0.4 (all g/l). The 5-L Methods paragraph naming M11 specifically describes the separate glucose-plus-citric-acid cofeed intervention, so it is not assigned to this glucose-only condition. A dedicated Methods description of the glucose-only 5-L run is not provided.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.4014/jmb.2106.06026",
+            "title": "Wang et al. (2022). Development of a High-Titer Culture Medium for the Production of Cholesterol by Engineered Saccharomyces cerevisiae and Its Fed-Batch Cultivation Strategy",
+            "claim": "Figure 5C names M10 for the glucose-only 5-L condition; Table 1 gives the M10 formulation. The 5-L Methods paragraph naming M11 concerns glucose-plus-citric-acid cofeeding.",
+            "locator": "Figure 5C caption; Table 1, M10 row; Materials and Methods, Batch and Fed-Batch Fermentation in 5-L Bioreactor (sec7)",
+            "source_license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.4014/jmb.2106.06026",
+          "title": "Wang et al. (2022). Development of a High-Titer Culture Medium for the Production of Cholesterol by Engineered Saccharomyces cerevisiae and Its Fed-Batch Cultivation Strategy",
+          "claim": "Figure 5C and Results identify the glucose-only fed-batch culture at 5-L; Figure 5D describes the separate citric-acid cofeed intervention.",
+          "locator": "Results and Discussion, Batch and Fed-Batch Fermentation in 5-L & 50-L Bioreactors; Figure 5C-D",
+          "source_license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+        }
+      ]
+    },
+    {
+      "condition_id": "glucose-fed-50l",
+      "name": "50-L glucose-only fed-batch culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Methods report inoculation amount 10%, aeration 30 l/min and agitation 150 rpm. The 50-L culture received 1 L of 500 g/l glucose every 12 h, with sampling every 12 h. No added citric-acid feed is described for this scale-transfer condition.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "50-L",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "L",
+            "basis": "Nominal bioreactor size as described by the authors; not a reported working or final culture volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.4014/jmb.2106.06026",
+                "title": "Wang et al. (2022). Development of a High-Titer Culture Medium for the Production of Cholesterol by Engineered Saccharomyces cerevisiae and Its Fed-Batch Cultivation Strategy",
+                "claim": "The scale-up glucose-fed culture was conducted in a 50-L bioreactor.",
+                "locator": "Materials and Methods, Fed-Batch Fermentation in 50-L Bioreactor (PMC9628975, sec8); Figure 5E",
+                "source_license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Methods state M11 for the 50-L reactor; Figure 5E states M10. Table 1 distinguishes those labels by citric acid 4 g/l in M11. Glucose feeding is explicit, but the initial medium label is retained as an unresolved reporting inconsistency.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.4014/jmb.2106.06026",
+            "title": "Wang et al. (2022). Development of a High-Titer Culture Medium for the Production of Cholesterol by Engineered Saccharomyces cerevisiae and Its Fed-Batch Cultivation Strategy",
+            "claim": "Methods name M11 while Figure 5E caption names M10 for the 50-L glucose-fed culture.",
+            "locator": "Materials and Methods, Fed-Batch Fermentation in 50-L Bioreactor; Table 1; Figure 5E caption",
+            "source_license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.4014/jmb.2106.06026",
+          "title": "Wang et al. (2022). Development of a High-Titer Culture Medium for the Production of Cholesterol by Engineered Saccharomyces cerevisiae and Its Fed-Batch Cultivation Strategy",
+          "claim": "The authors report the 50-L operational conditions, glucose feeding and sampling intervals.",
+          "locator": "Materials and Methods, Fed-Batch Fermentation in 50-L Bioreactor (PMC9628975, sec8); Figure 5E caption",
+          "source_license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "cholesterol-5l-glucose-fed",
+      "condition_id": "glucose-fed-5l",
+      "endpoint": "TITER",
+      "name": "Cholesterol titer",
+      "quantity": {
+        "reported_value": "302.72 mg/l",
+        "qualifier": "REPORTED",
+        "value": 302.72,
+        "unit": "mg/l",
+        "basis": "Cholesterol titer reported by the authors in mg/l. Analytical Methods describe cholesterol extraction from cells and HPLC quantification; no new normalization to cell mass or extraction volume is calculated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.4014/jmb.2106.06026",
+            "title": "Wang et al. (2022). Development of a High-Titer Culture Medium for the Production of Cholesterol by Engineered Saccharomyces cerevisiae and Its Fed-Batch Cultivation Strategy",
+            "claim": "The end-of-fermentation cholesterol titer for glucose-fed 5-L culture is 302.72 mg/l.",
+            "locator": "Results and Discussion, Batch and Fed-Batch Fermentation in 5-L & 50-L Bioreactors (PMC9628975, sec15), sentence discussing Figure 5C",
+            "source_license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "End of the glucose-fed fermentation described with Figure 5C. The numeric titer is transcribed from Results prose; no numeric sampling time or error bar is inferred from the graph."
+    },
+    {
+      "measurement_id": "cholesterol-50l-glucose-fed",
+      "condition_id": "glucose-fed-50l",
+      "endpoint": "TITER",
+      "name": "Cholesterol titer",
+      "quantity": {
+        "reported_value": "330.11 mg/l",
+        "qualifier": "REPORTED",
+        "value": 330.11,
+        "unit": "mg/l",
+        "basis": "Cholesterol titer reported by the authors in mg/l. Analytical Methods describe cholesterol extraction from cells and HPLC quantification; no new normalization to cell mass or extraction volume is calculated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.4014/jmb.2106.06026",
+            "title": "Wang et al. (2022). Development of a High-Titer Culture Medium for the Production of Cholesterol by Engineered Saccharomyces cerevisiae and Its Fed-Batch Cultivation Strategy",
+            "claim": "The glucose-fed 50-L bioreactor reached 330.11 mg/l cholesterol.",
+            "locator": "Results and Discussion, Batch and Fed-Batch Fermentation in 5-L & 50-L Bioreactors (PMC9628975, sec15), sentence discussing Figure 5E",
+            "source_license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Titer reached in the glucose-fed 50-L fermentation described with Figure 5E. Methods report sampling every 12 h; no numeric time for this titer is inferred from the graph."
+    },
+    {
+      "measurement_id": "reported-titer-increase-50l-vs-5l",
+      "condition_id": "glucose-fed-50l",
+      "reference_condition_id": "glucose-fed-5l",
+      "endpoint": "TITER",
+      "name": "Cholesterol titer",
+      "quantity": {
+        "reported_value": "9.05%higher",
+        "qualifier": "REPORTED",
+        "value": 9.05,
+        "unit": "%",
+        "basis": "Source-reported increase relative to the 5-L glucose-fed condition described as under the same conditions; not recalculated from the absolute titers.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.4014/jmb.2106.06026",
+            "title": "Wang et al. (2022). Development of a High-Titer Culture Medium for the Production of Cholesterol by Engineered Saccharomyces cerevisiae and Its Fed-Batch Cultivation Strategy",
+            "claim": "The authors state that the glucose-fed 50-L titer is 9.05%higher than in the 5-L reactor under the same conditions.",
+            "locator": "Results and Discussion, Batch and Fed-Batch Fermentation in 5-L & 50-L Bioreactors (PMC9628975, sec15), Figure 5E comparison sentence",
+            "source_license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "The authors' explicit cross-scale comparison associated with Figure 5E; the missing space in 9.05%higher is retained from the Europe PMC XML literal."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "glucose-fed-cholesterol-5l-to-50l",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "glucose-fed-5l",
+        "glucose-fed-50l"
+      ],
+      "measurement_ids": [
+        "cholesterol-5l-glucose-fed",
+        "cholesterol-50l-glucose-fed",
+        "reported-titer-increase-50l-vs-5l"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The Results explicitly compare the glucose-fed 50-L fermentation with the 5-L reactor under the same conditions; Figure 5C and 5E identify the corresponding glucose-only feeding conditions and the same RH6829 strain. This is the authors' process comparison, not a claim that aeration, agitation, feed addition volume, working volume or media composition were independently shown identical. The 50-L M10-versus-M11 label inconsistency remains unresolved; Figure 5C names M10 for the glucose-only 5-L comparator.",
+      "interpretation": "The source reports 302.72 mg/l in the 5-L glucose-fed culture and 330.11 mg/l in the 50-L glucose-fed culture, with an explicitly reported 9.05%higher titer. The 339.87 mg/l obtained with additional citric acid feeding in a separate 5-L condition is outside this transfer comparison. No new ratio or conversion is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.4014/jmb.2106.06026",
+          "title": "Wang et al. (2022). Development of a High-Titer Culture Medium for the Production of Cholesterol by Engineered Saccharomyces cerevisiae and Its Fed-Batch Cultivation Strategy",
+          "claim": "The authors describe successful glucose-fed scale-up and explicitly compare 50-L with 5-L results under the same conditions while separately reporting the citric-acid cofeed intervention.",
+          "locator": "Results and Discussion, Batch and Fed-Batch Fermentation in 5-L & 50-L Bioreactors (PMC9628975, sec15); Figure 5C-E",
+          "source_license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The 50-L Methods call the medium M11, but Figure 5E calls it M10; its initial citric acid content remains unresolved. Figure 5C labels the glucose-only 5-L comparator M10. The M11 statement in the 5-L Methods concerns the separate glucose-plus-citric-acid cofeed arm and is not assigned to the glucose-only comparator.",
+    "Reported 5-L and 50-L sizes do not establish working, initial-medium, actual-culture or final-broth volumes. Feed and inoculum percentages are not used to infer those missing volumes.",
+    "The 5-L glucose-plus-citric-acid fed-batch intervention yielding 339.87 mg/l is not the 5-L comparator for the source-reported glucose-only scale transfer.",
+    "Titers and the relative increase are transcribed from prose. No timepoints, uncertainty estimates or intermediate values are extracted numerically from Figure 5.",
+    "The paper's nominal reactor sizes are experimental cultivation scales; this record does not claim an observed manufacturing-scale run.",
+    "No taxon mapping, external strain identifier or PISCES resource match is inferred from the reported organism, strain or product name.",
+    "The cholesterol assay describes extraction from cells and HPLC measurement; the source does not explicitly detail the conversion of extract concentration into the reported fermentation titer. The mg/l basis is retained as reported."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.4014/jmb.2106.06026",
+      "title": "Wang et al. (2022). Development of a High-Titer Culture Medium for the Production of Cholesterol by Engineered Saccharomyces cerevisiae and Its Fed-Batch Cultivation Strategy",
+      "claim": "Primary study of S. cerevisiae RH6829 reactor cultivation with an explicit 5-L to 50-L glucose-fed cholesterol comparison.",
+      "locator": "Materials and Methods, Strain and Media and reactor fermentation sections; Results and Discussion, Batch and Fed-Batch Fermentation in 5-L & 50-L Bioreactors; Table 1 and Figure 5",
+      "source_license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "glucose-fed-5l",
+      "reason": "Working and actual broth volumes are not specified in the inspected reactor Methods or Figure 5 caption; nominal vessel size is retained separately."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "glucose-fed-50l",
+      "reason": "Working and actual broth volumes are not specified in the inspected reactor Methods or Figure 5 caption; no volume is inferred from feed additions or inoculum percentage."
+    },
+    {
+      "scope": "media",
+      "reason": "Clarification is needed to resolve M11 in the 50-L Methods versus M10 in Figure 5E.",
+      "condition_id": "glucose-fed-50l"
+    },
+    {
+      "scope": "strain",
+      "reason": "RH6829 is the source-reported label; no external strain accession or taxon mapping is established by this record."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No external PISCES resource was verified for this study; no link or process-equivalence claim is included."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Analytical Methods describe cholesterol extraction from cells into methanol and HPLC concentration measurement, but do not explicitly detail the conversion to reported fermentation titer; the original mg/l unit is retained without imposing a cell-mass or extraction-volume denominator."
+    },
+    {
+      "scope": "media",
+      "condition_id": "glucose-fed-5l",
+      "reason": "Figure 5C names M10, but the dedicated 5-L Methods paragraph describes a separate cofeed intervention; additional operating details are not transferred from that intervention to this glucose-only condition."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T01:25:20Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate RH6829 glucose-fed cholesterol scale transfer",
+      "history_file": "history/records/saccharomyces-cerevisiae-rh6829-cholesterol/2026-12-13T012520Z-codex-discover-yeast-fungal-ca5519.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T01:28:10Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Scope the M11 description to its reported fermentation arm",
+      "history_file": "history/records/saccharomyces-cerevisiae-rh6829-cholesterol/2026-12-13T012810Z-codex-f2c5d9.yaml"
+    }
+  ]
+}
