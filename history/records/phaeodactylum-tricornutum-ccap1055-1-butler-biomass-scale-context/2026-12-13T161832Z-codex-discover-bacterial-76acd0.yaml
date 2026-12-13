@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/phaeodactylum-tricornutum-ccap1055-1-butler-biomass-scale-context.yaml",
+    "slug": "phaeodactylum-tricornutum-ccap1055-1-butler-biomass-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T161832Z-codex-discover-bacterial-76acd0",
+    "timestamp": "2026-12-13T16:18:32Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate CCAP 1055/1 Butler biomass scale context",
+      "details": "Add four actual flask and indoor/outdoor reactor contexts with twelve reported quantities from the accepted manuscript. Preserve nominal versus working or culture volumes, seven-day versus fifteen-day observations, source prose/graph discrepancy and Final versus maximum/average rate conventions. Undefined dispersion, biological replication and source unit/pigment conflicts remain explicit. No pairwise scale effect or new rate is inferred. Scientific input authored by codex-discover-bacterial and independently reviewed by codex-review-yanglinensis; root executes CREATE."
+    }
+  ]
+}
