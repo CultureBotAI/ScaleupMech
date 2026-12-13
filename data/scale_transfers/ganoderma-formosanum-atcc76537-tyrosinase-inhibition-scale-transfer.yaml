@@ -1,0 +1,540 @@
+{
+  "id": "ScaleupMech:ganoderma-formosanum-atcc76537-tyrosinase-inhibition-scale-transfer",
+  "name": "Ganoderma formosanum ATCC 76537 tyrosinase-inhibition scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "The source explicitly describes an elevation in a normalized functional assay from the selected seven-day SY-PCS flask culture to day 8 of the airlift carrier-concentration experiment. Exact Results values, rounded abstract precision, distinct volume roles and unresolved assay-material/normalization scope are retained. This is a descriptive observed transfer, without a cross-scale significance or isolated volume effect claim.",
+  "organism": {
+    "reported_name": "Ganoderma formosanum",
+    "strain_label": "ATCC 76537",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+        "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+        "claim": "The Materials section explicitly identifies Ganoderma formosanum (ATCC 76537), obtained from ATCC. This record retains the paper label without inferring taxonomy, synonymy or a genotype; the external collection entry has not been independently verified. The paper separately identifies B16-F10 cells and zebrafish used in downstream assays, which are not the production organism.",
+        "locator": "Methods Materials, p. 6 (JATS Sec8); title/Abstract, p. 1.",
+        "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Fungal cultivation on SY-PCS at flask and airlift scales, followed by an in vitro tyrosinase-inhibition assay. The selected outcomes are source-calculated functional activities, separate from repeated-batch productivity, biomass and downstream biological/model assays.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+        "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+        "claim": "The Materials section explicitly identifies Ganoderma formosanum (ATCC 76537), obtained from ATCC. This record retains the paper label without inferring taxonomy, synonymy or a genotype; the external collection entry has not been independently verified. The paper separately identifies B16-F10 cells and zebrafish used in downstream assays, which are not the production organism.",
+        "locator": "Methods Materials, p. 6 (JATS Sec8); title/Abstract, p. 1.",
+        "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+        "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+        "claim": "The selected support is SY-PCS, described as containing polypropylene, soybean-hull material and yeast extract. The flask uses four strips; the airlift arm uses 1% (w/v) carrier. These are distinct carrier-loading descriptions and no conversion is made between them. Materials gives a general fungal medium reagent list including glucose, yeast extract, peptone, potato dextrose broth and agar, but a complete condition-specific liquid recipe is not established from that list. No agar content or matched broth composition is inferred.",
+        "locator": "Results PCS discussion, pp. 2–3 (Sec3); Figure 3 caption, p. 4, SY-PCS definition only; Methods Materials, pp. 6–7, PCS preparation/selection and airlift, p. 7.",
+        "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+        "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+        "claim": "Methods describes freeze-dried mycelial extraction with ethanol and solvent fractionation, followed by an in vitro tyrosinase assay using L-DOPA, absorbance at 475 nm and kojic acid as positive control. Equation 1 defines an absorbance-based inhibition calculation. Figures 1E/F and 2D/E/F explicitly label the displayed activity as percent of Kojic acid, with the kojic-acid bar at 100; the main Methods does not separately specify the conversion from Equation 1 to that normalization. Figure 1 caption calls E/F culture filtrates whereas the Methods and associated Results describe mycelial extracts. This material/normalization discrepancy is unresolved. The selected quantities are the source-reported normalized functional assay outcomes, not culture-volume titers, purified-product amounts or clinical effects. Methods reports a 400 µg/mL methanol stock for test samples including kojic acid, whereas the concluding summary names 100 µg/mL kojic acid; those reported bases are not reconciled into a matched final assay concentration or used for a new dilution calculation.",
+        "locator": "Methods Mycelial Extraction and Fractionation and In vitro tyrosinase activity assay, Equation 1, p. 7 (JATS Sec11/Sec12); actual Figure 1E/F axes and full caption, p. 2; actual Figure 2D/E/F axes, p. 3; concluding summary, p. 6; Abstract, p. 1.",
+        "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+        "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+        "claim": "The Abstract explicitly describes initial flask activity of 79.78% of kojic acid and states that upscaling to a 5 L bioreactor with 1% SY-PCS elevated it to 81.7% on day 8. The concluding summary repeats those two activity levels, while Results gives the more precise 81.74% on day 8. This supports the authors’ descriptive direction for the selected two actual cultures. The seven-day flask and day-8 airlift have different carrier-loading descriptions and hydrodynamic regimes; the source does not report a matched cross-scale statistical test. The retained comparison does not establish causal volume dependence, equivalence or a new ratio. The unresolved culture-filtrate versus mycelial-extract wording and normalization step remain limitations. Kojic acid is a chemical assay reference, not another organism cultivation condition.",
+        "locator": "Abstract, p. 1; concluding summary, p. 6; Results PCS selection, p. 2 and airlift concentration-experiment outcome, p. 3; Methods selection/airlift/assay sections, p. 7; actual Figures 1F/2F, pp. 2–3.",
+        "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+        "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+        "claim": "The native record excludes the other carrier/agitation arms, reactor control and 0.5% arms, later repeated batches, biomass values, productivity-weighted inhibition calculation, cellular/zebrafish effects, chemical annotations and docking predictions. In particular the reported later 2.7-fold production-efficiency result is not a cross-scale biomass or product-yield measurement and is not assigned to the selected concentration-experiment endpoint.",
+        "locator": "Results Sec3–Sec6; Methods airlift protocol (Sec13), Equation 2; Figures 2G–I, 3 and 4; Abstract.",
+        "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "atcc76537-sy-pcs-flask-60rpm",
+      "name": "SY-PCS flask cultivation at 60 rpm",
+      "kind": "OBSERVED_CULTURE",
+      "description": "100 mL culture medium in a 250 mL flask with separately reported 10% (v/v) inoculum and four SY-PCS strips; 25 °C, 60 rpm, seven days. No total fill is inferred.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "mL",
+            "basis": "Nominal shake-flask vessel capacity, separate from initial medium and inoculum.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+                "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+                "claim": "The immobilization-selection experiment introduced a 10% (v/v) inoculum into 100 mL of culture medium in 250 mL shake flasks, each with four PCS strips. Cultivation was at 25 °C for seven days at either 120 rpm or 60 rpm. Only the SY-PCS arm at 60 rpm is retained. The 100 mL medium amount is separate from inoculum; no combined working volume or absolute inoculum amount is calculated.",
+                "locator": "Methods Selection and optimization of PCS for immobilization, p. 7 (Sec10); Results PCS composition/agitation, p. 2 (Sec3); actual Figure 1F, p. 2.",
+                "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "mL",
+            "basis": "Culture medium into which a separately reported 10% (v/v) inoculum was introduced; not a reconstructed combined working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+                "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+                "claim": "The immobilization-selection experiment introduced a 10% (v/v) inoculum into 100 mL of culture medium in 250 mL shake flasks, each with four PCS strips. Cultivation was at 25 °C for seven days at either 120 rpm or 60 rpm. Only the SY-PCS arm at 60 rpm is retained. The 100 mL medium amount is separate from inoculum; no combined working volume or absolute inoculum amount is calculated.",
+                "locator": "Methods Selection and optimization of PCS for immobilization, p. 7 (Sec10); Results PCS composition/agitation, p. 2 (Sec3); actual Figure 1F, p. 2.",
+                "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source fungal culture medium with SY-PCS strips; complete liquid recipe not independently established from the general Materials reagent list.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+            "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+            "claim": "The selected support is SY-PCS, described as containing polypropylene, soybean-hull material and yeast extract. The flask uses four strips; the airlift arm uses 1% (w/v) carrier. These are distinct carrier-loading descriptions and no conversion is made between them. Materials gives a general fungal medium reagent list including glucose, yeast extract, peptone, potato dextrose broth and agar, but a complete condition-specific liquid recipe is not established from that list. No agar content or matched broth composition is inferred.",
+            "locator": "Results PCS discussion, pp. 2–3 (Sec3); Figure 3 caption, p. 4, SY-PCS definition only; Methods Materials, pp. 6–7, PCS preparation/selection and airlift, p. 7.",
+            "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "The Materials section explicitly identifies Ganoderma formosanum (ATCC 76537), obtained from ATCC. This record retains the paper label without inferring taxonomy, synonymy or a genotype; the external collection entry has not been independently verified. The paper separately identifies B16-F10 cells and zebrafish used in downstream assays, which are not the production organism.",
+          "locator": "Methods Materials, p. 6 (JATS Sec8); title/Abstract, p. 1.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "The immobilization-selection experiment introduced a 10% (v/v) inoculum into 100 mL of culture medium in 250 mL shake flasks, each with four PCS strips. Cultivation was at 25 °C for seven days at either 120 rpm or 60 rpm. Only the SY-PCS arm at 60 rpm is retained. The 100 mL medium amount is separate from inoculum; no combined working volume or absolute inoculum amount is calculated.",
+          "locator": "Methods Selection and optimization of PCS for immobilization, p. 7 (Sec10); Results PCS composition/agitation, p. 2 (Sec3); actual Figure 1F, p. 2.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "The selected support is SY-PCS, described as containing polypropylene, soybean-hull material and yeast extract. The flask uses four strips; the airlift arm uses 1% (w/v) carrier. These are distinct carrier-loading descriptions and no conversion is made between them. Materials gives a general fungal medium reagent list including glucose, yeast extract, peptone, potato dextrose broth and agar, but a complete condition-specific liquid recipe is not established from that list. No agar content or matched broth composition is inferred.",
+          "locator": "Results PCS discussion, pp. 2–3 (Sec3); Figure 3 caption, p. 4, SY-PCS definition only; Methods Materials, pp. 6–7, PCS preparation/selection and airlift, p. 7.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "Methods describes freeze-dried mycelial extraction with ethanol and solvent fractionation, followed by an in vitro tyrosinase assay using L-DOPA, absorbance at 475 nm and kojic acid as positive control. Equation 1 defines an absorbance-based inhibition calculation. Figures 1E/F and 2D/E/F explicitly label the displayed activity as percent of Kojic acid, with the kojic-acid bar at 100; the main Methods does not separately specify the conversion from Equation 1 to that normalization. Figure 1 caption calls E/F culture filtrates whereas the Methods and associated Results describe mycelial extracts. This material/normalization discrepancy is unresolved. The selected quantities are the source-reported normalized functional assay outcomes, not culture-volume titers, purified-product amounts or clinical effects. Methods reports a 400 µg/mL methanol stock for test samples including kojic acid, whereas the concluding summary names 100 µg/mL kojic acid; those reported bases are not reconciled into a matched final assay concentration or used for a new dilution calculation.",
+          "locator": "Methods Mycelial Extraction and Fractionation and In vitro tyrosinase activity assay, Equation 1, p. 7 (JATS Sec11/Sec12); actual Figure 1E/F axes and full caption, p. 2; actual Figure 2D/E/F axes, p. 3; concluding summary, p. 6; Abstract, p. 1.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "For SY-PCS at 60 rpm, Results reports the strongest tyrosinase inhibition as 79.78% and identifies this condition for subsequent experiments. The selected flask protocol lasted seven days. Figure 1F assigns this bar to SY and explicitly labels its ordinate as percent of Kojic acid. The exact number comes from prose, not digitization. Figure 1 caption reports triplicate experiments and mean ± standard deviation; no numeric SD for the selected prose value is supplied. Its significance concerns the within-experiment groups, not the reactor outcome.",
+          "locator": "Results PCS composition/agitation, p. 2, paragraph beginning The ethanol extract; Methods selection protocol, p. 7; actual Figure 1F and complete caption, p. 2; Abstract p. 1 and concluding summary p. 6.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "Statistical analysis states that all experiments were performed in triplicate and results were expressed as mean ± SD, with one-way ANOVA followed by Duncan multiple-range tests at p < 0.05. Figure 1 repeats the triplicate/mean-SD statement. These are general experiment-level declarations; the source does not separately establish three independent full 5 L runs for the retained day-8 result. Visible error bars and letters are not converted into numeric uncertainty or a cross-scale test.",
+          "locator": "Methods Statistical analysis, p. 8 (Sec19); complete Figure 1 caption, p. 2; actual Figures 1F/2F, pp. 2–3.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        }
+      ]
+    },
+    {
+      "condition_id": "atcc76537-sy-pcs-airlift-1pct-concentration-test",
+      "name": "1% SY-PCS airlift concentration experiment",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Source-designated 5 L airlift culture with 1% (w/v) SY-PCS and 10% (v/v) inoculum; 25 °C and 1 vvm, within the ten-day carrier-concentration experiment. The retained assay is day 8; working fill is not independently specified.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Source 5 L airlift-bioreactor designation; a separate nominal-versus-working assignment is not provided by the inspected main text.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+                "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+                "claim": "Actual cultivation used a source-designated 5 L airlift bioreactor, inoculated at 10% (v/v), at 25 °C and 1 vvm for ten days. The selected concentration-experiment arm used 1% (w/v) SY-PCS; its day-8 assay outcome is retained. The main text does not separately state working fill, initial-medium or absolute inoculum volume. The 5 L designation is retained without deciding an unstated capacity-versus-fill role. Later medium-replacement batches are distinct and excluded.",
+                "locator": "Methods Airlift bioreactor fermentation and repeated-batch process, p. 7 (Sec13); Results first airlift paragraph and actual Figure 2C/F, p. 3 (Sec4).",
+                "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source medium with 1% (w/v) SY-PCS; complete recipe and equivalence to flask loading are not inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+            "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+            "claim": "The selected support is SY-PCS, described as containing polypropylene, soybean-hull material and yeast extract. The flask uses four strips; the airlift arm uses 1% (w/v) carrier. These are distinct carrier-loading descriptions and no conversion is made between them. Materials gives a general fungal medium reagent list including glucose, yeast extract, peptone, potato dextrose broth and agar, but a complete condition-specific liquid recipe is not established from that list. No agar content or matched broth composition is inferred.",
+            "locator": "Results PCS discussion, pp. 2–3 (Sec3); Figure 3 caption, p. 4, SY-PCS definition only; Methods Materials, pp. 6–7, PCS preparation/selection and airlift, p. 7.",
+            "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+            "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+            "claim": "Actual cultivation used a source-designated 5 L airlift bioreactor, inoculated at 10% (v/v), at 25 °C and 1 vvm for ten days. The selected concentration-experiment arm used 1% (w/v) SY-PCS; its day-8 assay outcome is retained. The main text does not separately state working fill, initial-medium or absolute inoculum volume. The 5 L designation is retained without deciding an unstated capacity-versus-fill role. Later medium-replacement batches are distinct and excluded.",
+            "locator": "Methods Airlift bioreactor fermentation and repeated-batch process, p. 7 (Sec13); Results first airlift paragraph and actual Figure 2C/F, p. 3 (Sec4).",
+            "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "The Materials section explicitly identifies Ganoderma formosanum (ATCC 76537), obtained from ATCC. This record retains the paper label without inferring taxonomy, synonymy or a genotype; the external collection entry has not been independently verified. The paper separately identifies B16-F10 cells and zebrafish used in downstream assays, which are not the production organism.",
+          "locator": "Methods Materials, p. 6 (JATS Sec8); title/Abstract, p. 1.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "Actual cultivation used a source-designated 5 L airlift bioreactor, inoculated at 10% (v/v), at 25 °C and 1 vvm for ten days. The selected concentration-experiment arm used 1% (w/v) SY-PCS; its day-8 assay outcome is retained. The main text does not separately state working fill, initial-medium or absolute inoculum volume. The 5 L designation is retained without deciding an unstated capacity-versus-fill role. Later medium-replacement batches are distinct and excluded.",
+          "locator": "Methods Airlift bioreactor fermentation and repeated-batch process, p. 7 (Sec13); Results first airlift paragraph and actual Figure 2C/F, p. 3 (Sec4).",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "The selected support is SY-PCS, described as containing polypropylene, soybean-hull material and yeast extract. The flask uses four strips; the airlift arm uses 1% (w/v) carrier. These are distinct carrier-loading descriptions and no conversion is made between them. Materials gives a general fungal medium reagent list including glucose, yeast extract, peptone, potato dextrose broth and agar, but a complete condition-specific liquid recipe is not established from that list. No agar content or matched broth composition is inferred.",
+          "locator": "Results PCS discussion, pp. 2–3 (Sec3); Figure 3 caption, p. 4, SY-PCS definition only; Methods Materials, pp. 6–7, PCS preparation/selection and airlift, p. 7.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "Methods describes freeze-dried mycelial extraction with ethanol and solvent fractionation, followed by an in vitro tyrosinase assay using L-DOPA, absorbance at 475 nm and kojic acid as positive control. Equation 1 defines an absorbance-based inhibition calculation. Figures 1E/F and 2D/E/F explicitly label the displayed activity as percent of Kojic acid, with the kojic-acid bar at 100; the main Methods does not separately specify the conversion from Equation 1 to that normalization. Figure 1 caption calls E/F culture filtrates whereas the Methods and associated Results describe mycelial extracts. This material/normalization discrepancy is unresolved. The selected quantities are the source-reported normalized functional assay outcomes, not culture-volume titers, purified-product amounts or clinical effects. Methods reports a 400 µg/mL methanol stock for test samples including kojic acid, whereas the concluding summary names 100 µg/mL kojic acid; those reported bases are not reconciled into a matched final assay concentration or used for a new dilution calculation.",
+          "locator": "Methods Mycelial Extraction and Fractionation and In vitro tyrosinase activity assay, Equation 1, p. 7 (JATS Sec11/Sec12); actual Figure 1E/F axes and full caption, p. 2; actual Figure 2D/E/F axes, p. 3; concluding summary, p. 6; Abstract, p. 1.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "For the 5 L airlift concentration-experiment arm with 1% SY-PCS, Results reports tyrosinase inhibition of 81.74% on day 8, followed separately by 86.47% on day 9 and 85.25% on day 10. Only day 8 is selected; it is not relabelled the maximum over the full run. Figure 2F corresponds to the 1% group and labels the outcome as percent of Kojic acid. Exact value and day are transcribed from prose. Graphical error bars and statistical-group letters are present, but no numeric SD is reconstructed. The Abstract and concluding summary report the rounded 81.7% value for this day-8 scale-up result; the native quantity retains the more precise 81.74% printed in Results without replacing either source formulation.",
+          "locator": "Results Optimizing SY-PCS concentration and repeated-batch fermentation, first paragraph, p. 3 (Sec4); actual Figure 2F/caption, p. 3; Abstract p. 1 and concluding summary p. 6; airlift Methods p. 7 and Statistical analysis p. 8.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "Statistical analysis states that all experiments were performed in triplicate and results were expressed as mean ± SD, with one-way ANOVA followed by Duncan multiple-range tests at p < 0.05. Figure 1 repeats the triplicate/mean-SD statement. These are general experiment-level declarations; the source does not separately establish three independent full 5 L runs for the retained day-8 result. Visible error bars and letters are not converted into numeric uncertainty or a cross-scale test.",
+          "locator": "Methods Statistical analysis, p. 8 (Sec19); complete Figure 1 caption, p. 2; actual Figures 1F/2F, pp. 2–3.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "atcc76537-flask-inhibition-day7",
+      "condition_id": "atcc76537-sy-pcs-flask-60rpm",
+      "endpoint": "OTHER",
+      "name": "Tyrosinase inhibitory activity relative to kojic acid",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "79.78%",
+        "qualifier": "REPORTED",
+        "value": 79.78,
+        "unit": "% of Kojic acid",
+        "basis": "Source prose inhibition for the SY-PCS/60 rpm flask arm, with normalization explicitly printed on Figure 1F. Functional assay calculated from absorbance; not a fermentation-volume titer. Caption material versus Methods extraction and the unspecified normalization step remain unresolved.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+            "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+            "claim": "For SY-PCS at 60 rpm, Results reports the strongest tyrosinase inhibition as 79.78% and identifies this condition for subsequent experiments. The selected flask protocol lasted seven days. Figure 1F assigns this bar to SY and explicitly labels its ordinate as percent of Kojic acid. The exact number comes from prose, not digitization. Figure 1 caption reports triplicate experiments and mean ± standard deviation; no numeric SD for the selected prose value is supplied. Its significance concerns the within-experiment groups, not the reactor outcome.",
+            "locator": "Results PCS composition/agitation, p. 2, paragraph beginning The ethanol extract; Methods selection protocol, p. 7; actual Figure 1F and complete caption, p. 2; Abstract p. 1 and concluding summary p. 6.",
+            "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+            "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+            "claim": "Methods describes freeze-dried mycelial extraction with ethanol and solvent fractionation, followed by an in vitro tyrosinase assay using L-DOPA, absorbance at 475 nm and kojic acid as positive control. Equation 1 defines an absorbance-based inhibition calculation. Figures 1E/F and 2D/E/F explicitly label the displayed activity as percent of Kojic acid, with the kojic-acid bar at 100; the main Methods does not separately specify the conversion from Equation 1 to that normalization. Figure 1 caption calls E/F culture filtrates whereas the Methods and associated Results describe mycelial extracts. This material/normalization discrepancy is unresolved. The selected quantities are the source-reported normalized functional assay outcomes, not culture-volume titers, purified-product amounts or clinical effects. Methods reports a 400 µg/mL methanol stock for test samples including kojic acid, whereas the concluding summary names 100 µg/mL kojic acid; those reported bases are not reconciled into a matched final assay concentration or used for a new dilution calculation.",
+            "locator": "Methods Mycelial Extraction and Fractionation and In vitro tyrosinase activity assay, Equation 1, p. 7 (JATS Sec11/Sec12); actual Figure 1E/F axes and full caption, p. 2; actual Figure 2D/E/F axes, p. 3; concluding summary, p. 6; Abstract, p. 1.",
+            "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+            "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+            "claim": "Statistical analysis states that all experiments were performed in triplicate and results were expressed as mean ± SD, with one-way ANOVA followed by Duncan multiple-range tests at p < 0.05. Figure 1 repeats the triplicate/mean-SD statement. These are general experiment-level declarations; the source does not separately establish three independent full 5 L runs for the retained day-8 result. Visible error bars and letters are not converted into numeric uncertainty or a cross-scale test.",
+            "locator": "Methods Statistical analysis, p. 8 (Sec19); complete Figure 1 caption, p. 2; actual Figures 1F/2F, pp. 2–3.",
+            "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+          }
+        ]
+      },
+      "sampling_context": "After the selected seven-day flask protocol. Figure 1 reports mean ± SD for triplicate experiments; the numeric SD is not provided for this prose value. Within-flask group tests only; no digitization."
+    },
+    {
+      "measurement_id": "atcc76537-airlift-inhibition-day8",
+      "condition_id": "atcc76537-sy-pcs-airlift-1pct-concentration-test",
+      "endpoint": "OTHER",
+      "name": "Tyrosinase inhibitory activity relative to kojic acid",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "81.74%",
+        "qualifier": "REPORTED",
+        "value": 81.74,
+        "unit": "% of Kojic acid",
+        "basis": "Source prose inhibition at day 8 for the 1% SY-PCS airlift concentration-experiment arm, with Figure 2F normalization to kojic acid. Functional assay activity, not volumetric yield; no new assay or culture denominator is calculated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+            "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+            "claim": "For the 5 L airlift concentration-experiment arm with 1% SY-PCS, Results reports tyrosinase inhibition of 81.74% on day 8, followed separately by 86.47% on day 9 and 85.25% on day 10. Only day 8 is selected; it is not relabelled the maximum over the full run. Figure 2F corresponds to the 1% group and labels the outcome as percent of Kojic acid. Exact value and day are transcribed from prose. Graphical error bars and statistical-group letters are present, but no numeric SD is reconstructed. The Abstract and concluding summary report the rounded 81.7% value for this day-8 scale-up result; the native quantity retains the more precise 81.74% printed in Results without replacing either source formulation.",
+            "locator": "Results Optimizing SY-PCS concentration and repeated-batch fermentation, first paragraph, p. 3 (Sec4); actual Figure 2F/caption, p. 3; Abstract p. 1 and concluding summary p. 6; airlift Methods p. 7 and Statistical analysis p. 8.",
+            "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+            "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+            "claim": "Methods describes freeze-dried mycelial extraction with ethanol and solvent fractionation, followed by an in vitro tyrosinase assay using L-DOPA, absorbance at 475 nm and kojic acid as positive control. Equation 1 defines an absorbance-based inhibition calculation. Figures 1E/F and 2D/E/F explicitly label the displayed activity as percent of Kojic acid, with the kojic-acid bar at 100; the main Methods does not separately specify the conversion from Equation 1 to that normalization. Figure 1 caption calls E/F culture filtrates whereas the Methods and associated Results describe mycelial extracts. This material/normalization discrepancy is unresolved. The selected quantities are the source-reported normalized functional assay outcomes, not culture-volume titers, purified-product amounts or clinical effects. Methods reports a 400 µg/mL methanol stock for test samples including kojic acid, whereas the concluding summary names 100 µg/mL kojic acid; those reported bases are not reconciled into a matched final assay concentration or used for a new dilution calculation.",
+            "locator": "Methods Mycelial Extraction and Fractionation and In vitro tyrosinase activity assay, Equation 1, p. 7 (JATS Sec11/Sec12); actual Figure 1E/F axes and full caption, p. 2; actual Figure 2D/E/F axes, p. 3; concluding summary, p. 6; Abstract, p. 1.",
+            "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+            "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+            "claim": "Statistical analysis states that all experiments were performed in triplicate and results were expressed as mean ± SD, with one-way ANOVA followed by Duncan multiple-range tests at p < 0.05. Figure 1 repeats the triplicate/mean-SD statement. These are general experiment-level declarations; the source does not separately establish three independent full 5 L runs for the retained day-8 result. Visible error bars and letters are not converted into numeric uncertainty or a cross-scale test.",
+            "locator": "Methods Statistical analysis, p. 8 (Sec19); complete Figure 1 caption, p. 2; actual Figures 1F/2F, pp. 2–3.",
+            "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+          }
+        ]
+      },
+      "sampling_context": "Day 8 of the ten-day airlift carrier-concentration experiment. Later day-9/day-10 outcomes and repeated batches are excluded. General triplicate/mean-SD statements and visible bars do not supply a numeric SD or separately explicit independent reactor-run count."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "atcc76537-flask-to-airlift-tyrosinase-inhibition",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "atcc76537-sy-pcs-flask-60rpm",
+        "atcc76537-sy-pcs-airlift-1pct-concentration-test"
+      ],
+      "measurement_ids": [
+        "atcc76537-flask-inhibition-day7",
+        "atcc76537-airlift-inhibition-day8"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The Abstract explicitly describes elevation from 79.78% in initial flask tests to rounded 81.7% on day 8 after airlift scale-up; the concluding summary repeats this and Results gives 81.74%. Both selected source-calculated outcomes use the source’s kojic-acid normalization. This supports a descriptive directional transfer despite different culture durations, carrier loading and hydrodynamics. Material and normalization reporting remain unresolved; no matched cross-scale hypothesis test or causal volume effect is inferred.",
+      "interpretation": "Retain the authors’ reported higher day-8 airlift assay activity. The seven-day flask value, exact day-8 Results value and rounded abstract report retain separate attribution. No numerical increase, assay-dose conversion, biological equivalence or clinical efficacy is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "The immobilization-selection experiment introduced a 10% (v/v) inoculum into 100 mL of culture medium in 250 mL shake flasks, each with four PCS strips. Cultivation was at 25 °C for seven days at either 120 rpm or 60 rpm. Only the SY-PCS arm at 60 rpm is retained. The 100 mL medium amount is separate from inoculum; no combined working volume or absolute inoculum amount is calculated.",
+          "locator": "Methods Selection and optimization of PCS for immobilization, p. 7 (Sec10); Results PCS composition/agitation, p. 2 (Sec3); actual Figure 1F, p. 2.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "Actual cultivation used a source-designated 5 L airlift bioreactor, inoculated at 10% (v/v), at 25 °C and 1 vvm for ten days. The selected concentration-experiment arm used 1% (w/v) SY-PCS; its day-8 assay outcome is retained. The main text does not separately state working fill, initial-medium or absolute inoculum volume. The 5 L designation is retained without deciding an unstated capacity-versus-fill role. Later medium-replacement batches are distinct and excluded.",
+          "locator": "Methods Airlift bioreactor fermentation and repeated-batch process, p. 7 (Sec13); Results first airlift paragraph and actual Figure 2C/F, p. 3 (Sec4).",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "For SY-PCS at 60 rpm, Results reports the strongest tyrosinase inhibition as 79.78% and identifies this condition for subsequent experiments. The selected flask protocol lasted seven days. Figure 1F assigns this bar to SY and explicitly labels its ordinate as percent of Kojic acid. The exact number comes from prose, not digitization. Figure 1 caption reports triplicate experiments and mean ± standard deviation; no numeric SD for the selected prose value is supplied. Its significance concerns the within-experiment groups, not the reactor outcome.",
+          "locator": "Results PCS composition/agitation, p. 2, paragraph beginning The ethanol extract; Methods selection protocol, p. 7; actual Figure 1F and complete caption, p. 2; Abstract p. 1 and concluding summary p. 6.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "For the 5 L airlift concentration-experiment arm with 1% SY-PCS, Results reports tyrosinase inhibition of 81.74% on day 8, followed separately by 86.47% on day 9 and 85.25% on day 10. Only day 8 is selected; it is not relabelled the maximum over the full run. Figure 2F corresponds to the 1% group and labels the outcome as percent of Kojic acid. Exact value and day are transcribed from prose. Graphical error bars and statistical-group letters are present, but no numeric SD is reconstructed. The Abstract and concluding summary report the rounded 81.7% value for this day-8 scale-up result; the native quantity retains the more precise 81.74% printed in Results without replacing either source formulation.",
+          "locator": "Results Optimizing SY-PCS concentration and repeated-batch fermentation, first paragraph, p. 3 (Sec4); actual Figure 2F/caption, p. 3; Abstract p. 1 and concluding summary p. 6; airlift Methods p. 7 and Statistical analysis p. 8.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "Methods describes freeze-dried mycelial extraction with ethanol and solvent fractionation, followed by an in vitro tyrosinase assay using L-DOPA, absorbance at 475 nm and kojic acid as positive control. Equation 1 defines an absorbance-based inhibition calculation. Figures 1E/F and 2D/E/F explicitly label the displayed activity as percent of Kojic acid, with the kojic-acid bar at 100; the main Methods does not separately specify the conversion from Equation 1 to that normalization. Figure 1 caption calls E/F culture filtrates whereas the Methods and associated Results describe mycelial extracts. This material/normalization discrepancy is unresolved. The selected quantities are the source-reported normalized functional assay outcomes, not culture-volume titers, purified-product amounts or clinical effects. Methods reports a 400 µg/mL methanol stock for test samples including kojic acid, whereas the concluding summary names 100 µg/mL kojic acid; those reported bases are not reconciled into a matched final assay concentration or used for a new dilution calculation.",
+          "locator": "Methods Mycelial Extraction and Fractionation and In vitro tyrosinase activity assay, Equation 1, p. 7 (JATS Sec11/Sec12); actual Figure 1E/F axes and full caption, p. 2; actual Figure 2D/E/F axes, p. 3; concluding summary, p. 6; Abstract, p. 1.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "Statistical analysis states that all experiments were performed in triplicate and results were expressed as mean ± SD, with one-way ANOVA followed by Duncan multiple-range tests at p < 0.05. Figure 1 repeats the triplicate/mean-SD statement. These are general experiment-level declarations; the source does not separately establish three independent full 5 L runs for the retained day-8 result. Visible error bars and letters are not converted into numeric uncertainty or a cross-scale test.",
+          "locator": "Methods Statistical analysis, p. 8 (Sec19); complete Figure 1 caption, p. 2; actual Figures 1F/2F, pp. 2–3.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+          "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+          "claim": "The Abstract explicitly describes initial flask activity of 79.78% of kojic acid and states that upscaling to a 5 L bioreactor with 1% SY-PCS elevated it to 81.7% on day 8. The concluding summary repeats those two activity levels, while Results gives the more precise 81.74% on day 8. This supports the authors’ descriptive direction for the selected two actual cultures. The seven-day flask and day-8 airlift have different carrier-loading descriptions and hydrodynamic regimes; the source does not report a matched cross-scale statistical test. The retained comparison does not establish causal volume dependence, equivalence or a new ratio. The unresolved culture-filtrate versus mycelial-extract wording and normalization step remain limitations. Kojic acid is a chemical assay reference, not another organism cultivation condition.",
+          "locator": "Abstract, p. 1; concluding summary, p. 6; Results PCS selection, p. 2 and airlift concentration-experiment outcome, p. 3; Methods selection/airlift/assay sections, p. 7; actual Figures 1F/2F, pp. 2–3.",
+          "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "ATCC 76537 is the source-reported strain label; no external catalogue identity, synonym or genotype was independently established.",
+    "The flask medium is explicitly 100 mL in a 250 mL vessel, plus a separately reported 10% inoculum. No total working volume or absolute inoculum is calculated. The airlift 5 L designation does not separately establish nominal capacity or working fill.",
+    "Four SY-PCS strips in flasks and 1% (w/v) carrier in the airlift are different loading descriptions. The source medium reagent inventory does not establish a complete matched liquid recipe, and no agar addition to liquid cultures is inferred.",
+    "The endpoint is a source-reported functional inhibition assay, normalized in the figures to kojic acid. It is not a culture-volume product titer, compound yield or clinical efficacy; the material wording conflict is retained separately.",
+    "Figure 1 calls the assayed material culture filtrates, while Methods and Results describe mycelial extraction/fractionation. The selected material identity remains source-ambiguous; no unreported conversion, recovery or fraction concentration is supplied.",
+    "Equation 1 supplies an absorbance-based inhibition calculation, whereas Figures 1/2 report percent of Kojic acid. A separate normalization equation is not provided; the plotted normalization is preserved without algebraic correction or recalculation. Methods provides 400 µg/mL sample/KA stock, while the concluding summary names 100 µg/mL KA; no common final assay dose or dilution is reconstructed.",
+    "The source gives general triplicate/mean-SD statements and graphical error bars, but no numeric SD for either retained prose value and no separately explicit independent 5 L batch count. These limits are not converted into uncertainty estimates.",
+    "The flask result follows seven days at 60 rpm; the selected airlift concentration-experiment result is day 8. Its higher day-9 value is excluded, so day 8 is not represented as the full-run maximum.",
+    "The Abstract and concluding summary explicitly describe higher day-8 airlift activity (rounded 81.7%) than flask activity (79.78%); Results gives 81.74%. This directional comparison is descriptive. Within-experiment significance does not establish a cross-scale statistical test, equivalence or isolated volume effect, and the material/normalization gaps remain unresolved.",
+    "Other optimization arms, repeated batches, biomass/productivity calculations, cellular/zebrafish experiments and docking are excluded from native measurements. Supplementary detailed composition and microscopy were not independently assessed."
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "ATCC 76537 is the source-reported strain label; no external catalogue identity, synonym or genotype was independently established."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "atcc76537-sy-pcs-flask-60rpm",
+      "reason": "The flask medium is explicitly 100 mL in a 250 mL vessel, plus a separately reported 10% inoculum. No total working volume or absolute inoculum is calculated. The airlift 5 L designation does not separately establish nominal capacity or working fill."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "atcc76537-sy-pcs-airlift-1pct-concentration-test",
+      "reason": "The flask medium is explicitly 100 mL in a 250 mL vessel, plus a separately reported 10% inoculum. No total working volume or absolute inoculum is calculated. The airlift 5 L designation does not separately establish nominal capacity or working fill."
+    },
+    {
+      "scope": "media",
+      "reason": "Four SY-PCS strips in flasks and 1% (w/v) carrier in the airlift are different loading descriptions. The source medium reagent inventory does not establish a complete matched liquid recipe, and no agar addition to liquid cultures is inferred."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The endpoint is a source-reported functional inhibition assay, normalized in the figures to kojic acid. It is not a culture-volume product titer, compound yield or clinical efficacy; the material wording conflict is retained separately. Figure 1 calls the assayed material culture filtrates, while Methods and Results describe mycelial extraction/fractionation. The selected material identity remains source-ambiguous; no unreported conversion, recovery or fraction concentration is supplied. Equation 1 supplies an absorbance-based inhibition calculation, whereas Figures 1/2 report percent of Kojic acid. A separate normalization equation is not provided; the plotted normalization is preserved without algebraic correction or recalculation. Methods provides 400 µg/mL sample/KA stock, while the concluding summary names 100 µg/mL KA; no common final assay dose or dilution is reconstructed. The source gives general triplicate/mean-SD statements and graphical error bars, but no numeric SD for either retained prose value and no separately explicit independent 5 L batch count. These limits are not converted into uncertainty estimates."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The flask result follows seven days at 60 rpm; the selected airlift concentration-experiment result is day 8. Its higher day-9 value is excluded, so day 8 is not represented as the full-run maximum. The Abstract and concluding summary explicitly describe higher day-8 airlift activity (rounded 81.7%) than flask activity (79.78%); Results gives 81.74%. This directional comparison is descriptive. Within-experiment significance does not establish a cross-scale statistical test, equivalence or isolated volume effect, and the material/normalization gaps remain unresolved."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource mapping was established."
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+      "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+      "claim": "The Materials section explicitly identifies Ganoderma formosanum (ATCC 76537), obtained from ATCC. This record retains the paper label without inferring taxonomy, synonymy or a genotype; the external collection entry has not been independently verified. The paper separately identifies B16-F10 cells and zebrafish used in downstream assays, which are not the production organism.",
+      "locator": "Methods Materials, p. 6 (JATS Sec8); title/Abstract, p. 1.",
+      "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+      "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+      "claim": "The immobilization-selection experiment introduced a 10% (v/v) inoculum into 100 mL of culture medium in 250 mL shake flasks, each with four PCS strips. Cultivation was at 25 °C for seven days at either 120 rpm or 60 rpm. Only the SY-PCS arm at 60 rpm is retained. The 100 mL medium amount is separate from inoculum; no combined working volume or absolute inoculum amount is calculated.",
+      "locator": "Methods Selection and optimization of PCS for immobilization, p. 7 (Sec10); Results PCS composition/agitation, p. 2 (Sec3); actual Figure 1F, p. 2.",
+      "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+      "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+      "claim": "Actual cultivation used a source-designated 5 L airlift bioreactor, inoculated at 10% (v/v), at 25 °C and 1 vvm for ten days. The selected concentration-experiment arm used 1% (w/v) SY-PCS; its day-8 assay outcome is retained. The main text does not separately state working fill, initial-medium or absolute inoculum volume. The 5 L designation is retained without deciding an unstated capacity-versus-fill role. Later medium-replacement batches are distinct and excluded.",
+      "locator": "Methods Airlift bioreactor fermentation and repeated-batch process, p. 7 (Sec13); Results first airlift paragraph and actual Figure 2C/F, p. 3 (Sec4).",
+      "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+      "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+      "claim": "The selected support is SY-PCS, described as containing polypropylene, soybean-hull material and yeast extract. The flask uses four strips; the airlift arm uses 1% (w/v) carrier. These are distinct carrier-loading descriptions and no conversion is made between them. Materials gives a general fungal medium reagent list including glucose, yeast extract, peptone, potato dextrose broth and agar, but a complete condition-specific liquid recipe is not established from that list. No agar content or matched broth composition is inferred.",
+      "locator": "Results PCS discussion, pp. 2–3 (Sec3); Figure 3 caption, p. 4, SY-PCS definition only; Methods Materials, pp. 6–7, PCS preparation/selection and airlift, p. 7.",
+      "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+      "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+      "claim": "Methods describes freeze-dried mycelial extraction with ethanol and solvent fractionation, followed by an in vitro tyrosinase assay using L-DOPA, absorbance at 475 nm and kojic acid as positive control. Equation 1 defines an absorbance-based inhibition calculation. Figures 1E/F and 2D/E/F explicitly label the displayed activity as percent of Kojic acid, with the kojic-acid bar at 100; the main Methods does not separately specify the conversion from Equation 1 to that normalization. Figure 1 caption calls E/F culture filtrates whereas the Methods and associated Results describe mycelial extracts. This material/normalization discrepancy is unresolved. The selected quantities are the source-reported normalized functional assay outcomes, not culture-volume titers, purified-product amounts or clinical effects. Methods reports a 400 µg/mL methanol stock for test samples including kojic acid, whereas the concluding summary names 100 µg/mL kojic acid; those reported bases are not reconciled into a matched final assay concentration or used for a new dilution calculation.",
+      "locator": "Methods Mycelial Extraction and Fractionation and In vitro tyrosinase activity assay, Equation 1, p. 7 (JATS Sec11/Sec12); actual Figure 1E/F axes and full caption, p. 2; actual Figure 2D/E/F axes, p. 3; concluding summary, p. 6; Abstract, p. 1.",
+      "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+      "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+      "claim": "For SY-PCS at 60 rpm, Results reports the strongest tyrosinase inhibition as 79.78% and identifies this condition for subsequent experiments. The selected flask protocol lasted seven days. Figure 1F assigns this bar to SY and explicitly labels its ordinate as percent of Kojic acid. The exact number comes from prose, not digitization. Figure 1 caption reports triplicate experiments and mean ± standard deviation; no numeric SD for the selected prose value is supplied. Its significance concerns the within-experiment groups, not the reactor outcome.",
+      "locator": "Results PCS composition/agitation, p. 2, paragraph beginning The ethanol extract; Methods selection protocol, p. 7; actual Figure 1F and complete caption, p. 2; Abstract p. 1 and concluding summary p. 6.",
+      "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+      "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+      "claim": "For the 5 L airlift concentration-experiment arm with 1% SY-PCS, Results reports tyrosinase inhibition of 81.74% on day 8, followed separately by 86.47% on day 9 and 85.25% on day 10. Only day 8 is selected; it is not relabelled the maximum over the full run. Figure 2F corresponds to the 1% group and labels the outcome as percent of Kojic acid. Exact value and day are transcribed from prose. Graphical error bars and statistical-group letters are present, but no numeric SD is reconstructed. The Abstract and concluding summary report the rounded 81.7% value for this day-8 scale-up result; the native quantity retains the more precise 81.74% printed in Results without replacing either source formulation.",
+      "locator": "Results Optimizing SY-PCS concentration and repeated-batch fermentation, first paragraph, p. 3 (Sec4); actual Figure 2F/caption, p. 3; Abstract p. 1 and concluding summary p. 6; airlift Methods p. 7 and Statistical analysis p. 8.",
+      "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+      "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+      "claim": "Statistical analysis states that all experiments were performed in triplicate and results were expressed as mean ± SD, with one-way ANOVA followed by Duncan multiple-range tests at p < 0.05. Figure 1 repeats the triplicate/mean-SD statement. These are general experiment-level declarations; the source does not separately establish three independent full 5 L runs for the retained day-8 result. Visible error bars and letters are not converted into numeric uncertainty or a cross-scale test.",
+      "locator": "Methods Statistical analysis, p. 8 (Sec19); complete Figure 1 caption, p. 2; actual Figures 1F/2F, pp. 2–3.",
+      "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+      "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+      "claim": "The Abstract explicitly describes initial flask activity of 79.78% of kojic acid and states that upscaling to a 5 L bioreactor with 1% SY-PCS elevated it to 81.7% on day 8. The concluding summary repeats those two activity levels, while Results gives the more precise 81.74% on day 8. This supports the authors’ descriptive direction for the selected two actual cultures. The seven-day flask and day-8 airlift have different carrier-loading descriptions and hydrodynamic regimes; the source does not report a matched cross-scale statistical test. The retained comparison does not establish causal volume dependence, equivalence or a new ratio. The unresolved culture-filtrate versus mycelial-extract wording and normalization step remain limitations. Kojic acid is a chemical assay reference, not another organism cultivation condition.",
+      "locator": "Abstract, p. 1; concluding summary, p. 6; Results PCS selection, p. 2 and airlift concentration-experiment outcome, p. 3; Methods selection/airlift/assay sections, p. 7; actual Figures 1F/2F, pp. 2–3.",
+      "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+      "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+      "claim": "The native record excludes the other carrier/agitation arms, reactor control and 0.5% arms, later repeated batches, biomass values, productivity-weighted inhibition calculation, cellular/zebrafish effects, chemical annotations and docking predictions. In particular the reported later 2.7-fold production-efficiency result is not a cross-scale biomass or product-yield measurement and is not assigned to the selected concentration-experiment endpoint.",
+      "locator": "Results Sec3–Sec6; Methods airlift protocol (Sec13), Equation 2; Figures 2G–I, 3 and 4; Abstract.",
+      "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41538-025-00608-3",
+      "title": "Hsieh et al. (2025). Sustainable repeated-batch fermentation of immobilized Ganoderma formosanum for enhanced production of anti-melanogenic bioactive compounds",
+      "claim": "The article DOI, title and G. formosanum identity match the versioned NLM original. Its article-specific licence is Creative Commons Attribution-NonCommercial-NoDerivatives 4.0. This record preserves factual observations with citation; original source files remain outside the repository. Local source registration and a pending transport receipt do not establish successful provider publication.",
+      "locator": "Original title/DOI p. 1; article-specific Open Access notice and licence annotations p. 9; versioned NLM provider metadata PMC12638983.1.",
+      "source_license": "CC BY-NC-ND 4.0; article-specific Open Access notice, https://creativecommons.org/licenses/by-nc-nd/4.0/. Original article and its factual scientific claims are separately attributed; no adapted source images are distributed."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T17:22:09Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate ATCC76537 functional-assay scale transfer",
+      "history_file": "history/records/ganoderma-formosanum-atcc76537-tyrosinase-inhibition-scale-transfer/2026-12-13T172209Z-codex-discover-yeast-fungal-27238c.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T17:36:33Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Clarify actual applied CREATE provenance for issue 51",
+      "history_file": "history/records/ganoderma-formosanum-atcc76537-tyrosinase-inhibition-scale-transfer/2026-12-13T173633Z-codex-researcher-2b7cb9.yaml"
+    }
+  ]
+}
