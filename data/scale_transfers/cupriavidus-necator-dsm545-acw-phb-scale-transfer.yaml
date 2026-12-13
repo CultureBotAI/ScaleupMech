@@ -1,0 +1,824 @@
+{
+  "id": "ScaleupMech:cupriavidus-necator-dsm545-acw-phb-scale-transfer",
+  "name": "Cupriavidus necator DSM545 acid-casein-whey PHB cultivation scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Observed50mL flask,200mL reactor and500mL reactor cultures of the reported DSM545 strain on acid casein whey. Article PHB means, maxima and plateau remain separate; the deposited500mL mean is a distinct source summary. Unequal timepoints, control changes, working-volume wording and article/workbook discrepancies limit interpretation.",
+  "organism": {
+    "reported_name": "Cupriavidus necator",
+    "strain_label": "DSM545",
+    "strain_identifier": "DSM545",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3168/jds.2025-27227",
+        "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+        "claim": "The experimental organism is explicitly Cupriavidus necator DSM545, one of five strains obtained from the Leibniz Institute DSMZ culture collection. DSM545 is retained as reported; no additional taxonomy mapping, accession synonym or strain equivalence is inferred.",
+        "locator": "Materials and Methods, Bacterial Strains and Culture Conditions, p.6049 (PDF page3)",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Selected observed batch cultivation arms for cell-associated PHB production on ACW. Other strains, salty whey and minimal-salts controls, proposed optimization and downstream material properties are outside this record.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3168/jds.2025-27227",
+        "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+        "claim": "The selected substrate is acid casein whey (ACW) supplied by local dairy processors in Ireland. Whey was adjusted to pH7.0, centrifuged and filtered; the authors report that autoclaving caused precipitation and destabilization. The minimal salt medium and salty whey arms are separate controls/substrates and are not assigned to these selected ACW fermentations. Run-specific batch identity and composition matching across scales are not established.",
+        "locator": "Materials and Methods, Whey Processing, p.6050; Strain Screening and Flask Fermentation, pp.6053–6054; Discussion, whey batch-variability paragraph, p.6057",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3168/jds.2025-27227",
+        "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+        "claim": "The paper explicitly selects DSM545/ACW for scale-up from50mL flasks to200mL and500mL batch cultures. It describes the200mL PHB plateau as lower than the flask result and states in Discussion that scale-up produced lower PHB yields than smaller batch fermentations. Oxygen transfer, mixing and substrate availability are proposed explanations, not measured causal effects. The selected runs differ in sampling duration and physical/pH-control context.",
+        "locator": "Introduction, final paragraph, p.6049; Results, Strain Screening and Flask Fermentation and Batch Fermentation and Sugar Utilization, pp.6053–6054; Discussion, scale-up paragraph, p.6057",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3168/jds.2025-27227",
+        "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+        "claim": "PHB is extracted from washed cell pellets and quantified gravimetrically after drying. The printed formula subtracts the empty-vial mass from the vial-plus-dry-PHB mass, while reported results use g/L and the word yield. The printed equation does not explicitly show normalization to culture volume. The retained g/L values are source-reported cell-associated PHB concentrations, not substrate-consumed yields, dry-biomass fractions, extracellular secretion titers or newly calculated production rates.",
+        "locator": "Materials and Methods, PHB Extraction and Quantification, pp.6051–6052, including displayed equation",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "flask-acw-50ml",
+      "name": "DSM545 ACW50mL flask culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "48h screen at30°C and150rpm in screwcap baffled flasks;2% overnight inoculation is reported without an inferred absolute dose.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "mL",
+            "basis": "Reported Erlenmeyer flask size; distinct from50mL actual culture.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3168/jds.2025-27227",
+                "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+                "claim": "Screening used 50-mL culture volumes in a250-mL screwcap baffled Erlenmeyer flask, inoculated with2% overnight culture and incubated at30°C and150rpm for48h. The absolute inoculum volume is not calculated. Figure1 identifies the48h observations and biological triplicates with mean±SD.",
+                "locator": "Materials and Methods, Shake Flask Fermentations, p.6050; Figure1 caption, p.6050",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "mL",
+            "basis": "Explicit culture volume in the flask screening experiment.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3168/jds.2025-27227",
+                "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+                "claim": "Screening used 50-mL culture volumes in a250-mL screwcap baffled Erlenmeyer flask, inoculated with2% overnight culture and incubated at30°C and150rpm for48h. The absolute inoculum volume is not calculated. Figure1 identifies the48h observations and biological triplicates with mean±SD.",
+                "locator": "Materials and Methods, Shake Flask Fermentations, p.6050; Figure1 caption, p.6050",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Acid casein whey (ACW), pH-adjusted, centrifuged and filtered; run-specific substrate batch matching is unreported.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "The selected substrate is acid casein whey (ACW) supplied by local dairy processors in Ireland. Whey was adjusted to pH7.0, centrifuged and filtered; the authors report that autoclaving caused precipitation and destabilization. The minimal salt medium and salty whey arms are separate controls/substrates and are not assigned to these selected ACW fermentations. Run-specific batch identity and composition matching across scales are not established.",
+            "locator": "Materials and Methods, Whey Processing, p.6050; Strain Screening and Flask Fermentation, pp.6053–6054; Discussion, whey batch-variability paragraph, p.6057",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "Screening used 50-mL culture volumes in a250-mL screwcap baffled Erlenmeyer flask, inoculated with2% overnight culture and incubated at30°C and150rpm for48h. The absolute inoculum volume is not calculated. Figure1 identifies the48h observations and biological triplicates with mean±SD.",
+          "locator": "Materials and Methods, Shake Flask Fermentations, p.6050; Figure1 caption, p.6050",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "The selected substrate is acid casein whey (ACW) supplied by local dairy processors in Ireland. Whey was adjusted to pH7.0, centrifuged and filtered; the authors report that autoclaving caused precipitation and destabilization. The minimal salt medium and salty whey arms are separate controls/substrates and are not assigned to these selected ACW fermentations. Run-specific batch identity and composition matching across scales are not established.",
+          "locator": "Materials and Methods, Whey Processing, p.6050; Strain Screening and Flask Fermentation, pp.6053–6054; Discussion, whey batch-variability paragraph, p.6057",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "PHB is extracted from washed cell pellets and quantified gravimetrically after drying. The printed formula subtracts the empty-vial mass from the vial-plus-dry-PHB mass, while reported results use g/L and the word yield. The printed equation does not explicitly show normalization to culture volume. The retained g/L values are source-reported cell-associated PHB concentrations, not substrate-consumed yields, dry-biomass fractions, extracellular secretion titers or newly calculated production rates.",
+          "locator": "Materials and Methods, PHB Extraction and Quantification, pp.6051–6052, including displayed equation",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "All experiments are described as biological triplicates with mean±SD; source graphs show SD. The statistical methods mention paired tests and adjusted P-values, but do not establish a matched between-scale significance test for these selected concentration summaries. A prose maximum and a triplicate mean are different statistics.",
+          "locator": "Materials and Methods, Statistical Analysis, p.6052; Figures1–3 captions",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "reactor-acw-200ml",
+      "name": "DSM545 ACW200mL working-volume batch",
+      "kind": "OBSERVED_CULTURE",
+      "description": "MiniBios-controlled batch at30°C,150rpm,pH7.0 and no external aeration. Methods specify48h protocol; selected PHB plateau is supported at24/30h.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "mL",
+            "basis": "Reported Applikon vessel size, separate from working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3168/jds.2025-27227",
+                "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+                "claim": "The first scale-up used a250-mL Applikon bioreactor vessel with200-mL working volume and MiniBios control, pH7.0 maintained using1M NaOH/HCl,150rpm,30°C and no external aeration. The stated protocol lasted48h with6h sampling, whereas the selected DSM545 PHB plateau is associated with the24/30h observations, not an asserted48h endpoint.",
+                "locator": "Materials and Methods, Scale-Up Fermentations, first paragraph, p.6050; Results, Batch Fermentation and Sugar Utilization, first paragraph, p.6054; Figure2a–c and caption, p.6051",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "200",
+            "qualifier": "REPORTED",
+            "value": 200,
+            "unit": "mL",
+            "basis": "Explicit working volume of the first reactor culture.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3168/jds.2025-27227",
+                "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+                "claim": "The first scale-up used a250-mL Applikon bioreactor vessel with200-mL working volume and MiniBios control, pH7.0 maintained using1M NaOH/HCl,150rpm,30°C and no external aeration. The stated protocol lasted48h with6h sampling, whereas the selected DSM545 PHB plateau is associated with the24/30h observations, not an asserted48h endpoint.",
+                "locator": "Materials and Methods, Scale-Up Fermentations, first paragraph, p.6050; Results, Batch Fermentation and Sugar Utilization, first paragraph, p.6054; Figure2a–c and caption, p.6051",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Acid casein whey (ACW), pH-adjusted, centrifuged and filtered; run-specific substrate batch matching is unreported.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "The selected substrate is acid casein whey (ACW) supplied by local dairy processors in Ireland. Whey was adjusted to pH7.0, centrifuged and filtered; the authors report that autoclaving caused precipitation and destabilization. The minimal salt medium and salty whey arms are separate controls/substrates and are not assigned to these selected ACW fermentations. Run-specific batch identity and composition matching across scales are not established.",
+            "locator": "Materials and Methods, Whey Processing, p.6050; Strain Screening and Flask Fermentation, pp.6053–6054; Discussion, whey batch-variability paragraph, p.6057",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "The first scale-up used a250-mL Applikon bioreactor vessel with200-mL working volume and MiniBios control, pH7.0 maintained using1M NaOH/HCl,150rpm,30°C and no external aeration. The stated protocol lasted48h with6h sampling, whereas the selected DSM545 PHB plateau is associated with the24/30h observations, not an asserted48h endpoint.",
+          "locator": "Materials and Methods, Scale-Up Fermentations, first paragraph, p.6050; Results, Batch Fermentation and Sugar Utilization, first paragraph, p.6054; Figure2a–c and caption, p.6051",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "The selected substrate is acid casein whey (ACW) supplied by local dairy processors in Ireland. Whey was adjusted to pH7.0, centrifuged and filtered; the authors report that autoclaving caused precipitation and destabilization. The minimal salt medium and salty whey arms are separate controls/substrates and are not assigned to these selected ACW fermentations. Run-specific batch identity and composition matching across scales are not established.",
+          "locator": "Materials and Methods, Whey Processing, p.6050; Strain Screening and Flask Fermentation, pp.6053–6054; Discussion, whey batch-variability paragraph, p.6057",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "PHB is extracted from washed cell pellets and quantified gravimetrically after drying. The printed formula subtracts the empty-vial mass from the vial-plus-dry-PHB mass, while reported results use g/L and the word yield. The printed equation does not explicitly show normalization to culture volume. The retained g/L values are source-reported cell-associated PHB concentrations, not substrate-consumed yields, dry-biomass fractions, extracellular secretion titers or newly calculated production rates.",
+          "locator": "Materials and Methods, PHB Extraction and Quantification, pp.6051–6052, including displayed equation",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "All experiments are described as biological triplicates with mean±SD; source graphs show SD. The statistical methods mention paired tests and adjusted P-values, but do not establish a matched between-scale significance test for these selected concentration summaries. A prose maximum and a triplicate mean are different statistics.",
+          "locator": "Materials and Methods, Statistical Analysis, p.6052; Figures1–3 captions",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "reactor-acw-500ml",
+      "name": "DSM545 ACW500mL working-volume batch",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Selected24h culture at30°C,250rpm andpH7.0 in the EZ2-controlled vessel. Figure3 identifies500mL working volume; Methods also describes the vessel as2L working volume. That unresolved wording is retained without a nominal-volume reinterpretation or invented second component.",
+      "volumes": [
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "500",
+            "qualifier": "REPORTED",
+            "value": 500,
+            "unit": "mL",
+            "basis": "Explicit working volume in Figure3 caption. The contradictory Methods vessel description of2L working volume is retained in evidence/limitations and is not a second typed fill amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3168/jds.2025-27227",
+                "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+                "claim": "Further scale-up used500-mL volumes of ACW in an Applikon vessel described in Methods as having a2-L working volume, connected to EZ2 control. Figure3 instead expressly labels500mL working volume for the selected24h DSM545 culture. The2L working-volume wording is preserved as an unresolved vessel-description conflict and is not relabeled nominal capacity or added to500mL. Methods report pH7.0 with3M NaOH/HCl,250rpm and30°C; a selected500mL aeration rate is not supplied in this passage.",
+                "locator": "Materials and Methods, Scale-Up Fermentations, second paragraph spanning pp.6050–6051; Figure3 caption, p.6052",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Acid casein whey (ACW), pH-adjusted, centrifuged and filtered; run-specific substrate batch matching is unreported.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "The selected substrate is acid casein whey (ACW) supplied by local dairy processors in Ireland. Whey was adjusted to pH7.0, centrifuged and filtered; the authors report that autoclaving caused precipitation and destabilization. The minimal salt medium and salty whey arms are separate controls/substrates and are not assigned to these selected ACW fermentations. Run-specific batch identity and composition matching across scales are not established.",
+            "locator": "Materials and Methods, Whey Processing, p.6050; Strain Screening and Flask Fermentation, pp.6053–6054; Discussion, whey batch-variability paragraph, p.6057",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "Further scale-up used500-mL volumes of ACW in an Applikon vessel described in Methods as having a2-L working volume, connected to EZ2 control. Figure3 instead expressly labels500mL working volume for the selected24h DSM545 culture. The2L working-volume wording is preserved as an unresolved vessel-description conflict and is not relabeled nominal capacity or added to500mL. Methods report pH7.0 with3M NaOH/HCl,250rpm and30°C; a selected500mL aeration rate is not supplied in this passage.",
+          "locator": "Materials and Methods, Scale-Up Fermentations, second paragraph spanning pp.6050–6051; Figure3 caption, p.6052",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "The selected substrate is acid casein whey (ACW) supplied by local dairy processors in Ireland. Whey was adjusted to pH7.0, centrifuged and filtered; the authors report that autoclaving caused precipitation and destabilization. The minimal salt medium and salty whey arms are separate controls/substrates and are not assigned to these selected ACW fermentations. Run-specific batch identity and composition matching across scales are not established.",
+          "locator": "Materials and Methods, Whey Processing, p.6050; Strain Screening and Flask Fermentation, pp.6053–6054; Discussion, whey batch-variability paragraph, p.6057",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "PHB is extracted from washed cell pellets and quantified gravimetrically after drying. The printed formula subtracts the empty-vial mass from the vial-plus-dry-PHB mass, while reported results use g/L and the word yield. The printed equation does not explicitly show normalization to culture volume. The retained g/L values are source-reported cell-associated PHB concentrations, not substrate-consumed yields, dry-biomass fractions, extracellular secretion titers or newly calculated production rates.",
+          "locator": "Materials and Methods, PHB Extraction and Quantification, pp.6051–6052, including displayed equation",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "All experiments are described as biological triplicates with mean±SD; source graphs show SD. The statistical methods mention paired tests and adjusted P-values, but do not establish a matched between-scale significance test for these selected concentration summaries. A prose maximum and a triplicate mean are different statistics.",
+          "locator": "Materials and Methods, Statistical Analysis, p.6052; Figures1–3 captions",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "flask-article-mean-phb",
+      "condition_id": "flask-acw-50ml",
+      "endpoint": "TITER",
+      "name": "Article PHB concentration",
+      "quantity": {
+        "reported_value": "0.30",
+        "qualifier": "REPORTED",
+        "value": 0.3,
+        "unit": "g/L",
+        "basis": "Source-reported concentration of extracted cell-associated PHB per litre, called yield in the source; the printed gravimetric equation omits the explicit volume-normalization step. No substrate-consumed or biomass-normalized denominator is inferred. Article average, distinct from its maximum and from the inconsistent workbook summary. No numeric SD is assigned.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "For DSM545 grown in ACW, the48h flask results report average PHB0.30g/L and maximum0.34g/L. These are distinct reported summaries; the maximum is not an error interval or an inferred peak time. Actual Figure1c presents the biological-triplicate means and error bars.",
+            "locator": "Results, Strain Screening and Flask Fermentation, last paragraph on p.6053 continuing onto p.6054; Figure1c and caption, p.6050",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://ndownloader.figshare.com/files/62023774",
+            "title": "Surana et al. Supplementary Files, Figshare deposit version1 (10.6084/m9.figshare.31373722.v1).",
+            "claim": "The50mL workbook has an ACW section and DSM545 row13 with T48 replicate headers. Its summary cellF13 stores0.30666666666666664, displayed0.31, whereas the article reports average0.30g/L. The summary headerF11 is literally Average OD despite the PHB worksheet/section. This discrepancy is retained as context, not silently corrected or promoted to an additional unambiguous PHB measurement.",
+            "locator": "Original file62023774, PHB_50mL!A10:G13 and styles numFmtId2",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "PHB is extracted from washed cell pellets and quantified gravimetrically after drying. The printed formula subtracts the empty-vial mass from the vial-plus-dry-PHB mass, while reported results use g/L and the word yield. The printed equation does not explicitly show normalization to culture volume. The retained g/L values are source-reported cell-associated PHB concentrations, not substrate-consumed yields, dry-biomass fractions, extracellular secretion titers or newly calculated production rates.",
+            "locator": "Materials and Methods, PHB Extraction and Quantification, pp.6051–6052, including displayed equation",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "All experiments are described as biological triplicates with mean±SD; source graphs show SD. The statistical methods mention paired tests and adjusted P-values, but do not establish a matched between-scale significance test for these selected concentration summaries. A prose maximum and a triplicate mean are different statistics.",
+            "locator": "Materials and Methods, Statistical Analysis, p.6052; Figures1–3 captions",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "48h flask screen; Figure1 caption binds the source endpoint."
+    },
+    {
+      "measurement_id": "flask-article-maximum-phb",
+      "condition_id": "flask-acw-50ml",
+      "endpoint": "TITER",
+      "name": "Article maximum PHB concentration",
+      "quantity": {
+        "reported_value": "0.34",
+        "qualifier": "REPORTED",
+        "value": 0.34,
+        "unit": "g/L",
+        "basis": "Source-reported concentration of extracted cell-associated PHB per litre, called yield in the source; the printed gravimetric equation omits the explicit volume-normalization step. No substrate-consumed or biomass-normalized denominator is inferred. Reported maximum, not a triplicate mean, SD or newly inferred timecourse peak.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "For DSM545 grown in ACW, the48h flask results report average PHB0.30g/L and maximum0.34g/L. These are distinct reported summaries; the maximum is not an error interval or an inferred peak time. Actual Figure1c presents the biological-triplicate means and error bars.",
+            "locator": "Results, Strain Screening and Flask Fermentation, last paragraph on p.6053 continuing onto p.6054; Figure1c and caption, p.6050",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "PHB is extracted from washed cell pellets and quantified gravimetrically after drying. The printed formula subtracts the empty-vial mass from the vial-plus-dry-PHB mass, while reported results use g/L and the word yield. The printed equation does not explicitly show normalization to culture volume. The retained g/L values are source-reported cell-associated PHB concentrations, not substrate-consumed yields, dry-biomass fractions, extracellular secretion titers or newly calculated production rates.",
+            "locator": "Materials and Methods, PHB Extraction and Quantification, pp.6051–6052, including displayed equation",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "All experiments are described as biological triplicates with mean±SD; source graphs show SD. The statistical methods mention paired tests and adjusted P-values, but do not establish a matched between-scale significance test for these selected concentration summaries. A prose maximum and a triplicate mean are different statistics.",
+            "locator": "Materials and Methods, Statistical Analysis, p.6052; Figures1–3 captions",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "48h flask screen; maximum reported separately from average in the Results."
+    },
+    {
+      "measurement_id": "reactor200-article-plateau-phb",
+      "condition_id": "reactor-acw-200ml",
+      "endpoint": "TITER",
+      "name": "Article PHB concentration",
+      "quantity": {
+        "reported_value": "0.19",
+        "qualifier": "REPORTED",
+        "value": 0.19,
+        "unit": "g/L",
+        "basis": "Source-reported concentration of extracted cell-associated PHB per litre, called yield in the source; the printed gravimetric equation omits the explicit volume-normalization step. No substrate-consumed or biomass-normalized denominator is inferred. Reported plateau; no error interval is inferred from Figure2.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "In200-mL ACW cultures DSM545 reached stationary phase by24h and PHB accumulation plateaued at0.19g/L, explicitly described as lower than in flasks. Actual Figure2a–c shows the selected trajectory through30h. The prose plateau is retained without assigning a48h measurement or extracting a numerical error interval from the graphic.",
+            "locator": "Results, Batch Fermentation and Sugar Utilization, first paragraph, p.6054; actual Figure2a–c and caption, p.6051",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://ndownloader.figshare.com/files/62023777",
+            "title": "Surana et al. Supplementary Files, Figshare deposit version1 (10.6084/m9.figshare.31373722.v1).",
+            "claim": "The original200mL ACW workbook identifies DSM545 and names its PHB mean column. PHB_200mL rows7 and8 give times24 and30, each with stored average0.19333333333333336, displayed0.19. This supports the two sampled plateau times without inventing a48h result or recalculating the mean.",
+            "locator": "Original file62023777, PHB_200mL!A1:F2 and A7:F8",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "PHB is extracted from washed cell pellets and quantified gravimetrically after drying. The printed formula subtracts the empty-vial mass from the vial-plus-dry-PHB mass, while reported results use g/L and the word yield. The printed equation does not explicitly show normalization to culture volume. The retained g/L values are source-reported cell-associated PHB concentrations, not substrate-consumed yields, dry-biomass fractions, extracellular secretion titers or newly calculated production rates.",
+            "locator": "Materials and Methods, PHB Extraction and Quantification, pp.6051–6052, including displayed equation",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "All experiments are described as biological triplicates with mean±SD; source graphs show SD. The statistical methods mention paired tests and adjusted P-values, but do not establish a matched between-scale significance test for these selected concentration summaries. A prose maximum and a triplicate mean are different statistics.",
+            "locator": "Materials and Methods, Statistical Analysis, p.6052; Figures1–3 captions",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Prose associates stationary phase with24h; deposited PHB means are the same displayed0.19 at24h and30h. This is not assigned to the Methods48h protocol endpoint."
+    },
+    {
+      "measurement_id": "reactor500-article-mean-phb",
+      "condition_id": "reactor-acw-500ml",
+      "endpoint": "TITER",
+      "name": "Article PHB concentration",
+      "quantity": {
+        "reported_value": "0.24",
+        "qualifier": "REPORTED",
+        "value": 0.24,
+        "unit": "g/L",
+        "basis": "Source-reported concentration of extracted cell-associated PHB per litre, called yield in the source; the printed gravimetric equation omits the explicit volume-normalization step. No substrate-consumed or biomass-normalized denominator is inferred. Article triplicate average retained despite the distinct workbook mean0.25; workbook SD is not attached to this article literal.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "The500-mL DSM545/ACW results report maximum PHB concentration0.30g/L and average0.24g/L across triplicates. Data collection focused on24h; the separately mentioned48h supplemental run is not substituted. The paragraph cross-references PHB toFigure3a and growth/CDW to3b, although Figure3a is the growth panel and3b contains PHB/CDW. The article literals remain distinct from the deposited workbook mean.",
+            "locator": "Results,500-mL Scale-Up Fermentations, first paragraph, p.6054; Figure3 and caption, p.6052",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://ndownloader.figshare.com/files/62023786",
+            "title": "Surana et al. Supplementary Files, Figshare deposit version1 (10.6084/m9.figshare.31373722.v1).",
+            "claim": "The original500mL workbook identifies Acid casein whey_DSM545. PHB_500mL_ACW row7 gives time24, PHB replicate displays0.22,0.30 and0.22g/L, Average PHB0.25g/L and stdev0.05. E7 stores0.24666666666662426 and F7 stores0.046188021535127854, with0.00 display formatting. These are stored source values, not curator calculations. The displayed mean differs from the article0.24g/L; its SD belongs to the workbook mean.",
+            "locator": "Original file62023786, PHB_500mL_ACW!A1:F2 and A7:F7; workbook styles numFmtId2; OD_500 mL_ACW time header",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "PHB is extracted from washed cell pellets and quantified gravimetrically after drying. The printed formula subtracts the empty-vial mass from the vial-plus-dry-PHB mass, while reported results use g/L and the word yield. The printed equation does not explicitly show normalization to culture volume. The retained g/L values are source-reported cell-associated PHB concentrations, not substrate-consumed yields, dry-biomass fractions, extracellular secretion titers or newly calculated production rates.",
+            "locator": "Materials and Methods, PHB Extraction and Quantification, pp.6051–6052, including displayed equation",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "All experiments are described as biological triplicates with mean±SD; source graphs show SD. The statistical methods mention paired tests and adjusted P-values, but do not establish a matched between-scale significance test for these selected concentration summaries. A prose maximum and a triplicate mean are different statistics.",
+            "locator": "Materials and Methods, Statistical Analysis, p.6052; Figures1–3 captions",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Selected24h500mL run. The prose does not separately timestamp its summary; workbook24h values provide separate source context rather than a replacement."
+    },
+    {
+      "measurement_id": "reactor500-article-maximum-phb",
+      "condition_id": "reactor-acw-500ml",
+      "endpoint": "TITER",
+      "name": "Article maximum PHB concentration",
+      "quantity": {
+        "reported_value": "0.30",
+        "qualifier": "REPORTED",
+        "value": 0.3,
+        "unit": "g/L",
+        "basis": "Source-reported concentration of extracted cell-associated PHB per litre, called yield in the source; the printed gravimetric equation omits the explicit volume-normalization step. No substrate-consumed or biomass-normalized denominator is inferred. Reported maximum, separate from both source means.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "The500-mL DSM545/ACW results report maximum PHB concentration0.30g/L and average0.24g/L across triplicates. Data collection focused on24h; the separately mentioned48h supplemental run is not substituted. The paragraph cross-references PHB toFigure3a and growth/CDW to3b, although Figure3a is the growth panel and3b contains PHB/CDW. The article literals remain distinct from the deposited workbook mean.",
+            "locator": "Results,500-mL Scale-Up Fermentations, first paragraph, p.6054; Figure3 and caption, p.6052",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://ndownloader.figshare.com/files/62023786",
+            "title": "Surana et al. Supplementary Files, Figshare deposit version1 (10.6084/m9.figshare.31373722.v1).",
+            "claim": "The original500mL workbook identifies Acid casein whey_DSM545. PHB_500mL_ACW row7 gives time24, PHB replicate displays0.22,0.30 and0.22g/L, Average PHB0.25g/L and stdev0.05. E7 stores0.24666666666662426 and F7 stores0.046188021535127854, with0.00 display formatting. These are stored source values, not curator calculations. The displayed mean differs from the article0.24g/L; its SD belongs to the workbook mean.",
+            "locator": "Original file62023786, PHB_500mL_ACW!A1:F2 and A7:F7; workbook styles numFmtId2; OD_500 mL_ACW time header",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "PHB is extracted from washed cell pellets and quantified gravimetrically after drying. The printed formula subtracts the empty-vial mass from the vial-plus-dry-PHB mass, while reported results use g/L and the word yield. The printed equation does not explicitly show normalization to culture volume. The retained g/L values are source-reported cell-associated PHB concentrations, not substrate-consumed yields, dry-biomass fractions, extracellular secretion titers or newly calculated production rates.",
+            "locator": "Materials and Methods, PHB Extraction and Quantification, pp.6051–6052, including displayed equation",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "All experiments are described as biological triplicates with mean±SD; source graphs show SD. The statistical methods mention paired tests and adjusted P-values, but do not establish a matched between-scale significance test for these selected concentration summaries. A prose maximum and a triplicate mean are different statistics.",
+            "locator": "Materials and Methods, Statistical Analysis, p.6052; Figures1–3 captions",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Selected24h500mL run; the article maximum is not silently treated as a mean. The deposited PHB row24h contains a replicate displayed0.30."
+    },
+    {
+      "measurement_id": "reactor500-workbook-mean-phb",
+      "condition_id": "reactor-acw-500ml",
+      "endpoint": "TITER",
+      "name": "Deposited24h PHB mean and SD",
+      "quantity": {
+        "reported_value": "0.25",
+        "qualifier": "REPORTED",
+        "value": 0.25,
+        "unit": "g/L",
+        "basis": "Source-reported concentration of extracted cell-associated PHB per litre, called yield in the source; the printed gravimetric equation omits the explicit volume-normalization step. No substrate-consumed or biomass-normalized denominator is inferred. Displayed workbook Average PHB and stdev pair; no recalculation. Stored mean0.24666666666662426 and SD0.046188021535127854 display with two decimal places. Distinct from article0.24.",
+        "evidence": [
+          {
+            "reference": "https://ndownloader.figshare.com/files/62023786",
+            "title": "Surana et al. Supplementary Files, Figshare deposit version1 (10.6084/m9.figshare.31373722.v1).",
+            "claim": "The original500mL workbook identifies Acid casein whey_DSM545. PHB_500mL_ACW row7 gives time24, PHB replicate displays0.22,0.30 and0.22g/L, Average PHB0.25g/L and stdev0.05. E7 stores0.24666666666662426 and F7 stores0.046188021535127854, with0.00 display formatting. These are stored source values, not curator calculations. The displayed mean differs from the article0.24g/L; its SD belongs to the workbook mean.",
+            "locator": "Original file62023786, PHB_500mL_ACW!A1:F2 and A7:F7; workbook styles numFmtId2; OD_500 mL_ACW time header",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "PHB is extracted from washed cell pellets and quantified gravimetrically after drying. The printed formula subtracts the empty-vial mass from the vial-plus-dry-PHB mass, while reported results use g/L and the word yield. The printed equation does not explicitly show normalization to culture volume. The retained g/L values are source-reported cell-associated PHB concentrations, not substrate-consumed yields, dry-biomass fractions, extracellular secretion titers or newly calculated production rates.",
+            "locator": "Materials and Methods, PHB Extraction and Quantification, pp.6051–6052, including displayed equation",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3168/jds.2025-27227",
+            "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+            "claim": "All experiments are described as biological triplicates with mean±SD; source graphs show SD. The statistical methods mention paired tests and adjusted P-values, but do not establish a matched between-scale significance test for these selected concentration summaries. A prose maximum and a triplicate mean are different statistics.",
+            "locator": "Materials and Methods, Statistical Analysis, p.6052; Figures1–3 captions",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "PHB_500mL_ACW row7 explicitly identifies time24; the matched OD time header and article Figure3 identify hours."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "flask-to-reactor200",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "flask-acw-50ml",
+        "reactor-acw-200ml"
+      ],
+      "measurement_ids": [
+        "flask-article-mean-phb",
+        "reactor200-article-plateau-phb"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Same reported DSM545 strain, ACW substrate category and gravimetric PHB workflow, within the source’s explicit observed scale-up series. The source explicitly calls the reactor plateau lower than flask PHB. The48h flask average is compared with a24/30h plateau rather than a matched-time endpoint; no source numerical SD or between-scale significance is imposed. Vessel geometry and pH control differ;500mL also changes agitation, and run-specific ACW batch matching is unresolved.",
+      "interpretation": "Retain the source-reported lower concentration outcome with its sampling, summary-statistic and process-control limits. No ratio, matched-time effect, significance test or volume-only cause is inferred.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "The paper explicitly selects DSM545/ACW for scale-up from50mL flasks to200mL and500mL batch cultures. It describes the200mL PHB plateau as lower than the flask result and states in Discussion that scale-up produced lower PHB yields than smaller batch fermentations. Oxygen transfer, mixing and substrate availability are proposed explanations, not measured causal effects. The selected runs differ in sampling duration and physical/pH-control context.",
+          "locator": "Introduction, final paragraph, p.6049; Results, Strain Screening and Flask Fermentation and Batch Fermentation and Sugar Utilization, pp.6053–6054; Discussion, scale-up paragraph, p.6057",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "For DSM545 grown in ACW, the48h flask results report average PHB0.30g/L and maximum0.34g/L. These are distinct reported summaries; the maximum is not an error interval or an inferred peak time. Actual Figure1c presents the biological-triplicate means and error bars.",
+          "locator": "Results, Strain Screening and Flask Fermentation, last paragraph on p.6053 continuing onto p.6054; Figure1c and caption, p.6050",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "In200-mL ACW cultures DSM545 reached stationary phase by24h and PHB accumulation plateaued at0.19g/L, explicitly described as lower than in flasks. Actual Figure2a–c shows the selected trajectory through30h. The prose plateau is retained without assigning a48h measurement or extracting a numerical error interval from the graphic.",
+          "locator": "Results, Batch Fermentation and Sugar Utilization, first paragraph, p.6054; actual Figure2a–c and caption, p.6051",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "PHB is extracted from washed cell pellets and quantified gravimetrically after drying. The printed formula subtracts the empty-vial mass from the vial-plus-dry-PHB mass, while reported results use g/L and the word yield. The printed equation does not explicitly show normalization to culture volume. The retained g/L values are source-reported cell-associated PHB concentrations, not substrate-consumed yields, dry-biomass fractions, extracellular secretion titers or newly calculated production rates.",
+          "locator": "Materials and Methods, PHB Extraction and Quantification, pp.6051–6052, including displayed equation",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "All experiments are described as biological triplicates with mean±SD; source graphs show SD. The statistical methods mention paired tests and adjusted P-values, but do not establish a matched between-scale significance test for these selected concentration summaries. A prose maximum and a triplicate mean are different statistics.",
+          "locator": "Materials and Methods, Statistical Analysis, p.6052; Figures1–3 captions",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "The selected substrate is acid casein whey (ACW) supplied by local dairy processors in Ireland. Whey was adjusted to pH7.0, centrifuged and filtered; the authors report that autoclaving caused precipitation and destabilization. The minimal salt medium and salty whey arms are separate controls/substrates and are not assigned to these selected ACW fermentations. Run-specific batch identity and composition matching across scales are not established.",
+          "locator": "Materials and Methods, Whey Processing, p.6050; Strain Screening and Flask Fermentation, pp.6053–6054; Discussion, whey batch-variability paragraph, p.6057",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "flask-to-reactor500",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "flask-acw-50ml",
+        "reactor-acw-500ml"
+      ],
+      "measurement_ids": [
+        "flask-article-mean-phb",
+        "reactor500-article-mean-phb"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Same reported DSM545 strain, ACW substrate category and gravimetric PHB workflow, within the source’s explicit observed scale-up series. The article-selected means are kept on their own source basis and the authors describe lower PHB yields on scale-up. Flask48h and selected reactor24h are unequal; the conflicting deposited average is separately retained and is not substituted into this comparison. Vessel geometry and pH control differ;500mL also changes agitation, and run-specific ACW batch matching is unresolved.",
+      "interpretation": "Retain the source-reported lower concentration outcome with its sampling, summary-statistic and process-control limits. No ratio, matched-time effect, significance test or volume-only cause is inferred.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "The paper explicitly selects DSM545/ACW for scale-up from50mL flasks to200mL and500mL batch cultures. It describes the200mL PHB plateau as lower than the flask result and states in Discussion that scale-up produced lower PHB yields than smaller batch fermentations. Oxygen transfer, mixing and substrate availability are proposed explanations, not measured causal effects. The selected runs differ in sampling duration and physical/pH-control context.",
+          "locator": "Introduction, final paragraph, p.6049; Results, Strain Screening and Flask Fermentation and Batch Fermentation and Sugar Utilization, pp.6053–6054; Discussion, scale-up paragraph, p.6057",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "For DSM545 grown in ACW, the48h flask results report average PHB0.30g/L and maximum0.34g/L. These are distinct reported summaries; the maximum is not an error interval or an inferred peak time. Actual Figure1c presents the biological-triplicate means and error bars.",
+          "locator": "Results, Strain Screening and Flask Fermentation, last paragraph on p.6053 continuing onto p.6054; Figure1c and caption, p.6050",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "The500-mL DSM545/ACW results report maximum PHB concentration0.30g/L and average0.24g/L across triplicates. Data collection focused on24h; the separately mentioned48h supplemental run is not substituted. The paragraph cross-references PHB toFigure3a and growth/CDW to3b, although Figure3a is the growth panel and3b contains PHB/CDW. The article literals remain distinct from the deposited workbook mean.",
+          "locator": "Results,500-mL Scale-Up Fermentations, first paragraph, p.6054; Figure3 and caption, p.6052",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "PHB is extracted from washed cell pellets and quantified gravimetrically after drying. The printed formula subtracts the empty-vial mass from the vial-plus-dry-PHB mass, while reported results use g/L and the word yield. The printed equation does not explicitly show normalization to culture volume. The retained g/L values are source-reported cell-associated PHB concentrations, not substrate-consumed yields, dry-biomass fractions, extracellular secretion titers or newly calculated production rates.",
+          "locator": "Materials and Methods, PHB Extraction and Quantification, pp.6051–6052, including displayed equation",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "All experiments are described as biological triplicates with mean±SD; source graphs show SD. The statistical methods mention paired tests and adjusted P-values, but do not establish a matched between-scale significance test for these selected concentration summaries. A prose maximum and a triplicate mean are different statistics.",
+          "locator": "Materials and Methods, Statistical Analysis, p.6052; Figures1–3 captions",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3168/jds.2025-27227",
+          "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+          "claim": "The selected substrate is acid casein whey (ACW) supplied by local dairy processors in Ireland. Whey was adjusted to pH7.0, centrifuged and filtered; the authors report that autoclaving caused precipitation and destabilization. The minimal salt medium and salty whey arms are separate controls/substrates and are not assigned to these selected ACW fermentations. Run-specific batch identity and composition matching across scales are not established.",
+          "locator": "Materials and Methods, Whey Processing, p.6050; Strain Screening and Flask Fermentation, pp.6053–6054; Discussion, whey batch-variability paragraph, p.6057",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "Methods describes the selected500mL vessel as2L working volume, while Figure3 explicitly says500mL working volume. The typed quantity follows the experiment-specific caption;2L remains an unresolved source designation in evidence. It is not relabeled nominal, combined with500mL, or assigned to an invented physical component.",
+    "Flask outcomes are48h. The200mL plateau is supported at24/30h despite a48h Methods protocol. Selected500mL data cover24h; the separately mentioned extended48h run/SupplementalFigureS1 is not substituted.",
+    "Article means and maxima are distinct. The500mL article average0.24 differs from workbook displayed0.25 with its own SD0.05; both source summaries are preserved without recalculation. The article maximum0.30 is not an alternative mean.",
+    "The50mL workbook ACW/DSM545 summary displays0.31 versus article mean0.30, but its summary header says Average OD inside the PHB sheet. That unresolved label/summary discrepancy is retained as context rather than silently repaired into another typed PHB outcome.",
+    "The source calls g/L outcomes yields. The printed gravimetric equation is a mass difference and does not show the volume-normalization step. No substrate-consumed yield, PHB fraction of dry biomass, productivity or conversion is inferred.",
+    "Biological triplicates and mean±SD are reported. Exact numeric SDs are not added to the article-only values. Generic statistical methods and figure-screen comparisons do not establish a matched between-scale significance test.",
+    "Figure3 uses separate PHB and CDW axes; left/right position does not establish a swapped legend. The prose panel cross-references differ from the figure layout. No graph digitization or numerical reconciliation is performed.",
+    "ACW is a complex whey substrate. Run-specific batches, composition matching, full addition histories and endpoint-specific calibration details are not established; the MSM control recipe is not assigned to the selected ACW cultures.",
+    "The reported physical-control differences and sampling times prevent isolation of volume as the cause. The authors’ oxygen-transfer, mixing and substrate-availability explanations remain hypotheses; no measured kLa/OTR or causal mechanism is added.",
+    "Routine propagation volumes, the other strains/substrates, biomass/sugar measurements, Raman/SEM material properties and proposed optimization are outside the retained endpoint scope. No independently verified external strain synonym or PISCES equivalence is asserted."
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "reason": "Resolve the Methods2L working-volume designation versus Figure3 500mL working volume; absolute inoculum, initial/final broth and sampling-loss histories are not established for selected reactor runs."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Article/workbook mean discrepancies, the50mL workbook summary header and explicit mass-to-volume normalization remain unresolved. Article-only outcomes do not supply exact numerical uncertainties."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Unequal sampling times, vessel/control differences, substrate batch variability and absent matched between-scale tests limit the source-reported outcome direction."
+    },
+    {
+      "scope": "media",
+      "reason": "ACW is characterized as a complex source substrate, but exact run-specific batch/addition matching across the selected cultures is unreported."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES mapping was established for this source."
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3168/jds.2025-27227",
+      "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+      "claim": "The experimental organism is explicitly Cupriavidus necator DSM545, one of five strains obtained from the Leibniz Institute DSMZ culture collection. DSM545 is retained as reported; no additional taxonomy mapping, accession synonym or strain equivalence is inferred.",
+      "locator": "Materials and Methods, Bacterial Strains and Culture Conditions, p.6049 (PDF page3)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3168/jds.2025-27227",
+      "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+      "claim": "The selected substrate is acid casein whey (ACW) supplied by local dairy processors in Ireland. Whey was adjusted to pH7.0, centrifuged and filtered; the authors report that autoclaving caused precipitation and destabilization. The minimal salt medium and salty whey arms are separate controls/substrates and are not assigned to these selected ACW fermentations. Run-specific batch identity and composition matching across scales are not established.",
+      "locator": "Materials and Methods, Whey Processing, p.6050; Strain Screening and Flask Fermentation, pp.6053–6054; Discussion, whey batch-variability paragraph, p.6057",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3168/jds.2025-27227",
+      "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+      "claim": "Screening used 50-mL culture volumes in a250-mL screwcap baffled Erlenmeyer flask, inoculated with2% overnight culture and incubated at30°C and150rpm for48h. The absolute inoculum volume is not calculated. Figure1 identifies the48h observations and biological triplicates with mean±SD.",
+      "locator": "Materials and Methods, Shake Flask Fermentations, p.6050; Figure1 caption, p.6050",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3168/jds.2025-27227",
+      "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+      "claim": "The first scale-up used a250-mL Applikon bioreactor vessel with200-mL working volume and MiniBios control, pH7.0 maintained using1M NaOH/HCl,150rpm,30°C and no external aeration. The stated protocol lasted48h with6h sampling, whereas the selected DSM545 PHB plateau is associated with the24/30h observations, not an asserted48h endpoint.",
+      "locator": "Materials and Methods, Scale-Up Fermentations, first paragraph, p.6050; Results, Batch Fermentation and Sugar Utilization, first paragraph, p.6054; Figure2a–c and caption, p.6051",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3168/jds.2025-27227",
+      "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+      "claim": "Further scale-up used500-mL volumes of ACW in an Applikon vessel described in Methods as having a2-L working volume, connected to EZ2 control. Figure3 instead expressly labels500mL working volume for the selected24h DSM545 culture. The2L working-volume wording is preserved as an unresolved vessel-description conflict and is not relabeled nominal capacity or added to500mL. Methods report pH7.0 with3M NaOH/HCl,250rpm and30°C; a selected500mL aeration rate is not supplied in this passage.",
+      "locator": "Materials and Methods, Scale-Up Fermentations, second paragraph spanning pp.6050–6051; Figure3 caption, p.6052",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3168/jds.2025-27227",
+      "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+      "claim": "PHB is extracted from washed cell pellets and quantified gravimetrically after drying. The printed formula subtracts the empty-vial mass from the vial-plus-dry-PHB mass, while reported results use g/L and the word yield. The printed equation does not explicitly show normalization to culture volume. The retained g/L values are source-reported cell-associated PHB concentrations, not substrate-consumed yields, dry-biomass fractions, extracellular secretion titers or newly calculated production rates.",
+      "locator": "Materials and Methods, PHB Extraction and Quantification, pp.6051–6052, including displayed equation",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3168/jds.2025-27227",
+      "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+      "claim": "All experiments are described as biological triplicates with mean±SD; source graphs show SD. The statistical methods mention paired tests and adjusted P-values, but do not establish a matched between-scale significance test for these selected concentration summaries. A prose maximum and a triplicate mean are different statistics.",
+      "locator": "Materials and Methods, Statistical Analysis, p.6052; Figures1–3 captions",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3168/jds.2025-27227",
+      "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+      "claim": "For DSM545 grown in ACW, the48h flask results report average PHB0.30g/L and maximum0.34g/L. These are distinct reported summaries; the maximum is not an error interval or an inferred peak time. Actual Figure1c presents the biological-triplicate means and error bars.",
+      "locator": "Results, Strain Screening and Flask Fermentation, last paragraph on p.6053 continuing onto p.6054; Figure1c and caption, p.6050",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3168/jds.2025-27227",
+      "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+      "claim": "In200-mL ACW cultures DSM545 reached stationary phase by24h and PHB accumulation plateaued at0.19g/L, explicitly described as lower than in flasks. Actual Figure2a–c shows the selected trajectory through30h. The prose plateau is retained without assigning a48h measurement or extracting a numerical error interval from the graphic.",
+      "locator": "Results, Batch Fermentation and Sugar Utilization, first paragraph, p.6054; actual Figure2a–c and caption, p.6051",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3168/jds.2025-27227",
+      "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+      "claim": "The500-mL DSM545/ACW results report maximum PHB concentration0.30g/L and average0.24g/L across triplicates. Data collection focused on24h; the separately mentioned48h supplemental run is not substituted. The paragraph cross-references PHB toFigure3a and growth/CDW to3b, although Figure3a is the growth panel and3b contains PHB/CDW. The article literals remain distinct from the deposited workbook mean.",
+      "locator": "Results,500-mL Scale-Up Fermentations, first paragraph, p.6054; Figure3 and caption, p.6052",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://ndownloader.figshare.com/files/62023786",
+      "title": "Surana et al. Supplementary Files, Figshare deposit version1 (10.6084/m9.figshare.31373722.v1).",
+      "claim": "The original500mL workbook identifies Acid casein whey_DSM545. PHB_500mL_ACW row7 gives time24, PHB replicate displays0.22,0.30 and0.22g/L, Average PHB0.25g/L and stdev0.05. E7 stores0.24666666666662426 and F7 stores0.046188021535127854, with0.00 display formatting. These are stored source values, not curator calculations. The displayed mean differs from the article0.24g/L; its SD belongs to the workbook mean.",
+      "locator": "Original file62023786, PHB_500mL_ACW!A1:F2 and A7:F7; workbook styles numFmtId2; OD_500 mL_ACW time header",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://ndownloader.figshare.com/files/62023777",
+      "title": "Surana et al. Supplementary Files, Figshare deposit version1 (10.6084/m9.figshare.31373722.v1).",
+      "claim": "The original200mL ACW workbook identifies DSM545 and names its PHB mean column. PHB_200mL rows7 and8 give times24 and30, each with stored average0.19333333333333336, displayed0.19. This supports the two sampled plateau times without inventing a48h result or recalculating the mean.",
+      "locator": "Original file62023777, PHB_200mL!A1:F2 and A7:F8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://ndownloader.figshare.com/files/62023774",
+      "title": "Surana et al. Supplementary Files, Figshare deposit version1 (10.6084/m9.figshare.31373722.v1).",
+      "claim": "The50mL workbook has an ACW section and DSM545 row13 with T48 replicate headers. Its summary cellF13 stores0.30666666666666664, displayed0.31, whereas the article reports average0.30g/L. The summary headerF11 is literally Average OD despite the PHB worksheet/section. This discrepancy is retained as context, not silently corrected or promoted to an additional unambiguous PHB measurement.",
+      "locator": "Original file62023774, PHB_50mL!A10:G13 and styles numFmtId2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3168/jds.2025-27227",
+      "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+      "claim": "Actual Figures1c,2b and3b were inspected. Figure3b labels bars PHB and line CDW with separate concentration axes. Axis position alone does not prove that the legend is swapped: the bars can be read against the right PHB axis and the line against the left CDW axis. The workbook has separate named PHB/CDW sheets but no embedded chart mapping. No graphical values or uncertainty intervals are digitized.",
+      "locator": "Actual Figure1c, p.6050; Figure2b, p.6051; Figure3b and caption, p.6052; original500mL workbook sheet names",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3168/jds.2025-27227",
+      "title": "Surana et al. (2026). Production of the renewable bioplastic poly-3-hydroxybutyrate from underutilized dairy waste streams through microbial bioconversion. Journal of Dairy Science 109:6048–6059.",
+      "claim": "The paper explicitly selects DSM545/ACW for scale-up from50mL flasks to200mL and500mL batch cultures. It describes the200mL PHB plateau as lower than the flask result and states in Discussion that scale-up produced lower PHB yields than smaller batch fermentations. Oxygen transfer, mixing and substrate availability are proposed explanations, not measured causal effects. The selected runs differ in sampling duration and physical/pH-control context.",
+      "locator": "Introduction, final paragraph, p.6049; Results, Strain Screening and Flask Fermentation and Batch Fermentation and Sugar Utilization, pp.6053–6054; Discussion, scale-up paragraph, p.6057",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T13:49:20Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Curate DSM545 acid-casein-whey PHB scale transfer",
+      "history_file": "history/records/cupriavidus-necator-dsm545-acw-phb-scale-transfer/2026-12-13T134920Z-codex-researcher-81aee0.yaml"
+    }
+  ]
+}
