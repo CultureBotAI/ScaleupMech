@@ -1,0 +1,580 @@
+{
+  "id": "ScaleupMech:lactobacillus-plantarum-atcc8014-bbp-scale-context",
+  "name": "Lactobacillus plantarum ATCC 8014 BBP cultivation and fitted growth across scales",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Actual ATCC 8014 batch cultures at laboratory and bench scales provide observed cultivation context, with Figure 1 explicitly separating experimental points from model curves. The paired quantitative growth-rate and maximum-biomass values are fitted Table 3 parameters, so they remain modeled context rather than an observed transfer comparison. The source's bench observed maximum is retained separately. The laboratory BBP recipe uses 20.00 g/L sucrose and the bench recipe uses 80.00 g/L.",
+  "organism": {
+    "reported_name": "Lactobacillus plantarum",
+    "strain_label": "ATCC 8014",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/fermentation6020045",
+        "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+        "claim": "The source reports Lactobacillus plantarum ATCC 8014 obtained from the American Type Culture Collection and uses that strain for the laboratory and bench-scale cultivation experiments.",
+        "locator": "Section 2.3 Strain Activation and Preservation; Sections 2.6-2.8; Figure 1 caption",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Cultivation of a source-reported Lactobacillus plantarum strain on hydrolyzed bovine blood plasma as a potential food starter. The source's downstream meat-product preparation, sensory tests, economic rationale and biopreservative claims are outside this cultivation record. The separately grown MRS reference does not supply the laboratory BBP endpoint.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/fermentation6020045",
+        "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+        "claim": "The source reports Lactobacillus plantarum ATCC 8014 obtained from the American Type Culture Collection and uses that strain for the laboratory and bench-scale cultivation experiments.",
+        "locator": "Section 2.3 Strain Activation and Preservation; Sections 2.6-2.8; Figure 1 caption",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/fermentation6020045",
+        "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+        "claim": "The BBP-based medium contains 750 mL/L of hydrolyzed bovine blood plasma, described with an amino nitrogen content of 825 mg/L. Table 1 distinguishes 20.00 g/L sucrose at laboratory scale from 80.00 g/L at bench scale. The other listed components are potassium diacid phosphate 2.00 g/L, sodium acetate 5.00 g/L, ammonium citrate 2.00 g/L, magnesium sulfate 0.20 g/L and manganese sulfate 0.05 g/L. Methods describe adjustment to pH 6.2; Table 1 separately reports pH 6.4 ± 0.2 at 25 °C.",
+        "locator": "Section 2.5 Preparation of Culture Media; Table 1, all medium-component rows and pH line",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/fermentation6020045",
+        "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+        "claim": "In the separate Figure 2 medium-reference discussion, the source reports a maximum viable biomass concentration of 9.58 log CFU/mL for the bench-scale hydrolyzed-BBP culture and states that maximum values are reached at 52 h in this medium. The 9.53 log CFU/mL at 24 h refers to the separate laboratory MRS reference culture. These values are distinct from Table 3's fitted X_max parameters.",
+        "locator": "Section 3.1, paragraphs immediately before Figure 2; Figure 2 caption; Section 2.7 for the separate MRS reference design",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "bbp-lab-150ml",
+      "name": "Laboratory BBP culture, 150-mL working volume",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed triplicate batch cultures in 250-mL Erlenmeyer flasks, without shaking, at 37 °C for 60 h. The source reports a 2.5% (v/v) inoculum and sampling at 12-h intervals. Absolute inoculum and final-broth volumes are not inferred from this percentage. Figure 1a shows experimental points and a separately fitted model curve.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "mL",
+            "basis": "Reported Erlenmeyer flask size, separate from the effective/working liquid volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation6020045",
+                "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+                "claim": "The laboratory BBP experiment uses 250-mL Erlenmeyer flasks with an effective volume of 150 mL, called working volume in Figure 1a. Cultures are performed in triplicate, inoculated at 2.5% (v/v), incubated without shaking at 37 °C for 60 h, and sampled at 12-h intervals.",
+                "locator": "Section 2.6 Fermentation Kinetics of L. plantarum at the Laboratory Level; Figure 1a caption",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "150",
+            "qualifier": "REPORTED",
+            "value": 150,
+            "unit": "mL",
+            "basis": "Effective volume in Section 2.6, explicitly called working volume in Figure 1a.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation6020045",
+                "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+                "claim": "The laboratory BBP experiment uses 250-mL Erlenmeyer flasks with an effective volume of 150 mL, called working volume in Figure 1a. Cultures are performed in triplicate, inoculated at 2.5% (v/v), incubated without shaking at 37 °C for 60 h, and sampled at 12-h intervals.",
+                "locator": "Section 2.6 Fermentation Kinetics of L. plantarum at the Laboratory Level; Figure 1a caption",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Hydrolyzed bovine blood plasma (BBP) medium with 20.00 g/L sucrose. Table 1 supplies hydrolyzed BBP at 750 mL/L and describes its amino nitrogen content as 825 mg/L; no new final-medium amino nitrogen concentration is calculated. The listed supplements are potassium diacid phosphate 2.00 g/L, sodium acetate 5.00 g/L, ammonium citrate 2.00 g/L, magnesium sulfate 0.20 g/L and manganese sulfate 0.05 g/L. Section 2.5 describes adjustment to pH 6.2, while Table 1 separately reports pH 6.4 ± 0.2 at 25 °C. The same BBP medium family is used at both scales, but the source explicitly changes sucrose concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "The BBP-based medium contains 750 mL/L of hydrolyzed bovine blood plasma, described with an amino nitrogen content of 825 mg/L. Table 1 distinguishes 20.00 g/L sucrose at laboratory scale from 80.00 g/L at bench scale. The other listed components are potassium diacid phosphate 2.00 g/L, sodium acetate 5.00 g/L, ammonium citrate 2.00 g/L, magnesium sulfate 0.20 g/L and manganese sulfate 0.05 g/L. Methods describe adjustment to pH 6.2; Table 1 separately reports pH 6.4 ± 0.2 at 25 °C.",
+            "locator": "Section 2.5 Preparation of Culture Media; Table 1, all medium-component rows and pH line",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "The source reports Lactobacillus plantarum ATCC 8014 obtained from the American Type Culture Collection and uses that strain for the laboratory and bench-scale cultivation experiments.",
+          "locator": "Section 2.3 Strain Activation and Preservation; Sections 2.6-2.8; Figure 1 caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "The laboratory BBP experiment uses 250-mL Erlenmeyer flasks with an effective volume of 150 mL, called working volume in Figure 1a. Cultures are performed in triplicate, inoculated at 2.5% (v/v), incubated without shaking at 37 °C for 60 h, and sampled at 12-h intervals.",
+          "locator": "Section 2.6 Fermentation Kinetics of L. plantarum at the Laboratory Level; Figure 1a caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "The BBP-based medium contains 750 mL/L of hydrolyzed bovine blood plasma, described with an amino nitrogen content of 825 mg/L. Table 1 distinguishes 20.00 g/L sucrose at laboratory scale from 80.00 g/L at bench scale. The other listed components are potassium diacid phosphate 2.00 g/L, sodium acetate 5.00 g/L, ammonium citrate 2.00 g/L, magnesium sulfate 0.20 g/L and manganese sulfate 0.05 g/L. Methods describe adjustment to pH 6.2; Table 1 separately reports pH 6.4 ± 0.2 at 25 °C.",
+          "locator": "Section 2.5 Preparation of Culture Media; Table 1, all medium-component rows and pH line",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "Figure 1 distinguishes measured discrete markers from continuous lines calculated by the kinetic model. Section 2.8 fits a modified logistic growth equation by nonlinear regression, and Table 3 reports fitted model parameters for the laboratory and bench-scale experiments. Its μ_max and X_max values are model parameters, not directly observed growth rates or observed viable-cell maxima.",
+          "locator": "Section 2.8 Mathematical Modeling of L. plantarum Culture, Equation (1) and parameter-estimation paragraph; Section 3.1, paragraph preceding Table 3; Figure 1 caption; Table 3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "bbp-bench-2-5l",
+      "name": "Bench BBP culture, 2.5-L working volume",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed triplicate batch cultures in a 3 L bioreactor with a source-reported 2.5 L working volume, stirred at 40 rpm for homogenization without an air supply. Cultivation is at 37 °C for 60 h with a 2.5% (v/v) inoculum and 12-h sampling. Without an air supply is retained as the reported operating condition; no measured dissolved-oxygen or strict-anaerobiosis claim is inferred. Figure 1b's fitted curve and Table 3 parameters are distinct from measured values, including the later Figure 2 maximum.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "3",
+            "qualifier": "REPORTED",
+            "value": 3,
+            "unit": "L",
+            "basis": "Bioreactor size reported in Section 2.7; the working liquid volume is reported separately in Figure 1b.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation6020045",
+                "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+                "claim": "The bench-scale BBP culture uses a 3 L bioreactor; Figure 1b explicitly assigns a 2.5 L working volume. The culture is performed in triplicate at 37 °C for 60 h, with 40 rpm stirring to homogenize it without an air supply, a 2.5% (v/v) inoculum and sampling at 12-h intervals. The 150-mL MRS reference mentioned in the same section is a separate culture.",
+                "locator": "Section 2.7 Fermentation Kinetics of L. plantarum at Bench Scale; Figure 1b caption",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "2.5",
+            "qualifier": "REPORTED",
+            "value": 2.5,
+            "unit": "L",
+            "basis": "Explicit working volume in Figure 1b, not inferred from the 3 L nominal vessel size.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation6020045",
+                "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+                "claim": "The bench-scale BBP culture uses a 3 L bioreactor; Figure 1b explicitly assigns a 2.5 L working volume. The culture is performed in triplicate at 37 °C for 60 h, with 40 rpm stirring to homogenize it without an air supply, a 2.5% (v/v) inoculum and sampling at 12-h intervals. The 150-mL MRS reference mentioned in the same section is a separate culture.",
+                "locator": "Section 2.7 Fermentation Kinetics of L. plantarum at Bench Scale; Figure 1b caption",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Hydrolyzed bovine blood plasma (BBP) medium with 80.00 g/L sucrose. Table 1 supplies hydrolyzed BBP at 750 mL/L and describes its amino nitrogen content as 825 mg/L; no new final-medium amino nitrogen concentration is calculated. The listed supplements are potassium diacid phosphate 2.00 g/L, sodium acetate 5.00 g/L, ammonium citrate 2.00 g/L, magnesium sulfate 0.20 g/L and manganese sulfate 0.05 g/L. Section 2.5 describes adjustment to pH 6.2, while Table 1 separately reports pH 6.4 ± 0.2 at 25 °C. The same BBP medium family is used at both scales, but the source explicitly changes sucrose concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "The BBP-based medium contains 750 mL/L of hydrolyzed bovine blood plasma, described with an amino nitrogen content of 825 mg/L. Table 1 distinguishes 20.00 g/L sucrose at laboratory scale from 80.00 g/L at bench scale. The other listed components are potassium diacid phosphate 2.00 g/L, sodium acetate 5.00 g/L, ammonium citrate 2.00 g/L, magnesium sulfate 0.20 g/L and manganese sulfate 0.05 g/L. Methods describe adjustment to pH 6.2; Table 1 separately reports pH 6.4 ± 0.2 at 25 °C.",
+            "locator": "Section 2.5 Preparation of Culture Media; Table 1, all medium-component rows and pH line",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "The source reports Lactobacillus plantarum ATCC 8014 obtained from the American Type Culture Collection and uses that strain for the laboratory and bench-scale cultivation experiments.",
+          "locator": "Section 2.3 Strain Activation and Preservation; Sections 2.6-2.8; Figure 1 caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "The bench-scale BBP culture uses a 3 L bioreactor; Figure 1b explicitly assigns a 2.5 L working volume. The culture is performed in triplicate at 37 °C for 60 h, with 40 rpm stirring to homogenize it without an air supply, a 2.5% (v/v) inoculum and sampling at 12-h intervals. The 150-mL MRS reference mentioned in the same section is a separate culture.",
+          "locator": "Section 2.7 Fermentation Kinetics of L. plantarum at Bench Scale; Figure 1b caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "The BBP-based medium contains 750 mL/L of hydrolyzed bovine blood plasma, described with an amino nitrogen content of 825 mg/L. Table 1 distinguishes 20.00 g/L sucrose at laboratory scale from 80.00 g/L at bench scale. The other listed components are potassium diacid phosphate 2.00 g/L, sodium acetate 5.00 g/L, ammonium citrate 2.00 g/L, magnesium sulfate 0.20 g/L and manganese sulfate 0.05 g/L. Methods describe adjustment to pH 6.2; Table 1 separately reports pH 6.4 ± 0.2 at 25 °C.",
+          "locator": "Section 2.5 Preparation of Culture Media; Table 1, all medium-component rows and pH line",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "Figure 1 distinguishes measured discrete markers from continuous lines calculated by the kinetic model. Section 2.8 fits a modified logistic growth equation by nonlinear regression, and Table 3 reports fitted model parameters for the laboratory and bench-scale experiments. Its μ_max and X_max values are model parameters, not directly observed growth rates or observed viable-cell maxima.",
+          "locator": "Section 2.8 Mathematical Modeling of L. plantarum Culture, Equation (1) and parameter-estimation paragraph; Section 3.1, paragraph preceding Table 3; Figure 1 caption; Table 3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "lab-fitted-mu-max",
+      "condition_id": "bbp-lab-150ml",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Fitted maximum specific growth rate (μ_max)",
+      "quantity": {
+        "reported_value": "0.0111",
+        "qualifier": "REPORTED",
+        "value": 0.0111,
+        "unit": "h−1",
+        "basis": "Table 3 model parameter μ_max from nonlinear fitting of the modified logistic equation to log CFU/mL culture data; not a directly observed specific growth rate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "Figure 1 distinguishes measured discrete markers from continuous lines calculated by the kinetic model. Section 2.8 fits a modified logistic growth equation by nonlinear regression, and Table 3 reports fitted model parameters for the laboratory and bench-scale experiments. Its μ_max and X_max values are model parameters, not directly observed growth rates or observed viable-cell maxima.",
+            "locator": "Section 2.8 Mathematical Modeling of L. plantarum Culture, Equation (1) and parameter-estimation paragraph; Section 3.1, paragraph preceding Table 3; Figure 1 caption; Table 3",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "Table 3 reports μ_max of 0.0111 h−1 at laboratory scale and 0.0545 h−1 at bench scale, with fitted X_max values of 7.4410 and 9.4136 log CFU/mL, respectively. The surrounding Results prose compares the fitted values; its bench X_max text omits log from the unit while the table and model definition specify log CFU/mL.",
+            "locator": "Table 3, μ_max and X_max rows under Lab-Scale Fermentation and Bench-Scale Fermentation; Section 2.8 Equation (1) parameter definitions; Section 3.1 paragraph beginning With the experimental data from Figure 1",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "MODEL_PREDICTED",
+      "sampling_context": "Fitted parameter for the culture time course, using the source's 60-h experiment with 12-h sampling; not an endpoint observation at a single time. Table 3 provides no uncertainty or confidence interval for this parameter."
+    },
+    {
+      "measurement_id": "lab-fitted-x-max",
+      "condition_id": "bbp-lab-150ml",
+      "endpoint": "BIOMASS",
+      "name": "Fitted maximum biomass concentration (X_max)",
+      "quantity": {
+        "reported_value": "7.4410",
+        "qualifier": "REPORTED",
+        "value": 7.441,
+        "unit": "log CFU/mL",
+        "basis": "Table 3 fitted X_max parameter in the modified logistic model, using the table's and Equation (1)'s log CFU/mL basis; not dry biomass and not a directly measured maximum. The nearby bench Results prose omits log from this unit, and that source discrepancy is retained as a limitation.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "Figure 1 distinguishes measured discrete markers from continuous lines calculated by the kinetic model. Section 2.8 fits a modified logistic growth equation by nonlinear regression, and Table 3 reports fitted model parameters for the laboratory and bench-scale experiments. Its μ_max and X_max values are model parameters, not directly observed growth rates or observed viable-cell maxima.",
+            "locator": "Section 2.8 Mathematical Modeling of L. plantarum Culture, Equation (1) and parameter-estimation paragraph; Section 3.1, paragraph preceding Table 3; Figure 1 caption; Table 3",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "Table 3 reports μ_max of 0.0111 h−1 at laboratory scale and 0.0545 h−1 at bench scale, with fitted X_max values of 7.4410 and 9.4136 log CFU/mL, respectively. The surrounding Results prose compares the fitted values; its bench X_max text omits log from the unit while the table and model definition specify log CFU/mL.",
+            "locator": "Table 3, μ_max and X_max rows under Lab-Scale Fermentation and Bench-Scale Fermentation; Section 2.8 Equation (1) parameter definitions; Section 3.1 paragraph beginning With the experimental data from Figure 1",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "Viable lactobacilli are quantified by direct plate counts on MRS agar with aniline blue and expressed as CFU/mL. The kinetic analysis uses log CFU/mL. The carbohydrate assay measures total carbohydrates rather than sucrose alone; the source discusses possible exopolysaccharide contributions without directly quantifying them as separate products.",
+            "locator": "Section 2.4 Lactic Acid Bacteria Count and Identification; Sections 2.7-2.8; Section 3.1 first two paragraphs",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "MODEL_PREDICTED",
+      "sampling_context": "Model maximum parameter fitted to the culture time course; no observed timepoint is assigned. Table 3 provides no uncertainty or confidence interval for this parameter."
+    },
+    {
+      "measurement_id": "bench-fitted-mu-max",
+      "condition_id": "bbp-bench-2-5l",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Fitted maximum specific growth rate (μ_max)",
+      "quantity": {
+        "reported_value": "0.0545",
+        "qualifier": "REPORTED",
+        "value": 0.0545,
+        "unit": "h−1",
+        "basis": "Table 3 model parameter μ_max from nonlinear fitting of the modified logistic equation to log CFU/mL culture data; not a directly observed specific growth rate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "Figure 1 distinguishes measured discrete markers from continuous lines calculated by the kinetic model. Section 2.8 fits a modified logistic growth equation by nonlinear regression, and Table 3 reports fitted model parameters for the laboratory and bench-scale experiments. Its μ_max and X_max values are model parameters, not directly observed growth rates or observed viable-cell maxima.",
+            "locator": "Section 2.8 Mathematical Modeling of L. plantarum Culture, Equation (1) and parameter-estimation paragraph; Section 3.1, paragraph preceding Table 3; Figure 1 caption; Table 3",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "Table 3 reports μ_max of 0.0111 h−1 at laboratory scale and 0.0545 h−1 at bench scale, with fitted X_max values of 7.4410 and 9.4136 log CFU/mL, respectively. The surrounding Results prose compares the fitted values; its bench X_max text omits log from the unit while the table and model definition specify log CFU/mL.",
+            "locator": "Table 3, μ_max and X_max rows under Lab-Scale Fermentation and Bench-Scale Fermentation; Section 2.8 Equation (1) parameter definitions; Section 3.1 paragraph beginning With the experimental data from Figure 1",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "MODEL_PREDICTED",
+      "sampling_context": "Fitted parameter for the culture time course, using the source's 60-h experiment with 12-h sampling; not an endpoint observation at a single time. Table 3 provides no uncertainty or confidence interval for this parameter."
+    },
+    {
+      "measurement_id": "bench-fitted-x-max",
+      "condition_id": "bbp-bench-2-5l",
+      "endpoint": "BIOMASS",
+      "name": "Fitted maximum biomass concentration (X_max)",
+      "quantity": {
+        "reported_value": "9.4136",
+        "qualifier": "REPORTED",
+        "value": 9.4136,
+        "unit": "log CFU/mL",
+        "basis": "Table 3 fitted X_max parameter in the modified logistic model, using the table's and Equation (1)'s log CFU/mL basis; not dry biomass and not a directly measured maximum. The nearby bench Results prose omits log from this unit, and that source discrepancy is retained as a limitation.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "Figure 1 distinguishes measured discrete markers from continuous lines calculated by the kinetic model. Section 2.8 fits a modified logistic growth equation by nonlinear regression, and Table 3 reports fitted model parameters for the laboratory and bench-scale experiments. Its μ_max and X_max values are model parameters, not directly observed growth rates or observed viable-cell maxima.",
+            "locator": "Section 2.8 Mathematical Modeling of L. plantarum Culture, Equation (1) and parameter-estimation paragraph; Section 3.1, paragraph preceding Table 3; Figure 1 caption; Table 3",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "Table 3 reports μ_max of 0.0111 h−1 at laboratory scale and 0.0545 h−1 at bench scale, with fitted X_max values of 7.4410 and 9.4136 log CFU/mL, respectively. The surrounding Results prose compares the fitted values; its bench X_max text omits log from the unit while the table and model definition specify log CFU/mL.",
+            "locator": "Table 3, μ_max and X_max rows under Lab-Scale Fermentation and Bench-Scale Fermentation; Section 2.8 Equation (1) parameter definitions; Section 3.1 paragraph beginning With the experimental data from Figure 1",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "Viable lactobacilli are quantified by direct plate counts on MRS agar with aniline blue and expressed as CFU/mL. The kinetic analysis uses log CFU/mL. The carbohydrate assay measures total carbohydrates rather than sucrose alone; the source discusses possible exopolysaccharide contributions without directly quantifying them as separate products.",
+            "locator": "Section 2.4 Lactic Acid Bacteria Count and Identification; Sections 2.7-2.8; Section 3.1 first two paragraphs",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "MODEL_PREDICTED",
+      "sampling_context": "Model maximum parameter fitted to the culture time course; no observed timepoint is assigned. Table 3 provides no uncertainty or confidence interval for this parameter."
+    },
+    {
+      "measurement_id": "bench-observed-maximum-viability",
+      "condition_id": "bbp-bench-2-5l",
+      "endpoint": "BIOMASS",
+      "name": "Reported maximum viable biomass concentration",
+      "quantity": {
+        "reported_value": "9.58",
+        "qualifier": "REPORTED",
+        "value": 9.58,
+        "unit": "log CFU/mL",
+        "basis": "Source-reported viable cell concentration in the BBP bench culture, discussed with Figure 2. Direct plate counts underlie viable biomass reporting. This is kept separate from the fitted X_max parameter and is not converted to dry mass or an independently calculated unlogged count.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "In the separate Figure 2 medium-reference discussion, the source reports a maximum viable biomass concentration of 9.58 log CFU/mL for the bench-scale hydrolyzed-BBP culture and states that maximum values are reached at 52 h in this medium. The 9.53 log CFU/mL at 24 h refers to the separate laboratory MRS reference culture. These values are distinct from Table 3's fitted X_max parameters.",
+            "locator": "Section 3.1, paragraphs immediately before Figure 2; Figure 2 caption; Section 2.7 for the separate MRS reference design",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "Viable lactobacilli are quantified by direct plate counts on MRS agar with aniline blue and expressed as CFU/mL. The kinetic analysis uses log CFU/mL. The carbohydrate assay measures total carbohydrates rather than sucrose alone; the source discusses possible exopolysaccharide contributions without directly quantifying them as separate products.",
+            "locator": "Section 2.4 Lactic Acid Bacteria Count and Identification; Sections 2.7-2.8; Section 3.1 first two paragraphs",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Section 3.1 states that maximum values in the plasma-based medium are reached at 52 h, within the 60-h culture. This source-stated 52-h timing is retained despite the Methods' 12-h sampling interval; the source does not explain that timing basis. No uncertainty is supplied for the 9.58 value. The MRS maximum discussed alongside it belongs to a separate excluded reference culture."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "bbp-fitted-growth-rate-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "bbp-lab-150ml",
+        "bbp-bench-2-5l"
+      ],
+      "measurement_ids": [
+        "lab-fitted-mu-max",
+        "bench-fitted-mu-max"
+      ],
+      "endpoint": "SPECIFIC_RATE",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Section 3.1 explicitly compares the laboratory and bench Table 3 fitted parameters for the same ATCC 8014 strain and modified-logistic framework. Figure 1 identifies actual cultures at 150 mL and 2.5 L working volumes. This is a model-context comparison: sucrose changes from 20.00 to 80.00 g/L and operation changes from an unshaken flask to 40-rpm mixing without air supply. Neither identical medium nor scale as the sole cause is established.",
+      "interpretation": "The source compares fitted μ_max values of 0.0111 h−1 at laboratory scale and 0.0545 h−1 at bench scale, describing the bench model value as higher. These are fitted parameters, not paired direct growth-rate measurements, and no new ratio or isolated scale effect is inferred.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "Figure 1 distinguishes measured discrete markers from continuous lines calculated by the kinetic model. Section 2.8 fits a modified logistic growth equation by nonlinear regression, and Table 3 reports fitted model parameters for the laboratory and bench-scale experiments. Its μ_max and X_max values are model parameters, not directly observed growth rates or observed viable-cell maxima.",
+          "locator": "Section 2.8 Mathematical Modeling of L. plantarum Culture, Equation (1) and parameter-estimation paragraph; Section 3.1, paragraph preceding Table 3; Figure 1 caption; Table 3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "Table 3 reports μ_max of 0.0111 h−1 at laboratory scale and 0.0545 h−1 at bench scale, with fitted X_max values of 7.4410 and 9.4136 log CFU/mL, respectively. The surrounding Results prose compares the fitted values; its bench X_max text omits log from the unit while the table and model definition specify log CFU/mL.",
+          "locator": "Table 3, μ_max and X_max rows under Lab-Scale Fermentation and Bench-Scale Fermentation; Section 2.8 Equation (1) parameter definitions; Section 3.1 paragraph beginning With the experimental data from Figure 1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "The BBP-based medium contains 750 mL/L of hydrolyzed bovine blood plasma, described with an amino nitrogen content of 825 mg/L. Table 1 distinguishes 20.00 g/L sucrose at laboratory scale from 80.00 g/L at bench scale. The other listed components are potassium diacid phosphate 2.00 g/L, sodium acetate 5.00 g/L, ammonium citrate 2.00 g/L, magnesium sulfate 0.20 g/L and manganese sulfate 0.05 g/L. Methods describe adjustment to pH 6.2; Table 1 separately reports pH 6.4 ± 0.2 at 25 °C.",
+          "locator": "Section 2.5 Preparation of Culture Media; Table 1, all medium-component rows and pH line",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "The laboratory BBP experiment uses 250-mL Erlenmeyer flasks with an effective volume of 150 mL, called working volume in Figure 1a. Cultures are performed in triplicate, inoculated at 2.5% (v/v), incubated without shaking at 37 °C for 60 h, and sampled at 12-h intervals.",
+          "locator": "Section 2.6 Fermentation Kinetics of L. plantarum at the Laboratory Level; Figure 1a caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "The bench-scale BBP culture uses a 3 L bioreactor; Figure 1b explicitly assigns a 2.5 L working volume. The culture is performed in triplicate at 37 °C for 60 h, with 40 rpm stirring to homogenize it without an air supply, a 2.5% (v/v) inoculum and sampling at 12-h intervals. The 150-mL MRS reference mentioned in the same section is a separate culture.",
+          "locator": "Section 2.7 Fermentation Kinetics of L. plantarum at Bench Scale; Figure 1b caption",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "bbp-fitted-maximum-biomass-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "bbp-lab-150ml",
+        "bbp-bench-2-5l"
+      ],
+      "measurement_ids": [
+        "lab-fitted-x-max",
+        "bench-fitted-x-max"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Section 3.1 explicitly compares the laboratory and bench Table 3 fitted parameters for the same ATCC 8014 strain and modified-logistic framework. Figure 1 identifies actual cultures at 150 mL and 2.5 L working volumes. This is a model-context comparison: sucrose changes from 20.00 to 80.00 g/L and operation changes from an unshaken flask to 40-rpm mixing without air supply. Neither identical medium nor scale as the sole cause is established.",
+      "interpretation": "Table 3 reports fitted X_max values of 7.4410 log CFU/mL at laboratory scale and 9.4136 log CFU/mL at bench scale. The source describes a higher bench model maximum. These are not an observed maximum-concentration pair; the bench value 9.58 log CFU/mL from the separate Figure 2 discussion remains a distinct observed measurement.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "Figure 1 distinguishes measured discrete markers from continuous lines calculated by the kinetic model. Section 2.8 fits a modified logistic growth equation by nonlinear regression, and Table 3 reports fitted model parameters for the laboratory and bench-scale experiments. Its μ_max and X_max values are model parameters, not directly observed growth rates or observed viable-cell maxima.",
+          "locator": "Section 2.8 Mathematical Modeling of L. plantarum Culture, Equation (1) and parameter-estimation paragraph; Section 3.1, paragraph preceding Table 3; Figure 1 caption; Table 3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "Table 3 reports μ_max of 0.0111 h−1 at laboratory scale and 0.0545 h−1 at bench scale, with fitted X_max values of 7.4410 and 9.4136 log CFU/mL, respectively. The surrounding Results prose compares the fitted values; its bench X_max text omits log from the unit while the table and model definition specify log CFU/mL.",
+          "locator": "Table 3, μ_max and X_max rows under Lab-Scale Fermentation and Bench-Scale Fermentation; Section 2.8 Equation (1) parameter definitions; Section 3.1 paragraph beginning With the experimental data from Figure 1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "The BBP-based medium contains 750 mL/L of hydrolyzed bovine blood plasma, described with an amino nitrogen content of 825 mg/L. Table 1 distinguishes 20.00 g/L sucrose at laboratory scale from 80.00 g/L at bench scale. The other listed components are potassium diacid phosphate 2.00 g/L, sodium acetate 5.00 g/L, ammonium citrate 2.00 g/L, magnesium sulfate 0.20 g/L and manganese sulfate 0.05 g/L. Methods describe adjustment to pH 6.2; Table 1 separately reports pH 6.4 ± 0.2 at 25 °C.",
+          "locator": "Section 2.5 Preparation of Culture Media; Table 1, all medium-component rows and pH line",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation6020045",
+          "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+          "claim": "In the separate Figure 2 medium-reference discussion, the source reports a maximum viable biomass concentration of 9.58 log CFU/mL for the bench-scale hydrolyzed-BBP culture and states that maximum values are reached at 52 h in this medium. The 9.53 log CFU/mL at 24 h refers to the separate laboratory MRS reference culture. These values are distinct from Table 3's fitted X_max parameters.",
+          "locator": "Section 3.1, paragraphs immediately before Figure 2; Figure 2 caption; Section 2.7 for the separate MRS reference design",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The record is SCALE_CONTEXT because the numerical BBP laboratory-versus-bench comparisons use fitted model parameters. The actual experiments are not simulated cultures, but fitted rates and X_max values are not direct observed endpoints.",
+    "Sucrose concentration changes from 20.00 to 80.00 g/L between the two BBP media, and mixing conditions also differ. The source's explanation in terms of bench homogeneity does not isolate scale as the sole cause.",
+    "The Figure 2 laboratory MRS reference is a separate medium/condition. Its 9.53 log CFU/mL maximum at 24 h is not assigned to the 150-mL BBP culture or used to manufacture an observed BBP scale-transfer comparison.",
+    "The BBP bench maximum reported with Figure 2 is 9.58 log CFU/mL; Table 3's 9.4136 is a fitted X_max parameter. They represent different evidence types and are not reconciled by averaging or substitution.",
+    "Section 3.1 gives 52 h for reaching the BBP maximum, while Methods states sampling at 12-h intervals. The source does not explain this timing basis; 52 h is retained as source-stated rather than invented as a sampled point.",
+    "Table 3 and Equation (1) define X_max in log CFU/mL; nearby Results prose gives the bench value with CFU/mL, omitting log. The record uses the explicit table/model unit and preserves the prose discrepancy.",
+    "Table 3 reports fitted values without uncertainty or confidence intervals. Triplicate cultivation does not establish an unreported uncertainty for those fitted parameters.",
+    "Figure 1's observed points were not digitized. An exact numerical observed BBP laboratory maximum is not inferred from the fitted X_max value or the separate MRS culture.",
+    "The nominal 3 L reactor and Figure 1b's 2.5 L working volume are distinct. Initial medium, absolute inoculum and final broth volumes are not calculated from the reported inoculum percentage or vessel size.",
+    "The medium's hydrolysate amino-nitrogen statement and 750 mL/L addition are retained without calculating a final-medium amino nitrogen concentration. Table 1's pH descriptor and Methods' pH adjustment are retained separately; continuous pH control is not established.",
+    "Table 3's carbohydrate coefficient q_p and inhibition factor n are outside the selected growth-parameter endpoints. Total-carbohydrate measurements are not treated as sucrose-only measurements or direct exopolysaccharide production.",
+    "The historical source name Lactobacillus plantarum is preserved without adding an inferred modern taxon mapping. No verified PISCES resource is asserted."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/fermentation6020045",
+      "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+      "claim": "The source reports Lactobacillus plantarum ATCC 8014 obtained from the American Type Culture Collection and uses that strain for the laboratory and bench-scale cultivation experiments.",
+      "locator": "Section 2.3 Strain Activation and Preservation; Sections 2.6-2.8; Figure 1 caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation6020045",
+      "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+      "claim": "Figure 1 distinguishes measured discrete markers from continuous lines calculated by the kinetic model. Section 2.8 fits a modified logistic growth equation by nonlinear regression, and Table 3 reports fitted model parameters for the laboratory and bench-scale experiments. Its μ_max and X_max values are model parameters, not directly observed growth rates or observed viable-cell maxima.",
+      "locator": "Section 2.8 Mathematical Modeling of L. plantarum Culture, Equation (1) and parameter-estimation paragraph; Section 3.1, paragraph preceding Table 3; Figure 1 caption; Table 3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation6020045",
+      "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+      "claim": "Table 3 reports μ_max of 0.0111 h−1 at laboratory scale and 0.0545 h−1 at bench scale, with fitted X_max values of 7.4410 and 9.4136 log CFU/mL, respectively. The surrounding Results prose compares the fitted values; its bench X_max text omits log from the unit while the table and model definition specify log CFU/mL.",
+      "locator": "Table 3, μ_max and X_max rows under Lab-Scale Fermentation and Bench-Scale Fermentation; Section 2.8 Equation (1) parameter definitions; Section 3.1 paragraph beginning With the experimental data from Figure 1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation6020045",
+      "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+      "claim": "In the separate Figure 2 medium-reference discussion, the source reports a maximum viable biomass concentration of 9.58 log CFU/mL for the bench-scale hydrolyzed-BBP culture and states that maximum values are reached at 52 h in this medium. The 9.53 log CFU/mL at 24 h refers to the separate laboratory MRS reference culture. These values are distinct from Table 3's fitted X_max parameters.",
+      "locator": "Section 3.1, paragraphs immediately before Figure 2; Figure 2 caption; Section 2.7 for the separate MRS reference design",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation6020045",
+      "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+      "claim": "The publisher attributes copyright to the authors in 2020 and distributes the article under the Creative Commons Attribution 4.0 licence.",
+      "locator": "Publisher article copyright and licence statement after Table 7, linking https://creativecommons.org/licenses/by/4.0/",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "measurements",
+      "condition_id": "bbp-lab-150ml",
+      "reason": "Observed growth is shown as Figure 1a discrete points, but this record has no transcribed exact observed laboratory BBP maximum. Table 3's fitted X_max and the separate laboratory MRS maximum cannot replace it."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "bbp-bench-2-5l",
+      "reason": "The source-stated 52-h timing of the observed BBP maximum is not reconciled with the Methods' 12-h sampling interval, and no uncertainty is reported for the maximum."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Table 3 model parameters have no reported confidence intervals; the nearby prose omits log from the bench X_max unit, while the table and model definition specify log CFU/mL."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The paired BBP quantitative growth endpoints are fitted parameters and medium sucrose and mixing change with scale. No direct observed BBP endpoint comparison or causal scale-only interpretation is established by the selected textual values."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified external PISCES resource match was established for this study."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T09:01:28Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Add ATCC 8014 BBP cultivation scale context",
+      "history_file": "history/records/lactobacillus-plantarum-atcc8014-bbp-scale-context/2026-12-13T090128Z-codex-discover-bacterial-ea128d.yaml"
+    }
+  ]
+}
