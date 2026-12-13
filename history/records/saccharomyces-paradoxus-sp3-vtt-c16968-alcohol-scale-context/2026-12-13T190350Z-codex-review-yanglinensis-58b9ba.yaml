@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-paradoxus-sp3-vtt-c16968-alcohol-scale-context.yaml",
+    "slug": "saccharomyces-paradoxus-sp3-vtt-c16968-alcohol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T190350Z-codex-review-yanglinensis-58b9ba",
+    "timestamp": "2026-12-13T19:03:50Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-review-yanglinensis",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add cultivation-scale evidence for source-reported Saccharomyces paradoxus Sp3",
+      "details": "Retain source-reported Sp3 VTT C-16968 as four observed fermentation contexts with five volume observations and four alcohol-by-volume endpoints. Keep means/ranges, distinct clocks, green versus diluted bottled samples and the source 20°C prose/table conflict explicit. The record is SCALE_CONTEXT with no cross-scale ABV comparison, new ratio or unit conversion. Scientific authorship is attributed to codex-review-yanglinensis; root operates the native writer. The accepted independent private report is review-sp3-draft-initial.json. Structural native validation and the later canonical scientific review remain distinct."
+    }
+  ]
+}
