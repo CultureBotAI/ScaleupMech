@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/bacillus-aryabhattai-kiit-be-1-amylase-scale-context.yaml",
+    "slug": "bacillus-aryabhattai-kiit-be-1-amylase-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T095701Z-codex-discover-yeast-fungal-725871",
+    "timestamp": "2026-12-13T09:57:01Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add KIIT BE-1 amylase cultivation scale context",
+      "details": "Preserve inspected primary-prose observations separately from the optimization prediction, source vessel and working volumes, and explicit source-version, medium-unit, agitation and relative-outcome limitations."
+    }
+  ]
+}
