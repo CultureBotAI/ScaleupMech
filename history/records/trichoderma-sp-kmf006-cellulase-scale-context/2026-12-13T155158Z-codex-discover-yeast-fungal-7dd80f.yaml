@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/trichoderma-sp-kmf006-cellulase-scale-context.yaml",
+    "slug": "trichoderma-sp-kmf006-cellulase-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T155158Z-codex-discover-yeast-fungal-7dd80f",
+    "timestamp": "2026-12-13T15:51:58Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate KMF006 cellulase scale context",
+      "details": "Add actual flask and reactor contexts with ten reported quantities. Preserve nominal versus working volumes, separate flask maxima and reactor day-12 activities, native volumetric assay bases, conflicting replication descriptions and source formulation limits. Thirteen private locator corrections are independently resolved before CREATE without canonical ancestry. Scientific input authored by codex-discover-yeast-fungal and independently reviewed by codex-discover-bacterial; root executes CREATE."
+    }
+  ]
+}
