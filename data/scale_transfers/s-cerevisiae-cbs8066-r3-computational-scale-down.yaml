@@ -1,0 +1,595 @@
+{
+  "id": "ScaleupMech:s-cerevisiae-cbs8066-r3-computational-scale-down",
+  "name": "S. cerevisiae CBS8066 low-uptake exposure in computational scale-down",
+  "record_kind": "SCALE_DOWN_MODEL",
+  "description": "Model-only comparison of the low-glucose-uptake exposure-time fraction for the CBS8066 reference CFD and proposed single-vessel S2 design. Table 5 gives 40 and 38 %, respectively. The source describes the S2 regime distribution as reflecting the Lagrangian reference while preserving limitations in distribution shape and magnitude. No new industrial or S2 cultivation is reported by this cohort.",
+  "organism": {
+    "reported_name": "S. cerevisiae",
+    "strain_label": "CBS8066",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+        "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+        "claim": "The source identifies the modeled industrial-reference organism as S. cerevisiae strain CBS8066, citing the historical fermentation of Larsson et al. The proposed S2 design is assessed within this reference model and its uptake-kinetic framework; it is not a new cultivation of the strain. Section 4.3 separately identifies CEN PK 113-7D and labels use of CBS8066 kinetics for that other strain as an illustrative assumption. These strain labels are not treated as equivalent, and no collection identifier is verified here.",
+        "locator": "Section 2 Materials and methods, Fermentation details paragraph, journal p. 655 (PDF p. 4); Section 4.2 Single vessel approach, Randomized cycle design, p. 662 (PDF p. 11); Section 4.3 Previous SD experiments for S. cerevisiae, final paragraph, p. 663 (PDF p. 12)",
+        "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Euler–Lagrange analysis of a glucose-limited aerobic fermentation reference and a proposed randomized-feed laboratory simulator. This record preserves organism-linked modeled exposure statistics and does not import a process flowsheet or economic model.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+        "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+        "claim": "The source identifies the modeled industrial-reference organism as S. cerevisiae strain CBS8066, citing the historical fermentation of Larsson et al. The proposed S2 design is assessed within this reference model and its uptake-kinetic framework; it is not a new cultivation of the strain. Section 4.3 separately identifies CEN PK 113-7D and labels use of CBS8066 kinetics for that other strain as an illustrative assumption. These strain labels are not treated as equivalent, and no collection identifier is verified here.",
+        "locator": "Section 2 Materials and methods, Fermentation details paragraph, journal p. 655 (PDF p. 4); Section 4.2 Single vessel approach, Randomized cycle design, p. 662 (PDF p. 11); Section 4.3 Previous SD experiments for S. cerevisiae, final paragraph, p. 663 (PDF p. 12)",
+        "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+        "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+        "claim": "The CFD represents a temporal snapshot with fixed biomass concentration Cx = 10 g/L, a constant glucose feed of 52 kg/h as a 50 wt% solution and constant liquid-filled height. The historical fermentation had changing biomass, whereas growth is treated as quasi-steady in this simulation. Monod uptake kinetics adopted from the cited reference are assumed to apply to rapid extracellular fluctuations. Steady flow and substrate fields are frozen for particle tracking. These are model assumptions and settings, not new measured cultivation outcomes or a complete medium recipe.",
+        "locator": "Section 2, Fermentation details and Particle tracking and reaction coupling paragraphs, journal p. 655 (PDF p. 4); Section 2 continuation, p. 656 (PDF p. 5)",
+        "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+        "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+        "claim": "The reference Lagrangian analysis tracks 12,500 massless tracer particles for 1190 s after flow convergence, recording local glucose at 0.03 s resolution. Lifelines are smoothed and filtered before regime analysis. Figure 4A distinguishes the Eulerian field distribution from the Lagrangian distribution over all lifelines and timesteps. Section 3.2 defines the Lagrangian regime fractions by average time spent by particles inside each regime; particles and timesteps are not biological replicates.",
+        "locator": "Section 2 continuation, journal p. 656 (PDF p. 5), first paragraph; Section 2.1.1 Metabolic regimes, p. 656; actual Figure 4A and caption, p. 658 (PDF p. 7); Section 3.2 paragraph beginning From the Eulerian perspective, p. 659 (PDF p. 8)",
+        "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+        "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+        "claim": "Regime R3 is defined as qs/qs,max < 0.05, termed low glucose availability with possible ethanol consumption. The threshold is a model-regime definition, not a measured ethanol result. It differs from the source’s other metabolic regimes. The retained endpoint is the percentage of modeled exposure time in R3, not glucose concentration, a kinetic rate, biomass yield or spatial liquid fraction.",
+        "locator": "Section 3.2 Residence time distributions, regime-definition discussion and three-item regime list, journal p. 658 (PDF p. 7); continuation defining Lagrangian time fractions, p. 659 (PDF p. 8); Table 5 R3 column under [%], p. 663 (PDF p. 12)",
+        "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+        "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+        "claim": "S2 is a proposed single-vessel randomized feeding design assembled from six trajectory building blocks, with their mean durations and follow-up probabilities derived from the CFD analysis. Its assumed biomass concentration is Cx = 20 g/L, differing from the reference snapshot. The authors run the modeled signal for 300 h and report the R1/R2/R3 division as 19%, 43%, 38%. Section 4.4 says S2 is a type not currently employed. The retained design has no specified absolute vessel or working volume and no new experimentally operated S2 culture. Values from other proposed or historical setups do not supply a missing S2 fill.",
+        "locator": "Section 4.2 Single vessel approach, Randomized cycle design paragraphs, journal p. 662 (PDF p. 11); actual Figure 9C and caption, p. 662; Table 5 S2 row, p. 663 (PDF p. 12); Section 4.4 Towards representative scale-down, first paragraph, p. 664 (PDF p. 13)",
+        "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "cbs8066-reference-cfd-lagrangian",
+      "name": "Reference CFD, Lagrangian perspective",
+      "kind": "MODELED_REFERENCE",
+      "description": "Steady-background Euler–Lagrange model of the source-designated 22 m³ Stavanger reference, attributed to S. cerevisiae CBS8066. The simulation fixes biomass at 10 g/L and treats slower growth as quasi-steady. The retained result is the modeled particle-time fraction in R3, not a new industrial measurement.",
+      "strain_context": {
+        "summary": "Article-attributed CBS8066 reference and uptake-kinetic framework; the underlying historical culture is not independently reverified here.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "The source identifies the modeled industrial-reference organism as S. cerevisiae strain CBS8066, citing the historical fermentation of Larsson et al. The proposed S2 design is assessed within this reference model and its uptake-kinetic framework; it is not a new cultivation of the strain. Section 4.3 separately identifies CEN PK 113-7D and labels use of CBS8066 kinetics for that other strain as an illustrative assumption. These strain labels are not treated as equivalent, and no collection identifier is verified here.",
+            "locator": "Section 2 Materials and methods, Fermentation details paragraph, journal p. 655 (PDF p. 4); Section 4.2 Single vessel approach, Randomized cycle design, p. 662 (PDF p. 11); Section 4.3 Previous SD experiments for S. cerevisiae, final paragraph, p. 663 (PDF p. 12)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "The paper uses historical validation information, including Larsson glucose samples, rather than reporting a new reference cultivation or S2 experiment. Table 1 separately attributes validation measurements to several sources and says the gas-holdup experiment was in water. Figure 2B labels experimental and simulated glucose values and attributes the former to Larsson et al. Those validation observations and historical scale-down studies are not instantiated as new conditions or outcomes in this record. Their original sources were not independently accessed here.",
+            "locator": "Section 3.1 Validation, Table 1 caption and Section 3.1.2 Substrate concentration gradient, journal p. 657 (PDF p. 6); actual Figure 2B and caption, p. 658 (PDF p. 7); Section 4.3 Previous SD experiments for S. cerevisiae, p. 663 (PDF p. 12)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "Modeled Stavanger reference reactor",
+          "quantity": {
+            "reported_value": "22",
+            "qualifier": "REPORTED",
+            "value": 22,
+            "unit": "m³",
+            "basis": "Source reactor designation for the CFD reference. The paper does not qualify this literal as nominal versus working volume; no volume is derived from geometry or claimed as actual/final broth.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+                "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+                "claim": "The paper describes its reference as a 22 m³ aerated fermentor in Stavanger. This is the source reactor designation for the modeled reference, not an independently measured current working, actual-culture or final-broth volume. Section 2 separately gives simulated geometry and liquid-filled height; no volume is calculated from those dimensions or assigned to the proposed S2 vessel.",
+                "locator": "Article title and Abstract, journal p. 653 (PDF p. 2); final Introduction paragraph spanning pp. 654–655 (PDF pp. 3–4); Section 2 opening paragraph and Geometry and operating conditions, p. 655; actual Figure 1A–B and caption, p. 655",
+                "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modeled glucose-limited reference with constant glucose feed as a 50 wt% solution. A complete experimental medium recipe is not supplied for this modeled pair.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "The CFD represents a temporal snapshot with fixed biomass concentration Cx = 10 g/L, a constant glucose feed of 52 kg/h as a 50 wt% solution and constant liquid-filled height. The historical fermentation had changing biomass, whereas growth is treated as quasi-steady in this simulation. Monod uptake kinetics adopted from the cited reference are assumed to apply to rapid extracellular fluctuations. Steady flow and substrate fields are frozen for particle tracking. These are model assumptions and settings, not new measured cultivation outcomes or a complete medium recipe.",
+            "locator": "Section 2, Fermentation details and Particle tracking and reaction coupling paragraphs, journal p. 655 (PDF p. 4); Section 2 continuation, p. 656 (PDF p. 5)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "The source identifies the modeled industrial-reference organism as S. cerevisiae strain CBS8066, citing the historical fermentation of Larsson et al. The proposed S2 design is assessed within this reference model and its uptake-kinetic framework; it is not a new cultivation of the strain. Section 4.3 separately identifies CEN PK 113-7D and labels use of CBS8066 kinetics for that other strain as an illustrative assumption. These strain labels are not treated as equivalent, and no collection identifier is verified here.",
+          "locator": "Section 2 Materials and methods, Fermentation details paragraph, journal p. 655 (PDF p. 4); Section 4.2 Single vessel approach, Randomized cycle design, p. 662 (PDF p. 11); Section 4.3 Previous SD experiments for S. cerevisiae, final paragraph, p. 663 (PDF p. 12)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "The paper describes its reference as a 22 m³ aerated fermentor in Stavanger. This is the source reactor designation for the modeled reference, not an independently measured current working, actual-culture or final-broth volume. Section 2 separately gives simulated geometry and liquid-filled height; no volume is calculated from those dimensions or assigned to the proposed S2 vessel.",
+          "locator": "Article title and Abstract, journal p. 653 (PDF p. 2); final Introduction paragraph spanning pp. 654–655 (PDF pp. 3–4); Section 2 opening paragraph and Geometry and operating conditions, p. 655; actual Figure 1A–B and caption, p. 655",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "The CFD represents a temporal snapshot with fixed biomass concentration Cx = 10 g/L, a constant glucose feed of 52 kg/h as a 50 wt% solution and constant liquid-filled height. The historical fermentation had changing biomass, whereas growth is treated as quasi-steady in this simulation. Monod uptake kinetics adopted from the cited reference are assumed to apply to rapid extracellular fluctuations. Steady flow and substrate fields are frozen for particle tracking. These are model assumptions and settings, not new measured cultivation outcomes or a complete medium recipe.",
+          "locator": "Section 2, Fermentation details and Particle tracking and reaction coupling paragraphs, journal p. 655 (PDF p. 4); Section 2 continuation, p. 656 (PDF p. 5)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "The reference Lagrangian analysis tracks 12,500 massless tracer particles for 1190 s after flow convergence, recording local glucose at 0.03 s resolution. Lifelines are smoothed and filtered before regime analysis. Figure 4A distinguishes the Eulerian field distribution from the Lagrangian distribution over all lifelines and timesteps. Section 3.2 defines the Lagrangian regime fractions by average time spent by particles inside each regime; particles and timesteps are not biological replicates.",
+          "locator": "Section 2 continuation, journal p. 656 (PDF p. 5), first paragraph; Section 2.1.1 Metabolic regimes, p. 656; actual Figure 4A and caption, p. 658 (PDF p. 7); Section 3.2 paragraph beginning From the Eulerian perspective, p. 659 (PDF p. 8)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "Regime R3 is defined as qs/qs,max < 0.05, termed low glucose availability with possible ethanol consumption. The threshold is a model-regime definition, not a measured ethanol result. It differs from the source’s other metabolic regimes. The retained endpoint is the percentage of modeled exposure time in R3, not glucose concentration, a kinetic rate, biomass yield or spatial liquid fraction.",
+          "locator": "Section 3.2 Residence time distributions, regime-definition discussion and three-item regime list, journal p. 658 (PDF p. 7); continuation defining Lagrangian time fractions, p. 659 (PDF p. 8); Table 5 R3 column under [%], p. 663 (PDF p. 12)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "Actual Table 5 reports R3 = 40 for CFD (L) and R3 = 38 for S2, in the column headed R3 [%]. Section 3.2 reports the Lagrangian division as 18/42/40%, based on particle residence time. Section 4.2 reports 19%, 43%, 38% for the modeled 300 h S2 signal. Both selected values are model predictions. The selected cells report no uncertainty or biological replicate count, and no new difference, ratio, statistical test or temporal fraction is computed by the curator.",
+          "locator": "Actual Table 5 caption, CFD (L) and S2 rows and R3 [%] header, journal p. 663 (PDF p. 12); Section 3.2 paragraph beginning From the Eulerian perspective, p. 659 (PDF p. 8); Section 4.2 paragraph beginning Running the cycle, p. 662 (PDF p. 11)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "The paper uses historical validation information, including Larsson glucose samples, rather than reporting a new reference cultivation or S2 experiment. Table 1 separately attributes validation measurements to several sources and says the gas-holdup experiment was in water. Figure 2B labels experimental and simulated glucose values and attributes the former to Larsson et al. Those validation observations and historical scale-down studies are not instantiated as new conditions or outcomes in this record. Their original sources were not independently accessed here.",
+          "locator": "Section 3.1 Validation, Table 1 caption and Section 3.1.2 Substrate concentration gradient, journal p. 657 (PDF p. 6); actual Figure 2B and caption, p. 658 (PDF p. 7); Section 4.3 Previous SD experiments for S. cerevisiae, p. 663 (PDF p. 12)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        }
+      ]
+    },
+    {
+      "condition_id": "cbs8066-s2-randomized-design",
+      "name": "Proposed single-vessel randomized design S2",
+      "kind": "SCALE_DOWN_SIMULATION",
+      "description": "Computational single-vessel feed design within the CBS8066 reference framework, using six CFD-derived trajectory blocks and randomized follow-up. Assumed biomass is 20 g/L and the modeled signal is evaluated for 300 h. S2 is a proposal, with no observed culture or reported absolute vessel fill in the retained source design.",
+      "strain_context": {
+        "summary": "Modeled design derived for the article’s CBS8066 reference scenario; no new biological strain cultivation, isolate identity or CEN PK 113-7D equivalence is asserted.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "The source identifies the modeled industrial-reference organism as S. cerevisiae strain CBS8066, citing the historical fermentation of Larsson et al. The proposed S2 design is assessed within this reference model and its uptake-kinetic framework; it is not a new cultivation of the strain. Section 4.3 separately identifies CEN PK 113-7D and labels use of CBS8066 kinetics for that other strain as an illustrative assumption. These strain labels are not treated as equivalent, and no collection identifier is verified here.",
+            "locator": "Section 2 Materials and methods, Fermentation details paragraph, journal p. 655 (PDF p. 4); Section 4.2 Single vessel approach, Randomized cycle design, p. 662 (PDF p. 11); Section 4.3 Previous SD experiments for S. cerevisiae, final paragraph, p. 663 (PDF p. 12)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "S2 is a proposed single-vessel randomized feeding design assembled from six trajectory building blocks, with their mean durations and follow-up probabilities derived from the CFD analysis. Its assumed biomass concentration is Cx = 20 g/L, differing from the reference snapshot. The authors run the modeled signal for 300 h and report the R1/R2/R3 division as 19%, 43%, 38%. Section 4.4 says S2 is a type not currently employed. The retained design has no specified absolute vessel or working volume and no new experimentally operated S2 culture. Values from other proposed or historical setups do not supply a missing S2 fill.",
+            "locator": "Section 4.2 Single vessel approach, Randomized cycle design paragraphs, journal p. 662 (PDF p. 11); actual Figure 9C and caption, p. 662; Table 5 S2 row, p. 663 (PDF p. 12); Section 4.4 Towards representative scale-down, first paragraph, p. 664 (PDF p. 13)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          }
+        ]
+      },
+      "volumes": [],
+      "medium": {
+        "summary": "Proposed glucose-feed variation implementing randomized trajectory blocks. No complete physical culture medium, initial broth or inoculum recipe is assigned.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "S2 is a proposed single-vessel randomized feeding design assembled from six trajectory building blocks, with their mean durations and follow-up probabilities derived from the CFD analysis. Its assumed biomass concentration is Cx = 20 g/L, differing from the reference snapshot. The authors run the modeled signal for 300 h and report the R1/R2/R3 division as 19%, 43%, 38%. Section 4.4 says S2 is a type not currently employed. The retained design has no specified absolute vessel or working volume and no new experimentally operated S2 culture. Values from other proposed or historical setups do not supply a missing S2 fill.",
+            "locator": "Section 4.2 Single vessel approach, Randomized cycle design paragraphs, journal p. 662 (PDF p. 11); actual Figure 9C and caption, p. 662; Table 5 S2 row, p. 663 (PDF p. 12); Section 4.4 Towards representative scale-down, first paragraph, p. 664 (PDF p. 13)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "The CFD represents a temporal snapshot with fixed biomass concentration Cx = 10 g/L, a constant glucose feed of 52 kg/h as a 50 wt% solution and constant liquid-filled height. The historical fermentation had changing biomass, whereas growth is treated as quasi-steady in this simulation. Monod uptake kinetics adopted from the cited reference are assumed to apply to rapid extracellular fluctuations. Steady flow and substrate fields are frozen for particle tracking. These are model assumptions and settings, not new measured cultivation outcomes or a complete medium recipe.",
+            "locator": "Section 2, Fermentation details and Particle tracking and reaction coupling paragraphs, journal p. 655 (PDF p. 4); Section 2 continuation, p. 656 (PDF p. 5)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          }
+        ]
+      },
+      "scale_down_target": {
+        "summary": "Reproduce the duration and follow-up of glucose-uptake regime exposure derived from the 22 m³ reference CFD. The selected comparison uses temporal low-uptake regime fractions, while amplitude and distribution-shape mismatches remain explicit.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "Regime R3 is defined as qs/qs,max < 0.05, termed low glucose availability with possible ethanol consumption. The threshold is a model-regime definition, not a measured ethanol result. It differs from the source’s other metabolic regimes. The retained endpoint is the percentage of modeled exposure time in R3, not glucose concentration, a kinetic rate, biomass yield or spatial liquid fraction.",
+            "locator": "Section 3.2 Residence time distributions, regime-definition discussion and three-item regime list, journal p. 658 (PDF p. 7); continuation defining Lagrangian time fractions, p. 659 (PDF p. 8); Table 5 R3 column under [%], p. 663 (PDF p. 12)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "S2 is a proposed single-vessel randomized feeding design assembled from six trajectory building blocks, with their mean durations and follow-up probabilities derived from the CFD analysis. Its assumed biomass concentration is Cx = 20 g/L, differing from the reference snapshot. The authors run the modeled signal for 300 h and report the R1/R2/R3 division as 19%, 43%, 38%. Section 4.4 says S2 is a type not currently employed. The retained design has no specified absolute vessel or working volume and no new experimentally operated S2 culture. Values from other proposed or historical setups do not supply a missing S2 fill.",
+            "locator": "Section 4.2 Single vessel approach, Randomized cycle design paragraphs, journal p. 662 (PDF p. 11); actual Figure 9C and caption, p. 662; Table 5 S2 row, p. 663 (PDF p. 12); Section 4.4 Towards representative scale-down, first paragraph, p. 664 (PDF p. 13)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "The source explicitly compares the S2 regime distribution with the Lagrangian CFD distribution: Section 4.2 says the 300 h S2 division reflects that Lagrangian distribution. The selected R3 cells are one component of this source-qualified comparison. The paper also says S2 best retrieves the global distribution trends among its simple single-vessel proposals, while not resolving compartment peaks and poorly capturing the highest uptake values. This supports a qualified modeling comparison, not exact equality, statistical equivalence, a demonstrated biological response or validated experimental scale transfer.",
+            "locator": "Section 4.2 Randomized cycle design, paragraph beginning Running the cycle, journal p. 662 (PDF p. 11); Section 4.2 Distributions of qs/qs,max paragraph spanning pp. 662–663 (PDF pp. 11–12); Table 5 selected R3 cells, p. 663; Section 4.4 first paragraph, p. 664 (PDF p. 13)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "The actual single-vessel design graphic is captioned Figure 9 on journal p. 662. Panel C shows the S2 randomized signal; panel E compares design distributions with an Eulerian CFD curve, not the selected Lagrangian Table 5 row. Its caption uses volumetric distribution language for the 300 h signal overlay. Several adjacent prose citations instead say Figure 8 for these single-vessel panels. Locators here identify the actual Figure 9 caption and panel content, preserving the cross-reference inconsistency. The two quantitative results are transcribed from Table 5, not digitized from Figure 9E.",
+            "locator": "Actual Figure 9C and 9E, axes, legend and full caption, journal p. 662 (PDF p. 11); Section 4.2 single-vessel and Randomized cycle design prose on the same page; Section 4.4 second paragraph, p. 664 (PDF p. 13); Table 5, p. 663 (PDF p. 12)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "The source identifies the modeled industrial-reference organism as S. cerevisiae strain CBS8066, citing the historical fermentation of Larsson et al. The proposed S2 design is assessed within this reference model and its uptake-kinetic framework; it is not a new cultivation of the strain. Section 4.3 separately identifies CEN PK 113-7D and labels use of CBS8066 kinetics for that other strain as an illustrative assumption. These strain labels are not treated as equivalent, and no collection identifier is verified here.",
+          "locator": "Section 2 Materials and methods, Fermentation details paragraph, journal p. 655 (PDF p. 4); Section 4.2 Single vessel approach, Randomized cycle design, p. 662 (PDF p. 11); Section 4.3 Previous SD experiments for S. cerevisiae, final paragraph, p. 663 (PDF p. 12)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "S2 is a proposed single-vessel randomized feeding design assembled from six trajectory building blocks, with their mean durations and follow-up probabilities derived from the CFD analysis. Its assumed biomass concentration is Cx = 20 g/L, differing from the reference snapshot. The authors run the modeled signal for 300 h and report the R1/R2/R3 division as 19%, 43%, 38%. Section 4.4 says S2 is a type not currently employed. The retained design has no specified absolute vessel or working volume and no new experimentally operated S2 culture. Values from other proposed or historical setups do not supply a missing S2 fill.",
+          "locator": "Section 4.2 Single vessel approach, Randomized cycle design paragraphs, journal p. 662 (PDF p. 11); actual Figure 9C and caption, p. 662; Table 5 S2 row, p. 663 (PDF p. 12); Section 4.4 Towards representative scale-down, first paragraph, p. 664 (PDF p. 13)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "Regime R3 is defined as qs/qs,max < 0.05, termed low glucose availability with possible ethanol consumption. The threshold is a model-regime definition, not a measured ethanol result. It differs from the source’s other metabolic regimes. The retained endpoint is the percentage of modeled exposure time in R3, not glucose concentration, a kinetic rate, biomass yield or spatial liquid fraction.",
+          "locator": "Section 3.2 Residence time distributions, regime-definition discussion and three-item regime list, journal p. 658 (PDF p. 7); continuation defining Lagrangian time fractions, p. 659 (PDF p. 8); Table 5 R3 column under [%], p. 663 (PDF p. 12)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "Actual Table 5 reports R3 = 40 for CFD (L) and R3 = 38 for S2, in the column headed R3 [%]. Section 3.2 reports the Lagrangian division as 18/42/40%, based on particle residence time. Section 4.2 reports 19%, 43%, 38% for the modeled 300 h S2 signal. Both selected values are model predictions. The selected cells report no uncertainty or biological replicate count, and no new difference, ratio, statistical test or temporal fraction is computed by the curator.",
+          "locator": "Actual Table 5 caption, CFD (L) and S2 rows and R3 [%] header, journal p. 663 (PDF p. 12); Section 3.2 paragraph beginning From the Eulerian perspective, p. 659 (PDF p. 8); Section 4.2 paragraph beginning Running the cycle, p. 662 (PDF p. 11)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "The source explicitly compares the S2 regime distribution with the Lagrangian CFD distribution: Section 4.2 says the 300 h S2 division reflects that Lagrangian distribution. The selected R3 cells are one component of this source-qualified comparison. The paper also says S2 best retrieves the global distribution trends among its simple single-vessel proposals, while not resolving compartment peaks and poorly capturing the highest uptake values. This supports a qualified modeling comparison, not exact equality, statistical equivalence, a demonstrated biological response or validated experimental scale transfer.",
+          "locator": "Section 4.2 Randomized cycle design, paragraph beginning Running the cycle, journal p. 662 (PDF p. 11); Section 4.2 Distributions of qs/qs,max paragraph spanning pp. 662–663 (PDF pp. 11–12); Table 5 selected R3 cells, p. 663; Section 4.4 first paragraph, p. 664 (PDF p. 13)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "The actual single-vessel design graphic is captioned Figure 9 on journal p. 662. Panel C shows the S2 randomized signal; panel E compares design distributions with an Eulerian CFD curve, not the selected Lagrangian Table 5 row. Its caption uses volumetric distribution language for the 300 h signal overlay. Several adjacent prose citations instead say Figure 8 for these single-vessel panels. Locators here identify the actual Figure 9 caption and panel content, preserving the cross-reference inconsistency. The two quantitative results are transcribed from Table 5, not digitized from Figure 9E.",
+          "locator": "Actual Figure 9C and 9E, axes, legend and full caption, journal p. 662 (PDF p. 11); Section 4.2 single-vessel and Randomized cycle design prose on the same page; Section 4.4 second paragraph, p. 664 (PDF p. 13); Table 5, p. 663 (PDF p. 12)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "cbs8066-reference-r3-time-fraction",
+      "condition_id": "cbs8066-reference-cfd-lagrangian",
+      "endpoint": "OTHER",
+      "name": "Modeled exposure-time fraction in low-uptake regime R3",
+      "quantity": {
+        "reported_value": "40",
+        "qualifier": "REPORTED",
+        "value": 40,
+        "unit": "%",
+        "basis": "Table 5 CFD (L), R3 [%]. Percentage of modeled particle exposure time with qs/qs,max < 0.05, as defined by Section 3.2. It is not percentage of liquid volume or a biological performance endpoint; no uncertainty is supplied for this table cell.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "Actual Table 5 reports R3 = 40 for CFD (L) and R3 = 38 for S2, in the column headed R3 [%]. Section 3.2 reports the Lagrangian division as 18/42/40%, based on particle residence time. Section 4.2 reports 19%, 43%, 38% for the modeled 300 h S2 signal. Both selected values are model predictions. The selected cells report no uncertainty or biological replicate count, and no new difference, ratio, statistical test or temporal fraction is computed by the curator.",
+            "locator": "Actual Table 5 caption, CFD (L) and S2 rows and R3 [%] header, journal p. 663 (PDF p. 12); Section 3.2 paragraph beginning From the Eulerian perspective, p. 659 (PDF p. 8); Section 4.2 paragraph beginning Running the cycle, p. 662 (PDF p. 11)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "Regime R3 is defined as qs/qs,max < 0.05, termed low glucose availability with possible ethanol consumption. The threshold is a model-regime definition, not a measured ethanol result. It differs from the source’s other metabolic regimes. The retained endpoint is the percentage of modeled exposure time in R3, not glucose concentration, a kinetic rate, biomass yield or spatial liquid fraction.",
+            "locator": "Section 3.2 Residence time distributions, regime-definition discussion and three-item regime list, journal p. 658 (PDF p. 7); continuation defining Lagrangian time fractions, p. 659 (PDF p. 8); Table 5 R3 column under [%], p. 663 (PDF p. 12)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "The reference Lagrangian analysis tracks 12,500 massless tracer particles for 1190 s after flow convergence, recording local glucose at 0.03 s resolution. Lifelines are smoothed and filtered before regime analysis. Figure 4A distinguishes the Eulerian field distribution from the Lagrangian distribution over all lifelines and timesteps. Section 3.2 defines the Lagrangian regime fractions by average time spent by particles inside each regime; particles and timesteps are not biological replicates.",
+            "locator": "Section 2 continuation, journal p. 656 (PDF p. 5), first paragraph; Section 2.1.1 Metabolic regimes, p. 656; actual Figure 4A and caption, p. 658 (PDF p. 7); Section 3.2 paragraph beginning From the Eulerian perspective, p. 659 (PDF p. 8)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "The Eulerian spatial distribution is excluded from the selected temporal pair. Section 3.2 gives 23/41/36% of total liquid volume for R1/R2/R3, whereas Table 5 CFD (E) gives 24/41/35%. In particular, the R3 spatial value is 36% in prose and 35 in the table. These source discrepancies are retained explicitly and do not replace the separately consistent Lagrangian 40 or S2 38. No attempt is made to reconcile the spatial values or to infer a culture volume from them.",
+            "locator": "Section 3.2 paragraph beginning From the Eulerian perspective, journal p. 659 (PDF p. 8); actual Table 5 CFD (E), CFD (L) and S2 rows, p. 663 (PDF p. 12)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          }
+        ]
+      },
+      "evidence_level": "MODEL_PREDICTED",
+      "sampling_context": "No biological sampling. Reference simulation tracks 12,500 particles for 1190 s after flow convergence, with 0.03 s glucose recording and source lifeline smoothing/filtering; Section 3.2 reports regime exposure time. Particle number is not biological replication."
+    },
+    {
+      "measurement_id": "cbs8066-s2-r3-time-fraction",
+      "condition_id": "cbs8066-s2-randomized-design",
+      "endpoint": "OTHER",
+      "name": "Modeled exposure-time fraction in low-uptake regime R3",
+      "quantity": {
+        "reported_value": "38",
+        "qualifier": "REPORTED",
+        "value": 38,
+        "unit": "%",
+        "basis": "Table 5 S2, R3 [%], corroborated by the 300 h modeled signal division in Section 4.2. Percentage of modeled exposure time in the same qs/qs,max < 0.05 regime. No experimental culture, biological replicate uncertainty or exact equality with the CFD value is implied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "Actual Table 5 reports R3 = 40 for CFD (L) and R3 = 38 for S2, in the column headed R3 [%]. Section 3.2 reports the Lagrangian division as 18/42/40%, based on particle residence time. Section 4.2 reports 19%, 43%, 38% for the modeled 300 h S2 signal. Both selected values are model predictions. The selected cells report no uncertainty or biological replicate count, and no new difference, ratio, statistical test or temporal fraction is computed by the curator.",
+            "locator": "Actual Table 5 caption, CFD (L) and S2 rows and R3 [%] header, journal p. 663 (PDF p. 12); Section 3.2 paragraph beginning From the Eulerian perspective, p. 659 (PDF p. 8); Section 4.2 paragraph beginning Running the cycle, p. 662 (PDF p. 11)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "Regime R3 is defined as qs/qs,max < 0.05, termed low glucose availability with possible ethanol consumption. The threshold is a model-regime definition, not a measured ethanol result. It differs from the source’s other metabolic regimes. The retained endpoint is the percentage of modeled exposure time in R3, not glucose concentration, a kinetic rate, biomass yield or spatial liquid fraction.",
+            "locator": "Section 3.2 Residence time distributions, regime-definition discussion and three-item regime list, journal p. 658 (PDF p. 7); continuation defining Lagrangian time fractions, p. 659 (PDF p. 8); Table 5 R3 column under [%], p. 663 (PDF p. 12)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "S2 is a proposed single-vessel randomized feeding design assembled from six trajectory building blocks, with their mean durations and follow-up probabilities derived from the CFD analysis. Its assumed biomass concentration is Cx = 20 g/L, differing from the reference snapshot. The authors run the modeled signal for 300 h and report the R1/R2/R3 division as 19%, 43%, 38%. Section 4.4 says S2 is a type not currently employed. The retained design has no specified absolute vessel or working volume and no new experimentally operated S2 culture. Values from other proposed or historical setups do not supply a missing S2 fill.",
+            "locator": "Section 4.2 Single vessel approach, Randomized cycle design paragraphs, journal p. 662 (PDF p. 11); actual Figure 9C and caption, p. 662; Table 5 S2 row, p. 663 (PDF p. 12); Section 4.4 Towards representative scale-down, first paragraph, p. 664 (PDF p. 13)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+            "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+            "claim": "The actual single-vessel design graphic is captioned Figure 9 on journal p. 662. Panel C shows the S2 randomized signal; panel E compares design distributions with an Eulerian CFD curve, not the selected Lagrangian Table 5 row. Its caption uses volumetric distribution language for the 300 h signal overlay. Several adjacent prose citations instead say Figure 8 for these single-vessel panels. Locators here identify the actual Figure 9 caption and panel content, preserving the cross-reference inconsistency. The two quantitative results are transcribed from Table 5, not digitized from Figure 9E.",
+            "locator": "Actual Figure 9C and 9E, axes, legend and full caption, journal p. 662 (PDF p. 11); Section 4.2 single-vessel and Randomized cycle design prose on the same page; Section 4.4 second paragraph, p. 664 (PDF p. 13); Table 5, p. 663 (PDF p. 12)",
+            "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+          }
+        ]
+      },
+      "evidence_level": "MODEL_PREDICTED",
+      "sampling_context": "No biological sampling. The authors report the S2 regime fractions after running the randomized modeled signal for 300 h. This is model evaluation duration, not cultivation duration; no replicate ensemble or uncertainty for the selected fraction is reported."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "cbs8066-cfd-to-s2-r3-evaluation",
+      "kind": "SCALE_DOWN_EVALUATION",
+      "condition_ids": [
+        "cbs8066-reference-cfd-lagrangian",
+        "cbs8066-s2-randomized-design"
+      ],
+      "measurement_ids": [
+        "cbs8066-reference-r3-time-fraction",
+        "cbs8066-s2-r3-time-fraction"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "Section 4.2 explicitly states that the 300 h S2 regime distribution reflects the Lagrangian CFD distribution. The selected Table 5 R3 cells are the low-uptake component of that comparison, sharing the source regime definition and exposure-time basis. This qualification concerns modeled distribution resemblance, not equal percentages or a statistical equivalence test. Reference biomass is 10 g/L while S2 assumes 20 g/L; analysis durations and design constraints differ and no scale-only causal effect or observed biological response is inferred.",
+      "interpretation": "Retain the source 40 and 38 % model predictions without calculating a new difference or ratio. The separate Eulerian spatial 35 versus 36% source discrepancy, and Figure 9E’s Eulerian overlay, do not replace the Lagrangian comparison. The authors retain limitations in peak, amplitude and residence-time-distribution reproduction.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "The source explicitly compares the S2 regime distribution with the Lagrangian CFD distribution: Section 4.2 says the 300 h S2 division reflects that Lagrangian distribution. The selected R3 cells are one component of this source-qualified comparison. The paper also says S2 best retrieves the global distribution trends among its simple single-vessel proposals, while not resolving compartment peaks and poorly capturing the highest uptake values. This supports a qualified modeling comparison, not exact equality, statistical equivalence, a demonstrated biological response or validated experimental scale transfer.",
+          "locator": "Section 4.2 Randomized cycle design, paragraph beginning Running the cycle, journal p. 662 (PDF p. 11); Section 4.2 Distributions of qs/qs,max paragraph spanning pp. 662–663 (PDF pp. 11–12); Table 5 selected R3 cells, p. 663; Section 4.4 first paragraph, p. 664 (PDF p. 13)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "Actual Table 5 reports R3 = 40 for CFD (L) and R3 = 38 for S2, in the column headed R3 [%]. Section 3.2 reports the Lagrangian division as 18/42/40%, based on particle residence time. Section 4.2 reports 19%, 43%, 38% for the modeled 300 h S2 signal. Both selected values are model predictions. The selected cells report no uncertainty or biological replicate count, and no new difference, ratio, statistical test or temporal fraction is computed by the curator.",
+          "locator": "Actual Table 5 caption, CFD (L) and S2 rows and R3 [%] header, journal p. 663 (PDF p. 12); Section 3.2 paragraph beginning From the Eulerian perspective, p. 659 (PDF p. 8); Section 4.2 paragraph beginning Running the cycle, p. 662 (PDF p. 11)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "Regime R3 is defined as qs/qs,max < 0.05, termed low glucose availability with possible ethanol consumption. The threshold is a model-regime definition, not a measured ethanol result. It differs from the source’s other metabolic regimes. The retained endpoint is the percentage of modeled exposure time in R3, not glucose concentration, a kinetic rate, biomass yield or spatial liquid fraction.",
+          "locator": "Section 3.2 Residence time distributions, regime-definition discussion and three-item regime list, journal p. 658 (PDF p. 7); continuation defining Lagrangian time fractions, p. 659 (PDF p. 8); Table 5 R3 column under [%], p. 663 (PDF p. 12)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "The reference Lagrangian analysis tracks 12,500 massless tracer particles for 1190 s after flow convergence, recording local glucose at 0.03 s resolution. Lifelines are smoothed and filtered before regime analysis. Figure 4A distinguishes the Eulerian field distribution from the Lagrangian distribution over all lifelines and timesteps. Section 3.2 defines the Lagrangian regime fractions by average time spent by particles inside each regime; particles and timesteps are not biological replicates.",
+          "locator": "Section 2 continuation, journal p. 656 (PDF p. 5), first paragraph; Section 2.1.1 Metabolic regimes, p. 656; actual Figure 4A and caption, p. 658 (PDF p. 7); Section 3.2 paragraph beginning From the Eulerian perspective, p. 659 (PDF p. 8)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "S2 is a proposed single-vessel randomized feeding design assembled from six trajectory building blocks, with their mean durations and follow-up probabilities derived from the CFD analysis. Its assumed biomass concentration is Cx = 20 g/L, differing from the reference snapshot. The authors run the modeled signal for 300 h and report the R1/R2/R3 division as 19%, 43%, 38%. Section 4.4 says S2 is a type not currently employed. The retained design has no specified absolute vessel or working volume and no new experimentally operated S2 culture. Values from other proposed or historical setups do not supply a missing S2 fill.",
+          "locator": "Section 4.2 Single vessel approach, Randomized cycle design paragraphs, journal p. 662 (PDF p. 11); actual Figure 9C and caption, p. 662; Table 5 S2 row, p. 663 (PDF p. 12); Section 4.4 Towards representative scale-down, first paragraph, p. 664 (PDF p. 13)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "The Eulerian spatial distribution is excluded from the selected temporal pair. Section 3.2 gives 23/41/36% of total liquid volume for R1/R2/R3, whereas Table 5 CFD (E) gives 24/41/35%. In particular, the R3 spatial value is 36% in prose and 35 in the table. These source discrepancies are retained explicitly and do not replace the separately consistent Lagrangian 40 or S2 38. No attempt is made to reconcile the spatial values or to infer a culture volume from them.",
+          "locator": "Section 3.2 paragraph beginning From the Eulerian perspective, journal p. 659 (PDF p. 8); actual Table 5 CFD (E), CFD (L) and S2 rows, p. 663 (PDF p. 12)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+          "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+          "claim": "The actual single-vessel design graphic is captioned Figure 9 on journal p. 662. Panel C shows the S2 randomized signal; panel E compares design distributions with an Eulerian CFD curve, not the selected Lagrangian Table 5 row. Its caption uses volumetric distribution language for the 300 h signal overlay. Several adjacent prose citations instead say Figure 8 for these single-vessel panels. Locators here identify the actual Figure 9 caption and panel content, preserving the cross-reference inconsistency. The two quantitative results are transcribed from Table 5, not digitized from Figure 9E.",
+          "locator": "Actual Figure 9C and 9E, axes, legend and full caption, journal p. 662 (PDF p. 11); Section 4.2 single-vessel and Randomized cycle design prose on the same page; Section 4.4 second paragraph, p. 664 (PDF p. 13); Table 5, p. 663 (PDF p. 12)",
+          "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The reported organism label is S. cerevisiae and strain label CBS8066. Their experimental attribution is supplied by the article through Larsson et al.; no collection identifier or primary historical culture record was independently verified. CEN PK 113-7D remains a separate strain.",
+    "Both retained conditions are modeled. Historical validation observations, including water gas-holdup tests, are not new organism-specific culture outcomes and are excluded from the condition/measurement inventory.",
+    "The reference 22 m³ is retained as a source reactor designation with unspecified nominal/working role. No actual-culture or final-broth volume is assigned to a modeled condition, and no volume is calculated from the illustrated dimensions.",
+    "No absolute vessel or working volume is specified for retained S2. Its volume list is empty with a condition-specific gap. Relative volumes for multi-compartment M designs and the approximately 9 L historical Pham snapshot are different setups and cannot fill that gap.",
+    "Reference biomass is fixed at 10 g/L whereas the S2 design assumes 20 g/L. Monod kinetics and quasi-steady background fields are modeling assumptions. Neither equal medium composition nor a matched physical culture is demonstrated.",
+    "The R3 endpoint is the fraction of modeled exposure time below qs/qs,max = 0.05. It is not an uptake-rate magnitude, dry-biomass or product yield, volumetric culture fraction, or observed ethanol-consumption endpoint.",
+    "The reference analysis uses 12,500 particles tracked for 1190 s with source filtering; S2 is evaluated over a 300 h randomized signal. These computational counts/durations do not establish biological replication, matched observation windows or a reported uncertainty for Table 5.",
+    "The Eulerian spatial R1/R2/R3 values are 24/41/35% in Table 5 but 23/41/36% in Section 3.2 prose. This disagreement is preserved and excluded from the selected Lagrangian 40 versus S2 38 temporal pair.",
+    "Several prose cross-references identify single-vessel graphs as Figure 8, but the actual caption identifies them as Figure 9. Locators use actual Figure 9C/E content. Panel E overlays an Eulerian CFD distribution and is not the quantitative authority for the selected Lagrangian row.",
+    "Figure 9E’s caption describes a volumetric distribution of a 300 h signal. The retained temporal basis follows the explicit Section 3.2 Lagrangian definition and Section 4.2 randomized-signal evaluation. No spatial–temporal conversion is performed.",
+    "SOURCE_REPORTED_COMPARABLE reflects the authors’ qualified distribution-resemblance statement. It is not exact equality, statistical equivalence or evidence of a validated S2 experiment. The paper reports limitations in peak, amplitude and full residence-time-distribution reproduction.",
+    "Only the two Table 5 R3 fractions and reference volume designation are structured quantities. Other designs, historical scale-down cultures, CFD validation endpoints, flow balances and broader model-derived biological interpretations remain outside this cohort. No PISCES resource or TEA content is attached."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+      "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+      "claim": "The source identifies the modeled industrial-reference organism as S. cerevisiae strain CBS8066, citing the historical fermentation of Larsson et al. The proposed S2 design is assessed within this reference model and its uptake-kinetic framework; it is not a new cultivation of the strain. Section 4.3 separately identifies CEN PK 113-7D and labels use of CBS8066 kinetics for that other strain as an illustrative assumption. These strain labels are not treated as equivalent, and no collection identifier is verified here.",
+      "locator": "Section 2 Materials and methods, Fermentation details paragraph, journal p. 655 (PDF p. 4); Section 4.2 Single vessel approach, Randomized cycle design, p. 662 (PDF p. 11); Section 4.3 Previous SD experiments for S. cerevisiae, final paragraph, p. 663 (PDF p. 12)",
+      "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+      "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+      "claim": "The paper describes its reference as a 22 m³ aerated fermentor in Stavanger. This is the source reactor designation for the modeled reference, not an independently measured current working, actual-culture or final-broth volume. Section 2 separately gives simulated geometry and liquid-filled height; no volume is calculated from those dimensions or assigned to the proposed S2 vessel.",
+      "locator": "Article title and Abstract, journal p. 653 (PDF p. 2); final Introduction paragraph spanning pp. 654–655 (PDF pp. 3–4); Section 2 opening paragraph and Geometry and operating conditions, p. 655; actual Figure 1A–B and caption, p. 655",
+      "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+      "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+      "claim": "The CFD represents a temporal snapshot with fixed biomass concentration Cx = 10 g/L, a constant glucose feed of 52 kg/h as a 50 wt% solution and constant liquid-filled height. The historical fermentation had changing biomass, whereas growth is treated as quasi-steady in this simulation. Monod uptake kinetics adopted from the cited reference are assumed to apply to rapid extracellular fluctuations. Steady flow and substrate fields are frozen for particle tracking. These are model assumptions and settings, not new measured cultivation outcomes or a complete medium recipe.",
+      "locator": "Section 2, Fermentation details and Particle tracking and reaction coupling paragraphs, journal p. 655 (PDF p. 4); Section 2 continuation, p. 656 (PDF p. 5)",
+      "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+      "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+      "claim": "The reference Lagrangian analysis tracks 12,500 massless tracer particles for 1190 s after flow convergence, recording local glucose at 0.03 s resolution. Lifelines are smoothed and filtered before regime analysis. Figure 4A distinguishes the Eulerian field distribution from the Lagrangian distribution over all lifelines and timesteps. Section 3.2 defines the Lagrangian regime fractions by average time spent by particles inside each regime; particles and timesteps are not biological replicates.",
+      "locator": "Section 2 continuation, journal p. 656 (PDF p. 5), first paragraph; Section 2.1.1 Metabolic regimes, p. 656; actual Figure 4A and caption, p. 658 (PDF p. 7); Section 3.2 paragraph beginning From the Eulerian perspective, p. 659 (PDF p. 8)",
+      "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+      "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+      "claim": "Regime R3 is defined as qs/qs,max < 0.05, termed low glucose availability with possible ethanol consumption. The threshold is a model-regime definition, not a measured ethanol result. It differs from the source’s other metabolic regimes. The retained endpoint is the percentage of modeled exposure time in R3, not glucose concentration, a kinetic rate, biomass yield or spatial liquid fraction.",
+      "locator": "Section 3.2 Residence time distributions, regime-definition discussion and three-item regime list, journal p. 658 (PDF p. 7); continuation defining Lagrangian time fractions, p. 659 (PDF p. 8); Table 5 R3 column under [%], p. 663 (PDF p. 12)",
+      "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+      "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+      "claim": "S2 is a proposed single-vessel randomized feeding design assembled from six trajectory building blocks, with their mean durations and follow-up probabilities derived from the CFD analysis. Its assumed biomass concentration is Cx = 20 g/L, differing from the reference snapshot. The authors run the modeled signal for 300 h and report the R1/R2/R3 division as 19%, 43%, 38%. Section 4.4 says S2 is a type not currently employed. The retained design has no specified absolute vessel or working volume and no new experimentally operated S2 culture. Values from other proposed or historical setups do not supply a missing S2 fill.",
+      "locator": "Section 4.2 Single vessel approach, Randomized cycle design paragraphs, journal p. 662 (PDF p. 11); actual Figure 9C and caption, p. 662; Table 5 S2 row, p. 663 (PDF p. 12); Section 4.4 Towards representative scale-down, first paragraph, p. 664 (PDF p. 13)",
+      "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+      "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+      "claim": "Actual Table 5 reports R3 = 40 for CFD (L) and R3 = 38 for S2, in the column headed R3 [%]. Section 3.2 reports the Lagrangian division as 18/42/40%, based on particle residence time. Section 4.2 reports 19%, 43%, 38% for the modeled 300 h S2 signal. Both selected values are model predictions. The selected cells report no uncertainty or biological replicate count, and no new difference, ratio, statistical test or temporal fraction is computed by the curator.",
+      "locator": "Actual Table 5 caption, CFD (L) and S2 rows and R3 [%] header, journal p. 663 (PDF p. 12); Section 3.2 paragraph beginning From the Eulerian perspective, p. 659 (PDF p. 8); Section 4.2 paragraph beginning Running the cycle, p. 662 (PDF p. 11)",
+      "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+      "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+      "claim": "The source explicitly compares the S2 regime distribution with the Lagrangian CFD distribution: Section 4.2 says the 300 h S2 division reflects that Lagrangian distribution. The selected R3 cells are one component of this source-qualified comparison. The paper also says S2 best retrieves the global distribution trends among its simple single-vessel proposals, while not resolving compartment peaks and poorly capturing the highest uptake values. This supports a qualified modeling comparison, not exact equality, statistical equivalence, a demonstrated biological response or validated experimental scale transfer.",
+      "locator": "Section 4.2 Randomized cycle design, paragraph beginning Running the cycle, journal p. 662 (PDF p. 11); Section 4.2 Distributions of qs/qs,max paragraph spanning pp. 662–663 (PDF pp. 11–12); Table 5 selected R3 cells, p. 663; Section 4.4 first paragraph, p. 664 (PDF p. 13)",
+      "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+      "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+      "claim": "The Eulerian spatial distribution is excluded from the selected temporal pair. Section 3.2 gives 23/41/36% of total liquid volume for R1/R2/R3, whereas Table 5 CFD (E) gives 24/41/35%. In particular, the R3 spatial value is 36% in prose and 35 in the table. These source discrepancies are retained explicitly and do not replace the separately consistent Lagrangian 40 or S2 38. No attempt is made to reconcile the spatial values or to infer a culture volume from them.",
+      "locator": "Section 3.2 paragraph beginning From the Eulerian perspective, journal p. 659 (PDF p. 8); actual Table 5 CFD (E), CFD (L) and S2 rows, p. 663 (PDF p. 12)",
+      "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+      "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+      "claim": "The actual single-vessel design graphic is captioned Figure 9 on journal p. 662. Panel C shows the S2 randomized signal; panel E compares design distributions with an Eulerian CFD curve, not the selected Lagrangian Table 5 row. Its caption uses volumetric distribution language for the 300 h signal overlay. Several adjacent prose citations instead say Figure 8 for these single-vessel panels. Locators here identify the actual Figure 9 caption and panel content, preserving the cross-reference inconsistency. The two quantitative results are transcribed from Table 5, not digitized from Figure 9E.",
+      "locator": "Actual Figure 9C and 9E, axes, legend and full caption, journal p. 662 (PDF p. 11); Section 4.2 single-vessel and Randomized cycle design prose on the same page; Section 4.4 second paragraph, p. 664 (PDF p. 13); Table 5, p. 663 (PDF p. 12)",
+      "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.ces.2017.01.014",
+      "title": "Haringa et al. (2017). Euler-Lagrange analysis towards representative down-scaling of a 22 m3 aerobic S. cerevisiae fermentation",
+      "claim": "The paper uses historical validation information, including Larsson glucose samples, rather than reporting a new reference cultivation or S2 experiment. Table 1 separately attributes validation measurements to several sources and says the gas-holdup experiment was in water. Figure 2B labels experimental and simulated glucose values and attributes the former to Larsson et al. Those validation observations and historical scale-down studies are not instantiated as new conditions or outcomes in this record. Their original sources were not independently accessed here.",
+      "locator": "Section 3.1 Validation, Table 1 caption and Section 3.1.2 Substrate concentration gradient, journal p. 657 (PDF p. 6); actual Figure 2B and caption, p. 658 (PDF p. 7); Section 4.3 Previous SD experiments for S. cerevisiae, p. 663 (PDF p. 12)",
+      "source_license": "CC BY 4.0; copyright 2017 The Author(s), published by Elsevier Ltd.; article-specific licence on journal p. 653 (repository PDF p. 2)"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "The article supplies CBS8066 attribution but no independent collection record or historical culture-source verification was undertaken; no equivalence with CEN PK 113-7D is asserted."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "cbs8066-reference-cfd-lagrangian",
+      "reason": "The 22 m³ reactor designation is explicit, but its nominal versus working-volume role is not separately specified by the retained literal. No geometric fill calculation is permitted."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "cbs8066-s2-randomized-design",
+      "reason": "The proposed S2 single-vessel design has no source-specified absolute vessel, working, initial-medium or final-broth volume in the inspected design. Other setups’ volumes are not substituted."
+    },
+    {
+      "scope": "media",
+      "condition_id": "cbs8066-reference-cfd-lagrangian",
+      "reason": "Glucose feed and model context are specified; a complete historical experimental medium recipe is not independently established from this source."
+    },
+    {
+      "scope": "media",
+      "condition_id": "cbs8066-s2-randomized-design",
+      "reason": "S2 specifies a proposed glucose-feed profile and modeled biomass assumption, not a complete experimentally applied culture medium or inoculum recipe."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The selected model fractions have no reported biological replicates, uncertainty or statistical test. Numerical particle sampling and the 300 h randomized signal are preserved without estimating precision."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source supports qualified model-distribution resemblance, not physical scale-transfer validation, matched biomass concentrations, or statistical equivalence of R3 fractions."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No independently verified context-only PISCES resource is attached to this organism-linked computational cohort."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T14:26:25Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Curate CBS8066 computational scale-down regime comparison",
+      "history_file": "history/records/s-cerevisiae-cbs8066-r3-computational-scale-down/2026-12-13T142625Z-codex-discover-bacterial-b3c2d5.yaml"
+    }
+  ]
+}
