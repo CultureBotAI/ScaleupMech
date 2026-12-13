@@ -384,11 +384,18 @@
             "claim": "Viable lactobacilli are quantified by direct plate counts on MRS agar with aniline blue and expressed as CFU/mL. The kinetic analysis uses log CFU/mL. The carbohydrate assay measures total carbohydrates rather than sucrose alone; the source discusses possible exopolysaccharide contributions without directly quantifying them as separate products.",
             "locator": "Section 2.4 Lactic Acid Bacteria Count and Identification; Sections 2.7-2.8; Section 3.1 first two paragraphs",
             "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation6020045",
+            "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+            "claim": "Figure 2 shows vertical error bars on the green BBP bench-culture series, including late measurements. The caption does not define the error-bar statistic, while the Results prose reports the 9.58 log CFU/mL maximum without a numerical uncertainty.",
+            "locator": "Figure 2, green BBP hydrolyzate series and caption; Section 3.1 paragraph immediately before Figure 2; original publisher image https://mdpi-res.com/fermentation/fermentation-06-00045/article_deploy/html/images/fermentation-06-00045-g002.png",
+            "source_license": "CC-BY-4.0"
           }
         ]
       },
       "evidence_level": "OBSERVED",
-      "sampling_context": "Section 3.1 states that maximum values in the plasma-based medium are reached at 52 h, within the 60-h culture. This source-stated 52-h timing is retained despite the Methods' 12-h sampling interval; the source does not explain that timing basis. No uncertainty is supplied for the 9.58 value. The MRS maximum discussed alongside it belongs to a separate excluded reference culture."
+      "sampling_context": "Section 3.1 states that maximum values in the plasma-based medium are reached at 52 h, within the 60-h culture. This source-stated 52-h timing is retained despite the Methods' 12-h sampling interval; the source does not explain that timing basis. Figure 2 shows vertical error bars on the green BBP series, including late measurements; the caption does not identify their statistic. The Results prose provides no numerical uncertainty alongside the reported 9.58 maximum. No interval is estimated from the plot. The MRS maximum discussed alongside it belongs to a separate excluded reference culture."
     }
   ],
   "comparisons": [
@@ -542,6 +549,13 @@
       "claim": "The publisher attributes copyright to the authors in 2020 and distributes the article under the Creative Commons Attribution 4.0 licence.",
       "locator": "Publisher article copyright and licence statement after Table 7, linking https://creativecommons.org/licenses/by/4.0/",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation6020045",
+      "title": "Barragán, Sánchez and Henao-Rojas (2020). Evaluation of the Growth Kinetics of Lactobacillus Plantarum ATCC 8014 on a Medium Based on Hydrolyzed Bovine Blood Plasma at Laboratory and Bench-Scale Levels and Its Application as a Starter Culture in a Meat Product",
+      "claim": "Figure 2 shows vertical error bars on the green BBP bench-culture series, including late measurements. The caption does not define the error-bar statistic, while the Results prose reports the 9.58 log CFU/mL maximum without a numerical uncertainty.",
+      "locator": "Figure 2, green BBP hydrolyzate series and caption; Section 3.1 paragraph immediately before Figure 2; original publisher image https://mdpi-res.com/fermentation/fermentation-06-00045/article_deploy/html/images/fermentation-06-00045-g002.png",
+      "source_license": "CC-BY-4.0"
     }
   ],
   "research_gaps": [
@@ -553,7 +567,7 @@
     {
       "scope": "measurement_basis",
       "condition_id": "bbp-bench-2-5l",
-      "reason": "The source-stated 52-h timing of the observed BBP maximum is not reconciled with the Methods' 12-h sampling interval, and no uncertainty is reported for the maximum."
+      "reason": "The source-stated 52-h timing of the observed BBP maximum is not reconciled with the Methods' 12-h sampling interval. Figure 2 displays vertical error bars on the green BBP series, including late measurements, but its caption does not define their statistic. The prose maximum has no accompanying numerical uncertainty; no interval is digitized or inferred."
     },
     {
       "scope": "measurement_basis",
@@ -575,6 +589,13 @@
       "action": "CREATE",
       "summary": "Add ATCC 8014 BBP cultivation scale context",
       "history_file": "history/records/lactobacillus-plantarum-atcc8014-bbp-scale-context/2026-12-13T090128Z-codex-discover-bacterial-ea128d.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T09:14:20Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Preserve visible ATCC8014 error bars and their undefined statistic",
+      "history_file": "history/records/lactobacillus-plantarum-atcc8014-bbp-scale-context/2026-12-13T091420Z-codex-researcher-69c175.yaml"
     }
   ]
 }
