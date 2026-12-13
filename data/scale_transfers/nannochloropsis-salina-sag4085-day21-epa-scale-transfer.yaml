@@ -1,0 +1,720 @@
+{
+  "id": "ScaleupMech:nannochloropsis-salina-sag4085-day21-epa-scale-transfer",
+  "name": "Nannochloropsis salina SAG 40.85 day-21 EPA composition from laboratory to flat-panel cultivation",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Safafar et al. report actual cultivation of source strain 40.85 from SAG in 10 L laboratory bottles and a source-designated 4000 L flat-panel system. Day-21 Table 3 EPA percentages are 32.0 ± 0.82 for F/2 and 37.1 ± 0.77 for ICW + F/2; Table 4 gives 44.2 ± 2.30 at large scale on mixed medium. The explicit mixed-medium comparison is retained alongside the laboratory prose/table attribution conflict, differing environments and reported harvest/replenishment after day 14.",
+  "organism": {
+    "reported_name": "Nannochloropsis salina",
+    "strain_label": "40.85",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/md14080144",
+        "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+        "claim": "Section 3.3 identifies Nannochloropsis salina, Strain Number 40.85, obtained from the SAG culture collection at the University of Gottingen. Laboratory cultures on 20% ICW + 80% F/2 were transferred to the Kalundborg facility for the large-scale experiment. This record preserves the paper’s name and strain number; the separate 2024 cultivation study does not supply these outcomes.",
+        "locator": "Section 3.3 Laboratory Scale Cultivation of Microalgae, first sentence and final paragraph, p. 14",
+        "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+      },
+      {
+        "reference": "https://sagdb.uni-goettingen.de/detailedList.php?str_number=40.85",
+        "title": "SAG official collection record 40.85",
+        "claim": "The current official SAG entry gives strain number 40.85, the name Microchloropsis salina, and Formerly called Nannochloropsis salina. Its Special properties field explicitly records renaming in June 2017 and its bibliography lists the Safafar 2016 article. This independently verified nomenclatural context does not replace the 2016 paper’s reported name or establish equivalence between cultivation experiments. Catalogue media, relatives, sequence entries and culture properties are not imported.",
+        "locator": "SAG Strain Number; heading and taxonomy; Formerly called; Special properties renaming statement SAG 06/2017; Safafar 2016 bibliography entry; footer, directly read 13 December 2026",
+        "source_license": "© 2026 SAG in inspected footer; no open metadata licence established. Article CC BY 4.0 is not applied to the catalogue."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Three observed day-21 EPA composition contexts, including an F/2 laboratory reference and one source-described mixed-medium transfer. The endpoint is an assayed percentage of total fatty acids; other nutrients, biomass rates and scale calculations are excluded.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/md14080144",
+        "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+        "claim": "Section 3.3 identifies Nannochloropsis salina, Strain Number 40.85, obtained from the SAG culture collection at the University of Gottingen. Laboratory cultures on 20% ICW + 80% F/2 were transferred to the Kalundborg facility for the large-scale experiment. This record preserves the paper’s name and strain number; the separate 2024 cultivation study does not supply these outcomes.",
+        "locator": "Section 3.3 Laboratory Scale Cultivation of Microalgae, first sentence and final paragraph, p. 14",
+        "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+      },
+      {
+        "reference": "https://doi.org/10.3390/md14080144",
+        "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+        "claim": "The reference medium is commercial F/2; the selected mixed medium is 20% industrial process water (ICW) + 80% F/2. ICW came from the effluent of an anaerobic methanogenic conversion reactor at Novozymes, Kalundborg, was microfiltered and stored before use. Section 3.2 describes salt brine addition to final salinity 25 g/L. The two laboratory media are separate conditions; the large experiment uses the mixed medium. No unreported ratio basis or complete F/2 recipe is reconstructed.",
+        "locator": "Section 3.2 Growth Media, p. 13; Section 3.3, p. 14; Section 2.3.1, pp. 10–11; actual Figure 1 caption, p. 4",
+        "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+      },
+      {
+        "reference": "https://doi.org/10.3390/md14080144",
+        "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+        "claim": "Culture samples were centrifuged, the biomass washed and freeze dried before chemical analysis. Lipids were extracted from dried biomass using chloroform, methanol and water; fatty-acid profiles were measured through fatty-acid methyl ester preparation and gas chromatography under the described AOCS-based method. Tables 3 and 4 express each fatty acid as a percentage of the total fatty-acid composition. EPA is row 20:5 (n-3). This is an assayed compositional endpoint, not EPA mass per biomass dry weight, volumetric titer, lipid yield or productivity. The article does not give an explicit normalization equation for the table percentages.",
+        "locator": "Sections 3.3–3.4 sampling preparation, p. 14; Section 3.5.3 Lipids, Fatty Acid and Tocopherols, pp. 15–16; Tables 3–4 footnotes, pp. 7 and 13",
+        "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+      },
+      {
+        "reference": "https://doi.org/10.3390/md14080144",
+        "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+        "claim": "Section 2.3.2 explicitly describes enhanced EPA accumulation in large-scale N. salina relative to the laboratory experiment with the same ICW + F/2 medium. The source attributes this to lower temperature, while reactor geometry, light, reported pH and harvest regime also differ or are inconsistently described. The selected day-21 table pair is 37.1 ± 0.77 and 44.2 ± 2.30 percent of total fatty acids, with the laboratory medium-assignment conflict retained. The source supplies a directional observed comparison, not a formal cross-table significance/equivalence test or isolated volume/temperature effect.",
+        "locator": "Section 2.3.2 paragraph beginning Variations in fatty acid composition and ending Laboratory scale experiments, p. 12; actual Tables 3–4 EPA day-21 cells, pp. 7 and 13; Sections 3.3–3.4, p. 14; Section 3.5.5, p. 16",
+        "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+      },
+      {
+        "reference": "https://doi.org/10.3390/md14080144",
+        "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+        "claim": "Table 3 assigns day-21 EPA 32.0 ± 0.82 to F/2 and 37.1 ± 0.77 to ICW + F/2, each as percent of total fatty acids. Section 2.2.2 prose instead assigns the trajectory ending at 32.0% ± 0.82% TFA to ICW + F/2 and the trajectory ending at 37.1% ± 0.77% TFA to F/2. The selected quantities follow the printed table headers while preserving the contrary prose assignment; neither source statement is silently corrected or used to re-label the experiment.",
+        "locator": "Actual Table 3, day-21 F/2 and ICW + F/2 columns, 20:5 (n-3) row, p. 7; Section 2.2.2 Fatty Acid Composition, first paragraph, p. 6",
+        "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+      },
+      {
+        "reference": "https://doi.org/10.3390/md14080144",
+        "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+        "claim": "Large cultivation took place in October–November 2015. Section 3.4 calls it batch mode with two separate units, then states that steady state was maintained by continuous biweekly harvest and feeding of new growth media after day 14. The day-21 composition is therefore retained with that reported harvest/replenishment context. The meaning of biweekly, harvest amounts and timing of the day-21 sample relative to harvest are not resolved by the paper.",
+        "locator": "Section 3.4, final sentences, p. 14; Table 4 day-21 column, p. 13",
+        "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "safafar-sag4085-lab-f2-day21",
+      "name": "Laboratory F/2 reference at day 21",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual composition experiment in a 10 L Schott bottle at pH 8.3 ± 0.2 with gentle shaking, continuous 2% CO2/air, fluorescent light and 12:12 day:night exposure. Methods gives 23 ± 2 °C, whereas the cross-scale EPA discussion gives 20 ± 2 °C for laboratory cultivation. The day-21 EPA quantity follows Table 3, with its contrary prose medium attribution preserved.",
+      "medium": {
+        "summary": "Standard F/2 reference medium; final salinity 25 g/L is described in Section 3.2.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "The reference medium is commercial F/2; the selected mixed medium is 20% industrial process water (ICW) + 80% F/2. ICW came from the effluent of an anaerobic methanogenic conversion reactor at Novozymes, Kalundborg, was microfiltered and stored before use. Section 3.2 describes salt brine addition to final salinity 25 g/L. The two laboratory media are separate conditions; the large experiment uses the mixed medium. No unreported ratio basis or complete F/2 recipe is reconstructed.",
+            "locator": "Section 3.2 Growth Media, p. 13; Section 3.3, p. 14; Section 2.3.1, pp. 10–11; actual Figure 1 caption, p. 4",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "laboratory Schott bottle",
+          "quantity": {
+            "reported_value": "10",
+            "qualifier": "REPORTED",
+            "value": 10,
+            "unit": "L",
+            "basis": "Explicit Schott bottle size in Section 3.3. Working/final fill is not stated; the 0.25 L analytical sample and preceding 1–5 L screening vessels are not this volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/md14080144",
+                "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+                "claim": "The composition experiment repeated cultivation on standard F/2 and on 20% ICW + 80% F/2 in 10 L Schott bottles at pH 8.3 ± 0.2 under the preceding laboratory conditions: gentle orbital shaking, continuous 2% carbon dioxide/air aeration, fluorescent light 100 μmol photon m−2·s−1 and 12:12 day:night photoperiod. The 1–5 L bottles belong to preceding growth screening. The 10 L designation is vessel size, not an explicit working or final culture volume; 0.25 L is a sample removed at each sampling point.",
+                "locator": "Section 3.3, first paragraph, p. 14; explicit repeated cultivation in 10 L Schott bottles and following sampling sentences",
+                "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+              }
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Section 3.3 identifies Nannochloropsis salina, Strain Number 40.85, obtained from the SAG culture collection at the University of Gottingen. Laboratory cultures on 20% ICW + 80% F/2 were transferred to the Kalundborg facility for the large-scale experiment. This record preserves the paper’s name and strain number; the separate 2024 cultivation study does not supply these outcomes.",
+          "locator": "Section 3.3 Laboratory Scale Cultivation of Microalgae, first sentence and final paragraph, p. 14",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "The composition experiment repeated cultivation on standard F/2 and on 20% ICW + 80% F/2 in 10 L Schott bottles at pH 8.3 ± 0.2 under the preceding laboratory conditions: gentle orbital shaking, continuous 2% carbon dioxide/air aeration, fluorescent light 100 μmol photon m−2·s−1 and 12:12 day:night photoperiod. The 1–5 L bottles belong to preceding growth screening. The 10 L designation is vessel size, not an explicit working or final culture volume; 0.25 L is a sample removed at each sampling point.",
+          "locator": "Section 3.3, first paragraph, p. 14; explicit repeated cultivation in 10 L Schott bottles and following sampling sentences",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "The laboratory Methods state temperature 23 ± 2 °C and say the 10 L composition cultures used the same preceding conditions. The large-versus-laboratory EPA discussion instead states the laboratory experiments were carried out at 20 ± 2 °C and the large cultures at 12.0 ± 1.5 °C. These attributed laboratory temperature descriptions are retained as a source conflict; no single harmonized laboratory setting or isolated temperature effect is inferred.",
+          "locator": "Section 3.3 temperature control and repeated 10 L cultivation, p. 14; Section 2.3.2 EPA paragraph ending with laboratory temperature, p. 12",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "The reference medium is commercial F/2; the selected mixed medium is 20% industrial process water (ICW) + 80% F/2. ICW came from the effluent of an anaerobic methanogenic conversion reactor at Novozymes, Kalundborg, was microfiltered and stored before use. Section 3.2 describes salt brine addition to final salinity 25 g/L. The two laboratory media are separate conditions; the large experiment uses the mixed medium. No unreported ratio basis or complete F/2 recipe is reconstructed.",
+          "locator": "Section 3.2 Growth Media, p. 13; Section 3.3, p. 14; Section 2.3.1, pp. 10–11; actual Figure 1 caption, p. 4",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Table 3 assigns day-21 EPA 32.0 ± 0.82 to F/2 and 37.1 ± 0.77 to ICW + F/2, each as percent of total fatty acids. Section 2.2.2 prose instead assigns the trajectory ending at 32.0% ± 0.82% TFA to ICW + F/2 and the trajectory ending at 37.1% ± 0.77% TFA to F/2. The selected quantities follow the printed table headers while preserving the contrary prose assignment; neither source statement is silently corrected or used to re-label the experiment.",
+          "locator": "Actual Table 3, day-21 F/2 and ICW + F/2 columns, 20:5 (n-3) row, p. 7; Section 2.2.2 Fatty Acid Composition, first paragraph, p. 6",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Section 3.5.5 states that all experiments were repeated twice independently and the data recorded as means. ANOVA tested time and medium for laboratory experiments and time for large-scale experiments, followed by Fisher LSD at 95.0% confidence. Table 3 and Table 4 letters denote differences within the respective same-row comparisons, not an interscale test. The type of the table ± dispersion is not explicitly defined. Figure 1 labels its plotted bars standard errors with n = 2; that graphical statement is not assigned to the EPA table entries. The relationship between the two large units and independent repetitions is not specified.",
+          "locator": "Section 3.5.5 Statistical Analysis, p. 16; Table 3 caption/footnote, p. 7; Table 4 caption/footnote, p. 13; actual Figure 1 caption, p. 4; Section 3.4 two units, p. 14",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        }
+      ]
+    },
+    {
+      "condition_id": "safafar-sag4085-lab-icwf2-day21",
+      "name": "Laboratory mixed-medium culture at day 21",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual composition experiment in a 10 L Schott bottle at pH 8.3 ± 0.2 with gentle shaking, continuous 2% CO2/air, fluorescent light and 12:12 day:night exposure. Methods gives 23 ± 2 °C, whereas the cross-scale EPA discussion gives 20 ± 2 °C for laboratory cultivation. The day-21 EPA quantity follows Table 3, with its contrary prose medium attribution preserved.",
+      "medium": {
+        "summary": "20% ICW + 80% F/2; final salinity 25 g/L is described in Section 3.2. Percentage ratio basis is not specified.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "The reference medium is commercial F/2; the selected mixed medium is 20% industrial process water (ICW) + 80% F/2. ICW came from the effluent of an anaerobic methanogenic conversion reactor at Novozymes, Kalundborg, was microfiltered and stored before use. Section 3.2 describes salt brine addition to final salinity 25 g/L. The two laboratory media are separate conditions; the large experiment uses the mixed medium. No unreported ratio basis or complete F/2 recipe is reconstructed.",
+            "locator": "Section 3.2 Growth Media, p. 13; Section 3.3, p. 14; Section 2.3.1, pp. 10–11; actual Figure 1 caption, p. 4",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "laboratory Schott bottle",
+          "quantity": {
+            "reported_value": "10",
+            "qualifier": "REPORTED",
+            "value": 10,
+            "unit": "L",
+            "basis": "Explicit Schott bottle size in Section 3.3. Working/final fill is not stated; the 0.25 L analytical sample and preceding 1–5 L screening vessels are not this volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/md14080144",
+                "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+                "claim": "The composition experiment repeated cultivation on standard F/2 and on 20% ICW + 80% F/2 in 10 L Schott bottles at pH 8.3 ± 0.2 under the preceding laboratory conditions: gentle orbital shaking, continuous 2% carbon dioxide/air aeration, fluorescent light 100 μmol photon m−2·s−1 and 12:12 day:night photoperiod. The 1–5 L bottles belong to preceding growth screening. The 10 L designation is vessel size, not an explicit working or final culture volume; 0.25 L is a sample removed at each sampling point.",
+                "locator": "Section 3.3, first paragraph, p. 14; explicit repeated cultivation in 10 L Schott bottles and following sampling sentences",
+                "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+              }
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Section 3.3 identifies Nannochloropsis salina, Strain Number 40.85, obtained from the SAG culture collection at the University of Gottingen. Laboratory cultures on 20% ICW + 80% F/2 were transferred to the Kalundborg facility for the large-scale experiment. This record preserves the paper’s name and strain number; the separate 2024 cultivation study does not supply these outcomes.",
+          "locator": "Section 3.3 Laboratory Scale Cultivation of Microalgae, first sentence and final paragraph, p. 14",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "The composition experiment repeated cultivation on standard F/2 and on 20% ICW + 80% F/2 in 10 L Schott bottles at pH 8.3 ± 0.2 under the preceding laboratory conditions: gentle orbital shaking, continuous 2% carbon dioxide/air aeration, fluorescent light 100 μmol photon m−2·s−1 and 12:12 day:night photoperiod. The 1–5 L bottles belong to preceding growth screening. The 10 L designation is vessel size, not an explicit working or final culture volume; 0.25 L is a sample removed at each sampling point.",
+          "locator": "Section 3.3, first paragraph, p. 14; explicit repeated cultivation in 10 L Schott bottles and following sampling sentences",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "The laboratory Methods state temperature 23 ± 2 °C and say the 10 L composition cultures used the same preceding conditions. The large-versus-laboratory EPA discussion instead states the laboratory experiments were carried out at 20 ± 2 °C and the large cultures at 12.0 ± 1.5 °C. These attributed laboratory temperature descriptions are retained as a source conflict; no single harmonized laboratory setting or isolated temperature effect is inferred.",
+          "locator": "Section 3.3 temperature control and repeated 10 L cultivation, p. 14; Section 2.3.2 EPA paragraph ending with laboratory temperature, p. 12",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "The reference medium is commercial F/2; the selected mixed medium is 20% industrial process water (ICW) + 80% F/2. ICW came from the effluent of an anaerobic methanogenic conversion reactor at Novozymes, Kalundborg, was microfiltered and stored before use. Section 3.2 describes salt brine addition to final salinity 25 g/L. The two laboratory media are separate conditions; the large experiment uses the mixed medium. No unreported ratio basis or complete F/2 recipe is reconstructed.",
+          "locator": "Section 3.2 Growth Media, p. 13; Section 3.3, p. 14; Section 2.3.1, pp. 10–11; actual Figure 1 caption, p. 4",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Table 3 assigns day-21 EPA 32.0 ± 0.82 to F/2 and 37.1 ± 0.77 to ICW + F/2, each as percent of total fatty acids. Section 2.2.2 prose instead assigns the trajectory ending at 32.0% ± 0.82% TFA to ICW + F/2 and the trajectory ending at 37.1% ± 0.77% TFA to F/2. The selected quantities follow the printed table headers while preserving the contrary prose assignment; neither source statement is silently corrected or used to re-label the experiment.",
+          "locator": "Actual Table 3, day-21 F/2 and ICW + F/2 columns, 20:5 (n-3) row, p. 7; Section 2.2.2 Fatty Acid Composition, first paragraph, p. 6",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Section 3.5.5 states that all experiments were repeated twice independently and the data recorded as means. ANOVA tested time and medium for laboratory experiments and time for large-scale experiments, followed by Fisher LSD at 95.0% confidence. Table 3 and Table 4 letters denote differences within the respective same-row comparisons, not an interscale test. The type of the table ± dispersion is not explicitly defined. Figure 1 labels its plotted bars standard errors with n = 2; that graphical statement is not assigned to the EPA table entries. The relationship between the two large units and independent repetitions is not specified.",
+          "locator": "Section 3.5.5 Statistical Analysis, p. 16; Table 3 caption/footnote, p. 7; Table 4 caption/footnote, p. 13; actual Figure 1 caption, p. 4; Section 3.4 two units, p. 14",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        }
+      ]
+    },
+    {
+      "condition_id": "safafar-sag4085-large-icwf2-day21",
+      "name": "Large mixed-medium flat-panel culture sampled at day 21",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual October–November 2015 cultivation at Kalundborg in the source-designated 4000 L flat-panel system with natural light and air/2% CO2 mixing. Two separate units are reported without resolving the system-size allocation or working fills. Methods calls the run batch mode, followed after day 14 by continuous biweekly harvest and fresh-medium feeding. Methods pH 8.5 ± 0.5 conflicts with Figure 1/Results pH 8.3 ± 0.2. Results reports temperature 12.0 ± 1.5 °C.",
+      "medium": {
+        "summary": "20% ICW + 80% F/2, the source-described same mixed medium as the laboratory transfer cohort; no undocumented composition adjustment is assumed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "The reference medium is commercial F/2; the selected mixed medium is 20% industrial process water (ICW) + 80% F/2. ICW came from the effluent of an anaerobic methanogenic conversion reactor at Novozymes, Kalundborg, was microfiltered and stored before use. Section 3.2 describes salt brine addition to final salinity 25 g/L. The two laboratory media are separate conditions; the large experiment uses the mixed medium. No unreported ratio basis or complete F/2 recipe is reconstructed.",
+            "locator": "Section 3.2 Growth Media, p. 13; Section 3.3, p. 14; Section 2.3.1, pp. 10–11; actual Figure 1 caption, p. 4",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "Section 2.3.2 explicitly describes enhanced EPA accumulation in large-scale N. salina relative to the laboratory experiment with the same ICW + F/2 medium. The source attributes this to lower temperature, while reactor geometry, light, reported pH and harvest regime also differ or are inconsistently described. The selected day-21 table pair is 37.1 ± 0.77 and 44.2 ± 2.30 percent of total fatty acids, with the laboratory medium-assignment conflict retained. The source supplies a directional observed comparison, not a formal cross-table significance/equivalence test or isolated volume/temperature effect.",
+            "locator": "Section 2.3.2 paragraph beginning Variations in fatty acid composition and ending Laboratory scale experiments, p. 12; actual Tables 3–4 EPA day-21 cells, pp. 7 and 13; Sections 3.3–3.4, p. 14; Section 3.5.5, p. 16",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "flat-panel photo-bioreactor system",
+          "quantity": {
+            "reported_value": "4000",
+            "qualifier": "REPORTED",
+            "value": 4000,
+            "unit": "L",
+            "basis": "Abstract system-size designation; not explicitly a working fill or assigned to each of the two reported units. No unit sum or sheet geometry is used; 2 L denotes the analytical withdrawal.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/md14080144",
+                "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+                "claim": "The abstract identifies a 4000 L flat-panel photo-bioreactor system. Section 3.4 describes the Ecoduna hanging-garden system at Kalundborg, natural sunlight without artificial lighting, interconnected sheets and air/2% v/v CO2 mixing. It reports two separate units but does not explicitly assign 4000 L to each unit, to their sum or to an actual working fill. The 2 L withdrawal at each sampling point is an analytical sample, not a culture volume. No sheet geometry or unit sum is used to derive another volume.",
+                "locator": "Abstract, p. 1; Section 3.4 Large-Scale Cultivation of Microalgae, p. 14; actual Figure 5 and caption, p. 15",
+                "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+              }
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Section 3.3 identifies Nannochloropsis salina, Strain Number 40.85, obtained from the SAG culture collection at the University of Gottingen. Laboratory cultures on 20% ICW + 80% F/2 were transferred to the Kalundborg facility for the large-scale experiment. This record preserves the paper’s name and strain number; the separate 2024 cultivation study does not supply these outcomes.",
+          "locator": "Section 3.3 Laboratory Scale Cultivation of Microalgae, first sentence and final paragraph, p. 14",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "The abstract identifies a 4000 L flat-panel photo-bioreactor system. Section 3.4 describes the Ecoduna hanging-garden system at Kalundborg, natural sunlight without artificial lighting, interconnected sheets and air/2% v/v CO2 mixing. It reports two separate units but does not explicitly assign 4000 L to each unit, to their sum or to an actual working fill. The 2 L withdrawal at each sampling point is an analytical sample, not a culture volume. No sheet geometry or unit sum is used to derive another volume.",
+          "locator": "Abstract, p. 1; Section 3.4 Large-Scale Cultivation of Microalgae, p. 14; actual Figure 5 and caption, p. 15",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Large cultivation took place in October–November 2015. Section 3.4 calls it batch mode with two separate units, then states that steady state was maintained by continuous biweekly harvest and feeding of new growth media after day 14. The day-21 composition is therefore retained with that reported harvest/replenishment context. The meaning of biweekly, harvest amounts and timing of the day-21 sample relative to harvest are not resolved by the paper.",
+          "locator": "Section 3.4, final sentences, p. 14; Table 4 day-21 column, p. 13",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "The large-scale Methods give adjusted pH 8.5 ± 0.5, whereas the Figure 1 caption and Section 2.3.1 describe the large mixed-medium cultivation at pH 8.3 ± 0.2. Both descriptions remain attributed. The laboratory uses pH 8.3 ± 0.2. Natural outdoor light and variable temperature differ from controlled fluorescent laboratory exposure; source temperature explanations are interpretations of these combined changes.",
+          "locator": "Section 3.4 pH statement, p. 14; actual Figure 1 caption and panels c–d, p. 4; Section 2.3.1, pp. 10–11; Section 3.3, p. 14",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "The laboratory Methods state temperature 23 ± 2 °C and say the 10 L composition cultures used the same preceding conditions. The large-versus-laboratory EPA discussion instead states the laboratory experiments were carried out at 20 ± 2 °C and the large cultures at 12.0 ± 1.5 °C. These attributed laboratory temperature descriptions are retained as a source conflict; no single harmonized laboratory setting or isolated temperature effect is inferred.",
+          "locator": "Section 3.3 temperature control and repeated 10 L cultivation, p. 14; Section 2.3.2 EPA paragraph ending with laboratory temperature, p. 12",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "The reference medium is commercial F/2; the selected mixed medium is 20% industrial process water (ICW) + 80% F/2. ICW came from the effluent of an anaerobic methanogenic conversion reactor at Novozymes, Kalundborg, was microfiltered and stored before use. Section 3.2 describes salt brine addition to final salinity 25 g/L. The two laboratory media are separate conditions; the large experiment uses the mixed medium. No unreported ratio basis or complete F/2 recipe is reconstructed.",
+          "locator": "Section 3.2 Growth Media, p. 13; Section 3.3, p. 14; Section 2.3.1, pp. 10–11; actual Figure 1 caption, p. 4",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Section 3.5.5 states that all experiments were repeated twice independently and the data recorded as means. ANOVA tested time and medium for laboratory experiments and time for large-scale experiments, followed by Fisher LSD at 95.0% confidence. Table 3 and Table 4 letters denote differences within the respective same-row comparisons, not an interscale test. The type of the table ± dispersion is not explicitly defined. Figure 1 labels its plotted bars standard errors with n = 2; that graphical statement is not assigned to the EPA table entries. The relationship between the two large units and independent repetitions is not specified.",
+          "locator": "Section 3.5.5 Statistical Analysis, p. 16; Table 3 caption/footnote, p. 7; Table 4 caption/footnote, p. 13; actual Figure 1 caption, p. 4; Section 3.4 two units, p. 14",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "safafar-sag4085-lab-f2-day21-epa",
+      "condition_id": "safafar-sag4085-lab-f2-day21",
+      "endpoint": "OTHER",
+      "name": "EPA percentage of total fatty acids",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "32.0 ± 0.82",
+        "qualifier": "REPORTED",
+        "value": 32.0,
+        "unit": "%",
+        "basis": "EPA, row 20:5 (n-3), as percent of fatty acid in total fatty-acid composition. Table 3 F/2 column, letter e; contrary prose assigns this laboratory value to ICW + F/2. Section 3.5.5 reports means from two independent repetitions; the type of ± dispersion is undefined. No SD/SE label, mass-per-biomass basis, volumetric titer or normalization equation is inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "The Table 3 day-21 F/2 column reports EPA 20:5 (n-3) as 32.0 ± 0.82 with significance letter e. The table footnote gives percent of fatty acid in total fatty-acid composition. This F/2 reference arm is separate from the mixed-medium interscale comparison and carries the opposite medium assignment in Section 2.2.2 prose as an unresolved source conflict.",
+            "locator": "Actual Table 3, 21-day F/2 column, 20:5 (n-3) row and footnote, p. 7; Section 2.2.2, p. 6",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "Culture samples were centrifuged, the biomass washed and freeze dried before chemical analysis. Lipids were extracted from dried biomass using chloroform, methanol and water; fatty-acid profiles were measured through fatty-acid methyl ester preparation and gas chromatography under the described AOCS-based method. Tables 3 and 4 express each fatty acid as a percentage of the total fatty-acid composition. EPA is row 20:5 (n-3). This is an assayed compositional endpoint, not EPA mass per biomass dry weight, volumetric titer, lipid yield or productivity. The article does not give an explicit normalization equation for the table percentages.",
+            "locator": "Sections 3.3–3.4 sampling preparation, p. 14; Section 3.5.3 Lipids, Fatty Acid and Tocopherols, pp. 15–16; Tables 3–4 footnotes, pp. 7 and 13",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "Section 3.5.5 states that all experiments were repeated twice independently and the data recorded as means. ANOVA tested time and medium for laboratory experiments and time for large-scale experiments, followed by Fisher LSD at 95.0% confidence. Table 3 and Table 4 letters denote differences within the respective same-row comparisons, not an interscale test. The type of the table ± dispersion is not explicitly defined. Figure 1 labels its plotted bars standard errors with n = 2; that graphical statement is not assigned to the EPA table entries. The relationship between the two large units and independent repetitions is not specified.",
+            "locator": "Section 3.5.5 Statistical Analysis, p. 16; Table 3 caption/footnote, p. 7; Table 4 caption/footnote, p. 13; actual Figure 1 caption, p. 4; Section 3.4 two units, p. 14",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "Table 3 assigns day-21 EPA 32.0 ± 0.82 to F/2 and 37.1 ± 0.77 to ICW + F/2, each as percent of total fatty acids. Section 2.2.2 prose instead assigns the trajectory ending at 32.0% ± 0.82% TFA to ICW + F/2 and the trajectory ending at 37.1% ± 0.77% TFA to F/2. The selected quantities follow the printed table headers while preserving the contrary prose assignment; neither source statement is silently corrected or used to re-label the experiment.",
+            "locator": "Actual Table 3, day-21 F/2 and ICW + F/2 columns, 20:5 (n-3) row, p. 7; Section 2.2.2 Fatty Acid Composition, first paragraph, p. 6",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          }
+        ]
+      },
+      "sampling_context": "Day 21 of the source-reported cultivation; Table 3 laboratory composition experiment, with the table/prose medium assignment conflict retained."
+    },
+    {
+      "measurement_id": "safafar-sag4085-lab-icwf2-day21-epa",
+      "condition_id": "safafar-sag4085-lab-icwf2-day21",
+      "endpoint": "OTHER",
+      "name": "EPA percentage of total fatty acids",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "37.1 ± 0.77",
+        "qualifier": "REPORTED",
+        "value": 37.1,
+        "unit": "%",
+        "basis": "EPA, row 20:5 (n-3), as percent of fatty acid in total fatty-acid composition. Table 3 ICW + F/2 column, letter f; contrary prose assigns 32.0% ± 0.82% TFA to this medium. Section 3.5.5 reports means from two independent repetitions; the type of ± dispersion is undefined. No SD/SE label, mass-per-biomass basis, volumetric titer or normalization equation is inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "The Table 3 day-21 ICW + F/2 column reports EPA 20:5 (n-3) as 37.1 ± 0.77 with significance letter f, as percent of total fatty acids. This is the table-assigned mixed-medium laboratory quantity. Section 2.2.2 prose instead assigns 32.0% ± 0.82% TFA to that medium; the contradiction remains explicit wherever the medium-matched comparison is interpreted.",
+            "locator": "Actual Table 3, 21-day ICW + F/2 column, 20:5 (n-3) row and footnote, p. 7; Section 2.2.2, first paragraph, p. 6",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "Culture samples were centrifuged, the biomass washed and freeze dried before chemical analysis. Lipids were extracted from dried biomass using chloroform, methanol and water; fatty-acid profiles were measured through fatty-acid methyl ester preparation and gas chromatography under the described AOCS-based method. Tables 3 and 4 express each fatty acid as a percentage of the total fatty-acid composition. EPA is row 20:5 (n-3). This is an assayed compositional endpoint, not EPA mass per biomass dry weight, volumetric titer, lipid yield or productivity. The article does not give an explicit normalization equation for the table percentages.",
+            "locator": "Sections 3.3–3.4 sampling preparation, p. 14; Section 3.5.3 Lipids, Fatty Acid and Tocopherols, pp. 15–16; Tables 3–4 footnotes, pp. 7 and 13",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "Section 3.5.5 states that all experiments were repeated twice independently and the data recorded as means. ANOVA tested time and medium for laboratory experiments and time for large-scale experiments, followed by Fisher LSD at 95.0% confidence. Table 3 and Table 4 letters denote differences within the respective same-row comparisons, not an interscale test. The type of the table ± dispersion is not explicitly defined. Figure 1 labels its plotted bars standard errors with n = 2; that graphical statement is not assigned to the EPA table entries. The relationship between the two large units and independent repetitions is not specified.",
+            "locator": "Section 3.5.5 Statistical Analysis, p. 16; Table 3 caption/footnote, p. 7; Table 4 caption/footnote, p. 13; actual Figure 1 caption, p. 4; Section 3.4 two units, p. 14",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "Table 3 assigns day-21 EPA 32.0 ± 0.82 to F/2 and 37.1 ± 0.77 to ICW + F/2, each as percent of total fatty acids. Section 2.2.2 prose instead assigns the trajectory ending at 32.0% ± 0.82% TFA to ICW + F/2 and the trajectory ending at 37.1% ± 0.77% TFA to F/2. The selected quantities follow the printed table headers while preserving the contrary prose assignment; neither source statement is silently corrected or used to re-label the experiment.",
+            "locator": "Actual Table 3, day-21 F/2 and ICW + F/2 columns, 20:5 (n-3) row, p. 7; Section 2.2.2 Fatty Acid Composition, first paragraph, p. 6",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          }
+        ]
+      },
+      "sampling_context": "Day 21 of the source-reported cultivation; Table 3 laboratory composition experiment, with the table/prose medium assignment conflict retained."
+    },
+    {
+      "measurement_id": "safafar-sag4085-large-icwf2-day21-epa",
+      "condition_id": "safafar-sag4085-large-icwf2-day21",
+      "endpoint": "OTHER",
+      "name": "EPA percentage of total fatty acids",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "44.2 ± 2.30",
+        "qualifier": "REPORTED",
+        "value": 44.2,
+        "unit": "%",
+        "basis": "EPA, row 20:5 (n-3), as percent of fatty acid in total fatty-acid composition. Table 4 large mixed-medium column, letter d; source-reported harvest/replenishment after day 14. Section 3.5.5 reports means from two independent repetitions; the type of ± dispersion is undefined. No SD/SE label, mass-per-biomass basis, volumetric titer or normalization equation is inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "Table 4 reports day-21 EPA 20:5 (n-3) as 44.2 ± 2.30 with significance letter d, expressed as percent of total fatty acids. The Abstract and Section 2.3.2 repeat 44.2% ± 2.30% TFA. This sampled composition comes from the large mixed-medium cultivation with reported harvest/replenishment after day 14; its table dispersion is not explicitly defined as SD or SE.",
+            "locator": "Actual Table 4, 21-day column, 20:5 (n-3) row and footnote, p. 13; Abstract, p. 1; Section 2.3.2 EPA paragraph, p. 12; Section 3.4, p. 14",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "Culture samples were centrifuged, the biomass washed and freeze dried before chemical analysis. Lipids were extracted from dried biomass using chloroform, methanol and water; fatty-acid profiles were measured through fatty-acid methyl ester preparation and gas chromatography under the described AOCS-based method. Tables 3 and 4 express each fatty acid as a percentage of the total fatty-acid composition. EPA is row 20:5 (n-3). This is an assayed compositional endpoint, not EPA mass per biomass dry weight, volumetric titer, lipid yield or productivity. The article does not give an explicit normalization equation for the table percentages.",
+            "locator": "Sections 3.3–3.4 sampling preparation, p. 14; Section 3.5.3 Lipids, Fatty Acid and Tocopherols, pp. 15–16; Tables 3–4 footnotes, pp. 7 and 13",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "Section 3.5.5 states that all experiments were repeated twice independently and the data recorded as means. ANOVA tested time and medium for laboratory experiments and time for large-scale experiments, followed by Fisher LSD at 95.0% confidence. Table 3 and Table 4 letters denote differences within the respective same-row comparisons, not an interscale test. The type of the table ± dispersion is not explicitly defined. Figure 1 labels its plotted bars standard errors with n = 2; that graphical statement is not assigned to the EPA table entries. The relationship between the two large units and independent repetitions is not specified.",
+            "locator": "Section 3.5.5 Statistical Analysis, p. 16; Table 3 caption/footnote, p. 7; Table 4 caption/footnote, p. 13; actual Figure 1 caption, p. 4; Section 3.4 two units, p. 14",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md14080144",
+            "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+            "claim": "Large cultivation took place in October–November 2015. Section 3.4 calls it batch mode with two separate units, then states that steady state was maintained by continuous biweekly harvest and feeding of new growth media after day 14. The day-21 composition is therefore retained with that reported harvest/replenishment context. The meaning of biweekly, harvest amounts and timing of the day-21 sample relative to harvest are not resolved by the paper.",
+            "locator": "Section 3.4, final sentences, p. 14; Table 4 day-21 column, p. 13",
+            "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+          }
+        ]
+      },
+      "sampling_context": "Day 21 of the source-reported cultivation; Table 4 large culture, after the stated day-14 change to harvest and replenishment; sample timing relative to a harvest is unspecified."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "safafar-sag4085-mixed-medium-epa-transfer",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "safafar-sag4085-lab-icwf2-day21",
+        "safafar-sag4085-large-icwf2-day21"
+      ],
+      "measurement_ids": [
+        "safafar-sag4085-lab-icwf2-day21-epa",
+        "safafar-sag4085-large-icwf2-day21-epa"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Section 2.3.2 explicitly compares large-scale EPA accumulation with the laboratory culture on the same ICW + F/2 medium and describes an increase. The selected day-21 table values are 37.1 ± 0.77 and 44.2 ± 2.30 % of total fatty acids. Section 2.2.2 instead assigns 32.0% ± 0.82% TFA to laboratory mixed medium; this conflict remains unresolved. Geometry, light, temperature, pH descriptions and harvest regime are different or inconsistent, and a common initial/final working fill is not established. Statistical lettering compares entries within each table and does not provide a cross-scale test.",
+      "interpretation": "Retain the source-reported directional observed comparison with the precise table assignments and contrary prose. The authors’ lower-temperature explanation is attributed, not treated as a controlled causal result. No new difference, ratio, equivalence, cross-table significance or EPA productivity is calculated. The separate F/2 reference is not included in this mixed-medium pair.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Section 2.3.2 explicitly describes enhanced EPA accumulation in large-scale N. salina relative to the laboratory experiment with the same ICW + F/2 medium. The source attributes this to lower temperature, while reactor geometry, light, reported pH and harvest regime also differ or are inconsistently described. The selected day-21 table pair is 37.1 ± 0.77 and 44.2 ± 2.30 percent of total fatty acids, with the laboratory medium-assignment conflict retained. The source supplies a directional observed comparison, not a formal cross-table significance/equivalence test or isolated volume/temperature effect.",
+          "locator": "Section 2.3.2 paragraph beginning Variations in fatty acid composition and ending Laboratory scale experiments, p. 12; actual Tables 3–4 EPA day-21 cells, pp. 7 and 13; Sections 3.3–3.4, p. 14; Section 3.5.5, p. 16",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "The Table 3 day-21 ICW + F/2 column reports EPA 20:5 (n-3) as 37.1 ± 0.77 with significance letter f, as percent of total fatty acids. This is the table-assigned mixed-medium laboratory quantity. Section 2.2.2 prose instead assigns 32.0% ± 0.82% TFA to that medium; the contradiction remains explicit wherever the medium-matched comparison is interpreted.",
+          "locator": "Actual Table 3, 21-day ICW + F/2 column, 20:5 (n-3) row and footnote, p. 7; Section 2.2.2, first paragraph, p. 6",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Table 4 reports day-21 EPA 20:5 (n-3) as 44.2 ± 2.30 with significance letter d, expressed as percent of total fatty acids. The Abstract and Section 2.3.2 repeat 44.2% ± 2.30% TFA. This sampled composition comes from the large mixed-medium cultivation with reported harvest/replenishment after day 14; its table dispersion is not explicitly defined as SD or SE.",
+          "locator": "Actual Table 4, 21-day column, 20:5 (n-3) row and footnote, p. 13; Abstract, p. 1; Section 2.3.2 EPA paragraph, p. 12; Section 3.4, p. 14",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Table 3 assigns day-21 EPA 32.0 ± 0.82 to F/2 and 37.1 ± 0.77 to ICW + F/2, each as percent of total fatty acids. Section 2.2.2 prose instead assigns the trajectory ending at 32.0% ± 0.82% TFA to ICW + F/2 and the trajectory ending at 37.1% ± 0.77% TFA to F/2. The selected quantities follow the printed table headers while preserving the contrary prose assignment; neither source statement is silently corrected or used to re-label the experiment.",
+          "locator": "Actual Table 3, day-21 F/2 and ICW + F/2 columns, 20:5 (n-3) row, p. 7; Section 2.2.2 Fatty Acid Composition, first paragraph, p. 6",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Large cultivation took place in October–November 2015. Section 3.4 calls it batch mode with two separate units, then states that steady state was maintained by continuous biweekly harvest and feeding of new growth media after day 14. The day-21 composition is therefore retained with that reported harvest/replenishment context. The meaning of biweekly, harvest amounts and timing of the day-21 sample relative to harvest are not resolved by the paper.",
+          "locator": "Section 3.4, final sentences, p. 14; Table 4 day-21 column, p. 13",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "The laboratory Methods state temperature 23 ± 2 °C and say the 10 L composition cultures used the same preceding conditions. The large-versus-laboratory EPA discussion instead states the laboratory experiments were carried out at 20 ± 2 °C and the large cultures at 12.0 ± 1.5 °C. These attributed laboratory temperature descriptions are retained as a source conflict; no single harmonized laboratory setting or isolated temperature effect is inferred.",
+          "locator": "Section 3.3 temperature control and repeated 10 L cultivation, p. 14; Section 2.3.2 EPA paragraph ending with laboratory temperature, p. 12",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "The large-scale Methods give adjusted pH 8.5 ± 0.5, whereas the Figure 1 caption and Section 2.3.1 describe the large mixed-medium cultivation at pH 8.3 ± 0.2. Both descriptions remain attributed. The laboratory uses pH 8.3 ± 0.2. Natural outdoor light and variable temperature differ from controlled fluorescent laboratory exposure; source temperature explanations are interpretations of these combined changes.",
+          "locator": "Section 3.4 pH statement, p. 14; actual Figure 1 caption and panels c–d, p. 4; Section 2.3.1, pp. 10–11; Section 3.3, p. 14",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Culture samples were centrifuged, the biomass washed and freeze dried before chemical analysis. Lipids were extracted from dried biomass using chloroform, methanol and water; fatty-acid profiles were measured through fatty-acid methyl ester preparation and gas chromatography under the described AOCS-based method. Tables 3 and 4 express each fatty acid as a percentage of the total fatty-acid composition. EPA is row 20:5 (n-3). This is an assayed compositional endpoint, not EPA mass per biomass dry weight, volumetric titer, lipid yield or productivity. The article does not give an explicit normalization equation for the table percentages.",
+          "locator": "Sections 3.3–3.4 sampling preparation, p. 14; Section 3.5.3 Lipids, Fatty Acid and Tocopherols, pp. 15–16; Tables 3–4 footnotes, pp. 7 and 13",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md14080144",
+          "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+          "claim": "Section 3.5.5 states that all experiments were repeated twice independently and the data recorded as means. ANOVA tested time and medium for laboratory experiments and time for large-scale experiments, followed by Fisher LSD at 95.0% confidence. Table 3 and Table 4 letters denote differences within the respective same-row comparisons, not an interscale test. The type of the table ± dispersion is not explicitly defined. Figure 1 labels its plotted bars standard errors with n = 2; that graphical statement is not assigned to the EPA table entries. The relationship between the two large units and independent repetitions is not specified.",
+          "locator": "Section 3.5.5 Statistical Analysis, p. 16; Table 3 caption/footnote, p. 7; Table 4 caption/footnote, p. 13; actual Figure 1 caption, p. 4; Section 3.4 two units, p. 14",
+          "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The experimental name is Nannochloropsis salina and paper strain number 40.85 from SAG. Current SAG nomenclature and explicit June 2017 renaming are separately sourced context, not a replacement of the historical label or evidence of matching cultivation in another publication.",
+    "The 10 L bottle is a vessel designation; the 4000 L value is an abstract system-size designation. Working/final fills, absolute inoculum and the allocation of 4000 L across the reported two units are unresolved. Neither sheet dimensions nor unit counts are used to derive a volume.",
+    "The 0.25 L laboratory and 2 L large-culture withdrawals are analytical samples. The preceding 1–5 L laboratory screening bottles are not additional endpoint scales.",
+    "Table 3 day-21 columns assign 32.0 ± 0.82 to F/2 and 37.1 ± 0.77 to ICW + F/2. Section 2.2.2 prose reverses those medium assignments. The table is the selected numerical authority; the contradiction is preserved at quantity, condition, comparison and record levels.",
+    "Section 3.4 describes batch mode, then continuous biweekly harvest and fresh-medium feeding after day 14. The day-21 large sample is not represented as an uninterrupted 21-day batch endpoint. Biweekly frequency, harvest fractions and sampling order are not clarified.",
+    "Laboratory Methods temperature 23 ± 2 °C differs from the comparative Results statement 20 ± 2 °C. Large-scale Methods pH 8.5 ± 0.5 differs from Figure 1/Results pH 8.3 ± 0.2. The paper’s values remain attributed without harmonization.",
+    "Two independent repetitions and means are stated for all experiments. The connection between repetitions and two large units is unspecified. The table ± type is not explicitly defined; Figure 1 standard-error bars are a different reporting context.",
+    "Tables 3 and 4 use separate same-row significance lettering. Section 3.5.5 tests time/media in the laboratory and time at large scale; no formal interscale EPA significance or equivalence test is stated.",
+    "EPA is measured fatty-acid composition after extraction, methylation and gas chromatography. The denominator is total fatty acids, not dry biomass, total lipid extract or culture volume. The explicit percentage-normalization equation and the externally cited AOCS standard were not independently established; no new concentration, yield or rate is derived.",
+    "Natural light, fluorescent exposure, geometry, temperature, pH descriptions and harvesting change together. The source’s temperature explanation is an attributed interpretation rather than proof that temperature or cultivation volume alone caused the composition change.",
+    "Only day-21 EPA and the associated system/bottle designations are retained as typed quantities. Other fatty acids, times, nutrients, pigments, biomass rates and inferred operating parameters are excluded. No PISCES or industrial flowsheet content is imported."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "Section 3.3 identifies Nannochloropsis salina, Strain Number 40.85, obtained from the SAG culture collection at the University of Gottingen. Laboratory cultures on 20% ICW + 80% F/2 were transferred to the Kalundborg facility for the large-scale experiment. This record preserves the paper’s name and strain number; the separate 2024 cultivation study does not supply these outcomes.",
+      "locator": "Section 3.3 Laboratory Scale Cultivation of Microalgae, first sentence and final paragraph, p. 14",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    },
+    {
+      "reference": "https://sagdb.uni-goettingen.de/detailedList.php?str_number=40.85",
+      "title": "SAG official collection record 40.85",
+      "claim": "The current official SAG entry gives strain number 40.85, the name Microchloropsis salina, and Formerly called Nannochloropsis salina. Its Special properties field explicitly records renaming in June 2017 and its bibliography lists the Safafar 2016 article. This independently verified nomenclatural context does not replace the 2016 paper’s reported name or establish equivalence between cultivation experiments. Catalogue media, relatives, sequence entries and culture properties are not imported.",
+      "locator": "SAG Strain Number; heading and taxonomy; Formerly called; Special properties renaming statement SAG 06/2017; Safafar 2016 bibliography entry; footer, directly read 13 December 2026",
+      "source_license": "© 2026 SAG in inspected footer; no open metadata licence established. Article CC BY 4.0 is not applied to the catalogue."
+    },
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "The reference medium is commercial F/2; the selected mixed medium is 20% industrial process water (ICW) + 80% F/2. ICW came from the effluent of an anaerobic methanogenic conversion reactor at Novozymes, Kalundborg, was microfiltered and stored before use. Section 3.2 describes salt brine addition to final salinity 25 g/L. The two laboratory media are separate conditions; the large experiment uses the mixed medium. No unreported ratio basis or complete F/2 recipe is reconstructed.",
+      "locator": "Section 3.2 Growth Media, p. 13; Section 3.3, p. 14; Section 2.3.1, pp. 10–11; actual Figure 1 caption, p. 4",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "The composition experiment repeated cultivation on standard F/2 and on 20% ICW + 80% F/2 in 10 L Schott bottles at pH 8.3 ± 0.2 under the preceding laboratory conditions: gentle orbital shaking, continuous 2% carbon dioxide/air aeration, fluorescent light 100 μmol photon m−2·s−1 and 12:12 day:night photoperiod. The 1–5 L bottles belong to preceding growth screening. The 10 L designation is vessel size, not an explicit working or final culture volume; 0.25 L is a sample removed at each sampling point.",
+      "locator": "Section 3.3, first paragraph, p. 14; explicit repeated cultivation in 10 L Schott bottles and following sampling sentences",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "The laboratory Methods state temperature 23 ± 2 °C and say the 10 L composition cultures used the same preceding conditions. The large-versus-laboratory EPA discussion instead states the laboratory experiments were carried out at 20 ± 2 °C and the large cultures at 12.0 ± 1.5 °C. These attributed laboratory temperature descriptions are retained as a source conflict; no single harmonized laboratory setting or isolated temperature effect is inferred.",
+      "locator": "Section 3.3 temperature control and repeated 10 L cultivation, p. 14; Section 2.3.2 EPA paragraph ending with laboratory temperature, p. 12",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "The abstract identifies a 4000 L flat-panel photo-bioreactor system. Section 3.4 describes the Ecoduna hanging-garden system at Kalundborg, natural sunlight without artificial lighting, interconnected sheets and air/2% v/v CO2 mixing. It reports two separate units but does not explicitly assign 4000 L to each unit, to their sum or to an actual working fill. The 2 L withdrawal at each sampling point is an analytical sample, not a culture volume. No sheet geometry or unit sum is used to derive another volume.",
+      "locator": "Abstract, p. 1; Section 3.4 Large-Scale Cultivation of Microalgae, p. 14; actual Figure 5 and caption, p. 15",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "Large cultivation took place in October–November 2015. Section 3.4 calls it batch mode with two separate units, then states that steady state was maintained by continuous biweekly harvest and feeding of new growth media after day 14. The day-21 composition is therefore retained with that reported harvest/replenishment context. The meaning of biweekly, harvest amounts and timing of the day-21 sample relative to harvest are not resolved by the paper.",
+      "locator": "Section 3.4, final sentences, p. 14; Table 4 day-21 column, p. 13",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "The large-scale Methods give adjusted pH 8.5 ± 0.5, whereas the Figure 1 caption and Section 2.3.1 describe the large mixed-medium cultivation at pH 8.3 ± 0.2. Both descriptions remain attributed. The laboratory uses pH 8.3 ± 0.2. Natural outdoor light and variable temperature differ from controlled fluorescent laboratory exposure; source temperature explanations are interpretations of these combined changes.",
+      "locator": "Section 3.4 pH statement, p. 14; actual Figure 1 caption and panels c–d, p. 4; Section 2.3.1, pp. 10–11; Section 3.3, p. 14",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "Culture samples were centrifuged, the biomass washed and freeze dried before chemical analysis. Lipids were extracted from dried biomass using chloroform, methanol and water; fatty-acid profiles were measured through fatty-acid methyl ester preparation and gas chromatography under the described AOCS-based method. Tables 3 and 4 express each fatty acid as a percentage of the total fatty-acid composition. EPA is row 20:5 (n-3). This is an assayed compositional endpoint, not EPA mass per biomass dry weight, volumetric titer, lipid yield or productivity. The article does not give an explicit normalization equation for the table percentages.",
+      "locator": "Sections 3.3–3.4 sampling preparation, p. 14; Section 3.5.3 Lipids, Fatty Acid and Tocopherols, pp. 15–16; Tables 3–4 footnotes, pp. 7 and 13",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "Section 3.5.5 states that all experiments were repeated twice independently and the data recorded as means. ANOVA tested time and medium for laboratory experiments and time for large-scale experiments, followed by Fisher LSD at 95.0% confidence. Table 3 and Table 4 letters denote differences within the respective same-row comparisons, not an interscale test. The type of the table ± dispersion is not explicitly defined. Figure 1 labels its plotted bars standard errors with n = 2; that graphical statement is not assigned to the EPA table entries. The relationship between the two large units and independent repetitions is not specified.",
+      "locator": "Section 3.5.5 Statistical Analysis, p. 16; Table 3 caption/footnote, p. 7; Table 4 caption/footnote, p. 13; actual Figure 1 caption, p. 4; Section 3.4 two units, p. 14",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "Table 3 assigns day-21 EPA 32.0 ± 0.82 to F/2 and 37.1 ± 0.77 to ICW + F/2, each as percent of total fatty acids. Section 2.2.2 prose instead assigns the trajectory ending at 32.0% ± 0.82% TFA to ICW + F/2 and the trajectory ending at 37.1% ± 0.77% TFA to F/2. The selected quantities follow the printed table headers while preserving the contrary prose assignment; neither source statement is silently corrected or used to re-label the experiment.",
+      "locator": "Actual Table 3, day-21 F/2 and ICW + F/2 columns, 20:5 (n-3) row, p. 7; Section 2.2.2 Fatty Acid Composition, first paragraph, p. 6",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "The Table 3 day-21 F/2 column reports EPA 20:5 (n-3) as 32.0 ± 0.82 with significance letter e. The table footnote gives percent of fatty acid in total fatty-acid composition. This F/2 reference arm is separate from the mixed-medium interscale comparison and carries the opposite medium assignment in Section 2.2.2 prose as an unresolved source conflict.",
+      "locator": "Actual Table 3, 21-day F/2 column, 20:5 (n-3) row and footnote, p. 7; Section 2.2.2, p. 6",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "The Table 3 day-21 ICW + F/2 column reports EPA 20:5 (n-3) as 37.1 ± 0.77 with significance letter f, as percent of total fatty acids. This is the table-assigned mixed-medium laboratory quantity. Section 2.2.2 prose instead assigns 32.0% ± 0.82% TFA to that medium; the contradiction remains explicit wherever the medium-matched comparison is interpreted.",
+      "locator": "Actual Table 3, 21-day ICW + F/2 column, 20:5 (n-3) row and footnote, p. 7; Section 2.2.2, first paragraph, p. 6",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "Table 4 reports day-21 EPA 20:5 (n-3) as 44.2 ± 2.30 with significance letter d, expressed as percent of total fatty acids. The Abstract and Section 2.3.2 repeat 44.2% ± 2.30% TFA. This sampled composition comes from the large mixed-medium cultivation with reported harvest/replenishment after day 14; its table dispersion is not explicitly defined as SD or SE.",
+      "locator": "Actual Table 4, 21-day column, 20:5 (n-3) row and footnote, p. 13; Abstract, p. 1; Section 2.3.2 EPA paragraph, p. 12; Section 3.4, p. 14",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "Section 2.3.2 explicitly describes enhanced EPA accumulation in large-scale N. salina relative to the laboratory experiment with the same ICW + F/2 medium. The source attributes this to lower temperature, while reactor geometry, light, reported pH and harvest regime also differ or are inconsistently described. The selected day-21 table pair is 37.1 ± 0.77 and 44.2 ± 2.30 percent of total fatty acids, with the laboratory medium-assignment conflict retained. The source supplies a directional observed comparison, not a formal cross-table significance/equivalence test or isolated volume/temperature effect.",
+      "locator": "Section 2.3.2 paragraph beginning Variations in fatty acid composition and ending Laboratory scale experiments, p. 12; actual Tables 3–4 EPA day-21 cells, pp. 7 and 13; Sections 3.3–3.4, p. 14; Section 3.5.5, p. 16",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md14080144",
+      "title": "Safafar et al. (2016). High-EPA Biomass from Nannochloropsis salina Cultivated in a Flat-Panel Photo-Bioreactor on a Process Water-Enriched Growth Medium",
+      "claim": "The original article carries copyright 2016 by the authors and an explicit Creative Commons Attribution 4.0 licence link. The inspected original is the 19-page published PDF; duplicate hidden text fragments from earlier page layouts are not alternate numerical evidence.",
+      "locator": "Original PDF title/DOI, p. 1, and copyright/licence statement, p. 19; visually checked Tables 3–4 on pp. 7 and 13",
+      "source_license": "CC BY 4.0; original PDF p. 19, copyright 2016 by the authors, licensee MDPI"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "reason": "Working/final fills, transferred inoculum and the 4000 L allocation across two separate large units are not resolved; only explicit bottle/system designations are retained."
+    },
+    {
+      "scope": "measurements",
+      "reason": "The laboratory EPA medium assignments conflict between Table 3 and Section 2.2.2. Source clarification would be needed to resolve the medium-specific values; no reassignment is inferred."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The ± dispersion type, mapping of independent repeats to physical units, percentage normalization details and day-21 sample timing relative to harvest are not explicitly established."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source-defined mixed-medium transfer has changed operation and environment, conflicting temperature/pH descriptions, and no direct cross-scale statistical test. The authors’ explanation does not isolate temperature or scale."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES mapping is attached to this cultivation cohort."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T15:14:46Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate SAG 40.85 day-21 EPA composition scale transfer",
+      "history_file": "history/records/nannochloropsis-salina-sag4085-day21-epa-scale-transfer/2026-12-13T151446Z-codex-discover-yeast-fungal-1a7a6b.yaml"
+    }
+  ]
+}
