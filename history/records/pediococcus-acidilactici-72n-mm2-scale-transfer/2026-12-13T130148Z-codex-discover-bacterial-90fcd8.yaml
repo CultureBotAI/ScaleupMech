@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/pediococcus-acidilactici-72n-mm2-scale-transfer.yaml",
+    "slug": "pediococcus-acidilactici-72n-mm2-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T130148Z-codex-discover-bacterial-90fcd8",
+    "timestamp": "2026-12-13T13:01:48Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate P72N MM2 laboratory and pilot viable-cell scale transfer",
+      "details": "Preserve six source quantities, explicit vessel and working volumes, two observed 12-hour viable-cell maxima, final MM2 identity and source-reported comparability. Retain uncertainty, replicate, pH-control, assay and seed-lineage limits. The bacterial agent authored the frozen input; an independent primary-source and selected supplement review preceded native CREATE; root executes the native writer."
+    }
+  ]
+}
