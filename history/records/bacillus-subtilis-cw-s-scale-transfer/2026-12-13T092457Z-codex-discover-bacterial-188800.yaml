@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/bacillus-subtilis-cw-s-scale-transfer.yaml",
+    "slug": "bacillus-subtilis-cw-s-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T092457Z-codex-discover-bacterial-188800",
+    "timestamp": "2026-12-13T09:24:57Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add Bacillus subtilis CW-S cultivation scale transfer",
+      "details": "Preserve three observed validation concentrations separately from the CCD prediction, source-labelled reactor volumes, seed-stage boundaries and maximum-versus-three-run-mean limitations from the primary article and selected supplement evidence."
+    }
+  ]
+}
