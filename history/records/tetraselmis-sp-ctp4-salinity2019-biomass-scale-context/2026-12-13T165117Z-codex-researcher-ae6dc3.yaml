@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/tetraselmis-sp-ctp4-salinity2019-biomass-scale-context.yaml",
+    "slug": "tetraselmis-sp-ctp4-salinity2019-biomass-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T165117Z-codex-researcher-ae6dc3",
+    "timestamp": "2026-12-13T16:51:17Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate CTP4 2019 laboratory and pilot biomass context",
+      "details": "Retain two explicitly scoped actual culture contexts and five source quantities. The laboratory salinity cohort carries one narrative range without assigning its bounds to individual arms; pilot biomass and mean productivity keep first-stage day 12. Preserve unspecified reactor-volume roles, source graphic discrepancy, culture versus site-weather descriptions and later clock conflicts. Four private prose corrections preserve all five quantitative cores and four other complete quantities, changing only nested evidence in the laboratory quantity. Root authored the science; fungal independently assessed full retained primary and exact successor."
+    }
+  ]
+}
