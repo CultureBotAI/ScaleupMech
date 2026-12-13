@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/pseudomonas-putida-kt2440-dflag-sk4-rhamnolipid-scale-transfer.yaml",
+    "slug": "pseudomonas-putida-kt2440-dflag-sk4-rhamnolipid-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T103216Z-codex-discover-bacterial-8282bf",
+    "timestamp": "2026-12-13T10:32:16Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate KT2440 deltaflag SK4 rhamnolipid scale transfer",
+      "details": "Preserve six source quantities, reported filling-volume ambiguity, approximate reactor titer, differing sampling times, product-mixture assay and phosphate-buffer context. Exclude theoretical LCA scales from observed cultivation."
+    }
+  ]
+}
