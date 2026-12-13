@@ -1,0 +1,712 @@
+{
+  "id": "ScaleupMech:chlorella-sorokiniana-ippas-c1-batch-scale-context",
+  "name": "Chlorella sorokiniana IPPAS C-1 batch biomass scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Observed IPPAS C-1 batch cultivation in FPH-5 nominal 5-L and FPV-70 working 70-L photobioreactors. Selected main-text concentrations at day 5 and day 9 are retained separately from the different Table S1 Pfin values. These dated batches are scale context, not the direct donor-recipient pair shown in Figure 6. Biomass outcomes retain the source OD-to-dry-weight calculation basis and explicit time, illumination, control and replication limits.",
+  "organism": {
+    "reported_name": "Chlorella sorokiniana",
+    "strain_label": "IPPAS C-1",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/life12091309",
+        "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+        "claim": "The axenic producer is reported as Chlorella sorokiniana IPPAS C-1, obtained from the IPPAS collection at the K.A. Timiryazev Institute of Plant Physiology, RAS, Moscow. This record preserves that organism and strain label without adding an independently inferred taxonomy mapping.",
+        "locator": "Title; section 2.1, Microalgae Strain and Maintenance Conditions, opening paragraph (sec2dot1-life-12-01309)",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Batch biomass cultivation in horizontal and vertical flat-panel photobioreactors within a broader laboratory-to-pilot study. Other batch settings, precursor cultures, semi-continuous arms and Figure 6 total-mass trajectories are outside the selected quantitative comparisons.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/life12091309",
+        "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+        "claim": "The article presents observed batch cultures at both reactor scales, but the selected 05/08/20 FPH-5 and 14/09/20 FPV-70 arms differ in irradiation, CO2 range, gas-air delivery, geometry, starting concentration, sampling time and replication presentation. Table S1 provides individual runs, while the main text gives a mean ± SD for the smaller-vessel endpoint. Neither a matched scale-only comparison nor statistical equivalence of these selected outcomes is established. This record retains scale context with two separate source-location-specific endpoint pairs.",
+        "locator": "Sections 2.3–2.6; section 3.2; Figure 4 caption; Table S1 selected dated rows; Figure 6 caption",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/life12091309",
+        "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+        "claim": "The paper reports actual transfers between FPH-5 and FPV-70. Figure 6 specifically links 11/09/20 to 14/09/20 and 14/05/21 II to 18/05/21. Its arrows and caption identify separate transfer lineages. The selected FPH-5 day-5 05/08/20 batch is not the donor identified for the selected September FPV-70 run. Figure 6 total-mass outcomes and source fold increases are excluded from these concentration comparisons rather than mixed into a purported matched donor-recipient pair. Its September chronology remains relevant to the selected FPV-70 run. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+        "locator": "Section 3.4, sole prose paragraph; actual Figure 6a and caption; Table S1 dated rows",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "fph5-batch-05-08-20",
+      "name": "FPH-5 batch 05/08/20",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Nominal 5-L horizontal photobioreactor, selected 5-day batch. Table S1 specifies 30–32 °C and 1.5–2% CO2; the batch protocol reports average irradiation 500 μmol photons m−2 s−1 and low-speed paddle mixing. The general FPH gas-air flow is 2.09 ± 0.26 L min−1. The starting concentration in this dated row is 0.15 g dw L−1. The exact working volume is not inferred from the nominal capacity or inoculation protocol. The separately reported general inoculum protocol is 250 mL; an individually measured dose is not reported for this dated run.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Explicit nominal capacity of each FPH-5 reactor; not the sum of two vessels or a working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/life12091309",
+                "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+                "claim": "The FPH-5 apparatus has an explicitly nominal volume of 5 L per reactor. Methods separately describes two reactors, precursor culture, and a 250-mL inoculation protocol, but does not explicitly identify 5 L as working volume. The two vessels and the inoculum are not summed into an unreported volume. The 250-mL amount is the source general second-stage inoculation protocol; an individually measured dose for the selected 05/08/20 run is not reported. It is not a working volume and is not added to another volume.",
+                "locator": "Section 2.3, Flat-Panel 5 L Horizontal PBR (FPH-5), first and third prose paragraphs (sec2dot3-life-12-01309)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "mL",
+            "basis": "General FPH-5 second-stage inoculum protocol, not an individually measured dose for the selected 05/08/20 run; separate from nominal capacity and unresolved working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/life12091309",
+                "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+                "claim": "Methods section 2.3 states that 250 mL of preceding-stage culture is diluted for the FPH-5 second stage. Section 3.4 separately identifies 250 mL at the beginning of its two illustrated transfer cycles. The 250-mL amount is the source general second-stage inoculation protocol; an individually measured dose for the selected 05/08/20 run is not reported. It is not a working volume and is not added to another volume.",
+                "locator": "Section 2.3, third prose paragraph, opening sentence; section 3.4, sole prose paragraph, opening sentences",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Half-strength Tamiya-modified medium, as defined in source section 2.1 and used for the FPH-5 batch stage. Seed-maintenance conditions are excluded.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/life12091309",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "The cultivation medium is the source half-strength Tamiya-modified medium described in section 2.1; sections 2.3 and 2.4 apply it to the reactor stages. The seed-maintenance cultures and their distinct illumination and durations are not additional selected production conditions.",
+            "locator": "Section 2.1, medium-composition paragraph; sections 2.3 and 2.4, third prose paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life12091309",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "Methods describes batch FPH-5 cultivation in half-strength modified Tamiya medium at 30–32 °C, with 1.5–2% CO2 in the gas-air mixture and continuous irradiation from both sides, stated as average 500 μmol photons m−2 s−1. Mixing uses low-speed motors at 1–1.5 rpm; heating is from the lighting system and overheating is controlled by an external fan. The gas-air flow for FPH-5 is reported as 2.09 ± 0.26 L min−1. The selected Table S1 row 05/08/20 specifically lists 30–32 °C and 1.5–2% CO2; these settings are not generalized to all other dated runs.",
+            "locator": "Sections 2.2 (gas-air flow), 2.3 second and third prose paragraphs; section 3.2 opening experimental list; Table S1, FPH-5 row 05/08/20",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "The FPH-5 apparatus has an explicitly nominal volume of 5 L per reactor. Methods separately describes two reactors, precursor culture, and a 250-mL inoculation protocol, but does not explicitly identify 5 L as working volume. The two vessels and the inoculum are not summed into an unreported volume. The 250-mL amount is the source general second-stage inoculation protocol; an individually measured dose for the selected 05/08/20 run is not reported. It is not a working volume and is not added to another volume.",
+          "locator": "Section 2.3, Flat-Panel 5 L Horizontal PBR (FPH-5), first and third prose paragraphs (sec2dot3-life-12-01309)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Methods describes batch FPH-5 cultivation in half-strength modified Tamiya medium at 30–32 °C, with 1.5–2% CO2 in the gas-air mixture and continuous irradiation from both sides, stated as average 500 μmol photons m−2 s−1. Mixing uses low-speed motors at 1–1.5 rpm; heating is from the lighting system and overheating is controlled by an external fan. The gas-air flow for FPH-5 is reported as 2.09 ± 0.26 L min−1. The selected Table S1 row 05/08/20 specifically lists 30–32 °C and 1.5–2% CO2; these settings are not generalized to all other dated runs.",
+          "locator": "Sections 2.2 (gas-air flow), 2.3 second and third prose paragraphs; section 3.2 opening experimental list; Table S1, FPH-5 row 05/08/20",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Section 3.2 reports dry biomass concentration ρ = 3.4 ± 0.07 g dw L−1 on day 5 in FPH-5. Actual Figure 4a identifies the only day-5 trajectory by the 05/08/20 legend label; its panels include visible error bars and the caption states mean ± SD (N = 3). Table S1 lists that dated run at 5 days but gives Pfin 3.31 g dw L−1. These are preserved as separately attributed source quantities; their numeric disagreement or difference in operational basis is not repaired from the graph or starting concentration.",
+          "locator": "Section 3.2, Batch Cultivation Mode, second prose paragraph (sec3dot2-life-12-01309); actual Figure 4a and caption; Table S1, FPH-5 row 05/08/20",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9506280.1/life-12-01309-s001.zip",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Table S1 gives the FPH-5 experiment 05/08/20 a Pfin value of 3.31 g dw L−1 at total cultivation time 5 d; the row also records starting concentration 0.15 g dw L−1, CO2 1.5–2%, and temperature 30–32 °C. The selected structured endpoint is the printed Pfin value, not a subtraction, reconstructed dry mass or replacement of the main-text ρ = 3.4 ± 0.07.",
+          "locator": "TablesS1,S2,S3.pdf, page 1, Table S1, FPH-5 row 05/08/20, Pfin and ttotal columns",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Methods says every measurement had three or more technical repetitions and that growth-curve values come from individual experiments. Figure 4 assigns mean ± SD (N = 3) to FPH-5 panels a and b, but identifies FPV-70 panels c and d as individual data points. Table S1 contains individual experimental results; its I and II suffixes designate biological repetitions for other dated rows, not a biological triplicate count for the two selected unsuffixed rows.",
+          "locator": "Section 2.6, Statistics; Figure 4 caption; Table S1 caption and first footnote",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Methods section 2.3 states that 250 mL of preceding-stage culture is diluted for the FPH-5 second stage. Section 3.4 separately identifies 250 mL at the beginning of its two illustrated transfer cycles. The 250-mL amount is the source general second-stage inoculation protocol; an individually measured dose for the selected 05/08/20 run is not reported. It is not a working volume and is not added to another volume.",
+          "locator": "Section 2.3, third prose paragraph, opening sentence; section 3.4, sole prose paragraph, opening sentences",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "fpv70-batch-14-09-20",
+      "name": "FPV-70 batch 14/09/20",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Explicit 70-L working-volume vertical photobioreactor, selected day-9 observation in a batch reported as 9 d in Table S1, at 30–32 °C and 1.5–3% CO2. Actual experiments use two immersed and two external LED modules, with average irradiation reported as 143 μmol photons m−2 s−1, gas bubbling for mixing and an external cooling fan. The general FPV gas-air flow is 8.79 ± 1.21 L min−1. Table S1 gives starting concentration 0.27 g dw L−1. Matching treatment and duration associate this row with the selected Figure 4c trajectory; Figure 6 identifies a different FPH-5 donor batch from the one selected here. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+      "volumes": [
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "70",
+            "qualifier": "REPORTED",
+            "value": 70,
+            "unit": "L",
+            "basis": "Explicit working volume of FPV-70 in section 2.3; nominal capacity and final broth amount are not inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/life12091309",
+                "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+                "claim": "The final sentence of the third prose paragraph of section 2.3 explicitly identifies the flat-panel vertical FPV-70 working volume as 70 L. This is retained as working volume; the nominal vessel capacity, separate absolute inoculum and final broth amount are not inferred from dimensions or concentration changes.",
+                "locator": "Section 2.3, Flat-Panel 5 L Horizontal PBR (FPH-5), third prose paragraph, final sentence (sec2dot3-life-12-01309)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Half-strength Tamiya-modified medium, as defined in source section 2.1 and used for dilution into the FPV-70 stage. No different CO2/temperature arm or semi-continuous recipe is imported.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/life12091309",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "The cultivation medium is the source half-strength Tamiya-modified medium described in section 2.1; sections 2.3 and 2.4 apply it to the reactor stages. The seed-maintenance cultures and their distinct illumination and durations are not additional selected production conditions.",
+            "locator": "Section 2.1, medium-composition paragraph; sections 2.3 and 2.4, third prose paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life12091309",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "The selected FPV-70 batch is described at 30–32 °C with 1.5–3% CO2 and average irradiation 143 μmol photons m−2 s−1. Methods uses two immersed and two external LED modules in the experiments, gas bubbling for mixing, and an external fan for overheating; the FPV-70 gas-air flow is 8.79 ± 1.21 L min−1. Half-strength modified Tamiya medium is used for dilution. Other temperatures, CO2 settings and semi-continuous operation are separate arms. No unreported pH or dissolved-oxygen control is assigned.",
+            "locator": "Sections 2.2 (gas-air flow), 2.4 second and third prose paragraphs; section 3.2 third prose paragraph; Table S1, FPV-70 row 14/09/20",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "The final sentence of the third prose paragraph of section 2.3 explicitly identifies the flat-panel vertical FPV-70 working volume as 70 L. This is retained as working volume; the nominal vessel capacity, separate absolute inoculum and final broth amount are not inferred from dimensions or concentration changes.",
+          "locator": "Section 2.3, Flat-Panel 5 L Horizontal PBR (FPH-5), third prose paragraph, final sentence (sec2dot3-life-12-01309)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "The selected FPV-70 batch is described at 30–32 °C with 1.5–3% CO2 and average irradiation 143 μmol photons m−2 s−1. Methods uses two immersed and two external LED modules in the experiments, gas bubbling for mixing, and an external fan for overheating; the FPV-70 gas-air flow is 8.79 ± 1.21 L min−1. Half-strength modified Tamiya medium is used for dilution. Other temperatures, CO2 settings and semi-continuous operation are separate arms. No unreported pH or dissolved-oxygen control is assigned.",
+          "locator": "Sections 2.2 (gas-air flow), 2.4 second and third prose paragraphs; section 3.2 third prose paragraph; Table S1, FPV-70 row 14/09/20",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Section 3.2 reports the highest FPV-70 dry biomass concentration ρ = 2.8 g dw L−1 at 30–32 °C and 1.5–3% CO2 in 9 days. Figure 4c identifies this treatment by its legend and presents individual points. The Table S1 row with matching duration and treatment is 14/09/20, where Pfin is 2.53 g dw L−1. No numerical uncertainty is attached to the selected prose value, and no interval is digitized. The distinct Pfin literal is preserved separately without assuming a net-increase correction. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+          "locator": "Section 3.2, Batch Cultivation Mode, third prose paragraph (sec3dot2-life-12-01309); actual Figure 4c and caption; Table S1, FPV-70 row 14/09/20; section 3.4, sole prose paragraph; Figure 6 caption, September date pair",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9506280.1/life-12-01309-s001.zip",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Table S1 gives the FPV-70 experiment 14/09/20 a Pfin value of 2.53 g dw L−1 at total cultivation time 9 d; the row also records starting concentration 0.27 g dw L−1, CO2 1.5–3%, and temperature 30–32 °C. The selected structured endpoint is the printed Pfin value. Its relation to the main-text ρ = 2.8 g dw L−1 remains unresolved; no starting-concentration subtraction is made. The printed Pfin label does not resolve the distinct day-count accounts. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+          "locator": "TablesS1,S2,S3.pdf, page 1, Table S1, FPV-70 row 14/09/20, Pfin and ttotal columns; section 3.4, sole prose paragraph; Figure 6 caption, September date pair",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Methods says every measurement had three or more technical repetitions and that growth-curve values come from individual experiments. Figure 4 assigns mean ± SD (N = 3) to FPH-5 panels a and b, but identifies FPV-70 panels c and d as individual data points. Table S1 contains individual experimental results; its I and II suffixes designate biological repetitions for other dated rows, not a biological triplicate count for the two selected unsuffixed rows.",
+          "locator": "Section 2.6, Statistics; Figure 4 caption; Table S1 caption and first footnote",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "The paper reports actual transfers between FPH-5 and FPV-70. Figure 6 specifically links 11/09/20 to 14/09/20 and 14/05/21 II to 18/05/21. Its arrows and caption identify separate transfer lineages. The selected FPH-5 day-5 05/08/20 batch is not the donor identified for the selected September FPV-70 run. Figure 6 total-mass outcomes and source fold increases are excluded from these concentration comparisons rather than mixed into a purported matched donor-recipient pair. Its September chronology remains relevant to the selected FPV-70 run. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+          "locator": "Section 3.4, sole prose paragraph; actual Figure 6a and caption; Table S1 dated rows",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "fph5-batch-05-08-20-prose-rho",
+      "condition_id": "fph5-batch-05-08-20",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass concentration (main-text ρ)",
+      "quantity": {
+        "reported_value": "3.4 ± 0.07",
+        "qualifier": "REPORTED",
+        "value": 3.4,
+        "unit": "g dw L−1",
+        "basis": "Source dry biomass concentration per litre of suspension under the reported OD750 conversion workflow. The uncertainty literal is preserved; this is not Table S1 Pfin.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/life12091309",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "Section 3.2 reports dry biomass concentration ρ = 3.4 ± 0.07 g dw L−1 on day 5 in FPH-5. Actual Figure 4a identifies the only day-5 trajectory by the 05/08/20 legend label; its panels include visible error bars and the caption states mean ± SD (N = 3). Table S1 lists that dated run at 5 days but gives Pfin 3.31 g dw L−1. These are preserved as separately attributed source quantities; their numeric disagreement or difference in operational basis is not repaired from the graph or starting concentration.",
+            "locator": "Section 3.2, Batch Cultivation Mode, second prose paragraph (sec3dot2-life-12-01309); actual Figure 4a and caption; Table S1, FPH-5 row 05/08/20",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life12091309",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "Growth is monitored with OD750 and dry weight. Calibration samples of 1–10 mL are centrifuged, washed, and dried at 80 °C for 12 h; each dry-weight probe is measured in triplicate. The source derives the OD750-to-biomass coefficient from probes across both reactor types and glass culture, reports k = 0.33, and explicitly says its productivity and efficiency indicators use that conversion coefficient. The retained concentration outcomes therefore keep REPORTED_CALCULATION status under this source workflow; no endpoint-specific direct gravimetric measurement or newly calculated concentration is asserted. Methods defines final productivity Pfin as biomass concentration at the end of cultivation.",
+            "locator": "Section 2.5, Growth Characteristics, opening paragraph, equation (1) and associated calibration paragraph, and final Pfin definition; section 3.1, sole prose paragraph (sec3dot1-life-12-01309)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life12091309",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "Methods says every measurement had three or more technical repetitions and that growth-curve values come from individual experiments. Figure 4 assigns mean ± SD (N = 3) to FPH-5 panels a and b, but identifies FPV-70 panels c and d as individual data points. Table S1 contains individual experimental results; its I and II suffixes designate biological repetitions for other dated rows, not a biological triplicate count for the two selected unsuffixed rows.",
+            "locator": "Section 2.6, Statistics; Figure 4 caption; Table S1 caption and first footnote",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Day 5, section 3.2. Figure 4a associates the day-5 trajectory with 05/08/20. Mean ± SD (N = 3) per caption, interpreted within Methods technical-repetition scope; not three biological runs."
+    },
+    {
+      "measurement_id": "fpv70-batch-14-09-20-prose-rho",
+      "condition_id": "fpv70-batch-14-09-20",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass concentration (main-text ρ)",
+      "quantity": {
+        "reported_value": "2.8",
+        "qualifier": "REPORTED",
+        "value": 2.8,
+        "unit": "g dw L−1",
+        "basis": "Source dry biomass concentration per litre of suspension under the reported OD750 conversion workflow. No newly calculated dry mass, net increase or uncertainty is supplied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/life12091309",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "Section 3.2 reports the highest FPV-70 dry biomass concentration ρ = 2.8 g dw L−1 at 30–32 °C and 1.5–3% CO2 in 9 days. Figure 4c identifies this treatment by its legend and presents individual points. The Table S1 row with matching duration and treatment is 14/09/20, where Pfin is 2.53 g dw L−1. No numerical uncertainty is attached to the selected prose value, and no interval is digitized. The distinct Pfin literal is preserved separately without assuming a net-increase correction. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+            "locator": "Section 3.2, Batch Cultivation Mode, third prose paragraph (sec3dot2-life-12-01309); actual Figure 4c and caption; Table S1, FPV-70 row 14/09/20; section 3.4, sole prose paragraph; Figure 6 caption, September date pair",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life12091309",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "Growth is monitored with OD750 and dry weight. Calibration samples of 1–10 mL are centrifuged, washed, and dried at 80 °C for 12 h; each dry-weight probe is measured in triplicate. The source derives the OD750-to-biomass coefficient from probes across both reactor types and glass culture, reports k = 0.33, and explicitly says its productivity and efficiency indicators use that conversion coefficient. The retained concentration outcomes therefore keep REPORTED_CALCULATION status under this source workflow; no endpoint-specific direct gravimetric measurement or newly calculated concentration is asserted. Methods defines final productivity Pfin as biomass concentration at the end of cultivation.",
+            "locator": "Section 2.5, Growth Characteristics, opening paragraph, equation (1) and associated calibration paragraph, and final Pfin definition; section 3.1, sole prose paragraph (sec3dot1-life-12-01309)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life12091309",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "Methods says every measurement had three or more technical repetitions and that growth-curve values come from individual experiments. Figure 4 assigns mean ± SD (N = 3) to FPH-5 panels a and b, but identifies FPV-70 panels c and d as individual data points. Table S1 contains individual experimental results; its I and II suffixes designate biological repetitions for other dated rows, not a biological triplicate count for the two selected unsuffixed rows.",
+            "locator": "Section 2.6, Statistics; Figure 4 caption; Table S1 caption and first footnote",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Day 9 at 30–32 °C and 1.5–3% CO2, section 3.2. Table S1 matching treatment/duration is 14/09/20. Figure 4c is individual data points with no visible error bars or numeric uncertainty for the selected endpoint. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run."
+    },
+    {
+      "measurement_id": "fph5-batch-05-08-20-table-pfin",
+      "condition_id": "fph5-batch-05-08-20",
+      "endpoint": "BIOMASS",
+      "name": "Final productivity Pfin (biomass concentration)",
+      "quantity": {
+        "reported_value": "3.31",
+        "qualifier": "REPORTED",
+        "value": 3.31,
+        "unit": "g dw L−1",
+        "basis": "Printed Table S1 Pfin per litre. Methods defines this as final biomass concentration; its difference from main-text ρ remains unresolved and is not repaired by subtraction.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9506280.1/life-12-01309-s001.zip",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "Table S1 gives the FPH-5 experiment 05/08/20 a Pfin value of 3.31 g dw L−1 at total cultivation time 5 d; the row also records starting concentration 0.15 g dw L−1, CO2 1.5–2%, and temperature 30–32 °C. The selected structured endpoint is the printed Pfin value, not a subtraction, reconstructed dry mass or replacement of the main-text ρ = 3.4 ± 0.07.",
+            "locator": "TablesS1,S2,S3.pdf, page 1, Table S1, FPH-5 row 05/08/20, Pfin and ttotal columns",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life12091309",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "Growth is monitored with OD750 and dry weight. Calibration samples of 1–10 mL are centrifuged, washed, and dried at 80 °C for 12 h; each dry-weight probe is measured in triplicate. The source derives the OD750-to-biomass coefficient from probes across both reactor types and glass culture, reports k = 0.33, and explicitly says its productivity and efficiency indicators use that conversion coefficient. The retained concentration outcomes therefore keep REPORTED_CALCULATION status under this source workflow; no endpoint-specific direct gravimetric measurement or newly calculated concentration is asserted. Methods defines final productivity Pfin as biomass concentration at the end of cultivation.",
+            "locator": "Section 2.5, Growth Characteristics, opening paragraph, equation (1) and associated calibration paragraph, and final Pfin definition; section 3.1, sole prose paragraph (sec3dot1-life-12-01309)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life12091309",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "Methods says every measurement had three or more technical repetitions and that growth-curve values come from individual experiments. Figure 4 assigns mean ± SD (N = 3) to FPH-5 panels a and b, but identifies FPV-70 panels c and d as individual data points. Table S1 contains individual experimental results; its I and II suffixes designate biological repetitions for other dated rows, not a biological triplicate count for the two selected unsuffixed rows.",
+            "locator": "Section 2.6, Statistics; Figure 4 caption; Table S1 caption and first footnote",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table S1 individual FPH-5 row 05/08/20, total time 5 d. No numerical uncertainty is attached to this tabulated quantity; other rows carry I/II biological repetition labels."
+    },
+    {
+      "measurement_id": "fpv70-batch-14-09-20-table-pfin",
+      "condition_id": "fpv70-batch-14-09-20",
+      "endpoint": "BIOMASS",
+      "name": "Final productivity Pfin (biomass concentration)",
+      "quantity": {
+        "reported_value": "2.53",
+        "qualifier": "REPORTED",
+        "value": 2.53,
+        "unit": "g dw L−1",
+        "basis": "Printed Table S1 Pfin per litre. Methods defines this as final biomass concentration; no reinterpretation as a net increase or replacement for prose 2.8 is calculated. The source final-concentration label is retained without resolving the differing pilot day-count accounts.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9506280.1/life-12-01309-s001.zip",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "Table S1 gives the FPV-70 experiment 14/09/20 a Pfin value of 2.53 g dw L−1 at total cultivation time 9 d; the row also records starting concentration 0.27 g dw L−1, CO2 1.5–3%, and temperature 30–32 °C. The selected structured endpoint is the printed Pfin value. Its relation to the main-text ρ = 2.8 g dw L−1 remains unresolved; no starting-concentration subtraction is made. The printed Pfin label does not resolve the distinct day-count accounts. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+            "locator": "TablesS1,S2,S3.pdf, page 1, Table S1, FPV-70 row 14/09/20, Pfin and ttotal columns; section 3.4, sole prose paragraph; Figure 6 caption, September date pair",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life12091309",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "Growth is monitored with OD750 and dry weight. Calibration samples of 1–10 mL are centrifuged, washed, and dried at 80 °C for 12 h; each dry-weight probe is measured in triplicate. The source derives the OD750-to-biomass coefficient from probes across both reactor types and glass culture, reports k = 0.33, and explicitly says its productivity and efficiency indicators use that conversion coefficient. The retained concentration outcomes therefore keep REPORTED_CALCULATION status under this source workflow; no endpoint-specific direct gravimetric measurement or newly calculated concentration is asserted. Methods defines final productivity Pfin as biomass concentration at the end of cultivation.",
+            "locator": "Section 2.5, Growth Characteristics, opening paragraph, equation (1) and associated calibration paragraph, and final Pfin definition; section 3.1, sole prose paragraph (sec3dot1-life-12-01309)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life12091309",
+            "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+            "claim": "Methods says every measurement had three or more technical repetitions and that growth-curve values come from individual experiments. Figure 4 assigns mean ± SD (N = 3) to FPH-5 panels a and b, but identifies FPV-70 panels c and d as individual data points. Table S1 contains individual experimental results; its I and II suffixes designate biological repetitions for other dated rows, not a biological triplicate count for the two selected unsuffixed rows.",
+            "locator": "Section 2.6, Statistics; Figure 4 caption; Table S1 caption and first footnote",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table S1 individual FPV-70 row 14/09/20, total time 9 d. No numerical uncertainty is attached to this tabulated quantity. This is the table-reported duration, not an independently reconciled end-of-run time. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "batch-prose-rho-scale-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "fph5-batch-05-08-20",
+        "fpv70-batch-14-09-20"
+      ],
+      "measurement_ids": [
+        "fph5-batch-05-08-20-prose-rho",
+        "fpv70-batch-14-09-20-prose-rho"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "Actual same-strain batch cultures are reported at both scales, but the selected dates are not the direct Figure 6 transfer lineage. Different sampling time, irradiation, CO2 range, gas delivery, geometry, starting concentration and uncertainty presentation preclude a matched scale-only or statistical comparison. Main-text and Table S1 endpoint representations remain separate. The day-9 observation and table duration coexist with an unresolved September cycle chronology in section 3.4/Figure 6.",
+      "interpretation": "Retain the source-location-specific day-5 and day-9 biomass outcomes as scale context. No ratio, common-time contrast, adjustment for starting biomass, significance test or causal scale effect is derived.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "The article presents observed batch cultures at both reactor scales, but the selected 05/08/20 FPH-5 and 14/09/20 FPV-70 arms differ in irradiation, CO2 range, gas-air delivery, geometry, starting concentration, sampling time and replication presentation. Table S1 provides individual runs, while the main text gives a mean ± SD for the smaller-vessel endpoint. Neither a matched scale-only comparison nor statistical equivalence of these selected outcomes is established. This record retains scale context with two separate source-location-specific endpoint pairs.",
+          "locator": "Sections 2.3–2.6; section 3.2; Figure 4 caption; Table S1 selected dated rows; Figure 6 caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "The paper reports actual transfers between FPH-5 and FPV-70. Figure 6 specifically links 11/09/20 to 14/09/20 and 14/05/21 II to 18/05/21. Its arrows and caption identify separate transfer lineages. The selected FPH-5 day-5 05/08/20 batch is not the donor identified for the selected September FPV-70 run. Figure 6 total-mass outcomes and source fold increases are excluded from these concentration comparisons rather than mixed into a purported matched donor-recipient pair. Its September chronology remains relevant to the selected FPV-70 run. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+          "locator": "Section 3.4, sole prose paragraph; actual Figure 6a and caption; Table S1 dated rows",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Section 3.2 reports dry biomass concentration ρ = 3.4 ± 0.07 g dw L−1 on day 5 in FPH-5. Actual Figure 4a identifies the only day-5 trajectory by the 05/08/20 legend label; its panels include visible error bars and the caption states mean ± SD (N = 3). Table S1 lists that dated run at 5 days but gives Pfin 3.31 g dw L−1. These are preserved as separately attributed source quantities; their numeric disagreement or difference in operational basis is not repaired from the graph or starting concentration.",
+          "locator": "Section 3.2, Batch Cultivation Mode, second prose paragraph (sec3dot2-life-12-01309); actual Figure 4a and caption; Table S1, FPH-5 row 05/08/20",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Section 3.2 reports the highest FPV-70 dry biomass concentration ρ = 2.8 g dw L−1 at 30–32 °C and 1.5–3% CO2 in 9 days. Figure 4c identifies this treatment by its legend and presents individual points. The Table S1 row with matching duration and treatment is 14/09/20, where Pfin is 2.53 g dw L−1. No numerical uncertainty is attached to the selected prose value, and no interval is digitized. The distinct Pfin literal is preserved separately without assuming a net-increase correction. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+          "locator": "Section 3.2, Batch Cultivation Mode, third prose paragraph (sec3dot2-life-12-01309); actual Figure 4c and caption; Table S1, FPV-70 row 14/09/20; section 3.4, sole prose paragraph; Figure 6 caption, September date pair",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9506280.1/life-12-01309-s001.zip",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Table S1 gives the FPH-5 experiment 05/08/20 a Pfin value of 3.31 g dw L−1 at total cultivation time 5 d; the row also records starting concentration 0.15 g dw L−1, CO2 1.5–2%, and temperature 30–32 °C. The selected structured endpoint is the printed Pfin value, not a subtraction, reconstructed dry mass or replacement of the main-text ρ = 3.4 ± 0.07.",
+          "locator": "TablesS1,S2,S3.pdf, page 1, Table S1, FPH-5 row 05/08/20, Pfin and ttotal columns",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9506280.1/life-12-01309-s001.zip",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Table S1 gives the FPV-70 experiment 14/09/20 a Pfin value of 2.53 g dw L−1 at total cultivation time 9 d; the row also records starting concentration 0.27 g dw L−1, CO2 1.5–3%, and temperature 30–32 °C. The selected structured endpoint is the printed Pfin value. Its relation to the main-text ρ = 2.8 g dw L−1 remains unresolved; no starting-concentration subtraction is made. The printed Pfin label does not resolve the distinct day-count accounts. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+          "locator": "TablesS1,S2,S3.pdf, page 1, Table S1, FPV-70 row 14/09/20, Pfin and ttotal columns; section 3.4, sole prose paragraph; Figure 6 caption, September date pair",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Growth is monitored with OD750 and dry weight. Calibration samples of 1–10 mL are centrifuged, washed, and dried at 80 °C for 12 h; each dry-weight probe is measured in triplicate. The source derives the OD750-to-biomass coefficient from probes across both reactor types and glass culture, reports k = 0.33, and explicitly says its productivity and efficiency indicators use that conversion coefficient. The retained concentration outcomes therefore keep REPORTED_CALCULATION status under this source workflow; no endpoint-specific direct gravimetric measurement or newly calculated concentration is asserted. Methods defines final productivity Pfin as biomass concentration at the end of cultivation.",
+          "locator": "Section 2.5, Growth Characteristics, opening paragraph, equation (1) and associated calibration paragraph, and final Pfin definition; section 3.1, sole prose paragraph (sec3dot1-life-12-01309)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Methods says every measurement had three or more technical repetitions and that growth-curve values come from individual experiments. Figure 4 assigns mean ± SD (N = 3) to FPH-5 panels a and b, but identifies FPV-70 panels c and d as individual data points. Table S1 contains individual experimental results; its I and II suffixes designate biological repetitions for other dated rows, not a biological triplicate count for the two selected unsuffixed rows.",
+          "locator": "Section 2.6, Statistics; Figure 4 caption; Table S1 caption and first footnote",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "batch-table-pfin-scale-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "fph5-batch-05-08-20",
+        "fpv70-batch-14-09-20"
+      ],
+      "measurement_ids": [
+        "fph5-batch-05-08-20-table-pfin",
+        "fpv70-batch-14-09-20-table-pfin"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "Actual same-strain batch cultures are reported at both scales, but the selected dates are not the direct Figure 6 transfer lineage. Different sampling time, irradiation, CO2 range, gas delivery, geometry, starting concentration and uncertainty presentation preclude a matched scale-only or statistical comparison. Main-text and Table S1 endpoint representations remain separate. The day-9 observation and table duration coexist with an unresolved September cycle chronology in section 3.4/Figure 6.",
+      "interpretation": "Retain the source-location-specific day-5 and day-9 biomass outcomes as scale context. No ratio, common-time contrast, adjustment for starting biomass, significance test or causal scale effect is derived.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "The article presents observed batch cultures at both reactor scales, but the selected 05/08/20 FPH-5 and 14/09/20 FPV-70 arms differ in irradiation, CO2 range, gas-air delivery, geometry, starting concentration, sampling time and replication presentation. Table S1 provides individual runs, while the main text gives a mean ± SD for the smaller-vessel endpoint. Neither a matched scale-only comparison nor statistical equivalence of these selected outcomes is established. This record retains scale context with two separate source-location-specific endpoint pairs.",
+          "locator": "Sections 2.3–2.6; section 3.2; Figure 4 caption; Table S1 selected dated rows; Figure 6 caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "The paper reports actual transfers between FPH-5 and FPV-70. Figure 6 specifically links 11/09/20 to 14/09/20 and 14/05/21 II to 18/05/21. Its arrows and caption identify separate transfer lineages. The selected FPH-5 day-5 05/08/20 batch is not the donor identified for the selected September FPV-70 run. Figure 6 total-mass outcomes and source fold increases are excluded from these concentration comparisons rather than mixed into a purported matched donor-recipient pair. Its September chronology remains relevant to the selected FPV-70 run. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+          "locator": "Section 3.4, sole prose paragraph; actual Figure 6a and caption; Table S1 dated rows",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Section 3.2 reports dry biomass concentration ρ = 3.4 ± 0.07 g dw L−1 on day 5 in FPH-5. Actual Figure 4a identifies the only day-5 trajectory by the 05/08/20 legend label; its panels include visible error bars and the caption states mean ± SD (N = 3). Table S1 lists that dated run at 5 days but gives Pfin 3.31 g dw L−1. These are preserved as separately attributed source quantities; their numeric disagreement or difference in operational basis is not repaired from the graph or starting concentration.",
+          "locator": "Section 3.2, Batch Cultivation Mode, second prose paragraph (sec3dot2-life-12-01309); actual Figure 4a and caption; Table S1, FPH-5 row 05/08/20",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Section 3.2 reports the highest FPV-70 dry biomass concentration ρ = 2.8 g dw L−1 at 30–32 °C and 1.5–3% CO2 in 9 days. Figure 4c identifies this treatment by its legend and presents individual points. The Table S1 row with matching duration and treatment is 14/09/20, where Pfin is 2.53 g dw L−1. No numerical uncertainty is attached to the selected prose value, and no interval is digitized. The distinct Pfin literal is preserved separately without assuming a net-increase correction. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+          "locator": "Section 3.2, Batch Cultivation Mode, third prose paragraph (sec3dot2-life-12-01309); actual Figure 4c and caption; Table S1, FPV-70 row 14/09/20; section 3.4, sole prose paragraph; Figure 6 caption, September date pair",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9506280.1/life-12-01309-s001.zip",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Table S1 gives the FPH-5 experiment 05/08/20 a Pfin value of 3.31 g dw L−1 at total cultivation time 5 d; the row also records starting concentration 0.15 g dw L−1, CO2 1.5–2%, and temperature 30–32 °C. The selected structured endpoint is the printed Pfin value, not a subtraction, reconstructed dry mass or replacement of the main-text ρ = 3.4 ± 0.07.",
+          "locator": "TablesS1,S2,S3.pdf, page 1, Table S1, FPH-5 row 05/08/20, Pfin and ttotal columns",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9506280.1/life-12-01309-s001.zip",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Table S1 gives the FPV-70 experiment 14/09/20 a Pfin value of 2.53 g dw L−1 at total cultivation time 9 d; the row also records starting concentration 0.27 g dw L−1, CO2 1.5–3%, and temperature 30–32 °C. The selected structured endpoint is the printed Pfin value. Its relation to the main-text ρ = 2.8 g dw L−1 remains unresolved; no starting-concentration subtraction is made. The printed Pfin label does not resolve the distinct day-count accounts. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+          "locator": "TablesS1,S2,S3.pdf, page 1, Table S1, FPV-70 row 14/09/20, Pfin and ttotal columns; section 3.4, sole prose paragraph; Figure 6 caption, September date pair",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Growth is monitored with OD750 and dry weight. Calibration samples of 1–10 mL are centrifuged, washed, and dried at 80 °C for 12 h; each dry-weight probe is measured in triplicate. The source derives the OD750-to-biomass coefficient from probes across both reactor types and glass culture, reports k = 0.33, and explicitly says its productivity and efficiency indicators use that conversion coefficient. The retained concentration outcomes therefore keep REPORTED_CALCULATION status under this source workflow; no endpoint-specific direct gravimetric measurement or newly calculated concentration is asserted. Methods defines final productivity Pfin as biomass concentration at the end of cultivation.",
+          "locator": "Section 2.5, Growth Characteristics, opening paragraph, equation (1) and associated calibration paragraph, and final Pfin definition; section 3.1, sole prose paragraph (sec3dot1-life-12-01309)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life12091309",
+          "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+          "claim": "Methods says every measurement had three or more technical repetitions and that growth-curve values come from individual experiments. Figure 4 assigns mean ± SD (N = 3) to FPH-5 panels a and b, but identifies FPV-70 panels c and d as individual data points. Table S1 contains individual experimental results; its I and II suffixes designate biological repetitions for other dated rows, not a biological triplicate count for the two selected unsuffixed rows.",
+          "locator": "Section 2.6, Statistics; Figure 4 caption; Table S1 caption and first footnote",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The 5-L quantity is nominal volume per FPH-5 vessel; the 70-L quantity is explicit FPV-70 working volume. No volume is derived from dimensions, dilution concentrations, drained volumes, biomass totals or sums of nominal and inoculum amounts. The separate 250-mL inoculum is a general second-stage protocol quantity, not an individually measured dose for the selected dated FPH-5 run.",
+    "These selected batches are not a matched donor-recipient transfer pair: Figure 4a identifies the smaller 5-day trajectory as 05/08/20, while Figure 6 identifies 11/09/20 as the donor for 14/09/20. The actual transfer lineages establish cultivation context only for the selected pair.",
+    "The smaller-vessel 5-day and larger-vessel 9-day outcomes differ in sampling time, illumination, CO2 range, gas-air delivery, geometry and starting concentration. Their shared biomass units and strain identity do not establish analytical, statistical or scale-only equivalence.",
+    "Methods and Results describe an OD750-to-dry-weight calibration and state that productivity and efficiency use k = 0.33. The concentration outcomes are classified REPORTED_CALCULATION on that stated workflow. Endpoint-specific direct gravimetric assays are not separately established, and no quantity is recalculated by this record.",
+    "Main-text ρ values are 3.4 ± 0.07 and 2.8 g dw L−1, whereas the selected Table S1 rows give Pfin 3.31 and 2.53 g dw L−1. Methods defines Pfin as final biomass concentration. The difference between these representations remains unresolved; no inferred subtraction, rounding correction, preferred numerical replacement or graphical digitization is used.",
+    "Figure 4a,b report mean ± SD (N = 3), and Methods identifies three or more technical repetitions. This does not establish three independent biological cultures for the selected smaller-vessel endpoint. FPV-70 Figure 4c,d and Table S1 are individual points/runs; no numerical uncertainty is supplied for their selected values. Table S1 I/II biological repetition labels belong to other rows.",
+    "Actual Figure 4 displays error bars in its FPH panels. The selected FPV series has no visible error bars, consistent with its individual-point caption. No numerical uncertainty interval is extracted from either plot.",
+    "The 30–32 °C and 1.5–2% CO2 batch wording is not generalized to all dated FPH experiments: Table S1 lists different temperatures and gas concentrations for other rows. General hardware maxima and precursor culture settings are not treated as the selected experimental light conditions.",
+    "Figure 6 cumulative dry masses, growth rates and fold increases remain excluded from the structured numerical comparisons. Its September chronology is retained as a qualification of the selected FPV-70 timing. The source also contains different total-mass and fold descriptions; those do not determine the selected concentration endpoints. Semi-continuous and combined-mode cultures, Table S2 and Table S3 derived metrics remain excluded.",
+    "The supplementary TablesS1,S2,S3.pdf was text-read and Table S1 was visually inspected through public byte ranges in the linked ZIP. Figures 4 and 6 were directly viewed. Supplementary videos and Figure S1 were not inspected and supply no retained claims.",
+    "No verified PISCES mapping, economic calculation or mechanistic claim that scale alone caused a biomass difference is included. Article-specific CC BY 4.0 attribution is retained.",
+    "Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/life12091309",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "The axenic producer is reported as Chlorella sorokiniana IPPAS C-1, obtained from the IPPAS collection at the K.A. Timiryazev Institute of Plant Physiology, RAS, Moscow. This record preserves that organism and strain label without adding an independently inferred taxonomy mapping.",
+      "locator": "Title; section 2.1, Microalgae Strain and Maintenance Conditions, opening paragraph (sec2dot1-life-12-01309)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life12091309",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "The FPH-5 apparatus has an explicitly nominal volume of 5 L per reactor. Methods separately describes two reactors, precursor culture, and a 250-mL inoculation protocol, but does not explicitly identify 5 L as working volume. The two vessels and the inoculum are not summed into an unreported volume. The 250-mL amount is the source general second-stage inoculation protocol; an individually measured dose for the selected 05/08/20 run is not reported. It is not a working volume and is not added to another volume.",
+      "locator": "Section 2.3, Flat-Panel 5 L Horizontal PBR (FPH-5), first and third prose paragraphs (sec2dot3-life-12-01309)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life12091309",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "The final sentence of the third prose paragraph of section 2.3 explicitly identifies the flat-panel vertical FPV-70 working volume as 70 L. This is retained as working volume; the nominal vessel capacity, separate absolute inoculum and final broth amount are not inferred from dimensions or concentration changes.",
+      "locator": "Section 2.3, Flat-Panel 5 L Horizontal PBR (FPH-5), third prose paragraph, final sentence (sec2dot3-life-12-01309)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life12091309",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "Methods describes batch FPH-5 cultivation in half-strength modified Tamiya medium at 30–32 °C, with 1.5–2% CO2 in the gas-air mixture and continuous irradiation from both sides, stated as average 500 μmol photons m−2 s−1. Mixing uses low-speed motors at 1–1.5 rpm; heating is from the lighting system and overheating is controlled by an external fan. The gas-air flow for FPH-5 is reported as 2.09 ± 0.26 L min−1. The selected Table S1 row 05/08/20 specifically lists 30–32 °C and 1.5–2% CO2; these settings are not generalized to all other dated runs.",
+      "locator": "Sections 2.2 (gas-air flow), 2.3 second and third prose paragraphs; section 3.2 opening experimental list; Table S1, FPH-5 row 05/08/20",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life12091309",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "The selected FPV-70 batch is described at 30–32 °C with 1.5–3% CO2 and average irradiation 143 μmol photons m−2 s−1. Methods uses two immersed and two external LED modules in the experiments, gas bubbling for mixing, and an external fan for overheating; the FPV-70 gas-air flow is 8.79 ± 1.21 L min−1. Half-strength modified Tamiya medium is used for dilution. Other temperatures, CO2 settings and semi-continuous operation are separate arms. No unreported pH or dissolved-oxygen control is assigned.",
+      "locator": "Sections 2.2 (gas-air flow), 2.4 second and third prose paragraphs; section 3.2 third prose paragraph; Table S1, FPV-70 row 14/09/20",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life12091309",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "The cultivation medium is the source half-strength Tamiya-modified medium described in section 2.1; sections 2.3 and 2.4 apply it to the reactor stages. The seed-maintenance cultures and their distinct illumination and durations are not additional selected production conditions.",
+      "locator": "Section 2.1, medium-composition paragraph; sections 2.3 and 2.4, third prose paragraphs",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life12091309",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "Growth is monitored with OD750 and dry weight. Calibration samples of 1–10 mL are centrifuged, washed, and dried at 80 °C for 12 h; each dry-weight probe is measured in triplicate. The source derives the OD750-to-biomass coefficient from probes across both reactor types and glass culture, reports k = 0.33, and explicitly says its productivity and efficiency indicators use that conversion coefficient. The retained concentration outcomes therefore keep REPORTED_CALCULATION status under this source workflow; no endpoint-specific direct gravimetric measurement or newly calculated concentration is asserted. Methods defines final productivity Pfin as biomass concentration at the end of cultivation.",
+      "locator": "Section 2.5, Growth Characteristics, opening paragraph, equation (1) and associated calibration paragraph, and final Pfin definition; section 3.1, sole prose paragraph (sec3dot1-life-12-01309)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life12091309",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "Methods says every measurement had three or more technical repetitions and that growth-curve values come from individual experiments. Figure 4 assigns mean ± SD (N = 3) to FPH-5 panels a and b, but identifies FPV-70 panels c and d as individual data points. Table S1 contains individual experimental results; its I and II suffixes designate biological repetitions for other dated rows, not a biological triplicate count for the two selected unsuffixed rows.",
+      "locator": "Section 2.6, Statistics; Figure 4 caption; Table S1 caption and first footnote",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life12091309",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "Section 3.2 reports dry biomass concentration ρ = 3.4 ± 0.07 g dw L−1 on day 5 in FPH-5. Actual Figure 4a identifies the only day-5 trajectory by the 05/08/20 legend label; its panels include visible error bars and the caption states mean ± SD (N = 3). Table S1 lists that dated run at 5 days but gives Pfin 3.31 g dw L−1. These are preserved as separately attributed source quantities; their numeric disagreement or difference in operational basis is not repaired from the graph or starting concentration.",
+      "locator": "Section 3.2, Batch Cultivation Mode, second prose paragraph (sec3dot2-life-12-01309); actual Figure 4a and caption; Table S1, FPH-5 row 05/08/20",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life12091309",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "Section 3.2 reports the highest FPV-70 dry biomass concentration ρ = 2.8 g dw L−1 at 30–32 °C and 1.5–3% CO2 in 9 days. Figure 4c identifies this treatment by its legend and presents individual points. The Table S1 row with matching duration and treatment is 14/09/20, where Pfin is 2.53 g dw L−1. No numerical uncertainty is attached to the selected prose value, and no interval is digitized. The distinct Pfin literal is preserved separately without assuming a net-increase correction. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+      "locator": "Section 3.2, Batch Cultivation Mode, third prose paragraph (sec3dot2-life-12-01309); actual Figure 4c and caption; Table S1, FPV-70 row 14/09/20; section 3.4, sole prose paragraph; Figure 6 caption, September date pair",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9506280.1/life-12-01309-s001.zip",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "Table S1 gives the FPH-5 experiment 05/08/20 a Pfin value of 3.31 g dw L−1 at total cultivation time 5 d; the row also records starting concentration 0.15 g dw L−1, CO2 1.5–2%, and temperature 30–32 °C. The selected structured endpoint is the printed Pfin value, not a subtraction, reconstructed dry mass or replacement of the main-text ρ = 3.4 ± 0.07.",
+      "locator": "TablesS1,S2,S3.pdf, page 1, Table S1, FPH-5 row 05/08/20, Pfin and ttotal columns",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9506280.1/life-12-01309-s001.zip",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "Table S1 gives the FPV-70 experiment 14/09/20 a Pfin value of 2.53 g dw L−1 at total cultivation time 9 d; the row also records starting concentration 0.27 g dw L−1, CO2 1.5–3%, and temperature 30–32 °C. The selected structured endpoint is the printed Pfin value. Its relation to the main-text ρ = 2.8 g dw L−1 remains unresolved; no starting-concentration subtraction is made. The printed Pfin label does not resolve the distinct day-count accounts. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+      "locator": "TablesS1,S2,S3.pdf, page 1, Table S1, FPV-70 row 14/09/20, Pfin and ttotal columns; section 3.4, sole prose paragraph; Figure 6 caption, September date pair",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life12091309",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "The paper reports actual transfers between FPH-5 and FPV-70. Figure 6 specifically links 11/09/20 to 14/09/20 and 14/05/21 II to 18/05/21. Its arrows and caption identify separate transfer lineages. The selected FPH-5 day-5 05/08/20 batch is not the donor identified for the selected September FPV-70 run. Figure 6 total-mass outcomes and source fold increases are excluded from these concentration comparisons rather than mixed into a purported matched donor-recipient pair. Its September chronology remains relevant to the selected FPV-70 run. Section 3.2/Figure 4c gives the day-9 observation and Table S1 reports 9 d for 14/09/20. Section 3.4 instead describes the September transfer on day 3, subsequent accumulation over 10 days and a 13-day cycle; Figure 6 identifies its FPV-70 run as 14/09/20. The source does not reconcile these day-count accounts. The day-9 observation and tabulated duration are retained without asserting that day 9 necessarily ends the dated pilot run.",
+      "locator": "Section 3.4, sole prose paragraph; actual Figure 6a and caption; Table S1 dated rows",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life12091309",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "The article presents observed batch cultures at both reactor scales, but the selected 05/08/20 FPH-5 and 14/09/20 FPV-70 arms differ in irradiation, CO2 range, gas-air delivery, geometry, starting concentration, sampling time and replication presentation. Table S1 provides individual runs, while the main text gives a mean ± SD for the smaller-vessel endpoint. Neither a matched scale-only comparison nor statistical equivalence of these selected outcomes is established. This record retains scale context with two separate source-location-specific endpoint pairs.",
+      "locator": "Sections 2.3–2.6; section 3.2; Figure 4 caption; Table S1 selected dated rows; Figure 6 caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.mdpi.com/2075-1729/12/9/1309",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "The article permissions attribute copyright to the authors, 2022, and explicitly link the Creative Commons Attribution 4.0 licence. The NLM open-access object metadata identifies the same DOI, an open-access non-manuscript article, and CC BY. No source snapshot or adapted figure is included in this record.",
+      "locator": "Article permissions block; PMC9506280.1 XML front/article-meta/permissions",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life12091309",
+      "title": "Gabrielyan et al. (2022). Cultivation of Chlorella sorokiniana IPPAS C-1 in Flat-Panel Photobioreactors: From a Laboratory to a Pilot Scale",
+      "claim": "Methods section 2.3 states that 250 mL of preceding-stage culture is diluted for the FPH-5 second stage. Section 3.4 separately identifies 250 mL at the beginning of its two illustrated transfer cycles. The 250-mL amount is the source general second-stage inoculation protocol; an individually measured dose for the selected 05/08/20 run is not reported. It is not a working volume and is not added to another volume.",
+      "locator": "Section 2.3, third prose paragraph, opening sentence; section 3.4, sole prose paragraph, opening sentences",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "fph5-batch-05-08-20",
+      "reason": "Working and final broth volumes for the selected dated FPH batch remain unresolved. The 250-mL general protocol inoculum is now separately typed, but an individually measured dose for 05/08/20 is not established; no medium amount or volume sum is inferred."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "fpv70-batch-14-09-20",
+      "reason": "Nominal vessel capacity, separate absolute inoculum amount and final broth volume are not established from the explicit 70-L working volume."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The relation between main-text ρ and Table S1 Pfin is unresolved despite the Methods final-concentration definition. Retain OD-to-dry-weight calculation status, technical versus biological replication limits and missing numeric uncertainty for individual runs. The printed final-concentration label does not reconcile the differing pilot day-count accounts."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The selected dates are not the direct Figure 6 donor-recipient pair; timing, illumination, CO2, delivery, geometry, initial concentration and uncertainty presentation differ. Matched scale-only and statistical comparability remain unestablished. Section 3.4/Figure 6 and section 3.2/Table S1 give unreconciled September timing accounts; no final-harvest convention is chosen."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only external PISCES resource was identified for this strain and selected cultivation context."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T11:12:50Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate IPPAS C-1 batch cultivation scale context",
+      "history_file": "history/records/chlorella-sorokiniana-ippas-c1-batch-scale-context/2026-12-13T111250Z-codex-discover-yeast-fungal-7c1bce.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T11:25:34Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Preserve IPPAS C-1 protocol inoculum and timing accounts",
+      "history_file": "history/records/chlorella-sorokiniana-ippas-c1-batch-scale-context/2026-12-13T112534Z-codex-researcher-57b9e7.yaml"
+    }
+  ]
+}
