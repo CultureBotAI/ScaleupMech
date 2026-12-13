@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/l-edodes-m3102-biomass-scale-context.yaml",
+    "slug": "l-edodes-m3102-biomass-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T203329Z-codex-review-yanglinensis-624f25",
+    "timestamp": "2026-12-13T20:33:29Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-review-yanglinensis",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add cultivation-scale evidence for source-reported L. edodes M3102",
+      "details": "Retain the source L. edodes M3102 label in small-flask, seed-flask and semicontinuous reactor contexts. Eight volume observations preserve vessel, medium, working, inoculum and unresolved transfer-bottle roles; conflicting 5 L vessel wording is not substituted for actual 4 L working volume. The 5.09 g/L biomass result retains its 119 h reactor scope and is not paired with a fabricated flask endpoint. Explicit measurement gaps remain on both flask conditions. No cross-scale comparison is inferred. Scientific authorship is attributed to codex-review-yanglinensis; root operates the native writer. The accepted independent private assessment is review-m3102-measurement-gaps-resolved.json. Native structural validation and later canonical scientific review remain separate."
+    }
+  ]
+}
