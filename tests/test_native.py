@@ -565,6 +565,24 @@ def test_pin_and_installed_dependency_share_revision():
     )
 
 
+def test_native_ci_budget_covers_observed_full_history_replay():
+    """Keep the known successful history workload from starving later gates."""
+    import yaml
+
+    root = Path(__file__).resolve().parents[1]
+    workflow = yaml.load(
+        (root / ".github/workflows/validate-strict.yaml").read_text(), Loader=yaml.BaseLoader
+    )
+    job = workflow["jobs"]["validate-strict"]
+    # Issue #75, job 151253497071: 108 bases took 21:49:58–22:04:25 UTC.
+    # Reserve five minutes for setup, native checks, governance and runner variance.
+    observed_replay_seconds = 14 * 60 + 27
+    remaining_gate_reserve_seconds = 5 * 60
+    assert int(job["timeout-minutes"]) * 60 >= (
+        observed_replay_seconds + remaining_gate_reserve_seconds
+    )
+
+
 @pytest.mark.parametrize("relative", ["data", "data/scale_transfers", "history"])
 @pytest.mark.parametrize("external", [False, True])
 def test_symlinked_inventory_and_history_roots_are_rejected(tmp_path, relative, external):
