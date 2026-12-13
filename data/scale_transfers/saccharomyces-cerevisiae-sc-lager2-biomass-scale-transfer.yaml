@@ -13,6 +13,12 @@
         "claim": "The authors report Saccharomyces cerevisiae SC-Lager2 from the institutional microbial collection at Universidad de las Américas and describe it as a lager-type isolate. They report ITS accession PV582135 and discuss sequence similarity and placement near S. bayanus/pastorianus as well as S. cerevisiae. The reported organism/strain label is retained without independently resolving that phylogenetic interpretation, assigning a different species or treating the sequence accession as a strain-collection identifier.",
         "locator": "Sections 2.1, 2.2 final paragraph and 3.2; original PDF pages 2–3 and 6–7",
         "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://www.ncbi.nlm.nih.gov/nuccore/PV582135.1",
+        "title": "NCBI nucleotide record PV582135.1; ESummary UID 2966092226",
+        "claim": "The public NCBI ESummary for PV582135.1 reports Saccharomyces cerevisiae and the isolate label LVB in its title and isolate qualifier. This differs from the paper’s reported SC-Lager2 label. The response confirms the sequence accession but does not establish that SC-Lager2 and LVB are synonyms, identify a culture-collection deposit, or resolve the paper’s molecular-identification discussion. The paper’s organism and strain label are retained.",
+        "locator": "NCBI ESummary db=nuccore, UID 2966092226: accessionversion, organism, title, subtype and subname; accessed 13 December 2026; original response SHA256 dc2d6944665511f4c360d7f44e0f55a4a94829ba93c9553e4548847e55b67802"
       }
     ]
   },
@@ -705,7 +711,7 @@
   ],
   "pisces_links": [],
   "limitations": [
-    "The source identifies S. cerevisiae SC-Lager2 while discussing ITS similarity/placement near S. bayanus/pastorianus. The reported label is retained without independent taxonomic resolution. PV582135 is a source-reported sequence accession, not an assigned collection identifier; its external record was not verified.",
+    "The paper identifies S. cerevisiae SC-Lager2 while discussing ITS similarity/placement near S. bayanus/pastorianus. Its reported label and sequence accession PV582135 are preserved. The external NCBI PV582135.1 response reports S. cerevisiae isolate LVB; the relationship between the two isolate labels remains unresolved. A matching sequence accession does not establish a synonym or culture-collection deposit, and no independent taxonomic reassignment is made.",
     "The low-cost laboratory vessel is explicitly 2 L with 1.4 L working volume. Figure 4 explicitly identifies 83-liter pilot capacity, while Discussion once refers to 58 L validations. Neither a 58 L working-volume interpretation nor a correction to that wording is inferred. Initial medium, absolute inoculum and final broth amounts remain unreported in the inspected main source.",
     "The synthetic arm’s 0.5 L Figure 2 label and 500 mL Section 3.6 label do not establish a volume role. The alternative-medium flask’s 1.4 L working volume, 2 L capacity and operating protocol are not assigned to the synthetic arm.",
     "The pilot experiments are described as duplicate validation but are individually reported as validations 1 and 2. Their 9.62 and 8.14 g·L−1 values are not pooled. Laboratory/analytical replication and numeric uncertainty for the retained dry-biomass endpoints are not specified unambiguously; Figure 1 n = 3 and SD belong to a different screening experiment.",
@@ -816,12 +822,18 @@
       "claim": "The article identifies Rodríguez and colleagues, publication 12 December 2025, Fermentation 11(12), 688 and DOI 10.3390/fermentation11120688. Its original first page credits the authors and states the Creative Commons Attribution 4.0 licence.",
       "locator": "Original PDF first page, bibliographic and copyright/licence blocks",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ncbi.nlm.nih.gov/nuccore/PV582135.1",
+      "title": "NCBI nucleotide record PV582135.1; ESummary UID 2966092226",
+      "claim": "The public NCBI ESummary for PV582135.1 reports Saccharomyces cerevisiae and the isolate label LVB in its title and isolate qualifier. This differs from the paper’s reported SC-Lager2 label. The response confirms the sequence accession but does not establish that SC-Lager2 and LVB are synonyms, identify a culture-collection deposit, or resolve the paper’s molecular-identification discussion. The paper’s organism and strain label are retained.",
+      "locator": "NCBI ESummary db=nuccore, UID 2966092226: accessionversion, organism, title, subtype and subname; accessed 13 December 2026; original response SHA256 dc2d6944665511f4c360d7f44e0f55a4a94829ba93c9553e4548847e55b67802"
     }
   ],
   "research_gaps": [
     {
       "scope": "strain",
-      "reason": "The authors’ organism and strain label is preserved, but the molecular-identification discussion is not independently resolved and the source-reported sequence accession is not externally validated."
+      "reason": "The paper’s organism and strain label are preserved. External NCBI metadata for the reported sequence accession PV582135.1 identifies isolate LVB, leaving its relationship to SC-Lager2 and the paper’s molecular-identification interpretation unresolved. No strain-label synonym, collection identifier or taxonomic reassignment is inferred."
     },
     {
       "scope": "volumes",
@@ -867,6 +879,13 @@
       "action": "CREATE",
       "summary": "Curate SC-Lager2 laboratory and pilot biomass observations",
       "history_file": "history/records/saccharomyces-cerevisiae-sc-lager2-biomass-scale-transfer/2026-12-13T122508Z-codex-review-yanglinensis-770c3e.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T12:36:37Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Document the unresolved SC-Lager2 accession isolate label",
+      "history_file": "history/records/saccharomyces-cerevisiae-sc-lager2-biomass-scale-transfer/2026-12-13T123637Z-codex-researcher-263e19.yaml"
     }
   ]
 }
