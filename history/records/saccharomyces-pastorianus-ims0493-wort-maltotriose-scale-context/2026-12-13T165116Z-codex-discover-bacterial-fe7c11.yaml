@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-pastorianus-ims0493-wort-maltotriose-scale-context.yaml",
+    "slug": "saccharomyces-pastorianus-ims0493-wort-maltotriose-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T165116Z-codex-discover-bacterial-fe7c11",
+    "timestamp": "2026-12-13T16:51:16Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate IMS0493 maltotriose scale context",
+      "details": "Retain four actual focal and parental cultures, eight separate nominal/initial-wort volumes and two source-calculated relative maltotriose reductions. Each contextual comparison uses its explicit same-scale CBS1483 reference, preserving standardized-beer scope, source pitching conflict and unresolved endpoint clocks. A five-field private correction distinguishes documented differences from pilot-only zinc and sampling reporting, preserving all ten complete quantities. Bacterial authored the science; fungal independently assessed the retained primary and exact correction; root executes CREATE."
+    }
+  ]
+}
