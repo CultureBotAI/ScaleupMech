@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/pichia-pastoris-bsy10dku70-cfe-scale-context.yaml",
+    "slug": "pichia-pastoris-bsy10dku70-cfe-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T122507Z-codex-discover-yeast-fungal-6ebc7e",
+    "timestamp": "2026-12-13T12:25:07Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Pichia CFE relative-activity scale context",
+      "details": "Retain two actual 24-hour source-calculated relative activities with their modified-YPD reference, eight distinct volume quantities, changed media and controls, and unresolved printed calculation and replication limits."
+    }
+  ]
+}
