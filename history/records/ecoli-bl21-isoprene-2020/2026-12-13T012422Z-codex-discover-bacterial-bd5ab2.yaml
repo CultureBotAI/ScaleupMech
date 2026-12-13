@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/ecoli-bl21-isoprene-2020.yaml",
+    "slug": "ecoli-bl21-isoprene-2020"
+  },
+  "session": {
+    "id": "2026-12-13T012422Z-codex-discover-bacterial-bd5ab2",
+    "timestamp": "2026-12-13T01:24:22Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate BL21 isoprene transfer from 5 L to 300 L",
+      "details": "Read Lee et al. 2020 primary full text and Table 3; preserve strain construct, nominal volumes, Pmax uncertainty, culture-time differences and conflicting source reports."
+    }
+  ]
+}
