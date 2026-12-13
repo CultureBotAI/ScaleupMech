@@ -1,0 +1,829 @@
+{
+  "id": "ScaleupMech:candida-glabrata-4h2-pyruvic-acid-scale-transfer",
+  "name": "Candida glabrata 4H2 pyruvic acid production in 5- and 50-L bioreactors",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Observed batch scale transfer of Candida glabrata 4H2 using spray-dried spent yeast cells as the seed-medium nitrogen source. The source explicitly distinguishes 5- and 50-L vessels from working volumes of 3 and 30 L. The optimized 5-L batch and 50-L scale-up report pyruvic acid titers of 63.4 and 65.1 g/L over different source-reported periods of 70 and 95 h; source-calculated yield, productivity and biomass remain distinct from observed product concentration.",
+  "organism": {
+    "reported_name": "Candida glabrata",
+    "strain_label": "4H2",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+        "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+        "claim": "The producing strain is Candida glabrata 4H2, a pyruvic-acid-overproducing mutant auxotrophic for thiamine, biotin, pyridoxine and nicotinic acid. It was derived from C. glabrata CCTCC M202019 by ARTP- and EMS-based mutagenesis; the collection identifier belongs to the parent strain.",
+        "locator": "Materials and methods: Microorganisms",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Observed production of pyruvic acid by a multi-vitamin-auxotrophic yeast mutant. Spent yeast powder supplies nitrogen during seed preparation; this record does not recast it as a bulk production-broth feed. The paired conditions are the optimized spent-yeast-seed 5-L process and its 50-L scale-up, not the earlier unoptimized, soy-peptone or shake-flask comparisons.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+        "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+        "claim": "The producing strain is Candida glabrata 4H2, a pyruvic-acid-overproducing mutant auxotrophic for thiamine, biotin, pyridoxine and nicotinic acid. It was derived from C. glabrata CCTCC M202019 by ARTP- and EMS-based mutagenesis; the collection identifier belongs to the parent strain.",
+        "locator": "Materials and methods: Microorganisms",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+        "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+        "claim": "Spray-dried spent yeast cell powder replaces soy peptone as the nitrogen source of seed medium. The 5-L optimization uses 30 g/L powder in the seed medium; Table 3 identifies the seed nitrogen source as spent yeast cell dry powder for both selected fermenter columns.",
+        "locator": "Materials and methods: Preparation of spent yeast cell dry powder; Results: Optimization of the medium formula to promote the pyruvic acid production, first paragraph; Table 3 column headings; Abstract",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+        "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+        "claim": "The 50-L scale-up Results explicitly compare with the 5-L bioreactor, reporting increased titer and yield but decreased productivity. Table 3 provides the paired spent-yeast-cell-dry-powder columns and their fermentation periods, 70 h and 95 h.",
+        "locator": "Results and discussion: Scale-up of pyruvic acid production in a 50 L fermenter, first paragraph; Table 3, spent yeast cell dry powder by 5 L and 50 L bioreactor columns",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "batch-5l",
+      "name": "5-L bioreactor, 3-L working volume, spent-yeast seed nitrogen",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Batch cultivation at 30 °C, pH automatically controlled at 5.5 using 8 M NaOH, 500 rpm and 1.5 vvm; inoculation size 10% (v/v). This is the optimized production-medium condition with spent-yeast powder in the seed medium, associated with the 70-h Table 3 column.",
+      "strain_context": {
+        "summary": "4H2 is the source-reported four-vitamin-auxotrophic mutant derived from the parental CCTCC M202019 strain; the parent collection identifier is not assigned to 4H2.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "The producing strain is Candida glabrata 4H2, a pyruvic-acid-overproducing mutant auxotrophic for thiamine, biotin, pyridoxine and nicotinic acid. It was derived from C. glabrata CCTCC M202019 by ARTP- and EMS-based mutagenesis; the collection identifier belongs to the parent strain.",
+            "locator": "Materials and methods: Microorganisms",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Source-labelled bioreactor capacity, separately distinguished from its reported working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+                "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+                "claim": "Methods explicitly identifies the 5-L bioreactor and a 3-L working volume.",
+                "locator": "Materials and methods: Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor, first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "3",
+            "qualifier": "REPORTED",
+            "value": 3,
+            "unit": "L",
+            "basis": "Explicit source-reported working volume; not calculated from seed or medium components.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+                "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+                "claim": "Methods explicitly identifies the 5-L bioreactor and a 3-L working volume.",
+                "locator": "Materials and methods: Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor, first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Production medium initially contains 120 g/L glucose, phosphate, sodium acetate, urea, magnesium salt, trace-element mixture and four-vitamin mixture. The 5-L optimization selected 15 mL/L vitamin mixture and source-labelled Mg2+ at 1.2 g/L. Seed nitrogen is spray-dried spent yeast powder, selected at 30 g/L in the 5-L optimization, rather than soy peptone. The Mg2+ label is not converted to a salt concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "Initial production medium contains glucose, magnesium sulfate heptahydrate, phosphate, sodium acetate, urea, trace elements and a vitamin mixture. The 5-L optimization selects 15 mL/L vitamin mixture and a source-labelled Mg2+ addition of 1.2 g/L. Methods describes 50-L scale-up as based on the 5-L process.",
+            "locator": "Materials and methods: Medium and culture conditions; Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor; Results: Optimization of the medium formula to promote the pyruvic acid production; Table 2, 1.2-g/L row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "Spray-dried spent yeast cell powder replaces soy peptone as the nitrogen source of seed medium. The 5-L optimization uses 30 g/L powder in the seed medium; Table 3 identifies the seed nitrogen source as spent yeast cell dry powder for both selected fermenter columns.",
+            "locator": "Materials and methods: Preparation of spent yeast cell dry powder; Results: Optimization of the medium formula to promote the pyruvic acid production, first paragraph; Table 3 column headings; Abstract",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "The producing strain is Candida glabrata 4H2, a pyruvic-acid-overproducing mutant auxotrophic for thiamine, biotin, pyridoxine and nicotinic acid. It was derived from C. glabrata CCTCC M202019 by ARTP- and EMS-based mutagenesis; the collection identifier belongs to the parent strain.",
+          "locator": "Materials and methods: Microorganisms",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "Methods explicitly identifies the 5-L bioreactor and a 3-L working volume.",
+          "locator": "Materials and methods: Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "The source reports the temperature, pH, inoculation and scale-specific agitation/aeration setup; 50-L cultivation also controls pressure and uses a staged schedule.",
+          "locator": "Materials and methods: Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor; Figure 5 caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "Spray-dried spent yeast cell powder replaces soy peptone as the nitrogen source of seed medium. The 5-L optimization uses 30 g/L powder in the seed medium; Table 3 identifies the seed nitrogen source as spent yeast cell dry powder for both selected fermenter columns.",
+          "locator": "Materials and methods: Preparation of spent yeast cell dry powder; Results: Optimization of the medium formula to promote the pyruvic acid production, first paragraph; Table 3 column headings; Abstract",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "Initial production medium contains glucose, magnesium sulfate heptahydrate, phosphate, sodium acetate, urea, trace elements and a vitamin mixture. The 5-L optimization selects 15 mL/L vitamin mixture and a source-labelled Mg2+ addition of 1.2 g/L. Methods describes 50-L scale-up as based on the 5-L process.",
+          "locator": "Materials and methods: Medium and culture conditions; Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor; Results: Optimization of the medium formula to promote the pyruvic acid production; Table 2, 1.2-g/L row",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "batch-50l",
+      "name": "50-L bioreactor, 30-L working volume, spent-yeast seed nitrogen",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Scale-up batch uses the 5-L temperature and pH setup (30 °C and pH 5.5) and 0.035 MPa pressure. Methods reduces nominal aeration to 1.0 vvm and gives staged agitation/airflow: 0–4 h, 200 rpm and 10 L/min; 4–8 h, 300 rpm and 20 L/min; 8–60 h, 400 rpm and 30 L/min; 60–95 h, 500 rpm and 30 L/min. Figure 5 repeats this schedule, while Results places the late agitation increase at 72 h; that discrepancy is unresolved. Table 3 reports a 95-h fermentation period. The separately described 200-mL seed-flask medium is not a production-vessel volume.",
+      "strain_context": {
+        "summary": "4H2 is the source-reported four-vitamin-auxotrophic mutant derived from the parental CCTCC M202019 strain; the parent collection identifier is not assigned to 4H2.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "The producing strain is Candida glabrata 4H2, a pyruvic-acid-overproducing mutant auxotrophic for thiamine, biotin, pyridoxine and nicotinic acid. It was derived from C. glabrata CCTCC M202019 by ARTP- and EMS-based mutagenesis; the collection identifier belongs to the parent strain.",
+            "locator": "Materials and methods: Microorganisms",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "L",
+            "basis": "Source-labelled bioreactor capacity, separately distinguished from its reported working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+                "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+                "claim": "Methods explicitly identifies the 50-L bioreactor and a 30-L working volume.",
+                "locator": "Materials and methods: Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor, second paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "30",
+            "qualifier": "REPORTED",
+            "value": 30,
+            "unit": "L",
+            "basis": "Explicit source-reported working volume; not calculated from seed or medium components.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+                "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+                "claim": "Methods explicitly identifies the 50-L bioreactor and a 30-L working volume.",
+                "locator": "Materials and methods: Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor, second paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Production medium initially contains 120 g/L glucose, phosphate, sodium acetate, urea, magnesium salt, trace-element mixture and four-vitamin mixture. The 5-L optimization selected 15 mL/L vitamin mixture and source-labelled Mg2+ at 1.2 g/L. Seed nitrogen is spray-dried spent yeast powder, selected at 30 g/L in the 5-L optimization, rather than soy peptone. The Mg2+ label is not converted to a salt concentration. The 50-L culture is described as based on the 5-L process and Table 3 names spent yeast powder as its seed nitrogen source, but the full optimized recipe is not independently repeated for that scale.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "Initial production medium contains glucose, magnesium sulfate heptahydrate, phosphate, sodium acetate, urea, trace elements and a vitamin mixture. The 5-L optimization selects 15 mL/L vitamin mixture and a source-labelled Mg2+ addition of 1.2 g/L. Methods describes 50-L scale-up as based on the 5-L process.",
+            "locator": "Materials and methods: Medium and culture conditions; Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor; Results: Optimization of the medium formula to promote the pyruvic acid production; Table 2, 1.2-g/L row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "Spray-dried spent yeast cell powder replaces soy peptone as the nitrogen source of seed medium. The 5-L optimization uses 30 g/L powder in the seed medium; Table 3 identifies the seed nitrogen source as spent yeast cell dry powder for both selected fermenter columns.",
+            "locator": "Materials and methods: Preparation of spent yeast cell dry powder; Results: Optimization of the medium formula to promote the pyruvic acid production, first paragraph; Table 3 column headings; Abstract",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "The producing strain is Candida glabrata 4H2, a pyruvic-acid-overproducing mutant auxotrophic for thiamine, biotin, pyridoxine and nicotinic acid. It was derived from C. glabrata CCTCC M202019 by ARTP- and EMS-based mutagenesis; the collection identifier belongs to the parent strain.",
+          "locator": "Materials and methods: Microorganisms",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "Methods explicitly identifies the 50-L bioreactor and a 30-L working volume.",
+          "locator": "Materials and methods: Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor, second paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "The source reports the temperature, pH, inoculation and scale-specific agitation/aeration setup; 50-L cultivation also controls pressure and uses a staged schedule.",
+          "locator": "Materials and methods: Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor; Figure 5 caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "Spray-dried spent yeast cell powder replaces soy peptone as the nitrogen source of seed medium. The 5-L optimization uses 30 g/L powder in the seed medium; Table 3 identifies the seed nitrogen source as spent yeast cell dry powder for both selected fermenter columns.",
+          "locator": "Materials and methods: Preparation of spent yeast cell dry powder; Results: Optimization of the medium formula to promote the pyruvic acid production, first paragraph; Table 3 column headings; Abstract",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "Initial production medium contains glucose, magnesium sulfate heptahydrate, phosphate, sodium acetate, urea, trace elements and a vitamin mixture. The 5-L optimization selects 15 mL/L vitamin mixture and a source-labelled Mg2+ addition of 1.2 g/L. Methods describes 50-L scale-up as based on the 5-L process.",
+          "locator": "Materials and methods: Medium and culture conditions; Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor; Results: Optimization of the medium formula to promote the pyruvic acid production; Table 2, 1.2-g/L row",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "Methods and the Figure 5 caption place the final increase to 500 rpm at 60 h, whereas the 50-L Results describes increasing stirring speed at 72 h. Both source statements are retained as an unresolved timing discrepancy.",
+          "locator": "Materials and methods: Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor, final sentence; Figure 5 caption; Results and discussion: Scale-up of pyruvic acid production in a 50 L fermenter, first paragraph",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "pyruvic-acid-titer-5l",
+      "condition_id": "batch-5l",
+      "endpoint": "TITER",
+      "name": "Pyruvic acid concentration",
+      "quantity": {
+        "reported_value": "63.4",
+        "qualifier": "REPORTED",
+        "value": 63.4,
+        "unit": "g/L",
+        "basis": "Pyruvic acid concentration in fermentation broth, measured by HPLC. Table 3 row is Pyruvic acid production (g/L).",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "The source reports 63.4 g/L for pyruvic acid concentration in the selected 5-L spent-yeast-seed condition.",
+            "locator": "Table 3, Spent yeast cell dry powder by 5 L bioreactor column, Pyruvic acid production row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "Pyruvic acid in fermentation broth is measured by HPLC. Glucose content is measured by a glucose-lactic acid biosensor analyzer. Dry cell weight is calculated from OD660 using the source equation DCW = 0.23 × OD660.",
+            "locator": "Materials and methods: Analytical method",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 3 reports a fermentation period of 70 h for this spent-yeast-seed batch. This differs from the other scale and is not a common-time comparison. No uncertainty or replicate count is supplied for this numerical summary."
+    },
+    {
+      "measurement_id": "pyruvic-acid-yield-5l",
+      "condition_id": "batch-5l",
+      "endpoint": "YIELD",
+      "name": "Yield of pyruvic acid on glucose",
+      "quantity": {
+        "reported_value": "0.59",
+        "qualifier": "REPORTED",
+        "value": 0.59,
+        "unit": "g/g",
+        "basis": "Source-reported mass yield labelled Yield of pyruvic acids on glucose (g/g). Glucose is the named denominator substrate, but the table and analytical method do not specify a calculation formula or consumed-versus-supplied glucose accounting. The literal is not recalculated from other table rows.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "The source reports 0.59 g/g for yield of pyruvic acid on glucose in the selected 5-L spent-yeast-seed condition.",
+            "locator": "Table 3, Spent yeast cell dry powder by 5 L bioreactor column, Yield of pyruvic acids on glucose row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "Pyruvic acid in fermentation broth is measured by HPLC. Glucose content is measured by a glucose-lactic acid biosensor analyzer. Dry cell weight is calculated from OD660 using the source equation DCW = 0.23 × OD660.",
+            "locator": "Materials and methods: Analytical method",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 3 reports a fermentation period of 70 h for this spent-yeast-seed batch. This differs from the other scale and is not a common-time comparison. No uncertainty or replicate count is supplied for this numerical summary."
+    },
+    {
+      "measurement_id": "pyruvic-acid-productivity-5l",
+      "condition_id": "batch-5l",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Pyruvic acid volumetric productivity",
+      "quantity": {
+        "reported_value": "0.91",
+        "qualifier": "REPORTED",
+        "value": 0.91,
+        "unit": "g/L/h",
+        "basis": "Source-reported pyruvic acid productivity per litre per hour for the batch summarized in Table 3. The source supplies the productivity and fermentation period separately; no rate is recalculated and no unstated instantaneous-rate definition is supplied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "The source reports 0.91 g/L/h for pyruvic acid volumetric productivity in the selected 5-L spent-yeast-seed condition.",
+            "locator": "Table 3, Spent yeast cell dry powder by 5 L bioreactor column, Pyruvic acids productivity row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "Pyruvic acid in fermentation broth is measured by HPLC. Glucose content is measured by a glucose-lactic acid biosensor analyzer. Dry cell weight is calculated from OD660 using the source equation DCW = 0.23 × OD660.",
+            "locator": "Materials and methods: Analytical method",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 3 reports a fermentation period of 70 h for this spent-yeast-seed batch. This differs from the other scale and is not a common-time comparison. No uncertainty or replicate count is supplied for this numerical summary."
+    },
+    {
+      "measurement_id": "glucose-consumption-5l",
+      "condition_id": "batch-5l",
+      "endpoint": "OTHER",
+      "name": "Glucose consumption",
+      "quantity": {
+        "reported_value": "113",
+        "qualifier": "REPORTED",
+        "value": 113,
+        "unit": "g/L",
+        "basis": "Source-reported glucose consumption normalized per litre over the reported batch. This is a consumption summary derived from glucose observations, not an endpoint residual-glucose concentration; the source does not provide a calculation formula.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "The source reports 113 g/L for glucose consumption in the selected 5-L spent-yeast-seed condition.",
+            "locator": "Table 3, Spent yeast cell dry powder by 5 L bioreactor column, Glucose consumption row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "Pyruvic acid in fermentation broth is measured by HPLC. Glucose content is measured by a glucose-lactic acid biosensor analyzer. Dry cell weight is calculated from OD660 using the source equation DCW = 0.23 × OD660.",
+            "locator": "Materials and methods: Analytical method",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 3 reports a fermentation period of 70 h for this spent-yeast-seed batch. This differs from the other scale and is not a common-time comparison. No uncertainty or replicate count is supplied for this numerical summary."
+    },
+    {
+      "measurement_id": "biomass-dcw-5l",
+      "condition_id": "batch-5l",
+      "endpoint": "BIOMASS",
+      "name": "Dry cell weight concentration",
+      "quantity": {
+        "reported_value": "19.7",
+        "qualifier": "REPORTED",
+        "value": 19.7,
+        "unit": "g/L",
+        "basis": "Source-calculated dry cell weight from OD660 using DCW = 0.23 × OD660; no curator reconstruction of OD or DCW.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "The source reports 19.7 g/L for dry cell weight concentration in the selected 5-L spent-yeast-seed condition.",
+            "locator": "Table 2, 1.2-g/L addition row, DCW column; Results: Optimization of the medium formula to promote the pyruvic acid production, Mg2+ paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "Pyruvic acid in fermentation broth is measured by HPLC. Glucose content is measured by a glucose-lactic acid biosensor analyzer. Dry cell weight is calculated from OD660 using the source equation DCW = 0.23 × OD660.",
+            "locator": "Materials and methods: Analytical method",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Optimized 5-L condition summary in Table 2. Table 3 identifies a 70-h fermentation period for the corresponding selected batch, but the exact biomass sampling instant is not separately specified. No uncertainty or replicate count is supplied for this numerical summary."
+    },
+    {
+      "measurement_id": "pyruvic-acid-titer-50l",
+      "condition_id": "batch-50l",
+      "endpoint": "TITER",
+      "name": "Pyruvic acid concentration",
+      "quantity": {
+        "reported_value": "65.1",
+        "qualifier": "REPORTED",
+        "value": 65.1,
+        "unit": "g/L",
+        "basis": "Pyruvic acid concentration in fermentation broth, measured by HPLC. Table 3 row is Pyruvic acid production (g/L).",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "The source reports 65.1 g/L for pyruvic acid concentration in the selected 50-L spent-yeast-seed condition.",
+            "locator": "Table 3, Spent yeast cell dry powder by 50 L bioreactor column, Pyruvic acid production row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "Pyruvic acid in fermentation broth is measured by HPLC. Glucose content is measured by a glucose-lactic acid biosensor analyzer. Dry cell weight is calculated from OD660 using the source equation DCW = 0.23 × OD660.",
+            "locator": "Materials and methods: Analytical method",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 3 reports a fermentation period of 95 h for this spent-yeast-seed batch. This differs from the other scale and is not a common-time comparison. No uncertainty or replicate count is supplied for this numerical summary."
+    },
+    {
+      "measurement_id": "pyruvic-acid-yield-50l",
+      "condition_id": "batch-50l",
+      "endpoint": "YIELD",
+      "name": "Yield of pyruvic acid on glucose",
+      "quantity": {
+        "reported_value": "0.61",
+        "qualifier": "REPORTED",
+        "value": 0.61,
+        "unit": "g/g",
+        "basis": "Source-reported mass yield labelled Yield of pyruvic acids on glucose (g/g). Glucose is the named denominator substrate, but the table and analytical method do not specify a calculation formula or consumed-versus-supplied glucose accounting. The literal is not recalculated from other table rows.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "The source reports 0.61 g/g for yield of pyruvic acid on glucose in the selected 50-L spent-yeast-seed condition.",
+            "locator": "Table 3, Spent yeast cell dry powder by 50 L bioreactor column, Yield of pyruvic acids on glucose row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "Pyruvic acid in fermentation broth is measured by HPLC. Glucose content is measured by a glucose-lactic acid biosensor analyzer. Dry cell weight is calculated from OD660 using the source equation DCW = 0.23 × OD660.",
+            "locator": "Materials and methods: Analytical method",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 3 reports a fermentation period of 95 h for this spent-yeast-seed batch. This differs from the other scale and is not a common-time comparison. No uncertainty or replicate count is supplied for this numerical summary."
+    },
+    {
+      "measurement_id": "pyruvic-acid-productivity-50l",
+      "condition_id": "batch-50l",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Pyruvic acid volumetric productivity",
+      "quantity": {
+        "reported_value": "0.69",
+        "qualifier": "REPORTED",
+        "value": 0.69,
+        "unit": "g/L/h",
+        "basis": "Source-reported pyruvic acid productivity per litre per hour for the batch summarized in Table 3. The source supplies the productivity and fermentation period separately; no rate is recalculated and no unstated instantaneous-rate definition is supplied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "The source reports 0.69 g/L/h for pyruvic acid volumetric productivity in the selected 50-L spent-yeast-seed condition.",
+            "locator": "Table 3, Spent yeast cell dry powder by 50 L bioreactor column, Pyruvic acids productivity row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "Pyruvic acid in fermentation broth is measured by HPLC. Glucose content is measured by a glucose-lactic acid biosensor analyzer. Dry cell weight is calculated from OD660 using the source equation DCW = 0.23 × OD660.",
+            "locator": "Materials and methods: Analytical method",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 3 reports a fermentation period of 95 h for this spent-yeast-seed batch. This differs from the other scale and is not a common-time comparison. No uncertainty or replicate count is supplied for this numerical summary."
+    },
+    {
+      "measurement_id": "glucose-consumption-50l",
+      "condition_id": "batch-50l",
+      "endpoint": "OTHER",
+      "name": "Glucose consumption",
+      "quantity": {
+        "reported_value": "107",
+        "qualifier": "REPORTED",
+        "value": 107,
+        "unit": "g/L",
+        "basis": "Source-reported glucose consumption normalized per litre over the reported batch. This is a consumption summary derived from glucose observations, not an endpoint residual-glucose concentration; the source does not provide a calculation formula.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "The source reports 107 g/L for glucose consumption in the selected 50-L spent-yeast-seed condition.",
+            "locator": "Table 3, Spent yeast cell dry powder by 50 L bioreactor column, Glucose consumption row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "Pyruvic acid in fermentation broth is measured by HPLC. Glucose content is measured by a glucose-lactic acid biosensor analyzer. Dry cell weight is calculated from OD660 using the source equation DCW = 0.23 × OD660.",
+            "locator": "Materials and methods: Analytical method",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 3 reports a fermentation period of 95 h for this spent-yeast-seed batch. This differs from the other scale and is not a common-time comparison. No uncertainty or replicate count is supplied for this numerical summary."
+    },
+    {
+      "measurement_id": "biomass-dcw-50l",
+      "condition_id": "batch-50l",
+      "endpoint": "BIOMASS",
+      "name": "Dry cell weight concentration",
+      "quantity": {
+        "reported_value": "17.7",
+        "qualifier": "REPORTED",
+        "value": 17.7,
+        "unit": "g/L",
+        "basis": "Source-calculated dry cell weight from OD660 using DCW = 0.23 × OD660; no curator reconstruction of OD or DCW.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "The source reports 17.7 g/L for dry cell weight concentration in the selected 50-L spent-yeast-seed condition.",
+            "locator": "Results: Scale-up of pyruvic acid production in a 50 L fermenter, first paragraph; Figure 5",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+            "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+            "claim": "Pyruvic acid in fermentation broth is measured by HPLC. Glucose content is measured by a glucose-lactic acid biosensor analyzer. Dry cell weight is calculated from OD660 using the source equation DCW = 0.23 × OD660.",
+            "locator": "Materials and methods: Analytical method",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Explicitly at the end of the 50-L fermentation in the Results; Table 3 reports a 95-h period. No uncertainty or replicate count is supplied for this numerical summary."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "pyruvic-acid-titer-5l-to-50l",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "batch-5l",
+        "batch-50l"
+      ],
+      "measurement_ids": [
+        "pyruvic-acid-titer-5l",
+        "pyruvic-acid-titer-50l"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The 50-L Results explicitly compares with the 5-L process, and Table 3 provides the two spent-yeast-cell-dry-powder seed-nitrogen columns for the same 4H2 strain. Both represent observed batches with the shared seed strategy and reported temperature/pH setup. Duration, pressure and agitation/aeration differ; comparability is the source's endpoint/process comparison and does not establish an isolated scale effect or equal-time outcome.",
+      "interpretation": "The authors report that pyruvic acid concentration increased on transfer from the optimized 5-L batch to the 50-L batch. The exact Table 3 values are preserved with their separate 70-h and 95-h batch contexts. No new ratio, difference, statistical significance or rate is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "The 50-L scale-up Results explicitly compare with the 5-L bioreactor, reporting increased titer and yield but decreased productivity. Table 3 provides the paired spent-yeast-cell-dry-powder columns and their fermentation periods, 70 h and 95 h.",
+          "locator": "Results and discussion: Scale-up of pyruvic acid production in a 50 L fermenter, first paragraph; Table 3, spent yeast cell dry powder by 5 L and 50 L bioreactor columns",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "The producing strain is Candida glabrata 4H2, a pyruvic-acid-overproducing mutant auxotrophic for thiamine, biotin, pyridoxine and nicotinic acid. It was derived from C. glabrata CCTCC M202019 by ARTP- and EMS-based mutagenesis; the collection identifier belongs to the parent strain.",
+          "locator": "Materials and methods: Microorganisms",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "Spray-dried spent yeast cell powder replaces soy peptone as the nitrogen source of seed medium. The 5-L optimization uses 30 g/L powder in the seed medium; Table 3 identifies the seed nitrogen source as spent yeast cell dry powder for both selected fermenter columns.",
+          "locator": "Materials and methods: Preparation of spent yeast cell dry powder; Results: Optimization of the medium formula to promote the pyruvic acid production, first paragraph; Table 3 column headings; Abstract",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "Methods and the Figure 5 caption place the final increase to 500 rpm at 60 h, whereas the 50-L Results describes increasing stirring speed at 72 h. Both source statements are retained as an unresolved timing discrepancy.",
+          "locator": "Materials and methods: Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor, final sentence; Figure 5 caption; Results and discussion: Scale-up of pyruvic acid production in a 50 L fermenter, first paragraph",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "pyruvic-acid-yield-5l-to-50l",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "batch-5l",
+        "batch-50l"
+      ],
+      "measurement_ids": [
+        "pyruvic-acid-yield-5l",
+        "pyruvic-acid-yield-50l"
+      ],
+      "endpoint": "YIELD",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The 50-L Results explicitly compares with the 5-L process, and Table 3 provides the two spent-yeast-cell-dry-powder seed-nitrogen columns for the same 4H2 strain. Both represent observed batches with the shared seed strategy and reported temperature/pH setup. Duration, pressure and agitation/aeration differ; comparability is the source's endpoint/process comparison and does not establish an isolated scale effect or equal-time outcome. The source identifies glucose as the yield substrate but leaves calculation and denominator accounting incompletely defined.",
+      "interpretation": "The authors report that yield of pyruvic acid on glucose increased on transfer from the optimized 5-L batch to the 50-L batch. The exact Table 3 values are preserved with their separate 70-h and 95-h batch contexts. No new ratio, difference, statistical significance or rate is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "The 50-L scale-up Results explicitly compare with the 5-L bioreactor, reporting increased titer and yield but decreased productivity. Table 3 provides the paired spent-yeast-cell-dry-powder columns and their fermentation periods, 70 h and 95 h.",
+          "locator": "Results and discussion: Scale-up of pyruvic acid production in a 50 L fermenter, first paragraph; Table 3, spent yeast cell dry powder by 5 L and 50 L bioreactor columns",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "The producing strain is Candida glabrata 4H2, a pyruvic-acid-overproducing mutant auxotrophic for thiamine, biotin, pyridoxine and nicotinic acid. It was derived from C. glabrata CCTCC M202019 by ARTP- and EMS-based mutagenesis; the collection identifier belongs to the parent strain.",
+          "locator": "Materials and methods: Microorganisms",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "Spray-dried spent yeast cell powder replaces soy peptone as the nitrogen source of seed medium. The 5-L optimization uses 30 g/L powder in the seed medium; Table 3 identifies the seed nitrogen source as spent yeast cell dry powder for both selected fermenter columns.",
+          "locator": "Materials and methods: Preparation of spent yeast cell dry powder; Results: Optimization of the medium formula to promote the pyruvic acid production, first paragraph; Table 3 column headings; Abstract",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "Methods and the Figure 5 caption place the final increase to 500 rpm at 60 h, whereas the 50-L Results describes increasing stirring speed at 72 h. Both source statements are retained as an unresolved timing discrepancy.",
+          "locator": "Materials and methods: Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor, final sentence; Figure 5 caption; Results and discussion: Scale-up of pyruvic acid production in a 50 L fermenter, first paragraph",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "pyruvic-acid-productivity-5l-to-50l",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "batch-5l",
+        "batch-50l"
+      ],
+      "measurement_ids": [
+        "pyruvic-acid-productivity-5l",
+        "pyruvic-acid-productivity-50l"
+      ],
+      "endpoint": "VOLUMETRIC_RATE",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The 50-L Results explicitly compares with the 5-L process, and Table 3 provides the two spent-yeast-cell-dry-powder seed-nitrogen columns for the same 4H2 strain. Both represent observed batches with the shared seed strategy and reported temperature/pH setup. Duration, pressure and agitation/aeration differ; comparability is the source's endpoint/process comparison and does not establish an isolated scale effect or equal-time outcome.",
+      "interpretation": "The authors report that pyruvic acid productivity decreased on transfer from the optimized 5-L batch to the 50-L batch. The exact Table 3 values are preserved with their separate 70-h and 95-h batch contexts. No new ratio, difference, statistical significance or rate is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "The 50-L scale-up Results explicitly compare with the 5-L bioreactor, reporting increased titer and yield but decreased productivity. Table 3 provides the paired spent-yeast-cell-dry-powder columns and their fermentation periods, 70 h and 95 h.",
+          "locator": "Results and discussion: Scale-up of pyruvic acid production in a 50 L fermenter, first paragraph; Table 3, spent yeast cell dry powder by 5 L and 50 L bioreactor columns",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "The producing strain is Candida glabrata 4H2, a pyruvic-acid-overproducing mutant auxotrophic for thiamine, biotin, pyridoxine and nicotinic acid. It was derived from C. glabrata CCTCC M202019 by ARTP- and EMS-based mutagenesis; the collection identifier belongs to the parent strain.",
+          "locator": "Materials and methods: Microorganisms",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "Spray-dried spent yeast cell powder replaces soy peptone as the nitrogen source of seed medium. The 5-L optimization uses 30 g/L powder in the seed medium; Table 3 identifies the seed nitrogen source as spent yeast cell dry powder for both selected fermenter columns.",
+          "locator": "Materials and methods: Preparation of spent yeast cell dry powder; Results: Optimization of the medium formula to promote the pyruvic acid production, first paragraph; Table 3 column headings; Abstract",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+          "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+          "claim": "Methods and the Figure 5 caption place the final increase to 500 rpm at 60 h, whereas the 50-L Results describes increasing stirring speed at 72 h. Both source statements are retained as an unresolved timing discrepancy.",
+          "locator": "Materials and methods: Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor, final sentence; Figure 5 caption; Results and discussion: Scale-up of pyruvic acid production in a 50 L fermenter, first paragraph",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "CCTCC M202019 identifies the parental strain in this source, not a verified collection accession for 4H2. The source species and mutant label are preserved without a taxonomy synonym or accession inference.",
+    "Spray-dried spent yeast cell powder is the seed-medium nitrogen source. The study does not establish addition of this powder as a feed to the selected production batches; suggestions for future powder feeding and fed-batch optimization are not observed conditions.",
+    "The 5-L and 50-L results are final-batch outcomes at different reported fermentation periods, 70 h and 95 h. No equal-time concentration comparison or isolated effect of vessel size is inferred.",
+    "The 50-L process changes pressure, agitation and aeration relative to the 5-L condition. Methods and Figure 5 give a 60-h final agitation transition, while the Results text says 72 h; the timing remains unresolved.",
+    "The basal medium recipe specifies MgSO4·7H2O, whereas the optimization text and Table 2 label the varied component Mg2+. The selected source-labelled 1.2 g/L is preserved without converting between salt and ion concentrations.",
+    "Table 3 labels the yield as pyruvic acids on glucose in g/g and separately reports glucose consumption. It does not provide a yield formula or explicitly define consumed-versus-supplied glucose accounting. The yield, consumption and productivity literals are transcribed independently and not reconciled by recalculation.",
+    "Dry cell weight is source-calculated from OD660 rather than independently measured gravimetrically in the stated analytical method. The 5-L 19.7-g/L biomass is the Table 2 optimized-condition summary; its precise sampling instant is not separately specified, while the 50-L 17.7-g/L biomass is explicitly at fermentation end.",
+    "Table 3 provides scalar values without uncertainty or replicate counts for the selected columns. Neither numerical uncertainty nor statistical significance of the cross-scale differences is inferred.",
+    "The source explicitly reports working volumes, but does not give separate initial-medium, absolute inoculum or final-broth volumes for both selected production conditions. Seed-flask medium volume and percentage inoculation are not converted into production-vessel volume observations.",
+    "The 50-L process is described as based on the 5-L process, but every optimized recipe concentration is not independently restated for 50 L. That limit is retained rather than assuming an independently documented identical recipe.",
+    "No PISCES resource or process/economic equivalence is inferred."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+      "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+      "claim": "The producing strain is Candida glabrata 4H2, a pyruvic-acid-overproducing mutant auxotrophic for thiamine, biotin, pyridoxine and nicotinic acid. It was derived from C. glabrata CCTCC M202019 by ARTP- and EMS-based mutagenesis; the collection identifier belongs to the parent strain.",
+      "locator": "Materials and methods: Microorganisms",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+      "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+      "claim": "Spray-dried spent yeast cell powder replaces soy peptone as the nitrogen source of seed medium. The 5-L optimization uses 30 g/L powder in the seed medium; Table 3 identifies the seed nitrogen source as spent yeast cell dry powder for both selected fermenter columns.",
+      "locator": "Materials and methods: Preparation of spent yeast cell dry powder; Results: Optimization of the medium formula to promote the pyruvic acid production, first paragraph; Table 3 column headings; Abstract",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+      "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+      "claim": "The 50-L scale-up Results explicitly compare with the 5-L bioreactor, reporting increased titer and yield but decreased productivity. Table 3 provides the paired spent-yeast-cell-dry-powder columns and their fermentation periods, 70 h and 95 h.",
+      "locator": "Results and discussion: Scale-up of pyruvic acid production in a 50 L fermenter, first paragraph; Table 3, spent yeast cell dry powder by 5 L and 50 L bioreactor columns",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+      "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+      "claim": "Pyruvic acid in fermentation broth is measured by HPLC. Glucose content is measured by a glucose-lactic acid biosensor analyzer. Dry cell weight is calculated from OD660 using the source equation DCW = 0.23 × OD660.",
+      "locator": "Materials and methods: Analytical method",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+      "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+      "claim": "Methods and the Figure 5 caption place the final increase to 500 rpm at 60 h, whereas the 50-L Results describes increasing stirring speed at 72 h. Both source statements are retained as an unresolved timing discrepancy.",
+      "locator": "Materials and methods: Scale-up biomass fermentation in a 5 L bioreactor and in a 50 L bioreactor, final sentence; Figure 5 caption; Results and discussion: Scale-up of pyruvic acid production in a 50 L fermenter, first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-022-00593-5",
+      "title": "Lu et al. (2022). Production of pyruvic acid with Candida glabrata using self-fermenting spent yeast cell dry powder as a seed nitrogen source",
+      "claim": "The article is licensed under Creative Commons Attribution 4.0, with copyright attributed to The Author(s) 2022.",
+      "locator": "Article permissions; publisher Rights and permissions; PDF first page",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "media",
+      "condition_id": "batch-50l",
+      "reason": "The source describes the 50-L process as based on the 5-L process but does not separately restate every optimized medium concentration."
+    },
+    {
+      "scope": "media",
+      "reason": "The basal recipe names MgSO4·7H2O while the varied optimization component is labelled Mg2+; the chemical concentration basis is unresolved and no conversion is made."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The yield denominator is identified as glucose, but consumed-versus-supplied accounting and the formulas used for yield and productivity are not explicitly defined; replicate counts and uncertainty are also not supplied for Table 3."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "batch-5l",
+      "reason": "Table 2 reports the optimized-condition DCW summary without separately stating its sampling instant; it is not asserted to be an independent gravimetric measurement or an exactly timed Table 3 endpoint."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Batches have different durations and changed operating controls; the source comparison is descriptive and the 60-h versus 72-h final agitation-transition timing remains unresolved."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified external PISCES resource match was established for this study."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T08:50:50Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Add Candida glabrata 4H2 pyruvic-acid scale transfer",
+      "history_file": "history/records/candida-glabrata-4h2-pyruvic-acid-scale-transfer/2026-12-13T085050Z-codex-discover-yeast-fungal-47e42b.yaml"
+    }
+  ]
+}
