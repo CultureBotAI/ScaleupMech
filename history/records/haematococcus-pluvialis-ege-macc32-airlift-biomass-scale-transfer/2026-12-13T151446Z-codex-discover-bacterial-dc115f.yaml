@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/haematococcus-pluvialis-ege-macc32-airlift-biomass-scale-transfer.yaml",
+    "slug": "haematococcus-pluvialis-ege-macc32-airlift-biomass-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T151446Z-codex-discover-bacterial-dc115f",
+    "timestamp": "2026-12-13T15:14:46Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate EGE MACC-32 airlift biomass scale transfer",
+      "details": "Add the independently reviewed bottle and constant-power-per-volume airlift pair with seven exact quantities and two observed directional comparisons. Preserve nominal versus working volumes, dry-weight versus calculated cell-number rate, medium and rate-window gaps, analytical-repeat limits and different light/aeration contexts. Retain the displayed CC BY-NC badge without inferring its version. Source analysis authored by codex-discover-bacterial, independently reviewed by codex-discover-yeast-fungal; root executes the native writer."
+    }
+  ]
+}
