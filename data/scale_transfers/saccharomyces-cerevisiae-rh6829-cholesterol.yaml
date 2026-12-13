@@ -215,7 +215,7 @@
         "reported-titer-increase-50l-vs-5l"
       ],
       "endpoint": "TITER",
-      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
       "comparability_basis": "The Results explicitly compare the glucose-fed 50-L fermentation with the 5-L reactor under the same conditions; Figure 5C and 5E identify the corresponding glucose-only feeding conditions and the same RH6829 strain. This is the authors' process comparison, not a claim that aeration, agitation, feed addition volume, working volume or media composition were independently shown identical. The 50-L M10-versus-M11 label inconsistency remains unresolved; Figure 5C names M10 for the glucose-only 5-L comparator.",
       "interpretation": "The source reports 302.72 mg/l in the 5-L glucose-fed culture and 330.11 mg/l in the 50-L glucose-fed culture, with an explicitly reported 9.05%higher titer. The 339.87 mg/l obtained with additional citric acid feeding in a separate 5-L condition is outside this transfer comparison. No new ratio or conversion is calculated.",
       "evidence": [
@@ -296,6 +296,13 @@
       "action": "EDIT",
       "summary": "Scope the M11 description to its reported fermentation arm",
       "history_file": "history/records/saccharomyces-cerevisiae-rh6829-cholesterol/2026-12-13T012810Z-codex-f2c5d9.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T13:18:55Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Align RH6829 comparison selector with the source-reported titer difference",
+      "history_file": "history/records/saccharomyces-cerevisiae-rh6829-cholesterol/2026-12-13T131855Z-codex-researcher-80e73b.yaml"
     }
   ]
 }
