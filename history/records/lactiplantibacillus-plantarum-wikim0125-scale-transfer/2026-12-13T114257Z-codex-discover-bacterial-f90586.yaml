@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/lactiplantibacillus-plantarum-wikim0125-scale-transfer.yaml",
+    "slug": "lactiplantibacillus-plantarum-wikim0125-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T114257Z-codex-discover-bacterial-f90586",
+    "timestamp": "2026-12-13T11:42:57Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate WiKim0125 pilot cultivation scale transfer",
+      "details": "Preserve source scale labels and initial-medium volumes, common 24-hour cell counts and lactic acid endpoints, qualitative comparison limits, PDF versus HTML licence versions, glucose discrepancy and preculture scope."
+    }
+  ]
+}
