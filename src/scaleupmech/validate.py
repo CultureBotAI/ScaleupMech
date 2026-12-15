@@ -18,6 +18,16 @@ from linkml.generators.jsonschemagen import JsonSchemaGenerator
 class StrictLoader(yaml.SafeLoader):
     """Reject duplicate keys and retain timestamp strings for schema validation."""
 
+    def resolve(self, kind, value, implicit):
+        tag = super().resolve(kind, value, implicit)
+        if tag == "tag:scaleupmech:quantity-number":
+            if implicit[0] and re.fullmatch(
+                r"-?(?:0|[1-9][0-9]*)(?:\.[0-9]+)?[eE][+-]?[0-9]+", value
+            ):
+                return "tag:yaml.org,2002:float"
+            return self.DEFAULT_SCALAR_TAG
+        return tag
+
 
 StrictLoader.yaml_implicit_resolvers = {
     key: [(tag, pattern) for tag, pattern in values if tag != "tag:yaml.org,2002:timestamp"]
@@ -36,6 +46,19 @@ def _mapping(loader, node, deep=False):
 
 
 StrictLoader.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, _mapping)
+
+
+# Limit additional exponent syntax to the six native quantity-number paths.
+for _parent in (
+    [(dict, "measurements"), (list, None)],
+    [(dict, "conditions"), (list, None), (dict, "volumes"), (list, None)],
+):
+    for _field in ("value", "lower_bound", "upper_bound"):
+        StrictLoader.add_path_resolver(
+            "tag:scaleupmech:quantity-number",
+            [*_parent, (dict, "quantity"), (dict, _field)],
+            str,
+        )
 
 
 def load(text: str) -> dict:

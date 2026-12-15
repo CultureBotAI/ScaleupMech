@@ -16,6 +16,11 @@ tasks:
     status: note
     issue_url: null
     disposition: Pending issue link; current governed admission requires the original HEAD, and public writes remain held by the unresolved repository-visibility decision.
+  - task_id: native-quantity-exponent-reader
+    summary: Preserve exponent-valued quantities through the native reader and history writer.
+    status: note
+    issue_url: null
+    disposition: Local repair and independent re-review complete; issue publication remains pending under the repository-visibility hold.
 ```
 <!-- mech-infra-tasks:end -->
 
@@ -76,3 +81,37 @@ canonical bundle publication, metadata rewriting, Git shims, and moving HEAD
 backward are outside this intake. The existing goal remains restricted to this
 worktree and branch; no auxiliary worktree or runtime-cycle activation is
 authorized by this note.
+
+## native-quantity-exponent-reader
+
+The Lambert 2025 native admission dry run rejects the valid numeric token
+`9e-05` at `measurements[173].quantity.value` because the YAML reader treats it
+as a string. An independent complete-record reproduction confirms the same
+failure after deterministic JSON serialization. The original technical review
+is retained at
+`reviews/structured/20261215T192456Z-native-exponent-original-fungal/` with
+finding `F1` and issue key `native-quantity-exponent-reader`.
+
+The local repair recognizes implicit exponent numbers only at the six numeric
+quantity paths. It must preserve quoted and explicitly tagged strings, legacy
+YAML identity labels, aliases, strict mapping keys, finite-number validation,
+and the global YAML loader. Maintained tests cover complete record round trips
+and both native dry-run and apply with synthetic inputs. Fresh-process removal
+of each path and each guard must fail those same tests. Actual Lambert native
+admission and independent re-review remain separate requirements; no scientific
+quantity or governed artifact may be changed to bypass this failure.
+
+A bounded open-and-closed issue search for exponent, native reader, JSON and
+YAML returned no matching reader task on 2026-12-15. This is not an exhaustive
+issue absence claim. GitHub still reports the repository as public, so issue
+publication remains pending under the user's private-repository instruction.
+The local validation receipts are under
+`.temp/oa-20261213/native-exponent-root-validation-v1/`.
+
+Independent successor review
+`20261215T194514Z-native-exponent-resolved-fungal` resolves the exact original
+F1. All 44 focused tests pass before and after nine genuine failing mutations.
+Lambert's actual native CREATE preserves every scientific field and passes
+strict record/history validation. The full gate validates 123 records with
+275 tests and seven subtests passing; all 22 governed artifacts match their
+pin. This is a local resolution, not a published issue or hosted-check result.
