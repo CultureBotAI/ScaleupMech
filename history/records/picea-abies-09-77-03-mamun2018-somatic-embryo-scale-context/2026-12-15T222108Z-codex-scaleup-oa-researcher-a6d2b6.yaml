@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/picea-abies-09-77-03-mamun2018-somatic-embryo-scale-context.yaml",
+    "slug": "picea-abies-09-77-03-mamun2018-somatic-embryo-scale-context"
+  },
+  "session": {
+    "id": "2026-12-15T222108Z-codex-scaleup-oa-researcher-a6d2b6",
+    "timestamp": "2026-12-15T22:21:08Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-oa-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Clarify solid-medium volume scope for Mamun 09:77:03",
+      "details": "Clarify the CREATE history for cell line 09:77:03. This solid-medium record contains one reported 40 mL preparation/transfer volume, typed REPORTED_VOLUME_UNSPECIFIED; it does not contain cultivation-chamber or medium-reservoir volume quantities. The chamber/reservoir wording in the preserved CREATE event was cohort-wide and does not describe this record. All 19 scientific quantities and every other scientific field remain unchanged. The original CREATE sidecar is retained verbatim."
+    }
+  ]
+}
