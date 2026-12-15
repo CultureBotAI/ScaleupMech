@@ -1,0 +1,1245 @@
+{
+  "id": "ScaleupMech:pleurotus-ostreatus-td300-wang2010-flask-fermenter-scale-transfer",
+  "name": "Pleurotus ostreatus TD300 flask-to-fermenter cultivation and growth kinetics (Wang 2010)",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Observed TD300 liquid-spawn cultivation in a 500 mL flask with 150 mL initial medium and a 40 L fermenter inoculated with flask broth. Full source Table 1, ancillary observations and logistic-model summaries are retained with explicit clock, unit, assay and comparison limits.",
+  "organism": {
+    "reported_name": "Pleurotus ostreatus",
+    "strain_label": "TD300",
+    "evidence": [
+      {
+        "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+        "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+        "claim": "The paper reports Pleurotus ostreatus TD300, also labelled 平菇天达300, supplied by the edible-fungi research and development centre of the Henan Academy of Agricultural Sciences. It does not give a separate culture-collection accession.",
+        "locator": "p. 927 title and abstracts; p. 928 §1.1 菌种"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "The source explicitly transfers flask-grown liquid seed to the mechanically stirred and aerated fermenter. The record distinguishes directly observed endpoints, source-calculated logistic parameters and ratios, and method/model context. Origin 6.0 was used for nonlinear logistic fitting to experimental growth data. The source writes dX/dt = μmax X(1 − X/Xmax) and X = X0 exp(μmax t) / [1 − (X0/Xmax)(1 − exp(μmax t))], with X in g/dL and X = X0 at t = 0. Experimental inputs are flask X0 = 0.010 4 and Xmax = 1.500 1 g/dL, and fermenter X0 = 0.012 0 and Xmax = 1.521 1 g/dL. Fitted μmax is 1.213 d−1 (0.050 h−1) for the flask and 0.110 h−1 for the fermenter. Equation 3 uses coefficients 0.010 4, 1.213 and 0.006 9; Equation 4 uses 0.012 0, 0.110 and 0.007 9. These are model descriptions, not newly calculated predictions. The source mean fitting errors are 3.16% and 3.69%, respectively, with no stated error formula or point-count denominator.",
+    "evidence": [
+      {
+        "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+        "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+        "claim": "The paper reports Pleurotus ostreatus TD300, also labelled 平菇天达300, supplied by the edible-fungi research and development centre of the Henan Academy of Agricultural Sciences. It does not give a separate culture-collection accession.",
+        "locator": "p. 927 title and abstracts; p. 928 §1.1 菌种"
+      },
+      {
+        "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+        "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+        "claim": "Stock was held at 4 °C, placed at room temperature for 2 d, grown on PDA tube slants at 25 °C until colonized, then on PDA plates at 25 °C until the plate was filled. A mycelial block 1 cm in diameter was taken for inoculation; stock-vessel capacities and liquid fills are not reported.",
+        "locator": "p. 928 §1.1 菌种"
+      },
+      {
+        "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+        "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+        "claim": "The shared liquid-medium recipe is corn powder 1 g/dL, soybean meal powder 2 g/dL, sucrose 3 g/dL, yeast powder 0.5 g/dL, KH2PO4 0.1 g/dL, MgSO4 0.05 g/dL and CaCO3 0.2 g/dL. The prepared medium was boiled for 30 min, filtered through three gauze layers, dispensed and sterilized at 121 °C for 30 min. No salt hydration states, initial pH or unit conversions are supplied.",
+        "locator": "p. 928 §1.2 液体培养基"
+      },
+      {
+        "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+        "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+        "claim": "The source explicitly links the two observed cultures: §1.3 identifies flask broth as fermenter seed and §1.4 uses flask seed for the 40 L fermenter. Table 1 directly compares the source-selected flask and fermenter endpoints at 8 d and 84 h. Different inoculum forms, agitation, aeration, loading and elapsed clocks preclude an isolated causal scale-effect interpretation.",
+        "locator": "p. 928 §§1.3–1.4; p. 929 Table 1; pp. 929–930 §3 结语"
+      },
+      {
+        "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+        "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+        "claim": "The biomass assay centrifuged broth at 3000 r/min for 10 min, removed supernatant and weighed wet pellets; pellets were also dried at 60 °C to constant mass for dry weighing. The selected mass-concentration results and model X values are not individually labelled as wet or dry mass. Only the separate 3.5 kg batch result explicitly states wet pellet mass.",
+        "locator": "p. 928 §1.5; p. 929 §2.1, Table 1 and §2.2"
+      },
+      {
+        "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+        "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+        "claim": "Pellets were counted and their sizes measured in 10 mL fermentation-broth aliquots placed in 9 cm Petri dishes. Viscous samples were diluted with an appropriate, unspecified amount of water before counting. The source reports counts per 10 mL, not per physical cultivation vessel or per mL; dilution factors and independent pellet-sample counts are not supplied.",
+        "locator": "p. 928 §1.5 培养液中菌丝球个数、大小及菌丝体质量浓度测量"
+      },
+      {
+        "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+        "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+        "claim": "Reducing sugar was measured by the DNS method. Flask pH used a pH meter; fermenter pH and dissolved oxygen used online electrodes. The paper provides no exact numerical pH or dissolved-oxygen outcome series in its prose or tables; their plotted points are not digitized here.",
+        "locator": "p. 928 §1.6; Figures 1 and 2 on pp. 928–929"
+      },
+      {
+        "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+        "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+        "claim": "Origin 6.0 was used for nonlinear logistic fitting to experimental growth data. The source writes dX/dt = μmax X(1 − X/Xmax) and X = X0 exp(μmax t) / [1 − (X0/Xmax)(1 − exp(μmax t))], with X in g/dL and X = X0 at t = 0. Experimental inputs are flask X0 = 0.010 4 and Xmax = 1.500 1 g/dL, and fermenter X0 = 0.012 0 and Xmax = 1.521 1 g/dL. Fitted μmax is 1.213 d−1 (0.050 h−1) for the flask and 0.110 h−1 for the fermenter. Equation 3 uses coefficients 0.010 4, 1.213 and 0.006 9; Equation 4 uses 0.012 0, 0.110 and 0.007 9. These are model descriptions, not newly calculated predictions. The source mean fitting errors are 3.16% and 3.69%, respectively, with no stated error formula or point-count denominator.",
+        "locator": "p. 929 §2.2, equations (1)–(4), substitution paragraph and final paragraph before Figure 3; Figure 4 p. 930"
+      },
+      {
+        "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+        "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+        "claim": "The English abstract prints g/ml for the selected mass concentrations, whereas the Chinese abstract, Table 1 and body use g/dL. Figure 1 prints a flask time axis in h despite day-based flask prose and Figure 3. Figure 4 has a fermenter Chinese caption and body attribution but a shaking-flask English caption. The Chinese and English abstracts give opposite directions for the proposed relative viscosity decline; the discussion offers viscosity and shear as possible explanations, not measured causal proof. The exact 8.22% sugar prose is not reconciled by digitizing the g/dL-labelled graph.",
+        "locator": "p. 927 Chinese and English abstracts; p. 928 §2.1 and Figure 1; pp. 929–930 §2.2, Figures 3–4 and §3"
+      },
+      {
+        "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+        "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+        "claim": "The paper does not state independent flask or fermenter replicate counts, the statistical test used for Table 1 stars, biological SD/SE, matched-time sampling or an equivalence margin. Its concentration assays describe wet and dry weighing but do not assign either basis to the concentration endpoints. The authors discuss possible natural-medium solids interference and starch hydrolysis; they do not provide a suitable substrate-consumption kinetic model or a quantitative viscosity series.",
+        "locator": "pp. 928–929 §§1.3–1.6, §2.1 and Table 1; p. 930 §3 discussion"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "flask",
+      "name": "TD300 shaking-flask liquid-spawn culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "A 500 mL conical flask received 150 mL culture medium and one mycelial block with the mycelium facing upwards. It was held statically at 25 °C for 24 h, then shaken at 25 °C and 150 r/min for 7–8 d until abundant pellets and clearer broth were obtained. Broth could be used directly as liquid spawn or as fermenter seed. pH, biomass and reducing-sugar mass concentration were sampled daily. The relation of the initial static period to the selected 8 d endpoint is not resolved.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Conical flask",
+          "quantity": {
+            "reported_value": "500",
+            "qualifier": "REPORTED",
+            "value": 500,
+            "unit": "mL",
+            "basis": "Nominal capacity of the source conical flask; distinct from the 150 mL medium charge.",
+            "evidence": [
+              {
+                "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+                "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+                "claim": "A 500 mL conical flask received 150 mL culture medium and one mycelial block with the mycelium facing upwards. It was held statically at 25 °C for 24 h, then shaken at 25 °C and 150 r/min for 7–8 d until abundant pellets and clearer broth were obtained. Broth could be used directly as liquid spawn or as fermenter seed. pH, biomass and reducing-sugar mass concentration were sampled daily. The relation of the initial static period to the selected 8 d endpoint is not resolved.",
+                "locator": "p. 928 §1.3 摇瓶培养; §2.1 flask paragraph; p. 929 Table 1"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "component": "Medium dispensed into conical flask before agar-block inoculation",
+          "quantity": {
+            "reported_value": "150",
+            "qualifier": "REPORTED",
+            "value": 150,
+            "unit": "mL",
+            "basis": "Medium amount loaded into each 500 mL flask before the one-block inoculation; not a final-broth or inoculum volume.",
+            "evidence": [
+              {
+                "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+                "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+                "claim": "A 500 mL conical flask received 150 mL culture medium and one mycelial block with the mycelium facing upwards. It was held statically at 25 °C for 24 h, then shaken at 25 °C and 150 r/min for 7–8 d until abundant pellets and clearer broth were obtained. Broth could be used directly as liquid spawn or as fermenter seed. pH, biomass and reducing-sugar mass concentration were sampled daily. The relation of the initial static period to the selected 8 d endpoint is not resolved.",
+                "locator": "p. 928 §1.3 摇瓶培养; §2.1 flask paragraph; p. 929 Table 1"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "The shared liquid-medium recipe is corn powder 1 g/dL, soybean meal powder 2 g/dL, sucrose 3 g/dL, yeast powder 0.5 g/dL, KH2PO4 0.1 g/dL, MgSO4 0.05 g/dL and CaCO3 0.2 g/dL. The prepared medium was boiled for 30 min, filtered through three gauze layers, dispensed and sterilized at 121 °C for 30 min. No salt hydration states, initial pH or unit conversions are supplied.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The shared liquid-medium recipe is corn powder 1 g/dL, soybean meal powder 2 g/dL, sucrose 3 g/dL, yeast powder 0.5 g/dL, KH2PO4 0.1 g/dL, MgSO4 0.05 g/dL and CaCO3 0.2 g/dL. The prepared medium was boiled for 30 min, filtered through three gauze layers, dispensed and sterilized at 121 °C for 30 min. No salt hydration states, initial pH or unit conversions are supplied.",
+            "locator": "p. 928 §1.2 液体培养基"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "Stock was held at 4 °C, placed at room temperature for 2 d, grown on PDA tube slants at 25 °C until colonized, then on PDA plates at 25 °C until the plate was filled. A mycelial block 1 cm in diameter was taken for inoculation; stock-vessel capacities and liquid fills are not reported.",
+          "locator": "p. 928 §1.1 菌种"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "A 500 mL conical flask received 150 mL culture medium and one mycelial block with the mycelium facing upwards. It was held statically at 25 °C for 24 h, then shaken at 25 °C and 150 r/min for 7–8 d until abundant pellets and clearer broth were obtained. Broth could be used directly as liquid spawn or as fermenter seed. pH, biomass and reducing-sugar mass concentration were sampled daily. The relation of the initial static period to the selected 8 d endpoint is not resolved.",
+          "locator": "p. 928 §1.3 摇瓶培养; §2.1 flask paragraph; p. 929 Table 1"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The source explicitly links the two observed cultures: §1.3 identifies flask broth as fermenter seed and §1.4 uses flask seed for the 40 L fermenter. Table 1 directly compares the source-selected flask and fermenter endpoints at 8 d and 84 h. Different inoculum forms, agitation, aeration, loading and elapsed clocks preclude an isolated causal scale-effect interpretation.",
+          "locator": "p. 928 §§1.3–1.4; p. 929 Table 1; pp. 929–930 §3 结语"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "Flask growth was slow during days 1–3 and rapid during days 4–7. The prose reports maximum mycelial concentration 1.500 1 g/dL at day 8, maximum pellet count 437 个/10 mL and mean diameter 1.5 mm, followed by autolysis and biomass decline. It selects an 8 d seed-culture period. The reducing-sugar mass concentration rose to a reported maximum of 8.22% on day 4 and then declined. That percent literal is retained despite the g/dL-labelled sugar axis in Figure 1.",
+          "locator": "p. 928 §2.1 complete flask paragraph and Figure 1; p. 929 Table 1"
+        }
+      ]
+    },
+    {
+      "condition_id": "fermenter",
+      "name": "TD300 mechanically stirred and aerated fermenter culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The culture used a 40 L BIOTECH-40JS fully automatic mechanically stirred and aerated fermenter, manufactured by Shanghai Baoxing. The reported liquid-loading coefficient is 70%; inoculation uses flask seed at 7.5% of total medium volume. The settings are 25 °C, 160 r/min, 0.04 MPa vessel pressure and 0.7 N·m³/h air supply. Every 12 h, biomass, reducing sugar, pH and dissolved oxygen were measured; pH and dissolved oxygen used online electrodes. Absolute working, inoculum and final volumes, the pressure reference and the gas normal-volume reference conditions are not stated.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "BIOTECH-40JS mechanically stirred and aerated fermenter",
+          "quantity": {
+            "reported_value": "40",
+            "qualifier": "REPORTED",
+            "value": 40,
+            "unit": "L",
+            "basis": "Nominal fermenter capacity. The source separately gives a 70% liquid-loading coefficient and inoculum of 7.5% of total medium volume, without an absolute working, inoculum or final volume.",
+            "evidence": [
+              {
+                "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+                "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+                "claim": "The culture used a 40 L BIOTECH-40JS fully automatic mechanically stirred and aerated fermenter, manufactured by Shanghai Baoxing. The reported liquid-loading coefficient is 70%; inoculation uses flask seed at 7.5% of total medium volume. The settings are 25 °C, 160 r/min, 0.04 MPa vessel pressure and 0.7 N·m³/h air supply. Every 12 h, biomass, reducing sugar, pH and dissolved oxygen were measured; pH and dissolved oxygen used online electrodes. Absolute working, inoculum and final volumes, the pressure reference and the gas normal-volume reference conditions are not stated.",
+                "locator": "p. 928 §1.4 发酵罐培养, from lower left column through upper right column; §1.6"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "The shared liquid-medium recipe is corn powder 1 g/dL, soybean meal powder 2 g/dL, sucrose 3 g/dL, yeast powder 0.5 g/dL, KH2PO4 0.1 g/dL, MgSO4 0.05 g/dL and CaCO3 0.2 g/dL. The prepared medium was boiled for 30 min, filtered through three gauze layers, dispensed and sterilized at 121 °C for 30 min. No salt hydration states, initial pH or unit conversions are supplied.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The shared liquid-medium recipe is corn powder 1 g/dL, soybean meal powder 2 g/dL, sucrose 3 g/dL, yeast powder 0.5 g/dL, KH2PO4 0.1 g/dL, MgSO4 0.05 g/dL and CaCO3 0.2 g/dL. The prepared medium was boiled for 30 min, filtered through three gauze layers, dispensed and sterilized at 121 °C for 30 min. No salt hydration states, initial pH or unit conversions are supplied.",
+            "locator": "p. 928 §1.2 液体培养基"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The culture used a 40 L BIOTECH-40JS fully automatic mechanically stirred and aerated fermenter, manufactured by Shanghai Baoxing. The reported liquid-loading coefficient is 70%; inoculation uses flask seed at 7.5% of total medium volume. The settings are 25 °C, 160 r/min, 0.04 MPa vessel pressure and 0.7 N·m³/h air supply. Every 12 h, biomass, reducing sugar, pH and dissolved oxygen were measured; pH and dissolved oxygen used online electrodes. Absolute working, inoculum and final volumes, the pressure reference and the gas normal-volume reference conditions are not stated.",
+          "locator": "p. 928 §1.4 发酵罐培养, from lower left column through upper right column; §1.6"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The source explicitly links the two observed cultures: §1.3 identifies flask broth as fermenter seed and §1.4 uses flask seed for the 40 L fermenter. Table 1 directly compares the source-selected flask and fermenter endpoints at 8 d and 84 h. Different inoculum forms, agitation, aeration, loading and elapsed clocks preclude an isolated causal scale-effect interpretation.",
+          "locator": "p. 928 §§1.3–1.4; p. 929 Table 1; pp. 929–930 §3 结语"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "Fermenter culture showed a 24 h adaptation period. Mycelial concentration reached 1.475 0 g/dL at 84 h and its separate maximum 1.521 1 g/dL at 96 h, then declined. The strongest dissolved-oxygen fall occurred during 36–72 h; reducing sugar declined almost linearly during 24–72 h. The selected production period was 84 h. In that discussion the authors report about 320 pellets per 10 mL, mean diameter 1.8 mm, 89%以上 of pellets below 2 mm, and total wet pellet mass 3.5 kg. These latter observations have no separately restated sampling clock or independent n; Table 1 prints 320 without an approximation qualifier.",
+          "locator": "p. 929 §2.1 paragraph below Figure 2, continuing to Table 1"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "flask-period",
+      "condition_id": "flask",
+      "name": "Selected fermentation period",
+      "endpoint": "OTHER",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "8",
+        "qualifier": "REPORTED",
+        "value": 8,
+        "unit": "d",
+        "basis": "Table 1 flask period 8 d, unstarred. The conclusion explicitly repeats 8 d (192 h); 192 h is an alternate source expression, not a new conversion or second endpoint. The 24 h static phase followed by 7–8 d shaking is not silently summed.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+            "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Flask growth was slow during days 1–3 and rapid during days 4–7. The prose reports maximum mycelial concentration 1.500 1 g/dL at day 8, maximum pellet count 437 个/10 mL and mean diameter 1.5 mm, followed by autolysis and biomass decline. It selects an 8 d seed-culture period. The reducing-sugar mass concentration rose to a reported maximum of 8.22% on day 4 and then declined. That percent literal is retained despite the g/dL-labelled sugar axis in Figure 1.",
+            "locator": "p. 928 §2.1 complete flask paragraph and Figure 1; p. 929 Table 1"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The conclusion says the two growth curves fit the logistic model and reports no difference in maximum mycelial mass concentration, without an equivalence test. It reports fermenter μmax as 2.2 times the flask fitted rate and the selected periods as 84 h versus 8 d (192 h). It also says flask pellets are smaller and that the number per unit broth volume is 1.4 times the fermenter count. Both ratios and the alternate 192 h expression are explicitly printed source statements; none is recomputed here.",
+            "locator": "p. 929 §3 first paragraph continuing below Figure 4 on p. 930; p. 930 right-column paragraph beginning 尽管摇瓶培养"
+          }
+        ]
+      },
+      "sampling_context": "Source Table 1 comparison of selected liquid-spawn endpoints at flask 8 d and fermenter 84 h; independent vessel n, dispersion and test name are not stated."
+    },
+    {
+      "measurement_id": "flask-selected-concentration",
+      "condition_id": "flask",
+      "name": "Mycelial mass concentration at selected fermentation period",
+      "endpoint": "BIOMASS",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "1.500 1",
+        "qualifier": "REPORTED",
+        "value": 1.5001,
+        "unit": "g/dL",
+        "basis": "Table 1 flask mycelial mass concentration at 8 d; neither a mean nor a wet/dry mass basis is individually specified. The value is unstarred. Chinese/body/table g/dL is retained with the conflicting English-abstract g/ml stated separately.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+            "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Flask growth was slow during days 1–3 and rapid during days 4–7. The prose reports maximum mycelial concentration 1.500 1 g/dL at day 8, maximum pellet count 437 个/10 mL and mean diameter 1.5 mm, followed by autolysis and biomass decline. It selects an 8 d seed-culture period. The reducing-sugar mass concentration rose to a reported maximum of 8.22% on day 4 and then declined. That percent literal is retained despite the g/dL-labelled sugar axis in Figure 1.",
+            "locator": "p. 928 §2.1 complete flask paragraph and Figure 1; p. 929 Table 1"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The biomass assay centrifuged broth at 3000 r/min for 10 min, removed supernatant and weighed wet pellets; pellets were also dried at 60 °C to constant mass for dry weighing. The selected mass-concentration results and model X values are not individually labelled as wet or dry mass. Only the separate 3.5 kg batch result explicitly states wet pellet mass.",
+            "locator": "p. 928 §1.5; p. 929 §2.1, Table 1 and §2.2"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The English abstract prints g/ml for the selected mass concentrations, whereas the Chinese abstract, Table 1 and body use g/dL. Figure 1 prints a flask time axis in h despite day-based flask prose and Figure 3. Figure 4 has a fermenter Chinese caption and body attribution but a shaking-flask English caption. The Chinese and English abstracts give opposite directions for the proposed relative viscosity decline; the discussion offers viscosity and shear as possible explanations, not measured causal proof. The exact 8.22% sugar prose is not reconciled by digitizing the g/dL-labelled graph.",
+            "locator": "p. 927 Chinese and English abstracts; p. 928 §2.1 and Figure 1; pp. 929–930 §2.2, Figures 3–4 and §3"
+          }
+        ]
+      },
+      "sampling_context": "Source Table 1 comparison of selected liquid-spawn endpoints at flask 8 d and fermenter 84 h; independent vessel n, dispersion and test name are not stated."
+    },
+    {
+      "measurement_id": "flask-pellet-diameter",
+      "condition_id": "flask",
+      "name": "Mean mycelial pellet diameter",
+      "endpoint": "OTHER",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "1.5",
+        "qualifier": "REPORTED",
+        "value": 1.5,
+        "unit": "mm",
+        "basis": "Table 1 flask diameter 1.5*, described as an average in §2.1. The star means a same-column difference at p < 0.05; pellet count used for averaging and dispersion are not stated.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+            "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Flask growth was slow during days 1–3 and rapid during days 4–7. The prose reports maximum mycelial concentration 1.500 1 g/dL at day 8, maximum pellet count 437 个/10 mL and mean diameter 1.5 mm, followed by autolysis and biomass decline. It selects an 8 d seed-culture period. The reducing-sugar mass concentration rose to a reported maximum of 8.22% on day 4 and then declined. That percent literal is retained despite the g/dL-labelled sugar axis in Figure 1.",
+            "locator": "p. 928 §2.1 complete flask paragraph and Figure 1; p. 929 Table 1"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Pellets were counted and their sizes measured in 10 mL fermentation-broth aliquots placed in 9 cm Petri dishes. Viscous samples were diluted with an appropriate, unspecified amount of water before counting. The source reports counts per 10 mL, not per physical cultivation vessel or per mL; dilution factors and independent pellet-sample counts are not supplied.",
+            "locator": "p. 928 §1.5 培养液中菌丝球个数、大小及菌丝体质量浓度测量"
+          }
+        ]
+      },
+      "sampling_context": "Source Table 1 comparison of selected liquid-spawn endpoints at flask 8 d and fermenter 84 h; independent vessel n, dispersion and test name are not stated."
+    },
+    {
+      "measurement_id": "flask-pellet-count",
+      "condition_id": "flask",
+      "name": "Mycelial pellet count per broth aliquot",
+      "endpoint": "OTHER",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "437",
+        "qualifier": "REPORTED",
+        "value": 437,
+        "unit": "个/10 mL",
+        "basis": "Table 1 flask count 437* per 10 mL broth, described as a maximum count in §2.1. The star means a same-column difference at p < 0.05. It is not stated to be a mean or a count per cultivation vessel.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+            "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Flask growth was slow during days 1–3 and rapid during days 4–7. The prose reports maximum mycelial concentration 1.500 1 g/dL at day 8, maximum pellet count 437 个/10 mL and mean diameter 1.5 mm, followed by autolysis and biomass decline. It selects an 8 d seed-culture period. The reducing-sugar mass concentration rose to a reported maximum of 8.22% on day 4 and then declined. That percent literal is retained despite the g/dL-labelled sugar axis in Figure 1.",
+            "locator": "p. 928 §2.1 complete flask paragraph and Figure 1; p. 929 Table 1"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Pellets were counted and their sizes measured in 10 mL fermentation-broth aliquots placed in 9 cm Petri dishes. Viscous samples were diluted with an appropriate, unspecified amount of water before counting. The source reports counts per 10 mL, not per physical cultivation vessel or per mL; dilution factors and independent pellet-sample counts are not supplied.",
+            "locator": "p. 928 §1.5 培养液中菌丝球个数、大小及菌丝体质量浓度测量"
+          }
+        ]
+      },
+      "sampling_context": "Source Table 1 comparison of selected liquid-spawn endpoints at flask 8 d and fermenter 84 h; independent vessel n, dispersion and test name are not stated."
+    },
+    {
+      "measurement_id": "flask-fitted-rate",
+      "condition_id": "flask",
+      "name": "Fitted maximum specific growth rate",
+      "endpoint": "SPECIFIC_RATE",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "0.050",
+        "qualifier": "REPORTED",
+        "value": 0.05,
+        "unit": "h−1",
+        "basis": "Logistic fitted μmax, Table 1 value 0.050. The §2.2 prose explicitly gives the alternate expression 1.213 d−1 (0.050 h−1), retained without a new conversion. It is one fitted parameter, not a direct rate observation or a second independent measurement.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+            "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Origin 6.0 was used for nonlinear logistic fitting to experimental growth data. The source writes dX/dt = μmax X(1 − X/Xmax) and X = X0 exp(μmax t) / [1 − (X0/Xmax)(1 − exp(μmax t))], with X in g/dL and X = X0 at t = 0. Experimental inputs are flask X0 = 0.010 4 and Xmax = 1.500 1 g/dL, and fermenter X0 = 0.012 0 and Xmax = 1.521 1 g/dL. Fitted μmax is 1.213 d−1 (0.050 h−1) for the flask and 0.110 h−1 for the fermenter. Equation 3 uses coefficients 0.010 4, 1.213 and 0.006 9; Equation 4 uses 0.012 0, 0.110 and 0.007 9. These are model descriptions, not newly calculated predictions. The source mean fitting errors are 3.16% and 3.69%, respectively, with no stated error formula or point-count denominator.",
+            "locator": "p. 929 §2.2, equations (1)–(4), substitution paragraph and final paragraph before Figure 3; Figure 4 p. 930"
+          }
+        ]
+      },
+      "sampling_context": "Fit to the respective observed growth trajectory in Figures 3–4 using Origin 6.0; not restricted to a single Table 1 endpoint time and not a second experimental culture."
+    },
+    {
+      "measurement_id": "fermenter-period",
+      "condition_id": "fermenter",
+      "name": "Selected fermentation period",
+      "endpoint": "OTHER",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "84",
+        "qualifier": "REPORTED",
+        "value": 84,
+        "unit": "h",
+        "basis": "Table 1 fermenter period 84 h**, with ** indicating a source same-column difference at p < 0.01. This selected production period is distinct from the later 96 h concentration maximum.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+            "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Fermenter culture showed a 24 h adaptation period. Mycelial concentration reached 1.475 0 g/dL at 84 h and its separate maximum 1.521 1 g/dL at 96 h, then declined. The strongest dissolved-oxygen fall occurred during 36–72 h; reducing sugar declined almost linearly during 24–72 h. The selected production period was 84 h. In that discussion the authors report about 320 pellets per 10 mL, mean diameter 1.8 mm, 89%以上 of pellets below 2 mm, and total wet pellet mass 3.5 kg. These latter observations have no separately restated sampling clock or independent n; Table 1 prints 320 without an approximation qualifier.",
+            "locator": "p. 929 §2.1 paragraph below Figure 2, continuing to Table 1"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The conclusion says the two growth curves fit the logistic model and reports no difference in maximum mycelial mass concentration, without an equivalence test. It reports fermenter μmax as 2.2 times the flask fitted rate and the selected periods as 84 h versus 8 d (192 h). It also says flask pellets are smaller and that the number per unit broth volume is 1.4 times the fermenter count. Both ratios and the alternate 192 h expression are explicitly printed source statements; none is recomputed here.",
+            "locator": "p. 929 §3 first paragraph continuing below Figure 4 on p. 930; p. 930 right-column paragraph beginning 尽管摇瓶培养"
+          }
+        ]
+      },
+      "sampling_context": "Source Table 1 comparison of selected liquid-spawn endpoints at flask 8 d and fermenter 84 h; independent vessel n, dispersion and test name are not stated."
+    },
+    {
+      "measurement_id": "fermenter-selected-concentration",
+      "condition_id": "fermenter",
+      "name": "Mycelial mass concentration at selected fermentation period",
+      "endpoint": "BIOMASS",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "1.475 0",
+        "qualifier": "REPORTED",
+        "value": 1.475,
+        "unit": "g/dL",
+        "basis": "Table 1 fermenter mycelial mass concentration at 84 h; neither a mean nor a wet/dry mass basis is individually specified. The value is unstarred. Chinese/body/table g/dL is retained with the conflicting English-abstract g/ml stated separately.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+            "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Fermenter culture showed a 24 h adaptation period. Mycelial concentration reached 1.475 0 g/dL at 84 h and its separate maximum 1.521 1 g/dL at 96 h, then declined. The strongest dissolved-oxygen fall occurred during 36–72 h; reducing sugar declined almost linearly during 24–72 h. The selected production period was 84 h. In that discussion the authors report about 320 pellets per 10 mL, mean diameter 1.8 mm, 89%以上 of pellets below 2 mm, and total wet pellet mass 3.5 kg. These latter observations have no separately restated sampling clock or independent n; Table 1 prints 320 without an approximation qualifier.",
+            "locator": "p. 929 §2.1 paragraph below Figure 2, continuing to Table 1"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The biomass assay centrifuged broth at 3000 r/min for 10 min, removed supernatant and weighed wet pellets; pellets were also dried at 60 °C to constant mass for dry weighing. The selected mass-concentration results and model X values are not individually labelled as wet or dry mass. Only the separate 3.5 kg batch result explicitly states wet pellet mass.",
+            "locator": "p. 928 §1.5; p. 929 §2.1, Table 1 and §2.2"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The English abstract prints g/ml for the selected mass concentrations, whereas the Chinese abstract, Table 1 and body use g/dL. Figure 1 prints a flask time axis in h despite day-based flask prose and Figure 3. Figure 4 has a fermenter Chinese caption and body attribution but a shaking-flask English caption. The Chinese and English abstracts give opposite directions for the proposed relative viscosity decline; the discussion offers viscosity and shear as possible explanations, not measured causal proof. The exact 8.22% sugar prose is not reconciled by digitizing the g/dL-labelled graph.",
+            "locator": "p. 927 Chinese and English abstracts; p. 928 §2.1 and Figure 1; pp. 929–930 §2.2, Figures 3–4 and §3"
+          }
+        ]
+      },
+      "sampling_context": "Source Table 1 comparison of selected liquid-spawn endpoints at flask 8 d and fermenter 84 h; independent vessel n, dispersion and test name are not stated."
+    },
+    {
+      "measurement_id": "fermenter-pellet-diameter",
+      "condition_id": "fermenter",
+      "name": "Mean mycelial pellet diameter",
+      "endpoint": "OTHER",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "1.8",
+        "qualifier": "REPORTED",
+        "value": 1.8,
+        "unit": "mm",
+        "basis": "Table 1 fermenter diameter 1.8, described as an average in §2.1. The paired flask value carries the p < 0.05 star; no independent pellet n or dispersion is supplied.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+            "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Fermenter culture showed a 24 h adaptation period. Mycelial concentration reached 1.475 0 g/dL at 84 h and its separate maximum 1.521 1 g/dL at 96 h, then declined. The strongest dissolved-oxygen fall occurred during 36–72 h; reducing sugar declined almost linearly during 24–72 h. The selected production period was 84 h. In that discussion the authors report about 320 pellets per 10 mL, mean diameter 1.8 mm, 89%以上 of pellets below 2 mm, and total wet pellet mass 3.5 kg. These latter observations have no separately restated sampling clock or independent n; Table 1 prints 320 without an approximation qualifier.",
+            "locator": "p. 929 §2.1 paragraph below Figure 2, continuing to Table 1"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Pellets were counted and their sizes measured in 10 mL fermentation-broth aliquots placed in 9 cm Petri dishes. Viscous samples were diluted with an appropriate, unspecified amount of water before counting. The source reports counts per 10 mL, not per physical cultivation vessel or per mL; dilution factors and independent pellet-sample counts are not supplied.",
+            "locator": "p. 928 §1.5 培养液中菌丝球个数、大小及菌丝体质量浓度测量"
+          }
+        ]
+      },
+      "sampling_context": "Source Table 1 comparison of selected liquid-spawn endpoints at flask 8 d and fermenter 84 h; independent vessel n, dispersion and test name are not stated."
+    },
+    {
+      "measurement_id": "fermenter-pellet-count",
+      "condition_id": "fermenter",
+      "name": "Mycelial pellet count per broth aliquot",
+      "endpoint": "OTHER",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "320",
+        "qualifier": "REPORTED",
+        "value": 320,
+        "unit": "个/10 mL",
+        "basis": "Table 1 fermenter count 320 per 10 mL broth, retained as the unqualified table literal; the adjacent prose says about 320. The paired flask count carries the p < 0.05 star. It is not stated to be a mean.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+            "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Fermenter culture showed a 24 h adaptation period. Mycelial concentration reached 1.475 0 g/dL at 84 h and its separate maximum 1.521 1 g/dL at 96 h, then declined. The strongest dissolved-oxygen fall occurred during 36–72 h; reducing sugar declined almost linearly during 24–72 h. The selected production period was 84 h. In that discussion the authors report about 320 pellets per 10 mL, mean diameter 1.8 mm, 89%以上 of pellets below 2 mm, and total wet pellet mass 3.5 kg. These latter observations have no separately restated sampling clock or independent n; Table 1 prints 320 without an approximation qualifier.",
+            "locator": "p. 929 §2.1 paragraph below Figure 2, continuing to Table 1"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Pellets were counted and their sizes measured in 10 mL fermentation-broth aliquots placed in 9 cm Petri dishes. Viscous samples were diluted with an appropriate, unspecified amount of water before counting. The source reports counts per 10 mL, not per physical cultivation vessel or per mL; dilution factors and independent pellet-sample counts are not supplied.",
+            "locator": "p. 928 §1.5 培养液中菌丝球个数、大小及菌丝体质量浓度测量"
+          }
+        ]
+      },
+      "sampling_context": "Source Table 1 comparison of selected liquid-spawn endpoints at flask 8 d and fermenter 84 h; independent vessel n, dispersion and test name are not stated."
+    },
+    {
+      "measurement_id": "fermenter-fitted-rate",
+      "condition_id": "fermenter",
+      "name": "Fitted maximum specific growth rate",
+      "endpoint": "SPECIFIC_RATE",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "0.110",
+        "qualifier": "REPORTED",
+        "value": 0.11,
+        "unit": "h−1",
+        "basis": "Logistic fitted μmax, Table 1 value 0.110**, with ** indicating the source same-column difference at p < 0.01. It is a source-calculated fit parameter, not a directly measured instantaneous growth rate.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+            "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Origin 6.0 was used for nonlinear logistic fitting to experimental growth data. The source writes dX/dt = μmax X(1 − X/Xmax) and X = X0 exp(μmax t) / [1 − (X0/Xmax)(1 − exp(μmax t))], with X in g/dL and X = X0 at t = 0. Experimental inputs are flask X0 = 0.010 4 and Xmax = 1.500 1 g/dL, and fermenter X0 = 0.012 0 and Xmax = 1.521 1 g/dL. Fitted μmax is 1.213 d−1 (0.050 h−1) for the flask and 0.110 h−1 for the fermenter. Equation 3 uses coefficients 0.010 4, 1.213 and 0.006 9; Equation 4 uses 0.012 0, 0.110 and 0.007 9. These are model descriptions, not newly calculated predictions. The source mean fitting errors are 3.16% and 3.69%, respectively, with no stated error formula or point-count denominator.",
+            "locator": "p. 929 §2.2, equations (1)–(4), substitution paragraph and final paragraph before Figure 3; Figure 4 p. 930"
+          }
+        ]
+      },
+      "sampling_context": "Fit to the respective observed growth trajectory in Figures 3–4 using Origin 6.0; not restricted to a single Table 1 endpoint time and not a second experimental culture."
+    },
+    {
+      "measurement_id": "fermenter-96h-maximum",
+      "condition_id": "fermenter",
+      "name": "Later maximum mycelial mass concentration",
+      "endpoint": "BIOMASS",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "1.521 1",
+        "qualifier": "REPORTED",
+        "value": 1.5211,
+        "unit": "g/dL",
+        "basis": "The §2.1 maximum at 96 h, also reused as experimental Xmax in §2.2. Distinct from Table 1 1.475 0 g/dL at 84 h; mean and wet/dry basis are not individually specified.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Fermenter culture showed a 24 h adaptation period. Mycelial concentration reached 1.475 0 g/dL at 84 h and its separate maximum 1.521 1 g/dL at 96 h, then declined. The strongest dissolved-oxygen fall occurred during 36–72 h; reducing sugar declined almost linearly during 24–72 h. The selected production period was 84 h. In that discussion the authors report about 320 pellets per 10 mL, mean diameter 1.8 mm, 89%以上 of pellets below 2 mm, and total wet pellet mass 3.5 kg. These latter observations have no separately restated sampling clock or independent n; Table 1 prints 320 without an approximation qualifier.",
+            "locator": "p. 929 §2.1 paragraph below Figure 2, continuing to Table 1"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Origin 6.0 was used for nonlinear logistic fitting to experimental growth data. The source writes dX/dt = μmax X(1 − X/Xmax) and X = X0 exp(μmax t) / [1 − (X0/Xmax)(1 − exp(μmax t))], with X in g/dL and X = X0 at t = 0. Experimental inputs are flask X0 = 0.010 4 and Xmax = 1.500 1 g/dL, and fermenter X0 = 0.012 0 and Xmax = 1.521 1 g/dL. Fitted μmax is 1.213 d−1 (0.050 h−1) for the flask and 0.110 h−1 for the fermenter. Equation 3 uses coefficients 0.010 4, 1.213 and 0.006 9; Equation 4 uses 0.012 0, 0.110 and 0.007 9. These are model descriptions, not newly calculated predictions. The source mean fitting errors are 3.16% and 3.69%, respectively, with no stated error formula or point-count denominator.",
+            "locator": "p. 929 §2.2, equations (1)–(4), substitution paragraph and final paragraph before Figure 3; Figure 4 p. 930"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The biomass assay centrifuged broth at 3000 r/min for 10 min, removed supernatant and weighed wet pellets; pellets were also dried at 60 °C to constant mass for dry weighing. The selected mass-concentration results and model X values are not individually labelled as wet or dry mass. Only the separate 3.5 kg batch result explicitly states wet pellet mass.",
+            "locator": "p. 928 §1.5; p. 929 §2.1, Table 1 and §2.2"
+          }
+        ]
+      },
+      "sampling_context": "Fermenter trajectory at 96 h; no new graph extraction, independent n or dispersion is inferred."
+    },
+    {
+      "measurement_id": "fermenter-wet-batch-mass",
+      "condition_id": "fermenter",
+      "name": "Total wet mycelial pellet batch mass",
+      "endpoint": "BIOMASS",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "3.5",
+        "qualifier": "REPORTED",
+        "value": 3.5,
+        "unit": "kg",
+        "basis": "Source total wet mycelial pellet mass in the selected production discussion. It is a batch total, not a mass concentration, dry mass or substrate yield.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Fermenter culture showed a 24 h adaptation period. Mycelial concentration reached 1.475 0 g/dL at 84 h and its separate maximum 1.521 1 g/dL at 96 h, then declined. The strongest dissolved-oxygen fall occurred during 36–72 h; reducing sugar declined almost linearly during 24–72 h. The selected production period was 84 h. In that discussion the authors report about 320 pellets per 10 mL, mean diameter 1.8 mm, 89%以上 of pellets below 2 mm, and total wet pellet mass 3.5 kg. These latter observations have no separately restated sampling clock or independent n; Table 1 prints 320 without an approximation qualifier.",
+            "locator": "p. 929 §2.1 paragraph below Figure 2, continuing to Table 1"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The biomass assay centrifuged broth at 3000 r/min for 10 min, removed supernatant and weighed wet pellets; pellets were also dried at 60 °C to constant mass for dry weighing. The selected mass-concentration results and model X values are not individually labelled as wet or dry mass. Only the separate 3.5 kg batch result explicitly states wet pellet mass.",
+            "locator": "p. 928 §1.5; p. 929 §2.1, Table 1 and §2.2"
+          }
+        ]
+      },
+      "sampling_context": "Reported in the paragraph selecting the 84 h production period; the 3.5 kg statement does not separately restate the harvest clock or batch replication."
+    },
+    {
+      "measurement_id": "fermenter-small-pellet-fraction",
+      "condition_id": "fermenter",
+      "name": "Pellet fraction with diameter below 2 mm",
+      "endpoint": "OTHER",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "89%以上",
+        "qualifier": "AT_LEAST",
+        "value": 89,
+        "unit": "%",
+        "basis": "The exact source wording is 89%以上: at least 89% of the counted pellets have diameter strictly below 2 mm. It is a bounded source-reported fraction, not an exact 89% count, and its counted-pellet denominator is not supplied.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Fermenter culture showed a 24 h adaptation period. Mycelial concentration reached 1.475 0 g/dL at 84 h and its separate maximum 1.521 1 g/dL at 96 h, then declined. The strongest dissolved-oxygen fall occurred during 36–72 h; reducing sugar declined almost linearly during 24–72 h. The selected production period was 84 h. In that discussion the authors report about 320 pellets per 10 mL, mean diameter 1.8 mm, 89%以上 of pellets below 2 mm, and total wet pellet mass 3.5 kg. These latter observations have no separately restated sampling clock or independent n; Table 1 prints 320 without an approximation qualifier.",
+            "locator": "p. 929 §2.1 paragraph below Figure 2, continuing to Table 1"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Pellets were counted and their sizes measured in 10 mL fermentation-broth aliquots placed in 9 cm Petri dishes. Viscous samples were diluted with an appropriate, unspecified amount of water before counting. The source reports counts per 10 mL, not per physical cultivation vessel or per mL; dilution factors and independent pellet-sample counts are not supplied.",
+            "locator": "p. 928 §1.5 培养液中菌丝球个数、大小及菌丝体质量浓度测量"
+          }
+        ]
+      },
+      "sampling_context": "Same selected-production paragraph as the 1.8 mm mean and 3.5 kg wet total; a separate timepoint, number of pellets and independent vessel n are not reported."
+    },
+    {
+      "measurement_id": "flask-day4-sugar",
+      "condition_id": "flask",
+      "name": "Maximum reducing-sugar mass concentration",
+      "endpoint": "OTHER",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "8.22",
+        "qualifier": "REPORTED",
+        "value": 8.22,
+        "unit": "%",
+        "basis": "Exact source prose maximum on day 4. The percent unit is retained despite the g/dL sugar axis in Figure 1; the percent mass/volume convention is not specified and no repair or conversion is made.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Flask growth was slow during days 1–3 and rapid during days 4–7. The prose reports maximum mycelial concentration 1.500 1 g/dL at day 8, maximum pellet count 437 个/10 mL and mean diameter 1.5 mm, followed by autolysis and biomass decline. It selects an 8 d seed-culture period. The reducing-sugar mass concentration rose to a reported maximum of 8.22% on day 4 and then declined. That percent literal is retained despite the g/dL-labelled sugar axis in Figure 1.",
+            "locator": "p. 928 §2.1 complete flask paragraph and Figure 1; p. 929 Table 1"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Reducing sugar was measured by the DNS method. Flask pH used a pH meter; fermenter pH and dissolved oxygen used online electrodes. The paper provides no exact numerical pH or dissolved-oxygen outcome series in its prose or tables; their plotted points are not digitized here.",
+            "locator": "p. 928 §1.6; Figures 1 and 2 on pp. 928–929"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The English abstract prints g/ml for the selected mass concentrations, whereas the Chinese abstract, Table 1 and body use g/dL. Figure 1 prints a flask time axis in h despite day-based flask prose and Figure 3. Figure 4 has a fermenter Chinese caption and body attribution but a shaking-flask English caption. The Chinese and English abstracts give opposite directions for the proposed relative viscosity decline; the discussion offers viscosity and shear as possible explanations, not measured causal proof. The exact 8.22% sugar prose is not reconciled by digitizing the g/dL-labelled graph.",
+            "locator": "p. 927 Chinese and English abstracts; p. 928 §2.1 and Figure 1; pp. 929–930 §2.2, Figures 3–4 and §3"
+          }
+        ]
+      },
+      "sampling_context": "Day 4 flask prose result measured by DNS; not a digitized Figure 1 ordinate or a fermentation endpoint at day 8."
+    },
+    {
+      "measurement_id": "flask-initial-concentration",
+      "condition_id": "flask",
+      "name": "Experimental initial mycelial mass concentration X0",
+      "endpoint": "BIOMASS",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "0.010 4",
+        "qualifier": "REPORTED",
+        "value": 0.0104,
+        "unit": "g/dL",
+        "basis": "The §2.2 experimental X0 used as input in the source logistic equation at t = 0. It is not inferred from the agar block or liquid inoculum percentage; wet/dry basis and averaging are not specified.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Origin 6.0 was used for nonlinear logistic fitting to experimental growth data. The source writes dX/dt = μmax X(1 − X/Xmax) and X = X0 exp(μmax t) / [1 − (X0/Xmax)(1 − exp(μmax t))], with X in g/dL and X = X0 at t = 0. Experimental inputs are flask X0 = 0.010 4 and Xmax = 1.500 1 g/dL, and fermenter X0 = 0.012 0 and Xmax = 1.521 1 g/dL. Fitted μmax is 1.213 d−1 (0.050 h−1) for the flask and 0.110 h−1 for the fermenter. Equation 3 uses coefficients 0.010 4, 1.213 and 0.006 9; Equation 4 uses 0.012 0, 0.110 and 0.007 9. These are model descriptions, not newly calculated predictions. The source mean fitting errors are 3.16% and 3.69%, respectively, with no stated error formula or point-count denominator.",
+            "locator": "p. 929 §2.2, equations (1)–(4), substitution paragraph and final paragraph before Figure 3; Figure 4 p. 930"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The biomass assay centrifuged broth at 3000 r/min for 10 min, removed supernatant and weighed wet pellets; pellets were also dried at 60 °C to constant mass for dry weighing. The selected mass-concentration results and model X values are not individually labelled as wet or dry mass. Only the separate 3.5 kg batch result explicitly states wet pellet mass.",
+            "locator": "p. 928 §1.5; p. 929 §2.1, Table 1 and §2.2"
+          }
+        ]
+      },
+      "sampling_context": "Model-defined initial point t = 0 of the respective experimental trajectory; no absolute inoculum volume or additional batch is inferred."
+    },
+    {
+      "measurement_id": "flask-fit-error",
+      "condition_id": "flask",
+      "name": "Average logistic-model fitting error",
+      "endpoint": "OTHER",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "3.16",
+        "qualifier": "REPORTED",
+        "value": 3.16,
+        "unit": "%",
+        "basis": "Source average fitting error for the respective logistic fit. It is not biological SD/SE, a confidence interval or an observed concentration; the error formula and number of fitted points are not stated.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Origin 6.0 was used for nonlinear logistic fitting to experimental growth data. The source writes dX/dt = μmax X(1 − X/Xmax) and X = X0 exp(μmax t) / [1 − (X0/Xmax)(1 − exp(μmax t))], with X in g/dL and X = X0 at t = 0. Experimental inputs are flask X0 = 0.010 4 and Xmax = 1.500 1 g/dL, and fermenter X0 = 0.012 0 and Xmax = 1.521 1 g/dL. Fitted μmax is 1.213 d−1 (0.050 h−1) for the flask and 0.110 h−1 for the fermenter. Equation 3 uses coefficients 0.010 4, 1.213 and 0.006 9; Equation 4 uses 0.012 0, 0.110 and 0.007 9. These are model descriptions, not newly calculated predictions. The source mean fitting errors are 3.16% and 3.69%, respectively, with no stated error formula or point-count denominator.",
+            "locator": "p. 929 §2.2, equations (1)–(4), substitution paragraph and final paragraph before Figure 3; Figure 4 p. 930"
+          }
+        ]
+      },
+      "sampling_context": "Summary of the fitted trajectory, not assigned to the Table 1 harvest clock."
+    },
+    {
+      "measurement_id": "fermenter-initial-concentration",
+      "condition_id": "fermenter",
+      "name": "Experimental initial mycelial mass concentration X0",
+      "endpoint": "BIOMASS",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "0.012 0",
+        "qualifier": "REPORTED",
+        "value": 0.012,
+        "unit": "g/dL",
+        "basis": "The §2.2 experimental X0 used as input in the source logistic equation at t = 0. It is not inferred from the agar block or liquid inoculum percentage; wet/dry basis and averaging are not specified.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Origin 6.0 was used for nonlinear logistic fitting to experimental growth data. The source writes dX/dt = μmax X(1 − X/Xmax) and X = X0 exp(μmax t) / [1 − (X0/Xmax)(1 − exp(μmax t))], with X in g/dL and X = X0 at t = 0. Experimental inputs are flask X0 = 0.010 4 and Xmax = 1.500 1 g/dL, and fermenter X0 = 0.012 0 and Xmax = 1.521 1 g/dL. Fitted μmax is 1.213 d−1 (0.050 h−1) for the flask and 0.110 h−1 for the fermenter. Equation 3 uses coefficients 0.010 4, 1.213 and 0.006 9; Equation 4 uses 0.012 0, 0.110 and 0.007 9. These are model descriptions, not newly calculated predictions. The source mean fitting errors are 3.16% and 3.69%, respectively, with no stated error formula or point-count denominator.",
+            "locator": "p. 929 §2.2, equations (1)–(4), substitution paragraph and final paragraph before Figure 3; Figure 4 p. 930"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The biomass assay centrifuged broth at 3000 r/min for 10 min, removed supernatant and weighed wet pellets; pellets were also dried at 60 °C to constant mass for dry weighing. The selected mass-concentration results and model X values are not individually labelled as wet or dry mass. Only the separate 3.5 kg batch result explicitly states wet pellet mass.",
+            "locator": "p. 928 §1.5; p. 929 §2.1, Table 1 and §2.2"
+          }
+        ]
+      },
+      "sampling_context": "Model-defined initial point t = 0 of the respective experimental trajectory; no absolute inoculum volume or additional batch is inferred."
+    },
+    {
+      "measurement_id": "fermenter-fit-error",
+      "condition_id": "fermenter",
+      "name": "Average logistic-model fitting error",
+      "endpoint": "OTHER",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "3.69",
+        "qualifier": "REPORTED",
+        "value": 3.69,
+        "unit": "%",
+        "basis": "Source average fitting error for the respective logistic fit. It is not biological SD/SE, a confidence interval or an observed concentration; the error formula and number of fitted points are not stated.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Origin 6.0 was used for nonlinear logistic fitting to experimental growth data. The source writes dX/dt = μmax X(1 − X/Xmax) and X = X0 exp(μmax t) / [1 − (X0/Xmax)(1 − exp(μmax t))], with X in g/dL and X = X0 at t = 0. Experimental inputs are flask X0 = 0.010 4 and Xmax = 1.500 1 g/dL, and fermenter X0 = 0.012 0 and Xmax = 1.521 1 g/dL. Fitted μmax is 1.213 d−1 (0.050 h−1) for the flask and 0.110 h−1 for the fermenter. Equation 3 uses coefficients 0.010 4, 1.213 and 0.006 9; Equation 4 uses 0.012 0, 0.110 and 0.007 9. These are model descriptions, not newly calculated predictions. The source mean fitting errors are 3.16% and 3.69%, respectively, with no stated error formula or point-count denominator.",
+            "locator": "p. 929 §2.2, equations (1)–(4), substitution paragraph and final paragraph before Figure 3; Figure 4 p. 930"
+          }
+        ]
+      },
+      "sampling_context": "Summary of the fitted trajectory, not assigned to the Table 1 harvest clock."
+    },
+    {
+      "measurement_id": "flask-relative-pellet-count",
+      "condition_id": "flask",
+      "name": "Pellet-count ratio relative to fermenter",
+      "endpoint": "OTHER",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "1.4",
+        "qualifier": "REPORTED",
+        "value": 1.4,
+        "unit": "倍",
+        "basis": "Source-reported 1.4-fold flask-to-fermenter ratio of pellet number per unit broth volume. This is not a newly computed quotient of the separate 437 and 320 table values.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The conclusion says the two growth curves fit the logistic model and reports no difference in maximum mycelial mass concentration, without an equivalence test. It reports fermenter μmax as 2.2 times the flask fitted rate and the selected periods as 84 h versus 8 d (192 h). It also says flask pellets are smaller and that the number per unit broth volume is 1.4 times the fermenter count. Both ratios and the alternate 192 h expression are explicitly printed source statements; none is recomputed here.",
+            "locator": "p. 929 §3 first paragraph continuing below Figure 4 on p. 930; p. 930 right-column paragraph beginning 尽管摇瓶培养"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+            "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+          }
+        ]
+      },
+      "sampling_context": "Source comparison at the selected flask 8 d and fermenter 84 h production periods; unequal clocks and other operating differences remain explicit.",
+      "reference_condition_id": "fermenter"
+    },
+    {
+      "measurement_id": "fermenter-relative-fitted-rate",
+      "condition_id": "fermenter",
+      "name": "Fitted maximum-specific-growth-rate ratio relative to flask",
+      "endpoint": "OTHER",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "2.2",
+        "qualifier": "REPORTED",
+        "value": 2.2,
+        "unit": "倍",
+        "basis": "Source-reported 2.2-fold fermenter-to-flask ratio of fitted μmax. It is a calculation based on model parameters, not a direct rate observation or a newly calculated ratio.",
+        "evidence": [
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "The conclusion says the two growth curves fit the logistic model and reports no difference in maximum mycelial mass concentration, without an equivalence test. It reports fermenter μmax as 2.2 times the flask fitted rate and the selected periods as 84 h versus 8 d (192 h). It also says flask pellets are smaller and that the number per unit broth volume is 1.4 times the fermenter count. Both ratios and the alternate 192 h expression are explicitly printed source statements; none is recomputed here.",
+            "locator": "p. 929 §3 first paragraph continuing below Figure 4 on p. 930; p. 930 right-column paragraph beginning 尽管摇瓶培养"
+          },
+          {
+            "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+            "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+            "claim": "Origin 6.0 was used for nonlinear logistic fitting to experimental growth data. The source writes dX/dt = μmax X(1 − X/Xmax) and X = X0 exp(μmax t) / [1 − (X0/Xmax)(1 − exp(μmax t))], with X in g/dL and X = X0 at t = 0. Experimental inputs are flask X0 = 0.010 4 and Xmax = 1.500 1 g/dL, and fermenter X0 = 0.012 0 and Xmax = 1.521 1 g/dL. Fitted μmax is 1.213 d−1 (0.050 h−1) for the flask and 0.110 h−1 for the fermenter. Equation 3 uses coefficients 0.010 4, 1.213 and 0.006 9; Equation 4 uses 0.012 0, 0.110 and 0.007 9. These are model descriptions, not newly calculated predictions. The source mean fitting errors are 3.16% and 3.69%, respectively, with no stated error formula or point-count denominator.",
+            "locator": "p. 929 §2.2, equations (1)–(4), substitution paragraph and final paragraph before Figure 3; Figure 4 p. 930"
+          }
+        ]
+      },
+      "sampling_context": "Comparison of the two fitted trajectories; not an additional observed growth-rate series.",
+      "reference_condition_id": "flask"
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "flask-to-fermenter-period",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "flask",
+        "fermenter"
+      ],
+      "measurement_ids": [
+        "flask-period",
+        "fermenter-period"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Methods §§1.3–1.4 explicitly transfer flask broth as fermenter seed, and Table 1 compares the corresponding named endpoints. The cultures share TD300, the reported liquid-medium recipe and 25 °C, but differ in loading, inoculum form, agitation, aeration, pressure and selected clocks (8 d flask versus 84 h fermenter). Independent vessel n, dispersion and the statistical-test method are unreported. This is a source-bounded descriptive comparison, not an isolated causal effect of volume.",
+      "interpretation": "The source reports 84 h for fermenter versus 8 d for flask and marks the fermenter cell ** (p < 0.01). The conclusion also prints the alternate flask expression 192 h. No additional total duration including the static prephase is calculated.",
+      "evidence": [
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The source explicitly links the two observed cultures: §1.3 identifies flask broth as fermenter seed and §1.4 uses flask seed for the 40 L fermenter. Table 1 directly compares the source-selected flask and fermenter endpoints at 8 d and 84 h. Different inoculum forms, agitation, aeration, loading and elapsed clocks preclude an isolated causal scale-effect interpretation.",
+          "locator": "p. 928 §§1.3–1.4; p. 929 Table 1; pp. 929–930 §3 结语"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+          "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The conclusion says the two growth curves fit the logistic model and reports no difference in maximum mycelial mass concentration, without an equivalence test. It reports fermenter μmax as 2.2 times the flask fitted rate and the selected periods as 84 h versus 8 d (192 h). It also says flask pellets are smaller and that the number per unit broth volume is 1.4 times the fermenter count. Both ratios and the alternate 192 h expression are explicitly printed source statements; none is recomputed here.",
+          "locator": "p. 929 §3 first paragraph continuing below Figure 4 on p. 930; p. 930 right-column paragraph beginning 尽管摇瓶培养"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The paper does not state independent flask or fermenter replicate counts, the statistical test used for Table 1 stars, biological SD/SE, matched-time sampling or an equivalence margin. Its concentration assays describe wet and dry weighing but do not assign either basis to the concentration endpoints. The authors discuss possible natural-medium solids interference and starch hydrolysis; they do not provide a suitable substrate-consumption kinetic model or a quantitative viscosity series.",
+          "locator": "pp. 928–929 §§1.3–1.6, §2.1 and Table 1; p. 930 §3 discussion"
+        }
+      ]
+    },
+    {
+      "comparison_id": "flask-to-fermenter-selected-concentration",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "flask",
+        "fermenter"
+      ],
+      "measurement_ids": [
+        "flask-selected-concentration",
+        "fermenter-selected-concentration"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "Methods §§1.3–1.4 explicitly transfer flask broth as fermenter seed, and Table 1 compares the corresponding named endpoints. The cultures share TD300, the reported liquid-medium recipe and 25 °C, but differ in loading, inoculum form, agitation, aeration, pressure and selected clocks (8 d flask versus 84 h fermenter). Independent vessel n, dispersion and the statistical-test method are unreported. This is a source-bounded descriptive comparison, not an isolated causal effect of volume.",
+      "interpretation": "Table 1 reports 1.500 1 g/dL for flask and 1.475 0 g/dL for fermenter without stars. The conclusion says maximum concentrations do not differ, but the fermenter has a separate 96 h maximum of 1.521 1 g/dL. The selected table pair, missing mass basis and absent equivalence test do not establish equivalent performance.",
+      "evidence": [
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The source explicitly links the two observed cultures: §1.3 identifies flask broth as fermenter seed and §1.4 uses flask seed for the 40 L fermenter. Table 1 directly compares the source-selected flask and fermenter endpoints at 8 d and 84 h. Different inoculum forms, agitation, aeration, loading and elapsed clocks preclude an isolated causal scale-effect interpretation.",
+          "locator": "p. 928 §§1.3–1.4; p. 929 Table 1; pp. 929–930 §3 结语"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+          "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The conclusion says the two growth curves fit the logistic model and reports no difference in maximum mycelial mass concentration, without an equivalence test. It reports fermenter μmax as 2.2 times the flask fitted rate and the selected periods as 84 h versus 8 d (192 h). It also says flask pellets are smaller and that the number per unit broth volume is 1.4 times the fermenter count. Both ratios and the alternate 192 h expression are explicitly printed source statements; none is recomputed here.",
+          "locator": "p. 929 §3 first paragraph continuing below Figure 4 on p. 930; p. 930 right-column paragraph beginning 尽管摇瓶培养"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The paper does not state independent flask or fermenter replicate counts, the statistical test used for Table 1 stars, biological SD/SE, matched-time sampling or an equivalence margin. Its concentration assays describe wet and dry weighing but do not assign either basis to the concentration endpoints. The authors discuss possible natural-medium solids interference and starch hydrolysis; they do not provide a suitable substrate-consumption kinetic model or a quantitative viscosity series.",
+          "locator": "pp. 928–929 §§1.3–1.6, §2.1 and Table 1; p. 930 §3 discussion"
+        }
+      ]
+    },
+    {
+      "comparison_id": "flask-to-fermenter-pellet-diameter",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "flask",
+        "fermenter"
+      ],
+      "measurement_ids": [
+        "flask-pellet-diameter",
+        "fermenter-pellet-diameter"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Methods §§1.3–1.4 explicitly transfer flask broth as fermenter seed, and Table 1 compares the corresponding named endpoints. The cultures share TD300, the reported liquid-medium recipe and 25 °C, but differ in loading, inoculum form, agitation, aeration, pressure and selected clocks (8 d flask versus 84 h fermenter). Independent vessel n, dispersion and the statistical-test method are unreported. This is a source-bounded descriptive comparison, not an isolated causal effect of volume.",
+      "interpretation": "Mean pellet diameter is 1.5 mm for flask and 1.8 mm for fermenter. Table 1 marks the flask value * for a same-column p < 0.05 difference. The source suggests viscosity/shear explanations but does not establish those mechanisms experimentally.",
+      "evidence": [
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The source explicitly links the two observed cultures: §1.3 identifies flask broth as fermenter seed and §1.4 uses flask seed for the 40 L fermenter. Table 1 directly compares the source-selected flask and fermenter endpoints at 8 d and 84 h. Different inoculum forms, agitation, aeration, loading and elapsed clocks preclude an isolated causal scale-effect interpretation.",
+          "locator": "p. 928 §§1.3–1.4; p. 929 Table 1; pp. 929–930 §3 结语"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+          "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The conclusion says the two growth curves fit the logistic model and reports no difference in maximum mycelial mass concentration, without an equivalence test. It reports fermenter μmax as 2.2 times the flask fitted rate and the selected periods as 84 h versus 8 d (192 h). It also says flask pellets are smaller and that the number per unit broth volume is 1.4 times the fermenter count. Both ratios and the alternate 192 h expression are explicitly printed source statements; none is recomputed here.",
+          "locator": "p. 929 §3 first paragraph continuing below Figure 4 on p. 930; p. 930 right-column paragraph beginning 尽管摇瓶培养"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The paper does not state independent flask or fermenter replicate counts, the statistical test used for Table 1 stars, biological SD/SE, matched-time sampling or an equivalence margin. Its concentration assays describe wet and dry weighing but do not assign either basis to the concentration endpoints. The authors discuss possible natural-medium solids interference and starch hydrolysis; they do not provide a suitable substrate-consumption kinetic model or a quantitative viscosity series.",
+          "locator": "pp. 928–929 §§1.3–1.6, §2.1 and Table 1; p. 930 §3 discussion"
+        }
+      ]
+    },
+    {
+      "comparison_id": "flask-to-fermenter-pellet-count",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "flask",
+        "fermenter"
+      ],
+      "measurement_ids": [
+        "flask-pellet-count",
+        "fermenter-pellet-count"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Methods §§1.3–1.4 explicitly transfer flask broth as fermenter seed, and Table 1 compares the corresponding named endpoints. The cultures share TD300, the reported liquid-medium recipe and 25 °C, but differ in loading, inoculum form, agitation, aeration, pressure and selected clocks (8 d flask versus 84 h fermenter). Independent vessel n, dispersion and the statistical-test method are unreported. This is a source-bounded descriptive comparison, not an isolated causal effect of volume.",
+      "interpretation": "Pellet count is 437 versus 320 个/10 mL; the flask value has * (p < 0.05). Flask prose calls 437 a maximum and fermenter prose says about 320. The separately retained source 1.4-fold statement is not recomputed and does not remove the distinct-clock or sampling limits.",
+      "evidence": [
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The source explicitly links the two observed cultures: §1.3 identifies flask broth as fermenter seed and §1.4 uses flask seed for the 40 L fermenter. Table 1 directly compares the source-selected flask and fermenter endpoints at 8 d and 84 h. Different inoculum forms, agitation, aeration, loading and elapsed clocks preclude an isolated causal scale-effect interpretation.",
+          "locator": "p. 928 §§1.3–1.4; p. 929 Table 1; pp. 929–930 §3 结语"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+          "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The conclusion says the two growth curves fit the logistic model and reports no difference in maximum mycelial mass concentration, without an equivalence test. It reports fermenter μmax as 2.2 times the flask fitted rate and the selected periods as 84 h versus 8 d (192 h). It also says flask pellets are smaller and that the number per unit broth volume is 1.4 times the fermenter count. Both ratios and the alternate 192 h expression are explicitly printed source statements; none is recomputed here.",
+          "locator": "p. 929 §3 first paragraph continuing below Figure 4 on p. 930; p. 930 right-column paragraph beginning 尽管摇瓶培养"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The paper does not state independent flask or fermenter replicate counts, the statistical test used for Table 1 stars, biological SD/SE, matched-time sampling or an equivalence margin. Its concentration assays describe wet and dry weighing but do not assign either basis to the concentration endpoints. The authors discuss possible natural-medium solids interference and starch hydrolysis; they do not provide a suitable substrate-consumption kinetic model or a quantitative viscosity series.",
+          "locator": "pp. 928–929 §§1.3–1.6, §2.1 and Table 1; p. 930 §3 discussion"
+        }
+      ]
+    },
+    {
+      "comparison_id": "flask-to-fermenter-fitted-rate",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "flask",
+        "fermenter"
+      ],
+      "measurement_ids": [
+        "flask-fitted-rate",
+        "fermenter-fitted-rate"
+      ],
+      "endpoint": "SPECIFIC_RATE",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Methods §§1.3–1.4 explicitly transfer flask broth as fermenter seed, and Table 1 compares the corresponding named endpoints. The cultures share TD300, the reported liquid-medium recipe and 25 °C, but differ in loading, inoculum form, agitation, aeration, pressure and selected clocks (8 d flask versus 84 h fermenter). Independent vessel n, dispersion and the statistical-test method are unreported. This is a source-bounded descriptive comparison, not an isolated causal effect of volume. The μmax entries are fits to the complete trajectories rather than single-time observations.",
+      "interpretation": "The source fitted μmax values are 0.050 and 0.110 h−1, with the fermenter value ** (p < 0.01), and it reports a 2.2-fold ratio. These are source-calculated logistic parameters; this context-only comparison does not recast them as direct rate observations.",
+      "evidence": [
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The source explicitly links the two observed cultures: §1.3 identifies flask broth as fermenter seed and §1.4 uses flask seed for the 40 L fermenter. Table 1 directly compares the source-selected flask and fermenter endpoints at 8 d and 84 h. Different inoculum forms, agitation, aeration, loading and elapsed clocks preclude an isolated causal scale-effect interpretation.",
+          "locator": "p. 928 §§1.3–1.4; p. 929 Table 1; pp. 929–930 §3 结语"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+          "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "The conclusion says the two growth curves fit the logistic model and reports no difference in maximum mycelial mass concentration, without an equivalence test. It reports fermenter μmax as 2.2 times the flask fitted rate and the selected periods as 84 h versus 8 d (192 h). It also says flask pellets are smaller and that the number per unit broth volume is 1.4 times the fermenter count. Both ratios and the alternate 192 h expression are explicitly printed source statements; none is recomputed here.",
+          "locator": "p. 929 §3 first paragraph continuing below Figure 4 on p. 930; p. 930 right-column paragraph beginning 尽管摇瓶培养"
+        },
+        {
+          "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+          "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+          "claim": "Origin 6.0 was used for nonlinear logistic fitting to experimental growth data. The source writes dX/dt = μmax X(1 − X/Xmax) and X = X0 exp(μmax t) / [1 − (X0/Xmax)(1 − exp(μmax t))], with X in g/dL and X = X0 at t = 0. Experimental inputs are flask X0 = 0.010 4 and Xmax = 1.500 1 g/dL, and fermenter X0 = 0.012 0 and Xmax = 1.521 1 g/dL. Fitted μmax is 1.213 d−1 (0.050 h−1) for the flask and 0.110 h−1 for the fermenter. Equation 3 uses coefficients 0.010 4, 1.213 and 0.006 9; Equation 4 uses 0.012 0, 0.110 and 0.007 9. These are model descriptions, not newly calculated predictions. The source mean fitting errors are 3.16% and 3.69%, respectively, with no stated error formula or point-count denominator.",
+          "locator": "p. 929 §2.2, equations (1)–(4), substitution paragraph and final paragraph before Figure 3; Figure 4 p. 930"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "TD300 / 天达300 and the supplying institution are reported; no culture-collection accession, independent strain identifier or external taxonomy mapping is established."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "flask",
+      "reason": "The 500 mL nominal flask and 150 mL initial-medium charge are explicit. Final broth volume, sampled-volume losses and an agar-block volume are not stated."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "fermenter",
+      "reason": "Only the 40 L nominal capacity is an absolute volume. The 70% loading coefficient and 7.5% inoculation of total medium remain reported percentages; absolute working, medium, inoculum and final volumes and whether loading includes inoculum are unresolved."
+    },
+    {
+      "scope": "media",
+      "reason": "The source recipe and preparation are retained, but initial pH, salt hydration states, final post-filtration composition and any correction for residual natural-medium solids are not supplied."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Concentration endpoints and X0/Xmax are not individually labelled wet or dry, and neither their estimator nor independent n is stated. Pellet diameters are explicitly averages, flask count is described as a maximum and fermenter prose as approximate. Table 1 gives no SD/SE, test name or replication hierarchy."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "fermenter",
+      "reason": "The wet batch total and small-pellet fraction have no separately restated clock, independent batch count or fraction denominator. The 2 mm threshold is strict; the reported 89%以上 percentage is inclusive AT_LEAST, not an exact count."
+    },
+    {
+      "scope": "measurements",
+      "reason": "Exact unlabeled graph ordinates for pH, dissolved oxygen, sugar and biomass are not extracted. No quantitative viscosity series or substrate-consumption kinetic model is provided; kinetic coefficients and alternate parameter expressions remain model context."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The explicit seed transfer and source Table 1 comparisons support observed transfer, but unequal selected clocks and multiple operating differences prevent an isolated scale effect. Unstarred concentration and no-difference prose do not establish equivalence. Fit parameters and source ratios remain calculations."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource for this TD300 culture and experiment has been established; no flowsheet or techno-economic content is imported."
+    }
+  ],
+  "limitations": [
+    "The record covers one reported TD300 flask-to-fermenter study. It does not infer a collection accession, a distinct strain from the Chinese label, biological replicate counts or an industrial manufacturing cohort.",
+    "Three direct volume observations are retained. Percentage loading and inoculation, a broth assay aliquot and Petri-dish diameter are method context and are not converted into cultivation volumes.",
+    "The 24 h static flask phase followed by 7–8 d shaking and the selected 8 d result are both retained without summing them. The conclusion itself prints 8 d (192 h); no conversion has been calculated here.",
+    "Fermenter Table 1 concentration 1.475 0 g/dL is at 84 h; the separate 1.521 1 g/dL maximum is at 96 h. The 3.5 kg wet mass and pellet distribution occur in the selected-production paragraph without separately repeated clocks.",
+    "Chinese/body/table mass concentrations use g/dL, while the English abstract prints g/ml. No conversion, averaging between units or silent source correction is made. Wet/dry basis remains unresolved except for the explicit wet batch mass.",
+    "Figure 1 labels flask time in h despite day-based prose and Figure 3; Figure 4 English text says shaking flask although its Chinese caption and body identify the fermenter. Curves are not digitized or treated as extra experiments.",
+    "Flask reducing sugar is reported as 8.22% on day 4 despite the Figure 1 g/dL axis. The percent convention is not supplied, and the literal is not repaired from the graph.",
+    "Table 1 stars apply only to the pair within each column: * p < 0.05 and ** p < 0.01. No test name, independent n, SD/SE or equivalence test is supplied; the unstarred concentration pair does not establish equal scale performance.",
+    "The fitted μmax values, average fit errors and source relative ratios are REPORTED_CALCULATION. Alternate 1.213 d−1 and equation coefficients are retained as representations of the same source model, not new observed parameters, predictions or recalculated ratios.",
+    "The bilingual abstracts reverse the relative viscosity-decline explanation. The discussion proposes viscosity and shear effects, but no quantitative viscosity time course or causal test supports selecting one direction.",
+    "The journal archive offers free full-text access under the publisher policy verified in the root access addendum. The cached article carries an all-rights-reserved notice and no reusable full-text licence has been established. The external PDF is not redistributed; local registered factual/access JSON artifacts are not PDF registration or proof of completed publication.",
+    "Background national-production figures, other mushroom species and cited studies are outside this experimental cohort. No new graph points, nutrient conversions, working fills, sample counts or model predictions are calculated."
+  ],
+  "evidence": [
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "The paper reports Pleurotus ostreatus TD300, also labelled 平菇天达300, supplied by the edible-fungi research and development centre of the Henan Academy of Agricultural Sciences. It does not give a separate culture-collection accession.",
+      "locator": "p. 927 title and abstracts; p. 928 §1.1 菌种"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "Stock was held at 4 °C, placed at room temperature for 2 d, grown on PDA tube slants at 25 °C until colonized, then on PDA plates at 25 °C until the plate was filled. A mycelial block 1 cm in diameter was taken for inoculation; stock-vessel capacities and liquid fills are not reported.",
+      "locator": "p. 928 §1.1 菌种"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "The shared liquid-medium recipe is corn powder 1 g/dL, soybean meal powder 2 g/dL, sucrose 3 g/dL, yeast powder 0.5 g/dL, KH2PO4 0.1 g/dL, MgSO4 0.05 g/dL and CaCO3 0.2 g/dL. The prepared medium was boiled for 30 min, filtered through three gauze layers, dispensed and sterilized at 121 °C for 30 min. No salt hydration states, initial pH or unit conversions are supplied.",
+      "locator": "p. 928 §1.2 液体培养基"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "A 500 mL conical flask received 150 mL culture medium and one mycelial block with the mycelium facing upwards. It was held statically at 25 °C for 24 h, then shaken at 25 °C and 150 r/min for 7–8 d until abundant pellets and clearer broth were obtained. Broth could be used directly as liquid spawn or as fermenter seed. pH, biomass and reducing-sugar mass concentration were sampled daily. The relation of the initial static period to the selected 8 d endpoint is not resolved.",
+      "locator": "p. 928 §1.3 摇瓶培养; §2.1 flask paragraph; p. 929 Table 1"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "The culture used a 40 L BIOTECH-40JS fully automatic mechanically stirred and aerated fermenter, manufactured by Shanghai Baoxing. The reported liquid-loading coefficient is 70%; inoculation uses flask seed at 7.5% of total medium volume. The settings are 25 °C, 160 r/min, 0.04 MPa vessel pressure and 0.7 N·m³/h air supply. Every 12 h, biomass, reducing sugar, pH and dissolved oxygen were measured; pH and dissolved oxygen used online electrodes. Absolute working, inoculum and final volumes, the pressure reference and the gas normal-volume reference conditions are not stated.",
+      "locator": "p. 928 §1.4 发酵罐培养, from lower left column through upper right column; §1.6"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "The source explicitly links the two observed cultures: §1.3 identifies flask broth as fermenter seed and §1.4 uses flask seed for the 40 L fermenter. Table 1 directly compares the source-selected flask and fermenter endpoints at 8 d and 84 h. Different inoculum forms, agitation, aeration, loading and elapsed clocks preclude an isolated causal scale-effect interpretation.",
+      "locator": "p. 928 §§1.3–1.4; p. 929 Table 1; pp. 929–930 §3 结语"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "Pellets were counted and their sizes measured in 10 mL fermentation-broth aliquots placed in 9 cm Petri dishes. Viscous samples were diluted with an appropriate, unspecified amount of water before counting. The source reports counts per 10 mL, not per physical cultivation vessel or per mL; dilution factors and independent pellet-sample counts are not supplied.",
+      "locator": "p. 928 §1.5 培养液中菌丝球个数、大小及菌丝体质量浓度测量"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "The biomass assay centrifuged broth at 3000 r/min for 10 min, removed supernatant and weighed wet pellets; pellets were also dried at 60 °C to constant mass for dry weighing. The selected mass-concentration results and model X values are not individually labelled as wet or dry mass. Only the separate 3.5 kg batch result explicitly states wet pellet mass.",
+      "locator": "p. 928 §1.5; p. 929 §2.1, Table 1 and §2.2"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "Reducing sugar was measured by the DNS method. Flask pH used a pH meter; fermenter pH and dissolved oxygen used online electrodes. The paper provides no exact numerical pH or dissolved-oxygen outcome series in its prose or tables; their plotted points are not digitized here.",
+      "locator": "p. 928 §1.6; Figures 1 and 2 on pp. 928–929"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "Table 1 gives flask/fermenter values respectively: fermentation period 8 d / 84 h**, mycelial mass concentration 1.500 1 / 1.475 0 g/dL, pellet diameter 1.5* / 1.8 mm, pellet count 437* / 320 个/10 mL, and fitted μmax 0.050 / 0.110**. The body states h−1 for these fitted rates. The table footnote assigns * to p < 0.05 and ** to p < 0.01 for the pair in the same column. The mass-concentration pair has no star; no test name, biological n or dispersion statistic is given.",
+      "locator": "p. 929 Table 1, complete two-row/five-column grid and footnote; §2.2 fitted-rate paragraph"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "Flask growth was slow during days 1–3 and rapid during days 4–7. The prose reports maximum mycelial concentration 1.500 1 g/dL at day 8, maximum pellet count 437 个/10 mL and mean diameter 1.5 mm, followed by autolysis and biomass decline. It selects an 8 d seed-culture period. The reducing-sugar mass concentration rose to a reported maximum of 8.22% on day 4 and then declined. That percent literal is retained despite the g/dL-labelled sugar axis in Figure 1.",
+      "locator": "p. 928 §2.1 complete flask paragraph and Figure 1; p. 929 Table 1"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "Fermenter culture showed a 24 h adaptation period. Mycelial concentration reached 1.475 0 g/dL at 84 h and its separate maximum 1.521 1 g/dL at 96 h, then declined. The strongest dissolved-oxygen fall occurred during 36–72 h; reducing sugar declined almost linearly during 24–72 h. The selected production period was 84 h. In that discussion the authors report about 320 pellets per 10 mL, mean diameter 1.8 mm, 89%以上 of pellets below 2 mm, and total wet pellet mass 3.5 kg. These latter observations have no separately restated sampling clock or independent n; Table 1 prints 320 without an approximation qualifier.",
+      "locator": "p. 929 §2.1 paragraph below Figure 2, continuing to Table 1"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "Origin 6.0 was used for nonlinear logistic fitting to experimental growth data. The source writes dX/dt = μmax X(1 − X/Xmax) and X = X0 exp(μmax t) / [1 − (X0/Xmax)(1 − exp(μmax t))], with X in g/dL and X = X0 at t = 0. Experimental inputs are flask X0 = 0.010 4 and Xmax = 1.500 1 g/dL, and fermenter X0 = 0.012 0 and Xmax = 1.521 1 g/dL. Fitted μmax is 1.213 d−1 (0.050 h−1) for the flask and 0.110 h−1 for the fermenter. Equation 3 uses coefficients 0.010 4, 1.213 and 0.006 9; Equation 4 uses 0.012 0, 0.110 and 0.007 9. These are model descriptions, not newly calculated predictions. The source mean fitting errors are 3.16% and 3.69%, respectively, with no stated error formula or point-count denominator.",
+      "locator": "p. 929 §2.2, equations (1)–(4), substitution paragraph and final paragraph before Figure 3; Figure 4 p. 930"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "The conclusion says the two growth curves fit the logistic model and reports no difference in maximum mycelial mass concentration, without an equivalence test. It reports fermenter μmax as 2.2 times the flask fitted rate and the selected periods as 84 h versus 8 d (192 h). It also says flask pellets are smaller and that the number per unit broth volume is 1.4 times the fermenter count. Both ratios and the alternate 192 h expression are explicitly printed source statements; none is recomputed here.",
+      "locator": "p. 929 §3 first paragraph continuing below Figure 4 on p. 930; p. 930 right-column paragraph beginning 尽管摇瓶培养"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "The English abstract prints g/ml for the selected mass concentrations, whereas the Chinese abstract, Table 1 and body use g/dL. Figure 1 prints a flask time axis in h despite day-based flask prose and Figure 3. Figure 4 has a fermenter Chinese caption and body attribution but a shaking-flask English caption. The Chinese and English abstracts give opposite directions for the proposed relative viscosity decline; the discussion offers viscosity and shear as possible explanations, not measured causal proof. The exact 8.22% sugar prose is not reconciled by digitizing the g/dL-labelled graph.",
+      "locator": "p. 927 Chinese and English abstracts; p. 928 §2.1 and Figure 1; pp. 929–930 §2.2, Figures 3–4 and §3"
+    },
+    {
+      "reference": "https://spyswjs.ijournals.cn/spyswjs/article/abstract/201006023",
+      "title": "WANG Lan-qing, GAO Yu-qian, QI Yuan-cheng, SHEN Jin-wen and QIU Li-you (2010). Comparison of Mycelial Growth Kinetics Model for Pleurotus ostreatus Cultured in Shaking Flask and Fermenter / 平菇液体菌种摇瓶和发酵罐生长动力学模型的比较. Journal of Food Science and Biotechnology / 食品与生物技术学报 29(6):927–930. Article 1673-1689(2010)06-0927-04.",
+      "claim": "The paper does not state independent flask or fermenter replicate counts, the statistical test used for Table 1 stars, biological SD/SE, matched-time sampling or an equivalence margin. Its concentration assays describe wet and dry weighing but do not assign either basis to the concentration endpoints. The authors discuss possible natural-medium solids interference and starch hydrolysis; they do not provide a suitable substrate-consumption kinetic model or a quantitative viscosity series.",
+      "locator": "pp. 928–929 §§1.3–1.6, §2.1 and Table 1; p. 930 §3 discussion"
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-15T14:54:15Z",
+      "curator": "codex-scaleup-oa-researcher",
+      "action": "CREATE",
+      "summary": "Curate Pleurotus ostreatus TD300 flask-fermenter scale transfer",
+      "history_file": "history/records/pleurotus-ostreatus-td300-wang2010-flask-fermenter-scale-transfer/2026-12-15T145415Z-codex-scaleup-oa-researcher-0a0e04.yaml"
+    }
+  ]
+}
