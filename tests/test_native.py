@@ -9,6 +9,7 @@ import pytest
 from kg_microbe_history.scaffold import build_record
 
 from scaleupmech.cli import new_history
+from scaleupmech.pages import catalogue
 from scaleupmech.validate import (
     load,
     validate_history_links,
@@ -489,12 +490,19 @@ def test_history_writer_dry_run_apply_and_append_only(repo, record):
         apply=False,
     )
     result = new_history(repo, args)
+    revision = "a" * 40
+    assert catalogue(repo, revision)["records"] == []
     assert result["applied"] is False
     assert not (repo / args.record).exists()
     assert not list((repo / "history").rglob("*.yaml"))
     args.apply = True
     new_history(repo, args)
     assert validate_repository(repo) == 1
+    assert catalogue(repo, revision)["records"] == [{
+        "id": record["id"], "label": record["name"], "group": "Record kind",
+        "categories": [record["record_kind"]],
+        "url": f"https://github.com/CultureBotAI/ScaleupMech/blob/{revision}/{args.record}",
+    }]
     saved = load((repo / args.record).read_text())
     assert {key: value for key, value in saved.items() if key != "curation_history"} == record
     original_event = deepcopy(saved["curation_history"][0])

@@ -8,6 +8,11 @@ on:
     branches: [main]
     paths:
       - 'site/**'
+      - 'data/scale_transfers/**'
+      - 'history/**'
+      - 'src/scaleupmech/**'
+      - 'uv.lock'
+      - 'pyproject.toml'
       - '.github/workflows/pages.yaml'
   workflow_dispatch:
 
@@ -21,6 +26,12 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - uses: astral-sh/setup-uv@bec219d24cd3e171d82865faccec33120bb574f4 # v10.1.0
+        with:
+          version: "0.12.5"
+          python-version: "3.13"
+      - name: Build the validated record kind catalogue
+        run: uv run --locked python -m scaleupmech.pages "$GITHUB_SHA" site/tree-records.json
       - name: Check the landing page and its links
         run: python3 -m unittest discover -s tests -p test_pages.py
       - name: Upload public site files
