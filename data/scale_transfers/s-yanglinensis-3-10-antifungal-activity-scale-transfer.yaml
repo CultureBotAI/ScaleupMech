@@ -1,0 +1,316 @@
+{
+  "id": "ScaleupMech:s-yanglinensis-3-10-antifungal-activity-scale-transfer",
+  "name": "Streptomyces yanglinensis 3–10 antifungal activity at 5, 15 and 30 L fermenter scales",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Yang et al. (2024) report batch cultivation at three fermenter sizes and a source-described similarity in antifungal activity. The curated endpoint is the inhibition zone of cultural filtrate against Aspergillus niger A-1, not a measured reveromycin A or B titer. The numeric cross-scale observations retain the source distinction between the largest zone at 5 L and the average zone at 30 L.",
+  "organism": {
+    "reported_name": "Streptomyces yanglinensis",
+    "strain_label": "3–10",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+        "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+        "claim": "The production organism is S. yanglinensis 3–10; A. niger A-1 is the bioassay indicator, not the cultivated production strain.",
+        "locator": "Section 2.1 Microbial strains",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Submerged batch production of antifungal substances by S. yanglinensis 3–10. Activity was measured by an Oxford-cup cultural-filtrate bioassay against A. niger A-1. The paper associates reveromycins A and B with prior compound identification; its cross-scale comparison measures antifungal activity.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+        "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+        "claim": "The paper describes AFS production, the indicator assay and prior identification of reveromycins.",
+        "locator": "Sections 2.1, 2.3, 2.7 and 3.5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "fermenter-5l",
+      "name": "Source-labelled 5 L fermenter",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed S. yanglinensis 3–10 batch cultivation labelled as a 5 L fermenter in the scale comparison. The source carries 200 rpm agitation, 0.75 vvm aeration and 3% starch from the small fermenter to the larger fermenters; Figure 4 compares the cultures after 72 h. The every-24-hour sampling statement in Section 2.6 is assigned only to the 15 L and 30 L runs. The volume here denotes fermenter size, not a verified working volume.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5.0,
+            "unit": "L",
+            "basis": "Source-labelled fermenter size; not working broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+                "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+                "claim": "The scale comparison names a 5 L fermenter.",
+                "locator": "Section 2.6, final paragraph; Figure 4 caption; Section 3.5",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Optimized production medium (OPM): soluble starch 3%, peptone 0.75%, yeast extract 0.025%, soybean meal 1%, K2HPO4•3H2O 0.5 g/L, KH2PO4 0.7 g/L, MgSO4·7H2O 0.4 g/L, MnSO4·H2O 0.02 g/L, and ZnSO4·7H2O 0.01 g/L. The source does not specify a mass/volume basis for the percentage ingredients. Section 2.6 transfers the starch-based running conditions to the 15 L and 30 L fermenters.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+            "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+            "claim": "OPM composition and transfer of running conditions are reported.",
+            "locator": "Sections 2.1 Microbial strains and 2.6 Fermentation runs",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+          "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+          "claim": "Strain 3–10 was cultivated in the source-labelled 5 L fermenter.",
+          "locator": "Sections 2.6 and 3.5; Figure 4 caption",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "fermenter-15l",
+      "name": "Source-labelled 15 L fermenter",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed S. yanglinensis 3–10 batch cultivation labelled as a 15 L fermenter in the scale comparison. The source carries 200 rpm agitation, 0.75 vvm aeration and 3% starch from the small fermenter to the larger fermenters; samples were taken every 24 h through 72 h. The volume here denotes fermenter size, not a verified working volume.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "15",
+            "qualifier": "REPORTED",
+            "value": 15.0,
+            "unit": "L",
+            "basis": "Source-labelled fermenter size; not working broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+                "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+                "claim": "The scale comparison names a 15 L fermenter.",
+                "locator": "Section 2.6, final paragraph; Figure 4 caption; Section 3.5",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Optimized production medium (OPM): soluble starch 3%, peptone 0.75%, yeast extract 0.025%, soybean meal 1%, K2HPO4•3H2O 0.5 g/L, KH2PO4 0.7 g/L, MgSO4·7H2O 0.4 g/L, MnSO4·H2O 0.02 g/L, and ZnSO4·7H2O 0.01 g/L. The source does not specify a mass/volume basis for the percentage ingredients. Section 2.6 transfers the starch-based running conditions to the 15 L and 30 L fermenters.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+            "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+            "claim": "OPM composition and transfer of running conditions are reported.",
+            "locator": "Sections 2.1 Microbial strains and 2.6 Fermentation runs",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+          "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+          "claim": "Strain 3–10 was cultivated in the source-labelled 15 L fermenter.",
+          "locator": "Sections 2.6 and 3.5; Figure 4 caption",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "fermenter-30l",
+      "name": "Source-labelled 30 L fermenter",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed S. yanglinensis 3–10 batch cultivation labelled as a 30 L fermenter in the scale comparison. The source carries 200 rpm agitation, 0.75 vvm aeration and 3% starch from the small fermenter to the larger fermenters; samples were taken every 24 h through 72 h. The volume here denotes fermenter size, not a verified working volume.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "30",
+            "qualifier": "REPORTED",
+            "value": 30.0,
+            "unit": "L",
+            "basis": "Source-labelled fermenter size; not working broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+                "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+                "claim": "The scale comparison names a 30 L fermenter.",
+                "locator": "Section 2.6, final paragraph; Figure 4 caption; Section 3.5",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Optimized production medium (OPM): soluble starch 3%, peptone 0.75%, yeast extract 0.025%, soybean meal 1%, K2HPO4•3H2O 0.5 g/L, KH2PO4 0.7 g/L, MgSO4·7H2O 0.4 g/L, MnSO4·H2O 0.02 g/L, and ZnSO4·7H2O 0.01 g/L. The source does not specify a mass/volume basis for the percentage ingredients. Section 2.6 transfers the starch-based running conditions to the 15 L and 30 L fermenters.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+            "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+            "claim": "OPM composition and transfer of running conditions are reported.",
+            "locator": "Sections 2.1 Microbial strains and 2.6 Fermentation runs",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+          "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+          "claim": "Strain 3–10 was cultivated in the source-labelled 30 L fermenter.",
+          "locator": "Sections 2.6 and 3.5; Figure 4 caption",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "fermenter-5l-izd-largest",
+      "condition_id": "fermenter-5l",
+      "endpoint": "OTHER",
+      "name": "Antifungal activity (inhibition zone diameter)",
+      "quantity": {
+        "reported_value": "50",
+        "qualifier": "REPORTED",
+        "value": 50.0,
+        "unit": "mm",
+        "basis": "Largest inhibition zone diameter reported for the 5 L fermenter cultural filtrate; not a mean or a product concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+            "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+            "claim": "The largest IZD was 50 mm in the 5 L fermenter.",
+            "locator": "Section 3.5 Large-scale fermentation",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Figure 4 compares filtrates after 72 h fermentation. The Section 2.3 assay uses three 200 μL aliquots per culture in Oxford cups on PDA with A. niger conidia; plates are incubated at 37°C for 72 h before zone measurement. Section 3.5 gives the largest, not the average, 5 L zone."
+    },
+    {
+      "measurement_id": "fermenter-30l-izd-average",
+      "condition_id": "fermenter-30l",
+      "endpoint": "OTHER",
+      "name": "Antifungal activity (inhibition zone diameter)",
+      "quantity": {
+        "reported_value": "44",
+        "qualifier": "REPORTED",
+        "value": 44.0,
+        "unit": "mm",
+        "basis": "Average inhibition zone diameter reported for the 30 L fermenter cultural filtrate; not a product concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+            "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+            "claim": "The average IZD was 44 mm in the 30 L fermenter.",
+            "locator": "Section 3.5 Large-scale fermentation",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Figure 4 compares filtrates after 72 h fermentation using the Section 2.3 A. niger A-1 bioassay. Section 3.5 reports an average at 30 L without numeric variability or a scale-specific biological-replicate count."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "5l-to-30l-antifungal-activity",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "fermenter-5l",
+        "fermenter-30l"
+      ],
+      "measurement_ids": [
+        "fermenter-5l-izd-largest",
+        "fermenter-30l-izd-average"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "Section 2.6 carries the same strain, starch medium and running conditions from 5 L to the larger fermenters; Figure 4 compares cultural-filtrate activity after 72 h using the same indicator bioassay. Section 3.5 says activity in the 15 L and 30 L fermenters did not differ from the 5 L result. The two retained numbers are different summary statistics (largest versus average), so they do not support a curator-calculated difference or a matched numerical equivalence claim.",
+      "interpretation": "Preserve the authors’ qualitative comparison of antifungal activity. Do not infer equal reveromycin concentrations, equal working volumes, or a quantitative scale effect from the largest 5 L zone and average 30 L zone.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+          "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+          "claim": "The source explicitly compares activity across fermenter sizes while reporting largest and average zones separately.",
+          "locator": "Section 2.6; Figure 4 caption; Section 3.5; Section 5 Conclusion",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Sections 2.5–2.7 and Figure 4 use a 5 L fermenter label, while Section 2.6 also describes a 5.7 L Bioflo-IIc vessel with 4.5 L production medium and Section 2.7 calls 5 L the medium capacity. These descriptions are not reconciled or assigned as an unambiguous working volume for the comparison.",
+    "The large-scale comparison reports a largest 5 L zone and an average 30 L zone. No new difference, ratio or statistical inference is calculated.",
+    "Antifungal activity is a cultural-filtrate bioassay endpoint. The source’s AFS yield estimates from an IZD calibration are distinct from direct chemical measurements and are not imported as reveromycin titers.",
+    "The 15 L condition is retained as an observed culture, but no numeric 15 L endpoint is transcribed from the plate photograph.",
+    "The production strain label is retained without inferring a collection accession or taxonomy mapping from its reported ancestry."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2024.1378834",
+      "title": "Optimized submerged batch fermentation for metabolic switching in Streptomyces yanglinensis 3–10 providing platform for reveromycin A and B biosynthesis, engineering, and production",
+      "claim": "Primary open-access study reports antifungal-activity scale transfer with the above volume and endpoint limits.",
+      "locator": "Sections 2.1–2.9 and 3.5; Figure 4; Section 5",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "fermenter-5l",
+      "reason": "Small-scale vessel/medium descriptions conflict; no unambiguous working volume is assigned."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "fermenter-15l",
+      "reason": "No working volume is specified for the 15 L comparison culture in Sections 2.6 and 3.5."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "fermenter-30l",
+      "reason": "No working volume is specified for the 30 L comparison culture in Sections 2.6 and 3.5."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "fermenter-15l",
+      "reason": "Section 3.5 gives only qualitative activity at 15 L; Figure 4 is an assay photograph, not a numeric 15 L data table."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Matched mean values, biological replicate counts and numeric uncertainties at all three scales are not established by the retained comparison. Similar activity does not establish equal chemical product concentration."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No matching PISCES resource metadata has been verified for this study; no external flowsheet equivalence is asserted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T01:19:59Z",
+      "curator": "codex",
+      "action": "CREATE",
+      "summary": "Curate reported antifungal activity across three fermenter scales",
+      "history_file": "history/records/s-yanglinensis-3-10-antifungal-activity-scale-transfer/2026-12-13T011959Z-codex-82c97e.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T01:23:04Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Correct the scope of the larger-scale sampling schedule",
+      "history_file": "history/records/s-yanglinensis-3-10-antifungal-activity-scale-transfer/2026-12-13T012304Z-codex-9a6b0a.yaml"
+    }
+  ]
+}

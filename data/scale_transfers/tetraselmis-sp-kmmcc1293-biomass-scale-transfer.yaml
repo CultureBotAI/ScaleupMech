@@ -1,0 +1,929 @@
+{
+  "id": "ScaleupMech:tetraselmis-sp-kmmcc1293-biomass-scale-transfer",
+  "name": "Tetraselmis sp. KMMCC 1293 biomass scale transfer in conventional and ROSEMAX bioreactors",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Actual laboratory and pilot cultures of source strain KMMCC 1293 (=LIMS-PS-1293) in two reactor designs. Four Table 1 dry-biomass concentrations and five separately reported volume quantities are retained. Each design is compared across scales with the source’s lowercase statistical scope; between-design capital-letter comparisons remain distinct. Volume roles, sampling and physical-control limits are not resolved by calculation.",
+  "organism": {
+    "reported_name": "Tetraselmis sp.",
+    "strain_label": "KMMCC 1293",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/md21110576",
+        "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+        "claim": "The study explicitly identifies Tetraselmis sp. KMMCC 1293 (=LIMS-PS-1293), obtained from the Library of Marine Samples at KIOST. Both designs and scales cultivate this reported microalga. The equivalence of KMMCC 1293 and LIMS-PS-1293 is explicitly attributed to the article; it is not a species-level reassignment or inferred synonymy with another Tetraselmis strain.",
+        "locator": "Section 4.1 first paragraph, original PDF page 9; Table 1 caption, page 3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://kmcc.pknu.ac.kr/resources/resources_info.php?pr_key=33057&query=%26page%3D36",
+        "title": "Pukyong National University Korean Microalgae Culture Collection: resource LIMS-PS-1293, record 33057",
+        "claim": "The official collection record, inspected on 13 December 2026, lists resource number LIMS-PS-1293 under Tetraselmis sp. in Basic information. Its synonym field is blank and it supplies no species epithet. This corroborates the resource number and genus in the article’s alternate designation, while the explicit equivalence to KMMCC 1293 remains attributed to Lee et al. Section 4.1. Catalogue cultivation information belongs to the reference collection entry and does not describe the paper’s four experimental cultures.",
+        "locator": "Record 33057: Basic information (기본 정보), taxonomic line and resource number (자원번호); blank synonym field (동종이명); Cultivation information (배양 정보); footer; accessed 13 December 2026",
+        "source_license": "© Pukyong National University Korean Microalgae Culture Collection. All Rights Reserved. Public factual metadata; the article’s CC BY 4.0 does not apply to this page."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Cultivation of microalgal biomass using a conventional bubble column and the continuously circulated ROSEMAX design at laboratory and greenhouse pilot scales. The selected endpoint is gravimetric dry-biomass concentration. Pigment composition, flow-cytometric cell proportions, photosynthetic performance and projected industrial installations are contextual exclusions.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/md21110576",
+        "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+        "claim": "The study explicitly identifies Tetraselmis sp. KMMCC 1293 (=LIMS-PS-1293), obtained from the Library of Marine Samples at KIOST. Both designs and scales cultivate this reported microalga. The equivalence of KMMCC 1293 and LIMS-PS-1293 is explicitly attributed to the article; it is not a species-level reassignment or inferred synonymy with another Tetraselmis strain.",
+        "locator": "Section 4.1 first paragraph, original PDF page 9; Table 1 caption, page 3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/md21110576",
+        "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+        "claim": "The authors explicitly compare actual laboratory and pilot cultures separately for the conventional bubble column and ROSEMAX. Table 1 and Section 2.1 report a decrease in conventional-column biomass across scales, whereas ROSEMAX biomass has no significant scale difference (p > 0.05). This source comparison retains changed laboratory/greenhouse illumination and temperature, design-specific volume roles, unresolved biomass sampling and replication. Nonsignificance is not statistical equivalence and these results do not isolate a volume-only causal effect.",
+        "locator": "Section 2.1 sole paragraph and Table 1 biomass rows/caption, page 3; Section 4.2, pages 9–10; Discussion scale-up paragraph, page 9",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/md21110576",
+        "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+        "claim": "Within the laboratory scale, the source reports no significant biomass difference between the two designs; at pilot scale, Table 1 assigns B to conventional-column biomass and A to ROSEMAX biomass, with p ≤ 0.05. These uppercase design comparisons are distinct from the lowercase within-design scale tests. The retained structured comparisons follow each design across scales; the within-scale design statistics are contextual and are not substituted for those scale tests.",
+        "locator": "Section 2.1 and Table 1 caption/biomass rows, page 3; Discussion second paragraph, page 7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/md21110576",
+        "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+        "claim": "Section 4.4 determines dried biomass concentration from the dry-weight difference before and after filtering a 20-mL culture sample through GF/C paper, followed by drying at 50°C for 12 h. The selected endpoint is the resulting gravimetric dry-biomass concentration per culture volume. OBSERVED denotes this analytical mass measurement with its normalization, not a kinetic productivity, an OD-to-biomass model, a substrate yield or a newly computed total mass. The paper’s word calculated is preserved as its analytical weight-difference operation.",
+        "locator": "Section 4.4 sole paragraph, page 10; Table 1 biomass concentration (g/L, DW) rows, page 3",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/md21110576",
+        "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+        "claim": "The Discussion’s approximately 2500-L and 5000-L ROSEMAX installations are projected extensions, not cultivated conditions in this study, and it explicitly calls for future mixing/mass-transfer analysis. Its approximately 36-times scale-up wording is not a calculated ratio in this record. Discussion calls the bubble-column thickness 0.6 m, whereas Methods gives pilot diameter 0.45 m; no geometry-based culture volume or corrected dimension is derived. Supply/replenishment hardware does not establish that a continuous-feed regime was used for the selected observations.",
+        "locator": "Discussion scale-up/design paragraph continuing from page 8 to page 9; Section 4.3 first and second paragraphs, page 10; actual Figure 5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "kmmcc1293-bubble-laboratory",
+      "name": "KMMCC 1293 conventional bubble column, laboratory",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual laboratory cultivation in the source 5-L Pyrex-glass conventional column under the laboratory light/temperature protocol. Vessel capacity does not establish the actual culture or initial medium amount.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Conventional bubble-column vessel",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Source glass vessel size; no laboratory broth/working amount is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/md21110576",
+                "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+                "claim": "Section 4.3 describes a 5-L Pyrex-glass laboratory bubble column, and an acrylic pilot bubble column with approximately 200-L capacity containing 160 L of culture medium. The nominal capacities remain separate from the pilot medium amount. The 160-L sentence does not explicitly specify initial, working or final status or whether the transferred inoculum is included; it is retained as a reported volume of unspecified role with that medium basis. No laboratory broth amount is inferred from the 5-L vessel label.",
+                "locator": "Section 4.3 first paragraph, page 10; Table 1 laboratory (5 L) and pilot (160 L) headings, page 3",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modified Guillard’s f/2 without vitamins in Jeju underground seawater. Methods chemical disinfection and Discussion laboratory-autoclaving accounts remain distinct; final recipe and cross-scale sterility equivalence are not reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "The source uses modified Guillard’s f/2 medium without vitamins based on Jeju underground seawater. Section 4.1 describes seawater disinfection with 1% per culture volume of 13% sodium hypochlorite solution and neutralization with 1 mol/L sodium thiosulfate. Discussion separately calls the laboratory medium autoclaved. These accounts do not establish identical sterilization at both scales or a complete self-contained final medium recipe.",
+            "locator": "Section 4.1, both paragraphs, page 9; Discussion paragraph beginning Flow cytometry can separate cells, page 7",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "The study explicitly identifies Tetraselmis sp. KMMCC 1293 (=LIMS-PS-1293), obtained from the Library of Marine Samples at KIOST. Both designs and scales cultivate this reported microalga. The equivalence of KMMCC 1293 and LIMS-PS-1293 is explicitly attributed to the article; it is not a species-level reassignment or inferred synonymy with another Tetraselmis strain.",
+          "locator": "Section 4.1 first paragraph, original PDF page 9; Table 1 caption, page 3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Section 4.1 states that 10% of the total volume of Tetraselmis sp. cells at biomass concentration 0.2–0.3 g/L DW was inoculated into the flask or bioreactor. This source wording does not explicitly give each absolute transferred volume or establish whether 0.2–0.3 g/L denotes whole-reactor initial biomass. No absolute dose, initial reactor concentration or added volume is calculated.",
+          "locator": "Section 4.1 second paragraph, final sentence, page 9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Laboratory conditions are 28.0 ± 1.0°C, a 12 h:12 h light/dark cycle and 100 ± 5 μmol photons/m²/s PPFD from white LED bars. The separate pilot paragraph reports greenhouse conditions. The final 0.5-vvm sentence occurs in the pilot description and is not used to supply an independently specified laboratory gas-flow rate.",
+          "locator": "Section 4.2 first paragraph and separate pilot paragraph, pages 9–10",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Actual Figure 1 labels cytograms at 0 and 12 days, and Figure 2 plots cell counts and gated-cell proportions through day 12 with visible uncertainty bars. Those are different endpoints from Table 1 gravimetric biomass and do not explicitly assign its sampling day or uncertainty source. Figure 2’s caption assigns count panels a/b and proportion panels c/d, whereas the actual artwork has counts in a/c and proportions in b/d. No graphical values are digitized or substituted for the four table biomass observations.",
+          "locator": "Actual Figures 1–2, labels, axes and captions, pages 4–5; Table 1 and Section 4.4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "All data are mean ± standard deviation. Section 4.8 specifies an unpaired two-tailed Student’s t-test with significance p ≤ 0.05. Table 1 defines lowercase letters for laboratory-versus-pilot comparisons within a design, and capitals for comparisons between the two designs at one scale. The source does not state an unambiguous independent culture or analytical replicate count for the four dry-biomass entries; the triplicates in Figures 3–4 concern photosynthetic measurements and are not inherited.",
+          "locator": "Section 4.8, page 11; Table 1 caption and selected biomass superscripts, page 3; Figures 3–4 captions, page 6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "The Discussion’s approximately 2500-L and 5000-L ROSEMAX installations are projected extensions, not cultivated conditions in this study, and it explicitly calls for future mixing/mass-transfer analysis. Its approximately 36-times scale-up wording is not a calculated ratio in this record. Discussion calls the bubble-column thickness 0.6 m, whereas Methods gives pilot diameter 0.45 m; no geometry-based culture volume or corrected dimension is derived. Supply/replenishment hardware does not establish that a continuous-feed regime was used for the selected observations.",
+          "locator": "Discussion scale-up/design paragraph continuing from page 8 to page 9; Section 4.3 first and second paragraphs, page 10; actual Figure 5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "kmmcc1293-bubble-pilot",
+      "name": "KMMCC 1293 conventional bubble column, pilot",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual greenhouse cultivation in the acrylic bubble column of approximately 200-L capacity containing a reported 160 L of culture medium. Initial/working/final status and inoculum inclusion of that medium amount are unresolved.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Conventional bubble-column vessel",
+          "quantity": {
+            "reported_value": "approximately 200",
+            "qualifier": "APPROXIMATE",
+            "value": 200,
+            "unit": "L",
+            "basis": "Explicit approximate capacity of the acrylic pilot bubble column, separate from medium amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/md21110576",
+                "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+                "claim": "Section 4.3 describes a 5-L Pyrex-glass laboratory bubble column, and an acrylic pilot bubble column with approximately 200-L capacity containing 160 L of culture medium. The nominal capacities remain separate from the pilot medium amount. The 160-L sentence does not explicitly specify initial, working or final status or whether the transferred inoculum is included; it is retained as a reported volume of unspecified role with that medium basis. No laboratory broth amount is inferred from the 5-L vessel label.",
+                "locator": "Section 4.3 first paragraph, page 10; Table 1 laboratory (5 L) and pilot (160 L) headings, page 3",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "Conventional bubble-column culture compartment",
+          "quantity": {
+            "reported_value": "160",
+            "qualifier": "REPORTED",
+            "value": 160,
+            "unit": "L",
+            "basis": "Amount of culture medium contained in the pilot column; source does not explicitly label its initial, working or final status or inoculum inclusion.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/md21110576",
+                "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+                "claim": "Section 4.3 describes a 5-L Pyrex-glass laboratory bubble column, and an acrylic pilot bubble column with approximately 200-L capacity containing 160 L of culture medium. The nominal capacities remain separate from the pilot medium amount. The 160-L sentence does not explicitly specify initial, working or final status or whether the transferred inoculum is included; it is retained as a reported volume of unspecified role with that medium basis. No laboratory broth amount is inferred from the 5-L vessel label.",
+                "locator": "Section 4.3 first paragraph, page 10; Table 1 laboratory (5 L) and pilot (160 L) headings, page 3",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modified Guillard’s f/2 without vitamins in Jeju underground seawater. Methods chemical disinfection and Discussion laboratory-autoclaving accounts remain distinct; final recipe and cross-scale sterility equivalence are not reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "The source uses modified Guillard’s f/2 medium without vitamins based on Jeju underground seawater. Section 4.1 describes seawater disinfection with 1% per culture volume of 13% sodium hypochlorite solution and neutralization with 1 mol/L sodium thiosulfate. Discussion separately calls the laboratory medium autoclaved. These accounts do not establish identical sterilization at both scales or a complete self-contained final medium recipe.",
+            "locator": "Section 4.1, both paragraphs, page 9; Discussion paragraph beginning Flow cytometry can separate cells, page 7",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "The study explicitly identifies Tetraselmis sp. KMMCC 1293 (=LIMS-PS-1293), obtained from the Library of Marine Samples at KIOST. Both designs and scales cultivate this reported microalga. The equivalence of KMMCC 1293 and LIMS-PS-1293 is explicitly attributed to the article; it is not a species-level reassignment or inferred synonymy with another Tetraselmis strain.",
+          "locator": "Section 4.1 first paragraph, original PDF page 9; Table 1 caption, page 3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Section 4.1 states that 10% of the total volume of Tetraselmis sp. cells at biomass concentration 0.2–0.3 g/L DW was inoculated into the flask or bioreactor. This source wording does not explicitly give each absolute transferred volume or establish whether 0.2–0.3 g/L denotes whole-reactor initial biomass. No absolute dose, initial reactor concentration or added volume is calculated.",
+          "locator": "Section 4.1 second paragraph, final sentence, page 9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Pilot cultivation occurs in the glass greenhouse. Source greenhouse air temperature is 25.7–34.3°C; water temperatures in the bioreactors are 25.94–28.18°C without water control. Light is measured at 10 a.m. and 3 p.m. and ranges 67.24–457.50 μmol photons/m²/s. Air is continuously injected at 0.5 vvm. These are source ranges and protocol descriptions, not matched light fields, full trajectories or a selected calendar date.",
+          "locator": "Section 4.2 second paragraph continuing across pages 9–10",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Actual Figure 1 labels cytograms at 0 and 12 days, and Figure 2 plots cell counts and gated-cell proportions through day 12 with visible uncertainty bars. Those are different endpoints from Table 1 gravimetric biomass and do not explicitly assign its sampling day or uncertainty source. Figure 2’s caption assigns count panels a/b and proportion panels c/d, whereas the actual artwork has counts in a/c and proportions in b/d. No graphical values are digitized or substituted for the four table biomass observations.",
+          "locator": "Actual Figures 1–2, labels, axes and captions, pages 4–5; Table 1 and Section 4.4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "All data are mean ± standard deviation. Section 4.8 specifies an unpaired two-tailed Student’s t-test with significance p ≤ 0.05. Table 1 defines lowercase letters for laboratory-versus-pilot comparisons within a design, and capitals for comparisons between the two designs at one scale. The source does not state an unambiguous independent culture or analytical replicate count for the four dry-biomass entries; the triplicates in Figures 3–4 concern photosynthetic measurements and are not inherited.",
+          "locator": "Section 4.8, page 11; Table 1 caption and selected biomass superscripts, page 3; Figures 3–4 captions, page 6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "The Discussion’s approximately 2500-L and 5000-L ROSEMAX installations are projected extensions, not cultivated conditions in this study, and it explicitly calls for future mixing/mass-transfer analysis. Its approximately 36-times scale-up wording is not a calculated ratio in this record. Discussion calls the bubble-column thickness 0.6 m, whereas Methods gives pilot diameter 0.45 m; no geometry-based culture volume or corrected dimension is derived. Supply/replenishment hardware does not establish that a continuous-feed regime was used for the selected observations.",
+          "locator": "Discussion scale-up/design paragraph continuing from page 8 to page 9; Section 4.3 first and second paragraphs, page 10; actual Figure 5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "kmmcc1293-rosemax-laboratory",
+      "name": "KMMCC 1293 ROSEMAX, laboratory",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual laboratory cultivation with 5 L of microalgal culture in the ROSEMAX cultivation tank. The cultivation compartment is distinct from the external thermal-water tank and its hardware.",
+      "volumes": [
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "component": "ROSEMAX cultivation tank",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Microalgal culture amount explicitly contained in the laboratory cultivation tank; not an external-water or nominal-vessel volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/md21110576",
+                "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+                "claim": "ROSEMAX has a cultivation tank and a distinct external water tank. Section 4.3 explicitly says the cultivation tanks contain 5 L and 160 L of microalgal cells for laboratory and pilot cultures. These are actual culture amounts in the cultivation compartment, not nominal external dimensions or additional thermal-water volumes. The source external tank and circulation pump describe temperature-control hardware; they do not add a cultivation volume or override the separate statement that pilot cultivation occurred without water control.",
+                "locator": "Section 4.3 second and third paragraphs, page 10; actual Figure 5a–d and caption, page 8; Section 4.2 pilot paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modified Guillard’s f/2 without vitamins in Jeju underground seawater. Methods chemical disinfection and Discussion laboratory-autoclaving accounts remain distinct; final recipe and cross-scale sterility equivalence are not reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "The source uses modified Guillard’s f/2 medium without vitamins based on Jeju underground seawater. Section 4.1 describes seawater disinfection with 1% per culture volume of 13% sodium hypochlorite solution and neutralization with 1 mol/L sodium thiosulfate. Discussion separately calls the laboratory medium autoclaved. These accounts do not establish identical sterilization at both scales or a complete self-contained final medium recipe.",
+            "locator": "Section 4.1, both paragraphs, page 9; Discussion paragraph beginning Flow cytometry can separate cells, page 7",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "The study explicitly identifies Tetraselmis sp. KMMCC 1293 (=LIMS-PS-1293), obtained from the Library of Marine Samples at KIOST. Both designs and scales cultivate this reported microalga. The equivalence of KMMCC 1293 and LIMS-PS-1293 is explicitly attributed to the article; it is not a species-level reassignment or inferred synonymy with another Tetraselmis strain.",
+          "locator": "Section 4.1 first paragraph, original PDF page 9; Table 1 caption, page 3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Section 4.1 states that 10% of the total volume of Tetraselmis sp. cells at biomass concentration 0.2–0.3 g/L DW was inoculated into the flask or bioreactor. This source wording does not explicitly give each absolute transferred volume or establish whether 0.2–0.3 g/L denotes whole-reactor initial biomass. No absolute dose, initial reactor concentration or added volume is calculated.",
+          "locator": "Section 4.1 second paragraph, final sentence, page 9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Laboratory conditions are 28.0 ± 1.0°C, a 12 h:12 h light/dark cycle and 100 ± 5 μmol photons/m²/s PPFD from white LED bars. The separate pilot paragraph reports greenhouse conditions. The final 0.5-vvm sentence occurs in the pilot description and is not used to supply an independently specified laboratory gas-flow rate.",
+          "locator": "Section 4.2 first paragraph and separate pilot paragraph, pages 9–10",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Actual Figure 1 labels cytograms at 0 and 12 days, and Figure 2 plots cell counts and gated-cell proportions through day 12 with visible uncertainty bars. Those are different endpoints from Table 1 gravimetric biomass and do not explicitly assign its sampling day or uncertainty source. Figure 2’s caption assigns count panels a/b and proportion panels c/d, whereas the actual artwork has counts in a/c and proportions in b/d. No graphical values are digitized or substituted for the four table biomass observations.",
+          "locator": "Actual Figures 1–2, labels, axes and captions, pages 4–5; Table 1 and Section 4.4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "All data are mean ± standard deviation. Section 4.8 specifies an unpaired two-tailed Student’s t-test with significance p ≤ 0.05. Table 1 defines lowercase letters for laboratory-versus-pilot comparisons within a design, and capitals for comparisons between the two designs at one scale. The source does not state an unambiguous independent culture or analytical replicate count for the four dry-biomass entries; the triplicates in Figures 3–4 concern photosynthetic measurements and are not inherited.",
+          "locator": "Section 4.8, page 11; Table 1 caption and selected biomass superscripts, page 3; Figures 3–4 captions, page 6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "The Discussion’s approximately 2500-L and 5000-L ROSEMAX installations are projected extensions, not cultivated conditions in this study, and it explicitly calls for future mixing/mass-transfer analysis. Its approximately 36-times scale-up wording is not a calculated ratio in this record. Discussion calls the bubble-column thickness 0.6 m, whereas Methods gives pilot diameter 0.45 m; no geometry-based culture volume or corrected dimension is derived. Supply/replenishment hardware does not establish that a continuous-feed regime was used for the selected observations.",
+          "locator": "Discussion scale-up/design paragraph continuing from page 8 to page 9; Section 4.3 first and second paragraphs, page 10; actual Figure 5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "kmmcc1293-rosemax-pilot",
+      "name": "KMMCC 1293 ROSEMAX, pilot",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual greenhouse cultivation with 160 L of microalgal culture in the ROSEMAX cultivation tank. The source describes air-driven circulation and an external temperature-control tank as hardware; it separately reports cultivation without water control. Continuous circulation does not establish continuous feeding.",
+      "volumes": [
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "component": "ROSEMAX cultivation tank",
+          "quantity": {
+            "reported_value": "160",
+            "qualifier": "REPORTED",
+            "value": 160,
+            "unit": "L",
+            "basis": "Microalgal culture amount explicitly contained in the pilot cultivation tank; no nominal capacity, external-water volume or measured final amount is derived.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/md21110576",
+                "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+                "claim": "ROSEMAX has a cultivation tank and a distinct external water tank. Section 4.3 explicitly says the cultivation tanks contain 5 L and 160 L of microalgal cells for laboratory and pilot cultures. These are actual culture amounts in the cultivation compartment, not nominal external dimensions or additional thermal-water volumes. The source external tank and circulation pump describe temperature-control hardware; they do not add a cultivation volume or override the separate statement that pilot cultivation occurred without water control.",
+                "locator": "Section 4.3 second and third paragraphs, page 10; actual Figure 5a–d and caption, page 8; Section 4.2 pilot paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modified Guillard’s f/2 without vitamins in Jeju underground seawater. Methods chemical disinfection and Discussion laboratory-autoclaving accounts remain distinct; final recipe and cross-scale sterility equivalence are not reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "The source uses modified Guillard’s f/2 medium without vitamins based on Jeju underground seawater. Section 4.1 describes seawater disinfection with 1% per culture volume of 13% sodium hypochlorite solution and neutralization with 1 mol/L sodium thiosulfate. Discussion separately calls the laboratory medium autoclaved. These accounts do not establish identical sterilization at both scales or a complete self-contained final medium recipe.",
+            "locator": "Section 4.1, both paragraphs, page 9; Discussion paragraph beginning Flow cytometry can separate cells, page 7",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "The study explicitly identifies Tetraselmis sp. KMMCC 1293 (=LIMS-PS-1293), obtained from the Library of Marine Samples at KIOST. Both designs and scales cultivate this reported microalga. The equivalence of KMMCC 1293 and LIMS-PS-1293 is explicitly attributed to the article; it is not a species-level reassignment or inferred synonymy with another Tetraselmis strain.",
+          "locator": "Section 4.1 first paragraph, original PDF page 9; Table 1 caption, page 3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Section 4.1 states that 10% of the total volume of Tetraselmis sp. cells at biomass concentration 0.2–0.3 g/L DW was inoculated into the flask or bioreactor. This source wording does not explicitly give each absolute transferred volume or establish whether 0.2–0.3 g/L denotes whole-reactor initial biomass. No absolute dose, initial reactor concentration or added volume is calculated.",
+          "locator": "Section 4.1 second paragraph, final sentence, page 9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Pilot cultivation occurs in the glass greenhouse. Source greenhouse air temperature is 25.7–34.3°C; water temperatures in the bioreactors are 25.94–28.18°C without water control. Light is measured at 10 a.m. and 3 p.m. and ranges 67.24–457.50 μmol photons/m²/s. Air is continuously injected at 0.5 vvm. These are source ranges and protocol descriptions, not matched light fields, full trajectories or a selected calendar date.",
+          "locator": "Section 4.2 second paragraph continuing across pages 9–10",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Actual Figure 1 labels cytograms at 0 and 12 days, and Figure 2 plots cell counts and gated-cell proportions through day 12 with visible uncertainty bars. Those are different endpoints from Table 1 gravimetric biomass and do not explicitly assign its sampling day or uncertainty source. Figure 2’s caption assigns count panels a/b and proportion panels c/d, whereas the actual artwork has counts in a/c and proportions in b/d. No graphical values are digitized or substituted for the four table biomass observations.",
+          "locator": "Actual Figures 1–2, labels, axes and captions, pages 4–5; Table 1 and Section 4.4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "All data are mean ± standard deviation. Section 4.8 specifies an unpaired two-tailed Student’s t-test with significance p ≤ 0.05. Table 1 defines lowercase letters for laboratory-versus-pilot comparisons within a design, and capitals for comparisons between the two designs at one scale. The source does not state an unambiguous independent culture or analytical replicate count for the four dry-biomass entries; the triplicates in Figures 3–4 concern photosynthetic measurements and are not inherited.",
+          "locator": "Section 4.8, page 11; Table 1 caption and selected biomass superscripts, page 3; Figures 3–4 captions, page 6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "The Discussion’s approximately 2500-L and 5000-L ROSEMAX installations are projected extensions, not cultivated conditions in this study, and it explicitly calls for future mixing/mass-transfer analysis. Its approximately 36-times scale-up wording is not a calculated ratio in this record. Discussion calls the bubble-column thickness 0.6 m, whereas Methods gives pilot diameter 0.45 m; no geometry-based culture volume or corrected dimension is derived. Supply/replenishment hardware does not establish that a continuous-feed regime was used for the selected observations.",
+          "locator": "Discussion scale-up/design paragraph continuing from page 8 to page 9; Section 4.3 first and second paragraphs, page 10; actual Figure 5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "kmmcc1293-bubble-laboratory-dry-biomass",
+      "condition_id": "kmmcc1293-bubble-laboratory",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass concentration",
+      "quantity": {
+        "reported_value": "1.71 ± 0.09",
+        "qualifier": "REPORTED",
+        "value": 1.71,
+        "unit": "g/L, DW",
+        "basis": "Table 1 gravimetric dry biomass per culture volume, determined with the Section 4.4 filter-weight method. Not productivity, substrate-normalized yield, whole-reactor mass or purified pigment content.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "Table 1 reports biomass concentration 1.71 ± 0.09 under g/L, DW for Laboratory scale (5 L), Conventional Bubble Column, with lowercase a. The value is a mean with SD under Section 4.8. Letters are statistical annotations and remain separate from the unchanged numerical literal. No table biomass sampling day, maximum or independent replicate count is inferred.",
+            "locator": "Table 1, Laboratory scale (5 L), Conventional Bubble Column, Biomass concentration (g/L, DW) row and caption, page 3; Section 4.8, page 11",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "Section 4.4 determines dried biomass concentration from the dry-weight difference before and after filtering a 20-mL culture sample through GF/C paper, followed by drying at 50°C for 12 h. The selected endpoint is the resulting gravimetric dry-biomass concentration per culture volume. OBSERVED denotes this analytical mass measurement with its normalization, not a kinetic productivity, an OD-to-biomass model, a substrate yield or a newly computed total mass. The paper’s word calculated is preserved as its analytical weight-difference operation.",
+            "locator": "Section 4.4 sole paragraph, page 10; Table 1 biomass concentration (g/L, DW) rows, page 3",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "All data are mean ± standard deviation. Section 4.8 specifies an unpaired two-tailed Student’s t-test with significance p ≤ 0.05. Table 1 defines lowercase letters for laboratory-versus-pilot comparisons within a design, and capitals for comparisons between the two designs at one scale. The source does not state an unambiguous independent culture or analytical replicate count for the four dry-biomass entries; the triplicates in Figures 3–4 concern photosynthetic measurements and are not inherited.",
+            "locator": "Section 4.8, page 11; Table 1 caption and selected biomass superscripts, page 3; Figures 3–4 captions, page 6",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 1 culture summary; the exact dry-biomass sampling day and maximum/final designation are not explicitly assigned. Figures 1–2 show cell-count/flow-cytometric observations through day 12, but this is not imposed on the distinct table biomass assay. Mean ± SD; independent culture and analytical replicate counts for this entry remain unresolved."
+    },
+    {
+      "measurement_id": "kmmcc1293-bubble-pilot-dry-biomass",
+      "condition_id": "kmmcc1293-bubble-pilot",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass concentration",
+      "quantity": {
+        "reported_value": "1.17 ± 0.11",
+        "qualifier": "REPORTED",
+        "value": 1.17,
+        "unit": "g/L, DW",
+        "basis": "Table 1 gravimetric dry biomass per culture volume, determined with the Section 4.4 filter-weight method. Not productivity, substrate-normalized yield, whole-reactor mass or purified pigment content.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "Table 1 reports biomass concentration 1.17 ± 0.11 under g/L, DW for Pilot scale (160 L), Conventional Bubble Column, with uppercase B and lowercase b. The value is a mean with SD under Section 4.8. Letters are statistical annotations and remain separate from the unchanged numerical literal. No table biomass sampling day, maximum or independent replicate count is inferred.",
+            "locator": "Table 1, Pilot scale (160 L), Conventional Bubble Column, Biomass concentration (g/L, DW) row and caption, page 3; Section 4.8, page 11",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "Section 4.4 determines dried biomass concentration from the dry-weight difference before and after filtering a 20-mL culture sample through GF/C paper, followed by drying at 50°C for 12 h. The selected endpoint is the resulting gravimetric dry-biomass concentration per culture volume. OBSERVED denotes this analytical mass measurement with its normalization, not a kinetic productivity, an OD-to-biomass model, a substrate yield or a newly computed total mass. The paper’s word calculated is preserved as its analytical weight-difference operation.",
+            "locator": "Section 4.4 sole paragraph, page 10; Table 1 biomass concentration (g/L, DW) rows, page 3",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "All data are mean ± standard deviation. Section 4.8 specifies an unpaired two-tailed Student’s t-test with significance p ≤ 0.05. Table 1 defines lowercase letters for laboratory-versus-pilot comparisons within a design, and capitals for comparisons between the two designs at one scale. The source does not state an unambiguous independent culture or analytical replicate count for the four dry-biomass entries; the triplicates in Figures 3–4 concern photosynthetic measurements and are not inherited.",
+            "locator": "Section 4.8, page 11; Table 1 caption and selected biomass superscripts, page 3; Figures 3–4 captions, page 6",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 1 culture summary; the exact dry-biomass sampling day and maximum/final designation are not explicitly assigned. Figures 1–2 show cell-count/flow-cytometric observations through day 12, but this is not imposed on the distinct table biomass assay. Mean ± SD; independent culture and analytical replicate counts for this entry remain unresolved."
+    },
+    {
+      "measurement_id": "kmmcc1293-rosemax-laboratory-dry-biomass",
+      "condition_id": "kmmcc1293-rosemax-laboratory",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass concentration",
+      "quantity": {
+        "reported_value": "1.89 ± 0.14",
+        "qualifier": "REPORTED",
+        "value": 1.89,
+        "unit": "g/L, DW",
+        "basis": "Table 1 gravimetric dry biomass per culture volume, determined with the Section 4.4 filter-weight method. Not productivity, substrate-normalized yield, whole-reactor mass or purified pigment content.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "Table 1 reports biomass concentration 1.89 ± 0.14 under g/L, DW for Laboratory scale (5 L), ROSEMAX, with no superscript on this biomass entry. The value is a mean with SD under Section 4.8. Letters are statistical annotations and remain separate from the unchanged numerical literal. No table biomass sampling day, maximum or independent replicate count is inferred.",
+            "locator": "Table 1, Laboratory scale (5 L), ROSEMAX, Biomass concentration (g/L, DW) row and caption, page 3; Section 4.8, page 11",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "Section 4.4 determines dried biomass concentration from the dry-weight difference before and after filtering a 20-mL culture sample through GF/C paper, followed by drying at 50°C for 12 h. The selected endpoint is the resulting gravimetric dry-biomass concentration per culture volume. OBSERVED denotes this analytical mass measurement with its normalization, not a kinetic productivity, an OD-to-biomass model, a substrate yield or a newly computed total mass. The paper’s word calculated is preserved as its analytical weight-difference operation.",
+            "locator": "Section 4.4 sole paragraph, page 10; Table 1 biomass concentration (g/L, DW) rows, page 3",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "All data are mean ± standard deviation. Section 4.8 specifies an unpaired two-tailed Student’s t-test with significance p ≤ 0.05. Table 1 defines lowercase letters for laboratory-versus-pilot comparisons within a design, and capitals for comparisons between the two designs at one scale. The source does not state an unambiguous independent culture or analytical replicate count for the four dry-biomass entries; the triplicates in Figures 3–4 concern photosynthetic measurements and are not inherited.",
+            "locator": "Section 4.8, page 11; Table 1 caption and selected biomass superscripts, page 3; Figures 3–4 captions, page 6",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 1 culture summary; the exact dry-biomass sampling day and maximum/final designation are not explicitly assigned. Figures 1–2 show cell-count/flow-cytometric observations through day 12, but this is not imposed on the distinct table biomass assay. Mean ± SD; independent culture and analytical replicate counts for this entry remain unresolved."
+    },
+    {
+      "measurement_id": "kmmcc1293-rosemax-pilot-dry-biomass",
+      "condition_id": "kmmcc1293-rosemax-pilot",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass concentration",
+      "quantity": {
+        "reported_value": "1.69 ± 0.11",
+        "qualifier": "REPORTED",
+        "value": 1.69,
+        "unit": "g/L, DW",
+        "basis": "Table 1 gravimetric dry biomass per culture volume, determined with the Section 4.4 filter-weight method. Not productivity, substrate-normalized yield, whole-reactor mass or purified pigment content.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "Table 1 reports biomass concentration 1.69 ± 0.11 under g/L, DW for Pilot scale (160 L), ROSEMAX, with uppercase A. The value is a mean with SD under Section 4.8. Letters are statistical annotations and remain separate from the unchanged numerical literal. No table biomass sampling day, maximum or independent replicate count is inferred.",
+            "locator": "Table 1, Pilot scale (160 L), ROSEMAX, Biomass concentration (g/L, DW) row and caption, page 3; Section 4.8, page 11",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "Section 4.4 determines dried biomass concentration from the dry-weight difference before and after filtering a 20-mL culture sample through GF/C paper, followed by drying at 50°C for 12 h. The selected endpoint is the resulting gravimetric dry-biomass concentration per culture volume. OBSERVED denotes this analytical mass measurement with its normalization, not a kinetic productivity, an OD-to-biomass model, a substrate yield or a newly computed total mass. The paper’s word calculated is preserved as its analytical weight-difference operation.",
+            "locator": "Section 4.4 sole paragraph, page 10; Table 1 biomass concentration (g/L, DW) rows, page 3",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md21110576",
+            "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+            "claim": "All data are mean ± standard deviation. Section 4.8 specifies an unpaired two-tailed Student’s t-test with significance p ≤ 0.05. Table 1 defines lowercase letters for laboratory-versus-pilot comparisons within a design, and capitals for comparisons between the two designs at one scale. The source does not state an unambiguous independent culture or analytical replicate count for the four dry-biomass entries; the triplicates in Figures 3–4 concern photosynthetic measurements and are not inherited.",
+            "locator": "Section 4.8, page 11; Table 1 caption and selected biomass superscripts, page 3; Figures 3–4 captions, page 6",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 1 culture summary; the exact dry-biomass sampling day and maximum/final designation are not explicitly assigned. Figures 1–2 show cell-count/flow-cytometric observations through day 12, but this is not imposed on the distinct table biomass assay. Mean ± SD; independent culture and analytical replicate counts for this entry remain unresolved."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "kmmcc1293-bubble-laboratory-to-pilot",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "kmmcc1293-bubble-laboratory",
+        "kmmcc1293-bubble-pilot"
+      ],
+      "measurement_ids": [
+        "kmmcc1293-bubble-laboratory-dry-biomass",
+        "kmmcc1293-bubble-pilot-dry-biomass"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Conventional bubble column laboratory and pilot cultures are explicitly compared within the same design in Table 1 and Section 2.1, using the reported KMMCC 1293 producer, named modified f/2 medium and common gravimetric biomass-concentration method. Lowercase statistics refer to this scale comparison, whereas uppercase statistics refer to designs at one scale. Laboratory and greenhouse light/temperature differ; exact biomass sampling time, independent replication and some volume roles remain unresolved. No matched physical trajectories or volume-only causal comparison is established.",
+      "interpretation": "The conventional-column biomass entries carry lowercase a and b, supporting the reported significant scale difference at p ≤ 0.05. Uppercase pilot B/A instead compares designs and does not supply this scale test. No new concentration ratio, uncertainty, unit conversion or product total is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "The authors explicitly compare actual laboratory and pilot cultures separately for the conventional bubble column and ROSEMAX. Table 1 and Section 2.1 report a decrease in conventional-column biomass across scales, whereas ROSEMAX biomass has no significant scale difference (p > 0.05). This source comparison retains changed laboratory/greenhouse illumination and temperature, design-specific volume roles, unresolved biomass sampling and replication. Nonsignificance is not statistical equivalence and these results do not isolate a volume-only causal effect.",
+          "locator": "Section 2.1 sole paragraph and Table 1 biomass rows/caption, page 3; Section 4.2, pages 9–10; Discussion scale-up paragraph, page 9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Within the laboratory scale, the source reports no significant biomass difference between the two designs; at pilot scale, Table 1 assigns B to conventional-column biomass and A to ROSEMAX biomass, with p ≤ 0.05. These uppercase design comparisons are distinct from the lowercase within-design scale tests. The retained structured comparisons follow each design across scales; the within-scale design statistics are contextual and are not substituted for those scale tests.",
+          "locator": "Section 2.1 and Table 1 caption/biomass rows, page 3; Discussion second paragraph, page 7",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "All data are mean ± standard deviation. Section 4.8 specifies an unpaired two-tailed Student’s t-test with significance p ≤ 0.05. Table 1 defines lowercase letters for laboratory-versus-pilot comparisons within a design, and capitals for comparisons between the two designs at one scale. The source does not state an unambiguous independent culture or analytical replicate count for the four dry-biomass entries; the triplicates in Figures 3–4 concern photosynthetic measurements and are not inherited.",
+          "locator": "Section 4.8, page 11; Table 1 caption and selected biomass superscripts, page 3; Figures 3–4 captions, page 6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Section 4.4 determines dried biomass concentration from the dry-weight difference before and after filtering a 20-mL culture sample through GF/C paper, followed by drying at 50°C for 12 h. The selected endpoint is the resulting gravimetric dry-biomass concentration per culture volume. OBSERVED denotes this analytical mass measurement with its normalization, not a kinetic productivity, an OD-to-biomass model, a substrate yield or a newly computed total mass. The paper’s word calculated is preserved as its analytical weight-difference operation.",
+          "locator": "Section 4.4 sole paragraph, page 10; Table 1 biomass concentration (g/L, DW) rows, page 3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Laboratory conditions are 28.0 ± 1.0°C, a 12 h:12 h light/dark cycle and 100 ± 5 μmol photons/m²/s PPFD from white LED bars. The separate pilot paragraph reports greenhouse conditions. The final 0.5-vvm sentence occurs in the pilot description and is not used to supply an independently specified laboratory gas-flow rate.",
+          "locator": "Section 4.2 first paragraph and separate pilot paragraph, pages 9–10",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Pilot cultivation occurs in the glass greenhouse. Source greenhouse air temperature is 25.7–34.3°C; water temperatures in the bioreactors are 25.94–28.18°C without water control. Light is measured at 10 a.m. and 3 p.m. and ranges 67.24–457.50 μmol photons/m²/s. Air is continuously injected at 0.5 vvm. These are source ranges and protocol descriptions, not matched light fields, full trajectories or a selected calendar date.",
+          "locator": "Section 4.2 second paragraph continuing across pages 9–10",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Section 4.3 describes a 5-L Pyrex-glass laboratory bubble column, and an acrylic pilot bubble column with approximately 200-L capacity containing 160 L of culture medium. The nominal capacities remain separate from the pilot medium amount. The 160-L sentence does not explicitly specify initial, working or final status or whether the transferred inoculum is included; it is retained as a reported volume of unspecified role with that medium basis. No laboratory broth amount is inferred from the 5-L vessel label.",
+          "locator": "Section 4.3 first paragraph, page 10; Table 1 laboratory (5 L) and pilot (160 L) headings, page 3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Table 1 reports biomass concentration 1.71 ± 0.09 under g/L, DW for Laboratory scale (5 L), Conventional Bubble Column, with lowercase a. The value is a mean with SD under Section 4.8. Letters are statistical annotations and remain separate from the unchanged numerical literal. No table biomass sampling day, maximum or independent replicate count is inferred.",
+          "locator": "Table 1, Laboratory scale (5 L), Conventional Bubble Column, Biomass concentration (g/L, DW) row and caption, page 3; Section 4.8, page 11",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Table 1 reports biomass concentration 1.17 ± 0.11 under g/L, DW for Pilot scale (160 L), Conventional Bubble Column, with uppercase B and lowercase b. The value is a mean with SD under Section 4.8. Letters are statistical annotations and remain separate from the unchanged numerical literal. No table biomass sampling day, maximum or independent replicate count is inferred.",
+          "locator": "Table 1, Pilot scale (160 L), Conventional Bubble Column, Biomass concentration (g/L, DW) row and caption, page 3; Section 4.8, page 11",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "kmmcc1293-rosemax-laboratory-to-pilot",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "kmmcc1293-rosemax-laboratory",
+        "kmmcc1293-rosemax-pilot"
+      ],
+      "measurement_ids": [
+        "kmmcc1293-rosemax-laboratory-dry-biomass",
+        "kmmcc1293-rosemax-pilot-dry-biomass"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "ROSEMAX laboratory and pilot cultures are explicitly compared within the same design in Table 1 and Section 2.1, using the reported KMMCC 1293 producer, named modified f/2 medium and common gravimetric biomass-concentration method. Lowercase statistics refer to this scale comparison, whereas uppercase statistics refer to designs at one scale. Laboratory and greenhouse light/temperature differ; exact biomass sampling time, independent replication and some volume roles remain unresolved. No matched physical trajectories or volume-only causal comparison is established.",
+      "interpretation": "The authors explicitly report no significant ROSEMAX biomass difference across scales (p > 0.05). SOURCE_REPORTED_COMPARABLE retains only that source-qualified comparison; it does not mean statistical equivalence, an equivalence margin or a demonstrated absence of a scale effect. No new concentration ratio, uncertainty, unit conversion or product total is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "The authors explicitly compare actual laboratory and pilot cultures separately for the conventional bubble column and ROSEMAX. Table 1 and Section 2.1 report a decrease in conventional-column biomass across scales, whereas ROSEMAX biomass has no significant scale difference (p > 0.05). This source comparison retains changed laboratory/greenhouse illumination and temperature, design-specific volume roles, unresolved biomass sampling and replication. Nonsignificance is not statistical equivalence and these results do not isolate a volume-only causal effect.",
+          "locator": "Section 2.1 sole paragraph and Table 1 biomass rows/caption, page 3; Section 4.2, pages 9–10; Discussion scale-up paragraph, page 9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Within the laboratory scale, the source reports no significant biomass difference between the two designs; at pilot scale, Table 1 assigns B to conventional-column biomass and A to ROSEMAX biomass, with p ≤ 0.05. These uppercase design comparisons are distinct from the lowercase within-design scale tests. The retained structured comparisons follow each design across scales; the within-scale design statistics are contextual and are not substituted for those scale tests.",
+          "locator": "Section 2.1 and Table 1 caption/biomass rows, page 3; Discussion second paragraph, page 7",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "All data are mean ± standard deviation. Section 4.8 specifies an unpaired two-tailed Student’s t-test with significance p ≤ 0.05. Table 1 defines lowercase letters for laboratory-versus-pilot comparisons within a design, and capitals for comparisons between the two designs at one scale. The source does not state an unambiguous independent culture or analytical replicate count for the four dry-biomass entries; the triplicates in Figures 3–4 concern photosynthetic measurements and are not inherited.",
+          "locator": "Section 4.8, page 11; Table 1 caption and selected biomass superscripts, page 3; Figures 3–4 captions, page 6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Section 4.4 determines dried biomass concentration from the dry-weight difference before and after filtering a 20-mL culture sample through GF/C paper, followed by drying at 50°C for 12 h. The selected endpoint is the resulting gravimetric dry-biomass concentration per culture volume. OBSERVED denotes this analytical mass measurement with its normalization, not a kinetic productivity, an OD-to-biomass model, a substrate yield or a newly computed total mass. The paper’s word calculated is preserved as its analytical weight-difference operation.",
+          "locator": "Section 4.4 sole paragraph, page 10; Table 1 biomass concentration (g/L, DW) rows, page 3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Laboratory conditions are 28.0 ± 1.0°C, a 12 h:12 h light/dark cycle and 100 ± 5 μmol photons/m²/s PPFD from white LED bars. The separate pilot paragraph reports greenhouse conditions. The final 0.5-vvm sentence occurs in the pilot description and is not used to supply an independently specified laboratory gas-flow rate.",
+          "locator": "Section 4.2 first paragraph and separate pilot paragraph, pages 9–10",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Pilot cultivation occurs in the glass greenhouse. Source greenhouse air temperature is 25.7–34.3°C; water temperatures in the bioreactors are 25.94–28.18°C without water control. Light is measured at 10 a.m. and 3 p.m. and ranges 67.24–457.50 μmol photons/m²/s. Air is continuously injected at 0.5 vvm. These are source ranges and protocol descriptions, not matched light fields, full trajectories or a selected calendar date.",
+          "locator": "Section 4.2 second paragraph continuing across pages 9–10",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "ROSEMAX has a cultivation tank and a distinct external water tank. Section 4.3 explicitly says the cultivation tanks contain 5 L and 160 L of microalgal cells for laboratory and pilot cultures. These are actual culture amounts in the cultivation compartment, not nominal external dimensions or additional thermal-water volumes. The source external tank and circulation pump describe temperature-control hardware; they do not add a cultivation volume or override the separate statement that pilot cultivation occurred without water control.",
+          "locator": "Section 4.3 second and third paragraphs, page 10; actual Figure 5a–d and caption, page 8; Section 4.2 pilot paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Table 1 reports biomass concentration 1.89 ± 0.14 under g/L, DW for Laboratory scale (5 L), ROSEMAX, with no superscript on this biomass entry. The value is a mean with SD under Section 4.8. Letters are statistical annotations and remain separate from the unchanged numerical literal. No table biomass sampling day, maximum or independent replicate count is inferred.",
+          "locator": "Table 1, Laboratory scale (5 L), ROSEMAX, Biomass concentration (g/L, DW) row and caption, page 3; Section 4.8, page 11",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md21110576",
+          "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+          "claim": "Table 1 reports biomass concentration 1.69 ± 0.11 under g/L, DW for Pilot scale (160 L), ROSEMAX, with uppercase A. The value is a mean with SD under Section 4.8. Letters are statistical annotations and remain separate from the unchanged numerical literal. No table biomass sampling day, maximum or independent replicate count is inferred.",
+          "locator": "Table 1, Pilot scale (160 L), ROSEMAX, Biomass concentration (g/L, DW) row and caption, page 3; Section 4.8, page 11",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The article explicitly reports KMMCC 1293 (=LIMS-PS-1293). The independently checked official collection entry corroborates LIMS-PS-1293 and Tetraselmis sp., but leaves its synonym field blank and provides no species epithet. The equivalence to KMMCC 1293 remains the article’s attribution; independent collection confirmation of that crosswalk and species-level identification are not established.",
+    "The conventional laboratory 5-L label denotes the glass vessel, while approximately 200 L is the pilot column capacity. Its contained 160 L of culture medium is retained with unspecified initial/working/final role; inoculum inclusion is unresolved. No inferred working volume is supplied.",
+    "ROSEMAX 5 L and 160 L explicitly denote microalgal culture in cultivation tanks. The external water tank is a different thermal compartment, not extra culture. No geometric volume, summed volume or final broth amount is calculated.",
+    "The 10% inoculum statement does not supply absolute transferred quantities. The 0.2–0.3 g/L inoculum-associated wording is not silently assigned as initial whole-reactor biomass.",
+    "Laboratory LED light/temperature and greenhouse natural light/temperature differ. The pilot temperature-without-water-control statement coexists with temperature-control hardware; capability is not proof of its operation. The pilot 0.5-vvm sentence is not used to invent an independently reported laboratory flow.",
+    "Methods names modified f/2 without vitamins and chemical seawater disinfection; Discussion calls the laboratory medium autoclaved. Full recipe and cross-scale sterilization equivalence remain unresolved; no source stock concentration is converted into a final medium concentration.",
+    "The biomass method uses filter dry-weight difference and an analytical culture aliquot. OBSERVED refers to gravimetric concentration, not a productivity calculation, OD-derived biomass prediction, harvested reactor total or pigment-normalized outcome.",
+    "The exact Table 1 biomass sampling day and maximum/final status are not explicit. Actual Figures 1–2 have day-12 cell/flow-cytometric observations, which are not assigned as the table dry-weight timepoint. No culture duration is inferred from a different endpoint.",
+    "Section 4.8 defines mean ± SD, but the table biomass replicate count and biological/analytical independence are not specified unambiguously. Figures 3–4 triplicates refer to photosynthetic measurements and are not borrowed. Visible Figure 2 uncertainty bars concern cell endpoints.",
+    "Table 1 lowercase letters compare scales within a design; capitals compare designs at one scale. Conventional biomass has a reported scale difference, while ROSEMAX has no significant scale difference. Nonsignificance is not equivalence, and neither test isolates volume as the cause.",
+    "Actual Figure 2 artwork places cell counts in a/c and proportions in b/d, while its caption assigns counts to a/b and proportions to c/d. No point is digitized or used to repair that source discrepancy or to replace Table 1 biomass.",
+    "Discussion’s conventional-column thickness 0.6 m differs from the Methods pilot diameter 0.45 m, and it describes ROSEMAX as approximately 36-times scaled up. These statements are not used to recalculate geometry, culture amount or a scale ratio.",
+    "Continuous circulation and replenishment hardware do not demonstrate a continuous-feed experimental regime for the selected observations. Larger approximately 2500-L/5000-L installations are projections requiring further mixing/mass-transfer work, not observed cultures.",
+    "Pigment mass fractions, flow-cytometric proportions, photosynthetic ratios, prior other-strain studies and industrial projections are excluded from the structured endpoints. No verified PISCES relation, flowsheet, economic model or source full text is included."
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "The article’s explicit KMMCC 1293 (=LIMS-PS-1293) identity is retained. The independently inspected official collection entry corroborates resource number LIMS-PS-1293 and Tetraselmis sp., but leaves its synonym field blank. Neither source supplies a species epithet, and the equivalence to KMMCC 1293 remains the article’s explicit attribution rather than an independently stated collection synonym."
+    },
+    {
+      "scope": "volumes",
+      "reason": "Conventional-column laboratory culture amount and pilot medium timing/inoculum inclusion are unresolved. Nominal ROSEMAX capacity, absolute inoculum doses and final broth volumes are not supplied as distinct reported quantities."
+    },
+    {
+      "scope": "media",
+      "reason": "A complete self-contained final recipe and reconciliation of laboratory autoclaving versus general chemical disinfection are not supplied here."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Exact sampling day/maximum-or-final designation and independent culture/analytical replication for the Table 1 dry-biomass means remain unresolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source’s within-design scale tests coexist with changed light/temperature and incomplete physical trajectories. Nonsignificance is not equivalence or proof of a volume-only effect."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource has been established for this source and strain."
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "The study explicitly identifies Tetraselmis sp. KMMCC 1293 (=LIMS-PS-1293), obtained from the Library of Marine Samples at KIOST. Both designs and scales cultivate this reported microalga. The equivalence of KMMCC 1293 and LIMS-PS-1293 is explicitly attributed to the article; it is not a species-level reassignment or inferred synonymy with another Tetraselmis strain.",
+      "locator": "Section 4.1 first paragraph, original PDF page 9; Table 1 caption, page 3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "The source uses modified Guillard’s f/2 medium without vitamins based on Jeju underground seawater. Section 4.1 describes seawater disinfection with 1% per culture volume of 13% sodium hypochlorite solution and neutralization with 1 mol/L sodium thiosulfate. Discussion separately calls the laboratory medium autoclaved. These accounts do not establish identical sterilization at both scales or a complete self-contained final medium recipe.",
+      "locator": "Section 4.1, both paragraphs, page 9; Discussion paragraph beginning Flow cytometry can separate cells, page 7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "Section 4.1 states that 10% of the total volume of Tetraselmis sp. cells at biomass concentration 0.2–0.3 g/L DW was inoculated into the flask or bioreactor. This source wording does not explicitly give each absolute transferred volume or establish whether 0.2–0.3 g/L denotes whole-reactor initial biomass. No absolute dose, initial reactor concentration or added volume is calculated.",
+      "locator": "Section 4.1 second paragraph, final sentence, page 9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "Laboratory conditions are 28.0 ± 1.0°C, a 12 h:12 h light/dark cycle and 100 ± 5 μmol photons/m²/s PPFD from white LED bars. The separate pilot paragraph reports greenhouse conditions. The final 0.5-vvm sentence occurs in the pilot description and is not used to supply an independently specified laboratory gas-flow rate.",
+      "locator": "Section 4.2 first paragraph and separate pilot paragraph, pages 9–10",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "Pilot cultivation occurs in the glass greenhouse. Source greenhouse air temperature is 25.7–34.3°C; water temperatures in the bioreactors are 25.94–28.18°C without water control. Light is measured at 10 a.m. and 3 p.m. and ranges 67.24–457.50 μmol photons/m²/s. Air is continuously injected at 0.5 vvm. These are source ranges and protocol descriptions, not matched light fields, full trajectories or a selected calendar date.",
+      "locator": "Section 4.2 second paragraph continuing across pages 9–10",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "Section 4.3 describes a 5-L Pyrex-glass laboratory bubble column, and an acrylic pilot bubble column with approximately 200-L capacity containing 160 L of culture medium. The nominal capacities remain separate from the pilot medium amount. The 160-L sentence does not explicitly specify initial, working or final status or whether the transferred inoculum is included; it is retained as a reported volume of unspecified role with that medium basis. No laboratory broth amount is inferred from the 5-L vessel label.",
+      "locator": "Section 4.3 first paragraph, page 10; Table 1 laboratory (5 L) and pilot (160 L) headings, page 3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "ROSEMAX has a cultivation tank and a distinct external water tank. Section 4.3 explicitly says the cultivation tanks contain 5 L and 160 L of microalgal cells for laboratory and pilot cultures. These are actual culture amounts in the cultivation compartment, not nominal external dimensions or additional thermal-water volumes. The source external tank and circulation pump describe temperature-control hardware; they do not add a cultivation volume or override the separate statement that pilot cultivation occurred without water control.",
+      "locator": "Section 4.3 second and third paragraphs, page 10; actual Figure 5a–d and caption, page 8; Section 4.2 pilot paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "Section 4.4 determines dried biomass concentration from the dry-weight difference before and after filtering a 20-mL culture sample through GF/C paper, followed by drying at 50°C for 12 h. The selected endpoint is the resulting gravimetric dry-biomass concentration per culture volume. OBSERVED denotes this analytical mass measurement with its normalization, not a kinetic productivity, an OD-to-biomass model, a substrate yield or a newly computed total mass. The paper’s word calculated is preserved as its analytical weight-difference operation.",
+      "locator": "Section 4.4 sole paragraph, page 10; Table 1 biomass concentration (g/L, DW) rows, page 3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "All data are mean ± standard deviation. Section 4.8 specifies an unpaired two-tailed Student’s t-test with significance p ≤ 0.05. Table 1 defines lowercase letters for laboratory-versus-pilot comparisons within a design, and capitals for comparisons between the two designs at one scale. The source does not state an unambiguous independent culture or analytical replicate count for the four dry-biomass entries; the triplicates in Figures 3–4 concern photosynthetic measurements and are not inherited.",
+      "locator": "Section 4.8, page 11; Table 1 caption and selected biomass superscripts, page 3; Figures 3–4 captions, page 6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "Actual Figure 1 labels cytograms at 0 and 12 days, and Figure 2 plots cell counts and gated-cell proportions through day 12 with visible uncertainty bars. Those are different endpoints from Table 1 gravimetric biomass and do not explicitly assign its sampling day or uncertainty source. Figure 2’s caption assigns count panels a/b and proportion panels c/d, whereas the actual artwork has counts in a/c and proportions in b/d. No graphical values are digitized or substituted for the four table biomass observations.",
+      "locator": "Actual Figures 1–2, labels, axes and captions, pages 4–5; Table 1 and Section 4.4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "The authors explicitly compare actual laboratory and pilot cultures separately for the conventional bubble column and ROSEMAX. Table 1 and Section 2.1 report a decrease in conventional-column biomass across scales, whereas ROSEMAX biomass has no significant scale difference (p > 0.05). This source comparison retains changed laboratory/greenhouse illumination and temperature, design-specific volume roles, unresolved biomass sampling and replication. Nonsignificance is not statistical equivalence and these results do not isolate a volume-only causal effect.",
+      "locator": "Section 2.1 sole paragraph and Table 1 biomass rows/caption, page 3; Section 4.2, pages 9–10; Discussion scale-up paragraph, page 9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "Within the laboratory scale, the source reports no significant biomass difference between the two designs; at pilot scale, Table 1 assigns B to conventional-column biomass and A to ROSEMAX biomass, with p ≤ 0.05. These uppercase design comparisons are distinct from the lowercase within-design scale tests. The retained structured comparisons follow each design across scales; the within-scale design statistics are contextual and are not substituted for those scale tests.",
+      "locator": "Section 2.1 and Table 1 caption/biomass rows, page 3; Discussion second paragraph, page 7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "The Discussion’s approximately 2500-L and 5000-L ROSEMAX installations are projected extensions, not cultivated conditions in this study, and it explicitly calls for future mixing/mass-transfer analysis. Its approximately 36-times scale-up wording is not a calculated ratio in this record. Discussion calls the bubble-column thickness 0.6 m, whereas Methods gives pilot diameter 0.45 m; no geometry-based culture volume or corrected dimension is derived. Supply/replenishment hardware does not establish that a continuous-feed regime was used for the selected observations.",
+      "locator": "Discussion scale-up/design paragraph continuing from page 8 to page 9; Section 4.3 first and second paragraphs, page 10; actual Figure 5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "The original publisher PDF identifies this Marine Drugs 2023, 21(11), 576 article, published 2 November 2023, and credits copyright 2023 by the authors under CC BY 4.0. The selected data come from this primary article, not the cited studies of other strains or downstream pigment applications.",
+      "locator": "Original PDF page 1 bibliographic and copyright/licence blocks; references and source-attribution context",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "Table 1 reports biomass concentration 1.71 ± 0.09 under g/L, DW for Laboratory scale (5 L), Conventional Bubble Column, with lowercase a. The value is a mean with SD under Section 4.8. Letters are statistical annotations and remain separate from the unchanged numerical literal. No table biomass sampling day, maximum or independent replicate count is inferred.",
+      "locator": "Table 1, Laboratory scale (5 L), Conventional Bubble Column, Biomass concentration (g/L, DW) row and caption, page 3; Section 4.8, page 11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "Table 1 reports biomass concentration 1.17 ± 0.11 under g/L, DW for Pilot scale (160 L), Conventional Bubble Column, with uppercase B and lowercase b. The value is a mean with SD under Section 4.8. Letters are statistical annotations and remain separate from the unchanged numerical literal. No table biomass sampling day, maximum or independent replicate count is inferred.",
+      "locator": "Table 1, Pilot scale (160 L), Conventional Bubble Column, Biomass concentration (g/L, DW) row and caption, page 3; Section 4.8, page 11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "Table 1 reports biomass concentration 1.89 ± 0.14 under g/L, DW for Laboratory scale (5 L), ROSEMAX, with no superscript on this biomass entry. The value is a mean with SD under Section 4.8. Letters are statistical annotations and remain separate from the unchanged numerical literal. No table biomass sampling day, maximum or independent replicate count is inferred.",
+      "locator": "Table 1, Laboratory scale (5 L), ROSEMAX, Biomass concentration (g/L, DW) row and caption, page 3; Section 4.8, page 11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md21110576",
+      "title": "Lee et al. (2023). Enhanced Photosynthetic Pigment Production Using a Scaled-Up Continuously Circulated Bioreactor",
+      "claim": "Table 1 reports biomass concentration 1.69 ± 0.11 under g/L, DW for Pilot scale (160 L), ROSEMAX, with uppercase A. The value is a mean with SD under Section 4.8. Letters are statistical annotations and remain separate from the unchanged numerical literal. No table biomass sampling day, maximum or independent replicate count is inferred.",
+      "locator": "Table 1, Pilot scale (160 L), ROSEMAX, Biomass concentration (g/L, DW) row and caption, page 3; Section 4.8, page 11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://kmcc.pknu.ac.kr/resources/resources_info.php?pr_key=33057&query=%26page%3D36",
+      "title": "Pukyong National University Korean Microalgae Culture Collection: resource LIMS-PS-1293, record 33057",
+      "claim": "The official collection record, inspected on 13 December 2026, lists resource number LIMS-PS-1293 under Tetraselmis sp. in Basic information. Its synonym field is blank and it supplies no species epithet. This corroborates the resource number and genus in the article’s alternate designation, while the explicit equivalence to KMMCC 1293 remains attributed to Lee et al. Section 4.1. Catalogue cultivation information belongs to the reference collection entry and does not describe the paper’s four experimental cultures.",
+      "locator": "Record 33057: Basic information (기본 정보), taxonomic line and resource number (자원번호); blank synonym field (동종이명); Cultivation information (배양 정보); footer; accessed 13 December 2026",
+      "source_license": "© Pukyong National University Korean Microalgae Culture Collection. All Rights Reserved. Public factual metadata; the article’s CC BY 4.0 does not apply to this page."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T13:49:17Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate KMMCC 1293 design-specific dry-biomass scale comparisons",
+      "history_file": "history/records/tetraselmis-sp-kmmcc1293-biomass-scale-transfer/2026-12-13T134917Z-codex-discover-yeast-fungal-16cf44.yaml"
+    }
+  ]
+}

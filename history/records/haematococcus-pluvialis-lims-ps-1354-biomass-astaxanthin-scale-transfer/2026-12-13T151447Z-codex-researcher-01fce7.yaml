@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/haematococcus-pluvialis-lims-ps-1354-biomass-astaxanthin-scale-transfer.yaml",
+    "slug": "haematococcus-pluvialis-lims-ps-1354-biomass-astaxanthin-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T151447Z-codex-researcher-01fce7",
+    "timestamp": "2026-12-13T15:14:47Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate LIMS-PS-1354 biomass and astaxanthin scale transfer",
+      "details": "Add the independently reviewed laboratory and outdoor accumulation-stage pair with five exact quantities and two source-authored endpoint comparisons. Preserve missing laboratory fill, 12 versus 120 m³ and laboratory-biomass source conflicts, distinct nitrogen/light contexts and unspecified statistical units. Original private author drafts and issue 37 schema-slot and prose corrections remain retained; all complete quantities are unchanged, with no canonical finding predecessor. Source analysis and private corrections authored by root, independently reviewed by codex-review-yanglinensis; root executes the native writer."
+    }
+  ]
+}

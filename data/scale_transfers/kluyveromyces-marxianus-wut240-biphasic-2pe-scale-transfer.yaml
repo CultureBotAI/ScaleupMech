@@ -1,0 +1,965 @@
+{
+  "id": "ScaleupMech:kluyveromyces-marxianus-wut240-biphasic-2pe-scale-transfer",
+  "name": "Kluyveromyces marxianus WUT240 biphasic 2-PE scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Observed WUT240 rice-oil cultures retain the explicit flask-to-250 rpm reactor comparison, plus a separate same-scale 250-to-500 rpm adjustment. The source reports 300 mL and 4.8 L vessel sizes with 125 mL and 2.4 L initial WP25 medium, respectively. Nine 48 h 2-PE endpoints distinguish aqueous and organic assays from source-calculated total concentrations, preserving mean ± SD, analytical replication and the inconsistent Equation 1 phase-volume definitions.",
+  "organism": {
+    "reported_name": "Kluyveromyces marxianus",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/ijms24087560",
+        "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+        "claim": "The source identifies Kluyveromyces marxianus WUT240 and states that it is deposited in the Warsaw University of Technology Yeast Collection (WUT YC). This record preserves that source-reported organism and strain. The collection deposit is article-attributed; no independently verified collection record, taxonomy crosswalk or synonym is asserted.",
+        "locator": "Section 4.1, Yeast Strain and Media Composition, first paragraph",
+        "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+      }
+    ],
+    "strain_label": "WUT240"
+  },
+  "process_context": {
+    "summary": "Biphasic batch cultivation for 2-phenylethanol (2-PE) using WP25 and rice oil. The selected observed scale pair is flask versus the 250 rpm reactor; the 500 rpm reactor is a distinct same-scale adjustment. Ethanol Bioprocess II, sequential process schematics, downstream products and economic/environmental outcomes are excluded.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/ijms24087560",
+        "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+        "claim": "The source identifies Kluyveromyces marxianus WUT240 and states that it is deposited in the Warsaw University of Technology Yeast Collection (WUT YC). This record preserves that source-reported organism and strain. The collection deposit is article-attributed; no independently verified collection record, taxonomy crosswalk or synonym is asserted.",
+        "locator": "Section 4.1, Yeast Strain and Media Composition, first paragraph",
+        "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+      },
+      {
+        "reference": "https://doi.org/10.3390/ijms24087560",
+        "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+        "claim": "For Bioprocess I, an overnight SAB culture is diluted into 125 mL of WP25 medium in a 300 mL Erlenmeyer flask at a reported 2% inoculum concentration. The flask cultures run for 48 h at 30 °C with shaking at 240 rpm, in triplicate. Rice oil is one tested second phase, added at a reported 20% (v/v) when OD600 is approximately 0.8–1.0. The 300 mL label is the vessel size and 125 mL is the initial WP25 medium amount. No absolute inoculum, oil amount, working or final culture volume is calculated. The earlier 100 mL SAB seed flask is not a production condition.",
+        "locator": "Section 4.3.1, 2-Phenylethanol Production in Two-Phase Batch Cultures in Shaking Flasks (Bioprocess I), sole paragraph; Section 2.1, second direct paragraph",
+        "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+      },
+      {
+        "reference": "https://doi.org/10.3390/ijms24087560",
+        "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+        "claim": "Bioprocess I uses 2.4 L of WP25 medium inoculated from an overnight SAB culture in a 4.8-L Applikon EZ-control bioreactor. The two reported settings are 250 and 500 rpm; cultures run for 48 h at 30 °C and 0.80 vvm airflow. Rice oil at 20% (v/v) is added at OD600 approximately 0.8–1.0. The source reports pH, temperature and dissolved-oxygen control hardware, but the selected Methods paragraph gives no operating pH or DO setpoint. The 4.8-L vessel size and 2.4 L initial medium amount are distinct; no final Bioprocess I culture volume is stated here. Duplicate 1 mL samples are described separately from the two stirring settings.",
+        "locator": "Section 4.3.2, Bioprocess I in 4.8-L Laboratory Bioreactor Scale, both direct paragraphs; Section 2.2, first direct paragraph",
+        "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+      },
+      {
+        "reference": "https://doi.org/10.3390/ijms24087560",
+        "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+        "claim": "Section 2.2 explicitly compares the first reactor setting with the flask result: total 2-PE concentration is 1.38 ± 0.03 versus 2.33 ± 0.04 g/L. Table 2 identifies that first setting as 250 rpm. Both selected endpoints concern rice oil, WP25 and 48 h at 30 °C, but the flask and reactor differ in vessel geometry, shaking versus stirring, aeration, sampled replication and unspecified operating pH/DO. The source reports a directional reduction; no selected-pair significance test or volume-only causal effect is established. Its stated scale multiplier and percentage are not recalculated or used to infer missing volumes.",
+        "locator": "Section 2.2, Efficient Management of Whey Permeate with K. marxianus WUT240 Strain Is Possible in a Laboratory-Scale Bioreactor, both direct paragraphs; Tables 1 and 2, selected rice-oil total rows; Sections 4.3.1 and 4.3.2",
+        "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+      },
+      {
+        "reference": "https://doi.org/10.3390/ijms24087560",
+        "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+        "claim": "The subsequent comparison in Section 2.2 is between the 250 and 500 rpm reactor settings at the same reported reactor size, medium, temperature, airflow and duration. The authors report an increase in 2PEtot from 1.38 ± 0.03 to 1.90 ± 0.04 g/L. This is a same-scale process adjustment, retained as context rather than another scale transfer. It is not a directly reported flask-to-500 rpm pair. No pair-specific significance or causal conclusion beyond the described intervention is added.",
+        "locator": "Section 2.2, second direct paragraph, sentences beginning Therefore, in the subsequent experiments and This approach; Table 2, 2-PEtot row; Section 4.3.2",
+        "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+      },
+      {
+        "reference": "https://doi.org/10.3390/ijms24087560",
+        "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+        "claim": "The source separates 2-PE Bioprocess I from lactose-to-ethanol Bioprocess II. The explicitly reported 3 L final culture volume in Section 4.3.3 belongs to Bioprocess II, not the selected biphasic rice-oil cultures. Prior-strain results, tolerance screens, VOC profiles, the conceptual sequential-process scheme, downstream product claims and environmental or economic analyses are excluded from this cultivation record.",
+        "locator": "Section 4.3.3, Fermentation of Lactose to Ethanol (Bioprocess II); Sections 2.1–2.3; Figure 1 caption; Section 4.2",
+        "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "rice-flask",
+      "name": "Rice-oil flask culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed biphasic batch culture shaken at 240 rpm for 48 h at 30 °C. Source-reported flask cultures are in triplicate. Rice oil is added during growth; neither the seed-flask size nor a calculated sum is a production working volume.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "300",
+            "qualifier": "REPORTED",
+            "value": 300.0,
+            "unit": "mL",
+            "basis": "Source vessel-size label, kept separate from the initial medium amount and unreported working or final biphasic culture volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/ijms24087560",
+                "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+                "claim": "For Bioprocess I, an overnight SAB culture is diluted into 125 mL of WP25 medium in a 300 mL Erlenmeyer flask at a reported 2% inoculum concentration. The flask cultures run for 48 h at 30 °C with shaking at 240 rpm, in triplicate. Rice oil is one tested second phase, added at a reported 20% (v/v) when OD600 is approximately 0.8–1.0. The 300 mL label is the vessel size and 125 mL is the initial WP25 medium amount. No absolute inoculum, oil amount, working or final culture volume is calculated. The earlier 100 mL SAB seed flask is not a production condition.",
+                "locator": "Section 4.3.1, 2-Phenylethanol Production in Two-Phase Batch Cultures in Shaking Flasks (Bioprocess I), sole paragraph; Section 2.1, second direct paragraph",
+                "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "125",
+            "qualifier": "REPORTED",
+            "value": 125.0,
+            "unit": "mL",
+            "basis": "Amount of WP25 medium into which the seed culture is introduced. No absolute inoculum, later oil addition or final culture volume is inferred or added to this amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/ijms24087560",
+                "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+                "claim": "For Bioprocess I, an overnight SAB culture is diluted into 125 mL of WP25 medium in a 300 mL Erlenmeyer flask at a reported 2% inoculum concentration. The flask cultures run for 48 h at 30 °C with shaking at 240 rpm, in triplicate. Rice oil is one tested second phase, added at a reported 20% (v/v) when OD600 is approximately 0.8–1.0. The 300 mL label is the vessel size and 125 mL is the initial WP25 medium amount. No absolute inoculum, oil amount, working or final culture volume is calculated. The earlier 100 mL SAB seed flask is not a production condition.",
+                "locator": "Section 4.3.1, 2-Phenylethanol Production in Two-Phase Batch Cultures in Shaking Flasks (Bioprocess I), sole paragraph; Section 2.1, second direct paragraph",
+                "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "WP25: 25 g/L whey permeate, 5 g/L L-phe and tap water, formulation pH 5.4. Rice oil is the selected second phase; its reported 20% (v/v) is retained without an inferred absolute phase volume.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "Table 4 defines WP25 as 25 g/L whey permeate, 5 g/L L-phe and tap water at pH 5.4. The SAB seed medium contains 5 g/L meat peptone, 5 g/L casein peptone and 20 g/L glucose at pH 5.6. These formulation pH values do not establish maintained culture pH. All three selected production cultures use WP25 and rice oil; the WP200 medium and separate ethanol-production cultures are outside this record.",
+            "locator": "Actual Table 4, WP25 and SAB rows; Sections 4.3.1 and 4.3.2",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For Bioprocess I, an overnight SAB culture is diluted into 125 mL of WP25 medium in a 300 mL Erlenmeyer flask at a reported 2% inoculum concentration. The flask cultures run for 48 h at 30 °C with shaking at 240 rpm, in triplicate. Rice oil is one tested second phase, added at a reported 20% (v/v) when OD600 is approximately 0.8–1.0. The 300 mL label is the vessel size and 125 mL is the initial WP25 medium amount. No absolute inoculum, oil amount, working or final culture volume is calculated. The earlier 100 mL SAB seed flask is not a production condition.",
+            "locator": "Section 4.3.1, 2-Phenylethanol Production in Two-Phase Batch Cultures in Shaking Flasks (Bioprocess I), sole paragraph; Section 2.1, second direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "The source identifies Kluyveromyces marxianus WUT240 and states that it is deposited in the Warsaw University of Technology Yeast Collection (WUT YC). This record preserves that source-reported organism and strain. The collection deposit is article-attributed; no independently verified collection record, taxonomy crosswalk or synonym is asserted.",
+          "locator": "Section 4.1, Yeast Strain and Media Composition, first paragraph",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "For Bioprocess I, an overnight SAB culture is diluted into 125 mL of WP25 medium in a 300 mL Erlenmeyer flask at a reported 2% inoculum concentration. The flask cultures run for 48 h at 30 °C with shaking at 240 rpm, in triplicate. Rice oil is one tested second phase, added at a reported 20% (v/v) when OD600 is approximately 0.8–1.0. The 300 mL label is the vessel size and 125 mL is the initial WP25 medium amount. No absolute inoculum, oil amount, working or final culture volume is calculated. The earlier 100 mL SAB seed flask is not a production condition.",
+          "locator": "Section 4.3.1, 2-Phenylethanol Production in Two-Phase Batch Cultures in Shaking Flasks (Bioprocess I), sole paragraph; Section 2.1, second direct paragraph",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Table 4 defines WP25 as 25 g/L whey permeate, 5 g/L L-phe and tap water at pH 5.4. The SAB seed medium contains 5 g/L meat peptone, 5 g/L casein peptone and 20 g/L glucose at pH 5.6. These formulation pH values do not establish maintained culture pH. All three selected production cultures use WP25 and rice oil; the WP200 medium and separate ethanol-production cultures are outside this record.",
+          "locator": "Actual Table 4, WP25 and SAB rows; Sections 4.3.1 and 4.3.2",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Section 4.6 gives a general two-to-four analytical-repetition statement, mean ± SD and Student unpaired t-tests with p < 0.05 as the significance criterion. Table 1 more specifically gives triplicate analyses and Table 2 duplicate analyses. Section 4.3.1 separately reports triplicate flask cultures; Section 4.3.2 reports duplicate samples. The selected total-concentration comparisons have no separately assigned p value in these passages. Analytical repetition is not relabeled as independent reactor replication.",
+          "locator": "Section 4.6, final direct paragraph; Tables 1 and 2 captions; Sections 4.3.1 and 4.3.2",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        }
+      ]
+    },
+    {
+      "condition_id": "rice-reactor-250",
+      "name": "Rice-oil reactor culture at 250 rpm",
+      "kind": "OBSERVED_CULTURE",
+      "description": "First observed reactor setting: 250 rpm, 48 h, 30 °C and 0.80 vvm airflow. Rice oil is added during growth. Controller availability is not treated as a stated pH or DO setpoint.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "4.8",
+            "qualifier": "REPORTED",
+            "value": 4.8,
+            "unit": "L",
+            "basis": "Source vessel-size label, kept separate from the initial medium amount and unreported working or final biphasic culture volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/ijms24087560",
+                "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+                "claim": "Bioprocess I uses 2.4 L of WP25 medium inoculated from an overnight SAB culture in a 4.8-L Applikon EZ-control bioreactor. The two reported settings are 250 and 500 rpm; cultures run for 48 h at 30 °C and 0.80 vvm airflow. Rice oil at 20% (v/v) is added at OD600 approximately 0.8–1.0. The source reports pH, temperature and dissolved-oxygen control hardware, but the selected Methods paragraph gives no operating pH or DO setpoint. The 4.8-L vessel size and 2.4 L initial medium amount are distinct; no final Bioprocess I culture volume is stated here. Duplicate 1 mL samples are described separately from the two stirring settings.",
+                "locator": "Section 4.3.2, Bioprocess I in 4.8-L Laboratory Bioreactor Scale, both direct paragraphs; Section 2.2, first direct paragraph",
+                "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "2.4",
+            "qualifier": "REPORTED",
+            "value": 2.4,
+            "unit": "L",
+            "basis": "Amount of WP25 medium into which the seed culture is introduced. No absolute inoculum, later oil addition or final culture volume is inferred or added to this amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/ijms24087560",
+                "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+                "claim": "Bioprocess I uses 2.4 L of WP25 medium inoculated from an overnight SAB culture in a 4.8-L Applikon EZ-control bioreactor. The two reported settings are 250 and 500 rpm; cultures run for 48 h at 30 °C and 0.80 vvm airflow. Rice oil at 20% (v/v) is added at OD600 approximately 0.8–1.0. The source reports pH, temperature and dissolved-oxygen control hardware, but the selected Methods paragraph gives no operating pH or DO setpoint. The 4.8-L vessel size and 2.4 L initial medium amount are distinct; no final Bioprocess I culture volume is stated here. Duplicate 1 mL samples are described separately from the two stirring settings.",
+                "locator": "Section 4.3.2, Bioprocess I in 4.8-L Laboratory Bioreactor Scale, both direct paragraphs; Section 2.2, first direct paragraph",
+                "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "WP25: 25 g/L whey permeate, 5 g/L L-phe and tap water, formulation pH 5.4. Rice oil is the selected second phase; its reported 20% (v/v) is retained without an inferred absolute phase volume.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "Table 4 defines WP25 as 25 g/L whey permeate, 5 g/L L-phe and tap water at pH 5.4. The SAB seed medium contains 5 g/L meat peptone, 5 g/L casein peptone and 20 g/L glucose at pH 5.6. These formulation pH values do not establish maintained culture pH. All three selected production cultures use WP25 and rice oil; the WP200 medium and separate ethanol-production cultures are outside this record.",
+            "locator": "Actual Table 4, WP25 and SAB rows; Sections 4.3.1 and 4.3.2",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "Bioprocess I uses 2.4 L of WP25 medium inoculated from an overnight SAB culture in a 4.8-L Applikon EZ-control bioreactor. The two reported settings are 250 and 500 rpm; cultures run for 48 h at 30 °C and 0.80 vvm airflow. Rice oil at 20% (v/v) is added at OD600 approximately 0.8–1.0. The source reports pH, temperature and dissolved-oxygen control hardware, but the selected Methods paragraph gives no operating pH or DO setpoint. The 4.8-L vessel size and 2.4 L initial medium amount are distinct; no final Bioprocess I culture volume is stated here. Duplicate 1 mL samples are described separately from the two stirring settings.",
+            "locator": "Section 4.3.2, Bioprocess I in 4.8-L Laboratory Bioreactor Scale, both direct paragraphs; Section 2.2, first direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "The source identifies Kluyveromyces marxianus WUT240 and states that it is deposited in the Warsaw University of Technology Yeast Collection (WUT YC). This record preserves that source-reported organism and strain. The collection deposit is article-attributed; no independently verified collection record, taxonomy crosswalk or synonym is asserted.",
+          "locator": "Section 4.1, Yeast Strain and Media Composition, first paragraph",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Bioprocess I uses 2.4 L of WP25 medium inoculated from an overnight SAB culture in a 4.8-L Applikon EZ-control bioreactor. The two reported settings are 250 and 500 rpm; cultures run for 48 h at 30 °C and 0.80 vvm airflow. Rice oil at 20% (v/v) is added at OD600 approximately 0.8–1.0. The source reports pH, temperature and dissolved-oxygen control hardware, but the selected Methods paragraph gives no operating pH or DO setpoint. The 4.8-L vessel size and 2.4 L initial medium amount are distinct; no final Bioprocess I culture volume is stated here. Duplicate 1 mL samples are described separately from the two stirring settings.",
+          "locator": "Section 4.3.2, Bioprocess I in 4.8-L Laboratory Bioreactor Scale, both direct paragraphs; Section 2.2, first direct paragraph",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Table 4 defines WP25 as 25 g/L whey permeate, 5 g/L L-phe and tap water at pH 5.4. The SAB seed medium contains 5 g/L meat peptone, 5 g/L casein peptone and 20 g/L glucose at pH 5.6. These formulation pH values do not establish maintained culture pH. All three selected production cultures use WP25 and rice oil; the WP200 medium and separate ethanol-production cultures are outside this record.",
+          "locator": "Actual Table 4, WP25 and SAB rows; Sections 4.3.1 and 4.3.2",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Section 4.6 gives a general two-to-four analytical-repetition statement, mean ± SD and Student unpaired t-tests with p < 0.05 as the significance criterion. Table 1 more specifically gives triplicate analyses and Table 2 duplicate analyses. Section 4.3.1 separately reports triplicate flask cultures; Section 4.3.2 reports duplicate samples. The selected total-concentration comparisons have no separately assigned p value in these passages. Analytical repetition is not relabeled as independent reactor replication.",
+          "locator": "Section 4.6, final direct paragraph; Tables 1 and 2 captions; Sections 4.3.1 and 4.3.2",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        }
+      ]
+    },
+    {
+      "condition_id": "rice-reactor-500",
+      "name": "Rice-oil reactor culture at 500 rpm",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Subsequent observed setting at the same reactor scale: 500 rpm, 48 h, 30 °C and 0.80 vvm airflow. It is an agitation adjustment, not a further scale increase.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "4.8",
+            "qualifier": "REPORTED",
+            "value": 4.8,
+            "unit": "L",
+            "basis": "Source vessel-size label, kept separate from the initial medium amount and unreported working or final biphasic culture volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/ijms24087560",
+                "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+                "claim": "Bioprocess I uses 2.4 L of WP25 medium inoculated from an overnight SAB culture in a 4.8-L Applikon EZ-control bioreactor. The two reported settings are 250 and 500 rpm; cultures run for 48 h at 30 °C and 0.80 vvm airflow. Rice oil at 20% (v/v) is added at OD600 approximately 0.8–1.0. The source reports pH, temperature and dissolved-oxygen control hardware, but the selected Methods paragraph gives no operating pH or DO setpoint. The 4.8-L vessel size and 2.4 L initial medium amount are distinct; no final Bioprocess I culture volume is stated here. Duplicate 1 mL samples are described separately from the two stirring settings.",
+                "locator": "Section 4.3.2, Bioprocess I in 4.8-L Laboratory Bioreactor Scale, both direct paragraphs; Section 2.2, first direct paragraph",
+                "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "2.4",
+            "qualifier": "REPORTED",
+            "value": 2.4,
+            "unit": "L",
+            "basis": "Amount of WP25 medium into which the seed culture is introduced. No absolute inoculum, later oil addition or final culture volume is inferred or added to this amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/ijms24087560",
+                "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+                "claim": "Bioprocess I uses 2.4 L of WP25 medium inoculated from an overnight SAB culture in a 4.8-L Applikon EZ-control bioreactor. The two reported settings are 250 and 500 rpm; cultures run for 48 h at 30 °C and 0.80 vvm airflow. Rice oil at 20% (v/v) is added at OD600 approximately 0.8–1.0. The source reports pH, temperature and dissolved-oxygen control hardware, but the selected Methods paragraph gives no operating pH or DO setpoint. The 4.8-L vessel size and 2.4 L initial medium amount are distinct; no final Bioprocess I culture volume is stated here. Duplicate 1 mL samples are described separately from the two stirring settings.",
+                "locator": "Section 4.3.2, Bioprocess I in 4.8-L Laboratory Bioreactor Scale, both direct paragraphs; Section 2.2, first direct paragraph",
+                "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "WP25: 25 g/L whey permeate, 5 g/L L-phe and tap water, formulation pH 5.4. Rice oil is the selected second phase; its reported 20% (v/v) is retained without an inferred absolute phase volume.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "Table 4 defines WP25 as 25 g/L whey permeate, 5 g/L L-phe and tap water at pH 5.4. The SAB seed medium contains 5 g/L meat peptone, 5 g/L casein peptone and 20 g/L glucose at pH 5.6. These formulation pH values do not establish maintained culture pH. All three selected production cultures use WP25 and rice oil; the WP200 medium and separate ethanol-production cultures are outside this record.",
+            "locator": "Actual Table 4, WP25 and SAB rows; Sections 4.3.1 and 4.3.2",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "Bioprocess I uses 2.4 L of WP25 medium inoculated from an overnight SAB culture in a 4.8-L Applikon EZ-control bioreactor. The two reported settings are 250 and 500 rpm; cultures run for 48 h at 30 °C and 0.80 vvm airflow. Rice oil at 20% (v/v) is added at OD600 approximately 0.8–1.0. The source reports pH, temperature and dissolved-oxygen control hardware, but the selected Methods paragraph gives no operating pH or DO setpoint. The 4.8-L vessel size and 2.4 L initial medium amount are distinct; no final Bioprocess I culture volume is stated here. Duplicate 1 mL samples are described separately from the two stirring settings.",
+            "locator": "Section 4.3.2, Bioprocess I in 4.8-L Laboratory Bioreactor Scale, both direct paragraphs; Section 2.2, first direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "The source identifies Kluyveromyces marxianus WUT240 and states that it is deposited in the Warsaw University of Technology Yeast Collection (WUT YC). This record preserves that source-reported organism and strain. The collection deposit is article-attributed; no independently verified collection record, taxonomy crosswalk or synonym is asserted.",
+          "locator": "Section 4.1, Yeast Strain and Media Composition, first paragraph",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Bioprocess I uses 2.4 L of WP25 medium inoculated from an overnight SAB culture in a 4.8-L Applikon EZ-control bioreactor. The two reported settings are 250 and 500 rpm; cultures run for 48 h at 30 °C and 0.80 vvm airflow. Rice oil at 20% (v/v) is added at OD600 approximately 0.8–1.0. The source reports pH, temperature and dissolved-oxygen control hardware, but the selected Methods paragraph gives no operating pH or DO setpoint. The 4.8-L vessel size and 2.4 L initial medium amount are distinct; no final Bioprocess I culture volume is stated here. Duplicate 1 mL samples are described separately from the two stirring settings.",
+          "locator": "Section 4.3.2, Bioprocess I in 4.8-L Laboratory Bioreactor Scale, both direct paragraphs; Section 2.2, first direct paragraph",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Table 4 defines WP25 as 25 g/L whey permeate, 5 g/L L-phe and tap water at pH 5.4. The SAB seed medium contains 5 g/L meat peptone, 5 g/L casein peptone and 20 g/L glucose at pH 5.6. These formulation pH values do not establish maintained culture pH. All three selected production cultures use WP25 and rice oil; the WP200 medium and separate ethanol-production cultures are outside this record.",
+          "locator": "Actual Table 4, WP25 and SAB rows; Sections 4.3.1 and 4.3.2",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Section 4.6 gives a general two-to-four analytical-repetition statement, mean ± SD and Student unpaired t-tests with p < 0.05 as the significance criterion. Table 1 more specifically gives triplicate analyses and Table 2 duplicate analyses. Section 4.3.1 separately reports triplicate flask cultures; Section 4.3.2 reports duplicate samples. The selected total-concentration comparisons have no separately assigned p value in these passages. Analytical repetition is not relabeled as independent reactor replication.",
+          "locator": "Section 4.6, final direct paragraph; Tables 1 and 2 captions; Sections 4.3.1 and 4.3.2",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "rice-flask-aq",
+      "condition_id": "rice-flask",
+      "endpoint": "TITER",
+      "name": "Aqueous-phase 2-PE concentration",
+      "quantity": {
+        "reported_value": "1.82 ± 0.07",
+        "qualifier": "REPORTED",
+        "value": 1.82,
+        "unit": "g/L",
+        "basis": "Table 1 Rice Oil column, 2-PEaq row. HPLC-derived 2-PE concentration per litre of aqueous phase, as defined by the source; not a whole-culture titer. Mean ± SD is retained literally. Table 1 identifies triplicate analyses; Section 4.3.1 separately identifies triplicate flask cultures.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "At 48 h, the rice-oil column in Table 1 reports 2-PEaq 1.82 ± 0.07 g/L, 2-PEorg 4.36 ± 0.01 g/L and 2-PEtot 2.33 ± 0.04 g/L. Its caption identifies analyses in triplicate and mean ± SD. The aqueous and organic concentrations remain separate phase-specific assays; the total is the source calculation defined by Equation 1. The control, linseed-oil and rapeseed-oil columns are not substituted for this selected rice-oil culture.",
+            "locator": "Actual Table 1, Rice Oil column, 2-PEaq, 2-PEorg and 2-PEtot rows and caption; Section 2.1, paragraph beginning After determining; Section 4.6, Equation 1",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For flask cultures summarized in Table 1, Section 2.1 describes HPLC determination after 48 h, endpoint phase separation by centrifugation and extraction of 2-PE from the oils with acetonitrile. For the reactor experiments, Sections 2.2 and 4.3.2 establish HPLC determination and Table 2 reports phase-specific concentrations, but those passages do not describe reactor-specific phase-separation or extraction preparation. Section 4.5 describes HPLC-DAD at 256 nm with a C18 column; its acetonitrile mobile phase does not establish the reactor sample-preparation procedure. Phase-specific measured concentrations remain distinct from the Equation 1 total calculation. Flask extraction volumes/recovery and the inspected HPLC calibration details remain unresolved.",
+            "locator": "Section 2.1, fourth direct paragraph beginning After determining, directing the flask results to Table 1; Section 2.2, first direct paragraph; Section 4.3.2, both direct paragraphs; actual Table 2; Section 4.5, Analytical Methods, first direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "Section 4.6 gives a general two-to-four analytical-repetition statement, mean ± SD and Student unpaired t-tests with p < 0.05 as the significance criterion. Table 1 more specifically gives triplicate analyses and Table 2 duplicate analyses. Section 4.3.1 separately reports triplicate flask cultures; Section 4.3.2 reports duplicate samples. The selected total-concentration comparisons have no separately assigned p value in these passages. Analytical repetition is not relabeled as independent reactor replication.",
+            "locator": "Section 4.6, final direct paragraph; Tables 1 and 2 captions; Sections 4.3.1 and 4.3.2",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported 48 h culture endpoint. The value is not a maximum over an inferred time course. Table 1 identifies triplicate analyses; Section 4.3.1 separately identifies triplicate flask cultures."
+    },
+    {
+      "measurement_id": "rice-flask-org",
+      "condition_id": "rice-flask",
+      "endpoint": "TITER",
+      "name": "Organic-phase 2-PE concentration",
+      "quantity": {
+        "reported_value": "4.36 ± 0.01",
+        "qualifier": "REPORTED",
+        "value": 4.36,
+        "unit": "g/L",
+        "basis": "Table 1 Rice Oil column, 2-PEorg row. 2-PE concentration per litre of oil phase, reported after phase separation and acetonitrile extraction for HPLC; not a whole-culture titer or crude extract mass. Mean ± SD is retained literally. Table 1 identifies triplicate analyses; Section 4.3.1 separately identifies triplicate flask cultures.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "At 48 h, the rice-oil column in Table 1 reports 2-PEaq 1.82 ± 0.07 g/L, 2-PEorg 4.36 ± 0.01 g/L and 2-PEtot 2.33 ± 0.04 g/L. Its caption identifies analyses in triplicate and mean ± SD. The aqueous and organic concentrations remain separate phase-specific assays; the total is the source calculation defined by Equation 1. The control, linseed-oil and rapeseed-oil columns are not substituted for this selected rice-oil culture.",
+            "locator": "Actual Table 1, Rice Oil column, 2-PEaq, 2-PEorg and 2-PEtot rows and caption; Section 2.1, paragraph beginning After determining; Section 4.6, Equation 1",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For flask cultures summarized in Table 1, Section 2.1 describes HPLC determination after 48 h, endpoint phase separation by centrifugation and extraction of 2-PE from the oils with acetonitrile. For the reactor experiments, Sections 2.2 and 4.3.2 establish HPLC determination and Table 2 reports phase-specific concentrations, but those passages do not describe reactor-specific phase-separation or extraction preparation. Section 4.5 describes HPLC-DAD at 256 nm with a C18 column; its acetonitrile mobile phase does not establish the reactor sample-preparation procedure. Phase-specific measured concentrations remain distinct from the Equation 1 total calculation. Flask extraction volumes/recovery and the inspected HPLC calibration details remain unresolved.",
+            "locator": "Section 2.1, fourth direct paragraph beginning After determining, directing the flask results to Table 1; Section 2.2, first direct paragraph; Section 4.3.2, both direct paragraphs; actual Table 2; Section 4.5, Analytical Methods, first direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "Section 4.6 gives a general two-to-four analytical-repetition statement, mean ± SD and Student unpaired t-tests with p < 0.05 as the significance criterion. Table 1 more specifically gives triplicate analyses and Table 2 duplicate analyses. Section 4.3.1 separately reports triplicate flask cultures; Section 4.3.2 reports duplicate samples. The selected total-concentration comparisons have no separately assigned p value in these passages. Analytical repetition is not relabeled as independent reactor replication.",
+            "locator": "Section 4.6, final direct paragraph; Tables 1 and 2 captions; Sections 4.3.1 and 4.3.2",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported 48 h culture endpoint. The value is not a maximum over an inferred time course. Table 1 identifies triplicate analyses; Section 4.3.1 separately identifies triplicate flask cultures."
+    },
+    {
+      "measurement_id": "rice-flask-total",
+      "condition_id": "rice-flask",
+      "endpoint": "TITER",
+      "name": "Total 2-PE concentration",
+      "quantity": {
+        "reported_value": "2.33 ± 0.04",
+        "qualifier": "REPORTED",
+        "value": 2.33,
+        "unit": "g/L",
+        "basis": "Table 1 Rice Oil column, 2-PEtot row. Source-calculated total 2-PE concentration per total culture volume under Equation 1. The contradictory Vorg water-phase definition is unresolved; no total or phase volume is reconstructed. Mean ± SD is retained literally. Table 1 identifies triplicate analyses; Section 4.3.1 separately identifies triplicate flask cultures.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "At 48 h, the rice-oil column in Table 1 reports 2-PEaq 1.82 ± 0.07 g/L, 2-PEorg 4.36 ± 0.01 g/L and 2-PEtot 2.33 ± 0.04 g/L. Its caption identifies analyses in triplicate and mean ± SD. The aqueous and organic concentrations remain separate phase-specific assays; the total is the source calculation defined by Equation 1. The control, linseed-oil and rapeseed-oil columns are not substituted for this selected rice-oil culture.",
+            "locator": "Actual Table 1, Rice Oil column, 2-PEaq, 2-PEorg and 2-PEtot rows and caption; Section 2.1, paragraph beginning After determining; Section 4.6, Equation 1",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For flask cultures summarized in Table 1, Section 2.1 describes HPLC determination after 48 h, endpoint phase separation by centrifugation and extraction of 2-PE from the oils with acetonitrile. For the reactor experiments, Sections 2.2 and 4.3.2 establish HPLC determination and Table 2 reports phase-specific concentrations, but those passages do not describe reactor-specific phase-separation or extraction preparation. Section 4.5 describes HPLC-DAD at 256 nm with a C18 column; its acetonitrile mobile phase does not establish the reactor sample-preparation procedure. Phase-specific measured concentrations remain distinct from the Equation 1 total calculation. Flask extraction volumes/recovery and the inspected HPLC calibration details remain unresolved.",
+            "locator": "Section 2.1, fourth direct paragraph beginning After determining, directing the flask results to Table 1; Section 2.2, first direct paragraph; Section 4.3.2, both direct paragraphs; actual Table 2; Section 4.5, Analytical Methods, first direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "Equation 1 defines total 2-PE concentration as (2PEaq × Vaq + 2PEorg × Vorg) / Vtot in g/L. Its definitions identify aqueous and oil phase concentrations and Vtot as total culture volume, but call both Vaq and Vorg the volume of the water phase. This internal volume-definition discrepancy is retained. Tables 1 and 2 supply the reported totals; no phase volume, total or weighted result is reconstructed. The Results phrase total yield refers here to a concentration in g/L, not a newly inferred substrate-normalized yield.",
+            "locator": "Section 4.6, Calculations, actual Equation 1 and variable definitions after Equation 9; Tables 1 and 2, 2-PEtot rows; Section 2.2, second direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Reported 48 h culture endpoint. The value is not a maximum over an inferred time course. Table 1 identifies triplicate analyses; Section 4.3.1 separately identifies triplicate flask cultures."
+    },
+    {
+      "measurement_id": "rice-reactor-250-aq",
+      "condition_id": "rice-reactor-250",
+      "endpoint": "TITER",
+      "name": "Aqueous-phase 2-PE concentration",
+      "quantity": {
+        "reported_value": "1.02 ± 0.17",
+        "qualifier": "REPORTED",
+        "value": 1.02,
+        "unit": "g/L",
+        "basis": "Table 2 250 rpm column, 2-PEaq row. HPLC-derived 2-PE concentration per litre of aqueous phase, as defined by the source; not a whole-culture titer. Mean ± SD is retained literally. Table 2 identifies duplicate analyses; independent replicate reactors per setting are not established.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For the 48 h rice-oil cultures, Table 2 reports at 250 rpm: 2-PEaq 1.02 ± 0.17 g/L, 2-PEorg 2.84 ± 0.13 g/L and 2-PEtot 1.38 ± 0.03 g/L. At 500 rpm it reports 1.44 ± 0.07, 3.73 ± 0.01 and 1.90 ± 0.04 g/L, respectively. The caption identifies duplicate analyses and mean ± SD. The source does not establish two independent replicate reactor cultures for each setting. Phase-specific assays and source-calculated totals retain different evidence levels.",
+            "locator": "Actual Table 2, 250 rpm and 500 rpm columns, 2-PEaq, 2-PEorg and 2-PEtot rows and caption; Section 4.3.2, second direct paragraph; Section 4.6, Equation 1",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For flask cultures summarized in Table 1, Section 2.1 describes HPLC determination after 48 h, endpoint phase separation by centrifugation and extraction of 2-PE from the oils with acetonitrile. For the reactor experiments, Sections 2.2 and 4.3.2 establish HPLC determination and Table 2 reports phase-specific concentrations, but those passages do not describe reactor-specific phase-separation or extraction preparation. Section 4.5 describes HPLC-DAD at 256 nm with a C18 column; its acetonitrile mobile phase does not establish the reactor sample-preparation procedure. Phase-specific measured concentrations remain distinct from the Equation 1 total calculation. Flask extraction volumes/recovery and the inspected HPLC calibration details remain unresolved.",
+            "locator": "Section 2.1, fourth direct paragraph beginning After determining, directing the flask results to Table 1; Section 2.2, first direct paragraph; Section 4.3.2, both direct paragraphs; actual Table 2; Section 4.5, Analytical Methods, first direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "Section 4.6 gives a general two-to-four analytical-repetition statement, mean ± SD and Student unpaired t-tests with p < 0.05 as the significance criterion. Table 1 more specifically gives triplicate analyses and Table 2 duplicate analyses. Section 4.3.1 separately reports triplicate flask cultures; Section 4.3.2 reports duplicate samples. The selected total-concentration comparisons have no separately assigned p value in these passages. Analytical repetition is not relabeled as independent reactor replication.",
+            "locator": "Section 4.6, final direct paragraph; Tables 1 and 2 captions; Sections 4.3.1 and 4.3.2",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported 48 h culture endpoint. The value is not a maximum over an inferred time course. Table 2 identifies duplicate analyses; independent replicate reactors per setting are not established."
+    },
+    {
+      "measurement_id": "rice-reactor-250-org",
+      "condition_id": "rice-reactor-250",
+      "endpoint": "TITER",
+      "name": "Organic-phase 2-PE concentration",
+      "quantity": {
+        "reported_value": "2.84 ± 0.13",
+        "qualifier": "REPORTED",
+        "value": 2.84,
+        "unit": "g/L",
+        "basis": "Table 2 250 rpm column, 2-PEorg row. Source-reported 2-PE concentration per litre of oil phase in the reactor experiment, with HPLC determination. Reactor-specific phase-separation and extraction preparation are not described in the inspected reactor passages; the flask procedure is not assigned to this value. This is not a whole-culture titer or crude extract mass. Mean ± SD is retained literally. Table 2 identifies duplicate analyses; independent replicate reactors per setting are not established.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For the 48 h rice-oil cultures, Table 2 reports at 250 rpm: 2-PEaq 1.02 ± 0.17 g/L, 2-PEorg 2.84 ± 0.13 g/L and 2-PEtot 1.38 ± 0.03 g/L. At 500 rpm it reports 1.44 ± 0.07, 3.73 ± 0.01 and 1.90 ± 0.04 g/L, respectively. The caption identifies duplicate analyses and mean ± SD. The source does not establish two independent replicate reactor cultures for each setting. Phase-specific assays and source-calculated totals retain different evidence levels.",
+            "locator": "Actual Table 2, 250 rpm and 500 rpm columns, 2-PEaq, 2-PEorg and 2-PEtot rows and caption; Section 4.3.2, second direct paragraph; Section 4.6, Equation 1",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For flask cultures summarized in Table 1, Section 2.1 describes HPLC determination after 48 h, endpoint phase separation by centrifugation and extraction of 2-PE from the oils with acetonitrile. For the reactor experiments, Sections 2.2 and 4.3.2 establish HPLC determination and Table 2 reports phase-specific concentrations, but those passages do not describe reactor-specific phase-separation or extraction preparation. Section 4.5 describes HPLC-DAD at 256 nm with a C18 column; its acetonitrile mobile phase does not establish the reactor sample-preparation procedure. Phase-specific measured concentrations remain distinct from the Equation 1 total calculation. Flask extraction volumes/recovery and the inspected HPLC calibration details remain unresolved.",
+            "locator": "Section 2.1, fourth direct paragraph beginning After determining, directing the flask results to Table 1; Section 2.2, first direct paragraph; Section 4.3.2, both direct paragraphs; actual Table 2; Section 4.5, Analytical Methods, first direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "Section 4.6 gives a general two-to-four analytical-repetition statement, mean ± SD and Student unpaired t-tests with p < 0.05 as the significance criterion. Table 1 more specifically gives triplicate analyses and Table 2 duplicate analyses. Section 4.3.1 separately reports triplicate flask cultures; Section 4.3.2 reports duplicate samples. The selected total-concentration comparisons have no separately assigned p value in these passages. Analytical repetition is not relabeled as independent reactor replication.",
+            "locator": "Section 4.6, final direct paragraph; Tables 1 and 2 captions; Sections 4.3.1 and 4.3.2",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported 48 h culture endpoint. The value is not a maximum over an inferred time course. Table 2 identifies duplicate analyses; independent replicate reactors per setting are not established."
+    },
+    {
+      "measurement_id": "rice-reactor-250-total",
+      "condition_id": "rice-reactor-250",
+      "endpoint": "TITER",
+      "name": "Total 2-PE concentration",
+      "quantity": {
+        "reported_value": "1.38 ± 0.03",
+        "qualifier": "REPORTED",
+        "value": 1.38,
+        "unit": "g/L",
+        "basis": "Table 2 250 rpm column, 2-PEtot row. Source-calculated total 2-PE concentration per total culture volume under Equation 1. The contradictory Vorg water-phase definition is unresolved; no total or phase volume is reconstructed. Mean ± SD is retained literally. Table 2 identifies duplicate analyses; independent replicate reactors per setting are not established.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For the 48 h rice-oil cultures, Table 2 reports at 250 rpm: 2-PEaq 1.02 ± 0.17 g/L, 2-PEorg 2.84 ± 0.13 g/L and 2-PEtot 1.38 ± 0.03 g/L. At 500 rpm it reports 1.44 ± 0.07, 3.73 ± 0.01 and 1.90 ± 0.04 g/L, respectively. The caption identifies duplicate analyses and mean ± SD. The source does not establish two independent replicate reactor cultures for each setting. Phase-specific assays and source-calculated totals retain different evidence levels.",
+            "locator": "Actual Table 2, 250 rpm and 500 rpm columns, 2-PEaq, 2-PEorg and 2-PEtot rows and caption; Section 4.3.2, second direct paragraph; Section 4.6, Equation 1",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For flask cultures summarized in Table 1, Section 2.1 describes HPLC determination after 48 h, endpoint phase separation by centrifugation and extraction of 2-PE from the oils with acetonitrile. For the reactor experiments, Sections 2.2 and 4.3.2 establish HPLC determination and Table 2 reports phase-specific concentrations, but those passages do not describe reactor-specific phase-separation or extraction preparation. Section 4.5 describes HPLC-DAD at 256 nm with a C18 column; its acetonitrile mobile phase does not establish the reactor sample-preparation procedure. Phase-specific measured concentrations remain distinct from the Equation 1 total calculation. Flask extraction volumes/recovery and the inspected HPLC calibration details remain unresolved.",
+            "locator": "Section 2.1, fourth direct paragraph beginning After determining, directing the flask results to Table 1; Section 2.2, first direct paragraph; Section 4.3.2, both direct paragraphs; actual Table 2; Section 4.5, Analytical Methods, first direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "Equation 1 defines total 2-PE concentration as (2PEaq × Vaq + 2PEorg × Vorg) / Vtot in g/L. Its definitions identify aqueous and oil phase concentrations and Vtot as total culture volume, but call both Vaq and Vorg the volume of the water phase. This internal volume-definition discrepancy is retained. Tables 1 and 2 supply the reported totals; no phase volume, total or weighted result is reconstructed. The Results phrase total yield refers here to a concentration in g/L, not a newly inferred substrate-normalized yield.",
+            "locator": "Section 4.6, Calculations, actual Equation 1 and variable definitions after Equation 9; Tables 1 and 2, 2-PEtot rows; Section 2.2, second direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Reported 48 h culture endpoint. The value is not a maximum over an inferred time course. Table 2 identifies duplicate analyses; independent replicate reactors per setting are not established."
+    },
+    {
+      "measurement_id": "rice-reactor-500-aq",
+      "condition_id": "rice-reactor-500",
+      "endpoint": "TITER",
+      "name": "Aqueous-phase 2-PE concentration",
+      "quantity": {
+        "reported_value": "1.44 ± 0.07",
+        "qualifier": "REPORTED",
+        "value": 1.44,
+        "unit": "g/L",
+        "basis": "Table 2 500 rpm column, 2-PEaq row. HPLC-derived 2-PE concentration per litre of aqueous phase, as defined by the source; not a whole-culture titer. Mean ± SD is retained literally. Table 2 identifies duplicate analyses; independent replicate reactors per setting are not established.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For the 48 h rice-oil cultures, Table 2 reports at 250 rpm: 2-PEaq 1.02 ± 0.17 g/L, 2-PEorg 2.84 ± 0.13 g/L and 2-PEtot 1.38 ± 0.03 g/L. At 500 rpm it reports 1.44 ± 0.07, 3.73 ± 0.01 and 1.90 ± 0.04 g/L, respectively. The caption identifies duplicate analyses and mean ± SD. The source does not establish two independent replicate reactor cultures for each setting. Phase-specific assays and source-calculated totals retain different evidence levels.",
+            "locator": "Actual Table 2, 250 rpm and 500 rpm columns, 2-PEaq, 2-PEorg and 2-PEtot rows and caption; Section 4.3.2, second direct paragraph; Section 4.6, Equation 1",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For flask cultures summarized in Table 1, Section 2.1 describes HPLC determination after 48 h, endpoint phase separation by centrifugation and extraction of 2-PE from the oils with acetonitrile. For the reactor experiments, Sections 2.2 and 4.3.2 establish HPLC determination and Table 2 reports phase-specific concentrations, but those passages do not describe reactor-specific phase-separation or extraction preparation. Section 4.5 describes HPLC-DAD at 256 nm with a C18 column; its acetonitrile mobile phase does not establish the reactor sample-preparation procedure. Phase-specific measured concentrations remain distinct from the Equation 1 total calculation. Flask extraction volumes/recovery and the inspected HPLC calibration details remain unresolved.",
+            "locator": "Section 2.1, fourth direct paragraph beginning After determining, directing the flask results to Table 1; Section 2.2, first direct paragraph; Section 4.3.2, both direct paragraphs; actual Table 2; Section 4.5, Analytical Methods, first direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "Section 4.6 gives a general two-to-four analytical-repetition statement, mean ± SD and Student unpaired t-tests with p < 0.05 as the significance criterion. Table 1 more specifically gives triplicate analyses and Table 2 duplicate analyses. Section 4.3.1 separately reports triplicate flask cultures; Section 4.3.2 reports duplicate samples. The selected total-concentration comparisons have no separately assigned p value in these passages. Analytical repetition is not relabeled as independent reactor replication.",
+            "locator": "Section 4.6, final direct paragraph; Tables 1 and 2 captions; Sections 4.3.1 and 4.3.2",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported 48 h culture endpoint. The value is not a maximum over an inferred time course. Table 2 identifies duplicate analyses; independent replicate reactors per setting are not established."
+    },
+    {
+      "measurement_id": "rice-reactor-500-org",
+      "condition_id": "rice-reactor-500",
+      "endpoint": "TITER",
+      "name": "Organic-phase 2-PE concentration",
+      "quantity": {
+        "reported_value": "3.73 ± 0.01",
+        "qualifier": "REPORTED",
+        "value": 3.73,
+        "unit": "g/L",
+        "basis": "Table 2 500 rpm column, 2-PEorg row. Source-reported 2-PE concentration per litre of oil phase in the reactor experiment, with HPLC determination. Reactor-specific phase-separation and extraction preparation are not described in the inspected reactor passages; the flask procedure is not assigned to this value. This is not a whole-culture titer or crude extract mass. Mean ± SD is retained literally. Table 2 identifies duplicate analyses; independent replicate reactors per setting are not established.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For the 48 h rice-oil cultures, Table 2 reports at 250 rpm: 2-PEaq 1.02 ± 0.17 g/L, 2-PEorg 2.84 ± 0.13 g/L and 2-PEtot 1.38 ± 0.03 g/L. At 500 rpm it reports 1.44 ± 0.07, 3.73 ± 0.01 and 1.90 ± 0.04 g/L, respectively. The caption identifies duplicate analyses and mean ± SD. The source does not establish two independent replicate reactor cultures for each setting. Phase-specific assays and source-calculated totals retain different evidence levels.",
+            "locator": "Actual Table 2, 250 rpm and 500 rpm columns, 2-PEaq, 2-PEorg and 2-PEtot rows and caption; Section 4.3.2, second direct paragraph; Section 4.6, Equation 1",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For flask cultures summarized in Table 1, Section 2.1 describes HPLC determination after 48 h, endpoint phase separation by centrifugation and extraction of 2-PE from the oils with acetonitrile. For the reactor experiments, Sections 2.2 and 4.3.2 establish HPLC determination and Table 2 reports phase-specific concentrations, but those passages do not describe reactor-specific phase-separation or extraction preparation. Section 4.5 describes HPLC-DAD at 256 nm with a C18 column; its acetonitrile mobile phase does not establish the reactor sample-preparation procedure. Phase-specific measured concentrations remain distinct from the Equation 1 total calculation. Flask extraction volumes/recovery and the inspected HPLC calibration details remain unresolved.",
+            "locator": "Section 2.1, fourth direct paragraph beginning After determining, directing the flask results to Table 1; Section 2.2, first direct paragraph; Section 4.3.2, both direct paragraphs; actual Table 2; Section 4.5, Analytical Methods, first direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "Section 4.6 gives a general two-to-four analytical-repetition statement, mean ± SD and Student unpaired t-tests with p < 0.05 as the significance criterion. Table 1 more specifically gives triplicate analyses and Table 2 duplicate analyses. Section 4.3.1 separately reports triplicate flask cultures; Section 4.3.2 reports duplicate samples. The selected total-concentration comparisons have no separately assigned p value in these passages. Analytical repetition is not relabeled as independent reactor replication.",
+            "locator": "Section 4.6, final direct paragraph; Tables 1 and 2 captions; Sections 4.3.1 and 4.3.2",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported 48 h culture endpoint. The value is not a maximum over an inferred time course. Table 2 identifies duplicate analyses; independent replicate reactors per setting are not established."
+    },
+    {
+      "measurement_id": "rice-reactor-500-total",
+      "condition_id": "rice-reactor-500",
+      "endpoint": "TITER",
+      "name": "Total 2-PE concentration",
+      "quantity": {
+        "reported_value": "1.90 ± 0.04",
+        "qualifier": "REPORTED",
+        "value": 1.9,
+        "unit": "g/L",
+        "basis": "Table 2 500 rpm column, 2-PEtot row. Source-calculated total 2-PE concentration per total culture volume under Equation 1. The contradictory Vorg water-phase definition is unresolved; no total or phase volume is reconstructed. Mean ± SD is retained literally. Table 2 identifies duplicate analyses; independent replicate reactors per setting are not established.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For the 48 h rice-oil cultures, Table 2 reports at 250 rpm: 2-PEaq 1.02 ± 0.17 g/L, 2-PEorg 2.84 ± 0.13 g/L and 2-PEtot 1.38 ± 0.03 g/L. At 500 rpm it reports 1.44 ± 0.07, 3.73 ± 0.01 and 1.90 ± 0.04 g/L, respectively. The caption identifies duplicate analyses and mean ± SD. The source does not establish two independent replicate reactor cultures for each setting. Phase-specific assays and source-calculated totals retain different evidence levels.",
+            "locator": "Actual Table 2, 250 rpm and 500 rpm columns, 2-PEaq, 2-PEorg and 2-PEtot rows and caption; Section 4.3.2, second direct paragraph; Section 4.6, Equation 1",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "For flask cultures summarized in Table 1, Section 2.1 describes HPLC determination after 48 h, endpoint phase separation by centrifugation and extraction of 2-PE from the oils with acetonitrile. For the reactor experiments, Sections 2.2 and 4.3.2 establish HPLC determination and Table 2 reports phase-specific concentrations, but those passages do not describe reactor-specific phase-separation or extraction preparation. Section 4.5 describes HPLC-DAD at 256 nm with a C18 column; its acetonitrile mobile phase does not establish the reactor sample-preparation procedure. Phase-specific measured concentrations remain distinct from the Equation 1 total calculation. Flask extraction volumes/recovery and the inspected HPLC calibration details remain unresolved.",
+            "locator": "Section 2.1, fourth direct paragraph beginning After determining, directing the flask results to Table 1; Section 2.2, first direct paragraph; Section 4.3.2, both direct paragraphs; actual Table 2; Section 4.5, Analytical Methods, first direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms24087560",
+            "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+            "claim": "Equation 1 defines total 2-PE concentration as (2PEaq × Vaq + 2PEorg × Vorg) / Vtot in g/L. Its definitions identify aqueous and oil phase concentrations and Vtot as total culture volume, but call both Vaq and Vorg the volume of the water phase. This internal volume-definition discrepancy is retained. Tables 1 and 2 supply the reported totals; no phase volume, total or weighted result is reconstructed. The Results phrase total yield refers here to a concentration in g/L, not a newly inferred substrate-normalized yield.",
+            "locator": "Section 4.6, Calculations, actual Equation 1 and variable definitions after Equation 9; Tables 1 and 2, 2-PEtot rows; Section 2.2, second direct paragraph",
+            "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Reported 48 h culture endpoint. The value is not a maximum over an inferred time course. Table 2 identifies duplicate analyses; independent replicate reactors per setting are not established."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "flask-to-reactor-250",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "rice-flask",
+        "rice-reactor-250"
+      ],
+      "measurement_ids": [
+        "rice-flask-total",
+        "rice-reactor-250-total"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Section 2.2 directly compares these rice-oil WP25 cultures using source-calculated total 2-PE concentration at 48 h and 30 °C. Tables 1 and 2 provide the mean ± SD literals, with triplicate versus duplicate analyses. The source reports lower total concentration in the first, 250 rpm reactor setting. Equation 1 uses total culture volume, but its phase-volume definitions are internally inconsistent. Vessel geometry, 240 rpm shaking versus 250 rpm stirring, aeration and unresolved actual phase/final volumes and reactor replication constrain comparison. No operating pH/DO matching or pair-specific significance test is established.",
+      "interpretation": "Retain the explicit observed scale-transfer comparison and source-reported directional decrease without calculating a new ratio, percentage, volume, significance test or volume-only causal effect.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Section 2.2 explicitly compares the first reactor setting with the flask result: total 2-PE concentration is 1.38 ± 0.03 versus 2.33 ± 0.04 g/L. Table 2 identifies that first setting as 250 rpm. Both selected endpoints concern rice oil, WP25 and 48 h at 30 °C, but the flask and reactor differ in vessel geometry, shaking versus stirring, aeration, sampled replication and unspecified operating pH/DO. The source reports a directional reduction; no selected-pair significance test or volume-only causal effect is established. Its stated scale multiplier and percentage are not recalculated or used to infer missing volumes.",
+          "locator": "Section 2.2, Efficient Management of Whey Permeate with K. marxianus WUT240 Strain Is Possible in a Laboratory-Scale Bioreactor, both direct paragraphs; Tables 1 and 2, selected rice-oil total rows; Sections 4.3.1 and 4.3.2",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "At 48 h, the rice-oil column in Table 1 reports 2-PEaq 1.82 ± 0.07 g/L, 2-PEorg 4.36 ± 0.01 g/L and 2-PEtot 2.33 ± 0.04 g/L. Its caption identifies analyses in triplicate and mean ± SD. The aqueous and organic concentrations remain separate phase-specific assays; the total is the source calculation defined by Equation 1. The control, linseed-oil and rapeseed-oil columns are not substituted for this selected rice-oil culture.",
+          "locator": "Actual Table 1, Rice Oil column, 2-PEaq, 2-PEorg and 2-PEtot rows and caption; Section 2.1, paragraph beginning After determining; Section 4.6, Equation 1",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "For the 48 h rice-oil cultures, Table 2 reports at 250 rpm: 2-PEaq 1.02 ± 0.17 g/L, 2-PEorg 2.84 ± 0.13 g/L and 2-PEtot 1.38 ± 0.03 g/L. At 500 rpm it reports 1.44 ± 0.07, 3.73 ± 0.01 and 1.90 ± 0.04 g/L, respectively. The caption identifies duplicate analyses and mean ± SD. The source does not establish two independent replicate reactor cultures for each setting. Phase-specific assays and source-calculated totals retain different evidence levels.",
+          "locator": "Actual Table 2, 250 rpm and 500 rpm columns, 2-PEaq, 2-PEorg and 2-PEtot rows and caption; Section 4.3.2, second direct paragraph; Section 4.6, Equation 1",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Equation 1 defines total 2-PE concentration as (2PEaq × Vaq + 2PEorg × Vorg) / Vtot in g/L. Its definitions identify aqueous and oil phase concentrations and Vtot as total culture volume, but call both Vaq and Vorg the volume of the water phase. This internal volume-definition discrepancy is retained. Tables 1 and 2 supply the reported totals; no phase volume, total or weighted result is reconstructed. The Results phrase total yield refers here to a concentration in g/L, not a newly inferred substrate-normalized yield.",
+          "locator": "Section 4.6, Calculations, actual Equation 1 and variable definitions after Equation 9; Tables 1 and 2, 2-PEtot rows; Section 2.2, second direct paragraph",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "For Bioprocess I, an overnight SAB culture is diluted into 125 mL of WP25 medium in a 300 mL Erlenmeyer flask at a reported 2% inoculum concentration. The flask cultures run for 48 h at 30 °C with shaking at 240 rpm, in triplicate. Rice oil is one tested second phase, added at a reported 20% (v/v) when OD600 is approximately 0.8–1.0. The 300 mL label is the vessel size and 125 mL is the initial WP25 medium amount. No absolute inoculum, oil amount, working or final culture volume is calculated. The earlier 100 mL SAB seed flask is not a production condition.",
+          "locator": "Section 4.3.1, 2-Phenylethanol Production in Two-Phase Batch Cultures in Shaking Flasks (Bioprocess I), sole paragraph; Section 2.1, second direct paragraph",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Bioprocess I uses 2.4 L of WP25 medium inoculated from an overnight SAB culture in a 4.8-L Applikon EZ-control bioreactor. The two reported settings are 250 and 500 rpm; cultures run for 48 h at 30 °C and 0.80 vvm airflow. Rice oil at 20% (v/v) is added at OD600 approximately 0.8–1.0. The source reports pH, temperature and dissolved-oxygen control hardware, but the selected Methods paragraph gives no operating pH or DO setpoint. The 4.8-L vessel size and 2.4 L initial medium amount are distinct; no final Bioprocess I culture volume is stated here. Duplicate 1 mL samples are described separately from the two stirring settings.",
+          "locator": "Section 4.3.2, Bioprocess I in 4.8-L Laboratory Bioreactor Scale, both direct paragraphs; Section 2.2, first direct paragraph",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Table 4 defines WP25 as 25 g/L whey permeate, 5 g/L L-phe and tap water at pH 5.4. The SAB seed medium contains 5 g/L meat peptone, 5 g/L casein peptone and 20 g/L glucose at pH 5.6. These formulation pH values do not establish maintained culture pH. All three selected production cultures use WP25 and rice oil; the WP200 medium and separate ethanol-production cultures are outside this record.",
+          "locator": "Actual Table 4, WP25 and SAB rows; Sections 4.3.1 and 4.3.2",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Section 4.6 gives a general two-to-four analytical-repetition statement, mean ± SD and Student unpaired t-tests with p < 0.05 as the significance criterion. Table 1 more specifically gives triplicate analyses and Table 2 duplicate analyses. Section 4.3.1 separately reports triplicate flask cultures; Section 4.3.2 reports duplicate samples. The selected total-concentration comparisons have no separately assigned p value in these passages. Analytical repetition is not relabeled as independent reactor replication.",
+          "locator": "Section 4.6, final direct paragraph; Tables 1 and 2 captions; Sections 4.3.1 and 4.3.2",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        }
+      ]
+    },
+    {
+      "comparison_id": "reactor-250-to-500",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "rice-reactor-250",
+        "rice-reactor-500"
+      ],
+      "measurement_ids": [
+        "rice-reactor-250-total",
+        "rice-reactor-500-total"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Section 2.2 directly compares the two reactor settings at the same reported scale, WP25/rice-oil medium, 48 h duration, 30 °C and 0.80 vvm airflow. Table 2 supplies source-calculated total concentrations with duplicate analytical mean ± SD. Stirring changes from 250 to 500 rpm and the authors report an increased endpoint. Independent reactor replicates, phase-volume measurements, maintained pH/DO and a pair-specific significance test remain unresolved. This pair does not establish a direct flask-to-500 rpm comparison.",
+      "interpretation": "This is source-reported same-scale process adjustment context. Preserve the directional increase and calculation limits without calling it another scale transfer, statistical equivalence or a newly inferred causal effect.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "The subsequent comparison in Section 2.2 is between the 250 and 500 rpm reactor settings at the same reported reactor size, medium, temperature, airflow and duration. The authors report an increase in 2PEtot from 1.38 ± 0.03 to 1.90 ± 0.04 g/L. This is a same-scale process adjustment, retained as context rather than another scale transfer. It is not a directly reported flask-to-500 rpm pair. No pair-specific significance or causal conclusion beyond the described intervention is added.",
+          "locator": "Section 2.2, second direct paragraph, sentences beginning Therefore, in the subsequent experiments and This approach; Table 2, 2-PEtot row; Section 4.3.2",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "For the 48 h rice-oil cultures, Table 2 reports at 250 rpm: 2-PEaq 1.02 ± 0.17 g/L, 2-PEorg 2.84 ± 0.13 g/L and 2-PEtot 1.38 ± 0.03 g/L. At 500 rpm it reports 1.44 ± 0.07, 3.73 ± 0.01 and 1.90 ± 0.04 g/L, respectively. The caption identifies duplicate analyses and mean ± SD. The source does not establish two independent replicate reactor cultures for each setting. Phase-specific assays and source-calculated totals retain different evidence levels.",
+          "locator": "Actual Table 2, 250 rpm and 500 rpm columns, 2-PEaq, 2-PEorg and 2-PEtot rows and caption; Section 4.3.2, second direct paragraph; Section 4.6, Equation 1",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Equation 1 defines total 2-PE concentration as (2PEaq × Vaq + 2PEorg × Vorg) / Vtot in g/L. Its definitions identify aqueous and oil phase concentrations and Vtot as total culture volume, but call both Vaq and Vorg the volume of the water phase. This internal volume-definition discrepancy is retained. Tables 1 and 2 supply the reported totals; no phase volume, total or weighted result is reconstructed. The Results phrase total yield refers here to a concentration in g/L, not a newly inferred substrate-normalized yield.",
+          "locator": "Section 4.6, Calculations, actual Equation 1 and variable definitions after Equation 9; Tables 1 and 2, 2-PEtot rows; Section 2.2, second direct paragraph",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Bioprocess I uses 2.4 L of WP25 medium inoculated from an overnight SAB culture in a 4.8-L Applikon EZ-control bioreactor. The two reported settings are 250 and 500 rpm; cultures run for 48 h at 30 °C and 0.80 vvm airflow. Rice oil at 20% (v/v) is added at OD600 approximately 0.8–1.0. The source reports pH, temperature and dissolved-oxygen control hardware, but the selected Methods paragraph gives no operating pH or DO setpoint. The 4.8-L vessel size and 2.4 L initial medium amount are distinct; no final Bioprocess I culture volume is stated here. Duplicate 1 mL samples are described separately from the two stirring settings.",
+          "locator": "Section 4.3.2, Bioprocess I in 4.8-L Laboratory Bioreactor Scale, both direct paragraphs; Section 2.2, first direct paragraph",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms24087560",
+          "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+          "claim": "Section 4.6 gives a general two-to-four analytical-repetition statement, mean ± SD and Student unpaired t-tests with p < 0.05 as the significance criterion. Table 1 more specifically gives triplicate analyses and Table 2 duplicate analyses. Section 4.3.1 separately reports triplicate flask cultures; Section 4.3.2 reports duplicate samples. The selected total-concentration comparisons have no separately assigned p value in these passages. Analytical repetition is not relabeled as independent reactor replication.",
+          "locator": "Section 4.6, final direct paragraph; Tables 1 and 2 captions; Sections 4.3.1 and 4.3.2",
+          "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "WUT240 identity and WUT YC deposit are source-reported. No independent collection identity, external taxonomy mapping or strain equivalence is asserted.",
+    "Nominal vessel size and initial WP25 medium amount are distinct. Final or working Bioprocess I culture volumes, absolute oil amounts and absolute inoculum volumes are not supplied by the selected passages and are not inferred. The 3 L final volume reported for Bioprocess II is excluded.",
+    "The source reports oil as 20% (v/v) of the overall culture and describes addition during growth. The record does not recompute an oil volume, add medium and seed or manufacture a final volume from percentages.",
+    "Aqueous and organic concentrations have their own phase denominators and are not interchangeable with the total-culture concentration. The flask/Table 1 work reports centrifugation and acetonitrile extraction from oil; extraction-volume and recovery details remain unresolved. Reactor passages establish HPLC and oil-phase results but do not state reactor-specific separation/extraction preparation. Acetonitrile in the general HPLC mobile phase does not establish that preparation. Calibration details remain unresolved in the inspected assay passages.",
+    "Equation 1 uses distinct aqueous and organic concentration-volume terms, whereas the definitions after Equation 9 call both Vaq and Vorg the volume of the water phase. Source totals are transcribed as REPORTED_CALCULATION without repairing that definition or reconstructing the arithmetic.",
+    "All selected endpoints are 48 h observations or calculations from them. Actual Figure 2 is an OD600 growth plot with an oil-addition arrow, not a numerical 2-PE time course; no graphic endpoint or uncertainty is digitized.",
+    "Flask cultures are described in triplicate and Table 1 analyses in triplicate. Table 2 and reactor sampling are duplicate analyses/samples; independent replicate reactors per stirring setting are not established. Mean ± SD does not resolve that experimental replication gap.",
+    "The general statistical method does not establish a specific endpoint p value for either selected comparison. Directional categories retain the authors’ reported lower or higher outcomes without claiming significance, equivalence or a volume-only causal effect.",
+    "Matched medium label, temperature and duration do not remove vessel, shaking/stirring or aeration differences across scales. WP25 pH 5.4 is formulation context; available reactor pH/DO control hardware does not establish actual maintained setpoints.",
+    "The explicit source pair is flask versus the first, 250 rpm reactor setting. The subsequent 250-to-500 rpm pair is same-scale context; no direct flask-to-500 rpm comparison is asserted.",
+    "Source prose also gives a culture-volume multiplier and percentage changes. They are not used to infer volumes or recomputed as curated results. The selected evidence preserves the table concentration literals and their stated direction.",
+    "Control and other oil arms, prior-strain observations, the separate ethanol culture, VOC composition, environmental removal results, conceptual sequential processing and economic claims are excluded. No PISCES resource identity or process equivalence is inferred."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/ijms24087560",
+      "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+      "claim": "The source identifies Kluyveromyces marxianus WUT240 and states that it is deposited in the Warsaw University of Technology Yeast Collection (WUT YC). This record preserves that source-reported organism and strain. The collection deposit is article-attributed; no independently verified collection record, taxonomy crosswalk or synonym is asserted.",
+      "locator": "Section 4.1, Yeast Strain and Media Composition, first paragraph",
+      "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms24087560",
+      "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+      "claim": "For Bioprocess I, an overnight SAB culture is diluted into 125 mL of WP25 medium in a 300 mL Erlenmeyer flask at a reported 2% inoculum concentration. The flask cultures run for 48 h at 30 °C with shaking at 240 rpm, in triplicate. Rice oil is one tested second phase, added at a reported 20% (v/v) when OD600 is approximately 0.8–1.0. The 300 mL label is the vessel size and 125 mL is the initial WP25 medium amount. No absolute inoculum, oil amount, working or final culture volume is calculated. The earlier 100 mL SAB seed flask is not a production condition.",
+      "locator": "Section 4.3.1, 2-Phenylethanol Production in Two-Phase Batch Cultures in Shaking Flasks (Bioprocess I), sole paragraph; Section 2.1, second direct paragraph",
+      "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms24087560",
+      "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+      "claim": "Bioprocess I uses 2.4 L of WP25 medium inoculated from an overnight SAB culture in a 4.8-L Applikon EZ-control bioreactor. The two reported settings are 250 and 500 rpm; cultures run for 48 h at 30 °C and 0.80 vvm airflow. Rice oil at 20% (v/v) is added at OD600 approximately 0.8–1.0. The source reports pH, temperature and dissolved-oxygen control hardware, but the selected Methods paragraph gives no operating pH or DO setpoint. The 4.8-L vessel size and 2.4 L initial medium amount are distinct; no final Bioprocess I culture volume is stated here. Duplicate 1 mL samples are described separately from the two stirring settings.",
+      "locator": "Section 4.3.2, Bioprocess I in 4.8-L Laboratory Bioreactor Scale, both direct paragraphs; Section 2.2, first direct paragraph",
+      "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms24087560",
+      "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+      "claim": "Table 4 defines WP25 as 25 g/L whey permeate, 5 g/L L-phe and tap water at pH 5.4. The SAB seed medium contains 5 g/L meat peptone, 5 g/L casein peptone and 20 g/L glucose at pH 5.6. These formulation pH values do not establish maintained culture pH. All three selected production cultures use WP25 and rice oil; the WP200 medium and separate ethanol-production cultures are outside this record.",
+      "locator": "Actual Table 4, WP25 and SAB rows; Sections 4.3.1 and 4.3.2",
+      "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms24087560",
+      "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+      "claim": "At 48 h, the rice-oil column in Table 1 reports 2-PEaq 1.82 ± 0.07 g/L, 2-PEorg 4.36 ± 0.01 g/L and 2-PEtot 2.33 ± 0.04 g/L. Its caption identifies analyses in triplicate and mean ± SD. The aqueous and organic concentrations remain separate phase-specific assays; the total is the source calculation defined by Equation 1. The control, linseed-oil and rapeseed-oil columns are not substituted for this selected rice-oil culture.",
+      "locator": "Actual Table 1, Rice Oil column, 2-PEaq, 2-PEorg and 2-PEtot rows and caption; Section 2.1, paragraph beginning After determining; Section 4.6, Equation 1",
+      "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms24087560",
+      "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+      "claim": "For the 48 h rice-oil cultures, Table 2 reports at 250 rpm: 2-PEaq 1.02 ± 0.17 g/L, 2-PEorg 2.84 ± 0.13 g/L and 2-PEtot 1.38 ± 0.03 g/L. At 500 rpm it reports 1.44 ± 0.07, 3.73 ± 0.01 and 1.90 ± 0.04 g/L, respectively. The caption identifies duplicate analyses and mean ± SD. The source does not establish two independent replicate reactor cultures for each setting. Phase-specific assays and source-calculated totals retain different evidence levels.",
+      "locator": "Actual Table 2, 250 rpm and 500 rpm columns, 2-PEaq, 2-PEorg and 2-PEtot rows and caption; Section 4.3.2, second direct paragraph; Section 4.6, Equation 1",
+      "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms24087560",
+      "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+      "claim": "For flask cultures summarized in Table 1, Section 2.1 describes HPLC determination after 48 h, endpoint phase separation by centrifugation and extraction of 2-PE from the oils with acetonitrile. For the reactor experiments, Sections 2.2 and 4.3.2 establish HPLC determination and Table 2 reports phase-specific concentrations, but those passages do not describe reactor-specific phase-separation or extraction preparation. Section 4.5 describes HPLC-DAD at 256 nm with a C18 column; its acetonitrile mobile phase does not establish the reactor sample-preparation procedure. Phase-specific measured concentrations remain distinct from the Equation 1 total calculation. Flask extraction volumes/recovery and the inspected HPLC calibration details remain unresolved.",
+      "locator": "Section 2.1, fourth direct paragraph beginning After determining, directing the flask results to Table 1; Section 2.2, first direct paragraph; Section 4.3.2, both direct paragraphs; actual Table 2; Section 4.5, Analytical Methods, first direct paragraph",
+      "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms24087560",
+      "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+      "claim": "Equation 1 defines total 2-PE concentration as (2PEaq × Vaq + 2PEorg × Vorg) / Vtot in g/L. Its definitions identify aqueous and oil phase concentrations and Vtot as total culture volume, but call both Vaq and Vorg the volume of the water phase. This internal volume-definition discrepancy is retained. Tables 1 and 2 supply the reported totals; no phase volume, total or weighted result is reconstructed. The Results phrase total yield refers here to a concentration in g/L, not a newly inferred substrate-normalized yield.",
+      "locator": "Section 4.6, Calculations, actual Equation 1 and variable definitions after Equation 9; Tables 1 and 2, 2-PEtot rows; Section 2.2, second direct paragraph",
+      "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms24087560",
+      "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+      "claim": "Section 2.2 explicitly compares the first reactor setting with the flask result: total 2-PE concentration is 1.38 ± 0.03 versus 2.33 ± 0.04 g/L. Table 2 identifies that first setting as 250 rpm. Both selected endpoints concern rice oil, WP25 and 48 h at 30 °C, but the flask and reactor differ in vessel geometry, shaking versus stirring, aeration, sampled replication and unspecified operating pH/DO. The source reports a directional reduction; no selected-pair significance test or volume-only causal effect is established. Its stated scale multiplier and percentage are not recalculated or used to infer missing volumes.",
+      "locator": "Section 2.2, Efficient Management of Whey Permeate with K. marxianus WUT240 Strain Is Possible in a Laboratory-Scale Bioreactor, both direct paragraphs; Tables 1 and 2, selected rice-oil total rows; Sections 4.3.1 and 4.3.2",
+      "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms24087560",
+      "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+      "claim": "The subsequent comparison in Section 2.2 is between the 250 and 500 rpm reactor settings at the same reported reactor size, medium, temperature, airflow and duration. The authors report an increase in 2PEtot from 1.38 ± 0.03 to 1.90 ± 0.04 g/L. This is a same-scale process adjustment, retained as context rather than another scale transfer. It is not a directly reported flask-to-500 rpm pair. No pair-specific significance or causal conclusion beyond the described intervention is added.",
+      "locator": "Section 2.2, second direct paragraph, sentences beginning Therefore, in the subsequent experiments and This approach; Table 2, 2-PEtot row; Section 4.3.2",
+      "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms24087560",
+      "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+      "claim": "Section 4.6 gives a general two-to-four analytical-repetition statement, mean ± SD and Student unpaired t-tests with p < 0.05 as the significance criterion. Table 1 more specifically gives triplicate analyses and Table 2 duplicate analyses. Section 4.3.1 separately reports triplicate flask cultures; Section 4.3.2 reports duplicate samples. The selected total-concentration comparisons have no separately assigned p value in these passages. Analytical repetition is not relabeled as independent reactor replication.",
+      "locator": "Section 4.6, final direct paragraph; Tables 1 and 2 captions; Sections 4.3.1 and 4.3.2",
+      "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms24087560",
+      "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+      "claim": "Actual Figure 2 shows OD600 growth trajectories for the oil treatments and oil-free control, with an arrow marking second-phase addition. The caption gives an initial OD600 of 0.15 for this flask growth experiment and addition at approximately 0.8–1.0. It is a growth plot, not a 2-PE concentration plot. No numerical endpoint, error-bar statistic or reactor starting density is extracted from the graphic.",
+      "locator": "Actual Figure 2 and caption; Section 2.1, second and third direct paragraphs",
+      "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms24087560",
+      "title": "Drężek et al. (2023). Valorisation of Whey Permeate in Sequential Bioprocesses towards Value-Added Products–Optimisation of Biphasic and Classical Batch Cultures of Kluyveromyces marxianus. International Journal of Molecular Sciences 24:7560.",
+      "claim": "The source separates 2-PE Bioprocess I from lactose-to-ethanol Bioprocess II. The explicitly reported 3 L final culture volume in Section 4.3.3 belongs to Bioprocess II, not the selected biphasic rice-oil cultures. Prior-strain results, tolerance screens, VOC profiles, the conceptual sequential-process scheme, downstream product claims and environmental or economic analyses are excluded from this cultivation record.",
+      "locator": "Section 4.3.3, Fermentation of Lactose to Ethanol (Bioprocess II); Sections 2.1–2.3; Figure 1 caption; Section 4.2",
+      "source_license": "CC BY 4.0; copyright 2023 by the authors; Licensee MDPI, Basel, Switzerland"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "The WUT YC deposit is article-attributed; an independent collection record and taxonomy crosswalk have not been established in this curation."
+    },
+    {
+      "scope": "volumes",
+      "reason": "Bioprocess I working/final and absolute phase/inoculum volumes are not established by nominal vessel sizes, initial medium amounts or the oil percentage."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The Equation 1 Vorg definition conflicts with its organic-phase term; no reconstruction resolves this from reported totals. Flask oil-extraction volume/recovery and HPLC calibration details remain unresolved in the inspected passages. Reactor-specific phase-separation/extraction preparation is not established by those reactor passages and is not inherited from the flask protocol."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Independent reactor replication, maintained pH/DO and selected-pair significance are unresolved. Cross-scale hydrodynamics and aeration differ; the same-scale adjustment is a separate comparison."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource match is established for this observed cultivation cohort."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T13:49:18Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Curate WUT240 biphasic 2-phenylethanol scale transfer",
+      "history_file": "history/records/kluyveromyces-marxianus-wut240-biphasic-2pe-scale-transfer/2026-12-13T134918Z-codex-discover-bacterial-c1d3bd.yaml"
+    }
+  ]
+}

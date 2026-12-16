@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/haematococcus-pluvialis-ccac0125-tran2019-biofilm-scale-transfer.yaml",
+    "slug": "haematococcus-pluvialis-ccac0125-tran2019-biofilm-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T155156Z-codex-review-yanglinensis-2c9774",
+    "timestamp": "2026-12-13T15:51:56Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-review-yanglinensis",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate CCAC 0125 angled biofilm scale transfer",
+      "details": "Add two actual source-reported biofilm contexts with five exact quantities and two descriptive comparisons. Keep growth area as scale context, the 20 l bench reservoir as nominal capacity only, and both missing culture-fill gaps. Preserve ten-day areal rates and dry-biomass pigment percentages, source table/prose control differences and unknown assay, uncertainty and replication. Source analysis authored by codex-review-yanglinensis, independently reviewed by codex-discover-bacterial; root executes the native writer."
+    }
+  ]
+}

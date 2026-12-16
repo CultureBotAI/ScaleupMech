@@ -1,0 +1,649 @@
+{
+  "id": "ScaleupMech:chlorella-sp-sw5-same-inoculum-scale-context",
+  "name": "Chlorella sp. SW5 same-inoculum growth and lipid scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Actual 2 L and 5 L cultures of Chlorella sp. SW5 at the shared initial concentration 10⁶ cells/mL. The record retains source-calculated specific growth rates and week-6 lipid fractions from the corresponding table rows. It preserves within-scale statistical scope, nitrate stock-versus-medium ambiguity and unresolved growth-rate sampling windows without inferring a matched scale-transfer test.",
+  "organism": {
+    "reported_name": "Chlorella sp.",
+    "strain_label": "SW5",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+        "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+        "claim": "The primary study identifies the marine microalga as Chlorella sp. SW5, isolated from seawater at the Borneo Marine Research Institute Fish Hatchery. It reports an 18S sequence accession PQ579654; that is a source attribution, not an independently verified taxonomy mapping. The selected actual 2 L and 5 L cultures use this strain, without a species epithet or inferred genotype.",
+        "locator": "Section 2.1 Microalga isolation and culture conditions (s2-1), sole paragraph; abstract; Tables 1 and 2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Laboratory culture-volume context for microalgal biomass growth and cell-associated lipid fraction under different inoculum concentrations. Only the shared 10⁶ cells/mL rows are retained; preceding expansion, other inoculum levels, productivity and FAME analysis remain outside the selected pair.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+        "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+        "claim": "Methods explicitly describes 2 L and 5 L culture volumes and triplicate experiments. These support actual culture-volume labels, not nominal vessel capacities or a measured final broth volume. Results describes expansion from 250 mL to 2,000 and 5,000 mL; the preceding 250-mL culture has no retained endpoint and is not treated as a third production arm. No unit conversion, initial-medium amount, transferred inoculum volume or volume sum is inferred.",
+        "locator": "Section 2.1 (s2-1), final sentence; Section 3 Results and discussion (s3), first paragraph; Tables 1 and 2 captions",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+        "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+        "claim": "The selected Table 1 and Table 2 rows both have initial inoculum cell concentration 10⁶ cells/mL. Methods determines inoculum concentration by hemocytometer counts and adds cells to reach the desired initial concentrations. Methods names five levels in both systems, whereas Table 1 and Figure 2A/C show 10³–10⁶ and Table 2 and Figure 2B/D show 10⁴–10⁷. Only the actually reported shared 10⁶ row is retained. Cell concentration is not an inoculum volume.",
+        "locator": "Section 2.2 Inoculum concentrations in 2-liter and 5-liter culture medium (s2-2), sole paragraph; Table 1 row 10⁶; Table 2 row 10⁶; actual Figure 2 legends",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+        "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+        "claim": "The study investigates inoculum concentrations at actual 2 L and 5 L culture volumes and discusses general differences between systems. The retained same-inoculum rows are context for scale-dependent cultivation outcomes. Its inferential tests concern inoculum effects within each volume; exact growth-rate windows, the nitrate basis and full physical controls are unresolved. The chosen pair does not establish statistically matched scale comparability or a scale-only causal effect.",
+        "locator": "Section 3 (s3), first, second, fourth and sixth paragraphs; Sections 2.1–2.3 and 2.6; Tables 1 and 2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+        "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+        "claim": "Other inoculum rows, sample dry/lipid masses, lipid productivity and FAME composition are excluded. Table 2 gives 137.14 ± 1.97 mg/L/day for the separate 10⁷ row, whereas Results repeatedly reports 137.81; neither value is substituted into the selected row. Only the 5-L 10⁷ culture is selected for FAME analysis. The abstract GC-MS wording and Methods GC-FID wording concern that excluded assay. No industrial reference, economic estimate, cell-count maximum or new ratio is imported.",
+        "locator": "Table 2 row 10⁷; Section 3 (s3), fourth and eighth paragraphs; Section 2.5 FAMEs composition determination; Table 3 caption; abstract",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "sw5-2l-10e6",
+      "name": "SW5 2 L culture with initial 10⁶ cells/mL",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual 2 L culture at the shared source inoculum concentration 10⁶ cells/mL, selected from Table 1. The source states triplicate cultivation under similar maintenance conditions, air-pump aeration and the reported light/temperature regime. No matched physical trajectories or transferred inoculum dose are inferred.",
+      "volumes": [
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2,
+            "unit": "L",
+            "basis": "Source explicitly calls this a culture volume; not a nominal vessel capacity, initial medium charge or independently measured final broth amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+                "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+                "claim": "Methods explicitly describes 2 L and 5 L culture volumes and triplicate experiments. These support actual culture-volume labels, not nominal vessel capacities or a measured final broth volume. Results describes expansion from 250 mL to 2,000 and 5,000 mL; the preceding 250-mL culture has no retained endpoint and is not treated as a third production arm. No unit conversion, initial-medium amount, transferred inoculum volume or volume sum is inferred.",
+                "locator": "Section 2.1 (s2-1), final sentence; Section 3 Results and discussion (s3), first paragraph; Tables 1 and 2 captions",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Walne’s medium with the source nitrate convention unresolved: Methods says 5 g/L in medium, whereas Results says nutrient stock with 5 g/L NaNO₃ versus original stock 100 g/L. No final concentration or complete recipe reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "The source names Walne’s medium. Section 2.2 states nitrate concentration in the medium was maintained at 5 g/L, while Results paragraph 6 describes a nutrient stock containing 5 g/L NaNO₃ instead of the original stock 100 g/L. The stock-versus-medium basis remains unresolved. No final nitrate concentration, stock dilution, complete recipe or nitrogen-limitation magnitude is reconstructed.",
+            "locator": "Section 2.2 (s2-2), final sentence; Section 3 (s3), sixth paragraph beginning The nitrogen content in the media was reduced",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "The primary study identifies the marine microalga as Chlorella sp. SW5, isolated from seawater at the Borneo Marine Research Institute Fish Hatchery. It reports an 18S sequence accession PQ579654; that is a source attribution, not an independently verified taxonomy mapping. The selected actual 2 L and 5 L cultures use this strain, without a species epithet or inferred genotype.",
+          "locator": "Section 2.1 Microalga isolation and culture conditions (s2-1), sole paragraph; abstract; Tables 1 and 2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "Methods explicitly describes 2 L and 5 L culture volumes and triplicate experiments. These support actual culture-volume labels, not nominal vessel capacities or a measured final broth volume. Results describes expansion from 250 mL to 2,000 and 5,000 mL; the preceding 250-mL culture has no retained endpoint and is not treated as a third production arm. No unit conversion, initial-medium amount, transferred inoculum volume or volume sum is inferred.",
+          "locator": "Section 2.1 (s2-1), final sentence; Section 3 Results and discussion (s3), first paragraph; Tables 1 and 2 captions",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "The selected Table 1 and Table 2 rows both have initial inoculum cell concentration 10⁶ cells/mL. Methods determines inoculum concentration by hemocytometer counts and adds cells to reach the desired initial concentrations. Methods names five levels in both systems, whereas Table 1 and Figure 2A/C show 10³–10⁶ and Table 2 and Figure 2B/D show 10⁴–10⁷. Only the actually reported shared 10⁶ row is retained. Cell concentration is not an inoculum volume.",
+          "locator": "Section 2.2 Inoculum concentrations in 2-liter and 5-liter culture medium (s2-2), sole paragraph; Table 1 row 10⁶; Table 2 row 10⁶; actual Figure 2 legends",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "Cultures are maintained at 23°C–25°C, with a 16:8 light/dark photoperiod and light intensity 135 μmol/m²/s from cool-white fluorescent lighting. The inoculum experiment uses similar maintenance conditions and each culture flask is aerated with an air pump. No gas-flow rate, agitation speed, pH-control trajectory, vessel geometry or dissolved-oxygen equivalence is supplied for the selected pair.",
+          "locator": "Sections 2.1 (s2-1) and 2.2 (s2-2), each sole paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "Methods states all experiments were conducted in triplicate (n = 3), with results reported as means and standard deviations. Table captions define differing superscripts within the same column as significant. Results tests inoculum concentration effects separately within the 2 L and 5 L systems; no selected 10⁶-row between-scale test is reported. Neither matching nor differing letters across separate tables establish equivalence or difference between scales. Replicate independence and biological-versus-technical structure are not further specified.",
+          "locator": "Sections 2.1 and 2.6 Data analysis (s2-6); Tables 1 and 2 captions; Section 3 (s3), second and fourth paragraphs",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.frontiersin.org/files/Articles/1490421/xml-images/fenrg-12-1490421-g002.webp",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "Actual Figure 2 assigns growth panels A/B and lipid panels C/D to 2 L/5 L. It displays weekly axes, four inoculum series per system and visible uncertainty bars. Its caption calls the bars standard deviation of the mean (n = 3), whereas Methods and table captions say means with SD. These source wordings are retained without relabeling the bars as standard error. The every-3-day counting protocol is not replaced by an inferred weekly measurement schedule, and no plotted point is digitized.",
+          "locator": "Actual Figure 2, all four panels, axis labels, legends and caption; Section 2.3 counting schedule; Section 2.6 statistics",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "sw5-5l-10e6",
+      "name": "SW5 5 L culture with initial 10⁶ cells/mL",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual 5 L culture at the shared source inoculum concentration 10⁶ cells/mL, selected from Table 2. The source states triplicate cultivation under similar maintenance conditions, air-pump aeration and the reported light/temperature regime. No matched physical trajectories or transferred inoculum dose are inferred.",
+      "volumes": [
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Source explicitly calls this a culture volume; not a nominal vessel capacity, initial medium charge or independently measured final broth amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+                "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+                "claim": "Methods explicitly describes 2 L and 5 L culture volumes and triplicate experiments. These support actual culture-volume labels, not nominal vessel capacities or a measured final broth volume. Results describes expansion from 250 mL to 2,000 and 5,000 mL; the preceding 250-mL culture has no retained endpoint and is not treated as a third production arm. No unit conversion, initial-medium amount, transferred inoculum volume or volume sum is inferred.",
+                "locator": "Section 2.1 (s2-1), final sentence; Section 3 Results and discussion (s3), first paragraph; Tables 1 and 2 captions",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Walne’s medium with the source nitrate convention unresolved: Methods says 5 g/L in medium, whereas Results says nutrient stock with 5 g/L NaNO₃ versus original stock 100 g/L. No final concentration or complete recipe reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "The source names Walne’s medium. Section 2.2 states nitrate concentration in the medium was maintained at 5 g/L, while Results paragraph 6 describes a nutrient stock containing 5 g/L NaNO₃ instead of the original stock 100 g/L. The stock-versus-medium basis remains unresolved. No final nitrate concentration, stock dilution, complete recipe or nitrogen-limitation magnitude is reconstructed.",
+            "locator": "Section 2.2 (s2-2), final sentence; Section 3 (s3), sixth paragraph beginning The nitrogen content in the media was reduced",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "The primary study identifies the marine microalga as Chlorella sp. SW5, isolated from seawater at the Borneo Marine Research Institute Fish Hatchery. It reports an 18S sequence accession PQ579654; that is a source attribution, not an independently verified taxonomy mapping. The selected actual 2 L and 5 L cultures use this strain, without a species epithet or inferred genotype.",
+          "locator": "Section 2.1 Microalga isolation and culture conditions (s2-1), sole paragraph; abstract; Tables 1 and 2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "Methods explicitly describes 2 L and 5 L culture volumes and triplicate experiments. These support actual culture-volume labels, not nominal vessel capacities or a measured final broth volume. Results describes expansion from 250 mL to 2,000 and 5,000 mL; the preceding 250-mL culture has no retained endpoint and is not treated as a third production arm. No unit conversion, initial-medium amount, transferred inoculum volume or volume sum is inferred.",
+          "locator": "Section 2.1 (s2-1), final sentence; Section 3 Results and discussion (s3), first paragraph; Tables 1 and 2 captions",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "The selected Table 1 and Table 2 rows both have initial inoculum cell concentration 10⁶ cells/mL. Methods determines inoculum concentration by hemocytometer counts and adds cells to reach the desired initial concentrations. Methods names five levels in both systems, whereas Table 1 and Figure 2A/C show 10³–10⁶ and Table 2 and Figure 2B/D show 10⁴–10⁷. Only the actually reported shared 10⁶ row is retained. Cell concentration is not an inoculum volume.",
+          "locator": "Section 2.2 Inoculum concentrations in 2-liter and 5-liter culture medium (s2-2), sole paragraph; Table 1 row 10⁶; Table 2 row 10⁶; actual Figure 2 legends",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "Cultures are maintained at 23°C–25°C, with a 16:8 light/dark photoperiod and light intensity 135 μmol/m²/s from cool-white fluorescent lighting. The inoculum experiment uses similar maintenance conditions and each culture flask is aerated with an air pump. No gas-flow rate, agitation speed, pH-control trajectory, vessel geometry or dissolved-oxygen equivalence is supplied for the selected pair.",
+          "locator": "Sections 2.1 (s2-1) and 2.2 (s2-2), each sole paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "Methods states all experiments were conducted in triplicate (n = 3), with results reported as means and standard deviations. Table captions define differing superscripts within the same column as significant. Results tests inoculum concentration effects separately within the 2 L and 5 L systems; no selected 10⁶-row between-scale test is reported. Neither matching nor differing letters across separate tables establish equivalence or difference between scales. Replicate independence and biological-versus-technical structure are not further specified.",
+          "locator": "Sections 2.1 and 2.6 Data analysis (s2-6); Tables 1 and 2 captions; Section 3 (s3), second and fourth paragraphs",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.frontiersin.org/files/Articles/1490421/xml-images/fenrg-12-1490421-g002.webp",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "Actual Figure 2 assigns growth panels A/B and lipid panels C/D to 2 L/5 L. It displays weekly axes, four inoculum series per system and visible uncertainty bars. Its caption calls the bars standard deviation of the mean (n = 3), whereas Methods and table captions say means with SD. These source wordings are retained without relabeling the bars as standard error. The every-3-day counting protocol is not replaced by an inferred weekly measurement schedule, and no plotted point is digitized.",
+          "locator": "Actual Figure 2, all four panels, axis labels, legends and caption; Section 2.3 counting schedule; Section 2.6 statistics",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "sw5-2l-specific-growth",
+      "condition_id": "sw5-2l-10e6",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Source-calculated specific growth rate",
+      "quantity": {
+        "reported_value": "0.42 ± 0.01",
+        "qualifier": "REPORTED",
+        "value": 0.42,
+        "unit": "day−1",
+        "basis": "Source Equation 2 growth rate from the cell-count growth workflow; nearby N1/N2 terminology says biomass at cultivation start/end. Exact row-specific calculation interval remains unspecified.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Table 1 reports specific growth rate 0.42 ± 0.01 day−1 for the 2 L culture at initial 10⁶ cells/mL, with superscript c. The exact mean and SD literal is retained, including any reported zero decimal uncertainty. The superscript is a within-table inoculum comparison, not a between-scale test. The table week-6 footnote is not attached to the growth-rate header.",
+            "locator": "Table 1 (T1), row 10⁶ cells/mL, Specific growth rate µ (day−1) column and caption; Section 2.3 Equation 2; Section 2.6",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Methods measures cell counts every 3 days until cell death using a hemocytometer and obtains specific growth rate with its Equation 2, printed as In(N2/N1)/(t2−t1). The following text calls N1 and N2 biomass at cultivation start and end, while the operational workflow counts cells. The exact row-specific start/end times and this terminology are not resolved. The retained rates are source-reported calculations from actual cultures, not direct instantaneous measurements, fitted model predictions or curator recalculations.",
+            "locator": "Section 2.3 Growth profile determination (s2-3), sole paragraph, Equations 1–2 and their following definition; Tables 1 and 2 specific growth rate column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Methods states all experiments were conducted in triplicate (n = 3), with results reported as means and standard deviations. Table captions define differing superscripts within the same column as significant. Results tests inoculum concentration effects separately within the 2 L and 5 L systems; no selected 10⁶-row between-scale test is reported. Neither matching nor differing letters across separate tables establish equivalence or difference between scales. Replicate independence and biological-versus-technical structure are not further specified.",
+            "locator": "Sections 2.1 and 2.6 Data analysis (s2-6); Tables 1 and 2 captions; Section 3 (s3), second and fourth paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://www.frontiersin.org/files/Articles/1490421/xml-images/fenrg-12-1490421-g002.webp",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Actual Figure 2 assigns growth panels A/B and lipid panels C/D to 2 L/5 L. It displays weekly axes, four inoculum series per system and visible uncertainty bars. Its caption calls the bars standard deviation of the mean (n = 3), whereas Methods and table captions say means with SD. These source wordings are retained without relabeling the bars as standard error. The every-3-day counting protocol is not replaced by an inferred weekly measurement schedule, and no plotted point is digitized.",
+            "locator": "Actual Figure 2, all four panels, axis labels, legends and caption; Section 2.3 counting schedule; Section 2.6 statistics",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table summary for initial 10⁶ cells/mL. Methods counts cells every 3 days until death; actual Figure 2 growth curves use weekly axes. Exact calculation start/end times are unresolved and the lipid-column week-6 footnote is not assigned to this rate. Means ± SD; source n = 3 without further replicate-independence definition."
+    },
+    {
+      "measurement_id": "sw5-2l-lipid-content-week6",
+      "condition_id": "sw5-2l-10e6",
+      "endpoint": "OTHER",
+      "name": "Lipid content as dry-biomass mass fraction",
+      "quantity": {
+        "reported_value": "42.27 ± 5.05",
+        "qualifier": "REPORTED",
+        "value": 42.27,
+        "unit": "% DW",
+        "basis": "Source Equation 3: extracted lipid mass relative to dry biomass mass, expressed as percent. OTHER identifies a composition fraction, not a culture-volume titer or a substrate-normalized yield.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Table 1 reports lipid content 42.27 ± 5.05 % DW for the 2 L culture at initial 10⁶ cells/mL, with significance superscript a. Its column carries the footnote assigning values to week 6. This is a mean with SD and source-calculated lipid mass fraction, not a per-volume titer or a between-scale equivalence result.",
+            "locator": "Table 1 (T1), row 10⁶ cells/mL, Lipid content (% DW) column, caption and footnote Tfn1; Section 2.4 Equation 3",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Lipid analysis harvests 50 mL of culture weekly, dries the centrifuged pellet to constant weight, grinds it, extracts lipids and weighs the recovered extract. Equation 3 calculates lipid content as extracted lipid mass divided by dry biomass mass times 100%. The selected % DW values are source-calculated mass fractions, not lipid concentrations per culture volume, whole-culture product totals, fatty-acid percentages or yields on substrate. Table footnote a assigns the lipid-content column to week 6; it is not attached to the specific-growth-rate header.",
+            "locator": "Section 2.4 Lipid content and lipid productivity determination (s2-4), sole paragraph and Equation 3; Tables 1 and 2 lipid content (% DW) headers and footnotes Tfn1/Tfn2",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Methods states all experiments were conducted in triplicate (n = 3), with results reported as means and standard deviations. Table captions define differing superscripts within the same column as significant. Results tests inoculum concentration effects separately within the 2 L and 5 L systems; no selected 10⁶-row between-scale test is reported. Neither matching nor differing letters across separate tables establish equivalence or difference between scales. Replicate independence and biological-versus-technical structure are not further specified.",
+            "locator": "Sections 2.1 and 2.6 Data analysis (s2-6); Tables 1 and 2 captions; Section 3 (s3), second and fourth paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://www.frontiersin.org/files/Articles/1490421/xml-images/fenrg-12-1490421-g002.webp",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Actual Figure 2 assigns growth panels A/B and lipid panels C/D to 2 L/5 L. It displays weekly axes, four inoculum series per system and visible uncertainty bars. Its caption calls the bars standard deviation of the mean (n = 3), whereas Methods and table captions say means with SD. These source wordings are retained without relabeling the bars as standard error. The every-3-day counting protocol is not replaced by an inferred weekly measurement schedule, and no plotted point is digitized.",
+            "locator": "Actual Figure 2, all four panels, axis labels, legends and caption; Section 2.3 counting schedule; Section 2.6 statistics",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Week 6 of cultivation, explicitly attached to the lipid-content column by the table footnote. Weekly lipid sampling uses 50 mL analytical aliquots. Means ± SD; source n = 3. This table observation is not promoted to an independently inferred maximum across weeks."
+    },
+    {
+      "measurement_id": "sw5-5l-specific-growth",
+      "condition_id": "sw5-5l-10e6",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Source-calculated specific growth rate",
+      "quantity": {
+        "reported_value": "0.13 ± 0.00",
+        "qualifier": "REPORTED",
+        "value": 0.13,
+        "unit": "day−1",
+        "basis": "Source Equation 2 growth rate from the cell-count growth workflow; nearby N1/N2 terminology says biomass at cultivation start/end. Exact row-specific calculation interval remains unspecified.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Table 2 reports specific growth rate 0.13 ± 0.00 day−1 for the 5 L culture at initial 10⁶ cells/mL, with superscript a. The exact mean and SD literal is retained, including any reported zero decimal uncertainty. The superscript is a within-table inoculum comparison, not a between-scale test. The table week-6 footnote is not attached to the growth-rate header.",
+            "locator": "Table 2 (T2), row 10⁶ cells/mL, Specific growth rate µ (day−1) column and caption; Section 2.3 Equation 2; Section 2.6",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Methods measures cell counts every 3 days until cell death using a hemocytometer and obtains specific growth rate with its Equation 2, printed as In(N2/N1)/(t2−t1). The following text calls N1 and N2 biomass at cultivation start and end, while the operational workflow counts cells. The exact row-specific start/end times and this terminology are not resolved. The retained rates are source-reported calculations from actual cultures, not direct instantaneous measurements, fitted model predictions or curator recalculations.",
+            "locator": "Section 2.3 Growth profile determination (s2-3), sole paragraph, Equations 1–2 and their following definition; Tables 1 and 2 specific growth rate column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Methods states all experiments were conducted in triplicate (n = 3), with results reported as means and standard deviations. Table captions define differing superscripts within the same column as significant. Results tests inoculum concentration effects separately within the 2 L and 5 L systems; no selected 10⁶-row between-scale test is reported. Neither matching nor differing letters across separate tables establish equivalence or difference between scales. Replicate independence and biological-versus-technical structure are not further specified.",
+            "locator": "Sections 2.1 and 2.6 Data analysis (s2-6); Tables 1 and 2 captions; Section 3 (s3), second and fourth paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://www.frontiersin.org/files/Articles/1490421/xml-images/fenrg-12-1490421-g002.webp",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Actual Figure 2 assigns growth panels A/B and lipid panels C/D to 2 L/5 L. It displays weekly axes, four inoculum series per system and visible uncertainty bars. Its caption calls the bars standard deviation of the mean (n = 3), whereas Methods and table captions say means with SD. These source wordings are retained without relabeling the bars as standard error. The every-3-day counting protocol is not replaced by an inferred weekly measurement schedule, and no plotted point is digitized.",
+            "locator": "Actual Figure 2, all four panels, axis labels, legends and caption; Section 2.3 counting schedule; Section 2.6 statistics",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table summary for initial 10⁶ cells/mL. Methods counts cells every 3 days until death; actual Figure 2 growth curves use weekly axes. Exact calculation start/end times are unresolved and the lipid-column week-6 footnote is not assigned to this rate. Means ± SD; source n = 3 without further replicate-independence definition."
+    },
+    {
+      "measurement_id": "sw5-5l-lipid-content-week6",
+      "condition_id": "sw5-5l-10e6",
+      "endpoint": "OTHER",
+      "name": "Lipid content as dry-biomass mass fraction",
+      "quantity": {
+        "reported_value": "46.98 ± 5.30",
+        "qualifier": "REPORTED",
+        "value": 46.98,
+        "unit": "% DW",
+        "basis": "Source Equation 3: extracted lipid mass relative to dry biomass mass, expressed as percent. OTHER identifies a composition fraction, not a culture-volume titer or a substrate-normalized yield.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Table 2 reports lipid content 46.98 ± 5.30 % DW for the 5 L culture at initial 10⁶ cells/mL, with significance superscript a. Its column carries the footnote assigning values to week 6. This is a mean with SD and source-calculated lipid mass fraction, not a per-volume titer or a between-scale equivalence result.",
+            "locator": "Table 2 (T2), row 10⁶ cells/mL, Lipid content (% DW) column, caption and footnote Tfn2; Section 2.4 Equation 3",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Lipid analysis harvests 50 mL of culture weekly, dries the centrifuged pellet to constant weight, grinds it, extracts lipids and weighs the recovered extract. Equation 3 calculates lipid content as extracted lipid mass divided by dry biomass mass times 100%. The selected % DW values are source-calculated mass fractions, not lipid concentrations per culture volume, whole-culture product totals, fatty-acid percentages or yields on substrate. Table footnote a assigns the lipid-content column to week 6; it is not attached to the specific-growth-rate header.",
+            "locator": "Section 2.4 Lipid content and lipid productivity determination (s2-4), sole paragraph and Equation 3; Tables 1 and 2 lipid content (% DW) headers and footnotes Tfn1/Tfn2",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Methods states all experiments were conducted in triplicate (n = 3), with results reported as means and standard deviations. Table captions define differing superscripts within the same column as significant. Results tests inoculum concentration effects separately within the 2 L and 5 L systems; no selected 10⁶-row between-scale test is reported. Neither matching nor differing letters across separate tables establish equivalence or difference between scales. Replicate independence and biological-versus-technical structure are not further specified.",
+            "locator": "Sections 2.1 and 2.6 Data analysis (s2-6); Tables 1 and 2 captions; Section 3 (s3), second and fourth paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://www.frontiersin.org/files/Articles/1490421/xml-images/fenrg-12-1490421-g002.webp",
+            "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+            "claim": "Actual Figure 2 assigns growth panels A/B and lipid panels C/D to 2 L/5 L. It displays weekly axes, four inoculum series per system and visible uncertainty bars. Its caption calls the bars standard deviation of the mean (n = 3), whereas Methods and table captions say means with SD. These source wordings are retained without relabeling the bars as standard error. The every-3-day counting protocol is not replaced by an inferred weekly measurement schedule, and no plotted point is digitized.",
+            "locator": "Actual Figure 2, all four panels, axis labels, legends and caption; Section 2.3 counting schedule; Section 2.6 statistics",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Week 6 of cultivation, explicitly attached to the lipid-content column by the table footnote. Weekly lipid sampling uses 50 mL analytical aliquots. Means ± SD; source n = 3. This table observation is not promoted to an independently inferred maximum across weeks."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "sw5-same-inoculum-specific-growth-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "sw5-2l-10e6",
+        "sw5-5l-10e6"
+      ],
+      "measurement_ids": [
+        "sw5-2l-specific-growth",
+        "sw5-5l-specific-growth"
+      ],
+      "endpoint": "SPECIFIC_RATE",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The selected actual cultures share source strain SW5 and reported initial 10⁶ cells/mL, with similar maintenance conditions and the same analytical framework. However, source significance tests and letter groupings are within-volume inoculum comparisons. Unresolved nitrate basis, incomplete physical controls and growth-rate time windows prevent establishing a matched between-scale comparison. Shared endpoint names and units alone do not establish comparability.",
+      "interpretation": "The two specific growth rate quantities are retained as source-reported scale context. No new difference, ratio, statistical test, equivalence margin or isolated volume effect is calculated. These are source calculations from actual cultures, not manufacturing predictions.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "The selected Table 1 and Table 2 rows both have initial inoculum cell concentration 10⁶ cells/mL. Methods determines inoculum concentration by hemocytometer counts and adds cells to reach the desired initial concentrations. Methods names five levels in both systems, whereas Table 1 and Figure 2A/C show 10³–10⁶ and Table 2 and Figure 2B/D show 10⁴–10⁷. Only the actually reported shared 10⁶ row is retained. Cell concentration is not an inoculum volume.",
+          "locator": "Section 2.2 Inoculum concentrations in 2-liter and 5-liter culture medium (s2-2), sole paragraph; Table 1 row 10⁶; Table 2 row 10⁶; actual Figure 2 legends",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "The study investigates inoculum concentrations at actual 2 L and 5 L culture volumes and discusses general differences between systems. The retained same-inoculum rows are context for scale-dependent cultivation outcomes. Its inferential tests concern inoculum effects within each volume; exact growth-rate windows, the nitrate basis and full physical controls are unresolved. The chosen pair does not establish statistically matched scale comparability or a scale-only causal effect.",
+          "locator": "Section 3 (s3), first, second, fourth and sixth paragraphs; Sections 2.1–2.3 and 2.6; Tables 1 and 2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "Methods states all experiments were conducted in triplicate (n = 3), with results reported as means and standard deviations. Table captions define differing superscripts within the same column as significant. Results tests inoculum concentration effects separately within the 2 L and 5 L systems; no selected 10⁶-row between-scale test is reported. Neither matching nor differing letters across separate tables establish equivalence or difference between scales. Replicate independence and biological-versus-technical structure are not further specified.",
+          "locator": "Sections 2.1 and 2.6 Data analysis (s2-6); Tables 1 and 2 captions; Section 3 (s3), second and fourth paragraphs",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "The source names Walne’s medium. Section 2.2 states nitrate concentration in the medium was maintained at 5 g/L, while Results paragraph 6 describes a nutrient stock containing 5 g/L NaNO₃ instead of the original stock 100 g/L. The stock-versus-medium basis remains unresolved. No final nitrate concentration, stock dilution, complete recipe or nitrogen-limitation magnitude is reconstructed.",
+          "locator": "Section 2.2 (s2-2), final sentence; Section 3 (s3), sixth paragraph beginning The nitrogen content in the media was reduced",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "Methods measures cell counts every 3 days until cell death using a hemocytometer and obtains specific growth rate with its Equation 2, printed as In(N2/N1)/(t2−t1). The following text calls N1 and N2 biomass at cultivation start and end, while the operational workflow counts cells. The exact row-specific start/end times and this terminology are not resolved. The retained rates are source-reported calculations from actual cultures, not direct instantaneous measurements, fitted model predictions or curator recalculations.",
+          "locator": "Section 2.3 Growth profile determination (s2-3), sole paragraph, Equations 1–2 and their following definition; Tables 1 and 2 specific growth rate column",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "sw5-same-inoculum-lipid-content-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "sw5-2l-10e6",
+        "sw5-5l-10e6"
+      ],
+      "measurement_ids": [
+        "sw5-2l-lipid-content-week6",
+        "sw5-5l-lipid-content-week6"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The selected SW5 cultures share the reported initial concentration 10⁶ cells/mL. Both selected lipid-content observations are extracted-lipid mass fractions of dry biomass explicitly reported at week 6 in Tables 1 and 2, using the same source analytical framework. Source significance tests and letter groupings compare inoculum levels within each volume. Unresolved nitrate basis and incomplete physical controls prevent establishing a matched between-scale comparison; common sampling week and denominator do not alone establish equivalence or a scale-only effect.",
+      "interpretation": "The two week-6 lipid content quantities are retained as source-reported scale context. No new difference, ratio, statistical test, equivalence margin or isolated volume effect is calculated. These are source calculations from actual cultures, not manufacturing predictions.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "The selected Table 1 and Table 2 rows both have initial inoculum cell concentration 10⁶ cells/mL. Methods determines inoculum concentration by hemocytometer counts and adds cells to reach the desired initial concentrations. Methods names five levels in both systems, whereas Table 1 and Figure 2A/C show 10³–10⁶ and Table 2 and Figure 2B/D show 10⁴–10⁷. Only the actually reported shared 10⁶ row is retained. Cell concentration is not an inoculum volume.",
+          "locator": "Section 2.2 Inoculum concentrations in 2-liter and 5-liter culture medium (s2-2), sole paragraph; Table 1 row 10⁶; Table 2 row 10⁶; actual Figure 2 legends",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "The selected lipid-content values for the 10⁶ cells/mL rows in the actual 2 L and 5 L cultures are source-calculated extracted-lipid mass fractions of dry biomass. Tables 1 and 2 explicitly assign both lipid-content observations to week 6. The source tests inoculum effects separately within each volume; no between-scale test of this selected pair is reported. Nitrate stock-versus-medium basis and complete physical-control equivalence remain unresolved, so the pair supplies context without demonstrated statistical comparability or a scale-only causal effect.",
+          "locator": "Tables 1 and 2, 10⁶ cells/mL rows, lipid content (% DW) headers and week-6 footnotes Tfn1/Tfn2; Section 2.4 (s2-4), Equation 3; Section 2.6 (s2-6); Section 3 (s3), first, fourth and sixth paragraphs",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "Methods states all experiments were conducted in triplicate (n = 3), with results reported as means and standard deviations. Table captions define differing superscripts within the same column as significant. Results tests inoculum concentration effects separately within the 2 L and 5 L systems; no selected 10⁶-row between-scale test is reported. Neither matching nor differing letters across separate tables establish equivalence or difference between scales. Replicate independence and biological-versus-technical structure are not further specified.",
+          "locator": "Sections 2.1 and 2.6 Data analysis (s2-6); Tables 1 and 2 captions; Section 3 (s3), second and fourth paragraphs",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "The source names Walne’s medium. Section 2.2 states nitrate concentration in the medium was maintained at 5 g/L, while Results paragraph 6 describes a nutrient stock containing 5 g/L NaNO₃ instead of the original stock 100 g/L. The stock-versus-medium basis remains unresolved. No final nitrate concentration, stock dilution, complete recipe or nitrogen-limitation magnitude is reconstructed.",
+          "locator": "Section 2.2 (s2-2), final sentence; Section 3 (s3), sixth paragraph beginning The nitrogen content in the media was reduced",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+          "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+          "claim": "Lipid analysis harvests 50 mL of culture weekly, dries the centrifuged pellet to constant weight, grinds it, extracts lipids and weighs the recovered extract. Equation 3 calculates lipid content as extracted lipid mass divided by dry biomass mass times 100%. The selected % DW values are source-calculated mass fractions, not lipid concentrations per culture volume, whole-culture product totals, fatty-acid percentages or yields on substrate. Table footnote a assigns the lipid-content column to week 6; it is not attached to the specific-growth-rate header.",
+          "locator": "Section 2.4 Lipid content and lipid productivity determination (s2-4), sole paragraph and Equation 3; Tables 1 and 2 lipid content (% DW) headers and footnotes Tfn1/Tfn2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "Only the reported 2 L and 5 L actual culture volumes are structured. Nominal capacities, initial medium, transferred inoculum and final broth volumes are not supplied for this pair; preceding 250-mL expansion is separate context.",
+    "The shared 10⁶ cells/mL is an initial cell concentration, not an inoculum volume. Methods names five levels in both systems, but actual tables and Figure 2 show different four-level ranges; no missing treatment is created.",
+    "Methods states 5 g/L nitrate in the medium, while Results states a nutrient stock with 5 g/L NaNO₃ versus original stock 100 g/L. No stock dilution or final nitrate concentration is inferred.",
+    "The cultures use similar stated maintenance conditions, not verified identical hydrodynamic, light-field, pH or dissolved-oxygen trajectories. Vessel geometry and gas-flow rates are unreported.",
+    "Growth rates are source calculations from a cell-count workflow. Equation 2 prints In and nearby text calls N biomass at start/end; exact row-specific time windows remain unresolved. No logarithmic rate is recalculated.",
+    "The table week-6 footnote applies to lipid content and other marked columns, not to the specific-growth-rate column. No rate observation is assigned an unsupported week-6 sampling time.",
+    "Methods counts cells every 3 days, while actual growth graphics use weekly axes. These are distinct source presentations; no missing timepoints or continuous sampling grid is constructed.",
+    "Means and SD, including the reported 0.00 SD, are preserved. Figure 2 caption calls error bars standard deviation of the mean (n = 3); this is not relabelled SEM. Biological-versus-technical replication and independence are not fully defined.",
+    "ANOVA and table superscripts compare inoculum levels within each scale. They do not establish significance or equivalence of the selected between-scale pair.",
+    "The % DW lipid endpoints are source mass fractions calculated from extracted lipid and dry biomass of analytical samples. They are not culture-volume titers, total reactor masses, substrate yields or fatty-acid composition percentages.",
+    "Other inoculum rows, table sample masses, lipid productivity and the 5-L 10⁷ FAME arm are excluded. The separate 137.14 versus 137.81 productivity and GC-MS versus GC-FID source discrepancies are not silently repaired or imported.",
+    "Actual Figure 2 was visually inspected, but no plotted point, uncertainty or maximum was digitized. No model output, hypothetical industrial cultivation, economic process model or PISCES equivalence is asserted."
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "reason": "Nominal capacities, precise initial medium charges, transferred inoculum doses and final broth amounts are not reported for the selected cultures."
+    },
+    {
+      "scope": "media",
+      "reason": "The nitrate statement alternates between medium and nutrient-stock basis. Final concentration, stock dosing and a complete self-contained medium recipe remain unresolved."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Exact growth-rate start/end times, the biomass-versus-cell-count terminology and replicate independence are unresolved. Lipid week-6 timing cannot be assigned to the rate column."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source tests inoculum levels within each volume; a statistically matched 2-L versus 5-L same-inoculum comparison and scale-only causality are not established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource is established for this strain and selected culture pair."
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+      "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+      "claim": "The primary study identifies the marine microalga as Chlorella sp. SW5, isolated from seawater at the Borneo Marine Research Institute Fish Hatchery. It reports an 18S sequence accession PQ579654; that is a source attribution, not an independently verified taxonomy mapping. The selected actual 2 L and 5 L cultures use this strain, without a species epithet or inferred genotype.",
+      "locator": "Section 2.1 Microalga isolation and culture conditions (s2-1), sole paragraph; abstract; Tables 1 and 2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+      "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+      "claim": "Methods explicitly describes 2 L and 5 L culture volumes and triplicate experiments. These support actual culture-volume labels, not nominal vessel capacities or a measured final broth volume. Results describes expansion from 250 mL to 2,000 and 5,000 mL; the preceding 250-mL culture has no retained endpoint and is not treated as a third production arm. No unit conversion, initial-medium amount, transferred inoculum volume or volume sum is inferred.",
+      "locator": "Section 2.1 (s2-1), final sentence; Section 3 Results and discussion (s3), first paragraph; Tables 1 and 2 captions",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+      "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+      "claim": "The selected Table 1 and Table 2 rows both have initial inoculum cell concentration 10⁶ cells/mL. Methods determines inoculum concentration by hemocytometer counts and adds cells to reach the desired initial concentrations. Methods names five levels in both systems, whereas Table 1 and Figure 2A/C show 10³–10⁶ and Table 2 and Figure 2B/D show 10⁴–10⁷. Only the actually reported shared 10⁶ row is retained. Cell concentration is not an inoculum volume.",
+      "locator": "Section 2.2 Inoculum concentrations in 2-liter and 5-liter culture medium (s2-2), sole paragraph; Table 1 row 10⁶; Table 2 row 10⁶; actual Figure 2 legends",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+      "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+      "claim": "Cultures are maintained at 23°C–25°C, with a 16:8 light/dark photoperiod and light intensity 135 μmol/m²/s from cool-white fluorescent lighting. The inoculum experiment uses similar maintenance conditions and each culture flask is aerated with an air pump. No gas-flow rate, agitation speed, pH-control trajectory, vessel geometry or dissolved-oxygen equivalence is supplied for the selected pair.",
+      "locator": "Sections 2.1 (s2-1) and 2.2 (s2-2), each sole paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+      "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+      "claim": "The source names Walne’s medium. Section 2.2 states nitrate concentration in the medium was maintained at 5 g/L, while Results paragraph 6 describes a nutrient stock containing 5 g/L NaNO₃ instead of the original stock 100 g/L. The stock-versus-medium basis remains unresolved. No final nitrate concentration, stock dilution, complete recipe or nitrogen-limitation magnitude is reconstructed.",
+      "locator": "Section 2.2 (s2-2), final sentence; Section 3 (s3), sixth paragraph beginning The nitrogen content in the media was reduced",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+      "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+      "claim": "Methods measures cell counts every 3 days until cell death using a hemocytometer and obtains specific growth rate with its Equation 2, printed as In(N2/N1)/(t2−t1). The following text calls N1 and N2 biomass at cultivation start and end, while the operational workflow counts cells. The exact row-specific start/end times and this terminology are not resolved. The retained rates are source-reported calculations from actual cultures, not direct instantaneous measurements, fitted model predictions or curator recalculations.",
+      "locator": "Section 2.3 Growth profile determination (s2-3), sole paragraph, Equations 1–2 and their following definition; Tables 1 and 2 specific growth rate column",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+      "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+      "claim": "Lipid analysis harvests 50 mL of culture weekly, dries the centrifuged pellet to constant weight, grinds it, extracts lipids and weighs the recovered extract. Equation 3 calculates lipid content as extracted lipid mass divided by dry biomass mass times 100%. The selected % DW values are source-calculated mass fractions, not lipid concentrations per culture volume, whole-culture product totals, fatty-acid percentages or yields on substrate. Table footnote a assigns the lipid-content column to week 6; it is not attached to the specific-growth-rate header.",
+      "locator": "Section 2.4 Lipid content and lipid productivity determination (s2-4), sole paragraph and Equation 3; Tables 1 and 2 lipid content (% DW) headers and footnotes Tfn1/Tfn2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+      "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+      "claim": "Methods states all experiments were conducted in triplicate (n = 3), with results reported as means and standard deviations. Table captions define differing superscripts within the same column as significant. Results tests inoculum concentration effects separately within the 2 L and 5 L systems; no selected 10⁶-row between-scale test is reported. Neither matching nor differing letters across separate tables establish equivalence or difference between scales. Replicate independence and biological-versus-technical structure are not further specified.",
+      "locator": "Sections 2.1 and 2.6 Data analysis (s2-6); Tables 1 and 2 captions; Section 3 (s3), second and fourth paragraphs",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.frontiersin.org/files/Articles/1490421/xml-images/fenrg-12-1490421-g002.webp",
+      "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+      "claim": "Actual Figure 2 assigns growth panels A/B and lipid panels C/D to 2 L/5 L. It displays weekly axes, four inoculum series per system and visible uncertainty bars. Its caption calls the bars standard deviation of the mean (n = 3), whereas Methods and table captions say means with SD. These source wordings are retained without relabeling the bars as standard error. The every-3-day counting protocol is not replaced by an inferred weekly measurement schedule, and no plotted point is digitized.",
+      "locator": "Actual Figure 2, all four panels, axis labels, legends and caption; Section 2.3 counting schedule; Section 2.6 statistics",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+      "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+      "claim": "The study investigates inoculum concentrations at actual 2 L and 5 L culture volumes and discusses general differences between systems. The retained same-inoculum rows are context for scale-dependent cultivation outcomes. Its inferential tests concern inoculum effects within each volume; exact growth-rate windows, the nitrate basis and full physical controls are unresolved. The chosen pair does not establish statistically matched scale comparability or a scale-only causal effect.",
+      "locator": "Section 3 (s3), first, second, fourth and sixth paragraphs; Sections 2.1–2.3 and 2.6; Tables 1 and 2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+      "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+      "claim": "Other inoculum rows, sample dry/lipid masses, lipid productivity and FAME composition are excluded. Table 2 gives 137.14 ± 1.97 mg/L/day for the separate 10⁷ row, whereas Results repeatedly reports 137.81; neither value is substituted into the selected row. Only the 5-L 10⁷ culture is selected for FAME analysis. The abstract GC-MS wording and Methods GC-FID wording concern that excluded assay. No industrial reference, economic estimate, cell-count maximum or new ratio is imported.",
+      "locator": "Table 2 row 10⁷; Section 3 (s3), fourth and eighth paragraphs; Section 2.5 FAMEs composition determination; Table 3 caption; abstract",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fenrg.2024.1490421",
+      "title": "Abdul-Sani, Chin, Yong and Misson (2024). Optimization of inoculum cell concentration for enhanced lipid production in laboratory-scale cultivation of the marine microalga Chlorella sp. for biofuel applications",
+      "claim": "The article-specific permissions attribute Abdul-Sani, Chin, Yong and Misson (2024) and explicitly link the Creative Commons Attribution 4.0 licence. The source title, DOI and date match the selected study. No source text, figure adaptation or externally licensed content is redistributed in this record.",
+      "locator": "Publisher article permissions/copyright block; XML permissions/license link; article title and publication metadata",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T11:51:23Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate SW5 same-inoculum growth and lipid scale context",
+      "history_file": "history/records/chlorella-sp-sw5-same-inoculum-scale-context/2026-12-13T115123Z-codex-discover-yeast-fungal-a6884d.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T12:13:03Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Scope SW5 lipid comparison to its shared week-six observations",
+      "history_file": "history/records/chlorella-sp-sw5-same-inoculum-scale-context/2026-12-13T121303Z-codex-researcher-5e9879.yaml"
+    }
+  ]
+}

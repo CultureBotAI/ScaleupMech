@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/penicillium-chrysogenum-pcmg11552-peafpa-scale-transfer.yaml",
+    "slug": "penicillium-chrysogenum-pcmg11552-peafpa-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T111251Z-codex-discover-yeast-fungal-350d7f",
+    "timestamp": "2026-12-13T11:12:51Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate PCMG11552 PeAfpA reactor scale transfer",
+      "details": "Preserve the reported heterologous host, nominal and working volumes, selected initial-setting comparison, supernatant assay and undefined uncertainty statistic. Keep later oxygen optimization arms and marker-free strains separate."
+    }
+  ]
+}

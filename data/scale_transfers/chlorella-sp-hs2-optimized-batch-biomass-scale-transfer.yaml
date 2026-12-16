@@ -1,0 +1,584 @@
+{
+  "id": "ScaleupMech:chlorella-sp-hs2-optimized-batch-biomass-scale-transfer",
+  "name": "Chlorella sp. HS2 optimized batch biomass scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Actual optimized-medium flask validation followed by 5-L batch cultivation of Chlorella sp. HS2. The observed DCW values are 18.13 g/L at the prose-attributed seven-day flask endpoint and 35.3 ± 0.6 g/L at ten days in the reactor. RSM prediction and later phosphate feeding remain separate. Vessel versus medium volumes, changed controls, source recipe discrepancy and graphical flask timing limit the comparison.",
+  "organism": {
+    "reported_name": "Chlorella sp.",
+    "strain_label": "HS2",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+        "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+        "claim": "The source identifies the green alga as Chlorella sp. HS2 and uses it in the optimized flask validation and subsequent 5-L batch cultivation. Its genus-level designation and HS2 strain label are retained without a species epithet, accession or external taxonomy mapping. The source seed-maintenance condition is separate from production cultivation.",
+        "locator": "Materials and Methods: Microalgal strain and culture maintenance (Sec11), sole paragraph; Results and Discussion: Validation of the RSM model via flask cultivation (Sec6), first paragraph; Optimized fermentation of Chlorella sp. HS2 in the 5-L fermenter (Sec7)",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Heterotrophic biomass cultivation using the source optimized modified BG11 medium. The selected experiment compares actual flask validation with subsequent no-phosphate-feed batch fermentation; it does not treat the optimization model or later P-feeding culture as the same observed arm.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+        "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+        "claim": "The source identifies the green alga as Chlorella sp. HS2 and uses it in the optimized flask validation and subsequent 5-L batch cultivation. Its genus-level designation and HS2 strain label are retained without a species epithet, accession or external taxonomy mapping. The source seed-maintenance condition is separate from production cultivation.",
+        "locator": "Materials and Methods: Microalgal strain and culture maintenance (Sec11), sole paragraph; Results and Discussion: Validation of the RSM model via flask cultivation (Sec6), first paragraph; Optimized fermentation of Chlorella sp. HS2 in the 5-L fermenter (Sec7)",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+        "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+        "claim": "The validation Methods gives modified BG11 with 72 g glucose, 8 g NaNO3, 0.22 g K2HPO4·2H2O, 0.075 g MgSO4·7H2O, 0.02 g Na2CO3, 0.006 g ferric ammonium citrate and 1 mL trace metal A5 per 1 L, and the reactor uses the same named modified medium. Results Sec4 separately says MgSO4·7H2O was increased from 0.075 g/L to 1 g/L during optimization. This source recipe discrepancy remains unresolved; neither value is silently corrected or used to reconstruct an identical complete formulation.",
+        "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), first and second paragraphs; Results: Screening of key nutrients using the PBD (Sec4), sole paragraph, minor-nutrient passage",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+        "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+        "claim": "The biomass assay takes 1 mL of culture, centrifuges it at 13,000 rpm for 3 min, washes the pellet twice with DI water and dries it at 90°C for 24 h. The selected dry-cell-weight concentrations are observations from actual flask and reactor cultures. The OD680-to-DCW equation is explicitly described for the separate PhotoBiobox screening workflow; it is not assigned as the measurement route for these validation endpoints. No lipid mass, yield denominator or new biomass calculation is substituted.",
+        "locator": "Materials and Methods: Biomass and total lipid analysis (Sec16), first paragraph; Carbon and nitrogen screening using PhotoBiobox (Sec12), first and second paragraphs",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+        "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+        "claim": "The source explicitly moves from optimized flask validation to 5-L batch cultivation and reports a higher observed DCW in the reactor. Selected values are 18.13 g/L after seven days and 35.3 ± 0.6 g/L after ten days. The reactor adds controlled pH and explicit aeration and changes agitation; differing duration and the unresolved medium recipe prevent a scale-only explanation. Source discussion of oxygen/pH limitation is an attributed interpretation, not a new causal conclusion. Its separate 1.57-times biomass-yield wording has no independently established denominator in this selected concentration pair and is not converted into a structured ratio.",
+        "locator": "Results: Optimized fermentation of Chlorella sp. HS2 in the 5-L fermenter (Sec7), first through third paragraphs; Results Sec6, first paragraph; Methods Sec15",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+        "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+        "claim": "PhotoBiobox screening and PBD/CCD/RSM experiments are distinct from the retained validation pair. The 18.63 g/L RSM optimum is a prediction. Subsequent phosphate pulse-feeding is another actual 5-L experiment with an eight-day endpoint and is excluded here; its 42.95 ± 0.05 g/L conclusion and Table 3 rounded 43.0 are not assigned to the batch arm. Lipid metrics, source yields and hypothetical future two-stage cultures are also excluded.",
+        "locator": "Results Sec3–Sec8; Conclusion (Sec9); Materials and Methods Sec12–Sec16; Table 3",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "hs2-optimized-flask",
+      "name": "HS2 optimized flask validation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "A 250-mL baffled flask uses 100 mL modified BG11 at 37°C and 120 rpm. Initial pH is adjusted to 7.0; continuous pH control and an aeration rate are not separately stated for this arm. Results assigns the retained DCW to seven days; the differing graphical peak position is explicit. Seed maintenance at 32°C is not assigned to this production culture.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "mL",
+            "basis": "Reported flask size for the validation culture.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+                "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+                "claim": "For validation, cells are grown in a 250 mL flask using 100 mL of modified BG11, at 37°C and 120 rpm. Initial medium pH is adjusted to 7.0 with 1 N HCl. Results calls the flask baffled and reports cultivation for seven days. The 100 mL is the medium amount stated for this validation, not a final broth amount. The explicit 100-mL working-volume wording in Supplementary Figure S1 instead concerns a separate phosphate-source comparison and is not transferred to this arm.",
+                "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), first paragraph; Results Sec6, first paragraph; Supplementary Figure S1 caption for excluded volume-role wording",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "mL",
+            "basis": "Medium used in the validation flask. No final broth or working-volume role is borrowed from the separate Supplementary Figure S1 experiment.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+                "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+                "claim": "For validation, cells are grown in a 250 mL flask using 100 mL of modified BG11, at 37°C and 120 rpm. Initial medium pH is adjusted to 7.0 with 1 N HCl. Results calls the flask baffled and reports cultivation for seven days. The 100 mL is the medium amount stated for this validation, not a final broth amount. The explicit 100-mL working-volume wording in Supplementary Figure S1 instead concerns a separate phosphate-source comparison and is not transferred to this arm.",
+                "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), first paragraph; Results Sec6, first paragraph; Supplementary Figure S1 caption for excluded volume-role wording",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modified BG11 optimized for glucose, nitrate and phosphate. Methods lists 72 g/L glucose, 8 g/L NaNO3 and 0.22 g/L K2HPO4·2H2O; the MgSO4·7H2O amount conflicts with the earlier optimization narrative and is not reconciled.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+            "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+            "claim": "The validation Methods gives modified BG11 with 72 g glucose, 8 g NaNO3, 0.22 g K2HPO4·2H2O, 0.075 g MgSO4·7H2O, 0.02 g Na2CO3, 0.006 g ferric ammonium citrate and 1 mL trace metal A5 per 1 L, and the reactor uses the same named modified medium. Results Sec4 separately says MgSO4·7H2O was increased from 0.075 g/L to 1 g/L during optimization. This source recipe discrepancy remains unresolved; neither value is silently corrected or used to reconstruct an identical complete formulation.",
+            "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), first and second paragraphs; Results: Screening of key nutrients using the PBD (Sec4), sole paragraph, minor-nutrient passage",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The source identifies the green alga as Chlorella sp. HS2 and uses it in the optimized flask validation and subsequent 5-L batch cultivation. Its genus-level designation and HS2 strain label are retained without a species epithet, accession or external taxonomy mapping. The source seed-maintenance condition is separate from production cultivation.",
+          "locator": "Materials and Methods: Microalgal strain and culture maintenance (Sec11), sole paragraph; Results and Discussion: Validation of the RSM model via flask cultivation (Sec6), first paragraph; Optimized fermentation of Chlorella sp. HS2 in the 5-L fermenter (Sec7)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "For validation, cells are grown in a 250 mL flask using 100 mL of modified BG11, at 37°C and 120 rpm. Initial medium pH is adjusted to 7.0 with 1 N HCl. Results calls the flask baffled and reports cultivation for seven days. The 100 mL is the medium amount stated for this validation, not a final broth amount. The explicit 100-mL working-volume wording in Supplementary Figure S1 instead concerns a separate phosphate-source comparison and is not transferred to this arm.",
+          "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), first paragraph; Results Sec6, first paragraph; Supplementary Figure S1 caption for excluded volume-role wording",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The optimized flask validation yields an observed DCW of 18.13 g/L after seven days as stated in the Results prose. The 18.63 g/L value in that same paragraph is the RSM prediction, and 5.85 g/L belongs to the non-optimized flask comparator. Only 18.13 is retained for this observed condition; the prose gives no numeric uncertainty for it.",
+          "locator": "Results: Validation of the RSM model via flask cultivation (Sec6), first paragraph; Supplementary Figure S2b",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The biomass assay takes 1 mL of culture, centrifuges it at 13,000 rpm for 3 min, washes the pellet twice with DI water and dries it at 90°C for 24 h. The selected dry-cell-weight concentrations are observations from actual flask and reactor cultures. The OD680-to-DCW equation is explicitly described for the separate PhotoBiobox screening workflow; it is not assigned as the measurement route for these validation endpoints. No lipid mass, yield denominator or new biomass calculation is substituted.",
+          "locator": "Materials and Methods: Biomass and total lipid analysis (Sec16), first paragraph; Carbon and nitrogen screening using PhotoBiobox (Sec12), first and second paragraphs",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The Statistical analysis paragraph states that all experiments were carried out in duplicate and results are expressed as means and standard deviations between experiments. The carbon/nitrogen selection t-tests and model ANOVA do not establish a between-scale test of the selected flask and reactor endpoints. Actual Figure 3a shows uncertainty bars; no new interval is extracted.",
+          "locator": "Materials and Methods: Statistical analysis (Sec14), sole paragraph; actual Figure 3a and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6920485.1/41598_2019_55854_MOESM1_ESM.docx",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "Actual Supplementary Figure S2b shows the optimized-medium DCW time course with capped uncertainty bars. Its highest plotted DCW point occurs before day 7, while the prose assigns 18.13 g/L to cultivation for seven days. The source does not reconcile that graphical timing/endpoint representation. The prose literal and its attribution are retained without digitizing a replacement concentration, day-specific value or uncertainty.",
+          "locator": "Supplementary Figure S2 caption, panel b, corresponding embedded word/media/image4.png; main Results Sec6, first paragraph",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "hs2-optimized-5l-batch",
+      "name": "HS2 optimized 5-L batch reactor",
+      "kind": "OBSERVED_CULTURE",
+      "description": "A 5-L jar fermenter contains 3 L modified BG11, with filtered air at 1.67 vvm, 37°C, 300 rpm and pH held at 7 by automatic HCl addition. The reported initial inoculum concentration is 7.4 × 10^6 cells/mL; no absolute inoculum amount is inferred. This batch culture lasts ten days and is separate from later phosphate pulse-feeding.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Reported jar fermenter size.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+                "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+                "claim": "The source uses a 5-L jar fermenter containing 3 L of modified BG11. Filtered air is supplied at 1.67 vvm; temperature is 37°C and agitation 300 rpm. Culture pH is held at 7 by automatic 1 N HCl addition. The stated initial inoculum concentration is 7.4 × 10^6 cells/mL, not an absolute inoculum volume. The batch period is 10 days. The 3 L is the stated medium charge, with no inferred initial-plus-inoculum sum or final broth amount.",
+                "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), second paragraph, batch sentences",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "3",
+            "qualifier": "REPORTED",
+            "value": 3,
+            "unit": "L",
+            "basis": "Source states the fermenter contains this amount of modified BG11; no initial-plus-inoculum sum or final working volume is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+                "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+                "claim": "The source uses a 5-L jar fermenter containing 3 L of modified BG11. Filtered air is supplied at 1.67 vvm; temperature is 37°C and agitation 300 rpm. Culture pH is held at 7 by automatic 1 N HCl addition. The stated initial inoculum concentration is 7.4 × 10^6 cells/mL, not an absolute inoculum volume. The batch period is 10 days. The 3 L is the stated medium charge, with no inferred initial-plus-inoculum sum or final broth amount.",
+                "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), second paragraph, batch sentences",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "The same named modified BG11 is used for the batch fermentation. The source MgSO4 recipe discrepancy remains unresolved; the phosphate-feed formulation and subsequent additions belong to the excluded later arm.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+            "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+            "claim": "The validation Methods gives modified BG11 with 72 g glucose, 8 g NaNO3, 0.22 g K2HPO4·2H2O, 0.075 g MgSO4·7H2O, 0.02 g Na2CO3, 0.006 g ferric ammonium citrate and 1 mL trace metal A5 per 1 L, and the reactor uses the same named modified medium. Results Sec4 separately says MgSO4·7H2O was increased from 0.075 g/L to 1 g/L during optimization. This source recipe discrepancy remains unresolved; neither value is silently corrected or used to reconstruct an identical complete formulation.",
+            "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), first and second paragraphs; Results: Screening of key nutrients using the PBD (Sec4), sole paragraph, minor-nutrient passage",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+            "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+            "claim": "The source uses a 5-L jar fermenter containing 3 L of modified BG11. Filtered air is supplied at 1.67 vvm; temperature is 37°C and agitation 300 rpm. Culture pH is held at 7 by automatic 1 N HCl addition. The stated initial inoculum concentration is 7.4 × 10^6 cells/mL, not an absolute inoculum volume. The batch period is 10 days. The 3 L is the stated medium charge, with no inferred initial-plus-inoculum sum or final broth amount.",
+            "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), second paragraph, batch sentences",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+            "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+            "claim": "PhotoBiobox screening and PBD/CCD/RSM experiments are distinct from the retained validation pair. The 18.63 g/L RSM optimum is a prediction. Subsequent phosphate pulse-feeding is another actual 5-L experiment with an eight-day endpoint and is excluded here; its 42.95 ± 0.05 g/L conclusion and Table 3 rounded 43.0 are not assigned to the batch arm. Lipid metrics, source yields and hypothetical future two-stage cultures are also excluded.",
+            "locator": "Results Sec3–Sec8; Conclusion (Sec9); Materials and Methods Sec12–Sec16; Table 3",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The source identifies the green alga as Chlorella sp. HS2 and uses it in the optimized flask validation and subsequent 5-L batch cultivation. Its genus-level designation and HS2 strain label are retained without a species epithet, accession or external taxonomy mapping. The source seed-maintenance condition is separate from production cultivation.",
+          "locator": "Materials and Methods: Microalgal strain and culture maintenance (Sec11), sole paragraph; Results and Discussion: Validation of the RSM model via flask cultivation (Sec6), first paragraph; Optimized fermentation of Chlorella sp. HS2 in the 5-L fermenter (Sec7)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The source uses a 5-L jar fermenter containing 3 L of modified BG11. Filtered air is supplied at 1.67 vvm; temperature is 37°C and agitation 300 rpm. Culture pH is held at 7 by automatic 1 N HCl addition. The stated initial inoculum concentration is 7.4 × 10^6 cells/mL, not an absolute inoculum volume. The batch period is 10 days. The 3 L is the stated medium charge, with no inferred initial-plus-inoculum sum or final broth amount.",
+          "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), second paragraph, batch sentences",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The optimized batch culture in the 5-L fermenter reaches the source-reported maximum DCW of 35.3 ± 0.6 g/L after 10 days. This is the no-phosphate-feed batch arm in Figure 3a, not the later P-feeding experiment or an RSM prediction.",
+          "locator": "Results: Optimized fermentation of Chlorella sp. HS2 in the 5-L fermenter (Sec7), second paragraph, opening sentence; Figure 3a; Table 3, Chlorella sp. HS2 In this study (Batch) column",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The biomass assay takes 1 mL of culture, centrifuges it at 13,000 rpm for 3 min, washes the pellet twice with DI water and dries it at 90°C for 24 h. The selected dry-cell-weight concentrations are observations from actual flask and reactor cultures. The OD680-to-DCW equation is explicitly described for the separate PhotoBiobox screening workflow; it is not assigned as the measurement route for these validation endpoints. No lipid mass, yield denominator or new biomass calculation is substituted.",
+          "locator": "Materials and Methods: Biomass and total lipid analysis (Sec16), first paragraph; Carbon and nitrogen screening using PhotoBiobox (Sec12), first and second paragraphs",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The Statistical analysis paragraph states that all experiments were carried out in duplicate and results are expressed as means and standard deviations between experiments. The carbon/nitrogen selection t-tests and model ANOVA do not establish a between-scale test of the selected flask and reactor endpoints. Actual Figure 3a shows uncertainty bars; no new interval is extracted.",
+          "locator": "Materials and Methods: Statistical analysis (Sec14), sole paragraph; actual Figure 3a and caption",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "hs2-flask-dcw",
+      "condition_id": "hs2-optimized-flask",
+      "endpoint": "BIOMASS",
+      "name": "Dry cell weight concentration",
+      "quantity": {
+        "reported_value": "18.13",
+        "qualifier": "REPORTED",
+        "value": 18.13,
+        "unit": "g/L",
+        "basis": "Dry cell biomass per culture volume from the optimized flask validation. This is the observed Results value, not the 18.63 g/L model prediction; no numerical uncertainty is given alongside the prose value.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+            "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+            "claim": "The optimized flask validation yields an observed DCW of 18.13 g/L after seven days as stated in the Results prose. The 18.63 g/L value in that same paragraph is the RSM prediction, and 5.85 g/L belongs to the non-optimized flask comparator. Only 18.13 is retained for this observed condition; the prose gives no numeric uncertainty for it.",
+            "locator": "Results: Validation of the RSM model via flask cultivation (Sec6), first paragraph; Supplementary Figure S2b",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+            "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+            "claim": "The biomass assay takes 1 mL of culture, centrifuges it at 13,000 rpm for 3 min, washes the pellet twice with DI water and dries it at 90°C for 24 h. The selected dry-cell-weight concentrations are observations from actual flask and reactor cultures. The OD680-to-DCW equation is explicitly described for the separate PhotoBiobox screening workflow; it is not assigned as the measurement route for these validation endpoints. No lipid mass, yield denominator or new biomass calculation is substituted.",
+            "locator": "Materials and Methods: Biomass and total lipid analysis (Sec16), first paragraph; Carbon and nitrogen screening using PhotoBiobox (Sec12), first and second paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+            "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+            "claim": "The Statistical analysis paragraph states that all experiments were carried out in duplicate and results are expressed as means and standard deviations between experiments. The carbon/nitrogen selection t-tests and model ANOVA do not establish a between-scale test of the selected flask and reactor endpoints. Actual Figure 3a shows uncertainty bars; no new interval is extracted.",
+            "locator": "Materials and Methods: Statistical analysis (Sec14), sole paragraph; actual Figure 3a and caption",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6920485.1/41598_2019_55854_MOESM1_ESM.docx",
+            "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+            "claim": "Actual Supplementary Figure S2b shows the optimized-medium DCW time course with capped uncertainty bars. Its highest plotted DCW point occurs before day 7, while the prose assigns 18.13 g/L to cultivation for seven days. The source does not reconcile that graphical timing/endpoint representation. The prose literal and its attribution are retained without digitizing a replacement concentration, day-specific value or uncertainty.",
+            "locator": "Supplementary Figure S2 caption, panel b, corresponding embedded word/media/image4.png; main Results Sec6, first paragraph",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Results attributes 18.13 g/L to cultivation for seven days. Actual Supplementary Figure S2b shows capped error bars and a DCW peak before day 7; no exact replacement value or interval is digitized. Global Methods states duplicate experiments and mean/SD, but the prose prints no numeric SD for this flask value."
+    },
+    {
+      "measurement_id": "hs2-5l-batch-dcw",
+      "condition_id": "hs2-optimized-5l-batch",
+      "endpoint": "BIOMASS",
+      "name": "Dry cell weight concentration",
+      "quantity": {
+        "reported_value": "35.3 ± 0.6",
+        "qualifier": "REPORTED",
+        "value": 35.3,
+        "unit": "g/L",
+        "basis": "Source maximum dry cell biomass per culture volume in the optimized no-phosphate-feed 5-L batch arm. Mean and standard deviation follow the source duplicate-experiment statement.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+            "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+            "claim": "The optimized batch culture in the 5-L fermenter reaches the source-reported maximum DCW of 35.3 ± 0.6 g/L after 10 days. This is the no-phosphate-feed batch arm in Figure 3a, not the later P-feeding experiment or an RSM prediction.",
+            "locator": "Results: Optimized fermentation of Chlorella sp. HS2 in the 5-L fermenter (Sec7), second paragraph, opening sentence; Figure 3a; Table 3, Chlorella sp. HS2 In this study (Batch) column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+            "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+            "claim": "The biomass assay takes 1 mL of culture, centrifuges it at 13,000 rpm for 3 min, washes the pellet twice with DI water and dries it at 90°C for 24 h. The selected dry-cell-weight concentrations are observations from actual flask and reactor cultures. The OD680-to-DCW equation is explicitly described for the separate PhotoBiobox screening workflow; it is not assigned as the measurement route for these validation endpoints. No lipid mass, yield denominator or new biomass calculation is substituted.",
+            "locator": "Materials and Methods: Biomass and total lipid analysis (Sec16), first paragraph; Carbon and nitrogen screening using PhotoBiobox (Sec12), first and second paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+            "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+            "claim": "The Statistical analysis paragraph states that all experiments were carried out in duplicate and results are expressed as means and standard deviations between experiments. The carbon/nitrogen selection t-tests and model ANOVA do not establish a between-scale test of the selected flask and reactor endpoints. Actual Figure 3a shows uncertainty bars; no new interval is extracted.",
+            "locator": "Materials and Methods: Statistical analysis (Sec14), sole paragraph; actual Figure 3a and caption",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Maximum DCW after ten days in Results Sec7 and Figure 3a. The ±0.6 literal is preserved. Global Methods states duplicate experiments and mean/SD; the selected graphic visibly carries uncertainty. No cross-scale significance test is inferred."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "hs2-optimized-flask-to-5l-batch",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "hs2-optimized-flask",
+        "hs2-optimized-5l-batch"
+      ],
+      "measurement_ids": [
+        "hs2-flask-dcw",
+        "hs2-5l-batch-dcw"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly scales the same strain from optimized flask validation to the 5-L batch reactor and reports a higher observed DCW. Both use the same named optimized medium and biomass assay, but culture duration, pH control, aeration and agitation differ and the source MgSO4 recipe is unresolved. The source tests do not establish significance or equivalence for this selected pair.",
+      "interpretation": "Retain the source directional comparison of 18.13 g/L after seven days and 35.3 ± 0.6 g/L after ten days. Preserve the flask graphical timing discrepancy. No new ratio, yield denominator, unit conversion, matched-time difference or scale-only causal effect is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The source identifies the green alga as Chlorella sp. HS2 and uses it in the optimized flask validation and subsequent 5-L batch cultivation. Its genus-level designation and HS2 strain label are retained without a species epithet, accession or external taxonomy mapping. The source seed-maintenance condition is separate from production cultivation.",
+          "locator": "Materials and Methods: Microalgal strain and culture maintenance (Sec11), sole paragraph; Results and Discussion: Validation of the RSM model via flask cultivation (Sec6), first paragraph; Optimized fermentation of Chlorella sp. HS2 in the 5-L fermenter (Sec7)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "For validation, cells are grown in a 250 mL flask using 100 mL of modified BG11, at 37°C and 120 rpm. Initial medium pH is adjusted to 7.0 with 1 N HCl. Results calls the flask baffled and reports cultivation for seven days. The 100 mL is the medium amount stated for this validation, not a final broth amount. The explicit 100-mL working-volume wording in Supplementary Figure S1 instead concerns a separate phosphate-source comparison and is not transferred to this arm.",
+          "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), first paragraph; Results Sec6, first paragraph; Supplementary Figure S1 caption for excluded volume-role wording",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The source uses a 5-L jar fermenter containing 3 L of modified BG11. Filtered air is supplied at 1.67 vvm; temperature is 37°C and agitation 300 rpm. Culture pH is held at 7 by automatic 1 N HCl addition. The stated initial inoculum concentration is 7.4 × 10^6 cells/mL, not an absolute inoculum volume. The batch period is 10 days. The 3 L is the stated medium charge, with no inferred initial-plus-inoculum sum or final broth amount.",
+          "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), second paragraph, batch sentences",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The validation Methods gives modified BG11 with 72 g glucose, 8 g NaNO3, 0.22 g K2HPO4·2H2O, 0.075 g MgSO4·7H2O, 0.02 g Na2CO3, 0.006 g ferric ammonium citrate and 1 mL trace metal A5 per 1 L, and the reactor uses the same named modified medium. Results Sec4 separately says MgSO4·7H2O was increased from 0.075 g/L to 1 g/L during optimization. This source recipe discrepancy remains unresolved; neither value is silently corrected or used to reconstruct an identical complete formulation.",
+          "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), first and second paragraphs; Results: Screening of key nutrients using the PBD (Sec4), sole paragraph, minor-nutrient passage",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The biomass assay takes 1 mL of culture, centrifuges it at 13,000 rpm for 3 min, washes the pellet twice with DI water and dries it at 90°C for 24 h. The selected dry-cell-weight concentrations are observations from actual flask and reactor cultures. The OD680-to-DCW equation is explicitly described for the separate PhotoBiobox screening workflow; it is not assigned as the measurement route for these validation endpoints. No lipid mass, yield denominator or new biomass calculation is substituted.",
+          "locator": "Materials and Methods: Biomass and total lipid analysis (Sec16), first paragraph; Carbon and nitrogen screening using PhotoBiobox (Sec12), first and second paragraphs",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The optimized flask validation yields an observed DCW of 18.13 g/L after seven days as stated in the Results prose. The 18.63 g/L value in that same paragraph is the RSM prediction, and 5.85 g/L belongs to the non-optimized flask comparator. Only 18.13 is retained for this observed condition; the prose gives no numeric uncertainty for it.",
+          "locator": "Results: Validation of the RSM model via flask cultivation (Sec6), first paragraph; Supplementary Figure S2b",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The optimized batch culture in the 5-L fermenter reaches the source-reported maximum DCW of 35.3 ± 0.6 g/L after 10 days. This is the no-phosphate-feed batch arm in Figure 3a, not the later P-feeding experiment or an RSM prediction.",
+          "locator": "Results: Optimized fermentation of Chlorella sp. HS2 in the 5-L fermenter (Sec7), second paragraph, opening sentence; Figure 3a; Table 3, Chlorella sp. HS2 In this study (Batch) column",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6920485.1/41598_2019_55854_MOESM1_ESM.docx",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "Actual Supplementary Figure S2b shows the optimized-medium DCW time course with capped uncertainty bars. Its highest plotted DCW point occurs before day 7, while the prose assigns 18.13 g/L to cultivation for seven days. The source does not reconcile that graphical timing/endpoint representation. The prose literal and its attribution are retained without digitizing a replacement concentration, day-specific value or uncertainty.",
+          "locator": "Supplementary Figure S2 caption, panel b, corresponding embedded word/media/image4.png; main Results Sec6, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The Statistical analysis paragraph states that all experiments were carried out in duplicate and results are expressed as means and standard deviations between experiments. The carbon/nitrogen selection t-tests and model ANOVA do not establish a between-scale test of the selected flask and reactor endpoints. Actual Figure 3a shows uncertainty bars; no new interval is extracted.",
+          "locator": "Materials and Methods: Statistical analysis (Sec14), sole paragraph; actual Figure 3a and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+          "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+          "claim": "The source explicitly moves from optimized flask validation to 5-L batch cultivation and reports a higher observed DCW in the reactor. Selected values are 18.13 g/L after seven days and 35.3 ± 0.6 g/L after ten days. The reactor adds controlled pH and explicit aeration and changes agitation; differing duration and the unresolved medium recipe prevent a scale-only explanation. Source discussion of oxygen/pH limitation is an attributed interpretation, not a new causal conclusion. Its separate 1.57-times biomass-yield wording has no independently established denominator in this selected concentration pair and is not converted into a structured ratio.",
+          "locator": "Results: Optimized fermentation of Chlorella sp. HS2 in the 5-L fermenter (Sec7), first through third paragraphs; Results Sec6, first paragraph; Methods Sec15",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "Chlorella sp. HS2 is the exact source label; no species-level name, genotype, collection accession or taxonomy mapping is inferred.",
+    "The 250-mL and 5-L quantities are vessel sizes, while 100 mL and 3 L are medium amounts. Separate absolute inoculum, final broth and actual working amounts are not inferred. Supplementary Figure S1 working-volume wording belongs to an excluded phosphate-source experiment.",
+    "The RSM optimum of 18.63 g/L is a model prediction; the selected flask 18.13 g/L is an actual validation observation. The non-optimized 5.85 g/L comparator and screening calculations are excluded.",
+    "The flask prose attributes 18.13 g/L to seven days, while the actual optimized Figure S2b peaks earlier. No graphical value is digitized to replace the prose or to redefine the sampling time.",
+    "Source validation Methods lists 0.075 g/L MgSO4·7H2O while the preceding optimization narrative reports an increase to 1 g/L. Both source statements remain visible; no corrected complete recipe or exact medium identity is invented.",
+    "The selected endpoints have different durations and control regimes: initial flask pH versus controlled reactor pH, 120 versus 300 rpm, and explicit reactor aeration. The source oxygen/pH explanation is attribution rather than independently demonstrated scale-only causality.",
+    "Global Methods states duplicate experiments and means/SD. The flask prose has no numerical uncertainty although its plot shows bars. The reactor ±0.6 is retained. Screening t-tests and model ANOVA are not between-scale endpoint tests.",
+    "The selected biomass assay is the reported washed-pellet DCW method. The OD680 calibration appears in the separate PhotoBiobox screening workflow and is not imposed on the validation pair.",
+    "The source separate 1.57-times biomass-yield statement is not converted into a ratio of this concentration pair; its denominator and terminology are not resolved by new calculations.",
+    "Phosphate pulse-feeding is a separate actual 5-L eight-day arm with distinct dosing descriptions and outcomes. Its 42.95 ± 0.05 g/L conclusion and rounded Table 3 value are outside this batch pair; no future hypothetical two-stage operation is treated as observed.",
+    "No source-derived lipid metrics, product yield, productivity, process/economic equivalence or verified PISCES link is included. The source comparison supports higher reported reactor DCW, not statistical equivalence or unqualified industrial suitability."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+      "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+      "claim": "The source identifies the green alga as Chlorella sp. HS2 and uses it in the optimized flask validation and subsequent 5-L batch cultivation. Its genus-level designation and HS2 strain label are retained without a species epithet, accession or external taxonomy mapping. The source seed-maintenance condition is separate from production cultivation.",
+      "locator": "Materials and Methods: Microalgal strain and culture maintenance (Sec11), sole paragraph; Results and Discussion: Validation of the RSM model via flask cultivation (Sec6), first paragraph; Optimized fermentation of Chlorella sp. HS2 in the 5-L fermenter (Sec7)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+      "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+      "claim": "For validation, cells are grown in a 250 mL flask using 100 mL of modified BG11, at 37°C and 120 rpm. Initial medium pH is adjusted to 7.0 with 1 N HCl. Results calls the flask baffled and reports cultivation for seven days. The 100 mL is the medium amount stated for this validation, not a final broth amount. The explicit 100-mL working-volume wording in Supplementary Figure S1 instead concerns a separate phosphate-source comparison and is not transferred to this arm.",
+      "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), first paragraph; Results Sec6, first paragraph; Supplementary Figure S1 caption for excluded volume-role wording",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+      "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+      "claim": "The source uses a 5-L jar fermenter containing 3 L of modified BG11. Filtered air is supplied at 1.67 vvm; temperature is 37°C and agitation 300 rpm. Culture pH is held at 7 by automatic 1 N HCl addition. The stated initial inoculum concentration is 7.4 × 10^6 cells/mL, not an absolute inoculum volume. The batch period is 10 days. The 3 L is the stated medium charge, with no inferred initial-plus-inoculum sum or final broth amount.",
+      "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), second paragraph, batch sentences",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+      "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+      "claim": "The validation Methods gives modified BG11 with 72 g glucose, 8 g NaNO3, 0.22 g K2HPO4·2H2O, 0.075 g MgSO4·7H2O, 0.02 g Na2CO3, 0.006 g ferric ammonium citrate and 1 mL trace metal A5 per 1 L, and the reactor uses the same named modified medium. Results Sec4 separately says MgSO4·7H2O was increased from 0.075 g/L to 1 g/L during optimization. This source recipe discrepancy remains unresolved; neither value is silently corrected or used to reconstruct an identical complete formulation.",
+      "locator": "Materials and Methods: Validation of heterotrophic cultivation in flask and fermenter (Sec15), first and second paragraphs; Results: Screening of key nutrients using the PBD (Sec4), sole paragraph, minor-nutrient passage",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+      "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+      "claim": "The biomass assay takes 1 mL of culture, centrifuges it at 13,000 rpm for 3 min, washes the pellet twice with DI water and dries it at 90°C for 24 h. The selected dry-cell-weight concentrations are observations from actual flask and reactor cultures. The OD680-to-DCW equation is explicitly described for the separate PhotoBiobox screening workflow; it is not assigned as the measurement route for these validation endpoints. No lipid mass, yield denominator or new biomass calculation is substituted.",
+      "locator": "Materials and Methods: Biomass and total lipid analysis (Sec16), first paragraph; Carbon and nitrogen screening using PhotoBiobox (Sec12), first and second paragraphs",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+      "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+      "claim": "The optimized flask validation yields an observed DCW of 18.13 g/L after seven days as stated in the Results prose. The 18.63 g/L value in that same paragraph is the RSM prediction, and 5.85 g/L belongs to the non-optimized flask comparator. Only 18.13 is retained for this observed condition; the prose gives no numeric uncertainty for it.",
+      "locator": "Results: Validation of the RSM model via flask cultivation (Sec6), first paragraph; Supplementary Figure S2b",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+      "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+      "claim": "The optimized batch culture in the 5-L fermenter reaches the source-reported maximum DCW of 35.3 ± 0.6 g/L after 10 days. This is the no-phosphate-feed batch arm in Figure 3a, not the later P-feeding experiment or an RSM prediction.",
+      "locator": "Results: Optimized fermentation of Chlorella sp. HS2 in the 5-L fermenter (Sec7), second paragraph, opening sentence; Figure 3a; Table 3, Chlorella sp. HS2 In this study (Batch) column",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+      "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+      "claim": "The Statistical analysis paragraph states that all experiments were carried out in duplicate and results are expressed as means and standard deviations between experiments. The carbon/nitrogen selection t-tests and model ANOVA do not establish a between-scale test of the selected flask and reactor endpoints. Actual Figure 3a shows uncertainty bars; no new interval is extracted.",
+      "locator": "Materials and Methods: Statistical analysis (Sec14), sole paragraph; actual Figure 3a and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6920485.1/41598_2019_55854_MOESM1_ESM.docx",
+      "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+      "claim": "Actual Supplementary Figure S2b shows the optimized-medium DCW time course with capped uncertainty bars. Its highest plotted DCW point occurs before day 7, while the prose assigns 18.13 g/L to cultivation for seven days. The source does not reconcile that graphical timing/endpoint representation. The prose literal and its attribution are retained without digitizing a replacement concentration, day-specific value or uncertainty.",
+      "locator": "Supplementary Figure S2 caption, panel b, corresponding embedded word/media/image4.png; main Results Sec6, first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+      "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+      "claim": "The source explicitly moves from optimized flask validation to 5-L batch cultivation and reports a higher observed DCW in the reactor. Selected values are 18.13 g/L after seven days and 35.3 ± 0.6 g/L after ten days. The reactor adds controlled pH and explicit aeration and changes agitation; differing duration and the unresolved medium recipe prevent a scale-only explanation. Source discussion of oxygen/pH limitation is an attributed interpretation, not a new causal conclusion. Its separate 1.57-times biomass-yield wording has no independently established denominator in this selected concentration pair and is not converted into a structured ratio.",
+      "locator": "Results: Optimized fermentation of Chlorella sp. HS2 in the 5-L fermenter (Sec7), first through third paragraphs; Results Sec6, first paragraph; Methods Sec15",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+      "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+      "claim": "PhotoBiobox screening and PBD/CCD/RSM experiments are distinct from the retained validation pair. The 18.63 g/L RSM optimum is a prediction. Subsequent phosphate pulse-feeding is another actual 5-L experiment with an eight-day endpoint and is excluded here; its 42.95 ± 0.05 g/L conclusion and Table 3 rounded 43.0 are not assigned to the batch arm. Lipid metrics, source yields and hypothetical future two-stage cultures are also excluded.",
+      "locator": "Results Sec3–Sec8; Conclusion (Sec9); Materials and Methods Sec12–Sec16; Table 3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-55854-9",
+      "title": "Kim et al. (2019). Optimization of heterotrophic cultivation of Chlorella sp. HS2 using screening, statistical assessment, and validation",
+      "claim": "The primary identifies Scientific Reports 9:19383, published 18 December 2019, DOI 10.1038/s41598-019-55854-9, PMID 31852948 and PMCID PMC6920485. Article permissions attribute The Author(s), 2019 and explicitly link CC BY 4.0, subject to stated third-party credit exceptions. The linked supplement identifies the same study.",
+      "locator": "Primary article front metadata and permissions; linked Supplementary Tables and Figures title",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "hs2-optimized-flask",
+      "reason": "Absolute inoculum, final broth and selected-validation working volume are not established from the 100-mL medium charge or a different supplementary experiment."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "hs2-optimized-5l-batch",
+      "reason": "An inoculum concentration is reported, but its absolute volume and final broth amount are not supplied; the 3-L medium charge is not summed with an inferred inoculum."
+    },
+    {
+      "scope": "media",
+      "reason": "The Methods and optimization narrative disagree on MgSO4·7H2O amount. Their relationship and exact per-run recipe remain unresolved."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The optimized flask prose time/value attribution differs from the graphic peak position, and its numerical uncertainty is not printed. No graph digitization or recalculation resolves it."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Different durations, pH handling, agitation and aeration plus the source medium discrepancy limit analytical/control matching. No source between-scale significance test or scale-only causal effect is established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource was established for this study and strain."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T11:42:56Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate HS2 optimized batch biomass scale transfer",
+      "history_file": "history/records/chlorella-sp-hs2-optimized-batch-biomass-scale-transfer/2026-12-13T114256Z-codex-discover-yeast-fungal-86a1c4.yaml"
+    }
+  ]
+}

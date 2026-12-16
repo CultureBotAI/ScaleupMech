@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/arthrospira-platensis-14067-biomass-scale-context.yaml",
+    "slug": "arthrospira-platensis-14067-biomass-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T141950Z-codex-review-yanglinensis-ac7814",
+    "timestamp": "2026-12-13T14:19:50Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-review-yanglinensis",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Arthrospira 14067 laboratory and greenhouse biomass context",
+      "details": "Add independently reviewed indoor and greenhouse cultures of source strain 14067. Preserve seven quantities, unspecified reactor volume roles, source-calculated specific growth and mean versus maximum productivities, unresolved area and time bases, source conflicts and absence of a matched endpoint comparison. Prospective science authored by codex-review-yanglinensis; root executes the native writer."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/paracoccus-haeundaensis-kccm10460-coculture-astaxanthin-scale-transfer.yaml",
+    "slug": "paracoccus-haeundaensis-kccm10460-coculture-astaxanthin-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T172208Z-codex-discover-bacterial-aa1e24",
+    "timestamp": "2026-12-13T17:22:08Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate KCCM10460 co-culture astaxanthin scale transfer",
+      "details": "Retain explicit Paracoccus and Lactobacillus co-culture identities, Figure8 actual1L culture versus nominal5L jar, exact72h HPLC contents per recovered mixed dried biomass, and source-descriptive no-difference comparison. Working fill, replicate hierarchy and detailed matched controls remain unresolved; no pure-species denominator or54h maximum is invented. Bacterial authored the draft; Yang independently assessed all retained primary claims and actual Figure8. Root executes the dry-run only."
+    }
+  ]
+}

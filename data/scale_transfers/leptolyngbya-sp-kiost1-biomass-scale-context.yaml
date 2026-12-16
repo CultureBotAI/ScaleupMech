@@ -1,0 +1,798 @@
+{
+  "id": "ScaleupMech:leptolyngbya-sp-kiost1-biomass-scale-context",
+  "name": "Leptolyngbya sp. KIOST-1 SOT biomass cultivation scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "The reported KIOST-1 strain is cultivated in SOT medium at 10 mL laboratory, 200 L pilot and 10,000 L industrial scale labels. The laboratory day-10 concentration, unresolved pilot prose endpoint and separate August/September day-13 final concentrations are preserved as context; source volume roles, pilot graph/prose disagreement and replicate independence remain unresolved.",
+  "organism": {
+    "reported_name": "Leptolyngbya sp.",
+    "strain_label": "KIOST-1",
+    "strain_identifier": "KCTC 12347BP",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/app14010282",
+        "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+        "claim": "The experimental cyanobacterium is reported as Leptolyngbya sp. KIOST-1, with the explicit culture-collection identifier KCTC 12347BP. It was obtained from the Korean Collection for Type Cultures. Exponential-phase cells provided the inoculum seeds. No species assignment or separate taxonomy mapping is inferred.",
+        "locator": "Section 2.1, Strain and Culture Conditions, first paragraph",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Observed cyanobacterial cultivation in the selected SOT medium. Four culture conditions retain the small-scale screen, pilot cylinder and two distinct seasonal open-raceway trials. Nutritional restriction experiments, other media, composition endpoints and projected commercial uses are excluded.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/app14010282",
+        "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+        "claim": "The abstract describes the same strain and selected SOT medium at laboratory 10 mL, pilot 200 L and industrial outdoor 10,000 L scales. Section 2.4 describes 10 mL six-well plates; Section 2.5 describes transparent circular cylinders labelled 200 L and an open raceway pond labelled 10,000 L. These labels do not separately establish the actual liquid fill, working volume or nominal capacity for the selected cultures. The two pond trials, in August and September, are retained separately.",
+        "locator": "Abstract, scale-up sentence; Section 2.4, Screening of Culture Medium, first paragraph; Section 2.5, Scale-Up Cultivations, first paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media; Table 2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/app14010282",
+        "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+        "claim": "Medium #11 is SOT in Table 1. The laboratory screening selected this medium, the 200 L experiments included it, and both industrial trials used it. The abstract expands SOT as Society of Toxicology. The selected culture recipe is not reconstructed from the separate nutritional restriction experiments or from the uninspected medium reference.",
+        "locator": "Abstract; Table 1, row 11; Section 2.4, Screening of Culture Medium; Section 2.5, Scale-Up Cultivations; Sections 3.1 and 3.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/app14010282",
+        "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+        "claim": "The source explicitly presents SOT-medium cultivation at successive scales, but the selected biomass values have different sampling scopes: laboratory day 10, an unresolved pilot prose timepoint and two industrial day-13 endpoints. Seasonal and physical conditions differ. Figure 2 and Figure 4 statistics compare media, and Table 2 compares trial compositions; none establishes an isolated cultivation-volume effect for the selected four biomass values. Discussion language about insignificant differences in biomass analysis is not treated as a demonstrated equivalence test for these concentrations.",
+        "locator": "Abstract; Section 2.7, Statistical Analysis; Sections 3.1 and 3.2; Figure 2 and Figure 4 captions; Table 2; Section 4, third paragraph, beginning One of the main challenges, no-contamination and biomass-analysis sentences",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "plate-sot",
+      "name": "SOT laboratory plate culture, 10 mL scale",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Laboratory medium #11 screening culture in six-well plates, observed through day 10. The 10 mL label does not resolve per-well fill versus plate capacity; the separate analytical sampling volume is not used to resolve it. General facility settings are retained with their source scope.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "10",
+            "qualifier": "REPORTED",
+            "value": 10,
+            "unit": "mL",
+            "basis": "Source cultivation-scale label for this condition. The source does not resolve nominal vessel capacity versus working/fill amount, initial medium, inoculum or final broth.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/app14010282",
+                "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+                "claim": "The abstract describes the same strain and selected SOT medium at laboratory 10 mL, pilot 200 L and industrial outdoor 10,000 L scales. Section 2.4 describes 10 mL six-well plates; Section 2.5 describes transparent circular cylinders labelled 200 L and an open raceway pond labelled 10,000 L. These labels do not separately establish the actual liquid fill, working volume or nominal capacity for the selected cultures. The two pond trials, in August and September, are retained separately.",
+                "locator": "Abstract, scale-up sentence; Section 2.4, Screening of Culture Medium, first paragraph; Section 2.5, Scale-Up Cultivations, first paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media; Table 2",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source medium #11, SOT; exact run-specific formulation and additions are not reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/app14010282",
+            "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+            "claim": "Medium #11 is SOT in Table 1. The laboratory screening selected this medium, the 200 L experiments included it, and both industrial trials used it. The abstract expands SOT as Society of Toxicology. The selected culture recipe is not reconstructed from the separate nutritional restriction experiments or from the uninspected medium reference.",
+            "locator": "Abstract; Table 1, row 11; Section 2.4, Screening of Culture Medium; Section 2.5, Scale-Up Cultivations; Sections 3.1 and 3.2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "For medium #11, Section 3.1 reports biomass concentration 2.51 ± 0.02 g L−1 on day 10. Figure 2 displays the corresponding medium #11 laboratory trajectory and its caption specifies mean ± standard error, n = 2. The comparison among media does not establish a statistical comparison between cultivation scales.",
+          "locator": "Section 3.1, Growth of Leptolyngbya sp. KIOST-1 in Different Media, first paragraph; Figure 2, medium #11 and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "Section 2.1 gives general facility settings of room temperature 30 ± 0.5 °C, light intensity 100 ± 0.5 µmol photons m−2 s−1 and a 12 h light:12 h dark cycle. Its wording refers to all experiments, whereas Section 3.2 reports distinct temperatures and irradiances for the outdoor trials. The general statement is retained as laboratory/pilot context and is not imposed on the specific outdoor runs; a separate run-level control log for the cylinders is not supplied.",
+          "locator": "Section 2.1, Strain and Culture Conditions, sole paragraph, final sentence on general facility settings; Section 3.2, Scale-Up Cultivation Using Selected Culture Media, industrial-trial temperature and luminous-intensity paragraph; Figure 5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "Growth is reported as dry-weight biomass concentration in g L−1 with a regression relationship to optical density at 647 nm. The selected biomass results are retained as source-calculated concentration readouts from actual cultures, not model-predicted growth. Section 2.2 does not supply the regression coefficients or establish the exact contribution of direct dry-weight measurement versus optical-density conversion to each selected endpoint. The separate 10 mL microscopy sample is an analytical sample, not an additional cultivation volume.",
+          "locator": "Section 2.2, Growth Measurement and Microscopic Observation, sole paragraph, growth-assay and microscopy sentences; Section 2.4, OD647 sampling statement; Sections 3.1 and 3.2; Table 2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The abstract describes the same strain and selected SOT medium at laboratory 10 mL, pilot 200 L and industrial outdoor 10,000 L scales. Section 2.4 describes 10 mL six-well plates; Section 2.5 describes transparent circular cylinders labelled 200 L and an open raceway pond labelled 10,000 L. These labels do not separately establish the actual liquid fill, working volume or nominal capacity for the selected cultures. The two pond trials, in August and September, are retained separately.",
+          "locator": "Abstract, scale-up sentence; Section 2.4, Screening of Culture Medium, first paragraph; Section 2.5, Scale-Up Cultivations, first paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media; Table 2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "cylinder-sot",
+      "name": "SOT pilot cylinder culture, 200 L scale",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Medium #11 in transparent circular cylinders at the source-labelled 200 L scale. The selected concentration is the prose result with an unresolved timepoint; Figure 4 extends through day 14. The cylinder seed statement is retained without calculating an absolute inoculum.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "200",
+            "qualifier": "REPORTED",
+            "value": 200,
+            "unit": "L",
+            "basis": "Source cultivation-scale label for this condition. The source does not resolve nominal vessel capacity versus working/fill amount, initial medium, inoculum or final broth.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/app14010282",
+                "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+                "claim": "The abstract describes the same strain and selected SOT medium at laboratory 10 mL, pilot 200 L and industrial outdoor 10,000 L scales. Section 2.4 describes 10 mL six-well plates; Section 2.5 describes transparent circular cylinders labelled 200 L and an open raceway pond labelled 10,000 L. These labels do not separately establish the actual liquid fill, working volume or nominal capacity for the selected cultures. The two pond trials, in August and September, are retained separately.",
+                "locator": "Abstract, scale-up sentence; Section 2.4, Screening of Culture Medium, first paragraph; Section 2.5, Scale-Up Cultivations, first paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media; Table 2",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source medium #11, SOT; exact run-specific formulation and additions are not reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/app14010282",
+            "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+            "claim": "Medium #11 is SOT in Table 1. The laboratory screening selected this medium, the 200 L experiments included it, and both industrial trials used it. The abstract expands SOT as Society of Toxicology. The selected culture recipe is not reconstructed from the separate nutritional restriction experiments or from the uninspected medium reference.",
+            "locator": "Abstract; Table 1, row 11; Section 2.4, Screening of Culture Medium; Section 2.5, Scale-Up Cultivations; Sections 3.1 and 3.2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "For the 200 L cultures, Section 3.2 reports the highest growth in medium #11 as biomass concentration 1.16 ± 0.03 g L−1 without naming its sampling day. Figure 4 follows the medium #11 trajectory through day 14 and visibly places later points above the prose central value; its caption gives mean ± standard error, n = 2. The prose literal is preserved without assigning a final-day or day-10 maximum, replacing it with a graph estimate, or reconciling the discrepancy.",
+          "locator": "Section 3.2, Scale-Up Cultivation Using Selected Culture Media, first paragraph; Figure 4, medium #11 trajectory, day axis and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://mdpi-res.com/applsci/applsci-14-00282/article_deploy/html/images/applsci-14-00282-g004-550.jpg",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The actual publisher Figure 4 was inspected. Its x-axis extends through day 14 and the medium #11 triangular markers at days 12 and 14 lie above the reported prose central value. No numerical value or uncertainty is digitized from this graphic.",
+          "locator": "Figure 4, actual image, medium #11 series and day axis",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "Section 2.5 specifies a 10% seed, relative to total volume, introduced into the cylinders, with inoculation biomass 0.2–0.3 g L−1 dry cell weight. The sentence is scoped to cylinders; it does not establish an individually measured pond inoculum amount or a separate absolute seed volume. No volume is calculated from this percentage.",
+          "locator": "Section 2.5, Scale-Up Cultivations, first paragraph, sentence beginning Subsequently",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "Section 2.1 gives general facility settings of room temperature 30 ± 0.5 °C, light intensity 100 ± 0.5 µmol photons m−2 s−1 and a 12 h light:12 h dark cycle. Its wording refers to all experiments, whereas Section 3.2 reports distinct temperatures and irradiances for the outdoor trials. The general statement is retained as laboratory/pilot context and is not imposed on the specific outdoor runs; a separate run-level control log for the cylinders is not supplied.",
+          "locator": "Section 2.1, Strain and Culture Conditions, sole paragraph, final sentence on general facility settings; Section 3.2, Scale-Up Cultivation Using Selected Culture Media, industrial-trial temperature and luminous-intensity paragraph; Figure 5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "Growth is reported as dry-weight biomass concentration in g L−1 with a regression relationship to optical density at 647 nm. The selected biomass results are retained as source-calculated concentration readouts from actual cultures, not model-predicted growth. Section 2.2 does not supply the regression coefficients or establish the exact contribution of direct dry-weight measurement versus optical-density conversion to each selected endpoint. The separate 10 mL microscopy sample is an analytical sample, not an additional cultivation volume.",
+          "locator": "Section 2.2, Growth Measurement and Microscopic Observation, sole paragraph, growth-assay and microscopy sentences; Section 2.4, OD647 sampling statement; Sections 3.1 and 3.2; Table 2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The abstract describes the same strain and selected SOT medium at laboratory 10 mL, pilot 200 L and industrial outdoor 10,000 L scales. Section 2.4 describes 10 mL six-well plates; Section 2.5 describes transparent circular cylinders labelled 200 L and an open raceway pond labelled 10,000 L. These labels do not separately establish the actual liquid fill, working volume or nominal capacity for the selected cultures. The two pond trials, in August and September, are retained separately.",
+          "locator": "Abstract, scale-up sentence; Section 2.4, Screening of Culture Medium, first paragraph; Section 2.5, Scale-Up Cultivations, first paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media; Table 2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "pond-august",
+      "name": "SOT first industrial trial, August, 10,000 L scale",
+      "kind": "OBSERVED_CULTURE",
+      "description": "First open-raceway trial, identified with August in the reported August/September sequence. Table 2 gives a 13-day period and final concentration. The source does not specify the year or demonstrate independent replicate ponds.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "10,000",
+            "qualifier": "REPORTED",
+            "value": 10000,
+            "unit": "L",
+            "basis": "Source cultivation-scale label for this condition. The source does not resolve nominal vessel capacity versus working/fill amount, initial medium, inoculum or final broth.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/app14010282",
+                "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+                "claim": "The abstract describes the same strain and selected SOT medium at laboratory 10 mL, pilot 200 L and industrial outdoor 10,000 L scales. Section 2.4 describes 10 mL six-well plates; Section 2.5 describes transparent circular cylinders labelled 200 L and an open raceway pond labelled 10,000 L. These labels do not separately establish the actual liquid fill, working volume or nominal capacity for the selected cultures. The two pond trials, in August and September, are retained separately.",
+                "locator": "Abstract, scale-up sentence; Section 2.4, Screening of Culture Medium, first paragraph; Section 2.5, Scale-Up Cultivations, first paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media; Table 2",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source medium #11, SOT; exact run-specific formulation and additions are not reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/app14010282",
+            "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+            "claim": "Medium #11 is SOT in Table 1. The laboratory screening selected this medium, the 200 L experiments included it, and both industrial trials used it. The abstract expands SOT as Society of Toxicology. The selected culture recipe is not reconstructed from the separate nutritional restriction experiments or from the uninspected medium reference.",
+            "locator": "Abstract; Table 1, row 11; Section 2.4, Screening of Culture Medium; Section 2.5, Scale-Up Cultivations; Sections 3.1 and 3.2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "Table 2 reports the first industrial trial with culture period 13 days and final biomass production 1.21 ± 0.12 g L−1. Section 2.5 and Section 3.2 identify the trial sequence as August then September. The table caption specifies mean ± standard error, n = 3, but does not establish three independently operated ponds for this first trial.",
+          "locator": "Table 2, 1st Trial column, Culture period and Final biomass production rows, caption; Section 2.5, first paragraph; Section 3.2, industrial-trial paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The two industrial trials were conducted in August and September using SOT medium in the source-labelled 10,000 L open raceway pond. Their medium-temperature ranges were 30.1–33.6 °C and 27.03–31.85 °C, respectively. The source reports luminous-intensity summaries 218.50 ± 173.88 and 166.26 ± 91.37 µmol photons m−2 s−1. Salinity was maintained at 13 psu by water replacement for evaporation, and the respective pH ranges were 9.31–9.85 and 9.36–9.85. The paddle-wheel speed was 15 rpm. These run-specific conditions remain separate from the general controlled-room statement.",
+          "locator": "Section 2.5, Scale-Up Cultivations, facility and paddle-wheel paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media, second prose paragraph, industrial-trial, temperature/light, salinity and pH sentences; Figure 5 and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "Growth is reported as dry-weight biomass concentration in g L−1 with a regression relationship to optical density at 647 nm. The selected biomass results are retained as source-calculated concentration readouts from actual cultures, not model-predicted growth. Section 2.2 does not supply the regression coefficients or establish the exact contribution of direct dry-weight measurement versus optical-density conversion to each selected endpoint. The separate 10 mL microscopy sample is an analytical sample, not an additional cultivation volume.",
+          "locator": "Section 2.2, Growth Measurement and Microscopic Observation, sole paragraph, growth-assay and microscopy sentences; Section 2.4, OD647 sampling statement; Sections 3.1 and 3.2; Table 2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The abstract describes the same strain and selected SOT medium at laboratory 10 mL, pilot 200 L and industrial outdoor 10,000 L scales. Section 2.4 describes 10 mL six-well plates; Section 2.5 describes transparent circular cylinders labelled 200 L and an open raceway pond labelled 10,000 L. These labels do not separately establish the actual liquid fill, working volume or nominal capacity for the selected cultures. The two pond trials, in August and September, are retained separately.",
+          "locator": "Abstract, scale-up sentence; Section 2.4, Screening of Culture Medium, first paragraph; Section 2.5, Scale-Up Cultivations, first paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media; Table 2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "pond-september",
+      "name": "SOT second industrial trial, September, 10,000 L scale",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Second open-raceway trial, identified with September in the reported August/September sequence. This 13-day trial remains a distinct condition and is not pooled with the August run or treated as another cultivation volume.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "10,000",
+            "qualifier": "REPORTED",
+            "value": 10000,
+            "unit": "L",
+            "basis": "Source cultivation-scale label for this condition. The source does not resolve nominal vessel capacity versus working/fill amount, initial medium, inoculum or final broth.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/app14010282",
+                "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+                "claim": "The abstract describes the same strain and selected SOT medium at laboratory 10 mL, pilot 200 L and industrial outdoor 10,000 L scales. Section 2.4 describes 10 mL six-well plates; Section 2.5 describes transparent circular cylinders labelled 200 L and an open raceway pond labelled 10,000 L. These labels do not separately establish the actual liquid fill, working volume or nominal capacity for the selected cultures. The two pond trials, in August and September, are retained separately.",
+                "locator": "Abstract, scale-up sentence; Section 2.4, Screening of Culture Medium, first paragraph; Section 2.5, Scale-Up Cultivations, first paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media; Table 2",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source medium #11, SOT; exact run-specific formulation and additions are not reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/app14010282",
+            "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+            "claim": "Medium #11 is SOT in Table 1. The laboratory screening selected this medium, the 200 L experiments included it, and both industrial trials used it. The abstract expands SOT as Society of Toxicology. The selected culture recipe is not reconstructed from the separate nutritional restriction experiments or from the uninspected medium reference.",
+            "locator": "Abstract; Table 1, row 11; Section 2.4, Screening of Culture Medium; Section 2.5, Scale-Up Cultivations; Sections 3.1 and 3.2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "Table 2 reports the second industrial trial with culture period 13 days and final biomass production 1.01 ± 0.08 g L−1. It is retained as the September trial separately from the first trial. The table caption specifies mean ± standard error, n = 3, without identifying three independent ponds. Section 3.2 describes both trial concentrations as exceeding 1.01 g L−1, whereas the second table central value is exactly 1.01; the table value is used without a greater-than qualifier.",
+          "locator": "Table 2, 2nd Trial column, Culture period and Final biomass production rows, caption; Section 2.5, first paragraph; Section 3.2, industrial-trial paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The two industrial trials were conducted in August and September using SOT medium in the source-labelled 10,000 L open raceway pond. Their medium-temperature ranges were 30.1–33.6 °C and 27.03–31.85 °C, respectively. The source reports luminous-intensity summaries 218.50 ± 173.88 and 166.26 ± 91.37 µmol photons m−2 s−1. Salinity was maintained at 13 psu by water replacement for evaporation, and the respective pH ranges were 9.31–9.85 and 9.36–9.85. The paddle-wheel speed was 15 rpm. These run-specific conditions remain separate from the general controlled-room statement.",
+          "locator": "Section 2.5, Scale-Up Cultivations, facility and paddle-wheel paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media, second prose paragraph, industrial-trial, temperature/light, salinity and pH sentences; Figure 5 and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "Growth is reported as dry-weight biomass concentration in g L−1 with a regression relationship to optical density at 647 nm. The selected biomass results are retained as source-calculated concentration readouts from actual cultures, not model-predicted growth. Section 2.2 does not supply the regression coefficients or establish the exact contribution of direct dry-weight measurement versus optical-density conversion to each selected endpoint. The separate 10 mL microscopy sample is an analytical sample, not an additional cultivation volume.",
+          "locator": "Section 2.2, Growth Measurement and Microscopic Observation, sole paragraph, growth-assay and microscopy sentences; Section 2.4, OD647 sampling statement; Sections 3.1 and 3.2; Table 2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The abstract describes the same strain and selected SOT medium at laboratory 10 mL, pilot 200 L and industrial outdoor 10,000 L scales. Section 2.4 describes 10 mL six-well plates; Section 2.5 describes transparent circular cylinders labelled 200 L and an open raceway pond labelled 10,000 L. These labels do not separately establish the actual liquid fill, working volume or nominal capacity for the selected cultures. The two pond trials, in August and September, are retained separately.",
+          "locator": "Abstract, scale-up sentence; Section 2.4, Screening of Culture Medium, first paragraph; Section 2.5, Scale-Up Cultivations, first paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media; Table 2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "plate-day10-biomass",
+      "condition_id": "plate-sot",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass concentration",
+      "quantity": {
+        "reported_value": "2.51 ± 0.02",
+        "qualifier": "REPORTED",
+        "value": 2.51,
+        "unit": "g L−1",
+        "basis": "Source dry-biomass concentration per litre of culture under the reported OD647/regression workflow. The complete mean ± standard-error literal is retained; Figure 2 reports n = 2 without identifying the replicate unit.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/app14010282",
+            "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+            "claim": "For medium #11, Section 3.1 reports biomass concentration 2.51 ± 0.02 g L−1 on day 10. Figure 2 displays the corresponding medium #11 laboratory trajectory and its caption specifies mean ± standard error, n = 2. The comparison among media does not establish a statistical comparison between cultivation scales.",
+            "locator": "Section 3.1, Growth of Leptolyngbya sp. KIOST-1 in Different Media, first paragraph; Figure 2, medium #11 and caption",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/app14010282",
+            "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+            "claim": "Growth is reported as dry-weight biomass concentration in g L−1 with a regression relationship to optical density at 647 nm. The selected biomass results are retained as source-calculated concentration readouts from actual cultures, not model-predicted growth. Section 2.2 does not supply the regression coefficients or establish the exact contribution of direct dry-weight measurement versus optical-density conversion to each selected endpoint. The separate 10 mL microscopy sample is an analytical sample, not an additional cultivation volume.",
+            "locator": "Section 2.2, Growth Measurement and Microscopic Observation, sole paragraph, growth-assay and microscopy sentences; Section 2.4, OD647 sampling statement; Sections 3.1 and 3.2; Table 2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Medium #11 laboratory result on day 10, explicitly reported in Section 3.1. This is not an industrial final concentration."
+    },
+    {
+      "measurement_id": "cylinder-prose-biomass",
+      "condition_id": "cylinder-sot",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass concentration",
+      "quantity": {
+        "reported_value": "1.16 ± 0.03",
+        "qualifier": "REPORTED",
+        "value": 1.16,
+        "unit": "g L−1",
+        "basis": "Source dry-biomass concentration per litre from the 200 L Results prose. Figure 4 caption reports mean ± standard error, n = 2; the prose timepoint and its agreement with the plotted later values remain unresolved.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/app14010282",
+            "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+            "claim": "For the 200 L cultures, Section 3.2 reports the highest growth in medium #11 as biomass concentration 1.16 ± 0.03 g L−1 without naming its sampling day. Figure 4 follows the medium #11 trajectory through day 14 and visibly places later points above the prose central value; its caption gives mean ± standard error, n = 2. The prose literal is preserved without assigning a final-day or day-10 maximum, replacing it with a graph estimate, or reconciling the discrepancy.",
+            "locator": "Section 3.2, Scale-Up Cultivation Using Selected Culture Media, first paragraph; Figure 4, medium #11 trajectory, day axis and caption",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://mdpi-res.com/applsci/applsci-14-00282/article_deploy/html/images/applsci-14-00282-g004-550.jpg",
+            "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+            "claim": "The actual publisher Figure 4 was inspected. Its x-axis extends through day 14 and the medium #11 triangular markers at days 12 and 14 lie above the reported prose central value. No numerical value or uncertainty is digitized from this graphic.",
+            "locator": "Figure 4, actual image, medium #11 series and day axis",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/app14010282",
+            "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+            "claim": "Growth is reported as dry-weight biomass concentration in g L−1 with a regression relationship to optical density at 647 nm. The selected biomass results are retained as source-calculated concentration readouts from actual cultures, not model-predicted growth. Section 2.2 does not supply the regression coefficients or establish the exact contribution of direct dry-weight measurement versus optical-density conversion to each selected endpoint. The separate 10 mL microscopy sample is an analytical sample, not an additional cultivation volume.",
+            "locator": "Section 2.2, Growth Measurement and Microscopic Observation, sole paragraph, growth-assay and microscopy sentences; Section 2.4, OD647 sampling statement; Sections 3.1 and 3.2; Table 2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Section 3.2 calls this the highest growth for medium #11 without a day. Figure 4 continues through day 14 and visibly exceeds this prose central value. No final-day, day-10 or digitized maximum is substituted."
+    },
+    {
+      "measurement_id": "pond-august-final-biomass",
+      "condition_id": "pond-august",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass concentration",
+      "quantity": {
+        "reported_value": "1.21 ± 0.12",
+        "qualifier": "REPORTED",
+        "value": 1.21,
+        "unit": "g L−1",
+        "basis": "Source Table 2 final biomass production, interpreted at its printed concentration unit g L−1 under the general dry-biomass/OD647 assay description. The table caption reports mean ± standard error, n = 3, without establishing independent pond replication.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/app14010282",
+            "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+            "claim": "Table 2 reports the first industrial trial with culture period 13 days and final biomass production 1.21 ± 0.12 g L−1. Section 2.5 and Section 3.2 identify the trial sequence as August then September. The table caption specifies mean ± standard error, n = 3, but does not establish three independently operated ponds for this first trial.",
+            "locator": "Table 2, 1st Trial column, Culture period and Final biomass production rows, caption; Section 2.5, first paragraph; Section 3.2, industrial-trial paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/app14010282",
+            "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+            "claim": "Growth is reported as dry-weight biomass concentration in g L−1 with a regression relationship to optical density at 647 nm. The selected biomass results are retained as source-calculated concentration readouts from actual cultures, not model-predicted growth. Section 2.2 does not supply the regression coefficients or establish the exact contribution of direct dry-weight measurement versus optical-density conversion to each selected endpoint. The separate 10 mL microscopy sample is an analytical sample, not an additional cultivation volume.",
+            "locator": "Section 2.2, Growth Measurement and Microscopic Observation, sole paragraph, growth-assay and microscopy sentences; Section 2.4, OD647 sampling statement; Sections 3.1 and 3.2; Table 2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "First trial, August in the source sequence; Table 2 states culture period 13 days and a final biomass endpoint. No calendar date or year is inferred."
+    },
+    {
+      "measurement_id": "pond-september-final-biomass",
+      "condition_id": "pond-september",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass concentration",
+      "quantity": {
+        "reported_value": "1.01 ± 0.08",
+        "qualifier": "REPORTED",
+        "value": 1.01,
+        "unit": "g L−1",
+        "basis": "Source Table 2 final biomass production at its printed concentration unit g L−1 under the general dry-biomass/OD647 assay description. Mean ± standard error and n = 3 follow the table caption, not an inferred three-pond design.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/app14010282",
+            "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+            "claim": "Table 2 reports the second industrial trial with culture period 13 days and final biomass production 1.01 ± 0.08 g L−1. It is retained as the September trial separately from the first trial. The table caption specifies mean ± standard error, n = 3, without identifying three independent ponds. Section 3.2 describes both trial concentrations as exceeding 1.01 g L−1, whereas the second table central value is exactly 1.01; the table value is used without a greater-than qualifier.",
+            "locator": "Table 2, 2nd Trial column, Culture period and Final biomass production rows, caption; Section 2.5, first paragraph; Section 3.2, industrial-trial paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/app14010282",
+            "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+            "claim": "Growth is reported as dry-weight biomass concentration in g L−1 with a regression relationship to optical density at 647 nm. The selected biomass results are retained as source-calculated concentration readouts from actual cultures, not model-predicted growth. Section 2.2 does not supply the regression coefficients or establish the exact contribution of direct dry-weight measurement versus optical-density conversion to each selected endpoint. The separate 10 mL microscopy sample is an analytical sample, not an additional cultivation volume.",
+            "locator": "Section 2.2, Growth Measurement and Microscopic Observation, sole paragraph, growth-assay and microscopy sentences; Section 2.4, OD647 sampling statement; Sections 3.1 and 3.2; Table 2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Second trial, September in the source sequence; Table 2 states culture period 13 days and a final biomass endpoint. The selected tabular literal is not given a greater-than qualifier from the broader Results wording."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "plate-to-cylinder-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "plate-sot",
+        "cylinder-sot"
+      ],
+      "measurement_ids": [
+        "plate-day10-biomass",
+        "cylinder-prose-biomass"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The source explicitly scales the same reported strain in SOT medium across these culture settings. The plate result is day 10; the pilot prose result has no stated day and differs from the later Figure 4 trajectory. Plate and cylinder geometry differs, while matching of physical exposure is not established. The selected results retain the common reported concentration unit and source growth assay, while exact endpoint-level calibration and replicate independence remain unresolved. No isolated volume effect or statistical equivalence is established.",
+      "interpretation": "Retain the source concentration observations and their scale context without calculating a fold change, productivity, conversion, yield or a scale-attributable difference.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The abstract describes the same strain and selected SOT medium at laboratory 10 mL, pilot 200 L and industrial outdoor 10,000 L scales. Section 2.4 describes 10 mL six-well plates; Section 2.5 describes transparent circular cylinders labelled 200 L and an open raceway pond labelled 10,000 L. These labels do not separately establish the actual liquid fill, working volume or nominal capacity for the selected cultures. The two pond trials, in August and September, are retained separately.",
+          "locator": "Abstract, scale-up sentence; Section 2.4, Screening of Culture Medium, first paragraph; Section 2.5, Scale-Up Cultivations, first paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media; Table 2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "For medium #11, Section 3.1 reports biomass concentration 2.51 ± 0.02 g L−1 on day 10. Figure 2 displays the corresponding medium #11 laboratory trajectory and its caption specifies mean ± standard error, n = 2. The comparison among media does not establish a statistical comparison between cultivation scales.",
+          "locator": "Section 3.1, Growth of Leptolyngbya sp. KIOST-1 in Different Media, first paragraph; Figure 2, medium #11 and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "For the 200 L cultures, Section 3.2 reports the highest growth in medium #11 as biomass concentration 1.16 ± 0.03 g L−1 without naming its sampling day. Figure 4 follows the medium #11 trajectory through day 14 and visibly places later points above the prose central value; its caption gives mean ± standard error, n = 2. The prose literal is preserved without assigning a final-day or day-10 maximum, replacing it with a graph estimate, or reconciling the discrepancy.",
+          "locator": "Section 3.2, Scale-Up Cultivation Using Selected Culture Media, first paragraph; Figure 4, medium #11 trajectory, day axis and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://mdpi-res.com/applsci/applsci-14-00282/article_deploy/html/images/applsci-14-00282-g004-550.jpg",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The actual publisher Figure 4 was inspected. Its x-axis extends through day 14 and the medium #11 triangular markers at days 12 and 14 lie above the reported prose central value. No numerical value or uncertainty is digitized from this graphic.",
+          "locator": "Figure 4, actual image, medium #11 series and day axis",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "Section 2.1 gives general facility settings of room temperature 30 ± 0.5 °C, light intensity 100 ± 0.5 µmol photons m−2 s−1 and a 12 h light:12 h dark cycle. Its wording refers to all experiments, whereas Section 3.2 reports distinct temperatures and irradiances for the outdoor trials. The general statement is retained as laboratory/pilot context and is not imposed on the specific outdoor runs; a separate run-level control log for the cylinders is not supplied.",
+          "locator": "Section 2.1, Strain and Culture Conditions, sole paragraph, final sentence on general facility settings; Section 3.2, Scale-Up Cultivation Using Selected Culture Media, industrial-trial temperature and luminous-intensity paragraph; Figure 5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The source explicitly presents SOT-medium cultivation at successive scales, but the selected biomass values have different sampling scopes: laboratory day 10, an unresolved pilot prose timepoint and two industrial day-13 endpoints. Seasonal and physical conditions differ. Figure 2 and Figure 4 statistics compare media, and Table 2 compares trial compositions; none establishes an isolated cultivation-volume effect for the selected four biomass values. Discussion language about insignificant differences in biomass analysis is not treated as a demonstrated equivalence test for these concentrations.",
+          "locator": "Abstract; Section 2.7, Statistical Analysis; Sections 3.1 and 3.2; Figure 2 and Figure 4 captions; Table 2; Section 4, third paragraph, beginning One of the main challenges, no-contamination and biomass-analysis sentences",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "cylinder-to-august-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "cylinder-sot",
+        "pond-august"
+      ],
+      "measurement_ids": [
+        "cylinder-prose-biomass",
+        "pond-august-final-biomass"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The source explicitly scales the same reported strain in SOT medium across these culture settings. The pilot prose sampling day is unresolved; the August pond endpoint is final at a reported 13-day period. Controlled-facility context and season-specific outdoor conditions differ. The selected results retain the common reported concentration unit and source growth assay, while exact endpoint-level calibration and replicate independence remain unresolved. No isolated volume effect or statistical equivalence is established.",
+      "interpretation": "Retain the source concentration observations and their scale context without calculating a fold change, productivity, conversion, yield or a scale-attributable difference.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The abstract describes the same strain and selected SOT medium at laboratory 10 mL, pilot 200 L and industrial outdoor 10,000 L scales. Section 2.4 describes 10 mL six-well plates; Section 2.5 describes transparent circular cylinders labelled 200 L and an open raceway pond labelled 10,000 L. These labels do not separately establish the actual liquid fill, working volume or nominal capacity for the selected cultures. The two pond trials, in August and September, are retained separately.",
+          "locator": "Abstract, scale-up sentence; Section 2.4, Screening of Culture Medium, first paragraph; Section 2.5, Scale-Up Cultivations, first paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media; Table 2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "For the 200 L cultures, Section 3.2 reports the highest growth in medium #11 as biomass concentration 1.16 ± 0.03 g L−1 without naming its sampling day. Figure 4 follows the medium #11 trajectory through day 14 and visibly places later points above the prose central value; its caption gives mean ± standard error, n = 2. The prose literal is preserved without assigning a final-day or day-10 maximum, replacing it with a graph estimate, or reconciling the discrepancy.",
+          "locator": "Section 3.2, Scale-Up Cultivation Using Selected Culture Media, first paragraph; Figure 4, medium #11 trajectory, day axis and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://mdpi-res.com/applsci/applsci-14-00282/article_deploy/html/images/applsci-14-00282-g004-550.jpg",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The actual publisher Figure 4 was inspected. Its x-axis extends through day 14 and the medium #11 triangular markers at days 12 and 14 lie above the reported prose central value. No numerical value or uncertainty is digitized from this graphic.",
+          "locator": "Figure 4, actual image, medium #11 series and day axis",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "Table 2 reports the first industrial trial with culture period 13 days and final biomass production 1.21 ± 0.12 g L−1. Section 2.5 and Section 3.2 identify the trial sequence as August then September. The table caption specifies mean ± standard error, n = 3, but does not establish three independently operated ponds for this first trial.",
+          "locator": "Table 2, 1st Trial column, Culture period and Final biomass production rows, caption; Section 2.5, first paragraph; Section 3.2, industrial-trial paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The two industrial trials were conducted in August and September using SOT medium in the source-labelled 10,000 L open raceway pond. Their medium-temperature ranges were 30.1–33.6 °C and 27.03–31.85 °C, respectively. The source reports luminous-intensity summaries 218.50 ± 173.88 and 166.26 ± 91.37 µmol photons m−2 s−1. Salinity was maintained at 13 psu by water replacement for evaporation, and the respective pH ranges were 9.31–9.85 and 9.36–9.85. The paddle-wheel speed was 15 rpm. These run-specific conditions remain separate from the general controlled-room statement.",
+          "locator": "Section 2.5, Scale-Up Cultivations, facility and paddle-wheel paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media, second prose paragraph, industrial-trial, temperature/light, salinity and pH sentences; Figure 5 and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The source explicitly presents SOT-medium cultivation at successive scales, but the selected biomass values have different sampling scopes: laboratory day 10, an unresolved pilot prose timepoint and two industrial day-13 endpoints. Seasonal and physical conditions differ. Figure 2 and Figure 4 statistics compare media, and Table 2 compares trial compositions; none establishes an isolated cultivation-volume effect for the selected four biomass values. Discussion language about insignificant differences in biomass analysis is not treated as a demonstrated equivalence test for these concentrations.",
+          "locator": "Abstract; Section 2.7, Statistical Analysis; Sections 3.1 and 3.2; Figure 2 and Figure 4 captions; Table 2; Section 4, third paragraph, beginning One of the main challenges, no-contamination and biomass-analysis sentences",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "cylinder-to-september-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "cylinder-sot",
+        "pond-september"
+      ],
+      "measurement_ids": [
+        "cylinder-prose-biomass",
+        "pond-september-final-biomass"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The source explicitly scales the same reported strain in SOT medium across these culture settings. The pilot prose sampling day is unresolved; the September pond endpoint is final at a reported 13-day period. The second pond trial is separate from August and differs in its environmental history. The selected results retain the common reported concentration unit and source growth assay, while exact endpoint-level calibration and replicate independence remain unresolved. No isolated volume effect or statistical equivalence is established.",
+      "interpretation": "Retain the source concentration observations and their scale context without calculating a fold change, productivity, conversion, yield or a scale-attributable difference.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The abstract describes the same strain and selected SOT medium at laboratory 10 mL, pilot 200 L and industrial outdoor 10,000 L scales. Section 2.4 describes 10 mL six-well plates; Section 2.5 describes transparent circular cylinders labelled 200 L and an open raceway pond labelled 10,000 L. These labels do not separately establish the actual liquid fill, working volume or nominal capacity for the selected cultures. The two pond trials, in August and September, are retained separately.",
+          "locator": "Abstract, scale-up sentence; Section 2.4, Screening of Culture Medium, first paragraph; Section 2.5, Scale-Up Cultivations, first paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media; Table 2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "For the 200 L cultures, Section 3.2 reports the highest growth in medium #11 as biomass concentration 1.16 ± 0.03 g L−1 without naming its sampling day. Figure 4 follows the medium #11 trajectory through day 14 and visibly places later points above the prose central value; its caption gives mean ± standard error, n = 2. The prose literal is preserved without assigning a final-day or day-10 maximum, replacing it with a graph estimate, or reconciling the discrepancy.",
+          "locator": "Section 3.2, Scale-Up Cultivation Using Selected Culture Media, first paragraph; Figure 4, medium #11 trajectory, day axis and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://mdpi-res.com/applsci/applsci-14-00282/article_deploy/html/images/applsci-14-00282-g004-550.jpg",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The actual publisher Figure 4 was inspected. Its x-axis extends through day 14 and the medium #11 triangular markers at days 12 and 14 lie above the reported prose central value. No numerical value or uncertainty is digitized from this graphic.",
+          "locator": "Figure 4, actual image, medium #11 series and day axis",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "Table 2 reports the second industrial trial with culture period 13 days and final biomass production 1.01 ± 0.08 g L−1. It is retained as the September trial separately from the first trial. The table caption specifies mean ± standard error, n = 3, without identifying three independent ponds. Section 3.2 describes both trial concentrations as exceeding 1.01 g L−1, whereas the second table central value is exactly 1.01; the table value is used without a greater-than qualifier.",
+          "locator": "Table 2, 2nd Trial column, Culture period and Final biomass production rows, caption; Section 2.5, first paragraph; Section 3.2, industrial-trial paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The two industrial trials were conducted in August and September using SOT medium in the source-labelled 10,000 L open raceway pond. Their medium-temperature ranges were 30.1–33.6 °C and 27.03–31.85 °C, respectively. The source reports luminous-intensity summaries 218.50 ± 173.88 and 166.26 ± 91.37 µmol photons m−2 s−1. Salinity was maintained at 13 psu by water replacement for evaporation, and the respective pH ranges were 9.31–9.85 and 9.36–9.85. The paddle-wheel speed was 15 rpm. These run-specific conditions remain separate from the general controlled-room statement.",
+          "locator": "Section 2.5, Scale-Up Cultivations, facility and paddle-wheel paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media, second prose paragraph, industrial-trial, temperature/light, salinity and pH sentences; Figure 5 and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/app14010282",
+          "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+          "claim": "The source explicitly presents SOT-medium cultivation at successive scales, but the selected biomass values have different sampling scopes: laboratory day 10, an unresolved pilot prose timepoint and two industrial day-13 endpoints. Seasonal and physical conditions differ. Figure 2 and Figure 4 statistics compare media, and Table 2 compares trial compositions; none establishes an isolated cultivation-volume effect for the selected four biomass values. Discussion language about insignificant differences in biomass analysis is not treated as a demonstrated equivalence test for these concentrations.",
+          "locator": "Abstract; Section 2.7, Statistical Analysis; Sections 3.1 and 3.2; Figure 2 and Figure 4 captions; Table 2; Section 4, third paragraph, beginning One of the main challenges, no-contamination and biomass-analysis sentences",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The 10 mL, 200 L and 10,000 L literals are source scale labels. Working volume, nominal capacity, initial medium, inoculum and final broth cannot be separated from these labels; no fill amount or volume ratio is calculated.",
+    "The 200 L prose reports 1.16 ± 0.03 g L−1 without a timepoint. Actual Figure 4 extends through day 14 and its late medium #11 points lie above the prose central value. Neither the endpoint day nor a corrected numerical maximum is inferred.",
+    "The plate concentration is explicitly day 10. The two pond endpoints are final concentrations for separately reported 13-day trials; no common sampling duration or direct matched-scale effect is imposed.",
+    "The general Section 2.1 statement about controlled conditions cannot be applied literally to all runs because Section 3.2 documents different outdoor conditions. Laboratory/pilot context and the specific pond temperatures, light, pH and salinity remain separate.",
+    "The source describes dry biomass and an OD647 regression but gives no coefficients or endpoint-level calibration provenance. These source-calculated readouts are not new calculations or model predictions; direct gravimetric versus converted contributions remain unresolved.",
+    "Figures 2 and 4 report mean ± standard error, n = 2; Table 2 reports mean ± standard error, n = 3. The source does not establish whether these counts denote independent cultivation vessels, biological sampling or analytical replicates. Two seasonal pond trials are not a pooled replicate set.",
+    "Section 3.2 describes both industrial concentrations as exceeding 1.01 g L−1, while the second Table 2 central value is 1.01. The table literal and ordinary reported qualifier are preserved.",
+    "The 10% seed statement and 0.2–0.3 g L−1 inoculation biomass explicitly refer to cylinders. A measured pond inoculum dose, donor-to-recipient lineage and absolute inoculum volume are not inferred.",
+    "The SOT medium name is preserved as reported. A full selected-run recipe is not reconstructed from the external medium reference or the separate carbon, nitrogen, salinity and pH experiments.",
+    "The reported statistics concern media or composition comparisons and do not isolate volume as the cause of the selected biomass differences. No new ratios, productivities or matched-scale equivalence claims are supplied.",
+    "No species-level assignment, validated cyanotoxin status, food-safety conclusion or production forecast is added. The record addresses cultivation-scale evidence only."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/app14010282",
+      "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+      "claim": "The experimental cyanobacterium is reported as Leptolyngbya sp. KIOST-1, with the explicit culture-collection identifier KCTC 12347BP. It was obtained from the Korean Collection for Type Cultures. Exponential-phase cells provided the inoculum seeds. No species assignment or separate taxonomy mapping is inferred.",
+      "locator": "Section 2.1, Strain and Culture Conditions, first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/app14010282",
+      "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+      "claim": "The abstract describes the same strain and selected SOT medium at laboratory 10 mL, pilot 200 L and industrial outdoor 10,000 L scales. Section 2.4 describes 10 mL six-well plates; Section 2.5 describes transparent circular cylinders labelled 200 L and an open raceway pond labelled 10,000 L. These labels do not separately establish the actual liquid fill, working volume or nominal capacity for the selected cultures. The two pond trials, in August and September, are retained separately.",
+      "locator": "Abstract, scale-up sentence; Section 2.4, Screening of Culture Medium, first paragraph; Section 2.5, Scale-Up Cultivations, first paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media; Table 2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/app14010282",
+      "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+      "claim": "Medium #11 is SOT in Table 1. The laboratory screening selected this medium, the 200 L experiments included it, and both industrial trials used it. The abstract expands SOT as Society of Toxicology. The selected culture recipe is not reconstructed from the separate nutritional restriction experiments or from the uninspected medium reference.",
+      "locator": "Abstract; Table 1, row 11; Section 2.4, Screening of Culture Medium; Section 2.5, Scale-Up Cultivations; Sections 3.1 and 3.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/app14010282",
+      "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+      "claim": "Section 2.1 gives general facility settings of room temperature 30 ± 0.5 °C, light intensity 100 ± 0.5 µmol photons m−2 s−1 and a 12 h light:12 h dark cycle. Its wording refers to all experiments, whereas Section 3.2 reports distinct temperatures and irradiances for the outdoor trials. The general statement is retained as laboratory/pilot context and is not imposed on the specific outdoor runs; a separate run-level control log for the cylinders is not supplied.",
+      "locator": "Section 2.1, Strain and Culture Conditions, sole paragraph, final sentence on general facility settings; Section 3.2, Scale-Up Cultivation Using Selected Culture Media, industrial-trial temperature and luminous-intensity paragraph; Figure 5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/app14010282",
+      "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+      "claim": "Section 2.5 specifies a 10% seed, relative to total volume, introduced into the cylinders, with inoculation biomass 0.2–0.3 g L−1 dry cell weight. The sentence is scoped to cylinders; it does not establish an individually measured pond inoculum amount or a separate absolute seed volume. No volume is calculated from this percentage.",
+      "locator": "Section 2.5, Scale-Up Cultivations, first paragraph, sentence beginning Subsequently",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/app14010282",
+      "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+      "claim": "Growth is reported as dry-weight biomass concentration in g L−1 with a regression relationship to optical density at 647 nm. The selected biomass results are retained as source-calculated concentration readouts from actual cultures, not model-predicted growth. Section 2.2 does not supply the regression coefficients or establish the exact contribution of direct dry-weight measurement versus optical-density conversion to each selected endpoint. The separate 10 mL microscopy sample is an analytical sample, not an additional cultivation volume.",
+      "locator": "Section 2.2, Growth Measurement and Microscopic Observation, sole paragraph, growth-assay and microscopy sentences; Section 2.4, OD647 sampling statement; Sections 3.1 and 3.2; Table 2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/app14010282",
+      "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+      "claim": "For medium #11, Section 3.1 reports biomass concentration 2.51 ± 0.02 g L−1 on day 10. Figure 2 displays the corresponding medium #11 laboratory trajectory and its caption specifies mean ± standard error, n = 2. The comparison among media does not establish a statistical comparison between cultivation scales.",
+      "locator": "Section 3.1, Growth of Leptolyngbya sp. KIOST-1 in Different Media, first paragraph; Figure 2, medium #11 and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/app14010282",
+      "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+      "claim": "For the 200 L cultures, Section 3.2 reports the highest growth in medium #11 as biomass concentration 1.16 ± 0.03 g L−1 without naming its sampling day. Figure 4 follows the medium #11 trajectory through day 14 and visibly places later points above the prose central value; its caption gives mean ± standard error, n = 2. The prose literal is preserved without assigning a final-day or day-10 maximum, replacing it with a graph estimate, or reconciling the discrepancy.",
+      "locator": "Section 3.2, Scale-Up Cultivation Using Selected Culture Media, first paragraph; Figure 4, medium #11 trajectory, day axis and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://mdpi-res.com/applsci/applsci-14-00282/article_deploy/html/images/applsci-14-00282-g004-550.jpg",
+      "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+      "claim": "The actual publisher Figure 4 was inspected. Its x-axis extends through day 14 and the medium #11 triangular markers at days 12 and 14 lie above the reported prose central value. No numerical value or uncertainty is digitized from this graphic.",
+      "locator": "Figure 4, actual image, medium #11 series and day axis",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/app14010282",
+      "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+      "claim": "The two industrial trials were conducted in August and September using SOT medium in the source-labelled 10,000 L open raceway pond. Their medium-temperature ranges were 30.1–33.6 °C and 27.03–31.85 °C, respectively. The source reports luminous-intensity summaries 218.50 ± 173.88 and 166.26 ± 91.37 µmol photons m−2 s−1. Salinity was maintained at 13 psu by water replacement for evaporation, and the respective pH ranges were 9.31–9.85 and 9.36–9.85. The paddle-wheel speed was 15 rpm. These run-specific conditions remain separate from the general controlled-room statement.",
+      "locator": "Section 2.5, Scale-Up Cultivations, facility and paddle-wheel paragraph; Section 3.2, Scale-Up Cultivation Using Selected Culture Media, second prose paragraph, industrial-trial, temperature/light, salinity and pH sentences; Figure 5 and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/app14010282",
+      "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+      "claim": "Table 2 reports the first industrial trial with culture period 13 days and final biomass production 1.21 ± 0.12 g L−1. Section 2.5 and Section 3.2 identify the trial sequence as August then September. The table caption specifies mean ± standard error, n = 3, but does not establish three independently operated ponds for this first trial.",
+      "locator": "Table 2, 1st Trial column, Culture period and Final biomass production rows, caption; Section 2.5, first paragraph; Section 3.2, industrial-trial paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/app14010282",
+      "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+      "claim": "Table 2 reports the second industrial trial with culture period 13 days and final biomass production 1.01 ± 0.08 g L−1. It is retained as the September trial separately from the first trial. The table caption specifies mean ± standard error, n = 3, without identifying three independent ponds. Section 3.2 describes both trial concentrations as exceeding 1.01 g L−1, whereas the second table central value is exactly 1.01; the table value is used without a greater-than qualifier.",
+      "locator": "Table 2, 2nd Trial column, Culture period and Final biomass production rows, caption; Section 2.5, first paragraph; Section 3.2, industrial-trial paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/app14010282",
+      "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+      "claim": "The source explicitly presents SOT-medium cultivation at successive scales, but the selected biomass values have different sampling scopes: laboratory day 10, an unresolved pilot prose timepoint and two industrial day-13 endpoints. Seasonal and physical conditions differ. Figure 2 and Figure 4 statistics compare media, and Table 2 compares trial compositions; none establishes an isolated cultivation-volume effect for the selected four biomass values. Discussion language about insignificant differences in biomass analysis is not treated as a demonstrated equivalence test for these concentrations.",
+      "locator": "Abstract; Section 2.7, Statistical Analysis; Sections 3.1 and 3.2; Figure 2 and Figure 4 captions; Table 2; Section 4, third paragraph, beginning One of the main challenges, no-contamination and biomass-analysis sentences",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/app14010282",
+      "title": "Lee et al. (2024; online 28 December 2023). Optimization of Industrial-Scale Cultivation Conditions to Enhance the Nutritional Composition of Nontoxic Cyanobacterium Leptolyngbya sp. KIOST-1",
+      "claim": "The article-specific notice credits the authors in 2023 and licenses the article under Creative Commons Attribution 4.0. The journal citation is Applied Sciences 2024, 14(1), 282, with online publication dated 28 December 2023.",
+      "locator": "Publisher article header and article-specific copyright/licence notice after Table 2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "reason": "The source scale labels do not resolve vessel capacity versus actual working/fill amounts; the cylindrical seed percentage does not supply an absolute or pond-specific inoculum volume."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The pilot prose timepoint and graph discrepancy, dry-weight/OD647 calibration coefficients, and independent-culture replicate counts remain unresolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Different timepoints, culture geometries and seasonal outdoor exposure prevent an isolated scale-effect interpretation for the selected concentration values."
+    },
+    {
+      "scope": "media",
+      "reason": "The named SOT medium is shared, but a complete selected-run recipe and addition history are not supplied by the retained evidence."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES mapping was established for this source."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T13:01:47Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Curate KIOST-1 laboratory and outdoor biomass scale context",
+      "history_file": "history/records/leptolyngbya-sp-kiost1-biomass-scale-context/2026-12-13T130147Z-codex-discover-bacterial-567f78.yaml"
+    }
+  ]
+}

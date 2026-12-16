@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-sc-lager2-biomass-scale-transfer.yaml",
+    "slug": "saccharomyces-cerevisiae-sc-lager2-biomass-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T122508Z-codex-review-yanglinensis-770c3e",
+    "timestamp": "2026-12-13T12:25:08Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-review-yanglinensis",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate SC-Lager2 laboratory and pilot biomass observations",
+      "details": "Preserve two separate pilot validations, the laboratory low-cost arm and distinct synthetic-medium context. Retain exact dry-biomass concentrations, vessel and working-volume roles, unresolved pilot-volume and recipe accounts, and replication limits."
+    }
+  ]
+}

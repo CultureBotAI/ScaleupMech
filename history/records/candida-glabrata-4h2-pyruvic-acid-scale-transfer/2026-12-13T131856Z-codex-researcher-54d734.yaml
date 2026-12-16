@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/candida-glabrata-4h2-pyruvic-acid-scale-transfer.yaml",
+    "slug": "candida-glabrata-4h2-pyruvic-acid-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T131856Z-codex-researcher-54d734",
+    "timestamp": "2026-12-13T13:18:56Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Align 4H2 comparison selectors with source-reported endpoint directions",
+      "details": "Issue 32: change only the three comparison selectors to SOURCE_REPORTED_DIFFERENT for the explicitly increased titer and yield and decreased productivity. Preserve all 14 quantities, source periods, measurement links, comparison bases, seed-medium scope and interpretation limits. No new significance, equal-time comparison, calculation or causal inference is introduced."
+    }
+  ]
+}

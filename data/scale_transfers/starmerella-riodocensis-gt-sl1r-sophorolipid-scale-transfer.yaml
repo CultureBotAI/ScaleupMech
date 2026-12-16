@@ -1,0 +1,517 @@
+{
+  "id": "ScaleupMech:starmerella-riodocensis-gt-sl1r-sophorolipid-scale-transfer",
+  "name": "Starmerella riodocensis GT-SL1R crude sophorolipid scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Actual GT-SL1R cultivation at flask and 5-l fermenter scale using the selected C/N 100 medium. Common day-7 crude sophorolipid concentrations are retained as source-calculated extracted-mass concentrations from observed cultures, with mean ± SD and three independent experiments. Initial medium, nominal vessel and working volumes retain distinct roles.",
+  "organism": {
+    "reported_name": "Starmerella riodocensis",
+    "strain_label": "GT-SL1R",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1093/femsyr/foag007",
+        "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+        "claim": "The Microorganisms subsection identifies Starmerella riodocensis GT-SL1R, isolated from honey in Ratchaburi Province, Thailand, with prior ITS-based identification. This reported strain label is retained without a newly inferred taxonomy or culture-collection accession. The separately studied S. bombicola comparator is excluded.",
+        "locator": "Materials and methods: Microorganisms, first paragraph",
+        "source_license": "CC-BY-NC-ND-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Crude extracellular sophorolipid production using glucose and palm oil with yeast extract. This narrow record retains the same-strain day-7 production pair; partially purified fractions, bioactivity, transcriptional interpretation, other strains and other C/N treatments are outside scope.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1093/femsyr/foag007",
+        "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+        "claim": "The Microorganisms subsection identifies Starmerella riodocensis GT-SL1R, isolated from honey in Ratchaburi Province, Thailand, with prior ITS-based identification. This reported strain label is retained without a newly inferred taxonomy or culture-collection accession. The separately studied S. bombicola comparator is excluded.",
+        "locator": "Materials and methods: Microorganisms, first paragraph",
+        "source_license": "CC-BY-NC-ND-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1093/femsyr/foag007",
+        "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+        "claim": "The SL production medium contains 10% glucose (w/v), 10% palm oil (v/v), 0.1% KH2PO4 (w/v), 0.1% K2HPO4 (w/v), 0.05% MgSO4·7H2O (w/v), 0.01% CaCl2·2H2O (w/v) and 0.01% NaCl (w/v), at initial pH 4.5. Table 1 assigns 0.9% yeast extract (w/v) to C/N 100. The source selects C/N 100 for scale-up and explicitly compares the flask and reactor results under identical media conditions. YPD seed medium is a separate context.",
+        "locator": "Materials and methods: Seed preparation and SL production; Table 1 C/N 100 row; Results, Effect of different carbon to nitrogen ratios, final paragraph; Discussion paragraph beginning Comparison of SL production across different yeast strains",
+        "source_license": "CC-BY-NC-ND-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1093/femsyr/foag007",
+        "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+        "claim": "Cultivation broth is centrifuged at 3220×g; the supernatant is extracted twice with ethyl acetate at the reported 2:1 (v/v) ratio. After solvent evaporation, crude SLs are weighed. Equation 3 defines SL production as total crude SL mass extracted (g) divided by cultivation-medium volume (L). The selected concentrations therefore retain the source calculation from measured extract mass. They are not the mass concentration of a purified lactonic compound, later chromatographic fractions, or an antimicrobial assay endpoint. No concentration is recalculated by the curator.",
+        "locator": "Materials and methods: Cell dry weight, sophorolipid, and glucose consumption analysis, first two paragraphs and Equation 3; Purification of sophorolipid by chromatography technique",
+        "source_license": "CC-BY-NC-ND-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1093/femsyr/foag007",
+        "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+        "claim": "Discussion explicitly compares 26.71 g·l⁻¹ from flask-scale batch cultivation and 55.94 g·l⁻¹ from the 5-L reactor for the same GT-SL1R strain under identical media conditions; Table 7 assigns both rows to this study. Table 2 statistical letters compare its C/N/time treatments, and Table 3 letters compare different strains at reactor scale. Neither is presented as a between-scale statistical test for this selected pair. The source explanation involving oxygen transfer and mixing is not an isolated causal scale-effect measurement.",
+        "locator": "Discussion paragraph beginning Comparison of SL production across different yeast strains; Table 7 first two rows; Tables 2 and 3 footnotes; Statistical analysis",
+        "source_license": "CC-BY-NC-ND-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "flask-cn100",
+      "name": "GT-SL1R C/N 100 flask batch",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed flask-scale batch production with 50 ml prepared SL medium. The source adds 10% (v/v) cell suspension and gives initial OD600nm 1.0, 30°C and 150 rpm. Sampling occurs on days 1, 3, 5 and 7; the retained endpoint is day 7. Neither a flask capacity nor a final broth volume is inferred.",
+      "volumes": [
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "ml",
+            "basis": "The explicitly stated production-medium volume before the separately described cell-suspension inoculation; no sum or conversion to final culture volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1093/femsyr/foag007",
+                "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+                "claim": "Seed preparation and SL production specifies 50 ml production medium, followed by a 10% (v/v) cell-suspension inoculum. It gives initial OD600nm 1.0, 30°C, 150 rpm and sampling on days 1, 3, 5 and 7. Discussion and Table 7 identify these as flask-scale batch cultures. A nominal flask capacity, final broth amount and absolute inoculum volume are not supplied in these passages. The 50 ml medium is not increased by a calculated inoculum amount.",
+                "locator": "Materials and methods: Seed preparation and SL production, production-medium and inoculation paragraphs; Discussion scale-comparison paragraph; Table 7 GT-SL1R Batch/flask row",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "C/N 100 SL production medium: 10% glucose (w/v), 10% palm oil (v/v), 0.9% yeast extract (w/v), 0.1% KH2PO4 (w/v), 0.1% K2HPO4 (w/v), 0.05% MgSO4·7H2O (w/v), 0.01% CaCl2·2H2O (w/v) and 0.01% NaCl (w/v); initial pH 4.5. YPD is used separately for seed preparation.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1093/femsyr/foag007",
+            "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+            "claim": "The SL production medium contains 10% glucose (w/v), 10% palm oil (v/v), 0.1% KH2PO4 (w/v), 0.1% K2HPO4 (w/v), 0.05% MgSO4·7H2O (w/v), 0.01% CaCl2·2H2O (w/v) and 0.01% NaCl (w/v), at initial pH 4.5. Table 1 assigns 0.9% yeast extract (w/v) to C/N 100. The source selects C/N 100 for scale-up and explicitly compares the flask and reactor results under identical media conditions. YPD seed medium is a separate context.",
+            "locator": "Materials and methods: Seed preparation and SL production; Table 1 C/N 100 row; Results, Effect of different carbon to nitrogen ratios, final paragraph; Discussion paragraph beginning Comparison of SL production across different yeast strains",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1093/femsyr/foag007",
+            "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+            "claim": "Seed preparation and SL production specifies 50 ml production medium, followed by a 10% (v/v) cell-suspension inoculum. It gives initial OD600nm 1.0, 30°C, 150 rpm and sampling on days 1, 3, 5 and 7. Discussion and Table 7 identify these as flask-scale batch cultures. A nominal flask capacity, final broth amount and absolute inoculum volume are not supplied in these passages. The 50 ml medium is not increased by a calculated inoculum amount.",
+            "locator": "Materials and methods: Seed preparation and SL production, production-medium and inoculation paragraphs; Discussion scale-comparison paragraph; Table 7 GT-SL1R Batch/flask row",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "The Microorganisms subsection identifies Starmerella riodocensis GT-SL1R, isolated from honey in Ratchaburi Province, Thailand, with prior ITS-based identification. This reported strain label is retained without a newly inferred taxonomy or culture-collection accession. The separately studied S. bombicola comparator is excluded.",
+          "locator": "Materials and methods: Microorganisms, first paragraph",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "The SL production medium contains 10% glucose (w/v), 10% palm oil (v/v), 0.1% KH2PO4 (w/v), 0.1% K2HPO4 (w/v), 0.05% MgSO4·7H2O (w/v), 0.01% CaCl2·2H2O (w/v) and 0.01% NaCl (w/v), at initial pH 4.5. Table 1 assigns 0.9% yeast extract (w/v) to C/N 100. The source selects C/N 100 for scale-up and explicitly compares the flask and reactor results under identical media conditions. YPD seed medium is a separate context.",
+          "locator": "Materials and methods: Seed preparation and SL production; Table 1 C/N 100 row; Results, Effect of different carbon to nitrogen ratios, final paragraph; Discussion paragraph beginning Comparison of SL production across different yeast strains",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "Seed preparation and SL production specifies 50 ml production medium, followed by a 10% (v/v) cell-suspension inoculum. It gives initial OD600nm 1.0, 30°C, 150 rpm and sampling on days 1, 3, 5 and 7. Discussion and Table 7 identify these as flask-scale batch cultures. A nominal flask capacity, final broth amount and absolute inoculum volume are not supplied in these passages. The 50 ml medium is not increased by a calculated inoculum amount.",
+          "locator": "Materials and methods: Seed preparation and SL production, production-medium and inoculation paragraphs; Discussion scale-comparison paragraph; Table 7 GT-SL1R Batch/flask row",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "Table 2 gives 26.71 ± 2.01 g·l⁻¹ SL production for GT-SL1R at C/N 100 on day 7. Its footnote defines mean ± standard deviation from three independent experiments (n=3). This exact condition and time are selected; other C/N ratios and earlier samples remain separate.",
+          "locator": "Table 2, C/N 100 / fermentation time 7 days / SL production column and footnote; Results, Effect of different carbon to nitrogen ratios, day-7 SL-production paragraph",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "Discussion explicitly compares 26.71 g·l⁻¹ from flask-scale batch cultivation and 55.94 g·l⁻¹ from the 5-L reactor for the same GT-SL1R strain under identical media conditions; Table 7 assigns both rows to this study. Table 2 statistical letters compare its C/N/time treatments, and Table 3 letters compare different strains at reactor scale. Neither is presented as a between-scale statistical test for this selected pair. The source explanation involving oxygen transfer and mixing is not an isolated causal scale-effect measurement.",
+          "locator": "Discussion paragraph beginning Comparison of SL production across different yeast strains; Table 7 first two rows; Tables 2 and 3 footnotes; Statistical analysis",
+          "source_license": "CC-BY-NC-ND-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "reactor-5l-cn100",
+      "name": "GT-SL1R C/N 100 culture in the 5 l fermenter",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed culture in the source 5 l fermenter with explicit 4 l working volume. Reported conditions are 150 rpm, initial pH 4.5, initial OD600nm 1.0 for the starter yeast, airflow 1.0 VVM, DO fixed at 20% and 7 days. Table 7 calls the mode batch; the conflicting Discussion batch-fed wording is retained as a limitation without an invented feeding schedule. Reactor temperature, maintained-pH control and absolute inoculum are not inferred.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "l",
+            "basis": "Source fermenter capacity label, separate from its reported working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1093/femsyr/foag007",
+                "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+                "claim": "The scale-up subsection specifies a 5 l fermenter (Winpact FS-06) with 4 l working volume of optimized SL medium, 150 rpm, initial pH 4.5, initial OD600nm 1.0 for the starter yeast, airflow 1.0 VVM, DO fixed at 20%, and 7 days. CDW and SLs are analyzed using the same methodology. It states an initial pH, not a documented maintained-pH control, and does not separately state the reactor cultivation temperature. The starter percentage from the flask paragraph is not silently assigned to this reactor.",
+                "locator": "Materials and methods: Upscaling of sophorolipid production in a 5 l fermenter, both paragraphs",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "4",
+            "qualifier": "REPORTED",
+            "value": 4,
+            "unit": "l",
+            "basis": "Explicit working volume of optimized SL medium in the 5 l fermenter; not an inferred initial, inoculum or final-broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1093/femsyr/foag007",
+                "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+                "claim": "The scale-up subsection specifies a 5 l fermenter (Winpact FS-06) with 4 l working volume of optimized SL medium, 150 rpm, initial pH 4.5, initial OD600nm 1.0 for the starter yeast, airflow 1.0 VVM, DO fixed at 20%, and 7 days. CDW and SLs are analyzed using the same methodology. It states an initial pH, not a documented maintained-pH control, and does not separately state the reactor cultivation temperature. The starter percentage from the flask paragraph is not silently assigned to this reactor.",
+                "locator": "Materials and methods: Upscaling of sophorolipid production in a 5 l fermenter, both paragraphs",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "The source uses optimized C/N 100 SL medium and explicitly describes the selected flask/reactor media as identical: glucose and palm oil carbon sources with 0.9% yeast extract (w/v), the reported mineral formulation, and initial pH 4.5.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1093/femsyr/foag007",
+            "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+            "claim": "The SL production medium contains 10% glucose (w/v), 10% palm oil (v/v), 0.1% KH2PO4 (w/v), 0.1% K2HPO4 (w/v), 0.05% MgSO4·7H2O (w/v), 0.01% CaCl2·2H2O (w/v) and 0.01% NaCl (w/v), at initial pH 4.5. Table 1 assigns 0.9% yeast extract (w/v) to C/N 100. The source selects C/N 100 for scale-up and explicitly compares the flask and reactor results under identical media conditions. YPD seed medium is a separate context.",
+            "locator": "Materials and methods: Seed preparation and SL production; Table 1 C/N 100 row; Results, Effect of different carbon to nitrogen ratios, final paragraph; Discussion paragraph beginning Comparison of SL production across different yeast strains",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1093/femsyr/foag007",
+            "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+            "claim": "The scale-up subsection specifies a 5 l fermenter (Winpact FS-06) with 4 l working volume of optimized SL medium, 150 rpm, initial pH 4.5, initial OD600nm 1.0 for the starter yeast, airflow 1.0 VVM, DO fixed at 20%, and 7 days. CDW and SLs are analyzed using the same methodology. It states an initial pH, not a documented maintained-pH control, and does not separately state the reactor cultivation temperature. The starter percentage from the flask paragraph is not silently assigned to this reactor.",
+            "locator": "Materials and methods: Upscaling of sophorolipid production in a 5 l fermenter, both paragraphs",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1093/femsyr/foag007",
+            "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+            "claim": "Discussion explicitly compares 26.71 g·l⁻¹ from flask-scale batch cultivation and 55.94 g·l⁻¹ from the 5-L reactor for the same GT-SL1R strain under identical media conditions; Table 7 assigns both rows to this study. Table 2 statistical letters compare its C/N/time treatments, and Table 3 letters compare different strains at reactor scale. Neither is presented as a between-scale statistical test for this selected pair. The source explanation involving oxygen transfer and mixing is not an isolated causal scale-effect measurement.",
+            "locator": "Discussion paragraph beginning Comparison of SL production across different yeast strains; Table 7 first two rows; Tables 2 and 3 footnotes; Statistical analysis",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "The Microorganisms subsection identifies Starmerella riodocensis GT-SL1R, isolated from honey in Ratchaburi Province, Thailand, with prior ITS-based identification. This reported strain label is retained without a newly inferred taxonomy or culture-collection accession. The separately studied S. bombicola comparator is excluded.",
+          "locator": "Materials and methods: Microorganisms, first paragraph",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "The SL production medium contains 10% glucose (w/v), 10% palm oil (v/v), 0.1% KH2PO4 (w/v), 0.1% K2HPO4 (w/v), 0.05% MgSO4·7H2O (w/v), 0.01% CaCl2·2H2O (w/v) and 0.01% NaCl (w/v), at initial pH 4.5. Table 1 assigns 0.9% yeast extract (w/v) to C/N 100. The source selects C/N 100 for scale-up and explicitly compares the flask and reactor results under identical media conditions. YPD seed medium is a separate context.",
+          "locator": "Materials and methods: Seed preparation and SL production; Table 1 C/N 100 row; Results, Effect of different carbon to nitrogen ratios, final paragraph; Discussion paragraph beginning Comparison of SL production across different yeast strains",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "The scale-up subsection specifies a 5 l fermenter (Winpact FS-06) with 4 l working volume of optimized SL medium, 150 rpm, initial pH 4.5, initial OD600nm 1.0 for the starter yeast, airflow 1.0 VVM, DO fixed at 20%, and 7 days. CDW and SLs are analyzed using the same methodology. It states an initial pH, not a documented maintained-pH control, and does not separately state the reactor cultivation temperature. The starter percentage from the flask paragraph is not silently assigned to this reactor.",
+          "locator": "Materials and methods: Upscaling of sophorolipid production in a 5 l fermenter, both paragraphs",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "Table 3 gives 55.94 ± 1.17 g·l⁻¹ SL production for the GT-SL1R row after 7 days in the 5 l fermenter. The footnote defines mean ± standard deviation from three independent experiments (n=3). Table 7 labels the same GT-SL1R value as Batch/5 L bioreactor and This study. The other yeast row is excluded.",
+          "locator": "Table 3, Starmerella riodocensis GT-SL1R row / SLs production column and footnote; Table 7 GT-SL1R Batch/5 L bioreactor row",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "The reactor Results opening sentence attributes performance of the optimal-production experiment to the previous 2024 study. Methods credits an adapted method, while Table 7 labels both selected outcome rows This study. These statements leave the provenance discrepancy and possible overlap of runs unresolved; independent new experiments or non-overlap with the earlier study are not inferred. Table 7 labels batch operation, while one later Discussion paragraph uses batch-fed; no feed schedule is inferred. The S. bombicola comparator is called BCC5426 in Methods, table rows and actual Figure 2 legend but ATCC 22214 in figure/table captions and Table 7; these labels are not reconciled or assigned to GT-SL1R.",
+          "locator": "Results: Comparison of sophorolipid production from S. riodocensis GT-SL1R and S. bombicola BCC5426 in a 5 L fermenter, first paragraph; Methods scale-up subsection; Table 7; Discussion paragraph beginning In bioreactor systems; Figure 2 and Table 3 captions",
+          "source_license": "CC-BY-NC-ND-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "flask-cn100-crude-sl-day7",
+      "condition_id": "flask-cn100",
+      "endpoint": "TITER",
+      "name": "Crude sophorolipid concentration at day 7",
+      "quantity": {
+        "reported_value": "26.71 ± 2.01",
+        "qualifier": "REPORTED",
+        "value": 26.71,
+        "unit": "g·l⁻¹",
+        "basis": "Source Equation 3: total crude SL extract mass divided by cultivation-medium volume. The weighed extract comes from centrifuged culture supernatant; this is not a pure lactonic-SL or later fraction concentration. The displayed uncertainty is SD from three independent experiments.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1093/femsyr/foag007",
+            "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+            "claim": "Table 2 gives 26.71 ± 2.01 g·l⁻¹ SL production for GT-SL1R at C/N 100 on day 7. Its footnote defines mean ± standard deviation from three independent experiments (n=3). This exact condition and time are selected; other C/N ratios and earlier samples remain separate.",
+            "locator": "Table 2, C/N 100 / fermentation time 7 days / SL production column and footnote; Results, Effect of different carbon to nitrogen ratios, day-7 SL-production paragraph",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1093/femsyr/foag007",
+            "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+            "claim": "Cultivation broth is centrifuged at 3220×g; the supernatant is extracted twice with ethyl acetate at the reported 2:1 (v/v) ratio. After solvent evaporation, crude SLs are weighed. Equation 3 defines SL production as total crude SL mass extracted (g) divided by cultivation-medium volume (L). The selected concentrations therefore retain the source calculation from measured extract mass. They are not the mass concentration of a purified lactonic compound, later chromatographic fractions, or an antimicrobial assay endpoint. No concentration is recalculated by the curator.",
+            "locator": "Materials and methods: Cell dry weight, sophorolipid, and glucose consumption analysis, first two paragraphs and Equation 3; Purification of sophorolipid by chromatography technique",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://academic.oup.com/femsyr/article/doi/10.1093/femsyr/foag007/8465374",
+            "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+            "claim": "The actual Figure 1 artwork labels panel 1a as SL production and panel 1c as CDW, whereas its caption and related prose assign these endpoints to different panel letters. Table 2 is the numerical authority for the selected flask result; no figure value is extracted to replace it. Figure 2 directly displays the GT-SL1R reactor bars with visible error bars, but compares strains rather than cultivation scales. Numerical uncertainty is taken from the table footnotes, not estimated from graphic intervals.",
+            "locator": "Directly inspected publisher Figure 1 artwork versus caption and Results panel references; Figure 2 artwork/caption; Tables 2 and 3",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Day 7. Source table mean ± standard deviation from three independent experiments (n=3). Values are transcribed from the table, including the uncertainty; source Equation 3 supplies the normalization basis, and no new calculation or graphical digitization is performed."
+    },
+    {
+      "measurement_id": "reactor-5l-cn100-crude-sl-day7",
+      "condition_id": "reactor-5l-cn100",
+      "endpoint": "TITER",
+      "name": "Crude sophorolipid concentration at day 7",
+      "quantity": {
+        "reported_value": "55.94 ± 1.17",
+        "qualifier": "REPORTED",
+        "value": 55.94,
+        "unit": "g·l⁻¹",
+        "basis": "Source Equation 3: total crude SL extract mass divided by cultivation-medium volume. The weighed extract comes from centrifuged culture supernatant; this is not a pure lactonic-SL or later fraction concentration. The displayed uncertainty is SD from three independent experiments.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1093/femsyr/foag007",
+            "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+            "claim": "Table 3 gives 55.94 ± 1.17 g·l⁻¹ SL production for the GT-SL1R row after 7 days in the 5 l fermenter. The footnote defines mean ± standard deviation from three independent experiments (n=3). Table 7 labels the same GT-SL1R value as Batch/5 L bioreactor and This study. The other yeast row is excluded.",
+            "locator": "Table 3, Starmerella riodocensis GT-SL1R row / SLs production column and footnote; Table 7 GT-SL1R Batch/5 L bioreactor row",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1093/femsyr/foag007",
+            "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+            "claim": "Cultivation broth is centrifuged at 3220×g; the supernatant is extracted twice with ethyl acetate at the reported 2:1 (v/v) ratio. After solvent evaporation, crude SLs are weighed. Equation 3 defines SL production as total crude SL mass extracted (g) divided by cultivation-medium volume (L). The selected concentrations therefore retain the source calculation from measured extract mass. They are not the mass concentration of a purified lactonic compound, later chromatographic fractions, or an antimicrobial assay endpoint. No concentration is recalculated by the curator.",
+            "locator": "Materials and methods: Cell dry weight, sophorolipid, and glucose consumption analysis, first two paragraphs and Equation 3; Purification of sophorolipid by chromatography technique",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://academic.oup.com/femsyr/article/doi/10.1093/femsyr/foag007/8465374",
+            "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+            "claim": "The actual Figure 1 artwork labels panel 1a as SL production and panel 1c as CDW, whereas its caption and related prose assign these endpoints to different panel letters. Table 2 is the numerical authority for the selected flask result; no figure value is extracted to replace it. Figure 2 directly displays the GT-SL1R reactor bars with visible error bars, but compares strains rather than cultivation scales. Numerical uncertainty is taken from the table footnotes, not estimated from graphic intervals.",
+            "locator": "Directly inspected publisher Figure 1 artwork versus caption and Results panel references; Figure 2 artwork/caption; Tables 2 and 3",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Day 7. Source table mean ± standard deviation from three independent experiments (n=3). Values are transcribed from the table, including the uncertainty; source Equation 3 supplies the normalization basis, and no new calculation or graphical digitization is performed."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "cn100-crude-sl-day7",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "flask-cn100",
+        "reactor-5l-cn100"
+      ],
+      "measurement_ids": [
+        "flask-cn100-crude-sl-day7",
+        "reactor-5l-cn100-crude-sl-day7"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Discussion explicitly compares the same GT-SL1R strain under identical media conditions at flask and 5-L reactor scale. Both selected table results use day 7, the same crude-extract mass/medium-volume definition, and the source states that the reactor concentration increased. Different oxygenation/mixing context and incomplete reactor control details remain. Table 2 and Table 3 statistics do not establish a between-scale significance or equivalence test.",
+      "interpretation": "The source reports 26.71 ± 2.01 and 55.94 ± 1.17 g·l⁻¹ at day 7. These are source-calculated crude SL concentrations from actual cultures; no fold change, total production, purity correction or causal scale-only effect is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "Table 2 gives 26.71 ± 2.01 g·l⁻¹ SL production for GT-SL1R at C/N 100 on day 7. Its footnote defines mean ± standard deviation from three independent experiments (n=3). This exact condition and time are selected; other C/N ratios and earlier samples remain separate.",
+          "locator": "Table 2, C/N 100 / fermentation time 7 days / SL production column and footnote; Results, Effect of different carbon to nitrogen ratios, day-7 SL-production paragraph",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "Table 3 gives 55.94 ± 1.17 g·l⁻¹ SL production for the GT-SL1R row after 7 days in the 5 l fermenter. The footnote defines mean ± standard deviation from three independent experiments (n=3). Table 7 labels the same GT-SL1R value as Batch/5 L bioreactor and This study. The other yeast row is excluded.",
+          "locator": "Table 3, Starmerella riodocensis GT-SL1R row / SLs production column and footnote; Table 7 GT-SL1R Batch/5 L bioreactor row",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "Cultivation broth is centrifuged at 3220×g; the supernatant is extracted twice with ethyl acetate at the reported 2:1 (v/v) ratio. After solvent evaporation, crude SLs are weighed. Equation 3 defines SL production as total crude SL mass extracted (g) divided by cultivation-medium volume (L). The selected concentrations therefore retain the source calculation from measured extract mass. They are not the mass concentration of a purified lactonic compound, later chromatographic fractions, or an antimicrobial assay endpoint. No concentration is recalculated by the curator.",
+          "locator": "Materials and methods: Cell dry weight, sophorolipid, and glucose consumption analysis, first two paragraphs and Equation 3; Purification of sophorolipid by chromatography technique",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "Discussion explicitly compares 26.71 g·l⁻¹ from flask-scale batch cultivation and 55.94 g·l⁻¹ from the 5-L reactor for the same GT-SL1R strain under identical media conditions; Table 7 assigns both rows to this study. Table 2 statistical letters compare its C/N/time treatments, and Table 3 letters compare different strains at reactor scale. Neither is presented as a between-scale statistical test for this selected pair. The source explanation involving oxygen transfer and mixing is not an isolated causal scale-effect measurement.",
+          "locator": "Discussion paragraph beginning Comparison of SL production across different yeast strains; Table 7 first two rows; Tables 2 and 3 footnotes; Statistical analysis",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1093/femsyr/foag007",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "The reactor Results opening sentence attributes performance of the optimal-production experiment to the previous 2024 study. Methods credits an adapted method, while Table 7 labels both selected outcome rows This study. These statements leave the provenance discrepancy and possible overlap of runs unresolved; independent new experiments or non-overlap with the earlier study are not inferred. Table 7 labels batch operation, while one later Discussion paragraph uses batch-fed; no feed schedule is inferred. The S. bombicola comparator is called BCC5426 in Methods, table rows and actual Figure 2 legend but ATCC 22214 in figure/table captions and Table 7; these labels are not reconciled or assigned to GT-SL1R.",
+          "locator": "Results: Comparison of sophorolipid production from S. riodocensis GT-SL1R and S. bombicola BCC5426 in a 5 L fermenter, first paragraph; Methods scale-up subsection; Table 7; Discussion paragraph beginning In bioreactor systems; Figure 2 and Table 3 captions",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://academic.oup.com/femsyr/article/doi/10.1093/femsyr/foag007/8465374",
+          "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+          "claim": "The actual Figure 1 artwork labels panel 1a as SL production and panel 1c as CDW, whereas its caption and related prose assign these endpoints to different panel letters. Table 2 is the numerical authority for the selected flask result; no figure value is extracted to replace it. Figure 2 directly displays the GT-SL1R reactor bars with visible error bars, but compares strains rather than cultivation scales. Numerical uncertainty is taken from the table footnotes, not estimated from graphic intervals.",
+          "locator": "Directly inspected publisher Figure 1 artwork versus caption and Results panel references; Figure 2 artwork/caption; Tables 2 and 3",
+          "source_license": "CC-BY-NC-ND-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The 50 ml flask quantity is prepared production medium, followed by a separate 10% (v/v) cell suspension. Flask capacity, absolute inoculum and final broth are not inferred. Reactor nominal and working volumes are explicitly 5 l and 4 l.",
+    "Equation 3 normalizes weighed crude extract by cultivation-medium volume. The reported g·l⁻¹ values are not purified lactonic SL titers or later chromatographic-fraction concentrations; extraction recovery and co-extracted material are not quantified here.",
+    "Both tables define mean ± SD from three independent experiments. Their significance letters concern different C/N/time treatments or different yeast strains, not a tested between-scale difference for this pair.",
+    "The reactor subsection gives initial pH 4.5, not an explicit maintained-pH control, and does not separately state reactor temperature. Flask temperature and inoculum percentage are not silently copied to the reactor.",
+    "The actual Figure 1 panel labels differ from its caption/prose endpoint assignments. The selected flask value is bound to Table 2, not a graph-derived substitute. Actual Figures 1 and 2 were viewed; no numerical point or uncertainty interval was digitized.",
+    "The reactor Results opening attributes performance of the optimal-production experiment to the previous 2024 study; Methods credits an adapted method, while Table 7 labels both selected outcome rows This study. The source does not resolve whether runs overlap with the earlier study; independent raw-run provenance and non-overlap are not established.",
+    "Table 7 labels the selected reactor mode batch, whereas a Discussion paragraph says batch-fed. No unreported feeding schedule is constructed.",
+    "The other S. bombicola strain is inconsistently labelled BCC5426 versus ATCC 22214 across text/captions. It is excluded. Other C/N treatments, yield/productivity values, structural purity, antimicrobial assays and transcriptomic mechanisms are not merged into the selected titer comparison.",
+    "No verified context-only PISCES resource mapping has been established. No flowsheet, process equivalence or economic claim is included."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1093/femsyr/foag007",
+      "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+      "claim": "The Microorganisms subsection identifies Starmerella riodocensis GT-SL1R, isolated from honey in Ratchaburi Province, Thailand, with prior ITS-based identification. This reported strain label is retained without a newly inferred taxonomy or culture-collection accession. The separately studied S. bombicola comparator is excluded.",
+      "locator": "Materials and methods: Microorganisms, first paragraph",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1093/femsyr/foag007",
+      "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+      "claim": "The SL production medium contains 10% glucose (w/v), 10% palm oil (v/v), 0.1% KH2PO4 (w/v), 0.1% K2HPO4 (w/v), 0.05% MgSO4·7H2O (w/v), 0.01% CaCl2·2H2O (w/v) and 0.01% NaCl (w/v), at initial pH 4.5. Table 1 assigns 0.9% yeast extract (w/v) to C/N 100. The source selects C/N 100 for scale-up and explicitly compares the flask and reactor results under identical media conditions. YPD seed medium is a separate context.",
+      "locator": "Materials and methods: Seed preparation and SL production; Table 1 C/N 100 row; Results, Effect of different carbon to nitrogen ratios, final paragraph; Discussion paragraph beginning Comparison of SL production across different yeast strains",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1093/femsyr/foag007",
+      "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+      "claim": "Seed preparation and SL production specifies 50 ml production medium, followed by a 10% (v/v) cell-suspension inoculum. It gives initial OD600nm 1.0, 30°C, 150 rpm and sampling on days 1, 3, 5 and 7. Discussion and Table 7 identify these as flask-scale batch cultures. A nominal flask capacity, final broth amount and absolute inoculum volume are not supplied in these passages. The 50 ml medium is not increased by a calculated inoculum amount.",
+      "locator": "Materials and methods: Seed preparation and SL production, production-medium and inoculation paragraphs; Discussion scale-comparison paragraph; Table 7 GT-SL1R Batch/flask row",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1093/femsyr/foag007",
+      "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+      "claim": "The scale-up subsection specifies a 5 l fermenter (Winpact FS-06) with 4 l working volume of optimized SL medium, 150 rpm, initial pH 4.5, initial OD600nm 1.0 for the starter yeast, airflow 1.0 VVM, DO fixed at 20%, and 7 days. CDW and SLs are analyzed using the same methodology. It states an initial pH, not a documented maintained-pH control, and does not separately state the reactor cultivation temperature. The starter percentage from the flask paragraph is not silently assigned to this reactor.",
+      "locator": "Materials and methods: Upscaling of sophorolipid production in a 5 l fermenter, both paragraphs",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1093/femsyr/foag007",
+      "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+      "claim": "Cultivation broth is centrifuged at 3220×g; the supernatant is extracted twice with ethyl acetate at the reported 2:1 (v/v) ratio. After solvent evaporation, crude SLs are weighed. Equation 3 defines SL production as total crude SL mass extracted (g) divided by cultivation-medium volume (L). The selected concentrations therefore retain the source calculation from measured extract mass. They are not the mass concentration of a purified lactonic compound, later chromatographic fractions, or an antimicrobial assay endpoint. No concentration is recalculated by the curator.",
+      "locator": "Materials and methods: Cell dry weight, sophorolipid, and glucose consumption analysis, first two paragraphs and Equation 3; Purification of sophorolipid by chromatography technique",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1093/femsyr/foag007",
+      "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+      "claim": "Table 2 gives 26.71 ± 2.01 g·l⁻¹ SL production for GT-SL1R at C/N 100 on day 7. Its footnote defines mean ± standard deviation from three independent experiments (n=3). This exact condition and time are selected; other C/N ratios and earlier samples remain separate.",
+      "locator": "Table 2, C/N 100 / fermentation time 7 days / SL production column and footnote; Results, Effect of different carbon to nitrogen ratios, day-7 SL-production paragraph",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1093/femsyr/foag007",
+      "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+      "claim": "Table 3 gives 55.94 ± 1.17 g·l⁻¹ SL production for the GT-SL1R row after 7 days in the 5 l fermenter. The footnote defines mean ± standard deviation from three independent experiments (n=3). Table 7 labels the same GT-SL1R value as Batch/5 L bioreactor and This study. The other yeast row is excluded.",
+      "locator": "Table 3, Starmerella riodocensis GT-SL1R row / SLs production column and footnote; Table 7 GT-SL1R Batch/5 L bioreactor row",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1093/femsyr/foag007",
+      "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+      "claim": "Discussion explicitly compares 26.71 g·l⁻¹ from flask-scale batch cultivation and 55.94 g·l⁻¹ from the 5-L reactor for the same GT-SL1R strain under identical media conditions; Table 7 assigns both rows to this study. Table 2 statistical letters compare its C/N/time treatments, and Table 3 letters compare different strains at reactor scale. Neither is presented as a between-scale statistical test for this selected pair. The source explanation involving oxygen transfer and mixing is not an isolated causal scale-effect measurement.",
+      "locator": "Discussion paragraph beginning Comparison of SL production across different yeast strains; Table 7 first two rows; Tables 2 and 3 footnotes; Statistical analysis",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1093/femsyr/foag007",
+      "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+      "claim": "The reactor Results opening sentence attributes performance of the optimal-production experiment to the previous 2024 study. Methods credits an adapted method, while Table 7 labels both selected outcome rows This study. These statements leave the provenance discrepancy and possible overlap of runs unresolved; independent new experiments or non-overlap with the earlier study are not inferred. Table 7 labels batch operation, while one later Discussion paragraph uses batch-fed; no feed schedule is inferred. The S. bombicola comparator is called BCC5426 in Methods, table rows and actual Figure 2 legend but ATCC 22214 in figure/table captions and Table 7; these labels are not reconciled or assigned to GT-SL1R.",
+      "locator": "Results: Comparison of sophorolipid production from S. riodocensis GT-SL1R and S. bombicola BCC5426 in a 5 L fermenter, first paragraph; Methods scale-up subsection; Table 7; Discussion paragraph beginning In bioreactor systems; Figure 2 and Table 3 captions",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://academic.oup.com/femsyr/article/doi/10.1093/femsyr/foag007/8465374",
+      "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+      "claim": "The actual Figure 1 artwork labels panel 1a as SL production and panel 1c as CDW, whereas its caption and related prose assign these endpoints to different panel letters. Table 2 is the numerical authority for the selected flask result; no figure value is extracted to replace it. Figure 2 directly displays the GT-SL1R reactor bars with visible error bars, but compares strains rather than cultivation scales. Numerical uncertainty is taken from the table footnotes, not estimated from graphic intervals.",
+      "locator": "Directly inspected publisher Figure 1 artwork versus caption and Results panel references; Figure 2 artwork/caption; Tables 2 and 3",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://academic.oup.com/femsyr/article/doi/10.1093/femsyr/foag007/8465374",
+      "title": "Sapsirisuk et al. (2026). Optimizing carbon-to-nitrogen ratios for enhanced antimicrobial sophorolipid production in Starmerella riodocensis GT-SL1R",
+      "claim": "The publisher identifies FEMS Yeast Research volume 26, foag007, published 5 February 2026 and corrected/typeset 20 February 2026. Copyright is The Author(s) 2026, published by Oxford University Press on behalf of FEMS; the article explicitly links the Creative Commons Attribution-NonCommercial-NoDerivs 4.0 licence.",
+      "locator": "Article publication metadata and copyright/licence footer",
+      "source_license": "CC-BY-NC-ND-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "flask-cn100",
+      "reason": "Nominal flask capacity, absolute inoculum and final broth volumes remain unreported in the selected source passages. The separately stated initial medium and inoculum fraction are not combined."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "reactor-5l-cn100",
+      "reason": "The source states nominal and working volumes but does not establish separate initial-medium, absolute inoculum or final-broth amounts."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Exact raw experimental provenance relative to the cited 2024 optimization, extraction recovery, co-extracted material and Figure 1 panel-caption conflict remain unresolved. The selected table values and SD are transcribed without adjustment."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source same-strain/common-day/media comparison is retained. Reactor temperature, pH-maintenance details and batch versus batch-fed wording are incompletely resolved; its table statistics do not test this between-scale pair and no isolated scale effect is established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource mapping was established for this source."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T10:32:07Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate GT-SL1R crude sophorolipid cultivation scale transfer",
+      "history_file": "history/records/starmerella-riodocensis-gt-sl1r-sophorolipid-scale-transfer/2026-12-13T103207Z-codex-discover-yeast-fungal-6853f8.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T10:51:23Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Preserve GT-SL1R prior experiment attribution",
+      "history_file": "history/records/starmerella-riodocensis-gt-sl1r-sophorolipid-scale-transfer/2026-12-13T105123Z-codex-researcher-4d595b.yaml"
+    }
+  ]
+}

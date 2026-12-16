@@ -1,0 +1,605 @@
+{
+  "id": "ScaleupMech:haematococcus-pluvialis-ccac0125-tran2019-biofilm-scale-transfer",
+  "name": "Haematococcus pluvialis CCAC 0125 angled biofilm biomass productivity and astaxanthin transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Tran et al.’s two indoor experimental biofilm systems compare 0.05 m² and 2 m² growth areas over ten days. Retain their directly reported areal biomass productivities and astaxanthin dry-biomass fractions; cultivation areas remain contextual, with missing actual liquid volumes explicit.",
+  "organism": {
+    "reported_name": "Haematococcus pluvialis",
+    "strain_label": "CCAC 0125",
+    "strain_identifier": "CCAC 0125",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+        "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+        "claim": "The experimental biofilm cultures are explicitly Haematococcus pluvialis CCAC 0125, attributed to the Culture Collection of Algae at the University of Cologne, Germany. Both final Table 1 rows marked This study name CCAC 0125. The reported species and strain label are preserved without a synonym, external catalogue crosswalk or inferred taxonomic identifier.",
+        "locator": "Printed p. 67, large-scale cultivation section, paragraph beginning For experiments on the biofilm; Table 1 p. 68, final two This study rows",
+        "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Observed cultivation-scale comparison of the two angled twin-layer biofilm systems identified as This study. Scale is specified by source-reported growth area, not an inferred liquid volume. The separate seed suspension, earlier publications and future industrial plans are excluded as outcome conditions.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+        "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+        "claim": "The authors describe experimentally operated indoor angled twin-layer biofilm systems with 0.05 m² and 2 m² growth area. The larger apparatus is explicitly described as four connected chambers, each providing 0.5 m² growth area. These are reported cultivation surface areas, not liquid volumes or independent replicate counts. The stated total area is used directly, not derived from chamber geometry.",
+        "locator": "Abstract p. 61; bench-scale system description p. 63; Large-scale biofilm-based photobioreactor subsection p. 65; actual Figures 2–6 pp. 63–66; Table 1 p. 68, final two System cells",
+        "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+      },
+      {
+        "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+        "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+        "claim": "The liquid quantities elsewhere have distinct roles: p. 67 describes seed cultures in 10 l PE bags containing 6 l BG11 and the larger biofilm system using BG11 stated as 100 l for 10 days. The latter does not define an instantaneous working or initial fill. Neither these quantities nor the litre-based pigment productivity column establishes actual liquid culture volume for the two selected biofilm conditions. The earlier vertical-system reservoirs belong to cited prior work.",
+        "locator": "Printed p. 67, large-scale cultivation section, seed paragraph and final paragraph; Table 1 p. 68; earlier cited vertical-system description p. 62",
+        "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+      },
+      {
+        "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+        "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+        "claim": "After reporting the larger-system biomass productivity and astaxanthin content, the authors explicitly state that the 2 m² system provided slightly lower yields than the 0.05 m² system. The same two systems are separately identified as This study in Table 1, with common area-normalized rate and dried-biomass pigment-fraction endpoints after ten days. This supports a descriptive observed comparison across the stated cultivation areas, without a new ratio, statistical test, equivalence claim or area-only causal explanation.",
+        "locator": "Printed p. 68, results paragraph beside Figure 8; Table 1 final two This study rows; abstract p. 61",
+        "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+      },
+      {
+        "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+        "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+        "claim": "The immediately preceding CCAC 0125 Table 1 row cites reference 32 and belongs to a separate seven-day study; the SAG 34-1b row cites reference 10. Their results, controls and volume/area descriptions are not imported into the two This study observations. Table 1 footnote a concerns entries explicitly marked as converted per surface area; the four selected biomass-rate and content cells do not carry that mark.",
+        "locator": "Table 1 p. 68, References column, preceding CCAC 0125/SAG 34-1b rows and footnote a; references 10 and 32 pp. 69–70",
+        "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "tran2019-ccac0125-bench-biofilm",
+      "name": "Indoor bench biofilm, reported growth area 0.05 m²",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Angled twin-layer biofilm culture, first of the two This study rows in Table 1. Reported 0.05 m² is growth area and is not a liquid volume. Selected ten-day endpoints follow the bench optimization; independent culture count is unspecified.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "recirculating nutrient-medium reservoir",
+          "quantity": {
+            "reported_value": "20",
+            "qualifier": "REPORTED",
+            "value": 20,
+            "unit": "l",
+            "basis": "Capacity of the bench system’s stated 20 l medium container. It is not an actual liquid fill, biofilm growth area, final broth or inoculum volume; the source does not establish a corresponding larger-system reservoir capacity.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+                "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+                "claim": "The bench apparatus description states that medium is stored in a 20 l container below the system and recirculated through the layers. This specifies a nominal nutrient-medium reservoir capacity, not the actual liquid fill, a biofilm cultivation volume or an inoculum volume. The larger system has its own circulation arrangement, but its reservoir capacity is not independently specified; similar components or drawn containers do not establish equal or summed capacities.",
+                "locator": "Printed p. 64 first paragraph and actual Figure 3A; large-system nutrient supply description and actual Figure 5 p. 66",
+                "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modified BG11 and intense-light plus N/P-limited stress in the selected Table 1 row; exact modifications, residual nutrients and full cited recipe are unreported or unverified.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+            "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+            "claim": "The final two Table 1 rows label the medium Modified BG11 and the stress factors Intense light + N, P limited. The large-system prose instead calls the culture medium BG11, citing reference 19, and describes daily dilution to retain the stated conductivity range. The exact modification, nutrient composition and time-dependent residual nitrogen/phosphorus are not supplied for the selected rows. The cited medium reference was not independently read; no fully identical final recipe is inferred.",
+            "locator": "Table 1 p. 68, final two Medium and Stress factor cells; large-scale cultivation section p. 67, final paragraph; reference 19 p. 69",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The experimental biofilm cultures are explicitly Haematococcus pluvialis CCAC 0125, attributed to the Culture Collection of Algae at the University of Cologne, Germany. Both final Table 1 rows marked This study name CCAC 0125. The reported species and strain label are preserved without a synonym, external catalogue crosswalk or inferred taxonomic identifier.",
+          "locator": "Printed p. 67, large-scale cultivation section, paragraph beginning For experiments on the biofilm; Table 1 p. 68, final two This study rows",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The authors describe experimentally operated indoor angled twin-layer biofilm systems with 0.05 m² and 2 m² growth area. The larger apparatus is explicitly described as four connected chambers, each providing 0.5 m² growth area. These are reported cultivation surface areas, not liquid volumes or independent replicate counts. The stated total area is used directly, not derived from chamber geometry.",
+          "locator": "Abstract p. 61; bench-scale system description p. 63; Large-scale biofilm-based photobioreactor subsection p. 65; actual Figures 2–6 pp. 63–66; Table 1 p. 68, final two System cells",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The bench apparatus description states that medium is stored in a 20 l container below the system and recirculated through the layers. This specifies a nominal nutrient-medium reservoir capacity, not the actual liquid fill, a biofilm cultivation volume or an inoculum volume. The larger system has its own circulation arrangement, but its reservoir capacity is not independently specified; similar components or drawn containers do not establish equal or summed capacities.",
+          "locator": "Printed p. 64 first paragraph and actual Figure 3A; large-system nutrient supply description and actual Figure 5 p. 66",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The liquid quantities elsewhere have distinct roles: p. 67 describes seed cultures in 10 l PE bags containing 6 l BG11 and the larger biofilm system using BG11 stated as 100 l for 10 days. The latter does not define an instantaneous working or initial fill. Neither these quantities nor the litre-based pigment productivity column establishes actual liquid culture volume for the two selected biofilm conditions. The earlier vertical-system reservoirs belong to cited prior work.",
+          "locator": "Printed p. 67, large-scale cultivation section, seed paragraph and final paragraph; Table 1 p. 68; earlier cited vertical-system description p. 62",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The final two Table 1 rows label the medium Modified BG11 and the stress factors Intense light + N, P limited. The large-system prose instead calls the culture medium BG11, citing reference 19, and describes daily dilution to retain the stated conductivity range. The exact modification, nutrient composition and time-dependent residual nitrogen/phosphorus are not supplied for the selected rows. The cited medium reference was not independently read; no fully identical final recipe is inferred.",
+          "locator": "Table 1 p. 68, final two Medium and Stress factor cells; large-scale cultivation section p. 67, final paragraph; reference 19 p. 69",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "Table 1 lists both selected systems at 26 °C, 600–700 µmol photon m−2 s−1 with a 14/10 hour cycle and CO2 for controlling pH. The bench results associate 12 g m−2 d−1 and 3% content with 7.5 g m−2 initial biomass and the selected light range. Larger-system prose reports 24–26 °C, humidity below 80%, a 14 light/10 dark cycle, initial biomass 5–7.5 g m−2, and the highest biomass/content under 300–800 µmol photons m−2 s−1. Its pH range is 6.5–8 with a 1% CO2 air supplement; the bench description also selects a 1% supplement but does not give that pH range. The table-versus-prose light scopes and exact selected-run matching remain unresolved; nominal table conditions do not prove identical realized exposure or inoculum.",
+          "locator": "Printed p. 67, bench-scale results paragraph and large-scale cultivation section; Table 1 p. 68, final two control columns",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "No dispersion, biological replicate count, between-scale significance test, sampling hierarchy, endpoint analytical protocol or extraction recovery is stated for the four selected final Table 1 entries. Four connected chambers in the larger apparatus are not described as four independent experiments. Figures 7 and 8 are photographs/micrographs after cultivation and do not provide quantitative time series. The separate filter-paper-versus-kraft-paper p > 0.05 comparison is a substrate-material screen, not a test of the selected two scales.",
+          "locator": "Printed pp. 65–68, material-selection and cultivation sections; actual Figures 7 and 8 pp. 67–68; Table 1 final two rows and caption p. 68",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        }
+      ]
+    },
+    {
+      "condition_id": "tran2019-ccac0125-large-biofilm",
+      "name": "Indoor larger biofilm, reported growth area 2 m²",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The second This study Table 1 row represents one connected system described as four chambers with the explicitly stated total growth area 2 m². Selected endpoints follow ten days. Chamber count does not establish independent cultivation replication; no liquid volume is inferred from areas or medium use.",
+      "volumes": [],
+      "medium": {
+        "summary": "Table 1 calls the medium Modified BG11; larger-system prose calls it BG11 with daily dilution and a quantity stated for ten days. Exact recipe, modification, instantaneous fill and residual nutrient matching to the bench condition remain unresolved.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+            "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+            "claim": "The final two Table 1 rows label the medium Modified BG11 and the stress factors Intense light + N, P limited. The large-system prose instead calls the culture medium BG11, citing reference 19, and describes daily dilution to retain the stated conductivity range. The exact modification, nutrient composition and time-dependent residual nitrogen/phosphorus are not supplied for the selected rows. The cited medium reference was not independently read; no fully identical final recipe is inferred.",
+            "locator": "Table 1 p. 68, final two Medium and Stress factor cells; large-scale cultivation section p. 67, final paragraph; reference 19 p. 69",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+          },
+          {
+            "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+            "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+            "claim": "The liquid quantities elsewhere have distinct roles: p. 67 describes seed cultures in 10 l PE bags containing 6 l BG11 and the larger biofilm system using BG11 stated as 100 l for 10 days. The latter does not define an instantaneous working or initial fill. Neither these quantities nor the litre-based pigment productivity column establishes actual liquid culture volume for the two selected biofilm conditions. The earlier vertical-system reservoirs belong to cited prior work.",
+            "locator": "Printed p. 67, large-scale cultivation section, seed paragraph and final paragraph; Table 1 p. 68; earlier cited vertical-system description p. 62",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The experimental biofilm cultures are explicitly Haematococcus pluvialis CCAC 0125, attributed to the Culture Collection of Algae at the University of Cologne, Germany. Both final Table 1 rows marked This study name CCAC 0125. The reported species and strain label are preserved without a synonym, external catalogue crosswalk or inferred taxonomic identifier.",
+          "locator": "Printed p. 67, large-scale cultivation section, paragraph beginning For experiments on the biofilm; Table 1 p. 68, final two This study rows",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The authors describe experimentally operated indoor angled twin-layer biofilm systems with 0.05 m² and 2 m² growth area. The larger apparatus is explicitly described as four connected chambers, each providing 0.5 m² growth area. These are reported cultivation surface areas, not liquid volumes or independent replicate counts. The stated total area is used directly, not derived from chamber geometry.",
+          "locator": "Abstract p. 61; bench-scale system description p. 63; Large-scale biofilm-based photobioreactor subsection p. 65; actual Figures 2–6 pp. 63–66; Table 1 p. 68, final two System cells",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The liquid quantities elsewhere have distinct roles: p. 67 describes seed cultures in 10 l PE bags containing 6 l BG11 and the larger biofilm system using BG11 stated as 100 l for 10 days. The latter does not define an instantaneous working or initial fill. Neither these quantities nor the litre-based pigment productivity column establishes actual liquid culture volume for the two selected biofilm conditions. The earlier vertical-system reservoirs belong to cited prior work.",
+          "locator": "Printed p. 67, large-scale cultivation section, seed paragraph and final paragraph; Table 1 p. 68; earlier cited vertical-system description p. 62",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The final two Table 1 rows label the medium Modified BG11 and the stress factors Intense light + N, P limited. The large-system prose instead calls the culture medium BG11, citing reference 19, and describes daily dilution to retain the stated conductivity range. The exact modification, nutrient composition and time-dependent residual nitrogen/phosphorus are not supplied for the selected rows. The cited medium reference was not independently read; no fully identical final recipe is inferred.",
+          "locator": "Table 1 p. 68, final two Medium and Stress factor cells; large-scale cultivation section p. 67, final paragraph; reference 19 p. 69",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "Table 1 lists both selected systems at 26 °C, 600–700 µmol photon m−2 s−1 with a 14/10 hour cycle and CO2 for controlling pH. The bench results associate 12 g m−2 d−1 and 3% content with 7.5 g m−2 initial biomass and the selected light range. Larger-system prose reports 24–26 °C, humidity below 80%, a 14 light/10 dark cycle, initial biomass 5–7.5 g m−2, and the highest biomass/content under 300–800 µmol photons m−2 s−1. Its pH range is 6.5–8 with a 1% CO2 air supplement; the bench description also selects a 1% supplement but does not give that pH range. The table-versus-prose light scopes and exact selected-run matching remain unresolved; nominal table conditions do not prove identical realized exposure or inoculum.",
+          "locator": "Printed p. 67, bench-scale results paragraph and large-scale cultivation section; Table 1 p. 68, final two control columns",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "No dispersion, biological replicate count, between-scale significance test, sampling hierarchy, endpoint analytical protocol or extraction recovery is stated for the four selected final Table 1 entries. Four connected chambers in the larger apparatus are not described as four independent experiments. Figures 7 and 8 are photographs/micrographs after cultivation and do not provide quantitative time series. The separate filter-paper-versus-kraft-paper p > 0.05 comparison is a substrate-material screen, not a test of the selected two scales.",
+          "locator": "Printed pp. 65–68, material-selection and cultivation sections; actual Figures 7 and 8 pp. 67–68; Table 1 final two rows and caption p. 68",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "tran2019-bench-biomass-productivity",
+      "condition_id": "tran2019-ccac0125-bench-biofilm",
+      "endpoint": "OTHER",
+      "name": "Areal dried biomass productivity",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "12",
+        "qualifier": "REPORTED",
+        "value": 12,
+        "unit": "g m−2 day−1",
+        "basis": "Reported average dried biomass productivity per biofilm growth area over the selected ten-day period, labelled green phase + red phase in Table 1. Exact calculation, initial-biomass subtraction and independent replicate count are unspecified; this is not a volumetric or biomass-specific rate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+            "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+            "claim": "The final two Table 1 rows marked This study report dried biomass productivity of 12 and 11.25 g m−2 day−1 for the 0.05 m² and 2 m² systems, respectively, over 10 days labelled green phase + red phase. The adjacent experimental text calls these average dry biomass production/productivity. They are source-reported areal rates, not volumetric rates, final biomass concentrations or curator-calculated quotients. The precise net-versus-gross biomass formula and independent run count are not reported for these summaries.",
+            "locator": "Table 1 p. 68, final two Dried biomass productivity and Cultivation period cells; bench results p. 67; larger-system results beside Figure 8 p. 68",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+          },
+          {
+            "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+            "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+            "claim": "No dispersion, biological replicate count, between-scale significance test, sampling hierarchy, endpoint analytical protocol or extraction recovery is stated for the four selected final Table 1 entries. Four connected chambers in the larger apparatus are not described as four independent experiments. Figures 7 and 8 are photographs/micrographs after cultivation and do not provide quantitative time series. The separate filter-paper-versus-kraft-paper p > 0.05 comparison is a substrate-material screen, not a test of the selected two scales.",
+            "locator": "Printed pp. 65–68, material-selection and cultivation sections; actual Figures 7 and 8 pp. 67–68; Table 1 final two rows and caption p. 68",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+          }
+        ]
+      },
+      "sampling_context": "Final two This study rows in Table 1, after ten days including the table-labelled green and red phases; average rate as reported in experimental prose, no dispersion or biological n supplied."
+    },
+    {
+      "measurement_id": "tran2019-bench-astaxanthin-content",
+      "condition_id": "tran2019-ccac0125-bench-biofilm",
+      "endpoint": "OTHER",
+      "name": "Astaxanthin content in dried biomass",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "3.0",
+        "qualifier": "REPORTED",
+        "value": 3.0,
+        "unit": "%",
+        "basis": "Table 1 astaxanthin content expressed as percent dried biomass after the selected ten-day culture. Source-reported observed pigment content; exact analytical method, recovery, uncertainty and biological n are unspecified. It is not a liquid concentration, substrate yield or areal productivity.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+            "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+            "claim": "The final two Table 1 rows marked This study report astaxanthin content of 3.0 and 2.8 under the heading % dried biomass for the 0.05 m² and 2 m² systems, respectively. The prose associates those contents with the ten-day cultures. These are pigment mass fractions on the stated dried-biomass basis, not culture-liquid concentrations or pigment productivities. The table literal 3.0 is retained rather than the abstract/prose form 3%.",
+            "locator": "Table 1 p. 68, final two Astaxanthin content and Cultivation period cells; bench results p. 67 and larger-system results beside Figure 8 p. 68; abstract p. 61",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+          },
+          {
+            "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+            "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+            "claim": "No dispersion, biological replicate count, between-scale significance test, sampling hierarchy, endpoint analytical protocol or extraction recovery is stated for the four selected final Table 1 entries. Four connected chambers in the larger apparatus are not described as four independent experiments. Figures 7 and 8 are photographs/micrographs after cultivation and do not provide quantitative time series. The separate filter-paper-versus-kraft-paper p > 0.05 comparison is a substrate-material screen, not a test of the selected two scales.",
+            "locator": "Printed pp. 65–68, material-selection and cultivation sections; actual Figures 7 and 8 pp. 67–68; Table 1 final two rows and caption p. 68",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+          }
+        ]
+      },
+      "sampling_context": "Final two This study rows in Table 1 and associated ten-day experimental text; endpoint pigment fraction on the printed dried-biomass basis, not a separate earlier study or photograph-derived measurement."
+    },
+    {
+      "measurement_id": "tran2019-large-biomass-productivity",
+      "condition_id": "tran2019-ccac0125-large-biofilm",
+      "endpoint": "OTHER",
+      "name": "Areal dried biomass productivity",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "11.25",
+        "qualifier": "REPORTED",
+        "value": 11.25,
+        "unit": "g m−2 day−1",
+        "basis": "Reported average dried biomass productivity per biofilm growth area over the selected ten-day period, labelled green phase + red phase in Table 1. Exact calculation, initial-biomass subtraction and independent replicate count are unspecified; this is not a volumetric or biomass-specific rate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+            "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+            "claim": "The final two Table 1 rows marked This study report dried biomass productivity of 12 and 11.25 g m−2 day−1 for the 0.05 m² and 2 m² systems, respectively, over 10 days labelled green phase + red phase. The adjacent experimental text calls these average dry biomass production/productivity. They are source-reported areal rates, not volumetric rates, final biomass concentrations or curator-calculated quotients. The precise net-versus-gross biomass formula and independent run count are not reported for these summaries.",
+            "locator": "Table 1 p. 68, final two Dried biomass productivity and Cultivation period cells; bench results p. 67; larger-system results beside Figure 8 p. 68",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+          },
+          {
+            "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+            "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+            "claim": "No dispersion, biological replicate count, between-scale significance test, sampling hierarchy, endpoint analytical protocol or extraction recovery is stated for the four selected final Table 1 entries. Four connected chambers in the larger apparatus are not described as four independent experiments. Figures 7 and 8 are photographs/micrographs after cultivation and do not provide quantitative time series. The separate filter-paper-versus-kraft-paper p > 0.05 comparison is a substrate-material screen, not a test of the selected two scales.",
+            "locator": "Printed pp. 65–68, material-selection and cultivation sections; actual Figures 7 and 8 pp. 67–68; Table 1 final two rows and caption p. 68",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+          }
+        ]
+      },
+      "sampling_context": "Final two This study rows in Table 1, after ten days including the table-labelled green and red phases; average rate as reported in experimental prose, no dispersion or biological n supplied."
+    },
+    {
+      "measurement_id": "tran2019-large-astaxanthin-content",
+      "condition_id": "tran2019-ccac0125-large-biofilm",
+      "endpoint": "OTHER",
+      "name": "Astaxanthin content in dried biomass",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "2.8",
+        "qualifier": "REPORTED",
+        "value": 2.8,
+        "unit": "%",
+        "basis": "Table 1 astaxanthin content expressed as percent dried biomass after the selected ten-day culture. Source-reported observed pigment content; exact analytical method, recovery, uncertainty and biological n are unspecified. It is not a liquid concentration, substrate yield or areal productivity.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+            "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+            "claim": "The final two Table 1 rows marked This study report astaxanthin content of 3.0 and 2.8 under the heading % dried biomass for the 0.05 m² and 2 m² systems, respectively. The prose associates those contents with the ten-day cultures. These are pigment mass fractions on the stated dried-biomass basis, not culture-liquid concentrations or pigment productivities. The table literal 3.0 is retained rather than the abstract/prose form 3%.",
+            "locator": "Table 1 p. 68, final two Astaxanthin content and Cultivation period cells; bench results p. 67 and larger-system results beside Figure 8 p. 68; abstract p. 61",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+          },
+          {
+            "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+            "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+            "claim": "No dispersion, biological replicate count, between-scale significance test, sampling hierarchy, endpoint analytical protocol or extraction recovery is stated for the four selected final Table 1 entries. Four connected chambers in the larger apparatus are not described as four independent experiments. Figures 7 and 8 are photographs/micrographs after cultivation and do not provide quantitative time series. The separate filter-paper-versus-kraft-paper p > 0.05 comparison is a substrate-material screen, not a test of the selected two scales.",
+            "locator": "Printed pp. 65–68, material-selection and cultivation sections; actual Figures 7 and 8 pp. 67–68; Table 1 final two rows and caption p. 68",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+          }
+        ]
+      },
+      "sampling_context": "Final two This study rows in Table 1 and associated ten-day experimental text; endpoint pigment fraction on the printed dried-biomass basis, not a separate earlier study or photograph-derived measurement."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "tran2019-bench-to-large-biomass-productivity",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "tran2019-ccac0125-bench-biofilm",
+        "tran2019-ccac0125-large-biofilm"
+      ],
+      "measurement_ids": [
+        "tran2019-bench-biomass-productivity",
+        "tran2019-large-biomass-productivity"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The adjacent p. 68 results explicitly compare the two growth-area systems, and Table 1 identifies both as This study with the same selected endpoint and ten-day phase window. The area-normalized rate or dried-biomass fraction supplies the reported common denominator. Actual liquid fills are not established. The source comparison is descriptive: exact realized controls, light/medium table-versus-prose scope, initial biomass and independent replication remain unresolved.",
+      "interpretation": "The source describes the larger-system yield as slightly lower, with reported average areal biomass productivities of 12 and 11.25. Preserve the descriptive direction without deriving a ratio or significance test.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The final two Table 1 rows marked This study report dried biomass productivity of 12 and 11.25 g m−2 day−1 for the 0.05 m² and 2 m² systems, respectively, over 10 days labelled green phase + red phase. The adjacent experimental text calls these average dry biomass production/productivity. They are source-reported areal rates, not volumetric rates, final biomass concentrations or curator-calculated quotients. The precise net-versus-gross biomass formula and independent run count are not reported for these summaries.",
+          "locator": "Table 1 p. 68, final two Dried biomass productivity and Cultivation period cells; bench results p. 67; larger-system results beside Figure 8 p. 68",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "After reporting the larger-system biomass productivity and astaxanthin content, the authors explicitly state that the 2 m² system provided slightly lower yields than the 0.05 m² system. The same two systems are separately identified as This study in Table 1, with common area-normalized rate and dried-biomass pigment-fraction endpoints after ten days. This supports a descriptive observed comparison across the stated cultivation areas, without a new ratio, statistical test, equivalence claim or area-only causal explanation.",
+          "locator": "Printed p. 68, results paragraph beside Figure 8; Table 1 final two This study rows; abstract p. 61",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The final two Table 1 rows label the medium Modified BG11 and the stress factors Intense light + N, P limited. The large-system prose instead calls the culture medium BG11, citing reference 19, and describes daily dilution to retain the stated conductivity range. The exact modification, nutrient composition and time-dependent residual nitrogen/phosphorus are not supplied for the selected rows. The cited medium reference was not independently read; no fully identical final recipe is inferred.",
+          "locator": "Table 1 p. 68, final two Medium and Stress factor cells; large-scale cultivation section p. 67, final paragraph; reference 19 p. 69",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "Table 1 lists both selected systems at 26 °C, 600–700 µmol photon m−2 s−1 with a 14/10 hour cycle and CO2 for controlling pH. The bench results associate 12 g m−2 d−1 and 3% content with 7.5 g m−2 initial biomass and the selected light range. Larger-system prose reports 24–26 °C, humidity below 80%, a 14 light/10 dark cycle, initial biomass 5–7.5 g m−2, and the highest biomass/content under 300–800 µmol photons m−2 s−1. Its pH range is 6.5–8 with a 1% CO2 air supplement; the bench description also selects a 1% supplement but does not give that pH range. The table-versus-prose light scopes and exact selected-run matching remain unresolved; nominal table conditions do not prove identical realized exposure or inoculum.",
+          "locator": "Printed p. 67, bench-scale results paragraph and large-scale cultivation section; Table 1 p. 68, final two control columns",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "No dispersion, biological replicate count, between-scale significance test, sampling hierarchy, endpoint analytical protocol or extraction recovery is stated for the four selected final Table 1 entries. Four connected chambers in the larger apparatus are not described as four independent experiments. Figures 7 and 8 are photographs/micrographs after cultivation and do not provide quantitative time series. The separate filter-paper-versus-kraft-paper p > 0.05 comparison is a substrate-material screen, not a test of the selected two scales.",
+          "locator": "Printed pp. 65–68, material-selection and cultivation sections; actual Figures 7 and 8 pp. 67–68; Table 1 final two rows and caption p. 68",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The immediately preceding CCAC 0125 Table 1 row cites reference 32 and belongs to a separate seven-day study; the SAG 34-1b row cites reference 10. Their results, controls and volume/area descriptions are not imported into the two This study observations. Table 1 footnote a concerns entries explicitly marked as converted per surface area; the four selected biomass-rate and content cells do not carry that mark.",
+          "locator": "Table 1 p. 68, References column, preceding CCAC 0125/SAG 34-1b rows and footnote a; references 10 and 32 pp. 69–70",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        }
+      ]
+    },
+    {
+      "comparison_id": "tran2019-bench-to-large-astaxanthin-content",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "tran2019-ccac0125-bench-biofilm",
+        "tran2019-ccac0125-large-biofilm"
+      ],
+      "measurement_ids": [
+        "tran2019-bench-astaxanthin-content",
+        "tran2019-large-astaxanthin-content"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The adjacent p. 68 results explicitly compare the two growth-area systems, and Table 1 identifies both as This study with the same selected endpoint and ten-day phase window. The area-normalized rate or dried-biomass fraction supplies the reported common denominator. Actual liquid fills are not established. The source comparison is descriptive: exact realized controls, light/medium table-versus-prose scope, initial biomass and independent replication remain unresolved.",
+      "interpretation": "The source describes the larger-system yield as slightly lower, with pigment fractions of 3.0 and 2.8 percent dried biomass. Preserve that observed direction without a new percentage change, assay equivalence claim or significance test.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The final two Table 1 rows marked This study report astaxanthin content of 3.0 and 2.8 under the heading % dried biomass for the 0.05 m² and 2 m² systems, respectively. The prose associates those contents with the ten-day cultures. These are pigment mass fractions on the stated dried-biomass basis, not culture-liquid concentrations or pigment productivities. The table literal 3.0 is retained rather than the abstract/prose form 3%.",
+          "locator": "Table 1 p. 68, final two Astaxanthin content and Cultivation period cells; bench results p. 67 and larger-system results beside Figure 8 p. 68; abstract p. 61",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "After reporting the larger-system biomass productivity and astaxanthin content, the authors explicitly state that the 2 m² system provided slightly lower yields than the 0.05 m² system. The same two systems are separately identified as This study in Table 1, with common area-normalized rate and dried-biomass pigment-fraction endpoints after ten days. This supports a descriptive observed comparison across the stated cultivation areas, without a new ratio, statistical test, equivalence claim or area-only causal explanation.",
+          "locator": "Printed p. 68, results paragraph beside Figure 8; Table 1 final two This study rows; abstract p. 61",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The final two Table 1 rows label the medium Modified BG11 and the stress factors Intense light + N, P limited. The large-system prose instead calls the culture medium BG11, citing reference 19, and describes daily dilution to retain the stated conductivity range. The exact modification, nutrient composition and time-dependent residual nitrogen/phosphorus are not supplied for the selected rows. The cited medium reference was not independently read; no fully identical final recipe is inferred.",
+          "locator": "Table 1 p. 68, final two Medium and Stress factor cells; large-scale cultivation section p. 67, final paragraph; reference 19 p. 69",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "Table 1 lists both selected systems at 26 °C, 600–700 µmol photon m−2 s−1 with a 14/10 hour cycle and CO2 for controlling pH. The bench results associate 12 g m−2 d−1 and 3% content with 7.5 g m−2 initial biomass and the selected light range. Larger-system prose reports 24–26 °C, humidity below 80%, a 14 light/10 dark cycle, initial biomass 5–7.5 g m−2, and the highest biomass/content under 300–800 µmol photons m−2 s−1. Its pH range is 6.5–8 with a 1% CO2 air supplement; the bench description also selects a 1% supplement but does not give that pH range. The table-versus-prose light scopes and exact selected-run matching remain unresolved; nominal table conditions do not prove identical realized exposure or inoculum.",
+          "locator": "Printed p. 67, bench-scale results paragraph and large-scale cultivation section; Table 1 p. 68, final two control columns",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "No dispersion, biological replicate count, between-scale significance test, sampling hierarchy, endpoint analytical protocol or extraction recovery is stated for the four selected final Table 1 entries. Four connected chambers in the larger apparatus are not described as four independent experiments. Figures 7 and 8 are photographs/micrographs after cultivation and do not provide quantitative time series. The separate filter-paper-versus-kraft-paper p > 0.05 comparison is a substrate-material screen, not a test of the selected two scales.",
+          "locator": "Printed pp. 65–68, material-selection and cultivation sections; actual Figures 7 and 8 pp. 67–68; Table 1 final two rows and caption p. 68",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        },
+        {
+          "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+          "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+          "claim": "The immediately preceding CCAC 0125 Table 1 row cites reference 32 and belongs to a separate seven-day study; the SAG 34-1b row cites reference 10. Their results, controls and volume/area descriptions are not imported into the two This study observations. Table 1 footnote a concerns entries explicitly marked as converted per surface area; the four selected biomass-rate and content cells do not carry that mark.",
+          "locator": "Table 1 p. 68, References column, preceding CCAC 0125/SAG 34-1b rows and footnote a; references 10 and 32 pp. 69–70",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The reported 0.05 m² and 2 m² are biofilm growth areas, retained only as condition context. They are never encoded as VolumeObservation or converted into a liquid volume.",
+    "Only the bench reservoir’s explicit 20 l capacity is typed as nominal component volume. Actual working, initial and final liquid fills are unreported for both selected biofilm conditions; the 100 l for ten days and seed-bag quantities do not establish them.",
+    "Table 1 labels both media Modified BG11 and both light ranges 600–700, whereas larger-system prose says BG11 and associates the highest outcomes with 300–800 µmol photons m−2 s−1. Exact formulation and run-level light matching are unresolved.",
+    "Nominal table controls do not establish identical realized light, humidity, temperature, pH, nutrient depletion or inoculum. Bench initial biomass is stated as 7.5 g m−2 for its selected outcome; larger-system prose gives a 5–7.5 g m−2 range.",
+    "The four selected outcomes have no reported dispersion, independent biological replicate count or between-scale statistical test. Connected chamber counts and photographs are not experimental replicate counts or quantitative trajectories.",
+    "Areal biomass productivity is retained as the source’s reported average rate; its exact calculation and whether initial biomass is subtracted are unreported. Astaxanthin is retained as percent dried biomass, with no supplied assay/recovery or extraction-validation details.",
+    "Only the two This study rows and four selected endpoints are curated. Earlier reference 32 CCAC 0125 and reference 10 SAG 34-1b results, other pigment productivity columns, seed-stage outcomes and future industrial plans are excluded.",
+    "The observed comparison is descriptive and source-authored. No fold change, new rate, statistical significance, process equivalence or area-only causal effect is inferred."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+      "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+      "claim": "The experimental biofilm cultures are explicitly Haematococcus pluvialis CCAC 0125, attributed to the Culture Collection of Algae at the University of Cologne, Germany. Both final Table 1 rows marked This study name CCAC 0125. The reported species and strain label are preserved without a synonym, external catalogue crosswalk or inferred taxonomic identifier.",
+      "locator": "Printed p. 67, large-scale cultivation section, paragraph beginning For experiments on the biofilm; Table 1 p. 68, final two This study rows",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+    },
+    {
+      "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+      "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+      "claim": "The authors describe experimentally operated indoor angled twin-layer biofilm systems with 0.05 m² and 2 m² growth area. The larger apparatus is explicitly described as four connected chambers, each providing 0.5 m² growth area. These are reported cultivation surface areas, not liquid volumes or independent replicate counts. The stated total area is used directly, not derived from chamber geometry.",
+      "locator": "Abstract p. 61; bench-scale system description p. 63; Large-scale biofilm-based photobioreactor subsection p. 65; actual Figures 2–6 pp. 63–66; Table 1 p. 68, final two System cells",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+    },
+    {
+      "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+      "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+      "claim": "The bench apparatus description states that medium is stored in a 20 l container below the system and recirculated through the layers. This specifies a nominal nutrient-medium reservoir capacity, not the actual liquid fill, a biofilm cultivation volume or an inoculum volume. The larger system has its own circulation arrangement, but its reservoir capacity is not independently specified; similar components or drawn containers do not establish equal or summed capacities.",
+      "locator": "Printed p. 64 first paragraph and actual Figure 3A; large-system nutrient supply description and actual Figure 5 p. 66",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+    },
+    {
+      "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+      "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+      "claim": "The liquid quantities elsewhere have distinct roles: p. 67 describes seed cultures in 10 l PE bags containing 6 l BG11 and the larger biofilm system using BG11 stated as 100 l for 10 days. The latter does not define an instantaneous working or initial fill. Neither these quantities nor the litre-based pigment productivity column establishes actual liquid culture volume for the two selected biofilm conditions. The earlier vertical-system reservoirs belong to cited prior work.",
+      "locator": "Printed p. 67, large-scale cultivation section, seed paragraph and final paragraph; Table 1 p. 68; earlier cited vertical-system description p. 62",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+    },
+    {
+      "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+      "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+      "claim": "The final two Table 1 rows label the medium Modified BG11 and the stress factors Intense light + N, P limited. The large-system prose instead calls the culture medium BG11, citing reference 19, and describes daily dilution to retain the stated conductivity range. The exact modification, nutrient composition and time-dependent residual nitrogen/phosphorus are not supplied for the selected rows. The cited medium reference was not independently read; no fully identical final recipe is inferred.",
+      "locator": "Table 1 p. 68, final two Medium and Stress factor cells; large-scale cultivation section p. 67, final paragraph; reference 19 p. 69",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+    },
+    {
+      "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+      "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+      "claim": "Table 1 lists both selected systems at 26 °C, 600–700 µmol photon m−2 s−1 with a 14/10 hour cycle and CO2 for controlling pH. The bench results associate 12 g m−2 d−1 and 3% content with 7.5 g m−2 initial biomass and the selected light range. Larger-system prose reports 24–26 °C, humidity below 80%, a 14 light/10 dark cycle, initial biomass 5–7.5 g m−2, and the highest biomass/content under 300–800 µmol photons m−2 s−1. Its pH range is 6.5–8 with a 1% CO2 air supplement; the bench description also selects a 1% supplement but does not give that pH range. The table-versus-prose light scopes and exact selected-run matching remain unresolved; nominal table conditions do not prove identical realized exposure or inoculum.",
+      "locator": "Printed p. 67, bench-scale results paragraph and large-scale cultivation section; Table 1 p. 68, final two control columns",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+    },
+    {
+      "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+      "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+      "claim": "The final two Table 1 rows marked This study report dried biomass productivity of 12 and 11.25 g m−2 day−1 for the 0.05 m² and 2 m² systems, respectively, over 10 days labelled green phase + red phase. The adjacent experimental text calls these average dry biomass production/productivity. They are source-reported areal rates, not volumetric rates, final biomass concentrations or curator-calculated quotients. The precise net-versus-gross biomass formula and independent run count are not reported for these summaries.",
+      "locator": "Table 1 p. 68, final two Dried biomass productivity and Cultivation period cells; bench results p. 67; larger-system results beside Figure 8 p. 68",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+    },
+    {
+      "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+      "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+      "claim": "The final two Table 1 rows marked This study report astaxanthin content of 3.0 and 2.8 under the heading % dried biomass for the 0.05 m² and 2 m² systems, respectively. The prose associates those contents with the ten-day cultures. These are pigment mass fractions on the stated dried-biomass basis, not culture-liquid concentrations or pigment productivities. The table literal 3.0 is retained rather than the abstract/prose form 3%.",
+      "locator": "Table 1 p. 68, final two Astaxanthin content and Cultivation period cells; bench results p. 67 and larger-system results beside Figure 8 p. 68; abstract p. 61",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+    },
+    {
+      "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+      "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+      "claim": "After reporting the larger-system biomass productivity and astaxanthin content, the authors explicitly state that the 2 m² system provided slightly lower yields than the 0.05 m² system. The same two systems are separately identified as This study in Table 1, with common area-normalized rate and dried-biomass pigment-fraction endpoints after ten days. This supports a descriptive observed comparison across the stated cultivation areas, without a new ratio, statistical test, equivalence claim or area-only causal explanation.",
+      "locator": "Printed p. 68, results paragraph beside Figure 8; Table 1 final two This study rows; abstract p. 61",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+    },
+    {
+      "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+      "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+      "claim": "No dispersion, biological replicate count, between-scale significance test, sampling hierarchy, endpoint analytical protocol or extraction recovery is stated for the four selected final Table 1 entries. Four connected chambers in the larger apparatus are not described as four independent experiments. Figures 7 and 8 are photographs/micrographs after cultivation and do not provide quantitative time series. The separate filter-paper-versus-kraft-paper p > 0.05 comparison is a substrate-material screen, not a test of the selected two scales.",
+      "locator": "Printed pp. 65–68, material-selection and cultivation sections; actual Figures 7 and 8 pp. 67–68; Table 1 final two rows and caption p. 68",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+    },
+    {
+      "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+      "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+      "claim": "The immediately preceding CCAC 0125 Table 1 row cites reference 32 and belongs to a separate seven-day study; the SAG 34-1b row cites reference 10. Their results, controls and volume/area descriptions are not imported into the two This study observations. Table 1 footnote a concerns entries explicitly marked as converted per surface area; the four selected biomass-rate and content cells do not carry that mark.",
+      "locator": "Table 1 p. 68, References column, preceding CCAC 0125/SAG 34-1b rows and footnote a; references 10 and 32 pp. 69–70",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+    },
+    {
+      "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+      "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+      "claim": "Table 1 also supplies areal and litre-based astaxanthin productivity columns. They are outside the selected four-outcome scope; the article does not identify the instantaneous liquid-volume basis for its litre-normalized values. No selected culture fill is reverse-calculated from those rates, no study-to-study benchmark is treated as this experiment, and no predicted future industrial inoculum is promoted to an observed condition.",
+      "locator": "Table 1 p. 68, Astaxanthin productivity columns; large-scale seed discussion p. 67; comparison with previous systems pp. 68–69",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+    },
+    {
+      "reference": "https://doi.org/10.31276/VJSTE.61(3).61-70",
+      "title": "Tran et al. (2019). Cultivation of Haematococcus pluvialis for astaxanthin production on angled bench-scale and large-scale biofilm-based photobioreactors",
+      "claim": "The publisher landing page for this exact article has a License section explicitly linking Attribution-NonCommercial-NoDerivatives 4.0 International. This scope is article-specific and does not establish licences for cited works or independent external resource mappings.",
+      "locator": "Publisher article landing page https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, article title and License section; independently read 2026-12-13T15:09:21.947020Z",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher licence section at https://vietnamscience.vjst.vn/index.php/vjste/article/view/172, independently read in memory on 2026-12-13"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "tran2019-ccac0125-bench-biofilm",
+      "reason": "Only a nominal medium-reservoir capacity is stated; actual liquid working, initial, inoculum and final volumes for the selected attached culture are not established."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "tran2019-ccac0125-large-biofilm",
+      "reason": "No explicit instantaneous culture fill or reservoir capacity is assigned to this selected system. The reported growth area and 100 l for ten days cannot supply a working volume."
+    },
+    {
+      "scope": "media",
+      "reason": "Exact Modified BG11 formulation, its relationship to prose BG11 and residual nutrient matching are unresolved; the external cited medium reference was not independently inspected."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Selected assay details, extraction recovery, biomass-rate calculation, independent replication, uncertainty and sampling hierarchy are not supplied; the named dried-biomass/area/time denominators alone do not resolve these."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source explicitly compares the observed endpoints, but table/prose control scopes and initial biomass differ or remain unresolved; no test or isolated cultivation-area effect is established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource mapping was established."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T15:51:56Z",
+      "curator": "codex-review-yanglinensis",
+      "action": "CREATE",
+      "summary": "Curate CCAC 0125 angled biofilm scale transfer",
+      "history_file": "history/records/haematococcus-pluvialis-ccac0125-tran2019-biofilm-scale-transfer/2026-12-13T155156Z-codex-review-yanglinensis-2c9774.yaml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/metschnikowia-pulcherrima-ncyc4331-batch-lipid-scale-transfer.yaml",
+    "slug": "metschnikowia-pulcherrima-ncyc4331-batch-lipid-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T103203Z-codex-discover-yeast-fungal-49e55d",
+    "timestamp": "2026-12-13T10:32:03Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate NCYC 4331 phosphoric-acid batch lipid scale transfer",
+      "details": "Preserve exact source strain, nominal and working volumes, Table 1 phosphoric-acid rows, source-calculated productivity, replication and timing limits; exclude nitric-acid and semi-continuous arms."
+    }
+  ]
+}

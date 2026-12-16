@@ -1,0 +1,442 @@
+{
+  "id": "ScaleupMech:schizochytrium-sp-plu-d-dha-scale-context",
+  "name": "Schizochytrium sp. PLU-D: shake-flask and fed-batch DHA scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Two actual cultivation scales with exact source-reported DHA concentration calculations and distinct volume roles, media and sampling clocks.",
+  "organism": {
+    "reported_name": "Schizochytrium sp.",
+    "strain_label": "PLU-D",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/biomass4030042",
+        "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+        "claim": "The authors identify the isolate as Schizochytrium sp. PLU-D from decaying mangrove material at Pulau Ubin, Singapore. Section 3.1 assigns OP763747.1 as its 18S rRNA sequence accession. The reported genus-level identity and isolate label are preserved; the sequence accession is not treated as a collection strain identifier or independently verified taxonomic mapping.",
+        "locator": "Sections 2.1 and 3.1, pp. 752–753 and 755",
+        "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Selected flask medium optimization followed by fed-batch DHA production. Only reported DHA concentrations and the selected culture volumes are retained; source profile similarity is not promoted to an endpoint comparability claim.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/biomass4030042",
+        "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+        "claim": "Section 2.8 explicitly uses a 250 mL baffled flask with 50 mL of medium for glucose and yeast-extract optimization. The selected 22.5YE-90G arm follows the same flask culture conditions: 28 °C, 150 rpm, pH 6.0 and 4 d. Flask capacity and initial medium amount are distinct; no inoculum or final culture volume is supplied for this selected arm.",
+        "locator": "Section 2.8, p. 754; Section 3.4 and actual Figure 4 caption, p. 759",
+        "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+      },
+      {
+        "reference": "https://doi.org/10.3390/biomass4030042",
+        "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+        "claim": "Sections 2.9 and 3.5 identify a 2 L Biostat B bioreactor/fermenter. The method separately transfers 70 mL of preculture into 700 mL of fermentation medium. The 2 L designation is retained without claiming that it is the liquid working volume. Neither the two reported liquids nor earlier seed-culture volumes are added to create an unreported actual fill.",
+        "locator": "Section 2.9, pp. 754–755; Section 3.5, p. 759; actual Figure 5 caption, p. 760",
+        "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+      },
+      {
+        "reference": "https://doi.org/10.3390/biomass4030042",
+        "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+        "claim": "The source explicitly presents fed-batch fermentation as scale-up and describes its fatty-acid profile as similar to the selected shake-flask profile. It does not supply an explicit matched cross-scale test or comparison of the two selected DHA concentration endpoints. Distinct medium concentrations, feeding, pH, agitation and 4 d versus 84 h clocks remain visible. This record therefore retains two actual cultivation contexts with no DHA titer comparison object.",
+        "locator": "Section 3.5, pp. 759–760; Methods Sections 2.8–2.9, pp. 754–755",
+        "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "plud-selected-flask-22p5ye90g",
+      "name": "Selected 22.5YE-90G shake flask",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual selected carbon/nitrogen optimization arm after 4 d; preceding screening and seed cultures are outside the selected endpoint.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "mL",
+            "basis": "Baffled-flask capacity explicitly distinguished from its medium volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/biomass4030042",
+                "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+                "claim": "Section 2.8 explicitly uses a 250 mL baffled flask with 50 mL of medium for glucose and yeast-extract optimization. The selected 22.5YE-90G arm follows the same flask culture conditions: 28 °C, 150 rpm, pH 6.0 and 4 d. Flask capacity and initial medium amount are distinct; no inoculum or final culture volume is supplied for this selected arm.",
+                "locator": "Section 2.8, p. 754; Section 3.4 and actual Figure 4 caption, p. 759",
+                "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "mL",
+            "basis": "Medium amount placed in the selected baffled flask; final liquid fill and inoculum volume are not established.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/biomass4030042",
+                "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+                "claim": "Section 2.8 explicitly uses a 250 mL baffled flask with 50 mL of medium for glucose and yeast-extract optimization. The selected 22.5YE-90G arm follows the same flask culture conditions: 28 °C, 150 rpm, pH 6.0 and 4 d. Flask capacity and initial medium amount are distinct; no inoculum or final culture volume is supplied for this selected arm.",
+                "locator": "Section 2.8, p. 754; Section 3.4 and actual Figure 4 caption, p. 759",
+                "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "22.5 g/L yeast extract, 90 g/L glucose and 20 g/L sea salts, pH 6.0; 28 °C and 150 rpm for 4 d.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/biomass4030042",
+            "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+            "claim": "Section 2.8 explicitly uses a 250 mL baffled flask with 50 mL of medium for glucose and yeast-extract optimization. The selected 22.5YE-90G arm follows the same flask culture conditions: 28 °C, 150 rpm, pH 6.0 and 4 d. Flask capacity and initial medium amount are distinct; no inoculum or final culture volume is supplied for this selected arm.",
+            "locator": "Section 2.8, p. 754; Section 3.4 and actual Figure 4 caption, p. 759",
+            "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+          },
+          {
+            "reference": "https://doi.org/10.3390/biomass4030042",
+            "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+            "claim": "The selected flask arm contains 22.5 g/L yeast extract, 90 g/L glucose and 20 g/L sea salts at pH 6.0. The reactor starts with 50 g/L yeast extract and 200 g/L glucose plus separately listed salts, trace elements and vitamins; its feed contains 100 g/L yeast extract and 400 g/L glucose. Reactor pH is controlled at 7.0, temperature at 28 °C and agitation at 700 rpm. Common source C-N ratio wording does not establish identical concentrations, nutrient histories or operating conditions.",
+            "locator": "Sections 2.8–2.9, pp. 754–755; Sections 3.4–3.5, pp. 759–760",
+            "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/biomass4030042",
+          "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+          "claim": "The authors identify the isolate as Schizochytrium sp. PLU-D from decaying mangrove material at Pulau Ubin, Singapore. Section 3.1 assigns OP763747.1 as its 18S rRNA sequence accession. The reported genus-level identity and isolate label are preserved; the sequence accession is not treated as a collection strain identifier or independently verified taxonomic mapping.",
+          "locator": "Sections 2.1 and 3.1, pp. 752–753 and 755",
+          "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+        },
+        {
+          "reference": "https://doi.org/10.3390/biomass4030042",
+          "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+          "claim": "Section 2.8 explicitly uses a 250 mL baffled flask with 50 mL of medium for glucose and yeast-extract optimization. The selected 22.5YE-90G arm follows the same flask culture conditions: 28 °C, 150 rpm, pH 6.0 and 4 d. Flask capacity and initial medium amount are distinct; no inoculum or final culture volume is supplied for this selected arm.",
+          "locator": "Section 2.8, p. 754; Section 3.4 and actual Figure 4 caption, p. 759",
+          "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+        },
+        {
+          "reference": "https://doi.org/10.3390/biomass4030042",
+          "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+          "claim": "The selected flask arm contains 22.5 g/L yeast extract, 90 g/L glucose and 20 g/L sea salts at pH 6.0. The reactor starts with 50 g/L yeast extract and 200 g/L glucose plus separately listed salts, trace elements and vitamins; its feed contains 100 g/L yeast extract and 400 g/L glucose. Reactor pH is controlled at 7.0, temperature at 28 °C and agitation at 700 rpm. Common source C-N ratio wording does not establish identical concentrations, nutrient histories or operating conditions.",
+          "locator": "Sections 2.8–2.9, pp. 754–755; Sections 3.4–3.5, pp. 759–760",
+          "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+        }
+      ]
+    },
+    {
+      "condition_id": "plud-fedbatch-bioreactor",
+      "name": "Actual fed-batch fermentation in the source-designated 2 L bioreactor",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Fed-batch culture with the selected DHA composition endpoint at 84 h. Its medium, inoculum and vessel designation are separate quantities.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2,
+            "unit": "L",
+            "basis": "Source Biostat B reactor designation; not an asserted working or final broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/biomass4030042",
+                "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+                "claim": "Sections 2.9 and 3.5 identify a 2 L Biostat B bioreactor/fermenter. The method separately transfers 70 mL of preculture into 700 mL of fermentation medium. The 2 L designation is retained without claiming that it is the liquid working volume. Neither the two reported liquids nor earlier seed-culture volumes are added to create an unreported actual fill.",
+                "locator": "Section 2.9, pp. 754–755; Section 3.5, p. 759; actual Figure 5 caption, p. 760",
+                "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "700",
+            "qualifier": "REPORTED",
+            "value": 700,
+            "unit": "mL",
+            "basis": "Initial fermentation medium, before separately reported preculture addition and later feed.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/biomass4030042",
+                "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+                "claim": "Sections 2.9 and 3.5 identify a 2 L Biostat B bioreactor/fermenter. The method separately transfers 70 mL of preculture into 700 mL of fermentation medium. The 2 L designation is retained without claiming that it is the liquid working volume. Neither the two reported liquids nor earlier seed-culture volumes are added to create an unreported actual fill.",
+                "locator": "Section 2.9, pp. 754–755; Section 3.5, p. 759; actual Figure 5 caption, p. 760",
+                "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "70",
+            "qualifier": "REPORTED",
+            "value": 70,
+            "unit": "mL",
+            "basis": "Preculture transferred into the 700 mL fermentation medium; no addition is used to infer working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/biomass4030042",
+                "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+                "claim": "Sections 2.9 and 3.5 identify a 2 L Biostat B bioreactor/fermenter. The method separately transfers 70 mL of preculture into 700 mL of fermentation medium. The 2 L designation is retained without claiming that it is the liquid working volume. Neither the two reported liquids nor earlier seed-culture volumes are added to create an unreported actual fill.",
+                "locator": "Section 2.9, pp. 754–755; Section 3.5, p. 759; actual Figure 5 caption, p. 760",
+                "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Initially 50 g/L yeast extract and 200 g/L glucose with salts, trace elements and vitamins; feed 100 g/L yeast extract and 400 g/L glucose. Controlled pH 7.0, 28 °C and 700 rpm; distinct from flask medium and operation.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/biomass4030042",
+            "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+            "claim": "The selected flask arm contains 22.5 g/L yeast extract, 90 g/L glucose and 20 g/L sea salts at pH 6.0. The reactor starts with 50 g/L yeast extract and 200 g/L glucose plus separately listed salts, trace elements and vitamins; its feed contains 100 g/L yeast extract and 400 g/L glucose. Reactor pH is controlled at 7.0, temperature at 28 °C and agitation at 700 rpm. Common source C-N ratio wording does not establish identical concentrations, nutrient histories or operating conditions.",
+            "locator": "Sections 2.8–2.9, pp. 754–755; Sections 3.4–3.5, pp. 759–760",
+            "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+          },
+          {
+            "reference": "https://doi.org/10.3390/biomass4030042",
+            "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+            "claim": "The method states that 500 mL of feed solution was fed after 94 h, whereas Results describes harvest after 93 h and selects DHA analysis at 84 h. These statements are retained as separate source contexts, without reconciling the chronology, assigning a feed total at 84 h, or calculating final broth volume.",
+            "locator": "Section 2.9, p. 755; Section 3.5, p. 760",
+            "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/biomass4030042",
+          "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+          "claim": "The authors identify the isolate as Schizochytrium sp. PLU-D from decaying mangrove material at Pulau Ubin, Singapore. Section 3.1 assigns OP763747.1 as its 18S rRNA sequence accession. The reported genus-level identity and isolate label are preserved; the sequence accession is not treated as a collection strain identifier or independently verified taxonomic mapping.",
+          "locator": "Sections 2.1 and 3.1, pp. 752–753 and 755",
+          "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+        },
+        {
+          "reference": "https://doi.org/10.3390/biomass4030042",
+          "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+          "claim": "Sections 2.9 and 3.5 identify a 2 L Biostat B bioreactor/fermenter. The method separately transfers 70 mL of preculture into 700 mL of fermentation medium. The 2 L designation is retained without claiming that it is the liquid working volume. Neither the two reported liquids nor earlier seed-culture volumes are added to create an unreported actual fill.",
+          "locator": "Section 2.9, pp. 754–755; Section 3.5, p. 759; actual Figure 5 caption, p. 760",
+          "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+        },
+        {
+          "reference": "https://doi.org/10.3390/biomass4030042",
+          "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+          "claim": "The selected flask arm contains 22.5 g/L yeast extract, 90 g/L glucose and 20 g/L sea salts at pH 6.0. The reactor starts with 50 g/L yeast extract and 200 g/L glucose plus separately listed salts, trace elements and vitamins; its feed contains 100 g/L yeast extract and 400 g/L glucose. Reactor pH is controlled at 7.0, temperature at 28 °C and agitation at 700 rpm. Common source C-N ratio wording does not establish identical concentrations, nutrient histories or operating conditions.",
+          "locator": "Sections 2.8–2.9, pp. 754–755; Sections 3.4–3.5, pp. 759–760",
+          "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+        },
+        {
+          "reference": "https://doi.org/10.3390/biomass4030042",
+          "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+          "claim": "The method states that 500 mL of feed solution was fed after 94 h, whereas Results describes harvest after 93 h and selects DHA analysis at 84 h. These statements are retained as separate source contexts, without reconciling the chronology, assigning a feed total at 84 h, or calculating final broth volume.",
+          "locator": "Section 2.9, p. 755; Section 3.5, p. 760",
+          "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "plud-selected-flask-22p5ye90g-dha-titer",
+      "condition_id": "plud-selected-flask-22p5ye90g",
+      "endpoint": "TITER",
+      "name": "Source-reported DHA concentration from lipid composition",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "11.7",
+        "qualifier": "REPORTED",
+        "value": 11.7,
+        "unit": "g/L",
+        "basis": "DHA mass per culture volume as explicitly reported by correspondence between extracted-lipid concentration and DHA fatty-acid composition; source-reported calculation, not recalculated here. Full analytical recovery and normalization are not independently reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/biomass4030042",
+            "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+            "claim": "For the selected 22.5YE-90G flask arm, Section 3.4 reports 27.0 g/L extracted lipid and 43.5% DHA composition, then explicitly states the corresponding DHA titer as 11.7 g/L. The value is transcribed as a source-reported calculation based on lipid concentration and composition, without recomputing their product. Its 5.9-fold statement compares this flask medium with the separate GY flask medium, not with the reactor.",
+            "locator": "Section 3.4 below Figure 4, p. 759; supplementary Table S2, supplement p. 8",
+            "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+          },
+          {
+            "reference": "https://doi.org/10.3390/biomass4030042",
+            "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+            "claim": "The method pellets cells from culture, enzymatically hydrolyses the pellet, repeatedly extracts lipids with hexane and weighs the extracted lipids. Extracted lipid is derivatized to fatty-acid methyl esters for GC-MS/FID analysis using FAME standards. The reported DHA concentrations are linked by the authors to the extracted lipid concentration and DHA composition. Complete recovery, response-factor and composition-to-culture normalization calculations are not independently reconstructed; the reported correspondences are retained without recalculation.",
+            "locator": "Sections 2.6–2.7, p. 754; corresponding-titer statements in Sections 3.4–3.5, pp. 759–760",
+            "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+          },
+          {
+            "reference": "https://doi.org/10.3390/biomass4030042",
+            "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+            "claim": "Figure 4 plots flask biomass and lipid concentrations after 4 d; its visible error bars are not selected DHA-titer uncertainty. Figure 5 plots reactor biomass and lipid time series, not a DHA time series. The selected DHA statements provide no numerical dispersion or explicit biological replicate count. Supplementary Table S2 compares flask fatty-acid compositions; Table S3 compares reactor composition with two commercial algae oils, which are not additional cultivated PLU-D replicates.",
+            "locator": "Actual Figures 4–5 and captions, pp. 759–760; actual supplementary Tables S2–S3, supplement pp. 8–9",
+            "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+          }
+        ]
+      },
+      "sampling_context": "After 4 d in the selected 22.5YE-90G flask arm; no numeric DHA-titer uncertainty or explicit biological replicate count."
+    },
+    {
+      "measurement_id": "plud-fedbatch-bioreactor-dha-titer",
+      "condition_id": "plud-fedbatch-bioreactor",
+      "endpoint": "TITER",
+      "name": "Source-reported DHA concentration from lipid composition",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "36.2",
+        "qualifier": "REPORTED",
+        "value": 36.2,
+        "unit": "g/L",
+        "basis": "DHA mass per culture volume as explicitly reported by correspondence between extracted-lipid concentration and DHA fatty-acid composition; source-reported calculation, not recalculated here. Full analytical recovery and normalization are not independently reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/biomass4030042",
+            "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+            "claim": "Section 3.5 specifies fatty-acid composition analysis after 84 h and reports 38.7% DHA, corresponding to 36.2 g/L DHA in the 2 L fermenter. The paper’s own row in Table 1 lists 84 h and 36.2 g/L. This is the source-reported concentration calculation based on extracted lipid composition, not a new calculation or a model prediction. The separate harvest at 93 h and method statement about feed after 94 h are not its sampling clock.",
+            "locator": "Section 3.5 after actual Figure 5, p. 760; actual Table 1, Schizochytrium sp. PLU-D / This study row, p. 761; supplementary Table S3, supplement p. 9",
+            "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+          },
+          {
+            "reference": "https://doi.org/10.3390/biomass4030042",
+            "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+            "claim": "The method pellets cells from culture, enzymatically hydrolyses the pellet, repeatedly extracts lipids with hexane and weighs the extracted lipids. Extracted lipid is derivatized to fatty-acid methyl esters for GC-MS/FID analysis using FAME standards. The reported DHA concentrations are linked by the authors to the extracted lipid concentration and DHA composition. Complete recovery, response-factor and composition-to-culture normalization calculations are not independently reconstructed; the reported correspondences are retained without recalculation.",
+            "locator": "Sections 2.6–2.7, p. 754; corresponding-titer statements in Sections 3.4–3.5, pp. 759–760",
+            "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+          },
+          {
+            "reference": "https://doi.org/10.3390/biomass4030042",
+            "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+            "claim": "Figure 4 plots flask biomass and lipid concentrations after 4 d; its visible error bars are not selected DHA-titer uncertainty. Figure 5 plots reactor biomass and lipid time series, not a DHA time series. The selected DHA statements provide no numerical dispersion or explicit biological replicate count. Supplementary Table S2 compares flask fatty-acid compositions; Table S3 compares reactor composition with two commercial algae oils, which are not additional cultivated PLU-D replicates.",
+            "locator": "Actual Figures 4–5 and captions, pp. 759–760; actual supplementary Tables S2–S3, supplement pp. 8–9",
+            "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+          }
+        ]
+      },
+      "sampling_context": "After 84 h of fed-batch fermentation, explicitly stated for composition analysis and in Table 1. Separate 93 h harvest and 94 h feed statements are not this sampling time; no selected DHA-titer dispersion or explicit biological replicate count."
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "limitations": [
+    "The source-reported isolate label and genus-level identity are preserved. OP763747.1 is an 18S sequence accession, not a verified strain-collection identifier or species mapping.",
+    "The flask capacity and initial medium are distinct; reactor designation, initial medium and inoculum are separate. No working or final broth volume is manufactured by addition or feed reconstruction.",
+    "Both DHA titers are transcribed source-reported correspondences to lipid concentration/composition. No new product, unit conversion, yield, ratio or predicted value is calculated. Analytical recovery and full normalization are unresolved.",
+    "The flask endpoint is after 4 d; reactor DHA analysis is after 84 h. Reactor harvest at 93 h and method feed statement after 94 h remain distinct and their chronology is not reconciled.",
+    "Medium concentrations, nutrient feeding, pH and agitation differ. Similar fatty-acid profiles and a shared source C-N ratio do not establish matched DHA titer comparability; no comparison object is added.",
+    "The 5.9-fold statement is a flask-medium contrast. Figures 4/5 show biomass and lipid, not selected DHA uncertainty or DHA time series. No biological replicate count or numeric selected DHA dispersion is established.",
+    "Supplementary Table S3 includes commercial oil composition references, not extra PLU-D cultivation arms. Other strains and literature rows in Table 1 are not curated as evidence for PLU-D.",
+    "Primary methods, selected Results and actual Figures 4/5, Table 1 own row and supplementary Tables S2/S3 were read. Full external protocols, raw chromatograms, recovery calculations, complete phylogeny and external taxonomy are not independently verified."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/biomass4030042",
+      "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+      "claim": "The authors identify the isolate as Schizochytrium sp. PLU-D from decaying mangrove material at Pulau Ubin, Singapore. Section 3.1 assigns OP763747.1 as its 18S rRNA sequence accession. The reported genus-level identity and isolate label are preserved; the sequence accession is not treated as a collection strain identifier or independently verified taxonomic mapping.",
+      "locator": "Sections 2.1 and 3.1, pp. 752–753 and 755",
+      "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+    },
+    {
+      "reference": "https://doi.org/10.3390/biomass4030042",
+      "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+      "claim": "Section 2.8 explicitly uses a 250 mL baffled flask with 50 mL of medium for glucose and yeast-extract optimization. The selected 22.5YE-90G arm follows the same flask culture conditions: 28 °C, 150 rpm, pH 6.0 and 4 d. Flask capacity and initial medium amount are distinct; no inoculum or final culture volume is supplied for this selected arm.",
+      "locator": "Section 2.8, p. 754; Section 3.4 and actual Figure 4 caption, p. 759",
+      "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+    },
+    {
+      "reference": "https://doi.org/10.3390/biomass4030042",
+      "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+      "claim": "Sections 2.9 and 3.5 identify a 2 L Biostat B bioreactor/fermenter. The method separately transfers 70 mL of preculture into 700 mL of fermentation medium. The 2 L designation is retained without claiming that it is the liquid working volume. Neither the two reported liquids nor earlier seed-culture volumes are added to create an unreported actual fill.",
+      "locator": "Section 2.9, pp. 754–755; Section 3.5, p. 759; actual Figure 5 caption, p. 760",
+      "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+    },
+    {
+      "reference": "https://doi.org/10.3390/biomass4030042",
+      "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+      "claim": "The selected flask arm contains 22.5 g/L yeast extract, 90 g/L glucose and 20 g/L sea salts at pH 6.0. The reactor starts with 50 g/L yeast extract and 200 g/L glucose plus separately listed salts, trace elements and vitamins; its feed contains 100 g/L yeast extract and 400 g/L glucose. Reactor pH is controlled at 7.0, temperature at 28 °C and agitation at 700 rpm. Common source C-N ratio wording does not establish identical concentrations, nutrient histories or operating conditions.",
+      "locator": "Sections 2.8–2.9, pp. 754–755; Sections 3.4–3.5, pp. 759–760",
+      "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+    },
+    {
+      "reference": "https://doi.org/10.3390/biomass4030042",
+      "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+      "claim": "For the selected 22.5YE-90G flask arm, Section 3.4 reports 27.0 g/L extracted lipid and 43.5% DHA composition, then explicitly states the corresponding DHA titer as 11.7 g/L. The value is transcribed as a source-reported calculation based on lipid concentration and composition, without recomputing their product. Its 5.9-fold statement compares this flask medium with the separate GY flask medium, not with the reactor.",
+      "locator": "Section 3.4 below Figure 4, p. 759; supplementary Table S2, supplement p. 8",
+      "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+    },
+    {
+      "reference": "https://doi.org/10.3390/biomass4030042",
+      "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+      "claim": "Section 3.5 specifies fatty-acid composition analysis after 84 h and reports 38.7% DHA, corresponding to 36.2 g/L DHA in the 2 L fermenter. The paper’s own row in Table 1 lists 84 h and 36.2 g/L. This is the source-reported concentration calculation based on extracted lipid composition, not a new calculation or a model prediction. The separate harvest at 93 h and method statement about feed after 94 h are not its sampling clock.",
+      "locator": "Section 3.5 after actual Figure 5, p. 760; actual Table 1, Schizochytrium sp. PLU-D / This study row, p. 761; supplementary Table S3, supplement p. 9",
+      "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+    },
+    {
+      "reference": "https://doi.org/10.3390/biomass4030042",
+      "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+      "claim": "The method pellets cells from culture, enzymatically hydrolyses the pellet, repeatedly extracts lipids with hexane and weighs the extracted lipids. Extracted lipid is derivatized to fatty-acid methyl esters for GC-MS/FID analysis using FAME standards. The reported DHA concentrations are linked by the authors to the extracted lipid concentration and DHA composition. Complete recovery, response-factor and composition-to-culture normalization calculations are not independently reconstructed; the reported correspondences are retained without recalculation.",
+      "locator": "Sections 2.6–2.7, p. 754; corresponding-titer statements in Sections 3.4–3.5, pp. 759–760",
+      "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+    },
+    {
+      "reference": "https://doi.org/10.3390/biomass4030042",
+      "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+      "claim": "Figure 4 plots flask biomass and lipid concentrations after 4 d; its visible error bars are not selected DHA-titer uncertainty. Figure 5 plots reactor biomass and lipid time series, not a DHA time series. The selected DHA statements provide no numerical dispersion or explicit biological replicate count. Supplementary Table S2 compares flask fatty-acid compositions; Table S3 compares reactor composition with two commercial algae oils, which are not additional cultivated PLU-D replicates.",
+      "locator": "Actual Figures 4–5 and captions, pp. 759–760; actual supplementary Tables S2–S3, supplement pp. 8–9",
+      "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+    },
+    {
+      "reference": "https://doi.org/10.3390/biomass4030042",
+      "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+      "claim": "The source explicitly presents fed-batch fermentation as scale-up and describes its fatty-acid profile as similar to the selected shake-flask profile. It does not supply an explicit matched cross-scale test or comparison of the two selected DHA concentration endpoints. Distinct medium concentrations, feeding, pH, agitation and 4 d versus 84 h clocks remain visible. This record therefore retains two actual cultivation contexts with no DHA titer comparison object.",
+      "locator": "Section 3.5, pp. 759–760; Methods Sections 2.8–2.9, pp. 754–755",
+      "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+    },
+    {
+      "reference": "https://doi.org/10.3390/biomass4030042",
+      "title": "Kua et al. (2024). Microalgae Isolated from Singapore Mangrove Habitat as Promising Microorganisms for the Sustainable Production of Omega-3 Docosahexaenoic Acid",
+      "claim": "The method states that 500 mL of feed solution was fed after 94 h, whereas Results describes harvest after 93 h and selects DHA analysis at 84 h. These statements are retained as separate source contexts, without reconciling the chronology, assigning a feed total at 84 h, or calculating final broth volume.",
+      "locator": "Section 2.9, p. 755; Section 3.5, p. 760",
+      "source_license": "CC BY 4.0; original article p. 751 explicitly links https://creativecommons.org/licenses/by/4.0/. Publisher-linked supplementary PDF has no separate notice identified."
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "No verified external strain-collection identifier or taxonomy mapping established."
+    },
+    {
+      "scope": "volumes",
+      "reason": "Actual working and final broth amounts are not independently reported for the selected endpoint."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Full composition-to-culture normalization, recovery, selected endpoint replicate hierarchy and dispersion remain unresolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Cross-scale DHA concentration comparability is not established by the source profile-similarity statement; media, operation and clocks differ."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only external PISCES resource established."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T18:16:41Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Add cultivation-scale evidence for source-reported Schizochytrium sp. PLU-D",
+      "history_file": "history/records/schizochytrium-sp-plu-d-dha-scale-context/2026-12-13T181641Z-codex-researcher-436849.yaml"
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+{
+  "id": "ScaleupMech:saccharomyces-cerevisiae-cenpk1137d-biomass-yield-experimental-scale-down",
+  "name": "Saccharomyces cerevisiae CEN.PK 113-7D biomass yield in physical famine scale-down",
+  "record_kind": "SCALE_DOWN_MODEL",
+  "description": "Physical laboratory scale-down evaluation of source-reported biomass yield in reference RS and adapted DS phases of the same three CEN.PK 113-7D chemostat cultivations. The native scale-down record class contains an OBSERVED_CULTURE baseline and a SCALE_DOWN_EXPERIMENT phase. Table 2 reports 0.494 ± 0.005 and 0.498 ± 0.002 gDMB·gglucose−1, with an unchanged, nonsignificant yield comparison. The 22 m³ industrial context and simulated lifeline are not observed manufacturing outcomes.",
+  "organism": {
+    "reported_name": "Saccharomyces cerevisiae",
+    "strain_label": "CEN.PK 113-7D",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/metabo12030263",
+        "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+        "claim": "The study uses the haploid, prototrophic Saccharomyces cerevisiae strain CEN.PK 113-7D supplied by Royal DSM N.V. The three biological cultivations include the reference and later adapted phases of this same reported strain. No other genotype, collection accession or identity equivalence with an industrial reference strain is inferred.",
+        "locator": "Section 4.1 Strain, Precultures and Medium, first paragraph, PDF p. 14; Section 2.2 Process and Phenotypic Characterization, first paragraph, p. 4",
+        "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Carbon-limited aerobic chemostat cultivation followed by controlled feed interruptions to represent industrially relevant famine exposure. The retained endpoint is the authors’ dry-biomass yield on glucose. The intermediate single-stimulus response, respiratory changes, metabolite dynamics and future model development remain distinct.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/metabo12030263",
+        "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+        "claim": "The study uses the haploid, prototrophic Saccharomyces cerevisiae strain CEN.PK 113-7D supplied by Royal DSM N.V. The three biological cultivations include the reference and later adapted phases of this same reported strain. No other genotype, collection accession or identity equivalence with an industrial reference strain is inferred.",
+        "locator": "Section 4.1 Strain, Precultures and Medium, first paragraph, PDF p. 14; Section 2.2 Process and Phenotypic Characterization, first paragraph, p. 4",
+        "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+      },
+      {
+        "reference": "https://doi.org/10.3390/metabo12030263",
+        "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+        "claim": "Three biological chemostat cultivations each contain sequential phases: RS after five residence times with constant off-gas signals; a single 2 min feed interruption followed by up to six hours of response monitoring; then repeated 2 min feed-off and 7 min feed-on cycles, with DS sampled after five residence times under that intermittent regime. RS and DS are retained as baseline and adapted phases of the same cultivation series. The isolated first disturbance and its transient samples are not extra yield conditions in this record.",
+        "locator": "Section 2.2 Process and Phenotypic Characterization, first paragraph, PDF p. 4; Section 4.3 Stimulus-Response Experiment, sole paragraph, p. 15",
+        "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+      },
+      {
+        "reference": "https://doi.org/10.3390/metabo12030263",
+        "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+        "claim": "The physical intermittent-feed experiment represents laboratory exposure to industrially relevant glucose limitation–starvation–limitation transitions. The Introduction cites a 22 m³ research fed-batch setting as industrial context. Figure 2a is an exemplary simulated cell lifeline from work attributed to Sarkizi et al.; it is not a new industrial cultivation or a measured yield. The source also identifies deviations between simulated and experimental glucose depletion, so complete industrial hydrodynamic or kinetic equivalence is not established. No industrial condition or industrial yield is instantiated here.",
+        "locator": "Introduction final paragraph on PDF p. 2; Section 2.1 Hyperbolic Kinetics Overestimate Starvation Regimes in Industrial-Scale Simulations, pp. 3–4; actual Figure 2a and caption, p. 4; Discussion Section 3.1, pp. 11–12",
+        "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+      },
+      {
+        "reference": "https://doi.org/10.3390/metabo12030263",
+        "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+        "claim": "Table 2 defines YDMB/glucose in gDMB·gglucose−1, where DMB is dry matter of biomass. These are the authors’ reported biomass-to-glucose yield calculations from physical cultivations. Section 4.6 determines DMB by dry filter-weight difference normalized to sampled culture volume, using triplicated 5 mL analytical samples. Section 4.7 measures extracellular glucose with an enzymatic UV assay. The reported table ratio is retained without deriving a new equation, recalculating it from dilution or uptake rates, or substituting a yield denominator for a different endpoint.",
+        "locator": "Table 2 YDMB/glucose row, dimension column and footnote, PDF p. 5; Section 4.6 Dry Matter of Biomass Determination and Section 4.7 Extracellular Metabolite Quantification, p. 16",
+        "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+      },
+      {
+        "reference": "https://doi.org/10.3390/metabo12030263",
+        "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+        "claim": "The source explicitly compares RS and DS biomass yield and describes it as unchanged. The selected Table 2 row marks change as n.s. and Welch-test p-value >0.05. Discussion likewise says adapted cells maintained the same biomass/substrate yield while respiratory activity rose. This supports the source-qualified yield comparison; it does not establish an equivalence margin, identical numerical values, unchanged respiration or absence of all scale-down effects.",
+        "locator": "Section 2.2 paragraph beginning The phenotypic characterizations, PDF p. 5; actual Table 2 YDMB/glucose row and footnote, p. 5; Section 3.2 Exposure to Starvation Revealed Different Tactics of Reserve Management, first paragraph, p. 12",
+        "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "cenpk1137d-reference-rs",
+      "name": "Reference steady-state phase RS",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Baseline phase of each of three actual laboratory chemostat runs. Reference samples were taken after five residence times with constant off-gas signals under continuous feed. The nominal 0.1 h−1 dilution setting and common reactor controls are source protocol context. Startup volumes below refer to the batch initiation before RS, not a distinct steady-state inoculation.",
+      "medium": {
+        "summary": "Adjusted Verduyn medium designed for carbon-limited chemostat cultivation with 22.5 g·L−1 glucose; full source formulation in Section 4.1. Medium concentration is separate from dynamic residual broth glucose.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/metabo12030263",
+            "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+            "claim": "The laboratory process uses the adjusted Verduyn formulation in Section 4.1, designed for carbon-limited chemostat growth with 22.5 g·L−1 glucose. The source gives the remaining salts, trace elements and vitamins. This is a medium-formulation concentration, not an observed residual broth glucose concentration. The same cultivation proceeds from continuous to intermittent supply; no new DS medium formulation is introduced.",
+            "locator": "Section 4.1 Strain, Precultures and Medium, p. 14; Sections 4.2–4.3, p. 15",
+            "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Common laboratory bioreactor",
+          "quantity": {
+            "reported_value": "3",
+            "qualifier": "REPORTED",
+            "value": 3,
+            "unit": "l",
+            "basis": "Reported benchtop vessel size; lowercase source unit l is retained. This apparatus is shared by sequential RS and DS phases within each biological cultivation.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/metabo12030263",
+                "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+                "claim": "The actual experiments use a source-labelled 3 l stainless-steel benchtop bioreactor with explicitly reported 1.7 L working volume. The lowercase l in the vessel label and uppercase L in the working-volume label are preserved. These are the common laboratory apparatus and operating volume for sequential phases within each cultivation, not two independently operated scales or a measured industrial culture.",
+                "locator": "Section 4.2 Bioreactor and Chemostat Setup, first paragraph, actual original PDF p. 15",
+                "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "component": "Common laboratory culture compartment",
+          "quantity": {
+            "reported_value": "1.7",
+            "qualifier": "REPORTED",
+            "value": 1.7,
+            "unit": "L",
+            "basis": "Explicit common laboratory working volume; not a newly summed startup amount, measured final broth volume or industrial reference volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/metabo12030263",
+                "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+                "claim": "The actual experiments use a source-labelled 3 l stainless-steel benchtop bioreactor with explicitly reported 1.7 L working volume. The lowercase l in the vessel label and uppercase L in the working-volume label are preserved. These are the common laboratory apparatus and operating volume for sequential phases within each cultivation, not two independently operated scales or a measured industrial culture.",
+                "locator": "Section 4.2 Bioreactor and Chemostat Setup, first paragraph, actual original PDF p. 15",
+                "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "component": "Common process startup before RS",
+          "quantity": {
+            "reported_value": "1.6",
+            "qualifier": "REPORTED",
+            "value": 1.6,
+            "unit": "L",
+            "basis": "Explicit adjusted Verduyn medium amount at the initial batch startup of each cultivation, before the transition to chemostat and RS sampling.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/metabo12030263",
+                "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+                "claim": "Each process starts in batch mode by inoculating 1.6 L adjusted Verduyn medium with 0.1 L overnight shake-flask culture, then switches to chemostat operation after glucose depletion. These are explicitly reported initial-medium and inoculum amounts for the common process startup preceding RS. They are not a new inoculation at the later DS phase, and their sum is not used to manufacture the independently stated working volume.",
+                "locator": "Section 4.2 Bioreactor and Chemostat Setup, second paragraph, actual original PDF p. 15",
+                "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "component": "Common process startup before RS",
+          "quantity": {
+            "reported_value": "0.1",
+            "qualifier": "REPORTED",
+            "value": 0.1,
+            "unit": "L",
+            "basis": "Explicit overnight shake-flask culture inoculum at common process startup. No new inoculum is assigned to the subsequent DS phase.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/metabo12030263",
+                "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+                "claim": "Each process starts in batch mode by inoculating 1.6 L adjusted Verduyn medium with 0.1 L overnight shake-flask culture, then switches to chemostat operation after glucose depletion. These are explicitly reported initial-medium and inoculum amounts for the common process startup preceding RS. They are not a new inoculation at the later DS phase, and their sum is not used to manufacture the independently stated working volume.",
+                "locator": "Section 4.2 Bioreactor and Chemostat Setup, second paragraph, actual original PDF p. 15",
+                "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+              }
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "The study uses the haploid, prototrophic Saccharomyces cerevisiae strain CEN.PK 113-7D supplied by Royal DSM N.V. The three biological cultivations include the reference and later adapted phases of this same reported strain. No other genotype, collection accession or identity equivalence with an industrial reference strain is inferred.",
+          "locator": "Section 4.1 Strain, Precultures and Medium, first paragraph, PDF p. 14; Section 2.2 Process and Phenotypic Characterization, first paragraph, p. 4",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        },
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "Three biological chemostat cultivations each contain sequential phases: RS after five residence times with constant off-gas signals; a single 2 min feed interruption followed by up to six hours of response monitoring; then repeated 2 min feed-off and 7 min feed-on cycles, with DS sampled after five residence times under that intermittent regime. RS and DS are retained as baseline and adapted phases of the same cultivation series. The isolated first disturbance and its transient samples are not extra yield conditions in this record.",
+          "locator": "Section 2.2 Process and Phenotypic Characterization, first paragraph, PDF p. 4; Section 4.3 Stimulus-Response Experiment, sole paragraph, p. 15",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        },
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "The common reactor protocol reports 30 °C, pH controlled at 5.00 using 2 M KOH, overpressure 0.3 bar, ambient air 0.8 Nl·min−1 and 800 rpm, with two Rushton-type impellers and four baffles. The reference chemostat feed is 2.83 mL·min−1 at the stated dilution-rate setting of 0.1 h−1; harvest is controlled by reactor mass balance. During intermittent operation the feed-on rate is 3.64 mL·min−1 to maintain the stated average dilution rate. These are source protocol settings, not newly calculated rates or a claim that measured instantaneous dilution and glucose exposure are identical between phases.",
+          "locator": "Section 4.2 Bioreactor and Chemostat Setup, both paragraphs; Section 4.3 Stimulus-Response Experiment, sole paragraph, PDF p. 15",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        },
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "Each process starts in batch mode by inoculating 1.6 L adjusted Verduyn medium with 0.1 L overnight shake-flask culture, then switches to chemostat operation after glucose depletion. These are explicitly reported initial-medium and inoculum amounts for the common process startup preceding RS. They are not a new inoculation at the later DS phase, and their sum is not used to manufacture the independently stated working volume.",
+          "locator": "Section 4.2 Bioreactor and Chemostat Setup, second paragraph, actual original PDF p. 15",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        },
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "Table 2 reports YDMB/glucose 0.494 ± 0.005 for Steady-State RS and 0.498 ± 0.002 for Steady-State DS, in gDMB·gglucose−1. Its footnote defines mean ± standard deviation of three biological replicates. Neither yield entry is starred. The separate footnote assigning averaging over one 9 min perturbation cycle applies to starred parameters and is not imposed on the unstarred yield entries. The exact within-cycle sampling or aggregation window for the DS yield is not separately assigned.",
+          "locator": "Actual Table 2, YDMB/glucose row, both steady-state columns, dimension and full footnote, original PDF p. 5",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        }
+      ]
+    },
+    {
+      "condition_id": "cenpk1137d-adapted-ds",
+      "name": "Adapted dynamic steady-state phase DS",
+      "kind": "SCALE_DOWN_EXPERIMENT",
+      "description": "Physical laboratory scale-down phase later in the same three cultivation runs, following the isolated initial starvation response. Feed alternates 2 min off and 7 min on; the feed-on rate is adjusted to maintain the source average dilution-rate setting. DS is sampled after five residence times in that intermittent regime. This is an actual experimental culture phase, not a modeled industrial condition.",
+      "medium": {
+        "summary": "Adjusted Verduyn medium designed for carbon-limited chemostat cultivation with 22.5 g·L−1 glucose; full source formulation in Section 4.1. Medium concentration is separate from dynamic residual broth glucose.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/metabo12030263",
+            "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+            "claim": "The laboratory process uses the adjusted Verduyn formulation in Section 4.1, designed for carbon-limited chemostat growth with 22.5 g·L−1 glucose. The source gives the remaining salts, trace elements and vitamins. This is a medium-formulation concentration, not an observed residual broth glucose concentration. The same cultivation proceeds from continuous to intermittent supply; no new DS medium formulation is introduced.",
+            "locator": "Section 4.1 Strain, Precultures and Medium, p. 14; Sections 4.2–4.3, p. 15",
+            "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Common laboratory bioreactor",
+          "quantity": {
+            "reported_value": "3",
+            "qualifier": "REPORTED",
+            "value": 3,
+            "unit": "l",
+            "basis": "Reported benchtop vessel size; lowercase source unit l is retained. This apparatus is shared by sequential RS and DS phases within each biological cultivation.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/metabo12030263",
+                "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+                "claim": "The actual experiments use a source-labelled 3 l stainless-steel benchtop bioreactor with explicitly reported 1.7 L working volume. The lowercase l in the vessel label and uppercase L in the working-volume label are preserved. These are the common laboratory apparatus and operating volume for sequential phases within each cultivation, not two independently operated scales or a measured industrial culture.",
+                "locator": "Section 4.2 Bioreactor and Chemostat Setup, first paragraph, actual original PDF p. 15",
+                "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "component": "Common laboratory culture compartment",
+          "quantity": {
+            "reported_value": "1.7",
+            "qualifier": "REPORTED",
+            "value": 1.7,
+            "unit": "L",
+            "basis": "Explicit common laboratory working volume; not a newly summed startup amount, measured final broth volume or industrial reference volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/metabo12030263",
+                "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+                "claim": "The actual experiments use a source-labelled 3 l stainless-steel benchtop bioreactor with explicitly reported 1.7 L working volume. The lowercase l in the vessel label and uppercase L in the working-volume label are preserved. These are the common laboratory apparatus and operating volume for sequential phases within each cultivation, not two independently operated scales or a measured industrial culture.",
+                "locator": "Section 4.2 Bioreactor and Chemostat Setup, first paragraph, actual original PDF p. 15",
+                "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+              }
+            ]
+          }
+        }
+      ],
+      "scale_down_target": {
+        "summary": "Industrially relevant glucose limitation–starvation–limitation exposure represented by physical intermittent feeding in the laboratory. The cited 22 m³ setting and Figure 2a simulated lifeline provide target context, not an observed industrial yield or demonstrated one-to-one reactor equivalence.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/metabo12030263",
+            "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+            "claim": "The physical intermittent-feed experiment represents laboratory exposure to industrially relevant glucose limitation–starvation–limitation transitions. The Introduction cites a 22 m³ research fed-batch setting as industrial context. Figure 2a is an exemplary simulated cell lifeline from work attributed to Sarkizi et al.; it is not a new industrial cultivation or a measured yield. The source also identifies deviations between simulated and experimental glucose depletion, so complete industrial hydrodynamic or kinetic equivalence is not established. No industrial condition or industrial yield is instantiated here.",
+            "locator": "Introduction final paragraph on PDF p. 2; Section 2.1 Hyperbolic Kinetics Overestimate Starvation Regimes in Industrial-Scale Simulations, pp. 3–4; actual Figure 2a and caption, p. 4; Discussion Section 3.1, pp. 11–12",
+            "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+          },
+          {
+            "reference": "https://doi.org/10.3390/metabo12030263",
+            "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+            "claim": "Actual Figure 2 distinguishes simulation from experiment. Panel a is a simulated industrial cell trajectory. Panel b overlays red glucose observations with a black simulated curve; its caption assigns means ± SD of six biological replicates to merged adapted and non-adapted glucose trends. This pooled figure scope is distinct from the Table 2 biomass-yield means of three biological replicates. Neither plotted glucose values nor a simulated curve is used to compute or replace either retained yield.",
+            "locator": "Actual Figure 2a–b, data-source legend, axes and full caption, original PDF p. 4; Table 2 footnote, p. 5",
+            "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "The study uses the haploid, prototrophic Saccharomyces cerevisiae strain CEN.PK 113-7D supplied by Royal DSM N.V. The three biological cultivations include the reference and later adapted phases of this same reported strain. No other genotype, collection accession or identity equivalence with an industrial reference strain is inferred.",
+          "locator": "Section 4.1 Strain, Precultures and Medium, first paragraph, PDF p. 14; Section 2.2 Process and Phenotypic Characterization, first paragraph, p. 4",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        },
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "Three biological chemostat cultivations each contain sequential phases: RS after five residence times with constant off-gas signals; a single 2 min feed interruption followed by up to six hours of response monitoring; then repeated 2 min feed-off and 7 min feed-on cycles, with DS sampled after five residence times under that intermittent regime. RS and DS are retained as baseline and adapted phases of the same cultivation series. The isolated first disturbance and its transient samples are not extra yield conditions in this record.",
+          "locator": "Section 2.2 Process and Phenotypic Characterization, first paragraph, PDF p. 4; Section 4.3 Stimulus-Response Experiment, sole paragraph, p. 15",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        },
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "The common reactor protocol reports 30 °C, pH controlled at 5.00 using 2 M KOH, overpressure 0.3 bar, ambient air 0.8 Nl·min−1 and 800 rpm, with two Rushton-type impellers and four baffles. The reference chemostat feed is 2.83 mL·min−1 at the stated dilution-rate setting of 0.1 h−1; harvest is controlled by reactor mass balance. During intermittent operation the feed-on rate is 3.64 mL·min−1 to maintain the stated average dilution rate. These are source protocol settings, not newly calculated rates or a claim that measured instantaneous dilution and glucose exposure are identical between phases.",
+          "locator": "Section 4.2 Bioreactor and Chemostat Setup, both paragraphs; Section 4.3 Stimulus-Response Experiment, sole paragraph, PDF p. 15",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        },
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "The physical intermittent-feed experiment represents laboratory exposure to industrially relevant glucose limitation–starvation–limitation transitions. The Introduction cites a 22 m³ research fed-batch setting as industrial context. Figure 2a is an exemplary simulated cell lifeline from work attributed to Sarkizi et al.; it is not a new industrial cultivation or a measured yield. The source also identifies deviations between simulated and experimental glucose depletion, so complete industrial hydrodynamic or kinetic equivalence is not established. No industrial condition or industrial yield is instantiated here.",
+          "locator": "Introduction final paragraph on PDF p. 2; Section 2.1 Hyperbolic Kinetics Overestimate Starvation Regimes in Industrial-Scale Simulations, pp. 3–4; actual Figure 2a and caption, p. 4; Discussion Section 3.1, pp. 11–12",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        },
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "Actual Figure 2 distinguishes simulation from experiment. Panel a is a simulated industrial cell trajectory. Panel b overlays red glucose observations with a black simulated curve; its caption assigns means ± SD of six biological replicates to merged adapted and non-adapted glucose trends. This pooled figure scope is distinct from the Table 2 biomass-yield means of three biological replicates. Neither plotted glucose values nor a simulated curve is used to compute or replace either retained yield.",
+          "locator": "Actual Figure 2a–b, data-source legend, axes and full caption, original PDF p. 4; Table 2 footnote, p. 5",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        },
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "Table 2 reports YDMB/glucose 0.494 ± 0.005 for Steady-State RS and 0.498 ± 0.002 for Steady-State DS, in gDMB·gglucose−1. Its footnote defines mean ± standard deviation of three biological replicates. Neither yield entry is starred. The separate footnote assigning averaging over one 9 min perturbation cycle applies to starred parameters and is not imposed on the unstarred yield entries. The exact within-cycle sampling or aggregation window for the DS yield is not separately assigned.",
+          "locator": "Actual Table 2, YDMB/glucose row, both steady-state columns, dimension and full footnote, original PDF p. 5",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "cenpk1137d-reference-rs-biomass-yield",
+      "condition_id": "cenpk1137d-reference-rs",
+      "endpoint": "YIELD",
+      "name": "Biomass yield on glucose (YDMB/glucose)",
+      "quantity": {
+        "reported_value": "0.494 ± 0.005",
+        "qualifier": "REPORTED",
+        "value": 0.494,
+        "unit": "gDMB·gglucose−1",
+        "basis": "Source-reported dry-biomass-to-glucose yield; DMB means dry matter of biomass. Mean ± SD of three biological replicates. The unit and denominator are supplied by Table 2, not inferred from another endpoint. No numeric recomputation or new uncertainty is performed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/metabo12030263",
+            "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+            "claim": "Table 2 reports YDMB/glucose 0.494 ± 0.005 for Steady-State RS and 0.498 ± 0.002 for Steady-State DS, in gDMB·gglucose−1. Its footnote defines mean ± standard deviation of three biological replicates. Neither yield entry is starred. The separate footnote assigning averaging over one 9 min perturbation cycle applies to starred parameters and is not imposed on the unstarred yield entries. The exact within-cycle sampling or aggregation window for the DS yield is not separately assigned.",
+            "locator": "Actual Table 2, YDMB/glucose row, both steady-state columns, dimension and full footnote, original PDF p. 5",
+            "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+          },
+          {
+            "reference": "https://doi.org/10.3390/metabo12030263",
+            "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+            "claim": "Table 2 defines YDMB/glucose in gDMB·gglucose−1, where DMB is dry matter of biomass. These are the authors’ reported biomass-to-glucose yield calculations from physical cultivations. Section 4.6 determines DMB by dry filter-weight difference normalized to sampled culture volume, using triplicated 5 mL analytical samples. Section 4.7 measures extracellular glucose with an enzymatic UV assay. The reported table ratio is retained without deriving a new equation, recalculating it from dilution or uptake rates, or substituting a yield denominator for a different endpoint.",
+            "locator": "Table 2 YDMB/glucose row, dimension column and footnote, PDF p. 5; Section 4.6 Dry Matter of Biomass Determination and Section 4.7 Extracellular Metabolite Quantification, p. 16",
+            "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Reference steady state after five residence times under continuous feed with constant off-gas signals."
+    },
+    {
+      "measurement_id": "cenpk1137d-adapted-ds-biomass-yield",
+      "condition_id": "cenpk1137d-adapted-ds",
+      "endpoint": "YIELD",
+      "name": "Biomass yield on glucose (YDMB/glucose)",
+      "quantity": {
+        "reported_value": "0.498 ± 0.002",
+        "qualifier": "REPORTED",
+        "value": 0.498,
+        "unit": "gDMB·gglucose−1",
+        "basis": "Source-reported dry-biomass-to-glucose yield; DMB means dry matter of biomass. Mean ± SD of three biological replicates. The unit and denominator are supplied by Table 2, not inferred from another endpoint. No numeric recomputation or new uncertainty is performed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/metabo12030263",
+            "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+            "claim": "Table 2 reports YDMB/glucose 0.494 ± 0.005 for Steady-State RS and 0.498 ± 0.002 for Steady-State DS, in gDMB·gglucose−1. Its footnote defines mean ± standard deviation of three biological replicates. Neither yield entry is starred. The separate footnote assigning averaging over one 9 min perturbation cycle applies to starred parameters and is not imposed on the unstarred yield entries. The exact within-cycle sampling or aggregation window for the DS yield is not separately assigned.",
+            "locator": "Actual Table 2, YDMB/glucose row, both steady-state columns, dimension and full footnote, original PDF p. 5",
+            "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+          },
+          {
+            "reference": "https://doi.org/10.3390/metabo12030263",
+            "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+            "claim": "Table 2 defines YDMB/glucose in gDMB·gglucose−1, where DMB is dry matter of biomass. These are the authors’ reported biomass-to-glucose yield calculations from physical cultivations. Section 4.6 determines DMB by dry filter-weight difference normalized to sampled culture volume, using triplicated 5 mL analytical samples. Section 4.7 measures extracellular glucose with an enzymatic UV assay. The reported table ratio is retained without deriving a new equation, recalculating it from dilution or uptake rates, or substituting a yield denominator for a different endpoint.",
+            "locator": "Table 2 YDMB/glucose row, dimension column and footnote, PDF p. 5; Section 4.6 Dry Matter of Biomass Determination and Section 4.7 Extracellular Metabolite Quantification, p. 16",
+            "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Dynamic steady state after five residence times under repeated 2 min feed-off/7 min feed-on cycles, later in the same cultivations. The unstarred yield is not assigned the starred-parameter cycle-averaging footnote; exact within-cycle sampling/aggregation remains unspecified."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "cenpk1137d-rs-to-ds-biomass-yield",
+      "kind": "SCALE_DOWN_EVALUATION",
+      "condition_ids": [
+        "cenpk1137d-reference-rs",
+        "cenpk1137d-adapted-ds"
+      ],
+      "measurement_ids": [
+        "cenpk1137d-reference-rs-biomass-yield",
+        "cenpk1137d-adapted-ds-biomass-yield"
+      ],
+      "endpoint": "YIELD",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The paper explicitly compares reference and adapted biomass yield in the same three biological chemostat cultivation sequences, with the same reported strain, medium formulation, apparatus and yield definition. Table 2 reports n.s. and Welch p > 0.05; Results and Discussion call the yield unchanged. Feed timing and adaptation state differ by design, and RS precedes DS. This is a physical scale-down evaluation at one laboratory scale, not a comparison of two independent vessel scales or an observed industrial validation.",
+      "interpretation": "Preserve the authors’ endpoint-specific nonsignificant comparison without asserting statistical equivalence, identical numbers, unchanged respiration or a new percentage difference. The Table 2 means use three biological replicates; Figure 2 pooled glucose replication and simulated values do not alter that basis.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "The source explicitly compares RS and DS biomass yield and describes it as unchanged. The selected Table 2 row marks change as n.s. and Welch-test p-value >0.05. Discussion likewise says adapted cells maintained the same biomass/substrate yield while respiratory activity rose. This supports the source-qualified yield comparison; it does not establish an equivalence margin, identical numerical values, unchanged respiration or absence of all scale-down effects.",
+          "locator": "Section 2.2 paragraph beginning The phenotypic characterizations, PDF p. 5; actual Table 2 YDMB/glucose row and footnote, p. 5; Section 3.2 Exposure to Starvation Revealed Different Tactics of Reserve Management, first paragraph, p. 12",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        },
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "Table 2 reports YDMB/glucose 0.494 ± 0.005 for Steady-State RS and 0.498 ± 0.002 for Steady-State DS, in gDMB·gglucose−1. Its footnote defines mean ± standard deviation of three biological replicates. Neither yield entry is starred. The separate footnote assigning averaging over one 9 min perturbation cycle applies to starred parameters and is not imposed on the unstarred yield entries. The exact within-cycle sampling or aggregation window for the DS yield is not separately assigned.",
+          "locator": "Actual Table 2, YDMB/glucose row, both steady-state columns, dimension and full footnote, original PDF p. 5",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        },
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "Three biological chemostat cultivations each contain sequential phases: RS after five residence times with constant off-gas signals; a single 2 min feed interruption followed by up to six hours of response monitoring; then repeated 2 min feed-off and 7 min feed-on cycles, with DS sampled after five residence times under that intermittent regime. RS and DS are retained as baseline and adapted phases of the same cultivation series. The isolated first disturbance and its transient samples are not extra yield conditions in this record.",
+          "locator": "Section 2.2 Process and Phenotypic Characterization, first paragraph, PDF p. 4; Section 4.3 Stimulus-Response Experiment, sole paragraph, p. 15",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        },
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "Table 2 defines YDMB/glucose in gDMB·gglucose−1, where DMB is dry matter of biomass. These are the authors’ reported biomass-to-glucose yield calculations from physical cultivations. Section 4.6 determines DMB by dry filter-weight difference normalized to sampled culture volume, using triplicated 5 mL analytical samples. Section 4.7 measures extracellular glucose with an enzymatic UV assay. The reported table ratio is retained without deriving a new equation, recalculating it from dilution or uptake rates, or substituting a yield denominator for a different endpoint.",
+          "locator": "Table 2 YDMB/glucose row, dimension column and footnote, PDF p. 5; Section 4.6 Dry Matter of Biomass Determination and Section 4.7 Extracellular Metabolite Quantification, p. 16",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        },
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "RS precedes DS in the same cultivation sequence. The source discusses approximately ten generations between them and possible selection-related metabolite-pool changes; the process was limited to no more than fifteen residence times. These temporal/adaptation limits are retained without treating the phases as independent randomized cultures. Broader respiratory, ATP-maintenance and intracellular-metabolite responses are different outcomes and are not inferred to be unchanged from the biomass-yield result.",
+          "locator": "Section 4.3 final sentence, PDF p. 15; Section 3.2 second paragraph, p. 12; Section 2.2, Table 2 and following interpretation, p. 5",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        },
+        {
+          "reference": "https://doi.org/10.3390/metabo12030263",
+          "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+          "claim": "Actual Figure 2 distinguishes simulation from experiment. Panel a is a simulated industrial cell trajectory. Panel b overlays red glucose observations with a black simulated curve; its caption assigns means ± SD of six biological replicates to merged adapted and non-adapted glucose trends. This pooled figure scope is distinct from the Table 2 biomass-yield means of three biological replicates. Neither plotted glucose values nor a simulated curve is used to compute or replace either retained yield.",
+          "locator": "Actual Figure 2a–b, data-source legend, axes and full caption, original PDF p. 4; Table 2 footnote, p. 5",
+          "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "CEN.PK 113-7D identity and Royal DSM N.V. supply are article-attributed. No independent collection accession, genotype reassignment or crosswalk to the industrial-reference strain is asserted.",
+    "RS and DS are sequential phases within each of three biological cultivations. Repeated vessel/working-volume entries describe the common apparatus, not six independent fermentations or two physical cultivation scales.",
+    "The source vessel label is 3 l and the explicitly reported working volume is 1.7 L. The 1.6 L medium and 0.1 L inoculum are separate common startup quantities. No volume sum, final broth amount or fresh DS inoculation is inferred.",
+    "The cited 22 m³ industrial setting and Figure 2a lifeline supply scale-down context. They are not a current observed industrial culture, an industrial biomass yield or evidence of strain/process equivalence. No industrial condition is instantiated.",
+    "Figure 2b contains both measured glucose and a simulated curve. Its caption reports six biological replicates as merged adapted/non-adapted trends. Table 2 yield means use three biological replicates; the two replication scopes are not conflated.",
+    "Both yield entries are unstarred. The single 9 min cycle-averaging footnote applies to starred parameters and does not establish the averaging window for the selected yields. Exact DS within-cycle yield sampling or aggregation is not separately supplied.",
+    "YDMB/glucose has an explicit dry-biomass/glucose mass denominator in Table 2. It is retained as REPORTED_CALCULATION from physical cultivation evidence; no yield formula, uptake-rate ratio, conversion or new statistic is reconstructed.",
+    "Mean ± SD and Welch p > 0.05 are source statements. Nonsignificance and unchanged source wording do not establish an equivalence margin or absence of other biological effects; respiratory and ATP-maintenance changes are different endpoints.",
+    "The nominal dilution-rate setting and common controls do not imply identical instantaneous feed or glucose exposure. The intermittent feed-on rate differs by design. Exact glucose profiles are not digitized or used to infer unreported target equivalence.",
+    "The paper discusses approximately ten generations between RS and DS and possible temporal selection effects on metabolite pools. These sequential/adaptation limits remain explicit; no randomized or isolated scale-only causal contrast is asserted.",
+    "The initial isolated disturbance and its 360 min response are contextual phases, not an additional retained yield pair. Preculture amounts, analytical aliquots, off-gas mixing volume, other kinetic rows, intracellular metabolites and industrial projections are excluded from structured quantities.",
+    "SCALE_DOWN_MODEL is the native record-class umbrella; the retained perturbation condition is explicitly SCALE_DOWN_EXPERIMENT and its measured-culture yield is a source-reported calculation, not a simulated result. No PISCES process equivalence or TEA content is included."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/metabo12030263",
+      "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+      "claim": "The study uses the haploid, prototrophic Saccharomyces cerevisiae strain CEN.PK 113-7D supplied by Royal DSM N.V. The three biological cultivations include the reference and later adapted phases of this same reported strain. No other genotype, collection accession or identity equivalence with an industrial reference strain is inferred.",
+      "locator": "Section 4.1 Strain, Precultures and Medium, first paragraph, PDF p. 14; Section 2.2 Process and Phenotypic Characterization, first paragraph, p. 4",
+      "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+    },
+    {
+      "reference": "https://doi.org/10.3390/metabo12030263",
+      "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+      "claim": "The actual experiments use a source-labelled 3 l stainless-steel benchtop bioreactor with explicitly reported 1.7 L working volume. The lowercase l in the vessel label and uppercase L in the working-volume label are preserved. These are the common laboratory apparatus and operating volume for sequential phases within each cultivation, not two independently operated scales or a measured industrial culture.",
+      "locator": "Section 4.2 Bioreactor and Chemostat Setup, first paragraph, actual original PDF p. 15",
+      "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+    },
+    {
+      "reference": "https://doi.org/10.3390/metabo12030263",
+      "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+      "claim": "Each process starts in batch mode by inoculating 1.6 L adjusted Verduyn medium with 0.1 L overnight shake-flask culture, then switches to chemostat operation after glucose depletion. These are explicitly reported initial-medium and inoculum amounts for the common process startup preceding RS. They are not a new inoculation at the later DS phase, and their sum is not used to manufacture the independently stated working volume.",
+      "locator": "Section 4.2 Bioreactor and Chemostat Setup, second paragraph, actual original PDF p. 15",
+      "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+    },
+    {
+      "reference": "https://doi.org/10.3390/metabo12030263",
+      "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+      "claim": "The laboratory process uses the adjusted Verduyn formulation in Section 4.1, designed for carbon-limited chemostat growth with 22.5 g·L−1 glucose. The source gives the remaining salts, trace elements and vitamins. This is a medium-formulation concentration, not an observed residual broth glucose concentration. The same cultivation proceeds from continuous to intermittent supply; no new DS medium formulation is introduced.",
+      "locator": "Section 4.1 Strain, Precultures and Medium, p. 14; Sections 4.2–4.3, p. 15",
+      "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+    },
+    {
+      "reference": "https://doi.org/10.3390/metabo12030263",
+      "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+      "claim": "The common reactor protocol reports 30 °C, pH controlled at 5.00 using 2 M KOH, overpressure 0.3 bar, ambient air 0.8 Nl·min−1 and 800 rpm, with two Rushton-type impellers and four baffles. The reference chemostat feed is 2.83 mL·min−1 at the stated dilution-rate setting of 0.1 h−1; harvest is controlled by reactor mass balance. During intermittent operation the feed-on rate is 3.64 mL·min−1 to maintain the stated average dilution rate. These are source protocol settings, not newly calculated rates or a claim that measured instantaneous dilution and glucose exposure are identical between phases.",
+      "locator": "Section 4.2 Bioreactor and Chemostat Setup, both paragraphs; Section 4.3 Stimulus-Response Experiment, sole paragraph, PDF p. 15",
+      "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+    },
+    {
+      "reference": "https://doi.org/10.3390/metabo12030263",
+      "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+      "claim": "Three biological chemostat cultivations each contain sequential phases: RS after five residence times with constant off-gas signals; a single 2 min feed interruption followed by up to six hours of response monitoring; then repeated 2 min feed-off and 7 min feed-on cycles, with DS sampled after five residence times under that intermittent regime. RS and DS are retained as baseline and adapted phases of the same cultivation series. The isolated first disturbance and its transient samples are not extra yield conditions in this record.",
+      "locator": "Section 2.2 Process and Phenotypic Characterization, first paragraph, PDF p. 4; Section 4.3 Stimulus-Response Experiment, sole paragraph, p. 15",
+      "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+    },
+    {
+      "reference": "https://doi.org/10.3390/metabo12030263",
+      "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+      "claim": "The physical intermittent-feed experiment represents laboratory exposure to industrially relevant glucose limitation–starvation–limitation transitions. The Introduction cites a 22 m³ research fed-batch setting as industrial context. Figure 2a is an exemplary simulated cell lifeline from work attributed to Sarkizi et al.; it is not a new industrial cultivation or a measured yield. The source also identifies deviations between simulated and experimental glucose depletion, so complete industrial hydrodynamic or kinetic equivalence is not established. No industrial condition or industrial yield is instantiated here.",
+      "locator": "Introduction final paragraph on PDF p. 2; Section 2.1 Hyperbolic Kinetics Overestimate Starvation Regimes in Industrial-Scale Simulations, pp. 3–4; actual Figure 2a and caption, p. 4; Discussion Section 3.1, pp. 11–12",
+      "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+    },
+    {
+      "reference": "https://doi.org/10.3390/metabo12030263",
+      "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+      "claim": "Actual Figure 2 distinguishes simulation from experiment. Panel a is a simulated industrial cell trajectory. Panel b overlays red glucose observations with a black simulated curve; its caption assigns means ± SD of six biological replicates to merged adapted and non-adapted glucose trends. This pooled figure scope is distinct from the Table 2 biomass-yield means of three biological replicates. Neither plotted glucose values nor a simulated curve is used to compute or replace either retained yield.",
+      "locator": "Actual Figure 2a–b, data-source legend, axes and full caption, original PDF p. 4; Table 2 footnote, p. 5",
+      "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+    },
+    {
+      "reference": "https://doi.org/10.3390/metabo12030263",
+      "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+      "claim": "Table 2 defines YDMB/glucose in gDMB·gglucose−1, where DMB is dry matter of biomass. These are the authors’ reported biomass-to-glucose yield calculations from physical cultivations. Section 4.6 determines DMB by dry filter-weight difference normalized to sampled culture volume, using triplicated 5 mL analytical samples. Section 4.7 measures extracellular glucose with an enzymatic UV assay. The reported table ratio is retained without deriving a new equation, recalculating it from dilution or uptake rates, or substituting a yield denominator for a different endpoint.",
+      "locator": "Table 2 YDMB/glucose row, dimension column and footnote, PDF p. 5; Section 4.6 Dry Matter of Biomass Determination and Section 4.7 Extracellular Metabolite Quantification, p. 16",
+      "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+    },
+    {
+      "reference": "https://doi.org/10.3390/metabo12030263",
+      "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+      "claim": "Table 2 reports YDMB/glucose 0.494 ± 0.005 for Steady-State RS and 0.498 ± 0.002 for Steady-State DS, in gDMB·gglucose−1. Its footnote defines mean ± standard deviation of three biological replicates. Neither yield entry is starred. The separate footnote assigning averaging over one 9 min perturbation cycle applies to starred parameters and is not imposed on the unstarred yield entries. The exact within-cycle sampling or aggregation window for the DS yield is not separately assigned.",
+      "locator": "Actual Table 2, YDMB/glucose row, both steady-state columns, dimension and full footnote, original PDF p. 5",
+      "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+    },
+    {
+      "reference": "https://doi.org/10.3390/metabo12030263",
+      "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+      "claim": "The source explicitly compares RS and DS biomass yield and describes it as unchanged. The selected Table 2 row marks change as n.s. and Welch-test p-value >0.05. Discussion likewise says adapted cells maintained the same biomass/substrate yield while respiratory activity rose. This supports the source-qualified yield comparison; it does not establish an equivalence margin, identical numerical values, unchanged respiration or absence of all scale-down effects.",
+      "locator": "Section 2.2 paragraph beginning The phenotypic characterizations, PDF p. 5; actual Table 2 YDMB/glucose row and footnote, p. 5; Section 3.2 Exposure to Starvation Revealed Different Tactics of Reserve Management, first paragraph, p. 12",
+      "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+    },
+    {
+      "reference": "https://doi.org/10.3390/metabo12030263",
+      "title": "Minden et al. (2022). Monitoring Intracellular Metabolite Dynamics in Saccharomyces cerevisiae during Industrially Relevant Famine Stimuli",
+      "claim": "RS precedes DS in the same cultivation sequence. The source discusses approximately ten generations between them and possible selection-related metabolite-pool changes; the process was limited to no more than fifteen residence times. These temporal/adaptation limits are retained without treating the phases as independent randomized cultures. Broader respiratory, ATP-maintenance and intracellular-metabolite responses are different outcomes and are not inferred to be unchanged from the biomass-yield result.",
+      "locator": "Section 4.3 final sentence, PDF p. 15; Section 3.2 second paragraph, p. 12; Section 2.2, Table 2 and following interpretation, p. 5",
+      "source_license": "CC BY 4.0; copyright 2022 by the authors; original publisher PDF first-page licence block"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "The reported laboratory strain and supplier are explicit; no additional collection accession or industrial-reference strain crosswalk was independently verified."
+    },
+    {
+      "scope": "volumes",
+      "reason": "Final broth volumes and a separately measured phase-specific liquid trajectory are not supplied for the retained pair. Common working and startup quantities are preserved without computation."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "cenpk1137d-adapted-ds",
+      "reason": "The unstarred Table 2 yield has no separately assigned within-cycle sampling/aggregation window. The starred-parameter averaging footnote and Figure 2 glucose replication do not fill this gap."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source reports nonsignificant yield change within a sequential laboratory perturbation experiment. Equivalence margins, randomized phase order and demonstrated industrial hydrodynamic/strain equivalence are not established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource is attached to this physical scale-down cohort."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T14:26:24Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Curate CEN.PK 113-7D experimental scale-down biomass yield",
+      "history_file": "history/records/saccharomyces-cerevisiae-cenpk1137d-biomass-yield-experimental-scale-down/2026-12-13T142624Z-codex-discover-bacterial-f922bf.yaml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/thraustochytriidae-sp-pku-mn16-dha-scale-transfer.yaml",
+    "slug": "thraustochytriidae-sp-pku-mn16-dha-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T181640Z-codex-review-yanglinensis-f03931",
+    "timestamp": "2026-12-13T18:16:40Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-review-yanglinensis",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add cultivation-scale evidence for source-reported Thraustochytriidae sp. PKU#Mn16",
+      "details": "Scientific input authored under codex-review-yanglinensis attribution and independently reviewed within its retained primary-source scope. Root operates the native writer for integration. The frozen independent report is review-mn16-draft-initial.json and root artifact integration is pku-mn4-mn16-root-private-integration.json. Exact source-reported quantities, volume roles, biological labels and unresolved assay, timing and comparison limits are retained; no new unit conversions or ratios are introduced. Original private inputs and bounded corrections remain preserved. Native structural validation and the later canonical scientific report are separate from primary-source support."
+    }
+  ]
+}

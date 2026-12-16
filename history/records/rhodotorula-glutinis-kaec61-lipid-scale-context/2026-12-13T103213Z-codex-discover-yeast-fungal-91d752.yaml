@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/rhodotorula-glutinis-kaec61-lipid-scale-context.yaml",
+    "slug": "rhodotorula-glutinis-kaec61-lipid-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T103213Z-codex-discover-yeast-fungal-91d752",
+    "timestamp": "2026-12-13T10:32:13Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate KAEC-61 flask and reactor lipid scale context",
+      "details": "Preserve eight source quantities, glucose-flask versus xylose-reactor context, different endpoints and explicit uncertainty, replication and control conflicts. Exclude validation outcomes with unresolved condition attribution."
+    }
+  ]
+}

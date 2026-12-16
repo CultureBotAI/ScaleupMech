@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/tetraselmis-sp-ctp4-industrial-biomass-scale-transfer.yaml",
+    "slug": "tetraselmis-sp-ctp4-industrial-biomass-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T114255Z-codex-discover-bacterial-d7e970",
+    "timestamp": "2026-12-13T11:42:55Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate CTP4 industrial biomass scale transfer",
+      "details": "Preserve source reactor and actual-culture volume literals, source-calculated Total and Max summaries, sequential periods and statistical limits. Root added the separately reported approximate 30-m3 inoculum; independent review verified that addition."
+    }
+  ]
+}

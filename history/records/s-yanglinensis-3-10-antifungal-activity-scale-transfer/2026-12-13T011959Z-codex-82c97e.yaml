@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/s-yanglinensis-3-10-antifungal-activity-scale-transfer.yaml",
+    "slug": "s-yanglinensis-3-10-antifungal-activity-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T011959Z-codex-82c97e",
+    "timestamp": "2026-12-13T01:19:59Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate reported antifungal activity across three fermenter scales",
+      "details": "Read Yang et al. 2024 primary full text, sections 2.1–2.9, 3.5, Figure 4 and conclusion; retain largest-versus-average endpoint and unresolved working-volume limits."
+    }
+  ]
+}

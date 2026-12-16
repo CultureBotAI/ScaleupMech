@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/bacillus-haynesii-acp1-acid-phosphatase-scale-transfer.yaml",
+    "slug": "bacillus-haynesii-acp1-acid-phosphatase-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T094237Z-codex-discover-yeast-fungal-6c96e1",
+    "timestamp": "2026-12-13T09:42:37Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add Bacillus haynesii ACP1 acid-phosphatase scale transfer",
+      "details": "Preserve three observed activity maxima, source-defined vessel and liquid volumes, controlled and uncontrolled pH arms, and explicit assay-unit, timepoint and inoculum limitations without recalculating yields."
+    }
+  ]
+}

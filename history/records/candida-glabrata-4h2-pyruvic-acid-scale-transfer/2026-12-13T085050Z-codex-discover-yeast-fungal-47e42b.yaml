@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/candida-glabrata-4h2-pyruvic-acid-scale-transfer.yaml",
+    "slug": "candida-glabrata-4h2-pyruvic-acid-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T085050Z-codex-discover-yeast-fungal-47e42b",
+    "timestamp": "2026-12-13T08:50:50Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add Candida glabrata 4H2 pyruvic-acid scale transfer",
+      "details": "Curate the open-access Lu et al. primary study with separate nominal and working volumes, seed-medium role, exact Table 3 outcomes, source-calculated metrics and explicit duration, denominator and agitation-timing limits; independently reviewed before creation."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/pleurotus-ostreatus-lgam1123-red-light-eps-scale-transfer.yaml",
+    "slug": "pleurotus-ostreatus-lgam1123-red-light-eps-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T203329Z-codex-discover-yeast-fungal-f16990",
+    "timestamp": "2026-12-13T20:33:29Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add cultivation-scale evidence for source-reported Pleurotus ostreatus LGAM 1123",
+      "details": "Retain source-reported Pleurotus ostreatus LGAM 1123 in red-light flask and stirred-tank cultures, with three distinct volume-role observations and two EPS maxima. The authors describe similar concentrations at different peak times: flask day 17 and tank day 8. Tank timing is attributed to Results 3.4, with S3c only qualitative; the eight-day versus nine-day duration conflict and undefined uncertainty/replicate scope remain explicit. No statistical equivalence, causal volume effect or newly calculated productivity is claimed. Scientific authorship is attributed to codex-discover-yeast-fungal; root operates the native writer. The accepted independent private assessment is review-lgam1123-timing-resolved.json. Native structural validation and later canonical scientific review remain separate."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-sc-lager2-biomass-scale-transfer.yaml",
+    "slug": "saccharomyces-cerevisiae-sc-lager2-biomass-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T123637Z-codex-researcher-263e19",
+    "timestamp": "2026-12-13T12:36:37Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Document the unresolved SC-Lager2 accession isolate label",
+      "details": "Address issue 29 by adding separately sourced NCBI PV582135.1 context and updating the limitation and research gap. Preserve the paper SC-Lager2 label, all nine quantities, existing paper evidence and cultivation comparisons; do not infer a synonym, deposit or taxonomy reassignment."
+    }
+  ]
+}

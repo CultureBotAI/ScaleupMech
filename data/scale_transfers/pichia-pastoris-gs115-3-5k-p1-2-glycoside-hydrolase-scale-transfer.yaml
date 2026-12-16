@@ -1,0 +1,1058 @@
+{
+  "id": "ScaleupMech:pichia-pastoris-gs115-3-5k-p1-2-glycoside-hydrolase-scale-transfer",
+  "name": "Pichia pastoris GS115-3.5K-P1-2 LXYL-P1-2 activity scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Source-reported transfer of optimized actual HCDF across 10-L, 100-L and 1,000-L vessels for intracellular LXYL-P1-2 production. Retain six Table 2 volumetric and biomass enzyme-activity results with their original scaled units, uncertainty and induction times. Vessel, initial working/medium, seed and final broth volumes remain separate; the 1,000-L 112-h activity observation precedes its 136-h harvest.",
+  "organism": {
+    "reported_name": "Pichia pastoris",
+    "strain_label": "GS115-3.5K-P1-2",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/srep18439",
+        "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+        "claim": "The cultivated production host is the engineered Pichia pastoris GS115-3.5K-P1-2, constructed from GS115 (Mut+) for intracellular expression of LXYL-P1-2. The activation sentence and seed subsection use the longer GS115-3.5K-LXYL-P1-2 spelling; this is retained as a source-label variation, not independently resolved as a second strain. Lentinula edodes is the enzyme-gene donor, not the cultured producer. No new taxonomy or culture-collection accession is assigned.",
+        "locator": "Introduction, third paragraph; Methods, Strain, Media and Fermenters, sole paragraph; Fed-batch HCDF, Shaking flask cultivation",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Optimized fed-batch production of an intracellular glycoside hydrolase by the engineered yeast. The selected endpoints are PNP-Xyl assay activities normalized per culture volume or dry-cell mass. Calculated protein masses/rates, SDS-PAGE intensity and separate taxane bioconversion performance are outside this record.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/srep18439",
+        "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+        "claim": "The cultivated production host is the engineered Pichia pastoris GS115-3.5K-P1-2, constructed from GS115 (Mut+) for intracellular expression of LXYL-P1-2. The activation sentence and seed subsection use the longer GS115-3.5K-LXYL-P1-2 spelling; this is retained as a source-label variation, not independently resolved as a second strain. Lentinula edodes is the enzyme-gene donor, not the cultured producer. No new taxonomy or culture-collection accession is assigned.",
+        "locator": "Introduction, third paragraph; Methods, Strain, Media and Fermenters, sole paragraph; Fed-batch HCDF, Shaking flask cultivation",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/srep18439",
+        "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+        "claim": "The source explicitly scales up optimized HCDF from 10 L to 100 L and 1,000 L. Reported common settings are temperature 28~30°C, pH 5, super-atmospheric air pressure 0.10 ± 0.05 MPa without added pure oxygen, biomass-stat methanol feed 0.035 mL/g/h, induction DO 1% and initial induction biomass 100 g/L DCW. For 10/100/1,000 L respectively, source aeration ranges are 2-10/20-100/200-1,000 L/min and agitation ranges are 100-680/50-400/20-280 rpm. The general 5% DO and 75 g/L induction defaults are overridden by these explicitly optimized values.",
+        "locator": "Methods, HCDF Optimization and Scaling Up, second paragraph; Fed-batch HCDF, Methanol fed-batch fermentation (S3); Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/srep18439",
+        "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+        "claim": "LXYL-P1-2 is expressed intracellularly, and the reported activity outputs are normalized per liter (volumetric activity) or per gram of dry-cell biomass (biomass activity). The current assay paragraph uses PNP-Xyl to monitor activity and literally defines one unit through release of one nM p-nitrophenol per minute at 50°C and pH 5. The unusual nM notation is preserved without changing it to nmol. Exact activity-aliquot disruption, extraction or permeabilization is not fully restated; the separate isolation/SDS-PAGE workflow is not assigned to these assay samples.",
+        "locator": "Methods, Biomass Measurement and Enzyme Assay, sole paragraph; Strain, Media and Fermenters; Enzyme Isolation and SDS-PAGE Analysis; Discussion, first paragraph",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/srep18439",
+        "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+        "claim": "Table 2 compares the optimized 10-L, 100-L and 1,000-L cultures. Its volumetric activity column is headed U/L × 10^7 and contains 3.2 ± 0.2, 3.0 ± 0.4 and 4.5 ± 0.3. Its biomass activity column is headed U/g × 10^5 and contains 3.7 ± 0.1, 3.4 ± 0.3 and 4.7 ± 0.5. These are retained as original table-cell literals with scaled unit headings, without expanding central values or uncertainties. Footnotes identify the first two as peak observations and the 1,000-L entries as observations at 112 h, explicitly excepted from the peak-time heading.",
+        "locator": "Table 2, optimized 10-L/100-L/1,000-L rows, Volumetric enzyme activities and Biomass enzyme activities columns, Peak time column and footnotes b-c; original PDF printed page 7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/srep18439",
+        "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+        "claim": "The authors explicitly compare the same engineered producer under optimized HCDF at 10, 100 and 1,000 L. The 100-L activity results are described as slightly lower than the 10-L results with P > 0.05 for each comparison; the selected 1,000-L values at 112 h are described as higher than the smaller-scale results with P < 0.001. These are the authors reported comparisons at different selected induction times. Lack of statistical significance is not equivalence, and assay replication, changed vessel/aeration/agitation ranges and different seed arrangements do not isolate a scale-only cause.",
+        "locator": "Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2; Methods, HCDF Optimization and Scaling Up, second paragraph; Figure 6c caption",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/srep18439",
+        "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+        "claim": "Enzyme mass concentrations and production rates are separately calculated from activity using the source purified-enzyme specific activity of 5 × 10^4 U/mg; they are not independent protein-mass assays. Results gives 898 mg/L for the selected 1,000-L point, while Discussion prints 898 g/L and Figure 5f caption says g/L although its axis says mg/L. These mass/rate quantities and the separate SDS-PAGE arbitrary intensity are excluded rather than silently reconciled or recalculated.",
+        "locator": "Methods, Other Calculations and Statistical Analysis, equations 2-4; Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Discussion, eighth paragraph; actual Figure 5f and caption; Figure 6b",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "gs115-10l-optimized",
+      "name": "GS115-3.5K-P1-2 optimized 10-L HCDF",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Optimized actual 10-L production culture, with selected activity at 176 h of methanol induction. Common reported settings include 28~30°C, pH 5, 0.10 ± 0.05 MPa super-atmospheric pressure without added pure oxygen, induction DO 1%, initial induction DCW 100 g/L and source biomass-stat methanol feed 0.035 mL/g/h. The initial working volume is explicitly 3.5 L; 10% v/v inoculum is not converted to an absolute amount. Aeration and agitation ranges are 2-10 L/min and 100-680 rpm. The separate 10-L second-seed culture for the next scale is not this production observation.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "10",
+            "qualifier": "REPORTED",
+            "value": 10,
+            "unit": "L",
+            "basis": "Explicit equipment size designation, not broth or working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/srep18439",
+                "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+                "claim": "Methods explicitly lists 10-L, 100-L and 1,000-L equipment sizes. These are nominal vessel designations, separate from medium, inoculum, working and final broth quantities. The same paper also describes other production and seed vessels that are not extra members of the selected optimized production comparison.",
+                "locator": "Methods, Strain, Media and Fermenters, final equipment-list sentences; HCDF Optimization and Scaling Up, second paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "3.5",
+            "qualifier": "REPORTED",
+            "value": 3.5,
+            "unit": "L",
+            "basis": "Explicit initial working volume for 10-L HCDF; not a final broth amount or the separate seed-reactor culture.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/srep18439",
+                "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+                "claim": "For 10-L-scale HCDF the source explicitly gives an initial working volume of 3.5 L and inoculum concentration of 10% (v/v). The percentage is not converted into an unreported absolute inoculum. A separate 10-L second-seed vessel is used to prepare the 100-L culture; its seed context is not substituted for the selected optimized 10-L production arm.",
+                "locator": "Methods, Fed-batch HCDF, Glycerol batch fermentation (S1), sole paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source FM22 production medium with 40 g/L glycerol, mineral salts and 4.35 mL/L PTM4. Glycerol fed-batch is followed by methanol induction with source PTM4 supplementation; BMGY is upstream seed medium. Complete details explicitly printed in this source remain distinct from solution details referred to earlier papers.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "The production medium is FM22 with source glycerol and mineral salts plus 4.35 mL/L PTM4; BMGY is seed medium. The glycerol fed-batch solution is 50% glycerol (v/v) with 1.2% PTM4 (v/v), fed at 18 mL/L/h. Methanol induction uses a source 100% methanol solution containing 12 mL/L PTM4. Ammonia solution also supplies nitrogen while controlling pH. Earlier-paper solution/antifoam references are not represented as independently read recipes.",
+            "locator": "Methods, Strain, Media and Fermenters, sole paragraph; Fed-batch HCDF, Glycerol batch fermentation (S1), Glycerol fed-batch fermentation (S2) and Methanol fed-batch fermentation (S3)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The cultivated production host is the engineered Pichia pastoris GS115-3.5K-P1-2, constructed from GS115 (Mut+) for intracellular expression of LXYL-P1-2. The activation sentence and seed subsection use the longer GS115-3.5K-LXYL-P1-2 spelling; this is retained as a source-label variation, not independently resolved as a second strain. Lentinula edodes is the enzyme-gene donor, not the cultured producer. No new taxonomy or culture-collection accession is assigned.",
+          "locator": "Introduction, third paragraph; Methods, Strain, Media and Fermenters, sole paragraph; Fed-batch HCDF, Shaking flask cultivation",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "Methods explicitly lists 10-L, 100-L and 1,000-L equipment sizes. These are nominal vessel designations, separate from medium, inoculum, working and final broth quantities. The same paper also describes other production and seed vessels that are not extra members of the selected optimized production comparison.",
+          "locator": "Methods, Strain, Media and Fermenters, final equipment-list sentences; HCDF Optimization and Scaling Up, second paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "For 10-L-scale HCDF the source explicitly gives an initial working volume of 3.5 L and inoculum concentration of 10% (v/v). The percentage is not converted into an unreported absolute inoculum. A separate 10-L second-seed vessel is used to prepare the 100-L culture; its seed context is not substituted for the selected optimized 10-L production arm.",
+          "locator": "Methods, Fed-batch HCDF, Glycerol batch fermentation (S1), sole paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The source explicitly scales up optimized HCDF from 10 L to 100 L and 1,000 L. Reported common settings are temperature 28~30°C, pH 5, super-atmospheric air pressure 0.10 ± 0.05 MPa without added pure oxygen, biomass-stat methanol feed 0.035 mL/g/h, induction DO 1% and initial induction biomass 100 g/L DCW. For 10/100/1,000 L respectively, source aeration ranges are 2-10/20-100/200-1,000 L/min and agitation ranges are 100-680/50-400/20-280 rpm. The general 5% DO and 75 g/L induction defaults are overridden by these explicitly optimized values.",
+          "locator": "Methods, HCDF Optimization and Scaling Up, second paragraph; Fed-batch HCDF, Methanol fed-batch fermentation (S3); Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The production medium is FM22 with source glycerol and mineral salts plus 4.35 mL/L PTM4; BMGY is seed medium. The glycerol fed-batch solution is 50% glycerol (v/v) with 1.2% PTM4 (v/v), fed at 18 mL/L/h. Methanol induction uses a source 100% methanol solution containing 12 mL/L PTM4. Ammonia solution also supplies nitrogen while controlling pH. Earlier-paper solution/antifoam references are not represented as independently read recipes.",
+          "locator": "Methods, Strain, Media and Fermenters, sole paragraph; Fed-batch HCDF, Glycerol batch fermentation (S1), Glycerol fed-batch fermentation (S2) and Methanol fed-batch fermentation (S3)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "Table 2 compares the optimized 10-L, 100-L and 1,000-L cultures. Its volumetric activity column is headed U/L × 10^7 and contains 3.2 ± 0.2, 3.0 ± 0.4 and 4.5 ± 0.3. Its biomass activity column is headed U/g × 10^5 and contains 3.7 ± 0.1, 3.4 ± 0.3 and 4.7 ± 0.5. These are retained as original table-cell literals with scaled unit headings, without expanding central values or uncertainties. Footnotes identify the first two as peak observations and the 1,000-L entries as observations at 112 h, explicitly excepted from the peak-time heading.",
+          "locator": "Table 2, optimized 10-L/100-L/1,000-L rows, Volumetric enzyme activities and Biomass enzyme activities columns, Peak time column and footnotes b-c; original PDF printed page 7",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The selected 10-L and 100-L activity results occur at induction times 176 h and 168 h. The selected 1,000-L result is at 112 h of induction and is not claimed to be its maximum or harvest. The source says activity was still rising when that run ended at induction 136 h, and reports different later activity values. Figure 5a uses total fermentation time while later panels use induction time; no earlier growth duration is added to the selected timepoints.",
+          "locator": "Results, Optimization of Initial Induction Biomass, first paragraph; Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2 and footnotes b-c; actual Figure 5 and Figure 6c",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The source calls the methanol strategy biomass-stat and reports v = V/m/t, with V described as methanol volume in mL, m as biomass DCW in g/L and t as hours. The stated mL/g/h feeding-rate notation and the concentration-based definition of m are retained as a source ambiguity. No absolute feed volume, denominator correction or derived productivity is calculated.",
+          "locator": "Methods, Fed-batch HCDF, Methanol fed-batch fermentation (S3), final sentences",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "gs115-100l-optimized",
+      "name": "GS115-3.5K-P1-2 optimized 100-L HCDF",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Optimized actual 100-L production culture, with selected activity at 168 h of methanol induction. Common reported settings include 28~30°C, pH 5, 0.10 ± 0.05 MPa super-atmospheric pressure without added pure oxygen, induction DO 1%, initial induction DCW 100 g/L and source biomass-stat methanol feed 0.035 mL/g/h. The source charges 35 L medium and separately 3.5 L seed culture, without an inferred summed working volume. Aeration and agitation ranges are 20-100 L/min and 50-400 rpm. The source later harvests approximately 55 L broth.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "L",
+            "basis": "Explicit equipment size designation, not broth or working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/srep18439",
+                "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+                "claim": "Methods explicitly lists 10-L, 100-L and 1,000-L equipment sizes. These are nominal vessel designations, separate from medium, inoculum, working and final broth quantities. The same paper also describes other production and seed vessels that are not extra members of the selected optimized production comparison.",
+                "locator": "Methods, Strain, Media and Fermenters, final equipment-list sentences; HCDF Optimization and Scaling Up, second paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "35",
+            "qualifier": "REPORTED",
+            "value": 35,
+            "unit": "L",
+            "basis": "FM22 medium amount before addition of separately reported 3.5 L seed; Results calls 35 L initial volume. No summed working volume is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/srep18439",
+                "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+                "claim": "For the 100-L production culture, 3.5 L of second-seed culture is added to 35 L of FM22 medium. Results reports approximately 55 L of fermentation broth harvested and calls 35 L the initial volume. The initial medium and inoculum are separate source quantities; no addition is used to manufacture a working volume. The final broth quantity is not substituted for the assay denominator or initial charge.",
+                "locator": "Methods, Fed-batch HCDF, Glycerol batch fermentation (S1), sole paragraph; Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "3.5",
+            "qualifier": "REPORTED",
+            "value": 3.5,
+            "unit": "L",
+            "basis": "Second-seed culture added to the 100-L production vessel, separate from 35 L medium.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/srep18439",
+                "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+                "claim": "For the 100-L production culture, 3.5 L of second-seed culture is added to 35 L of FM22 medium. Results reports approximately 55 L of fermentation broth harvested and calls 35 L the initial volume. The initial medium and inoculum are separate source quantities; no addition is used to manufacture a working volume. The final broth quantity is not substituted for the assay denominator or initial charge.",
+                "locator": "Methods, Fed-batch HCDF, Glycerol batch fermentation (S1), sole paragraph; Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "FINAL_BROTH_VOLUME",
+          "quantity": {
+            "reported_value": "~55",
+            "qualifier": "APPROXIMATE",
+            "value": 55,
+            "unit": "L",
+            "basis": "Approximately harvested fermentation broth reported for the 100-L run; separate from its initial charge and activity normalization.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/srep18439",
+                "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+                "claim": "For the 100-L production culture, 3.5 L of second-seed culture is added to 35 L of FM22 medium. Results reports approximately 55 L of fermentation broth harvested and calls 35 L the initial volume. The initial medium and inoculum are separate source quantities; no addition is used to manufacture a working volume. The final broth quantity is not substituted for the assay denominator or initial charge.",
+                "locator": "Methods, Fed-batch HCDF, Glycerol batch fermentation (S1), sole paragraph; Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source FM22 production medium with 40 g/L glycerol, mineral salts and 4.35 mL/L PTM4. Glycerol fed-batch is followed by methanol induction with source PTM4 supplementation; BMGY is upstream seed medium. Complete details explicitly printed in this source remain distinct from solution details referred to earlier papers.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "The production medium is FM22 with source glycerol and mineral salts plus 4.35 mL/L PTM4; BMGY is seed medium. The glycerol fed-batch solution is 50% glycerol (v/v) with 1.2% PTM4 (v/v), fed at 18 mL/L/h. Methanol induction uses a source 100% methanol solution containing 12 mL/L PTM4. Ammonia solution also supplies nitrogen while controlling pH. Earlier-paper solution/antifoam references are not represented as independently read recipes.",
+            "locator": "Methods, Strain, Media and Fermenters, sole paragraph; Fed-batch HCDF, Glycerol batch fermentation (S1), Glycerol fed-batch fermentation (S2) and Methanol fed-batch fermentation (S3)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The cultivated production host is the engineered Pichia pastoris GS115-3.5K-P1-2, constructed from GS115 (Mut+) for intracellular expression of LXYL-P1-2. The activation sentence and seed subsection use the longer GS115-3.5K-LXYL-P1-2 spelling; this is retained as a source-label variation, not independently resolved as a second strain. Lentinula edodes is the enzyme-gene donor, not the cultured producer. No new taxonomy or culture-collection accession is assigned.",
+          "locator": "Introduction, third paragraph; Methods, Strain, Media and Fermenters, sole paragraph; Fed-batch HCDF, Shaking flask cultivation",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "Methods explicitly lists 10-L, 100-L and 1,000-L equipment sizes. These are nominal vessel designations, separate from medium, inoculum, working and final broth quantities. The same paper also describes other production and seed vessels that are not extra members of the selected optimized production comparison.",
+          "locator": "Methods, Strain, Media and Fermenters, final equipment-list sentences; HCDF Optimization and Scaling Up, second paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "For the 100-L production culture, 3.5 L of second-seed culture is added to 35 L of FM22 medium. Results reports approximately 55 L of fermentation broth harvested and calls 35 L the initial volume. The initial medium and inoculum are separate source quantities; no addition is used to manufacture a working volume. The final broth quantity is not substituted for the assay denominator or initial charge.",
+          "locator": "Methods, Fed-batch HCDF, Glycerol batch fermentation (S1), sole paragraph; Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The source explicitly scales up optimized HCDF from 10 L to 100 L and 1,000 L. Reported common settings are temperature 28~30°C, pH 5, super-atmospheric air pressure 0.10 ± 0.05 MPa without added pure oxygen, biomass-stat methanol feed 0.035 mL/g/h, induction DO 1% and initial induction biomass 100 g/L DCW. For 10/100/1,000 L respectively, source aeration ranges are 2-10/20-100/200-1,000 L/min and agitation ranges are 100-680/50-400/20-280 rpm. The general 5% DO and 75 g/L induction defaults are overridden by these explicitly optimized values.",
+          "locator": "Methods, HCDF Optimization and Scaling Up, second paragraph; Fed-batch HCDF, Methanol fed-batch fermentation (S3); Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The production medium is FM22 with source glycerol and mineral salts plus 4.35 mL/L PTM4; BMGY is seed medium. The glycerol fed-batch solution is 50% glycerol (v/v) with 1.2% PTM4 (v/v), fed at 18 mL/L/h. Methanol induction uses a source 100% methanol solution containing 12 mL/L PTM4. Ammonia solution also supplies nitrogen while controlling pH. Earlier-paper solution/antifoam references are not represented as independently read recipes.",
+          "locator": "Methods, Strain, Media and Fermenters, sole paragraph; Fed-batch HCDF, Glycerol batch fermentation (S1), Glycerol fed-batch fermentation (S2) and Methanol fed-batch fermentation (S3)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "Table 2 compares the optimized 10-L, 100-L and 1,000-L cultures. Its volumetric activity column is headed U/L × 10^7 and contains 3.2 ± 0.2, 3.0 ± 0.4 and 4.5 ± 0.3. Its biomass activity column is headed U/g × 10^5 and contains 3.7 ± 0.1, 3.4 ± 0.3 and 4.7 ± 0.5. These are retained as original table-cell literals with scaled unit headings, without expanding central values or uncertainties. Footnotes identify the first two as peak observations and the 1,000-L entries as observations at 112 h, explicitly excepted from the peak-time heading.",
+          "locator": "Table 2, optimized 10-L/100-L/1,000-L rows, Volumetric enzyme activities and Biomass enzyme activities columns, Peak time column and footnotes b-c; original PDF printed page 7",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The selected 10-L and 100-L activity results occur at induction times 176 h and 168 h. The selected 1,000-L result is at 112 h of induction and is not claimed to be its maximum or harvest. The source says activity was still rising when that run ended at induction 136 h, and reports different later activity values. Figure 5a uses total fermentation time while later panels use induction time; no earlier growth duration is added to the selected timepoints.",
+          "locator": "Results, Optimization of Initial Induction Biomass, first paragraph; Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2 and footnotes b-c; actual Figure 5 and Figure 6c",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The source calls the methanol strategy biomass-stat and reports v = V/m/t, with V described as methanol volume in mL, m as biomass DCW in g/L and t as hours. The stated mL/g/h feeding-rate notation and the concentration-based definition of m are retained as a source ambiguity. No absolute feed volume, denominator correction or derived productivity is calculated.",
+          "locator": "Methods, Fed-batch HCDF, Methanol fed-batch fermentation (S3), final sentences",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "gs115-1000l-optimized",
+      "name": "GS115-3.5K-P1-2 optimized 1,000-L HCDF",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Optimized actual 1,000-L production culture, with selected activity at 112 h of methanol induction. Common reported settings include 28~30°C, pH 5, 0.10 ± 0.05 MPa super-atmospheric pressure without added pure oxygen, induction DO 1%, initial induction DCW 100 g/L and source biomass-stat methanol feed 0.035 mL/g/h. The source charges 400 L medium and separately 100 L seed culture, without an inferred summed working volume. Aeration and agitation ranges are 200-1,000 L/min and 20-280 rpm. Selected Table 2 activity is at 112 h; approximately 650 L final broth belongs to the later termination at induction 136 h.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "1,000",
+            "qualifier": "REPORTED",
+            "value": 1000,
+            "unit": "L",
+            "basis": "Explicit equipment size designation, not broth or working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/srep18439",
+                "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+                "claim": "Methods explicitly lists 10-L, 100-L and 1,000-L equipment sizes. These are nominal vessel designations, separate from medium, inoculum, working and final broth quantities. The same paper also describes other production and seed vessels that are not extra members of the selected optimized production comparison.",
+                "locator": "Methods, Strain, Media and Fermenters, final equipment-list sentences; HCDF Optimization and Scaling Up, second paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "400",
+            "qualifier": "REPORTED",
+            "value": 400,
+            "unit": "L",
+            "basis": "FM22 medium amount before separately reported 100 L second-seed inoculum; Results also calls 400 L initial volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/srep18439",
+                "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+                "claim": "For the 1,000-L production culture, 100 L of second-seed culture is added to 400 L of FM22 medium. At induction time 136 h the run is terminated and approximately 650 L of broth is obtained; Results calls 400 L the initial volume. The final broth is a later harvest context, not the volume at the selected 112-h activity observation. No 500-L working volume is calculated by adding medium and inoculum.",
+                "locator": "Methods, Fed-batch HCDF, Glycerol batch fermentation (S1), sole paragraph; Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "L",
+            "basis": "Second-seed culture added to the 1,000-L production vessel; not an extra comparison scale or an inferred working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/srep18439",
+                "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+                "claim": "For the 1,000-L production culture, 100 L of second-seed culture is added to 400 L of FM22 medium. At induction time 136 h the run is terminated and approximately 650 L of broth is obtained; Results calls 400 L the initial volume. The final broth is a later harvest context, not the volume at the selected 112-h activity observation. No 500-L working volume is calculated by adding medium and inoculum.",
+                "locator": "Methods, Fed-batch HCDF, Glycerol batch fermentation (S1), sole paragraph; Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "FINAL_BROTH_VOLUME",
+          "quantity": {
+            "reported_value": "~650",
+            "qualifier": "APPROXIMATE",
+            "value": 650,
+            "unit": "L",
+            "basis": "Approximately final broth at termination at induction 136 h, not the broth volume at the selected 112-h activity observation.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/srep18439",
+                "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+                "claim": "For the 1,000-L production culture, 100 L of second-seed culture is added to 400 L of FM22 medium. At induction time 136 h the run is terminated and approximately 650 L of broth is obtained; Results calls 400 L the initial volume. The final broth is a later harvest context, not the volume at the selected 112-h activity observation. No 500-L working volume is calculated by adding medium and inoculum.",
+                "locator": "Methods, Fed-batch HCDF, Glycerol batch fermentation (S1), sole paragraph; Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+                "source_license": "CC-BY-4.0"
+              },
+              {
+                "reference": "https://doi.org/10.1038/srep18439",
+                "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+                "claim": "The selected 10-L and 100-L activity results occur at induction times 176 h and 168 h. The selected 1,000-L result is at 112 h of induction and is not claimed to be its maximum or harvest. The source says activity was still rising when that run ended at induction 136 h, and reports different later activity values. Figure 5a uses total fermentation time while later panels use induction time; no earlier growth duration is added to the selected timepoints.",
+                "locator": "Results, Optimization of Initial Induction Biomass, first paragraph; Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2 and footnotes b-c; actual Figure 5 and Figure 6c",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source FM22 production medium with 40 g/L glycerol, mineral salts and 4.35 mL/L PTM4. Glycerol fed-batch is followed by methanol induction with source PTM4 supplementation; BMGY is upstream seed medium. Complete details explicitly printed in this source remain distinct from solution details referred to earlier papers.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "The production medium is FM22 with source glycerol and mineral salts plus 4.35 mL/L PTM4; BMGY is seed medium. The glycerol fed-batch solution is 50% glycerol (v/v) with 1.2% PTM4 (v/v), fed at 18 mL/L/h. Methanol induction uses a source 100% methanol solution containing 12 mL/L PTM4. Ammonia solution also supplies nitrogen while controlling pH. Earlier-paper solution/antifoam references are not represented as independently read recipes.",
+            "locator": "Methods, Strain, Media and Fermenters, sole paragraph; Fed-batch HCDF, Glycerol batch fermentation (S1), Glycerol fed-batch fermentation (S2) and Methanol fed-batch fermentation (S3)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The cultivated production host is the engineered Pichia pastoris GS115-3.5K-P1-2, constructed from GS115 (Mut+) for intracellular expression of LXYL-P1-2. The activation sentence and seed subsection use the longer GS115-3.5K-LXYL-P1-2 spelling; this is retained as a source-label variation, not independently resolved as a second strain. Lentinula edodes is the enzyme-gene donor, not the cultured producer. No new taxonomy or culture-collection accession is assigned.",
+          "locator": "Introduction, third paragraph; Methods, Strain, Media and Fermenters, sole paragraph; Fed-batch HCDF, Shaking flask cultivation",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "Methods explicitly lists 10-L, 100-L and 1,000-L equipment sizes. These are nominal vessel designations, separate from medium, inoculum, working and final broth quantities. The same paper also describes other production and seed vessels that are not extra members of the selected optimized production comparison.",
+          "locator": "Methods, Strain, Media and Fermenters, final equipment-list sentences; HCDF Optimization and Scaling Up, second paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "For the 1,000-L production culture, 100 L of second-seed culture is added to 400 L of FM22 medium. At induction time 136 h the run is terminated and approximately 650 L of broth is obtained; Results calls 400 L the initial volume. The final broth is a later harvest context, not the volume at the selected 112-h activity observation. No 500-L working volume is calculated by adding medium and inoculum.",
+          "locator": "Methods, Fed-batch HCDF, Glycerol batch fermentation (S1), sole paragraph; Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The source explicitly scales up optimized HCDF from 10 L to 100 L and 1,000 L. Reported common settings are temperature 28~30°C, pH 5, super-atmospheric air pressure 0.10 ± 0.05 MPa without added pure oxygen, biomass-stat methanol feed 0.035 mL/g/h, induction DO 1% and initial induction biomass 100 g/L DCW. For 10/100/1,000 L respectively, source aeration ranges are 2-10/20-100/200-1,000 L/min and agitation ranges are 100-680/50-400/20-280 rpm. The general 5% DO and 75 g/L induction defaults are overridden by these explicitly optimized values.",
+          "locator": "Methods, HCDF Optimization and Scaling Up, second paragraph; Fed-batch HCDF, Methanol fed-batch fermentation (S3); Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The production medium is FM22 with source glycerol and mineral salts plus 4.35 mL/L PTM4; BMGY is seed medium. The glycerol fed-batch solution is 50% glycerol (v/v) with 1.2% PTM4 (v/v), fed at 18 mL/L/h. Methanol induction uses a source 100% methanol solution containing 12 mL/L PTM4. Ammonia solution also supplies nitrogen while controlling pH. Earlier-paper solution/antifoam references are not represented as independently read recipes.",
+          "locator": "Methods, Strain, Media and Fermenters, sole paragraph; Fed-batch HCDF, Glycerol batch fermentation (S1), Glycerol fed-batch fermentation (S2) and Methanol fed-batch fermentation (S3)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "Table 2 compares the optimized 10-L, 100-L and 1,000-L cultures. Its volumetric activity column is headed U/L × 10^7 and contains 3.2 ± 0.2, 3.0 ± 0.4 and 4.5 ± 0.3. Its biomass activity column is headed U/g × 10^5 and contains 3.7 ± 0.1, 3.4 ± 0.3 and 4.7 ± 0.5. These are retained as original table-cell literals with scaled unit headings, without expanding central values or uncertainties. Footnotes identify the first two as peak observations and the 1,000-L entries as observations at 112 h, explicitly excepted from the peak-time heading.",
+          "locator": "Table 2, optimized 10-L/100-L/1,000-L rows, Volumetric enzyme activities and Biomass enzyme activities columns, Peak time column and footnotes b-c; original PDF printed page 7",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The selected 10-L and 100-L activity results occur at induction times 176 h and 168 h. The selected 1,000-L result is at 112 h of induction and is not claimed to be its maximum or harvest. The source says activity was still rising when that run ended at induction 136 h, and reports different later activity values. Figure 5a uses total fermentation time while later panels use induction time; no earlier growth duration is added to the selected timepoints.",
+          "locator": "Results, Optimization of Initial Induction Biomass, first paragraph; Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2 and footnotes b-c; actual Figure 5 and Figure 6c",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The source calls the methanol strategy biomass-stat and reports v = V/m/t, with V described as methanol volume in mL, m as biomass DCW in g/L and t as hours. The stated mL/g/h feeding-rate notation and the concentration-based definition of m are retained as a source ambiguity. No absolute feed volume, denominator correction or derived productivity is calculated.",
+          "locator": "Methods, Fed-batch HCDF, Methanol fed-batch fermentation (S3), final sentences",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "volumetric-activity-10l",
+      "condition_id": "gs115-10l-optimized",
+      "endpoint": "OTHER",
+      "name": "LXYL-P1-2 volumetric enzyme activity",
+      "quantity": {
+        "reported_value": "3.2 ± 0.2",
+        "qualifier": "REPORTED",
+        "value": 3.2,
+        "unit": "U/L × 10^7",
+        "basis": "Original Table 2 volumetric-activity column, per liter of the source fermentation sample. The numeric field transcribes the table cell before its printed × 10^7 scale; no expansion, conversion, protein mass or total recovered units is calculated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "Table 2 compares the optimized 10-L, 100-L and 1,000-L cultures. Its volumetric activity column is headed U/L × 10^7 and contains 3.2 ± 0.2, 3.0 ± 0.4 and 4.5 ± 0.3. Its biomass activity column is headed U/g × 10^5 and contains 3.7 ± 0.1, 3.4 ± 0.3 and 4.7 ± 0.5. These are retained as original table-cell literals with scaled unit headings, without expanding central values or uncertainties. Footnotes identify the first two as peak observations and the 1,000-L entries as observations at 112 h, explicitly excepted from the peak-time heading.",
+            "locator": "Table 2, optimized 10-L/100-L/1,000-L rows, Volumetric enzyme activities and Biomass enzyme activities columns, Peak time column and footnotes b-c; original PDF printed page 7",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "LXYL-P1-2 is expressed intracellularly, and the reported activity outputs are normalized per liter (volumetric activity) or per gram of dry-cell biomass (biomass activity). The current assay paragraph uses PNP-Xyl to monitor activity and literally defines one unit through release of one nM p-nitrophenol per minute at 50°C and pH 5. The unusual nM notation is preserved without changing it to nmol. Exact activity-aliquot disruption, extraction or permeabilization is not fully restated; the separate isolation/SDS-PAGE workflow is not assigned to these assay samples.",
+            "locator": "Methods, Biomass Measurement and Enzyme Assay, sole paragraph; Strain, Media and Fermenters; Enzyme Isolation and SDS-PAGE Analysis; Discussion, first paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "Table 2 identifies means ± SD from three parallel measurements. Figure 6c identifies means ± SD of triplicate independent assays and shows capped uncertainty; Figure 4 also shows capped activity uncertainty. The statistical Methods instead says mean ± standard error (SD), leaving conflicting terminology. This record preserves the numerical ± literals and the source SD label without choosing SD versus SE or interpreting the assay replicates as three independent fermentation runs. Figure 5 supplies means of three parallel measurements and its activity trajectories have no visible error bars; Table 2, not graph digitization, supplies the retained numeric uncertainties.",
+            "locator": "Table 2 footnote b; Figure 4 caption and actual panels b-c; Figure 5 caption and actual panel e; Figure 6 caption and actual panel c; Methods, Other Calculations and Statistical Analysis, final sentences",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "The selected 10-L and 100-L activity results occur at induction times 176 h and 168 h. The selected 1,000-L result is at 112 h of induction and is not claimed to be its maximum or harvest. The source says activity was still rising when that run ended at induction 136 h, and reports different later activity values. Figure 5a uses total fermentation time while later panels use induction time; no earlier growth duration is added to the selected timepoints.",
+            "locator": "Results, Optimization of Initial Induction Biomass, first paragraph; Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2 and footnotes b-c; actual Figure 5 and Figure 6c",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "176 h of methanol induction; source peak for this optimized culture. Table 2 reports mean ± SD from three parallel measurements. Methods calls the error standard error (SD); the contradictory expansion is unresolved. Independent fermentation replicate count is not established. Numerical uncertainty is transcribed from the table, not a plot."
+    },
+    {
+      "measurement_id": "biomass-activity-10l",
+      "condition_id": "gs115-10l-optimized",
+      "endpoint": "OTHER",
+      "name": "LXYL-P1-2 biomass enzyme activity",
+      "quantity": {
+        "reported_value": "3.7 ± 0.1",
+        "qualifier": "REPORTED",
+        "value": 3.7,
+        "unit": "U/g × 10^5",
+        "basis": "Original Table 2 biomass-activity column, normalized per gram of dry-cell biomass (DCW). The numeric field transcribes the table cell before its printed × 10^5 scale; this is neither biomass concentration nor enzyme mass per gram.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "Table 2 compares the optimized 10-L, 100-L and 1,000-L cultures. Its volumetric activity column is headed U/L × 10^7 and contains 3.2 ± 0.2, 3.0 ± 0.4 and 4.5 ± 0.3. Its biomass activity column is headed U/g × 10^5 and contains 3.7 ± 0.1, 3.4 ± 0.3 and 4.7 ± 0.5. These are retained as original table-cell literals with scaled unit headings, without expanding central values or uncertainties. Footnotes identify the first two as peak observations and the 1,000-L entries as observations at 112 h, explicitly excepted from the peak-time heading.",
+            "locator": "Table 2, optimized 10-L/100-L/1,000-L rows, Volumetric enzyme activities and Biomass enzyme activities columns, Peak time column and footnotes b-c; original PDF printed page 7",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "LXYL-P1-2 is expressed intracellularly, and the reported activity outputs are normalized per liter (volumetric activity) or per gram of dry-cell biomass (biomass activity). The current assay paragraph uses PNP-Xyl to monitor activity and literally defines one unit through release of one nM p-nitrophenol per minute at 50°C and pH 5. The unusual nM notation is preserved without changing it to nmol. Exact activity-aliquot disruption, extraction or permeabilization is not fully restated; the separate isolation/SDS-PAGE workflow is not assigned to these assay samples.",
+            "locator": "Methods, Biomass Measurement and Enzyme Assay, sole paragraph; Strain, Media and Fermenters; Enzyme Isolation and SDS-PAGE Analysis; Discussion, first paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "Table 2 identifies means ± SD from three parallel measurements. Figure 6c identifies means ± SD of triplicate independent assays and shows capped uncertainty; Figure 4 also shows capped activity uncertainty. The statistical Methods instead says mean ± standard error (SD), leaving conflicting terminology. This record preserves the numerical ± literals and the source SD label without choosing SD versus SE or interpreting the assay replicates as three independent fermentation runs. Figure 5 supplies means of three parallel measurements and its activity trajectories have no visible error bars; Table 2, not graph digitization, supplies the retained numeric uncertainties.",
+            "locator": "Table 2 footnote b; Figure 4 caption and actual panels b-c; Figure 5 caption and actual panel e; Figure 6 caption and actual panel c; Methods, Other Calculations and Statistical Analysis, final sentences",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "The selected 10-L and 100-L activity results occur at induction times 176 h and 168 h. The selected 1,000-L result is at 112 h of induction and is not claimed to be its maximum or harvest. The source says activity was still rising when that run ended at induction 136 h, and reports different later activity values. Figure 5a uses total fermentation time while later panels use induction time; no earlier growth duration is added to the selected timepoints.",
+            "locator": "Results, Optimization of Initial Induction Biomass, first paragraph; Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2 and footnotes b-c; actual Figure 5 and Figure 6c",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "176 h of methanol induction; source peak for this optimized culture. Table 2 reports mean ± SD from three parallel measurements. Methods calls the error standard error (SD); the contradictory expansion is unresolved. Independent fermentation replicate count is not established. Numerical uncertainty is transcribed from the table, not a plot."
+    },
+    {
+      "measurement_id": "volumetric-activity-100l",
+      "condition_id": "gs115-100l-optimized",
+      "endpoint": "OTHER",
+      "name": "LXYL-P1-2 volumetric enzyme activity",
+      "quantity": {
+        "reported_value": "3.0 ± 0.4",
+        "qualifier": "REPORTED",
+        "value": 3.0,
+        "unit": "U/L × 10^7",
+        "basis": "Original Table 2 volumetric-activity column, per liter of the source fermentation sample. The numeric field transcribes the table cell before its printed × 10^7 scale; no expansion, conversion, protein mass or total recovered units is calculated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "Table 2 compares the optimized 10-L, 100-L and 1,000-L cultures. Its volumetric activity column is headed U/L × 10^7 and contains 3.2 ± 0.2, 3.0 ± 0.4 and 4.5 ± 0.3. Its biomass activity column is headed U/g × 10^5 and contains 3.7 ± 0.1, 3.4 ± 0.3 and 4.7 ± 0.5. These are retained as original table-cell literals with scaled unit headings, without expanding central values or uncertainties. Footnotes identify the first two as peak observations and the 1,000-L entries as observations at 112 h, explicitly excepted from the peak-time heading.",
+            "locator": "Table 2, optimized 10-L/100-L/1,000-L rows, Volumetric enzyme activities and Biomass enzyme activities columns, Peak time column and footnotes b-c; original PDF printed page 7",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "LXYL-P1-2 is expressed intracellularly, and the reported activity outputs are normalized per liter (volumetric activity) or per gram of dry-cell biomass (biomass activity). The current assay paragraph uses PNP-Xyl to monitor activity and literally defines one unit through release of one nM p-nitrophenol per minute at 50°C and pH 5. The unusual nM notation is preserved without changing it to nmol. Exact activity-aliquot disruption, extraction or permeabilization is not fully restated; the separate isolation/SDS-PAGE workflow is not assigned to these assay samples.",
+            "locator": "Methods, Biomass Measurement and Enzyme Assay, sole paragraph; Strain, Media and Fermenters; Enzyme Isolation and SDS-PAGE Analysis; Discussion, first paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "Table 2 identifies means ± SD from three parallel measurements. Figure 6c identifies means ± SD of triplicate independent assays and shows capped uncertainty; Figure 4 also shows capped activity uncertainty. The statistical Methods instead says mean ± standard error (SD), leaving conflicting terminology. This record preserves the numerical ± literals and the source SD label without choosing SD versus SE or interpreting the assay replicates as three independent fermentation runs. Figure 5 supplies means of three parallel measurements and its activity trajectories have no visible error bars; Table 2, not graph digitization, supplies the retained numeric uncertainties.",
+            "locator": "Table 2 footnote b; Figure 4 caption and actual panels b-c; Figure 5 caption and actual panel e; Figure 6 caption and actual panel c; Methods, Other Calculations and Statistical Analysis, final sentences",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "The selected 10-L and 100-L activity results occur at induction times 176 h and 168 h. The selected 1,000-L result is at 112 h of induction and is not claimed to be its maximum or harvest. The source says activity was still rising when that run ended at induction 136 h, and reports different later activity values. Figure 5a uses total fermentation time while later panels use induction time; no earlier growth duration is added to the selected timepoints.",
+            "locator": "Results, Optimization of Initial Induction Biomass, first paragraph; Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2 and footnotes b-c; actual Figure 5 and Figure 6c",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "168 h of methanol induction; source peak for this optimized culture. Table 2 reports mean ± SD from three parallel measurements. Methods calls the error standard error (SD); the contradictory expansion is unresolved. Independent fermentation replicate count is not established. Numerical uncertainty is transcribed from the table, not a plot."
+    },
+    {
+      "measurement_id": "biomass-activity-100l",
+      "condition_id": "gs115-100l-optimized",
+      "endpoint": "OTHER",
+      "name": "LXYL-P1-2 biomass enzyme activity",
+      "quantity": {
+        "reported_value": "3.4 ± 0.3",
+        "qualifier": "REPORTED",
+        "value": 3.4,
+        "unit": "U/g × 10^5",
+        "basis": "Original Table 2 biomass-activity column, normalized per gram of dry-cell biomass (DCW). The numeric field transcribes the table cell before its printed × 10^5 scale; this is neither biomass concentration nor enzyme mass per gram.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "Table 2 compares the optimized 10-L, 100-L and 1,000-L cultures. Its volumetric activity column is headed U/L × 10^7 and contains 3.2 ± 0.2, 3.0 ± 0.4 and 4.5 ± 0.3. Its biomass activity column is headed U/g × 10^5 and contains 3.7 ± 0.1, 3.4 ± 0.3 and 4.7 ± 0.5. These are retained as original table-cell literals with scaled unit headings, without expanding central values or uncertainties. Footnotes identify the first two as peak observations and the 1,000-L entries as observations at 112 h, explicitly excepted from the peak-time heading.",
+            "locator": "Table 2, optimized 10-L/100-L/1,000-L rows, Volumetric enzyme activities and Biomass enzyme activities columns, Peak time column and footnotes b-c; original PDF printed page 7",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "LXYL-P1-2 is expressed intracellularly, and the reported activity outputs are normalized per liter (volumetric activity) or per gram of dry-cell biomass (biomass activity). The current assay paragraph uses PNP-Xyl to monitor activity and literally defines one unit through release of one nM p-nitrophenol per minute at 50°C and pH 5. The unusual nM notation is preserved without changing it to nmol. Exact activity-aliquot disruption, extraction or permeabilization is not fully restated; the separate isolation/SDS-PAGE workflow is not assigned to these assay samples.",
+            "locator": "Methods, Biomass Measurement and Enzyme Assay, sole paragraph; Strain, Media and Fermenters; Enzyme Isolation and SDS-PAGE Analysis; Discussion, first paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "Table 2 identifies means ± SD from three parallel measurements. Figure 6c identifies means ± SD of triplicate independent assays and shows capped uncertainty; Figure 4 also shows capped activity uncertainty. The statistical Methods instead says mean ± standard error (SD), leaving conflicting terminology. This record preserves the numerical ± literals and the source SD label without choosing SD versus SE or interpreting the assay replicates as three independent fermentation runs. Figure 5 supplies means of three parallel measurements and its activity trajectories have no visible error bars; Table 2, not graph digitization, supplies the retained numeric uncertainties.",
+            "locator": "Table 2 footnote b; Figure 4 caption and actual panels b-c; Figure 5 caption and actual panel e; Figure 6 caption and actual panel c; Methods, Other Calculations and Statistical Analysis, final sentences",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "The selected 10-L and 100-L activity results occur at induction times 176 h and 168 h. The selected 1,000-L result is at 112 h of induction and is not claimed to be its maximum or harvest. The source says activity was still rising when that run ended at induction 136 h, and reports different later activity values. Figure 5a uses total fermentation time while later panels use induction time; no earlier growth duration is added to the selected timepoints.",
+            "locator": "Results, Optimization of Initial Induction Biomass, first paragraph; Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2 and footnotes b-c; actual Figure 5 and Figure 6c",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "168 h of methanol induction; source peak for this optimized culture. Table 2 reports mean ± SD from three parallel measurements. Methods calls the error standard error (SD); the contradictory expansion is unresolved. Independent fermentation replicate count is not established. Numerical uncertainty is transcribed from the table, not a plot."
+    },
+    {
+      "measurement_id": "volumetric-activity-1000l",
+      "condition_id": "gs115-1000l-optimized",
+      "endpoint": "OTHER",
+      "name": "LXYL-P1-2 volumetric enzyme activity",
+      "quantity": {
+        "reported_value": "4.5 ± 0.3",
+        "qualifier": "REPORTED",
+        "value": 4.5,
+        "unit": "U/L × 10^7",
+        "basis": "Original Table 2 volumetric-activity column, per liter of the source fermentation sample. The numeric field transcribes the table cell before its printed × 10^7 scale; no expansion, conversion, protein mass or total recovered units is calculated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "Table 2 compares the optimized 10-L, 100-L and 1,000-L cultures. Its volumetric activity column is headed U/L × 10^7 and contains 3.2 ± 0.2, 3.0 ± 0.4 and 4.5 ± 0.3. Its biomass activity column is headed U/g × 10^5 and contains 3.7 ± 0.1, 3.4 ± 0.3 and 4.7 ± 0.5. These are retained as original table-cell literals with scaled unit headings, without expanding central values or uncertainties. Footnotes identify the first two as peak observations and the 1,000-L entries as observations at 112 h, explicitly excepted from the peak-time heading.",
+            "locator": "Table 2, optimized 10-L/100-L/1,000-L rows, Volumetric enzyme activities and Biomass enzyme activities columns, Peak time column and footnotes b-c; original PDF printed page 7",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "LXYL-P1-2 is expressed intracellularly, and the reported activity outputs are normalized per liter (volumetric activity) or per gram of dry-cell biomass (biomass activity). The current assay paragraph uses PNP-Xyl to monitor activity and literally defines one unit through release of one nM p-nitrophenol per minute at 50°C and pH 5. The unusual nM notation is preserved without changing it to nmol. Exact activity-aliquot disruption, extraction or permeabilization is not fully restated; the separate isolation/SDS-PAGE workflow is not assigned to these assay samples.",
+            "locator": "Methods, Biomass Measurement and Enzyme Assay, sole paragraph; Strain, Media and Fermenters; Enzyme Isolation and SDS-PAGE Analysis; Discussion, first paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "Table 2 identifies means ± SD from three parallel measurements. Figure 6c identifies means ± SD of triplicate independent assays and shows capped uncertainty; Figure 4 also shows capped activity uncertainty. The statistical Methods instead says mean ± standard error (SD), leaving conflicting terminology. This record preserves the numerical ± literals and the source SD label without choosing SD versus SE or interpreting the assay replicates as three independent fermentation runs. Figure 5 supplies means of three parallel measurements and its activity trajectories have no visible error bars; Table 2, not graph digitization, supplies the retained numeric uncertainties.",
+            "locator": "Table 2 footnote b; Figure 4 caption and actual panels b-c; Figure 5 caption and actual panel e; Figure 6 caption and actual panel c; Methods, Other Calculations and Statistical Analysis, final sentences",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "The selected 10-L and 100-L activity results occur at induction times 176 h and 168 h. The selected 1,000-L result is at 112 h of induction and is not claimed to be its maximum or harvest. The source says activity was still rising when that run ended at induction 136 h, and reports different later activity values. Figure 5a uses total fermentation time while later panels use induction time; no earlier growth duration is added to the selected timepoints.",
+            "locator": "Results, Optimization of Initial Induction Biomass, first paragraph; Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2 and footnotes b-c; actual Figure 5 and Figure 6c",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "112 h of methanol induction; selected Table 2 observation explicitly excepted from its peak-time heading; later termination is at 136 h and activity was still rising. Table 2 reports mean ± SD from three parallel measurements. Methods calls the error standard error (SD); the contradictory expansion is unresolved. Independent fermentation replicate count is not established. Numerical uncertainty is transcribed from the table, not a plot."
+    },
+    {
+      "measurement_id": "biomass-activity-1000l",
+      "condition_id": "gs115-1000l-optimized",
+      "endpoint": "OTHER",
+      "name": "LXYL-P1-2 biomass enzyme activity",
+      "quantity": {
+        "reported_value": "4.7 ± 0.5",
+        "qualifier": "REPORTED",
+        "value": 4.7,
+        "unit": "U/g × 10^5",
+        "basis": "Original Table 2 biomass-activity column, normalized per gram of dry-cell biomass (DCW). The numeric field transcribes the table cell before its printed × 10^5 scale; this is neither biomass concentration nor enzyme mass per gram.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "Table 2 compares the optimized 10-L, 100-L and 1,000-L cultures. Its volumetric activity column is headed U/L × 10^7 and contains 3.2 ± 0.2, 3.0 ± 0.4 and 4.5 ± 0.3. Its biomass activity column is headed U/g × 10^5 and contains 3.7 ± 0.1, 3.4 ± 0.3 and 4.7 ± 0.5. These are retained as original table-cell literals with scaled unit headings, without expanding central values or uncertainties. Footnotes identify the first two as peak observations and the 1,000-L entries as observations at 112 h, explicitly excepted from the peak-time heading.",
+            "locator": "Table 2, optimized 10-L/100-L/1,000-L rows, Volumetric enzyme activities and Biomass enzyme activities columns, Peak time column and footnotes b-c; original PDF printed page 7",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "LXYL-P1-2 is expressed intracellularly, and the reported activity outputs are normalized per liter (volumetric activity) or per gram of dry-cell biomass (biomass activity). The current assay paragraph uses PNP-Xyl to monitor activity and literally defines one unit through release of one nM p-nitrophenol per minute at 50°C and pH 5. The unusual nM notation is preserved without changing it to nmol. Exact activity-aliquot disruption, extraction or permeabilization is not fully restated; the separate isolation/SDS-PAGE workflow is not assigned to these assay samples.",
+            "locator": "Methods, Biomass Measurement and Enzyme Assay, sole paragraph; Strain, Media and Fermenters; Enzyme Isolation and SDS-PAGE Analysis; Discussion, first paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "Table 2 identifies means ± SD from three parallel measurements. Figure 6c identifies means ± SD of triplicate independent assays and shows capped uncertainty; Figure 4 also shows capped activity uncertainty. The statistical Methods instead says mean ± standard error (SD), leaving conflicting terminology. This record preserves the numerical ± literals and the source SD label without choosing SD versus SE or interpreting the assay replicates as three independent fermentation runs. Figure 5 supplies means of three parallel measurements and its activity trajectories have no visible error bars; Table 2, not graph digitization, supplies the retained numeric uncertainties.",
+            "locator": "Table 2 footnote b; Figure 4 caption and actual panels b-c; Figure 5 caption and actual panel e; Figure 6 caption and actual panel c; Methods, Other Calculations and Statistical Analysis, final sentences",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/srep18439",
+            "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+            "claim": "The selected 10-L and 100-L activity results occur at induction times 176 h and 168 h. The selected 1,000-L result is at 112 h of induction and is not claimed to be its maximum or harvest. The source says activity was still rising when that run ended at induction 136 h, and reports different later activity values. Figure 5a uses total fermentation time while later panels use induction time; no earlier growth duration is added to the selected timepoints.",
+            "locator": "Results, Optimization of Initial Induction Biomass, first paragraph; Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2 and footnotes b-c; actual Figure 5 and Figure 6c",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "112 h of methanol induction; selected Table 2 observation explicitly excepted from its peak-time heading; later termination is at 136 h and activity was still rising. Table 2 reports mean ± SD from three parallel measurements. Methods calls the error standard error (SD); the contradictory expansion is unresolved. Independent fermentation replicate count is not established. Numerical uncertainty is transcribed from the table, not a plot."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "volumetric-activity-optimized-scale-transfer",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "gs115-10l-optimized",
+        "gs115-100l-optimized",
+        "gs115-1000l-optimized"
+      ],
+      "measurement_ids": [
+        "volumetric-activity-10l",
+        "volumetric-activity-100l",
+        "volumetric-activity-1000l"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly compares the same engineered producer after transferring its optimized HCDF policy across 10, 100 and 1,000 L, using the same named assay endpoint and Table 2 column. The 10/100-L values are selected peaks at induction 176/168 h, whereas the 1,000-L value is a selected 112-h observation. Source 100-L versus 10-L comparisons have P > 0.05; selected 1,000-L versus smaller-scale results have reported P < 0.001. This is source-reported difference within the three-scale set, not a claim that every pair differs or that nonsignificance establishes equivalence.",
+      "interpretation": "Preserve the three original scaled-unit table literals and their uncertainty without deriving a ratio or converting units. Source assay replicates, differing seed arrangements, aeration/agitation ranges and endpoint times do not establish independent fermentation reproducibility, equal-time performance or a scale-only causal effect. The 136-h termination results and final broth volume are later context, not replacements for the selected 112-h activity.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The authors explicitly compare the same engineered producer under optimized HCDF at 10, 100 and 1,000 L. The 100-L activity results are described as slightly lower than the 10-L results with P > 0.05 for each comparison; the selected 1,000-L values at 112 h are described as higher than the smaller-scale results with P < 0.001. These are the authors reported comparisons at different selected induction times. Lack of statistical significance is not equivalence, and assay replication, changed vessel/aeration/agitation ranges and different seed arrangements do not isolate a scale-only cause.",
+          "locator": "Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2; Methods, HCDF Optimization and Scaling Up, second paragraph; Figure 6c caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "Table 2 compares the optimized 10-L, 100-L and 1,000-L cultures. Its volumetric activity column is headed U/L × 10^7 and contains 3.2 ± 0.2, 3.0 ± 0.4 and 4.5 ± 0.3. Its biomass activity column is headed U/g × 10^5 and contains 3.7 ± 0.1, 3.4 ± 0.3 and 4.7 ± 0.5. These are retained as original table-cell literals with scaled unit headings, without expanding central values or uncertainties. Footnotes identify the first two as peak observations and the 1,000-L entries as observations at 112 h, explicitly excepted from the peak-time heading.",
+          "locator": "Table 2, optimized 10-L/100-L/1,000-L rows, Volumetric enzyme activities and Biomass enzyme activities columns, Peak time column and footnotes b-c; original PDF printed page 7",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The selected 10-L and 100-L activity results occur at induction times 176 h and 168 h. The selected 1,000-L result is at 112 h of induction and is not claimed to be its maximum or harvest. The source says activity was still rising when that run ended at induction 136 h, and reports different later activity values. Figure 5a uses total fermentation time while later panels use induction time; no earlier growth duration is added to the selected timepoints.",
+          "locator": "Results, Optimization of Initial Induction Biomass, first paragraph; Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2 and footnotes b-c; actual Figure 5 and Figure 6c",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "Table 2 identifies means ± SD from three parallel measurements. Figure 6c identifies means ± SD of triplicate independent assays and shows capped uncertainty; Figure 4 also shows capped activity uncertainty. The statistical Methods instead says mean ± standard error (SD), leaving conflicting terminology. This record preserves the numerical ± literals and the source SD label without choosing SD versus SE or interpreting the assay replicates as three independent fermentation runs. Figure 5 supplies means of three parallel measurements and its activity trajectories have no visible error bars; Table 2, not graph digitization, supplies the retained numeric uncertainties.",
+          "locator": "Table 2 footnote b; Figure 4 caption and actual panels b-c; Figure 5 caption and actual panel e; Figure 6 caption and actual panel c; Methods, Other Calculations and Statistical Analysis, final sentences",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The source explicitly scales up optimized HCDF from 10 L to 100 L and 1,000 L. Reported common settings are temperature 28~30°C, pH 5, super-atmospheric air pressure 0.10 ± 0.05 MPa without added pure oxygen, biomass-stat methanol feed 0.035 mL/g/h, induction DO 1% and initial induction biomass 100 g/L DCW. For 10/100/1,000 L respectively, source aeration ranges are 2-10/20-100/200-1,000 L/min and agitation ranges are 100-680/50-400/20-280 rpm. The general 5% DO and 75 g/L induction defaults are overridden by these explicitly optimized values.",
+          "locator": "Methods, HCDF Optimization and Scaling Up, second paragraph; Fed-batch HCDF, Methanol fed-batch fermentation (S3); Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "LXYL-P1-2 is expressed intracellularly, and the reported activity outputs are normalized per liter (volumetric activity) or per gram of dry-cell biomass (biomass activity). The current assay paragraph uses PNP-Xyl to monitor activity and literally defines one unit through release of one nM p-nitrophenol per minute at 50°C and pH 5. The unusual nM notation is preserved without changing it to nmol. Exact activity-aliquot disruption, extraction or permeabilization is not fully restated; the separate isolation/SDS-PAGE workflow is not assigned to these assay samples.",
+          "locator": "Methods, Biomass Measurement and Enzyme Assay, sole paragraph; Strain, Media and Fermenters; Enzyme Isolation and SDS-PAGE Analysis; Discussion, first paragraph",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "biomass-activity-optimized-scale-transfer",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "gs115-10l-optimized",
+        "gs115-100l-optimized",
+        "gs115-1000l-optimized"
+      ],
+      "measurement_ids": [
+        "biomass-activity-10l",
+        "biomass-activity-100l",
+        "biomass-activity-1000l"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly compares the same engineered producer after transferring its optimized HCDF policy across 10, 100 and 1,000 L, using the same named assay endpoint and Table 2 column. The 10/100-L values are selected peaks at induction 176/168 h, whereas the 1,000-L value is a selected 112-h observation. Source 100-L versus 10-L comparisons have P > 0.05; selected 1,000-L versus smaller-scale results have reported P < 0.001. This is source-reported difference within the three-scale set, not a claim that every pair differs or that nonsignificance establishes equivalence.",
+      "interpretation": "Preserve the three original scaled-unit table literals and their uncertainty without deriving a ratio or converting units. Source assay replicates, differing seed arrangements, aeration/agitation ranges and endpoint times do not establish independent fermentation reproducibility, equal-time performance or a scale-only causal effect. The 136-h termination results and final broth volume are later context, not replacements for the selected 112-h activity.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The authors explicitly compare the same engineered producer under optimized HCDF at 10, 100 and 1,000 L. The 100-L activity results are described as slightly lower than the 10-L results with P > 0.05 for each comparison; the selected 1,000-L values at 112 h are described as higher than the smaller-scale results with P < 0.001. These are the authors reported comparisons at different selected induction times. Lack of statistical significance is not equivalence, and assay replication, changed vessel/aeration/agitation ranges and different seed arrangements do not isolate a scale-only cause.",
+          "locator": "Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2; Methods, HCDF Optimization and Scaling Up, second paragraph; Figure 6c caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "Table 2 compares the optimized 10-L, 100-L and 1,000-L cultures. Its volumetric activity column is headed U/L × 10^7 and contains 3.2 ± 0.2, 3.0 ± 0.4 and 4.5 ± 0.3. Its biomass activity column is headed U/g × 10^5 and contains 3.7 ± 0.1, 3.4 ± 0.3 and 4.7 ± 0.5. These are retained as original table-cell literals with scaled unit headings, without expanding central values or uncertainties. Footnotes identify the first two as peak observations and the 1,000-L entries as observations at 112 h, explicitly excepted from the peak-time heading.",
+          "locator": "Table 2, optimized 10-L/100-L/1,000-L rows, Volumetric enzyme activities and Biomass enzyme activities columns, Peak time column and footnotes b-c; original PDF printed page 7",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The selected 10-L and 100-L activity results occur at induction times 176 h and 168 h. The selected 1,000-L result is at 112 h of induction and is not claimed to be its maximum or harvest. The source says activity was still rising when that run ended at induction 136 h, and reports different later activity values. Figure 5a uses total fermentation time while later panels use induction time; no earlier growth duration is added to the selected timepoints.",
+          "locator": "Results, Optimization of Initial Induction Biomass, first paragraph; Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2 and footnotes b-c; actual Figure 5 and Figure 6c",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "Table 2 identifies means ± SD from three parallel measurements. Figure 6c identifies means ± SD of triplicate independent assays and shows capped uncertainty; Figure 4 also shows capped activity uncertainty. The statistical Methods instead says mean ± standard error (SD), leaving conflicting terminology. This record preserves the numerical ± literals and the source SD label without choosing SD versus SE or interpreting the assay replicates as three independent fermentation runs. Figure 5 supplies means of three parallel measurements and its activity trajectories have no visible error bars; Table 2, not graph digitization, supplies the retained numeric uncertainties.",
+          "locator": "Table 2 footnote b; Figure 4 caption and actual panels b-c; Figure 5 caption and actual panel e; Figure 6 caption and actual panel c; Methods, Other Calculations and Statistical Analysis, final sentences",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "The source explicitly scales up optimized HCDF from 10 L to 100 L and 1,000 L. Reported common settings are temperature 28~30°C, pH 5, super-atmospheric air pressure 0.10 ± 0.05 MPa without added pure oxygen, biomass-stat methanol feed 0.035 mL/g/h, induction DO 1% and initial induction biomass 100 g/L DCW. For 10/100/1,000 L respectively, source aeration ranges are 2-10/20-100/200-1,000 L/min and agitation ranges are 100-680/50-400/20-280 rpm. The general 5% DO and 75 g/L induction defaults are overridden by these explicitly optimized values.",
+          "locator": "Methods, HCDF Optimization and Scaling Up, second paragraph; Fed-batch HCDF, Methanol fed-batch fermentation (S3); Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/srep18439",
+          "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+          "claim": "LXYL-P1-2 is expressed intracellularly, and the reported activity outputs are normalized per liter (volumetric activity) or per gram of dry-cell biomass (biomass activity). The current assay paragraph uses PNP-Xyl to monitor activity and literally defines one unit through release of one nM p-nitrophenol per minute at 50°C and pH 5. The unusual nM notation is preserved without changing it to nmol. Exact activity-aliquot disruption, extraction or permeabilization is not fully restated; the separate isolation/SDS-PAGE workflow is not assigned to these assay samples.",
+          "locator": "Methods, Biomass Measurement and Enzyme Assay, sole paragraph; Strain, Media and Fermenters; Enzyme Isolation and SDS-PAGE Analysis; Discussion, first paragraph",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The retained source label is GS115-3.5K-P1-2. Methods activation/seed wording also uses GS115-3.5K-LXYL-P1-2. This alternate label is documented without inferring another strain, collection identifier or taxonomy remapping; Lentinula edodes is the donor, not the cultivation host.",
+    "Nominal 10/100/1,000-L vessels are separate from explicit initial 3.5-L working volume at 10 L, initial 35/400-L medium charges and 3.5/100-L inocula at larger scales. No medium-plus-seed sum is manufactured as working volume. The 10% v/v small-scale inoculum is not converted to an absolute amount.",
+    "Approximately 55 L and 650 L are harvested broth amounts. The 650-L quantity belongs to induction 136-h termination, whereas the selected 1,000-L activities are at induction 112 h. No final broth quantity or initial seed amount is assigned as the endpoint assay volume.",
+    "The selected 10/100-L values are peaks at 176/168 h of induction; the selected 1,000-L 112-h value is explicitly not its peak or termination value. Total fermentation time in Figure 5a is distinct from induction time in the activity panels. No phase durations are summed.",
+    "Original Table 2 activity-cell literals and column headings U/L × 10^7 and U/g × 10^5 are preserved without conversion. Figure 5/6 activity axes use other printed powers of ten; their graphical scale is not substituted for the table units.",
+    "Intracellular production and activity per culture volume or gram DCW do not imply secreted supernatant protein, biomass concentration, purified-enzyme recovery or direct protein-mass titer. The current paper does not fully restate activity-aliquot lysis/extraction/permeabilization, and the separately described protein-isolation workflow is not inherited by the activity assay.",
+    "The source activity unit definition literally says release of one nM p-nitrophenol per minute at 50°C and pH 5. Its concentration notation is retained unresolved rather than silently changed to nmol or used for a conversion. The earlier detailed activity-method paper is not independently read here.",
+    "Table 2 and figure captions use mean ± SD from three parallel measurements or independent assays. Statistical Methods instead writes mean ± standard error (SD). The conflict remains explicit; no choice of SD versus SE or independent fermentation n=3 is inferred. Figure 5 has no visible activity error bars, while Table 2 supplies the retained numeric uncertainties.",
+    "The source reports 100-L values slightly below 10-L values with P > 0.05, and 1,000-L selected values above the smaller arms with P < 0.001. These source comparisons do not establish equivalence of the first pair, equal-time performance, scale-only causation or independent run reproducibility.",
+    "Common optimized settings coexist with scale-specific agitation/aeration and different seed preparations. Source methanol-rate notation 0.035 mL/g/h is retained; its v = V/m/t definition describes m as DCW g/L, leaving a dimensional ambiguity. No absolute feed, corrected denominator or derived yield/rate is calculated.",
+    "Source protein-mass estimates and specific production rates divide activity by a purified-enzyme specific activity. They are excluded as separate calculations. The 898 mg/L Results value versus 898 g/L Discussion wording and Figure 5f caption/axis unit difference are not silently reconciled. SDS-PAGE arbitrary intensity is also excluded.",
+    "Earlier 10/30/200-L and flask controls, the 30-L pressure experiment, other optimization arms, seed vessels and prior 10-L bioconversion reaction volumes are outside the selected optimized culture set. No claim about manufacturing suitability, costs, safety or process equivalence is imported.",
+    "Article-specific CC BY 4.0 attribution is retained. No source snapshot, source image, verified PISCES resource or flowsheet/economic content is included."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1038/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "The cultivated production host is the engineered Pichia pastoris GS115-3.5K-P1-2, constructed from GS115 (Mut+) for intracellular expression of LXYL-P1-2. The activation sentence and seed subsection use the longer GS115-3.5K-LXYL-P1-2 spelling; this is retained as a source-label variation, not independently resolved as a second strain. Lentinula edodes is the enzyme-gene donor, not the cultured producer. No new taxonomy or culture-collection accession is assigned.",
+      "locator": "Introduction, third paragraph; Methods, Strain, Media and Fermenters, sole paragraph; Fed-batch HCDF, Shaking flask cultivation",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "Methods explicitly lists 10-L, 100-L and 1,000-L equipment sizes. These are nominal vessel designations, separate from medium, inoculum, working and final broth quantities. The same paper also describes other production and seed vessels that are not extra members of the selected optimized production comparison.",
+      "locator": "Methods, Strain, Media and Fermenters, final equipment-list sentences; HCDF Optimization and Scaling Up, second paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "For 10-L-scale HCDF the source explicitly gives an initial working volume of 3.5 L and inoculum concentration of 10% (v/v). The percentage is not converted into an unreported absolute inoculum. A separate 10-L second-seed vessel is used to prepare the 100-L culture; its seed context is not substituted for the selected optimized 10-L production arm.",
+      "locator": "Methods, Fed-batch HCDF, Glycerol batch fermentation (S1), sole paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "For the 100-L production culture, 3.5 L of second-seed culture is added to 35 L of FM22 medium. Results reports approximately 55 L of fermentation broth harvested and calls 35 L the initial volume. The initial medium and inoculum are separate source quantities; no addition is used to manufacture a working volume. The final broth quantity is not substituted for the assay denominator or initial charge.",
+      "locator": "Methods, Fed-batch HCDF, Glycerol batch fermentation (S1), sole paragraph; Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "For the 1,000-L production culture, 100 L of second-seed culture is added to 400 L of FM22 medium. At induction time 136 h the run is terminated and approximately 650 L of broth is obtained; Results calls 400 L the initial volume. The final broth is a later harvest context, not the volume at the selected 112-h activity observation. No 500-L working volume is calculated by adding medium and inoculum.",
+      "locator": "Methods, Fed-batch HCDF, Glycerol batch fermentation (S1), sole paragraph; Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "The production medium is FM22 with source glycerol and mineral salts plus 4.35 mL/L PTM4; BMGY is seed medium. The glycerol fed-batch solution is 50% glycerol (v/v) with 1.2% PTM4 (v/v), fed at 18 mL/L/h. Methanol induction uses a source 100% methanol solution containing 12 mL/L PTM4. Ammonia solution also supplies nitrogen while controlling pH. Earlier-paper solution/antifoam references are not represented as independently read recipes.",
+      "locator": "Methods, Strain, Media and Fermenters, sole paragraph; Fed-batch HCDF, Glycerol batch fermentation (S1), Glycerol fed-batch fermentation (S2) and Methanol fed-batch fermentation (S3)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "The source explicitly scales up optimized HCDF from 10 L to 100 L and 1,000 L. Reported common settings are temperature 28~30°C, pH 5, super-atmospheric air pressure 0.10 ± 0.05 MPa without added pure oxygen, biomass-stat methanol feed 0.035 mL/g/h, induction DO 1% and initial induction biomass 100 g/L DCW. For 10/100/1,000 L respectively, source aeration ranges are 2-10/20-100/200-1,000 L/min and agitation ranges are 100-680/50-400/20-280 rpm. The general 5% DO and 75 g/L induction defaults are overridden by these explicitly optimized values.",
+      "locator": "Methods, HCDF Optimization and Scaling Up, second paragraph; Fed-batch HCDF, Methanol fed-batch fermentation (S3); Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "LXYL-P1-2 is expressed intracellularly, and the reported activity outputs are normalized per liter (volumetric activity) or per gram of dry-cell biomass (biomass activity). The current assay paragraph uses PNP-Xyl to monitor activity and literally defines one unit through release of one nM p-nitrophenol per minute at 50°C and pH 5. The unusual nM notation is preserved without changing it to nmol. Exact activity-aliquot disruption, extraction or permeabilization is not fully restated; the separate isolation/SDS-PAGE workflow is not assigned to these assay samples.",
+      "locator": "Methods, Biomass Measurement and Enzyme Assay, sole paragraph; Strain, Media and Fermenters; Enzyme Isolation and SDS-PAGE Analysis; Discussion, first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "Table 2 compares the optimized 10-L, 100-L and 1,000-L cultures. Its volumetric activity column is headed U/L × 10^7 and contains 3.2 ± 0.2, 3.0 ± 0.4 and 4.5 ± 0.3. Its biomass activity column is headed U/g × 10^5 and contains 3.7 ± 0.1, 3.4 ± 0.3 and 4.7 ± 0.5. These are retained as original table-cell literals with scaled unit headings, without expanding central values or uncertainties. Footnotes identify the first two as peak observations and the 1,000-L entries as observations at 112 h, explicitly excepted from the peak-time heading.",
+      "locator": "Table 2, optimized 10-L/100-L/1,000-L rows, Volumetric enzyme activities and Biomass enzyme activities columns, Peak time column and footnotes b-c; original PDF printed page 7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "The selected 10-L and 100-L activity results occur at induction times 176 h and 168 h. The selected 1,000-L result is at 112 h of induction and is not claimed to be its maximum or harvest. The source says activity was still rising when that run ended at induction 136 h, and reports different later activity values. Figure 5a uses total fermentation time while later panels use induction time; no earlier growth duration is added to the selected timepoints.",
+      "locator": "Results, Optimization of Initial Induction Biomass, first paragraph; Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2 and footnotes b-c; actual Figure 5 and Figure 6c",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "Table 2 identifies means ± SD from three parallel measurements. Figure 6c identifies means ± SD of triplicate independent assays and shows capped uncertainty; Figure 4 also shows capped activity uncertainty. The statistical Methods instead says mean ± standard error (SD), leaving conflicting terminology. This record preserves the numerical ± literals and the source SD label without choosing SD versus SE or interpreting the assay replicates as three independent fermentation runs. Figure 5 supplies means of three parallel measurements and its activity trajectories have no visible error bars; Table 2, not graph digitization, supplies the retained numeric uncertainties.",
+      "locator": "Table 2 footnote b; Figure 4 caption and actual panels b-c; Figure 5 caption and actual panel e; Figure 6 caption and actual panel c; Methods, Other Calculations and Statistical Analysis, final sentences",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "The authors explicitly compare the same engineered producer under optimized HCDF at 10, 100 and 1,000 L. The 100-L activity results are described as slightly lower than the 10-L results with P > 0.05 for each comparison; the selected 1,000-L values at 112 h are described as higher than the smaller-scale results with P < 0.001. These are the authors reported comparisons at different selected induction times. Lack of statistical significance is not equivalence, and assay replication, changed vessel/aeration/agitation ranges and different seed arrangements do not isolate a scale-only cause.",
+      "locator": "Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Table 2; Methods, HCDF Optimization and Scaling Up, second paragraph; Figure 6c caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "Enzyme mass concentrations and production rates are separately calculated from activity using the source purified-enzyme specific activity of 5 × 10^4 U/mg; they are not independent protein-mass assays. Results gives 898 mg/L for the selected 1,000-L point, while Discussion prints 898 g/L and Figure 5f caption says g/L although its axis says mg/L. These mass/rate quantities and the separate SDS-PAGE arbitrary intensity are excluded rather than silently reconciled or recalculated.",
+      "locator": "Methods, Other Calculations and Statistical Analysis, equations 2-4; Results, Scaling Up HCDF from Pilot Scale to Demonstration/Commercial Scale, first paragraph; Discussion, eighth paragraph; actual Figure 5f and caption; Figure 6b",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "The source calls the methanol strategy biomass-stat and reports v = V/m/t, with V described as methanol volume in mL, m as biomass DCW in g/L and t as hours. The stated mL/g/h feeding-rate notation and the concentration-based definition of m are retained as a source ambiguity. No absolute feed volume, denominator correction or derived productivity is calculated.",
+      "locator": "Methods, Fed-batch HCDF, Methanol fed-batch fermentation (S3), final sentences",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.nature.com/articles/srep18439",
+      "title": "Liu et al. (2016). Scaling-up Fermentation of Pichia pastoris to demonstration-scale using new methanol-feeding strategy and increased air pressure instead of pure oxygen supplement",
+      "claim": "The primary article attributes Liu and colleagues and explicitly licenses the work under Creative Commons Attribution 4.0. The permissions credit Macmillan Publishers Limited (2016) and include the stated third-party-material qualification. No article snapshot, adapted figure or unsupported external licence claim is included in this record.",
+      "locator": "Primary article metadata, authors and permissions",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "gs115-10l-optimized",
+      "reason": "Absolute inoculum and final broth amounts are not established from the initial working volume or source 10% v/v inoculum; no calculation is made."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "gs115-100l-optimized",
+      "reason": "Initial medium and inoculum are separately reported. Total working volume is not computed, and the harvested broth amount does not establish every sampling-time culture volume."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "gs115-1000l-optimized",
+      "reason": "Initial medium and inoculum remain separate; neither their sum nor the later approximately 650-L harvest establishes actual broth volume at the selected induction 112-h point."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Exact activity-aliquot preparation and the unusual source nM unit definition remain unresolved. SD versus standard-error expansion conflicts, and assay replicates do not establish biological fermentation replicate count. No unreported normalization or error interval is reconstructed."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source comparison uses unequal selected induction times and scale-specific controls/seed arrangements. It does not isolate scale causality, prove equivalence from P > 0.05, or report enough independent-run information to establish reproducibility across fermentations."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource mapping was established for this selected engineered-yeast cultivation comparison."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T12:25:06Z",
+      "curator": "codex-review-yanglinensis",
+      "action": "CREATE",
+      "summary": "Curate GS115-3.5K-P1-2 glycoside-hydrolase activity scale transfer",
+      "history_file": "history/records/pichia-pastoris-gs115-3-5k-p1-2-glycoside-hydrolase-scale-transfer/2026-12-13T122506Z-codex-review-yanglinensis-bda1f6.yaml"
+    }
+  ]
+}

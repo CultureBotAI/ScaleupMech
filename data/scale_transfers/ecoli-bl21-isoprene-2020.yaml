@@ -1,0 +1,350 @@
+{
+  "id": "ScaleupMech:ecoli-bl21-isoprene-2020",
+  "name": "Escherichia coli BL21 two-vector isoprene production at 5-L and 300-L fermentor scales",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Lee et al. (2020) report observed fed-batch isoprene production by Escherichia coli BL21 carrying two plasmids at 5-L and 300-L fermentor scales. The paired Pmax outcomes are retained at their different reported culture durations, with oxygen-supply differences and unresolved medium-volume reporting made explicit.",
+  "organism": {
+    "reported_name": "Escherichia coli",
+    "strain_label": "BL21",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1002/2211-5463.12829",
+        "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+        "claim": "The source identifies Escherichia coli BL21 and separately identifies the two-vector cultures carrying pTS-sPT-MVA and pS-NA at both reported fermentor scales. BL21 (DE3) is a distinct strain in Table 1.",
+        "locator": "Materials and methods: Bacterial strains and plasmids; Table 1, BL21 row; Table 3, BL21 harboring pTS-sPT-MVA and pS-NA rows",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Pilot-scale evaluation of volatile isoprene production using the same source-reported BL21 two-vector condition at both scales. The source proceeds from 5-L fed-batch cultures to a 300-L cultivation with supplementary oxygen. This is observed cultivation, with no inference of manufacturing performance or economic equivalence.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1002/2211-5463.12829",
+        "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+        "claim": "The authors explicitly take the BL21 two-vector 5-L fed-batch results forward to an observed 300-L pilot cultivation and report 25.2 ± 0.15 g·L−1 isoprene after 72 h. Table 3 reports 22.29 ± 0.24 g·L−1 for the BL21 two-vector 5-L culture over 54 h.",
+        "locator": "Results: Escherichia coli BL21 in 300-L fed-batch cultivation for isoprene production using the two-vector system; Table 3; Discussion, final two paragraphs",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "bl21-two-vector-5l-fed-batch",
+      "name": "BL21 two-vector fed-batch cultivation in the 5-L fermentor",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed 5-L fed-batch cultivation over the 54 h listed in Table 3. The source increases aeration to 2 vvm at 22 h and adjusts agitation to limit oxygen depletion.",
+      "strain_context": {
+        "summary": "Escherichia coli BL21 harboring pTS-sPT-MVA and pS-NA (Table 3 labels); the prose also spells the first plasmid pTS-sPt-MVA. This is the two-vector condition, distinct from the single-vector BL21 and from BL21 (DE3).",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1002/2211-5463.12829",
+            "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+            "claim": "The source identifies Escherichia coli BL21 and separately identifies the two-vector cultures carrying pTS-sPT-MVA and pS-NA at both reported fermentor scales. BL21 (DE3) is a distinct strain in Table 1.",
+            "locator": "Materials and methods: Bacterial strains and plasmids; Table 1, BL21 row; Table 3, BL21 harboring pTS-sPT-MVA and pS-NA rows",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Source-designated fermentor size; not working or final broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1002/2211-5463.12829",
+                "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+                "claim": "The equipment is described as a 5-L fermentor. This is retained as the nominal fermentor scale; a 5-L working culture is not asserted.",
+                "locator": "Materials and methods: Culture conditions; Results: Escherichia coli BL21 in 300-L fed-batch cultivation for isoprene production using the two-vector system",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Glycerol/yeast-extract/casein-peptone initial medium with salts, trace elements, antifoam, kanamycin and chloramphenicol. The reported feed contains 800 g·L−1 glycerol and 80 g·L−1 yeast extract. The methods first lists 10 g·L−1 glycerol in the initial medium, then says the initial glycerol concentration was maintained as high as 50 g·L−1 during condition optimization; the specific initial concentration for this Table 3 condition is not unambiguously assigned.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1002/2211-5463.12829",
+            "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+            "claim": "The reported initial medium contains glycerol, yeast extract, casein peptone, ammonium sulfate, phosphate salts, magnesium sulfate, antifoam and selection antibiotics, plus trace elements. The continuous feed contains glycerol and yeast extract. The initial-medium-volume sentence names both 5-L and 300-L fermentors before a single 100-L value.",
+            "locator": "Materials and methods: Culture conditions",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1002/2211-5463.12829",
+          "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+          "claim": "The equipment is described as a 5-L fermentor. This is retained as the nominal fermentor scale; a 5-L working culture is not asserted.",
+          "locator": "Materials and methods: Culture conditions; Results: Escherichia coli BL21 in 300-L fed-batch cultivation for isoprene production using the two-vector system",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1002/2211-5463.12829",
+          "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+          "claim": "The 5 L row reports culture time 54 h and Pmax 22.29 ± 0.24 g·L−1. Footnote a defines the Pmax data as mean ± SD, n = 3 per strain.",
+          "locator": "Table 3: BL21 harboring pTS-sPT-MVA and pS-NA, 5 L row, Culture time and Pmax columns; footnote a",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1002/2211-5463.12829",
+          "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+          "claim": "The reported initial medium contains glycerol, yeast extract, casein peptone, ammonium sulfate, phosphate salts, magnesium sulfate, antifoam and selection antibiotics, plus trace elements. The continuous feed contains glycerol and yeast extract. The initial-medium-volume sentence names both 5-L and 300-L fermentors before a single 100-L value.",
+          "locator": "Materials and methods: Culture conditions",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "bl21-two-vector-300l-fed-batch",
+      "name": "BL21 two-vector fed-batch cultivation in the 300-L fermentor",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed 300-L pilot fed-batch cultivation over 72 h. The source reports supplemental oxygen initiated at 22 h, with oxygen supply adjusted to maintain dissolved oxygen between 20% and 40%. In the Results paragraph before Figure 3, dissolved oxygen appeared to become depleted from 11.5 to 28 h; the accompanying low-isoprene-productivity observation is marked data not shown. This qualified account is retained separately from the Table 3 Pmax measurements.",
+      "strain_context": {
+        "summary": "Escherichia coli BL21 harboring pTS-sPT-MVA and pS-NA (Table 3 labels); the prose also spells the first plasmid pTS-sPt-MVA. This is the two-vector condition, distinct from the single-vector BL21 and from BL21 (DE3).",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1002/2211-5463.12829",
+            "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+            "claim": "The source identifies Escherichia coli BL21 and separately identifies the two-vector cultures carrying pTS-sPT-MVA and pS-NA at both reported fermentor scales. BL21 (DE3) is a distinct strain in Table 1.",
+            "locator": "Materials and methods: Bacterial strains and plasmids; Table 1, BL21 row; Table 3, BL21 harboring pTS-sPT-MVA and pS-NA rows",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "300",
+            "qualifier": "REPORTED",
+            "value": 300,
+            "unit": "L",
+            "basis": "Source-designated fermentor size; not working or final broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1002/2211-5463.12829",
+                "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+                "claim": "The equipment is described as a 300-L fermentor. This is retained as the nominal fermentor scale; a 300-L working culture is not asserted.",
+                "locator": "Materials and methods: Culture conditions; Results: Escherichia coli BL21 in 300-L fed-batch cultivation for isoprene production using the two-vector system",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Glycerol/yeast-extract/casein-peptone initial medium with salts, trace elements, antifoam, kanamycin and chloramphenicol. The reported feed contains 800 g·L−1 glycerol and 80 g·L−1 yeast extract. The methods first lists 10 g·L−1 glycerol in the initial medium, then says the initial glycerol concentration was maintained as high as 50 g·L−1 during condition optimization; the specific initial concentration for this Table 3 condition is not unambiguously assigned.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1002/2211-5463.12829",
+            "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+            "claim": "The reported initial medium contains glycerol, yeast extract, casein peptone, ammonium sulfate, phosphate salts, magnesium sulfate, antifoam and selection antibiotics, plus trace elements. The continuous feed contains glycerol and yeast extract. The initial-medium-volume sentence names both 5-L and 300-L fermentors before a single 100-L value.",
+            "locator": "Materials and methods: Culture conditions",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1002/2211-5463.12829",
+          "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+          "claim": "The equipment is described as a 300-L fermentor. This is retained as the nominal fermentor scale; a 300-L working culture is not asserted.",
+          "locator": "Materials and methods: Culture conditions; Results: Escherichia coli BL21 in 300-L fed-batch cultivation for isoprene production using the two-vector system",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1002/2211-5463.12829",
+          "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+          "claim": "The 300 L row reports culture time 72 h and Pmax 25.2 ± 0.15 g·L−1. Footnote a defines the Pmax data as mean ± SD, n = 3 per strain.",
+          "locator": "Table 3: BL21 harboring pTS-sPT-MVA and pS-NA, 300 L row, Culture time and Pmax columns; footnote a",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1002/2211-5463.12829",
+          "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+          "claim": "The reported initial medium contains glycerol, yeast extract, casein peptone, ammonium sulfate, phosphate salts, magnesium sulfate, antifoam and selection antibiotics, plus trace elements. The continuous feed contains glycerol and yeast extract. The initial-medium-volume sentence names both 5-L and 300-L fermentors before a single 100-L value.",
+          "locator": "Materials and methods: Culture conditions",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1002/2211-5463.12829",
+          "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+          "claim": "Dissolved oxygen appeared to become depleted during 11.5–28 h of the 300-L cultivation; the accompanying low-productivity observation is reported with data not shown.",
+          "locator": "Results: Escherichia coli BL21 in 300-L fed-batch cultivation for isoprene production using the two-vector system; paragraph immediately before Figure 3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "bl21-5l-isoprene-pmax",
+      "condition_id": "bl21-two-vector-5l-fed-batch",
+      "endpoint": "TITER",
+      "name": "Maximum isoprene production (Pmax)",
+      "quantity": {
+        "reported_value": "22.29 ± 0.24",
+        "qualifier": "REPORTED",
+        "value": 22.29,
+        "unit": "g·L−1",
+        "basis": "Source-reported Pmax isoprene production per litre; mean ± SD, n = 3 per strain. The volume used to normalize the gas-chromatographic production result is not explicitly identified.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1002/2211-5463.12829",
+            "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+            "claim": "The 5 L row reports culture time 54 h and Pmax 22.29 ± 0.24 g·L−1. Footnote a defines the Pmax data as mean ± SD, n = 3 per strain.",
+            "locator": "Table 3: BL21 harboring pTS-sPT-MVA and pS-NA, 5 L row, Culture time and Pmax columns; footnote a",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Maximum product result in Table 3 for the 54-h fed-batch cultivation. Isoprene was measured using the source's online gas-chromatographic monitoring system; no liquid-broth concentration or new gas-to-liquid conversion is inferred."
+    },
+    {
+      "measurement_id": "bl21-300l-isoprene-pmax",
+      "condition_id": "bl21-two-vector-300l-fed-batch",
+      "endpoint": "TITER",
+      "name": "Maximum isoprene production (Pmax)",
+      "quantity": {
+        "reported_value": "25.2 ± 0.15",
+        "qualifier": "REPORTED",
+        "value": 25.2,
+        "unit": "g·L−1",
+        "basis": "Source-reported Pmax isoprene production per litre; mean ± SD, n = 3 per strain. The volume used to normalize the gas-chromatographic production result is not explicitly identified.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1002/2211-5463.12829",
+            "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+            "claim": "The 300 L row reports culture time 72 h and Pmax 25.2 ± 0.15 g·L−1. Footnote a defines the Pmax data as mean ± SD, n = 3 per strain.",
+            "locator": "Table 3: BL21 harboring pTS-sPT-MVA and pS-NA, 300 L row, Culture time and Pmax columns; footnote a",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Maximum product result in Table 3 for the 72-h fed-batch cultivation. Isoprene was measured using the source's online gas-chromatographic monitoring system; no liquid-broth concentration or new gas-to-liquid conversion is inferred."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "bl21-two-vector-isoprene-pmax-5l-to-300l",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "bl21-two-vector-5l-fed-batch",
+        "bl21-two-vector-300l-fed-batch"
+      ],
+      "measurement_ids": [
+        "bl21-5l-isoprene-pmax",
+        "bl21-300l-isoprene-pmax"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly advances the BL21 pTS-sPT-MVA/pS-NA 5-L fed-batch culture to the 300-L pilot study and reports the same Pmax endpoint for both in Table 3, interpreting the 300-L result as the highest isoprene production. The rows differ in culture time (54 versus 72 h), and supplemental oxygen is described for the 300-L run. This supports the authors' comparison of these observed outcomes, without establishing an effect caused solely by scale or matched timepoints.",
+      "interpretation": "Table 3 reports Pmax of 22.29 ± 0.24 g·L−1 at the 5-L scale and 25.2 ± 0.15 g·L−1 at the 300-L scale. The latter follows a longer cultivation with a different oxygen-supply strategy. No new fold change, productivity, yield or volume conversion is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1002/2211-5463.12829",
+          "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+          "claim": "The authors explicitly take the BL21 two-vector 5-L fed-batch results forward to an observed 300-L pilot cultivation and report 25.2 ± 0.15 g·L−1 isoprene after 72 h. Table 3 reports 22.29 ± 0.24 g·L−1 for the BL21 two-vector 5-L culture over 54 h.",
+          "locator": "Results: Escherichia coli BL21 in 300-L fed-batch cultivation for isoprene production using the two-vector system; Table 3; Discussion, final two paragraphs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "This record covers only the BL21 two-vector fed-batch transfer; the source's other strains and single-vector screening conditions are not interchangeable with it.",
+    "The methods sentence assigns '100 L of the initial medium' after 'a 5-L or 300-L fermentor'. Its scope is ambiguous. The value is preserved here as an unresolved source report and is not assigned to either condition; no working or final broth volume is inferred.",
+    "The source's initial glycerol description contains both 10 g·L−1 in the medium recipe and an optimization statement of concentrations as high as 50 g·L−1. The actual starting concentration for each compared run is unresolved.",
+    "The nominal scales are not the liquid culture volumes, and the denominator volume used for the gas-derived g·L−1 production values is not explicit.",
+    "Table 3 gives mean ± SD, n = 3 per strain, but does not separately describe the replication structure of the 300-L scale-up runs. The source's footnote is retained without asserting three independent pilot batches.",
+    "The Table 3 productivity and yield entries conflict with parts of the Results prose. For the 5-L BL21 two-vector condition the table gives Qp 412.77 mg·L−1·h−1, while the prose gives 714 mg·L−1·h−1; the prose claim that the 300-L Qp is highest is also inconsistent with the table's 350 mg·L−1·h−1. Those endpoints are not adjudicated or represented as improved performance in this record.",
+    "Different culture durations and oxygen-supply conditions preclude attributing the reported Pmax difference to scale alone. No matched-timepoint equivalence is established.",
+    "No taxonomic identifier or collection accession is inferred from the BL21 label. No PISCES resource was verified."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1002/2211-5463.12829",
+      "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+      "claim": "The source identifies Escherichia coli BL21 and separately identifies the two-vector cultures carrying pTS-sPT-MVA and pS-NA at both reported fermentor scales. BL21 (DE3) is a distinct strain in Table 1.",
+      "locator": "Materials and methods: Bacterial strains and plasmids; Table 1, BL21 row; Table 3, BL21 harboring pTS-sPT-MVA and pS-NA rows",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1002/2211-5463.12829",
+      "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+      "claim": "The authors explicitly take the BL21 two-vector 5-L fed-batch results forward to an observed 300-L pilot cultivation and report 25.2 ± 0.15 g·L−1 isoprene after 72 h. Table 3 reports 22.29 ± 0.24 g·L−1 for the BL21 two-vector 5-L culture over 54 h.",
+      "locator": "Results: Escherichia coli BL21 in 300-L fed-batch cultivation for isoprene production using the two-vector system; Table 3; Discussion, final two paragraphs",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1002/2211-5463.12829",
+      "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+      "claim": "The reported initial medium contains glycerol, yeast extract, casein peptone, ammonium sulfate, phosphate salts, magnesium sulfate, antifoam and selection antibiotics, plus trace elements. The continuous feed contains glycerol and yeast extract. The initial-medium-volume sentence names both 5-L and 300-L fermentors before a single 100-L value.",
+      "locator": "Materials and methods: Culture conditions",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1002/2211-5463.12829",
+      "title": "Engineered Escherichia coli strains as platforms for biological production of isoprene",
+      "claim": "The article identifies © 2020 The Authors and a Creative Commons Attribution 4.0 licence; published by FEBS Press and John Wiley & Sons Ltd.",
+      "locator": "Article copyright and licence statement",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "bl21-two-vector-5l-fed-batch",
+      "reason": "Working, actual and final-broth volumes are not established for this condition. The methods' single 100-L initial-medium statement ambiguously follows both fermentor sizes and is not repaired by inference."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "bl21-two-vector-300l-fed-batch",
+      "reason": "Working, actual and final-broth volumes are not established for this condition. The methods' single 100-L initial-medium statement ambiguously follows both fermentor sizes and is not repaired by inference."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The normalization volume for the online-GC-derived isoprene g·L−1 results is not specified in the inspected source. The Table 3 replication footnote does not explain independent 300-L batch replication."
+    },
+    {
+      "scope": "measurements",
+      "reason": "Productivity and yield claims contain table-versus-prose conflicts; the record retains the supported Pmax comparison and leaves the conflicting endpoints unresolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source compares observed transfer outcomes but does not isolate cultivation scale from the changed duration and oxygen-supply strategy."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No matching external PISCES resource metadata were verified during this source-based curation."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T01:24:22Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Curate BL21 isoprene transfer from 5 L to 300 L",
+      "history_file": "history/records/ecoli-bl21-isoprene-2020/2026-12-13T012422Z-codex-discover-bacterial-bd5ab2.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T01:31:21Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Preserve the source qualifier for apparent pilot oxygen depletion",
+      "history_file": "history/records/ecoli-bl21-isoprene-2020/2026-12-13T013121Z-codex-ee3c39.yaml"
+    }
+  ]
+}

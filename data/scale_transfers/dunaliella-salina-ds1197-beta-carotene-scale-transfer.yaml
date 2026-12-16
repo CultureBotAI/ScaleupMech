@@ -1,0 +1,545 @@
+{
+  "id": "ScaleupMech:dunaliella-salina-ds1197-beta-carotene-scale-transfer",
+  "name": "Dunaliella salina DS1197: outdoor β-carotene tray-to-pond comparison",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "A source-explicit comparison of final β-carotene concentrations in one outdoor laboratory tray and two pilot pond arms, with distinct volume roles, timepoints and environmental histories.",
+  "organism": {
+    "reported_name": "Dunaliella salina",
+    "strain_label": "DS1197",
+    "evidence": [
+      {
+        "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+        "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+        "claim": "The source explicitly identifies Dunaliella salina DS1197, collected from the East Coast of Thailand, isolated and cultured in Borowitzka’s medium. This is the authors’ strain label; no external collection accession, species crosswalk or equivalence to other Dunaliella strains is inferred.",
+        "locator": "Materials and Methods, printed heading “Stain”, pp. 84–85; Conclusion, pp. 88–89",
+        "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Outdoor laboratory salinity optimization and pilot pond-depth production experiments. The selected Table 2 endpoints concern actual β-carotene production cultures, not indoor seeds, preceding biomass growth, per-cell pigment content or carotenoid/chlorophyll ratios.",
+    "evidence": [
+      {
+        "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+        "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+        "claim": "The selected laboratory production experiment uses 5 l plastic trays outdoors. Table 2 calls this laboratory scale (5 L), but neither its caption nor the method separately distinguishes nominal tray capacity from the actual liquid fill. The record retains the source volume designation with unspecified role. The indoor 150 ml tubes, seed fraction and preceding growth cultures do not supply this missing fill.",
+        "locator": "Methods, Optimum salinity for outdoor β-carotene production, p. 85; actual Table 2 caption and laboratory column, p. 88",
+        "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      },
+      {
+        "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+        "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+        "claim": "For outdoor β-carotene production, Methods explicitly assigns working volumes of 250 l at 9 cm and 500 l at 18 cm to Experiment 1, and 300 l at 11 cm and 350 l at 13 cm to Experiment 2. Table 2 selects only the 250 l and 300 l arms. These are actual working volumes, not nominal vessel capacities. No volume is calculated from pond depth or other dimensions.",
+        "locator": "Methods, Optimum pond depth for outdoor β-carotene production, p. 85; actual Table 2, p. 88",
+        "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      },
+      {
+        "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+        "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+        "claim": "The laboratory salinity screen uses outdoor Borowitzka’s medium without KNO3 and 40% inoculum, reported as 2.16 × 10^6 cell ml−1. Results and Table 1 identify 12% NaCl as the selected arm with final β-carotene 51.73 µg ml−1 after 15 days; Table 2 repeats that laboratory endpoint. Pond production follows the separate medium-concentration growth stage and uses medium without KNO3. The selected pilot arms are not assigned a fully reconstructed recipe or assumed identical salinity and nutrient history from the laboratory protocol.",
+        "locator": "Methods, outdoor production and nitrate/pond-depth paragraphs, p. 85; Results Sections 3–5 and Table 1, pp. 86–87; Table 2, p. 88",
+        "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      },
+      {
+        "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+        "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+        "claim": "The Results explicitly compare plastic-tray laboratory production with raceway-pond pilot production, cite Table 2 and state that laboratory production is higher. They attribute the difference to cell density and pond depth. This is a descriptive source comparison of the three tabled observations; it does not establish an isolated scale effect or a dedicated cross-scale significance test.",
+        "locator": "Results Section 5, paragraph spanning pp. 87–88 and ending above Conclusion; actual Table 2, p. 88",
+        "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "ds1197-lab-tray-5l",
+      "name": "Outdoor laboratory tray, selected 12% NaCl arm",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Selected salinity-screen endpoint repeated in Table 2; actual outdoor cultivation with unreported tray fill and depth.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Source laboratory tray designation in Table 2; nominal capacity and actual liquid fill are not explicitly separated.",
+            "evidence": [
+              {
+                "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+                "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+                "claim": "The selected laboratory production experiment uses 5 l plastic trays outdoors. Table 2 calls this laboratory scale (5 L), but neither its caption nor the method separately distinguishes nominal tray capacity from the actual liquid fill. The record retains the source volume designation with unspecified role. The indoor 150 ml tubes, seed fraction and preceding growth cultures do not supply this missing fill.",
+                "locator": "Methods, Optimum salinity for outdoor β-carotene production, p. 85; actual Table 2 caption and laboratory column, p. 88",
+                "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Borowitzka’s medium without KNO3 at 12% NaCl for the selected production arm; the cited full formulation is not independently reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+            "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+            "claim": "The laboratory salinity screen uses outdoor Borowitzka’s medium without KNO3 and 40% inoculum, reported as 2.16 × 10^6 cell ml−1. Results and Table 1 identify 12% NaCl as the selected arm with final β-carotene 51.73 µg ml−1 after 15 days; Table 2 repeats that laboratory endpoint. Pond production follows the separate medium-concentration growth stage and uses medium without KNO3. The selected pilot arms are not assigned a fully reconstructed recipe or assumed identical salinity and nutrient history from the laboratory protocol.",
+            "locator": "Methods, outdoor production and nitrate/pond-depth paragraphs, p. 85; Results Sections 3–5 and Table 1, pp. 86–87; Table 2, p. 88",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "The source explicitly identifies Dunaliella salina DS1197, collected from the East Coast of Thailand, isolated and cultured in Borowitzka’s medium. This is the authors’ strain label; no external collection accession, species crosswalk or equivalence to other Dunaliella strains is inferred.",
+          "locator": "Materials and Methods, printed heading “Stain”, pp. 84–85; Conclusion, pp. 88–89",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "The selected laboratory production experiment uses 5 l plastic trays outdoors. Table 2 calls this laboratory scale (5 L), but neither its caption nor the method separately distinguishes nominal tray capacity from the actual liquid fill. The record retains the source volume designation with unspecified role. The indoor 150 ml tubes, seed fraction and preceding growth cultures do not supply this missing fill.",
+          "locator": "Methods, Optimum salinity for outdoor β-carotene production, p. 85; actual Table 2 caption and laboratory column, p. 88",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "The laboratory salinity screen uses outdoor Borowitzka’s medium without KNO3 and 40% inoculum, reported as 2.16 × 10^6 cell ml−1. Results and Table 1 identify 12% NaCl as the selected arm with final β-carotene 51.73 µg ml−1 after 15 days; Table 2 repeats that laboratory endpoint. Pond production follows the separate medium-concentration growth stage and uses medium without KNO3. The selected pilot arms are not assigned a fully reconstructed recipe or assumed identical salinity and nutrient history from the laboratory protocol.",
+          "locator": "Methods, outdoor production and nitrate/pond-depth paragraphs, p. 85; Results Sections 3–5 and Table 1, pp. 86–87; Table 2, p. 88",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "The two pond-depth experiments occur in different months: Experiment 1 in August 1999 and Experiment 2 in September 1999. Table 2 reports initial cell concentrations of 2.16 × 10^6, 2.03 × 10^5 and 1.95 × 10^5 cell ml−1 for the laboratory, 250 l and 300 l cultures. Their final endpoints are at 15, 14 and 15 days respectively. Laboratory cultivation date and tray depth are not supplied for this comparison. These differences limit common-time, common-environment and common-density interpretation.",
+          "locator": "Results Section 5, p. 87; actual Table 2, p. 88",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ]
+    },
+    {
+      "condition_id": "ds1197-pilot-250l-9cm",
+      "name": "Outdoor pilot pond, 250 l working volume and 9 cm depth",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Selected pond-depth Experiment 1 arm, conducted in August 1999. Separate from the preceding outdoor growth/medium-concentration experiment.",
+      "volumes": [
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "l",
+            "basis": "Explicit source working volume of the 9 cm pond-depth production arm; nominal vessel and final broth volumes are not given.",
+            "evidence": [
+              {
+                "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+                "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+                "claim": "For outdoor β-carotene production, Methods explicitly assigns working volumes of 250 l at 9 cm and 500 l at 18 cm to Experiment 1, and 300 l at 11 cm and 350 l at 13 cm to Experiment 2. Table 2 selects only the 250 l and 300 l arms. These are actual working volumes, not nominal vessel capacities. No volume is calculated from pond depth or other dimensions.",
+                "locator": "Methods, Optimum pond depth for outdoor β-carotene production, p. 85; actual Table 2, p. 88",
+                "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Production medium without KNO3 after the separately selected growth-medium concentration stage. Exact arm-specific nutrient carryover, salinity and complete external formulation are not independently established.",
+        "evidence": [
+          {
+            "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+            "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+            "claim": "The laboratory salinity screen uses outdoor Borowitzka’s medium without KNO3 and 40% inoculum, reported as 2.16 × 10^6 cell ml−1. Results and Table 1 identify 12% NaCl as the selected arm with final β-carotene 51.73 µg ml−1 after 15 days; Table 2 repeats that laboratory endpoint. Pond production follows the separate medium-concentration growth stage and uses medium without KNO3. The selected pilot arms are not assigned a fully reconstructed recipe or assumed identical salinity and nutrient history from the laboratory protocol.",
+            "locator": "Methods, outdoor production and nitrate/pond-depth paragraphs, p. 85; Results Sections 3–5 and Table 1, pp. 86–87; Table 2, p. 88",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "The source explicitly identifies Dunaliella salina DS1197, collected from the East Coast of Thailand, isolated and cultured in Borowitzka’s medium. This is the authors’ strain label; no external collection accession, species crosswalk or equivalence to other Dunaliella strains is inferred.",
+          "locator": "Materials and Methods, printed heading “Stain”, pp. 84–85; Conclusion, pp. 88–89",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "For outdoor β-carotene production, Methods explicitly assigns working volumes of 250 l at 9 cm and 500 l at 18 cm to Experiment 1, and 300 l at 11 cm and 350 l at 13 cm to Experiment 2. Table 2 selects only the 250 l and 300 l arms. These are actual working volumes, not nominal vessel capacities. No volume is calculated from pond depth or other dimensions.",
+          "locator": "Methods, Optimum pond depth for outdoor β-carotene production, p. 85; actual Table 2, p. 88",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "The laboratory salinity screen uses outdoor Borowitzka’s medium without KNO3 and 40% inoculum, reported as 2.16 × 10^6 cell ml−1. Results and Table 1 identify 12% NaCl as the selected arm with final β-carotene 51.73 µg ml−1 after 15 days; Table 2 repeats that laboratory endpoint. Pond production follows the separate medium-concentration growth stage and uses medium without KNO3. The selected pilot arms are not assigned a fully reconstructed recipe or assumed identical salinity and nutrient history from the laboratory protocol.",
+          "locator": "Methods, outdoor production and nitrate/pond-depth paragraphs, p. 85; Results Sections 3–5 and Table 1, pp. 86–87; Table 2, p. 88",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "The two pond-depth experiments occur in different months: Experiment 1 in August 1999 and Experiment 2 in September 1999. Table 2 reports initial cell concentrations of 2.16 × 10^6, 2.03 × 10^5 and 1.95 × 10^5 cell ml−1 for the laboratory, 250 l and 300 l cultures. Their final endpoints are at 15, 14 and 15 days respectively. Laboratory cultivation date and tray depth are not supplied for this comparison. These differences limit common-time, common-environment and common-density interpretation.",
+          "locator": "Results Section 5, p. 87; actual Table 2, p. 88",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ]
+    },
+    {
+      "condition_id": "ds1197-pilot-300l-11cm",
+      "name": "Outdoor pilot pond, 300 l working volume and 11 cm depth",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Selected pond-depth Experiment 2 arm, conducted in September 1999. Separate from the preceding outdoor growth/medium-concentration experiment.",
+      "volumes": [
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "300",
+            "qualifier": "REPORTED",
+            "value": 300,
+            "unit": "l",
+            "basis": "Explicit source working volume of the 11 cm pond-depth production arm; nominal vessel and final broth volumes are not given.",
+            "evidence": [
+              {
+                "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+                "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+                "claim": "For outdoor β-carotene production, Methods explicitly assigns working volumes of 250 l at 9 cm and 500 l at 18 cm to Experiment 1, and 300 l at 11 cm and 350 l at 13 cm to Experiment 2. Table 2 selects only the 250 l and 300 l arms. These are actual working volumes, not nominal vessel capacities. No volume is calculated from pond depth or other dimensions.",
+                "locator": "Methods, Optimum pond depth for outdoor β-carotene production, p. 85; actual Table 2, p. 88",
+                "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Production medium without KNO3 after the separately selected growth-medium concentration stage. Exact arm-specific nutrient carryover, salinity and complete external formulation are not independently established.",
+        "evidence": [
+          {
+            "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+            "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+            "claim": "The laboratory salinity screen uses outdoor Borowitzka’s medium without KNO3 and 40% inoculum, reported as 2.16 × 10^6 cell ml−1. Results and Table 1 identify 12% NaCl as the selected arm with final β-carotene 51.73 µg ml−1 after 15 days; Table 2 repeats that laboratory endpoint. Pond production follows the separate medium-concentration growth stage and uses medium without KNO3. The selected pilot arms are not assigned a fully reconstructed recipe or assumed identical salinity and nutrient history from the laboratory protocol.",
+            "locator": "Methods, outdoor production and nitrate/pond-depth paragraphs, p. 85; Results Sections 3–5 and Table 1, pp. 86–87; Table 2, p. 88",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "The source explicitly identifies Dunaliella salina DS1197, collected from the East Coast of Thailand, isolated and cultured in Borowitzka’s medium. This is the authors’ strain label; no external collection accession, species crosswalk or equivalence to other Dunaliella strains is inferred.",
+          "locator": "Materials and Methods, printed heading “Stain”, pp. 84–85; Conclusion, pp. 88–89",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "For outdoor β-carotene production, Methods explicitly assigns working volumes of 250 l at 9 cm and 500 l at 18 cm to Experiment 1, and 300 l at 11 cm and 350 l at 13 cm to Experiment 2. Table 2 selects only the 250 l and 300 l arms. These are actual working volumes, not nominal vessel capacities. No volume is calculated from pond depth or other dimensions.",
+          "locator": "Methods, Optimum pond depth for outdoor β-carotene production, p. 85; actual Table 2, p. 88",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "The laboratory salinity screen uses outdoor Borowitzka’s medium without KNO3 and 40% inoculum, reported as 2.16 × 10^6 cell ml−1. Results and Table 1 identify 12% NaCl as the selected arm with final β-carotene 51.73 µg ml−1 after 15 days; Table 2 repeats that laboratory endpoint. Pond production follows the separate medium-concentration growth stage and uses medium without KNO3. The selected pilot arms are not assigned a fully reconstructed recipe or assumed identical salinity and nutrient history from the laboratory protocol.",
+          "locator": "Methods, outdoor production and nitrate/pond-depth paragraphs, p. 85; Results Sections 3–5 and Table 1, pp. 86–87; Table 2, p. 88",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "The two pond-depth experiments occur in different months: Experiment 1 in August 1999 and Experiment 2 in September 1999. Table 2 reports initial cell concentrations of 2.16 × 10^6, 2.03 × 10^5 and 1.95 × 10^5 cell ml−1 for the laboratory, 250 l and 300 l cultures. Their final endpoints are at 15, 14 and 15 days respectively. Laboratory cultivation date and tray depth are not supplied for this comparison. These differences limit common-time, common-environment and common-density interpretation.",
+          "locator": "Results Section 5, p. 87; actual Table 2, p. 88",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "ds1197-lab-tray-5l-final-beta-carotene",
+      "condition_id": "ds1197-lab-tray-5l",
+      "endpoint": "TITER",
+      "name": "Final β-carotene concentration",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "51.73",
+        "qualifier": "REPORTED",
+        "value": 51.73,
+        "unit": "µg ml−1",
+        "basis": "Source-reported final β-carotene concentration per culture volume in Table 2, grounded in extraction/HPLC analysis. The full extract-to-culture normalization and calibration are not reproduced. This is neither a per-cell content nor a fermentation production rate.",
+        "evidence": [
+          {
+            "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+            "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+            "claim": "Table 2 reports final β-carotene concentrations of 51.73 µg ml−1 for the 5 L laboratory tray, 3.65 µg ml−1 for the 250 l, 9 cm pilot pond, and 3.84 µg ml−1 for the 300 l, 11 cm pilot pond. The respective cultivation periods are 15, 14 and 15 days. These are final concentrations, not production rates. The separate initial-concentration row and per-cell pg cell−1 row have different meanings and are not substituted or used to calculate new quantities.",
+            "locator": "Actual Table 2, Final beta-carotene (µg ml−1) row, Cultivation period (d) row and three column headers, p. 88",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          },
+          {
+            "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+            "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+            "claim": "The β-carotene analysis paragraph describes passing 5–10 ml of culture through a Whatman GF/C filter, calls the material subsequently wrapped and frozen “filtrate”, and describes extraction with 10–15 ml cold 90% acetone followed by HPLC detection in the supernatant, referring to Borowitzka (1991). The filtrate-versus-filter-retained-material wording is unresolved and is not silently corrected. Table 2 presents the results as culture production concentrations. The paper does not reproduce the full analytical calibration or equation converting extract signal to reported culture-volume concentration; that referenced protocol is not independently verified here. The retained values are empirical assay outcomes as reported, not inferred from cell counts or digitized from curves.",
+            "locator": "Methods, β-carotene analysis, p. 85; actual Table 2, p. 88; Literature Cited Borowitzka (1991), p. 89",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          },
+          {
+            "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+            "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+            "claim": "Table 2 gives no numerical uncertainty, biological replicate count or named cross-scale test for the three final β-carotene concentrations. Figures 5 and 6 describe carotenoid-to-chlorophyll ratios for the two depth experiments; their time-series values and the source’s earlier growth statistics are not uncertainty estimates, endpoint times or β-carotene concentrations for Table 2.",
+            "locator": "Actual Table 2 and actual Figures 5–6 with captions, p. 88; preceding growth and depth Results, pp. 86–87",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        ]
+      },
+      "sampling_context": "Table 2 final endpoint after the explicitly tabulated 15 d cultivation period. Replicate count, numeric dispersion and time of day are unreported. Pigment-ratio curve timing is not substituted for this tabled endpoint."
+    },
+    {
+      "measurement_id": "ds1197-pilot-250l-9cm-final-beta-carotene",
+      "condition_id": "ds1197-pilot-250l-9cm",
+      "endpoint": "TITER",
+      "name": "Final β-carotene concentration",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "3.65",
+        "qualifier": "REPORTED",
+        "value": 3.65,
+        "unit": "µg ml−1",
+        "basis": "Source-reported final β-carotene concentration per culture volume in Table 2, grounded in extraction/HPLC analysis. The full extract-to-culture normalization and calibration are not reproduced. This is neither a per-cell content nor a fermentation production rate.",
+        "evidence": [
+          {
+            "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+            "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+            "claim": "Table 2 reports final β-carotene concentrations of 51.73 µg ml−1 for the 5 L laboratory tray, 3.65 µg ml−1 for the 250 l, 9 cm pilot pond, and 3.84 µg ml−1 for the 300 l, 11 cm pilot pond. The respective cultivation periods are 15, 14 and 15 days. These are final concentrations, not production rates. The separate initial-concentration row and per-cell pg cell−1 row have different meanings and are not substituted or used to calculate new quantities.",
+            "locator": "Actual Table 2, Final beta-carotene (µg ml−1) row, Cultivation period (d) row and three column headers, p. 88",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          },
+          {
+            "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+            "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+            "claim": "The β-carotene analysis paragraph describes passing 5–10 ml of culture through a Whatman GF/C filter, calls the material subsequently wrapped and frozen “filtrate”, and describes extraction with 10–15 ml cold 90% acetone followed by HPLC detection in the supernatant, referring to Borowitzka (1991). The filtrate-versus-filter-retained-material wording is unresolved and is not silently corrected. Table 2 presents the results as culture production concentrations. The paper does not reproduce the full analytical calibration or equation converting extract signal to reported culture-volume concentration; that referenced protocol is not independently verified here. The retained values are empirical assay outcomes as reported, not inferred from cell counts or digitized from curves.",
+            "locator": "Methods, β-carotene analysis, p. 85; actual Table 2, p. 88; Literature Cited Borowitzka (1991), p. 89",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          },
+          {
+            "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+            "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+            "claim": "Table 2 gives no numerical uncertainty, biological replicate count or named cross-scale test for the three final β-carotene concentrations. Figures 5 and 6 describe carotenoid-to-chlorophyll ratios for the two depth experiments; their time-series values and the source’s earlier growth statistics are not uncertainty estimates, endpoint times or β-carotene concentrations for Table 2.",
+            "locator": "Actual Table 2 and actual Figures 5–6 with captions, p. 88; preceding growth and depth Results, pp. 86–87",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        ]
+      },
+      "sampling_context": "Table 2 final endpoint after the explicitly tabulated 14 d cultivation period. Replicate count, numeric dispersion and time of day are unreported. Pigment-ratio curve timing is not substituted for this tabled endpoint."
+    },
+    {
+      "measurement_id": "ds1197-pilot-300l-11cm-final-beta-carotene",
+      "condition_id": "ds1197-pilot-300l-11cm",
+      "endpoint": "TITER",
+      "name": "Final β-carotene concentration",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "3.84",
+        "qualifier": "REPORTED",
+        "value": 3.84,
+        "unit": "µg ml−1",
+        "basis": "Source-reported final β-carotene concentration per culture volume in Table 2, grounded in extraction/HPLC analysis. The full extract-to-culture normalization and calibration are not reproduced. This is neither a per-cell content nor a fermentation production rate.",
+        "evidence": [
+          {
+            "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+            "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+            "claim": "Table 2 reports final β-carotene concentrations of 51.73 µg ml−1 for the 5 L laboratory tray, 3.65 µg ml−1 for the 250 l, 9 cm pilot pond, and 3.84 µg ml−1 for the 300 l, 11 cm pilot pond. The respective cultivation periods are 15, 14 and 15 days. These are final concentrations, not production rates. The separate initial-concentration row and per-cell pg cell−1 row have different meanings and are not substituted or used to calculate new quantities.",
+            "locator": "Actual Table 2, Final beta-carotene (µg ml−1) row, Cultivation period (d) row and three column headers, p. 88",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          },
+          {
+            "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+            "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+            "claim": "The β-carotene analysis paragraph describes passing 5–10 ml of culture through a Whatman GF/C filter, calls the material subsequently wrapped and frozen “filtrate”, and describes extraction with 10–15 ml cold 90% acetone followed by HPLC detection in the supernatant, referring to Borowitzka (1991). The filtrate-versus-filter-retained-material wording is unresolved and is not silently corrected. Table 2 presents the results as culture production concentrations. The paper does not reproduce the full analytical calibration or equation converting extract signal to reported culture-volume concentration; that referenced protocol is not independently verified here. The retained values are empirical assay outcomes as reported, not inferred from cell counts or digitized from curves.",
+            "locator": "Methods, β-carotene analysis, p. 85; actual Table 2, p. 88; Literature Cited Borowitzka (1991), p. 89",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          },
+          {
+            "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+            "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+            "claim": "Table 2 gives no numerical uncertainty, biological replicate count or named cross-scale test for the three final β-carotene concentrations. Figures 5 and 6 describe carotenoid-to-chlorophyll ratios for the two depth experiments; their time-series values and the source’s earlier growth statistics are not uncertainty estimates, endpoint times or β-carotene concentrations for Table 2.",
+            "locator": "Actual Table 2 and actual Figures 5–6 with captions, p. 88; preceding growth and depth Results, pp. 86–87",
+            "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        ]
+      },
+      "sampling_context": "Table 2 final endpoint after the explicitly tabulated 15 d cultivation period. Replicate count, numeric dispersion and time of day are unreported. Pigment-ratio curve timing is not substituted for this tabled endpoint."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "ds1197-table2-lab-to-pilot-beta-carotene",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "ds1197-lab-tray-5l",
+        "ds1197-pilot-250l-9cm",
+        "ds1197-pilot-300l-11cm"
+      ],
+      "measurement_ids": [
+        "ds1197-lab-tray-5l-final-beta-carotene",
+        "ds1197-pilot-250l-9cm-final-beta-carotene",
+        "ds1197-pilot-300l-11cm-final-beta-carotene"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The authors explicitly compare tray laboratory and pond pilot β-carotene production in Table 2 and describe higher laboratory production. One descriptive group comparison retains the shared reported strain and culture-concentration endpoint while preserving different starting cell densities, pond depths, calendar windows, cultivation durations and incompletely specified medium histories.",
+      "interpretation": "The three final concentrations are retained exactly as printed. The author explanation involving cell density and depth is attributed to the source; no cross-scale hypothesis test, isolated volume effect, conversion, fold change or matched-time claim is added.",
+      "evidence": [
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "Table 2 reports final β-carotene concentrations of 51.73 µg ml−1 for the 5 L laboratory tray, 3.65 µg ml−1 for the 250 l, 9 cm pilot pond, and 3.84 µg ml−1 for the 300 l, 11 cm pilot pond. The respective cultivation periods are 15, 14 and 15 days. These are final concentrations, not production rates. The separate initial-concentration row and per-cell pg cell−1 row have different meanings and are not substituted or used to calculate new quantities.",
+          "locator": "Actual Table 2, Final beta-carotene (µg ml−1) row, Cultivation period (d) row and three column headers, p. 88",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "The Results explicitly compare plastic-tray laboratory production with raceway-pond pilot production, cite Table 2 and state that laboratory production is higher. They attribute the difference to cell density and pond depth. This is a descriptive source comparison of the three tabled observations; it does not establish an isolated scale effect or a dedicated cross-scale significance test.",
+          "locator": "Results Section 5, paragraph spanning pp. 87–88 and ending above Conclusion; actual Table 2, p. 88",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "The two pond-depth experiments occur in different months: Experiment 1 in August 1999 and Experiment 2 in September 1999. Table 2 reports initial cell concentrations of 2.16 × 10^6, 2.03 × 10^5 and 1.95 × 10^5 cell ml−1 for the laboratory, 250 l and 300 l cultures. Their final endpoints are at 15, 14 and 15 days respectively. Laboratory cultivation date and tray depth are not supplied for this comparison. These differences limit common-time, common-environment and common-density interpretation.",
+          "locator": "Results Section 5, p. 87; actual Table 2, p. 88",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+          "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+          "claim": "Table 2 gives no numerical uncertainty, biological replicate count or named cross-scale test for the three final β-carotene concentrations. Figures 5 and 6 describe carotenoid-to-chlorophyll ratios for the two depth experiments; their time-series values and the source’s earlier growth statistics are not uncertainty estimates, endpoint times or β-carotene concentrations for Table 2.",
+          "locator": "Actual Table 2 and actual Figures 5–6 with captions, p. 88; preceding growth and depth Results, pp. 86–87",
+          "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "DS1197 is the source-reported isolate label. No independently established collection identifier or taxonomy mapping is added.",
+    "The 5 L tray designation does not separately identify nominal capacity and liquid fill. Pilot 250 l and 300 l values are explicitly working volumes. No seed, depth or geometry calculation supplies missing volumes.",
+    "The tabled production concentrations are empirical HPLC-based results. The full cited analytical method and extract-to-culture normalization are not reproduced, and no conversion is reconstructed. The β-carotene method calls the material passed through the GF/C filter “filtrate” before describing wrapping, freezing and extraction; its relation to filter-retained material is unresolved.",
+    "The three endpoints occur after 15, 14 and 15 days. Pond arms were cultivated in August and September 1999; laboratory date is unreported. Similar endpoint names do not establish a common environment or common sampling clock.",
+    "Starting cell concentrations and depths differ, and exact pilot salinity/nutrient histories are not fully resolved from the selected-arm descriptions. The source attributes higher laboratory production to cell density and depth, without isolating scale as a causal variable.",
+    "The source gives no selected-endpoint replicate count, numeric uncertainty or cross-scale significance test. Statistics from preceding growth experiments and Figures 5/6 pigment-ratio curves are not transferred to these concentration outcomes.",
+    "Initial β-carotene, per-cell pg cell−1 content, other salinity/depth arms and carotenoid/chlorophyll ratios are outside this record’s selected endpoint scope. No ratios or inferred production rates are calculated.",
+    "The original article text and actual Table 2/Figures 5–6 were inspected. The full cited Borowitzka analytical and medium protocols and a broader external taxonomy/PISCES mapping were not independently established."
+  ],
+  "evidence": [
+    {
+      "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+      "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+      "claim": "The source explicitly identifies Dunaliella salina DS1197, collected from the East Coast of Thailand, isolated and cultured in Borowitzka’s medium. This is the authors’ strain label; no external collection accession, species crosswalk or equivalence to other Dunaliella strains is inferred.",
+      "locator": "Materials and Methods, printed heading “Stain”, pp. 84–85; Conclusion, pp. 88–89",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+      "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+      "claim": "The selected laboratory production experiment uses 5 l plastic trays outdoors. Table 2 calls this laboratory scale (5 L), but neither its caption nor the method separately distinguishes nominal tray capacity from the actual liquid fill. The record retains the source volume designation with unspecified role. The indoor 150 ml tubes, seed fraction and preceding growth cultures do not supply this missing fill.",
+      "locator": "Methods, Optimum salinity for outdoor β-carotene production, p. 85; actual Table 2 caption and laboratory column, p. 88",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+      "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+      "claim": "For outdoor β-carotene production, Methods explicitly assigns working volumes of 250 l at 9 cm and 500 l at 18 cm to Experiment 1, and 300 l at 11 cm and 350 l at 13 cm to Experiment 2. Table 2 selects only the 250 l and 300 l arms. These are actual working volumes, not nominal vessel capacities. No volume is calculated from pond depth or other dimensions.",
+      "locator": "Methods, Optimum pond depth for outdoor β-carotene production, p. 85; actual Table 2, p. 88",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+      "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+      "claim": "The laboratory salinity screen uses outdoor Borowitzka’s medium without KNO3 and 40% inoculum, reported as 2.16 × 10^6 cell ml−1. Results and Table 1 identify 12% NaCl as the selected arm with final β-carotene 51.73 µg ml−1 after 15 days; Table 2 repeats that laboratory endpoint. Pond production follows the separate medium-concentration growth stage and uses medium without KNO3. The selected pilot arms are not assigned a fully reconstructed recipe or assumed identical salinity and nutrient history from the laboratory protocol.",
+      "locator": "Methods, outdoor production and nitrate/pond-depth paragraphs, p. 85; Results Sections 3–5 and Table 1, pp. 86–87; Table 2, p. 88",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+      "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+      "claim": "Table 2 reports final β-carotene concentrations of 51.73 µg ml−1 for the 5 L laboratory tray, 3.65 µg ml−1 for the 250 l, 9 cm pilot pond, and 3.84 µg ml−1 for the 300 l, 11 cm pilot pond. The respective cultivation periods are 15, 14 and 15 days. These are final concentrations, not production rates. The separate initial-concentration row and per-cell pg cell−1 row have different meanings and are not substituted or used to calculate new quantities.",
+      "locator": "Actual Table 2, Final beta-carotene (µg ml−1) row, Cultivation period (d) row and three column headers, p. 88",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+      "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+      "claim": "The β-carotene analysis paragraph describes passing 5–10 ml of culture through a Whatman GF/C filter, calls the material subsequently wrapped and frozen “filtrate”, and describes extraction with 10–15 ml cold 90% acetone followed by HPLC detection in the supernatant, referring to Borowitzka (1991). The filtrate-versus-filter-retained-material wording is unresolved and is not silently corrected. Table 2 presents the results as culture production concentrations. The paper does not reproduce the full analytical calibration or equation converting extract signal to reported culture-volume concentration; that referenced protocol is not independently verified here. The retained values are empirical assay outcomes as reported, not inferred from cell counts or digitized from curves.",
+      "locator": "Methods, β-carotene analysis, p. 85; actual Table 2, p. 88; Literature Cited Borowitzka (1991), p. 89",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+      "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+      "claim": "The Results explicitly compare plastic-tray laboratory production with raceway-pond pilot production, cite Table 2 and state that laboratory production is higher. They attribute the difference to cell density and pond depth. This is a descriptive source comparison of the three tabled observations; it does not establish an isolated scale effect or a dedicated cross-scale significance test.",
+      "locator": "Results Section 5, paragraph spanning pp. 87–88 and ending above Conclusion; actual Table 2, p. 88",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+      "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+      "claim": "The two pond-depth experiments occur in different months: Experiment 1 in August 1999 and Experiment 2 in September 1999. Table 2 reports initial cell concentrations of 2.16 × 10^6, 2.03 × 10^5 and 1.95 × 10^5 cell ml−1 for the laboratory, 250 l and 300 l cultures. Their final endpoints are at 15, 14 and 15 days respectively. Laboratory cultivation date and tray depth are not supplied for this comparison. These differences limit common-time, common-environment and common-density interpretation.",
+      "locator": "Results Section 5, p. 87; actual Table 2, p. 88",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+      "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+      "claim": "Table 2 gives no numerical uncertainty, biological replicate count or named cross-scale test for the three final β-carotene concentrations. Figures 5 and 6 describe carotenoid-to-chlorophyll ratios for the two depth experiments; their time-series values and the source’s earlier growth statistics are not uncertainty estimates, endpoint times or β-carotene concentrations for Table 2.",
+      "locator": "Actual Table 2 and actual Figures 5–6 with captions, p. 88; preceding growth and depth Results, pp. 86–87",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://li01.tci-thaijo.org/index.php/anres/article/view/242790",
+      "title": "Bhumibhamon et al. (2003). The Optimum use of Salinity, Nitrate and Pond Depth for β-Carotene Production of Dunaliella salina",
+      "claim": "The publisher identifies the article as a 2003 research article in volume 37(1), pages 84–89 and provides an article-specific CC BY-NC-ND 4.0 licence notice. The unchanged original is retained outside Git. The stable publisher URL identifies the source; no DOI is supplied by this record. Local shared-library registration and pending Drive publication are separate from primary scientific support.",
+      "locator": "Original title page, p. 84; publisher article landing publication metadata and License section",
+      "source_license": "CC BY-NC-ND 4.0; article-specific publisher landing License section links http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "No external collection accession or verified taxonomy identifier was established for source isolate DS1197."
+    },
+    {
+      "scope": "volumes",
+      "reason": "Tray nominal-versus-working role and liquid fill, plus pilot nominal/final-broth amounts, are unreported."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Full extract-to-culture HPLC normalization, replicate hierarchy and numerical dispersion require the original assay data or cited protocol. The primary method’s “filtrate” wording also leaves the identity of the extracted filtration material unresolved."
+    },
+    {
+      "scope": "media",
+      "reason": "Complete cited formulation and exact selected pilot salinity/nutrient carryover are not independently resolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Unequal times, calendar windows, starting densities and depths limit the source-described group comparison."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource was established."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T17:22:10Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Curate DS1197 outdoor tray-to-pond beta-carotene transfer",
+      "history_file": "history/records/dunaliella-salina-ds1197-beta-carotene-scale-transfer/2026-12-13T172210Z-codex-researcher-4ac50f.yaml"
+    }
+  ]
+}

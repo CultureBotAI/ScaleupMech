@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/kluyveromyces-marxianus-wut240-biphasic-2pe-scale-transfer.yaml",
+    "slug": "kluyveromyces-marxianus-wut240-biphasic-2pe-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T134918Z-codex-discover-bacterial-c1d3bd",
+    "timestamp": "2026-12-13T13:49:18Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate WUT240 biphasic 2-phenylethanol scale transfer",
+      "details": "Add independently reviewed open-access WUT240 flask and two reactor observations. Preserve source-reported phase titers and calculated totals, initial-medium volumes, reactor sample-preparation limits, Equation 1 definition conflict and distinct transfer versus same-scale comparisons. Prospective author codex-discover-bacterial; root executes the native writer."
+    }
+  ]
+}

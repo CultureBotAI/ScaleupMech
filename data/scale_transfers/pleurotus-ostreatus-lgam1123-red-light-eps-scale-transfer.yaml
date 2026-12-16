@@ -1,0 +1,551 @@
+{
+  "id": "ScaleupMech:pleurotus-ostreatus-lgam1123-red-light-eps-scale-transfer",
+  "name": "Pleurotus ostreatus LGAM 1123 red-light peak EPS scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Actual red-light flask and stirred-tank cultivation of LGAM 1123 with source-described similar maximum extracellular-polysaccharide concentrations. The reported peaks occur on flask day 17 and tank day 8; distinct volume roles, undefined uncertainty and replication, and the tank eight-versus-nine-day duration conflict remain explicit.",
+  "organism": {
+    "reported_name": "Pleurotus ostreatus",
+    "strain_label": "LGAM 1123",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/fermentation10060313",
+        "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+        "claim": "The study identifies the oyster mushroom as Pleurotus ostreatus LGAM 1123 and names the Laboratory of General and Agricultural Microbiology, Agricultural University of Athens, as its source. No independent collection crosswalk, sequence accession or taxonomic reassignment is established here. Other fungal strains discussed in the article are not assigned to these conditions.",
+        "locator": "Section 2.2 Microorganism, p. 3; Acknowledgments, p. 13.",
+        "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Submerged EPS production using red light, after a separate wavelength screen. Retain the authors’ descriptive scale comparison of peak assay concentrations; exclude the green-light arm, screening endpoints, intracellular polysaccharides, protein, source-calculated productivity and crude-product composition/activity endpoints.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/fermentation10060313",
+        "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+        "claim": "Section 2.3 states that all experiments use 54 g/L glucose and 18 g/L yeast extract with suitable micronutrients and Vitamin B1. Preculture preparation and the detailed optimum-medium formulation are referred to an earlier paper. Those external details were not independently read, and no missing micronutrient composition, flask temperature, flask agitation or inoculum amount is imported.",
+        "locator": "Section 2.3 Media and Growth Conditions, p. 3; Sections 2.11–2.12, p. 6; reference 26 bibliographic entry, p. 14.",
+        "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/fermentation10060313",
+        "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+        "claim": "For extracellular polysaccharides, culture-broth supernatant is mixed with ethanol (1:4 v/v), incubated overnight at 4°C and centrifuged to retain the precipitated fraction. EPS is determined by the phenol-sulfuric acid method with a glucose standard curve. The selected g/L results are the source-reported EPS assay concentrations from cultivation, not newly calculated concentrations or a purified pleuran-specific titer. The subsequent freeze-dried crude-powder composition and antioxidant analyses are separate outcomes.",
+        "locator": "Section 2.6 Polysaccharide Estimation and Analysis, p. 4, paragraph beginning For extracellular polysaccharides and following crude-product paragraph; Section 3.5, pp. 8–9.",
+        "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/fermentation10060313",
+        "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+        "claim": "The authors explicitly describe the red-light tank as a scale-up of the same LGAM 1123 cultivation and say that it achieves a similar EPS production value to the red-flask experiment. The Conclusions distinguish similar polysaccharide production from higher productivity. This supports a descriptive concentration comparison at the separately reported maxima, not matched-time equivalence, a cross-scale significance test or a causal volume-only effect. No ratio or concentration difference is calculated from the two reported values.",
+        "locator": "Discussion, p. 11, paragraph beginning Focusing on EPS production; Conclusions, pp. 12–13; Abstract, p. 1; Sections 3.3–3.4 and Table 2, pp. 7–8.",
+        "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/fermentation10060313",
+        "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+        "claim": "The earlier 18-day wavelength screen uses LEDs beneath the flasks and has a red EPS entry of 1.8 ± 0.2 g/L in Table 1; it is not the selected 17-day red-incubator experiment. The later red/green crude-product Table 3 entries are also not substituted for the selected maxima. The tank IPS maximum is printed as 28.8 ± 5.0% dw in Section 3.4 but 28.8 ± 0.1% dw in Table 2. That separate intracellular endpoint is excluded and its conflicting uncertainty is not transferred to EPS.",
+        "locator": "Sections 2.9 and 2.11, pp. 5–6; actual Table 1, p. 6; Section 3.4 and actual Table 2, p. 8; Table 3, p. 9.",
+        "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "lgam1123-red-flask",
+      "name": "LGAM 1123 red-light flask experiment",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Ten baffled flasks each contain the reported 100 mL medium amount under constant red light at the front of the incubator for 17 days. Ten flasks is the experiment’s vessel count, not an inferred per-time-point biological n.",
+      "strain_context": {
+        "summary": "Source-reported Pleurotus ostreatus LGAM 1123.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation10060313",
+            "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+            "claim": "The study identifies the oyster mushroom as Pleurotus ostreatus LGAM 1123 and names the Laboratory of General and Agricultural Microbiology, Agricultural University of Athens, as its source. No independent collection crosswalk, sequence accession or taxonomic reassignment is established here. Other fungal strains discussed in the article are not assigned to these conditions.",
+            "locator": "Section 2.2 Microorganism, p. 3; Acknowledgments, p. 13.",
+            "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "mL",
+            "basis": "Medium in each selected red-light flask; not a reported nominal vessel capacity, reconstructed working volume or aggregate over ten flasks.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation10060313",
+                "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+                "claim": "The selected red-light experiment uses ten Erlenmeyer baffled flasks, each containing 100 mL of the optimum medium, with constant red light of 60 µmole·m−2·sec−1 supplied at the front of the incubator. The experiment lasts 17 days and samples are withdrawn at specified intervals. The 100 mL statement is the medium amount; the selected flask nominal capacity, transferred inoculum and final broth volume are not supplied in this subsection. The 100 mL vessel designation in the earlier wavelength screen is not reassigned to this separate experiment.",
+                "locator": "Section 2.11 Cultivation Using Red LEDs, p. 6; actual Figure 1b and caption, p. 5; separate screening Section 2.9, p. 5.",
+                "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source optimum medium: 54 g/L glucose and 18 g/L yeast extract, supplemented with micronutrients and Vitamin B1. Detailed micronutrient and preculture composition is referred to prior work and not imported.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation10060313",
+            "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+            "claim": "Section 2.3 states that all experiments use 54 g/L glucose and 18 g/L yeast extract with suitable micronutrients and Vitamin B1. Preculture preparation and the detailed optimum-medium formulation are referred to an earlier paper. Those external details were not independently read, and no missing micronutrient composition, flask temperature, flask agitation or inoculum amount is imported.",
+            "locator": "Section 2.3 Media and Growth Conditions, p. 3; Sections 2.11–2.12, p. 6; reference 26 bibliographic entry, p. 14.",
+            "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "The selected red-light experiment uses ten Erlenmeyer baffled flasks, each containing 100 mL of the optimum medium, with constant red light of 60 µmole·m−2·sec−1 supplied at the front of the incubator. The experiment lasts 17 days and samples are withdrawn at specified intervals. The 100 mL statement is the medium amount; the selected flask nominal capacity, transferred inoculum and final broth volume are not supplied in this subsection. The 100 mL vessel designation in the earlier wavelength screen is not reassigned to this separate experiment.",
+          "locator": "Section 2.11 Cultivation Using Red LEDs, p. 6; actual Figure 1b and caption, p. 5; separate screening Section 2.9, p. 5.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "In the selected red-light flask experiment, Section 3.3 states that cultivation lasts 17 days and maximum EPS production is 4.1 ± 0.4 g/L on the last day of cultivation. Figure 3a identifies EPS as the dotted curve with a separate g/L axis and visible vertical error bars. The prose literal supplies the retained numerical result; no point or error interval is digitized.",
+          "locator": "Section 3.3 Cultivation in Baffled Flasks Using Red Light, p. 7, paragraph continuing to the last-day EPS sentence; actual Figure 3a and caption, p. 8.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "The red-flask Methods names ten flasks but does not assign their number as independent biological replication at each time point. The tank Methods does not specify independent replicate-run or analytical-repeat counts. The selected EPS literals include ± terms, and actual Figure 3a and supplementary Figure S3c show vertical error bars, but the selected text/captions do not define those terms as SD or SE. Table 1 Tukey letters concern the separate wavelength screen, and Table 3 ANOVA/Sidak annotations concern red-versus-green crude-product analysis; neither supplies a cross-scale test for the selected peak EPS pair.",
+          "locator": "Sections 2.11–2.12, p. 6; actual Table 1 and caption, p. 6; Section 3.3, p. 7; actual Figure 3a and Table 2, p. 8; Table 3 and caption, p. 9; supplementary Figure S3c and caption, p. 3.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "The earlier 18-day wavelength screen uses LEDs beneath the flasks and has a red EPS entry of 1.8 ± 0.2 g/L in Table 1; it is not the selected 17-day red-incubator experiment. The later red/green crude-product Table 3 entries are also not substituted for the selected maxima. The tank IPS maximum is printed as 28.8 ± 5.0% dw in Section 3.4 but 28.8 ± 0.1% dw in Table 2. That separate intracellular endpoint is excluded and its conflicting uncertainty is not transferred to EPS.",
+          "locator": "Sections 2.9 and 2.11, pp. 5–6; actual Table 1, p. 6; Section 3.4 and actual Table 2, p. 8; Table 3, p. 9.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        }
+      ]
+    },
+    {
+      "condition_id": "lgam1123-red-tank",
+      "name": "LGAM 1123 red-light stirred-tank experiment",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Nominal 3.5 L tank filled with 1.5 L medium, continuous red light, initial pH 5.0, 200 rpm, 1 vvm and controlled temperature 28°C. Source 5% (v/v) inoculum fraction from a 12-day culture remains unconverted. Initial pH is not claimed controlled. Methods says eight days; Results and supplementary day-nine samples establish a longer reported timeline.",
+      "strain_context": {
+        "summary": "Same source-reported LGAM 1123 strain used in the explicit red-light scale-up.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation10060313",
+            "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+            "claim": "The study identifies the oyster mushroom as Pleurotus ostreatus LGAM 1123 and names the Laboratory of General and Agricultural Microbiology, Agricultural University of Athens, as its source. No independent collection crosswalk, sequence accession or taxonomic reassignment is established here. Other fungal strains discussed in the article are not assigned to these conditions.",
+            "locator": "Section 2.2 Microorganism, p. 3; Acknowledgments, p. 13.",
+            "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation10060313",
+            "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+            "claim": "The authors explicitly describe the red-light tank as a scale-up of the same LGAM 1123 cultivation and say that it achieves a similar EPS production value to the red-flask experiment. The Conclusions distinguish similar polysaccharide production from higher productivity. This supports a descriptive concentration comparison at the separately reported maxima, not matched-time equivalence, a cross-scale significance test or a causal volume-only effect. No ratio or concentration difference is calculated from the two reported values.",
+            "locator": "Discussion, p. 11, paragraph beginning Focusing on EPS production; Conclusions, pp. 12–13; Abstract, p. 1; Sections 3.3–3.4 and Table 2, pp. 7–8.",
+            "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "3.5",
+            "qualifier": "REPORTED",
+            "value": 3.5,
+            "unit": "L",
+            "basis": "Reported stirred-tank vessel designation, separate from its 1.5 L medium charge.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation10060313",
+                "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+                "claim": "The selected tank is a nominal 3.5 L stirred vessel filled with 1.5 L of optimum medium. It receives a source-reported 5% (v/v) of total fermentation volume from a well-grown 12-day culture; this fraction is not converted to an absolute inoculum or added to the medium amount. Continuous red light is 60 µmole·m−2·sec−1. Initial conditions are pH 5.0, 200 rpm and 1 vvm, with temperature maintained at 28°C by a water jacket. Methods states an eight-day experiment. The Discussion describes the experiment as non-controlled pH; initial pH is not a maintained pH set point.",
+                "locator": "Section 2.12 Scale up in a 3.5 L Stirred Tank Bioreactor Using Red LEDs, p. 6; actual Figure 1d, p. 5; Discussion, p. 11, paragraph beginning Focusing on EPS production.",
+                "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "1.5",
+            "qualifier": "REPORTED",
+            "value": 1.5,
+            "unit": "L",
+            "basis": "Medium used to fill the tank before separately stated inoculation; not an inferred final broth or total culture volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation10060313",
+                "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+                "claim": "The selected tank is a nominal 3.5 L stirred vessel filled with 1.5 L of optimum medium. It receives a source-reported 5% (v/v) of total fermentation volume from a well-grown 12-day culture; this fraction is not converted to an absolute inoculum or added to the medium amount. Continuous red light is 60 µmole·m−2·sec−1. Initial conditions are pH 5.0, 200 rpm and 1 vvm, with temperature maintained at 28°C by a water jacket. Methods states an eight-day experiment. The Discussion describes the experiment as non-controlled pH; initial pH is not a maintained pH set point.",
+                "locator": "Section 2.12 Scale up in a 3.5 L Stirred Tank Bioreactor Using Red LEDs, p. 6; actual Figure 1d, p. 5; Discussion, p. 11, paragraph beginning Focusing on EPS production.",
+                "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Same source optimum glucose/yeast-extract medium with micronutrients and Vitamin B1, as specified for all experiments; exact detailed recipe is referred to earlier work.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation10060313",
+            "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+            "claim": "Section 2.3 states that all experiments use 54 g/L glucose and 18 g/L yeast extract with suitable micronutrients and Vitamin B1. Preculture preparation and the detailed optimum-medium formulation are referred to an earlier paper. Those external details were not independently read, and no missing micronutrient composition, flask temperature, flask agitation or inoculum amount is imported.",
+            "locator": "Section 2.3 Media and Growth Conditions, p. 3; Sections 2.11–2.12, p. 6; reference 26 bibliographic entry, p. 14.",
+            "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "The selected tank is a nominal 3.5 L stirred vessel filled with 1.5 L of optimum medium. It receives a source-reported 5% (v/v) of total fermentation volume from a well-grown 12-day culture; this fraction is not converted to an absolute inoculum or added to the medium amount. Continuous red light is 60 µmole·m−2·sec−1. Initial conditions are pH 5.0, 200 rpm and 1 vvm, with temperature maintained at 28°C by a water jacket. Methods states an eight-day experiment. The Discussion describes the experiment as non-controlled pH; initial pH is not a maintained pH set point.",
+          "locator": "Section 2.12 Scale up in a 3.5 L Stirred Tank Bioreactor Using Red LEDs, p. 6; actual Figure 1d, p. 5; Discussion, p. 11, paragraph beginning Focusing on EPS production.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "For the red-light tank, Section 3.4 and Table 2 report maximum EPS production of 3.7 ± 0.1 g/L, explicitly on day 8 and decreasing afterwards. Results describe a nine-day run, in contrast to the eight-day Methods statement. The selected peak remains at its explicitly reported day 8. No final-day result, productivity conversion or new mean is calculated.",
+          "locator": "Section 3.4 Cultivation in a 3.5 L Stirred Tank Bioreactor Using Red Light, p. 8; actual Table 2, EPS production (g/L) row, p. 8; Methods Section 2.12, p. 6.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "The red-flask Methods names ten flasks but does not assign their number as independent biological replication at each time point. The tank Methods does not specify independent replicate-run or analytical-repeat counts. The selected EPS literals include ± terms, and actual Figure 3a and supplementary Figure S3c show vertical error bars, but the selected text/captions do not define those terms as SD or SE. Table 1 Tukey letters concern the separate wavelength screen, and Table 3 ANOVA/Sidak annotations concern red-versus-green crude-product analysis; neither supplies a cross-scale test for the selected peak EPS pair.",
+          "locator": "Sections 2.11–2.12, p. 6; actual Table 1 and caption, p. 6; Section 3.3, p. 7; actual Figure 3a and Table 2, p. 8; Table 3 and caption, p. 9; supplementary Figure S3c and caption, p. 3.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "The earlier 18-day wavelength screen uses LEDs beneath the flasks and has a red EPS entry of 1.8 ± 0.2 g/L in Table 1; it is not the selected 17-day red-incubator experiment. The later red/green crude-product Table 3 entries are also not substituted for the selected maxima. The tank IPS maximum is printed as 28.8 ± 5.0% dw in Section 3.4 but 28.8 ± 0.1% dw in Table 2. That separate intracellular endpoint is excluded and its conflicting uncertainty is not transferred to EPS.",
+          "locator": "Sections 2.9 and 2.11, pp. 5–6; actual Table 1, p. 6; Section 3.4 and actual Table 2, p. 8; Table 3, p. 9.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://mdpi-res.com/d_attachment/fermentation/fermentation-10-00313/article_deploy/fermentation-10-00313-s001.zip",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "Results Section 3.4 reports the tank EPS maximum on day 8 and a subsequent decrease. Supplementary Figure S3c qualitatively shows an EPS peak followed by decline with visible vertical error bars; its final markers fall between integer ticks and are not assigned exact sampling days here. Panels S3b and S3d explicitly label day-9 protein and intracellular-polysaccharide samples, and S3d has its largest bar at day 9. Those panels support the Results nine-day timeline while preserving the incompatible eight-day Methods statement. No numerical plot value, sample time or error-bar magnitude is digitized.",
+          "locator": "Linked supplementary PDF fermentation-3026121-supplementary.pdf, p. 3, actual Figure S3b–d and caption; primary Sections 2.12 and 3.4.",
+          "source_license": "Supplement linked from the article’s Supplementary Materials statement; article is CC BY 4.0. The three-page supplement has no separate printed licence statement; no distinct supplement licence version is inferred."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "lgam1123-red-flask-eps-maximum",
+      "condition_id": "lgam1123-red-flask",
+      "endpoint": "TITER",
+      "name": "Maximum extracellular polysaccharide concentration",
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Source maximum on the last day of the 17-day red-flask experiment, hence the explicitly linked day 17. Printed ±0.4 is retained without SD/SE assignment. Ten flasks are reported, but per-time-point biological and analytical replicate counts are not established. Figure 3a has visible error bars; no numerical interval is digitized.",
+      "quantity": {
+        "reported_value": "4.1 ± 0.4",
+        "qualifier": "REPORTED",
+        "value": 4.1,
+        "unit": "g/L",
+        "basis": "Source-reported maximum EPS concentration from ethanol-precipitated culture supernatant measured by phenol-sulfuric acid assay using a glucose standard curve. This is not a purified pleuran-specific titer or a newly calculated quantity.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation10060313",
+            "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+            "claim": "For extracellular polysaccharides, culture-broth supernatant is mixed with ethanol (1:4 v/v), incubated overnight at 4°C and centrifuged to retain the precipitated fraction. EPS is determined by the phenol-sulfuric acid method with a glucose standard curve. The selected g/L results are the source-reported EPS assay concentrations from cultivation, not newly calculated concentrations or a purified pleuran-specific titer. The subsequent freeze-dried crude-powder composition and antioxidant analyses are separate outcomes.",
+            "locator": "Section 2.6 Polysaccharide Estimation and Analysis, p. 4, paragraph beginning For extracellular polysaccharides and following crude-product paragraph; Section 3.5, pp. 8–9.",
+            "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation10060313",
+            "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+            "claim": "In the selected red-light flask experiment, Section 3.3 states that cultivation lasts 17 days and maximum EPS production is 4.1 ± 0.4 g/L on the last day of cultivation. Figure 3a identifies EPS as the dotted curve with a separate g/L axis and visible vertical error bars. The prose literal supplies the retained numerical result; no point or error interval is digitized.",
+            "locator": "Section 3.3 Cultivation in Baffled Flasks Using Red Light, p. 7, paragraph continuing to the last-day EPS sentence; actual Figure 3a and caption, p. 8.",
+            "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation10060313",
+            "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+            "claim": "The red-flask Methods names ten flasks but does not assign their number as independent biological replication at each time point. The tank Methods does not specify independent replicate-run or analytical-repeat counts. The selected EPS literals include ± terms, and actual Figure 3a and supplementary Figure S3c show vertical error bars, but the selected text/captions do not define those terms as SD or SE. Table 1 Tukey letters concern the separate wavelength screen, and Table 3 ANOVA/Sidak annotations concern red-versus-green crude-product analysis; neither supplies a cross-scale test for the selected peak EPS pair.",
+            "locator": "Sections 2.11–2.12, p. 6; actual Table 1 and caption, p. 6; Section 3.3, p. 7; actual Figure 3a and Table 2, p. 8; Table 3 and caption, p. 9; supplementary Figure S3c and caption, p. 3.",
+            "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      }
+    },
+    {
+      "measurement_id": "lgam1123-red-tank-eps-maximum",
+      "condition_id": "lgam1123-red-tank",
+      "endpoint": "TITER",
+      "name": "Maximum extracellular polysaccharide concentration",
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Results Section 3.4 reports the tank EPS maximum on day 8, declining afterwards. Preserve Methods eight-day versus Results nine-day run descriptions. Figure S3c supports only a qualitative peak and decline here; its final markers fall between integer ticks. S3b and S3d explicitly label day-9 protein and intracellular-polysaccharide samples. Printed ±0.1 and graphical error bars remain undefined in statistical type; independent tank-run and analytical-repeat n are not established.",
+      "quantity": {
+        "reported_value": "3.7 ± 0.1",
+        "qualifier": "REPORTED",
+        "value": 3.7,
+        "unit": "g/L",
+        "basis": "Section 3.4 and Table 2 EPS maximum, using the source’s ethanol-precipitation/phenol-sulfuric assay basis. Preserve the directly reported concentration; no productivity calculation, graph digitization or final-day substitution.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation10060313",
+            "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+            "claim": "For extracellular polysaccharides, culture-broth supernatant is mixed with ethanol (1:4 v/v), incubated overnight at 4°C and centrifuged to retain the precipitated fraction. EPS is determined by the phenol-sulfuric acid method with a glucose standard curve. The selected g/L results are the source-reported EPS assay concentrations from cultivation, not newly calculated concentrations or a purified pleuran-specific titer. The subsequent freeze-dried crude-powder composition and antioxidant analyses are separate outcomes.",
+            "locator": "Section 2.6 Polysaccharide Estimation and Analysis, p. 4, paragraph beginning For extracellular polysaccharides and following crude-product paragraph; Section 3.5, pp. 8–9.",
+            "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation10060313",
+            "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+            "claim": "For the red-light tank, Section 3.4 and Table 2 report maximum EPS production of 3.7 ± 0.1 g/L, explicitly on day 8 and decreasing afterwards. Results describe a nine-day run, in contrast to the eight-day Methods statement. The selected peak remains at its explicitly reported day 8. No final-day result, productivity conversion or new mean is calculated.",
+            "locator": "Section 3.4 Cultivation in a 3.5 L Stirred Tank Bioreactor Using Red Light, p. 8; actual Table 2, EPS production (g/L) row, p. 8; Methods Section 2.12, p. 6.",
+            "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation10060313",
+            "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+            "claim": "The red-flask Methods names ten flasks but does not assign their number as independent biological replication at each time point. The tank Methods does not specify independent replicate-run or analytical-repeat counts. The selected EPS literals include ± terms, and actual Figure 3a and supplementary Figure S3c show vertical error bars, but the selected text/captions do not define those terms as SD or SE. Table 1 Tukey letters concern the separate wavelength screen, and Table 3 ANOVA/Sidak annotations concern red-versus-green crude-product analysis; neither supplies a cross-scale test for the selected peak EPS pair.",
+            "locator": "Sections 2.11–2.12, p. 6; actual Table 1 and caption, p. 6; Section 3.3, p. 7; actual Figure 3a and Table 2, p. 8; Table 3 and caption, p. 9; supplementary Figure S3c and caption, p. 3.",
+            "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://mdpi-res.com/d_attachment/fermentation/fermentation-10-00313/article_deploy/fermentation-10-00313-s001.zip",
+            "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+            "claim": "Results Section 3.4 reports the tank EPS maximum on day 8 and a subsequent decrease. Supplementary Figure S3c qualitatively shows an EPS peak followed by decline with visible vertical error bars; its final markers fall between integer ticks and are not assigned exact sampling days here. Panels S3b and S3d explicitly label day-9 protein and intracellular-polysaccharide samples, and S3d has its largest bar at day 9. Those panels support the Results nine-day timeline while preserving the incompatible eight-day Methods statement. No numerical plot value, sample time or error-bar magnitude is digitized.",
+            "locator": "Linked supplementary PDF fermentation-3026121-supplementary.pdf, p. 3, actual Figure S3b–d and caption; primary Sections 2.12 and 3.4.",
+            "source_license": "Supplement linked from the article’s Supplementary Materials statement; article is CC BY 4.0. The three-page supplement has no separate printed licence statement; no distinct supplement licence version is inferred."
+          }
+        ]
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "lgam1123-red-light-peak-eps",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "lgam1123-red-flask",
+        "lgam1123-red-tank"
+      ],
+      "measurement_ids": [
+        "lgam1123-red-flask-eps-maximum",
+        "lgam1123-red-tank-eps-maximum"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The authors explicitly compare the same strain’s red-light stirred-tank and red-flask EPS production and describe the concentrations as similar. Both use the source optimum medium and reported red-light intensity, but the selected maxima occur at separate times (flask day 17 and tank day 8), vessel/control descriptions differ and replication/uncertainty details are incomplete. This is descriptive source comparability, not a statistical equivalence test, identical time point or isolated volume effect.",
+      "interpretation": "Retain the reported peak concentrations and the authors’ similarity judgment. Their separate higher-productivity statement is contextual and supplies no newly calculated endpoint, ratio or missing flask productivity.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "Section 2.3 states that all experiments use 54 g/L glucose and 18 g/L yeast extract with suitable micronutrients and Vitamin B1. Preculture preparation and the detailed optimum-medium formulation are referred to an earlier paper. Those external details were not independently read, and no missing micronutrient composition, flask temperature, flask agitation or inoculum amount is imported.",
+          "locator": "Section 2.3 Media and Growth Conditions, p. 3; Sections 2.11–2.12, p. 6; reference 26 bibliographic entry, p. 14.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "The selected red-light experiment uses ten Erlenmeyer baffled flasks, each containing 100 mL of the optimum medium, with constant red light of 60 µmole·m−2·sec−1 supplied at the front of the incubator. The experiment lasts 17 days and samples are withdrawn at specified intervals. The 100 mL statement is the medium amount; the selected flask nominal capacity, transferred inoculum and final broth volume are not supplied in this subsection. The 100 mL vessel designation in the earlier wavelength screen is not reassigned to this separate experiment.",
+          "locator": "Section 2.11 Cultivation Using Red LEDs, p. 6; actual Figure 1b and caption, p. 5; separate screening Section 2.9, p. 5.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "The selected tank is a nominal 3.5 L stirred vessel filled with 1.5 L of optimum medium. It receives a source-reported 5% (v/v) of total fermentation volume from a well-grown 12-day culture; this fraction is not converted to an absolute inoculum or added to the medium amount. Continuous red light is 60 µmole·m−2·sec−1. Initial conditions are pH 5.0, 200 rpm and 1 vvm, with temperature maintained at 28°C by a water jacket. Methods states an eight-day experiment. The Discussion describes the experiment as non-controlled pH; initial pH is not a maintained pH set point.",
+          "locator": "Section 2.12 Scale up in a 3.5 L Stirred Tank Bioreactor Using Red LEDs, p. 6; actual Figure 1d, p. 5; Discussion, p. 11, paragraph beginning Focusing on EPS production.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "For extracellular polysaccharides, culture-broth supernatant is mixed with ethanol (1:4 v/v), incubated overnight at 4°C and centrifuged to retain the precipitated fraction. EPS is determined by the phenol-sulfuric acid method with a glucose standard curve. The selected g/L results are the source-reported EPS assay concentrations from cultivation, not newly calculated concentrations or a purified pleuran-specific titer. The subsequent freeze-dried crude-powder composition and antioxidant analyses are separate outcomes.",
+          "locator": "Section 2.6 Polysaccharide Estimation and Analysis, p. 4, paragraph beginning For extracellular polysaccharides and following crude-product paragraph; Section 3.5, pp. 8–9.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "In the selected red-light flask experiment, Section 3.3 states that cultivation lasts 17 days and maximum EPS production is 4.1 ± 0.4 g/L on the last day of cultivation. Figure 3a identifies EPS as the dotted curve with a separate g/L axis and visible vertical error bars. The prose literal supplies the retained numerical result; no point or error interval is digitized.",
+          "locator": "Section 3.3 Cultivation in Baffled Flasks Using Red Light, p. 7, paragraph continuing to the last-day EPS sentence; actual Figure 3a and caption, p. 8.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "For the red-light tank, Section 3.4 and Table 2 report maximum EPS production of 3.7 ± 0.1 g/L, explicitly on day 8 and decreasing afterwards. Results describe a nine-day run, in contrast to the eight-day Methods statement. The selected peak remains at its explicitly reported day 8. No final-day result, productivity conversion or new mean is calculated.",
+          "locator": "Section 3.4 Cultivation in a 3.5 L Stirred Tank Bioreactor Using Red Light, p. 8; actual Table 2, EPS production (g/L) row, p. 8; Methods Section 2.12, p. 6.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "The authors explicitly describe the red-light tank as a scale-up of the same LGAM 1123 cultivation and say that it achieves a similar EPS production value to the red-flask experiment. The Conclusions distinguish similar polysaccharide production from higher productivity. This supports a descriptive concentration comparison at the separately reported maxima, not matched-time equivalence, a cross-scale significance test or a causal volume-only effect. No ratio or concentration difference is calculated from the two reported values.",
+          "locator": "Discussion, p. 11, paragraph beginning Focusing on EPS production; Conclusions, pp. 12–13; Abstract, p. 1; Sections 3.3–3.4 and Table 2, pp. 7–8.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation10060313",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "The red-flask Methods names ten flasks but does not assign their number as independent biological replication at each time point. The tank Methods does not specify independent replicate-run or analytical-repeat counts. The selected EPS literals include ± terms, and actual Figure 3a and supplementary Figure S3c show vertical error bars, but the selected text/captions do not define those terms as SD or SE. Table 1 Tukey letters concern the separate wavelength screen, and Table 3 ANOVA/Sidak annotations concern red-versus-green crude-product analysis; neither supplies a cross-scale test for the selected peak EPS pair.",
+          "locator": "Sections 2.11–2.12, p. 6; actual Table 1 and caption, p. 6; Section 3.3, p. 7; actual Figure 3a and Table 2, p. 8; Table 3 and caption, p. 9; supplementary Figure S3c and caption, p. 3.",
+          "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://mdpi-res.com/d_attachment/fermentation/fermentation-10-00313/article_deploy/fermentation-10-00313-s001.zip",
+          "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+          "claim": "Results Section 3.4 reports the tank EPS maximum on day 8 and a subsequent decrease. Supplementary Figure S3c qualitatively shows an EPS peak followed by decline with visible vertical error bars; its final markers fall between integer ticks and are not assigned exact sampling days here. Panels S3b and S3d explicitly label day-9 protein and intracellular-polysaccharide samples, and S3d has its largest bar at day 9. Those panels support the Results nine-day timeline while preserving the incompatible eight-day Methods statement. No numerical plot value, sample time or error-bar magnitude is digitized.",
+          "locator": "Linked supplementary PDF fermentation-3026121-supplementary.pdf, p. 3, actual Figure S3b–d and caption; primary Sections 2.12 and 3.4.",
+          "source_license": "Supplement linked from the article’s Supplementary Materials statement; article is CC BY 4.0. The three-page supplement has no separate printed licence statement; no distinct supplement licence version is inferred."
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "LGAM 1123 and its institutional supplier are paper-reported; no external collection identity, synonym, accession equivalence or taxonomic reassignment was independently established.",
+    "The selected red-flask 100 mL is a medium charge. Its nominal vessel capacity and absolute inoculum amount are not established; the earlier screen’s vessel designation is not imported. Tank 3.5 L nominal and 1.5 L medium roles remain distinct. No inoculum sum, working-volume inference, volume ratio or unit conversion is made.",
+    "The tank inoculum is reported as 5% (v/v) of total fermentation volume from a 12-day culture. Its absolute amount and final broth volume are not derived. Full preculture and micronutrient details are referred to an unread earlier source.",
+    "The smaller-scale subsection does not explicitly supply temperature, agitation, aeration or pH-control details. Tank initial settings are not imported into the flasks. Discussion describes non-controlled pH, so the initial tank pH is not represented as a controlled set point.",
+    "The source names ten red flasks but does not define independent biological n per time point or an analytical-repeat count. Independent tank-run n is also unspecified. Literal ± and visible error bars are preserved without assigning SD/SE, reconstructing intervals or claiming replication equality.",
+    "Flask maximum EPS is reported on day 17 and tank maximum on day 8. Tank Methods states eight days while Results states nine. Results Section 3.4 supplies the day-8 EPS peak and later decline; S3c is retained qualitatively without assigning exact days to its between-tick final markers. S3b and S3d explicitly label day-9 protein and intracellular-polysaccharide samples. The duration discrepancy remains unresolved and does not move either selected maximum.",
+    "The assay measures ethanol-precipitated supernatant polysaccharides with a glucose-calibrated phenol-sulfuric method. Purity, recovery and a specific pleuran fraction are not established for these retained concentration values. External assay references and raw measurements were not read.",
+    "The earlier wavelength screen and green-light experiment are distinct cohorts. Table 1 Tukey tests and Table 3 ANOVA/Sidak tests do not establish a cross-scale test. Similar EPS production is the authors’ descriptive judgment, not equivalence or a causal scale-only conclusion.",
+    "The unselected tank IPS uncertainty is inconsistent: 28.8 ± 5.0% dw in Results and 28.8 ± 0.1% dw in Table 2. This is retained as a source limitation; no IPS numerical endpoint or uncertainty replacement is added. Source-calculated productivity, protein, biomass and crude-powder composition/activity are excluded.",
+    "Main article CC BY 4.0 is directly verified. The linked supplement has no separate printed licence statement. Actual retained main Figure 1, Figure 3 and Tables 1/2 plus supplementary S3b–d were viewed; unselected Figure 2/4 and supplementary S1/S2/S3a graphics were read as text/captions only."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/fermentation10060313",
+      "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+      "claim": "The study identifies the oyster mushroom as Pleurotus ostreatus LGAM 1123 and names the Laboratory of General and Agricultural Microbiology, Agricultural University of Athens, as its source. No independent collection crosswalk, sequence accession or taxonomic reassignment is established here. Other fungal strains discussed in the article are not assigned to these conditions.",
+      "locator": "Section 2.2 Microorganism, p. 3; Acknowledgments, p. 13.",
+      "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation10060313",
+      "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+      "claim": "Section 2.3 states that all experiments use 54 g/L glucose and 18 g/L yeast extract with suitable micronutrients and Vitamin B1. Preculture preparation and the detailed optimum-medium formulation are referred to an earlier paper. Those external details were not independently read, and no missing micronutrient composition, flask temperature, flask agitation or inoculum amount is imported.",
+      "locator": "Section 2.3 Media and Growth Conditions, p. 3; Sections 2.11–2.12, p. 6; reference 26 bibliographic entry, p. 14.",
+      "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation10060313",
+      "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+      "claim": "The selected red-light experiment uses ten Erlenmeyer baffled flasks, each containing 100 mL of the optimum medium, with constant red light of 60 µmole·m−2·sec−1 supplied at the front of the incubator. The experiment lasts 17 days and samples are withdrawn at specified intervals. The 100 mL statement is the medium amount; the selected flask nominal capacity, transferred inoculum and final broth volume are not supplied in this subsection. The 100 mL vessel designation in the earlier wavelength screen is not reassigned to this separate experiment.",
+      "locator": "Section 2.11 Cultivation Using Red LEDs, p. 6; actual Figure 1b and caption, p. 5; separate screening Section 2.9, p. 5.",
+      "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation10060313",
+      "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+      "claim": "The selected tank is a nominal 3.5 L stirred vessel filled with 1.5 L of optimum medium. It receives a source-reported 5% (v/v) of total fermentation volume from a well-grown 12-day culture; this fraction is not converted to an absolute inoculum or added to the medium amount. Continuous red light is 60 µmole·m−2·sec−1. Initial conditions are pH 5.0, 200 rpm and 1 vvm, with temperature maintained at 28°C by a water jacket. Methods states an eight-day experiment. The Discussion describes the experiment as non-controlled pH; initial pH is not a maintained pH set point.",
+      "locator": "Section 2.12 Scale up in a 3.5 L Stirred Tank Bioreactor Using Red LEDs, p. 6; actual Figure 1d, p. 5; Discussion, p. 11, paragraph beginning Focusing on EPS production.",
+      "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation10060313",
+      "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+      "claim": "For extracellular polysaccharides, culture-broth supernatant is mixed with ethanol (1:4 v/v), incubated overnight at 4°C and centrifuged to retain the precipitated fraction. EPS is determined by the phenol-sulfuric acid method with a glucose standard curve. The selected g/L results are the source-reported EPS assay concentrations from cultivation, not newly calculated concentrations or a purified pleuran-specific titer. The subsequent freeze-dried crude-powder composition and antioxidant analyses are separate outcomes.",
+      "locator": "Section 2.6 Polysaccharide Estimation and Analysis, p. 4, paragraph beginning For extracellular polysaccharides and following crude-product paragraph; Section 3.5, pp. 8–9.",
+      "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation10060313",
+      "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+      "claim": "In the selected red-light flask experiment, Section 3.3 states that cultivation lasts 17 days and maximum EPS production is 4.1 ± 0.4 g/L on the last day of cultivation. Figure 3a identifies EPS as the dotted curve with a separate g/L axis and visible vertical error bars. The prose literal supplies the retained numerical result; no point or error interval is digitized.",
+      "locator": "Section 3.3 Cultivation in Baffled Flasks Using Red Light, p. 7, paragraph continuing to the last-day EPS sentence; actual Figure 3a and caption, p. 8.",
+      "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation10060313",
+      "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+      "claim": "For the red-light tank, Section 3.4 and Table 2 report maximum EPS production of 3.7 ± 0.1 g/L, explicitly on day 8 and decreasing afterwards. Results describe a nine-day run, in contrast to the eight-day Methods statement. The selected peak remains at its explicitly reported day 8. No final-day result, productivity conversion or new mean is calculated.",
+      "locator": "Section 3.4 Cultivation in a 3.5 L Stirred Tank Bioreactor Using Red Light, p. 8; actual Table 2, EPS production (g/L) row, p. 8; Methods Section 2.12, p. 6.",
+      "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation10060313",
+      "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+      "claim": "The authors explicitly describe the red-light tank as a scale-up of the same LGAM 1123 cultivation and say that it achieves a similar EPS production value to the red-flask experiment. The Conclusions distinguish similar polysaccharide production from higher productivity. This supports a descriptive concentration comparison at the separately reported maxima, not matched-time equivalence, a cross-scale significance test or a causal volume-only effect. No ratio or concentration difference is calculated from the two reported values.",
+      "locator": "Discussion, p. 11, paragraph beginning Focusing on EPS production; Conclusions, pp. 12–13; Abstract, p. 1; Sections 3.3–3.4 and Table 2, pp. 7–8.",
+      "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation10060313",
+      "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+      "claim": "The red-flask Methods names ten flasks but does not assign their number as independent biological replication at each time point. The tank Methods does not specify independent replicate-run or analytical-repeat counts. The selected EPS literals include ± terms, and actual Figure 3a and supplementary Figure S3c show vertical error bars, but the selected text/captions do not define those terms as SD or SE. Table 1 Tukey letters concern the separate wavelength screen, and Table 3 ANOVA/Sidak annotations concern red-versus-green crude-product analysis; neither supplies a cross-scale test for the selected peak EPS pair.",
+      "locator": "Sections 2.11–2.12, p. 6; actual Table 1 and caption, p. 6; Section 3.3, p. 7; actual Figure 3a and Table 2, p. 8; Table 3 and caption, p. 9; supplementary Figure S3c and caption, p. 3.",
+      "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation10060313",
+      "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+      "claim": "The earlier 18-day wavelength screen uses LEDs beneath the flasks and has a red EPS entry of 1.8 ± 0.2 g/L in Table 1; it is not the selected 17-day red-incubator experiment. The later red/green crude-product Table 3 entries are also not substituted for the selected maxima. The tank IPS maximum is printed as 28.8 ± 5.0% dw in Section 3.4 but 28.8 ± 0.1% dw in Table 2. That separate intracellular endpoint is excluded and its conflicting uncertainty is not transferred to EPS.",
+      "locator": "Sections 2.9 and 2.11, pp. 5–6; actual Table 1, p. 6; Section 3.4 and actual Table 2, p. 8; Table 3, p. 9.",
+      "source_license": "CC BY 4.0; article-specific copyright/open-access notice on printed p. 1 links https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://mdpi-res.com/d_attachment/fermentation/fermentation-10-00313/article_deploy/fermentation-10-00313-s001.zip",
+      "title": "Bakratsas et al. (2024). Exopolysaccharide Production in Submerged Fermentation of Pleurotus ostreatus under Red and Green Light",
+      "claim": "Results Section 3.4 reports the tank EPS maximum on day 8 and a subsequent decrease. Supplementary Figure S3c qualitatively shows an EPS peak followed by decline with visible vertical error bars; its final markers fall between integer ticks and are not assigned exact sampling days here. Panels S3b and S3d explicitly label day-9 protein and intracellular-polysaccharide samples, and S3d has its largest bar at day 9. Those panels support the Results nine-day timeline while preserving the incompatible eight-day Methods statement. No numerical plot value, sample time or error-bar magnitude is digitized.",
+      "locator": "Linked supplementary PDF fermentation-3026121-supplementary.pdf, p. 3, actual Figure S3b–d and caption; primary Sections 2.12 and 3.4.",
+      "source_license": "Supplement linked from the article’s Supplementary Materials statement; article is CC BY 4.0. The three-page supplement has no separate printed licence statement; no distinct supplement licence version is inferred."
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "No independent strain-bank or sequence crosswalk was established beyond the reported LGAM 1123 label and supplier."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "lgam1123-red-flask",
+      "reason": "Nominal vessel capacity, inoculum amount and final broth/working volume of the selected 17-day red-flask cohort are not established."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "lgam1123-red-tank",
+      "reason": "The source medium charge and inoculum percentage do not establish an absolute inoculum or final broth volume."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Selected ± statistics, per-time-point biological/analytical replicate counts, assay recovery and specific polysaccharide purity are not defined in the inspected retained evidence."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "lgam1123-red-tank",
+      "reason": "Methods eight-day duration and Results/supplement nine-day timeline conflict; day-eight peak EPS itself is explicitly reported."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source gives descriptive similar concentration at differing peak times, without a cross-scale test or sufficiently matched operational/replicate description for causal equivalence."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No PISCES resource metadata or process-equivalence link was verified; no flowsheet is assigned."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T20:33:29Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Add cultivation-scale evidence for source-reported Pleurotus ostreatus LGAM 1123",
+      "history_file": "history/records/pleurotus-ostreatus-lgam1123-red-light-eps-scale-transfer/2026-12-13T203329Z-codex-discover-yeast-fungal-f16990.yaml"
+    }
+  ]
+}

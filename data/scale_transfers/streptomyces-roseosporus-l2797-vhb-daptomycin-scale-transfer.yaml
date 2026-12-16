@@ -1,0 +1,613 @@
+{
+  "id": "ScaleupMech:streptomyces-roseosporus-l2797-vhb-daptomycin-scale-transfer",
+  "name": "Streptomyces roseosporus L2797-VHb daptomycin flask-to-fermenter scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Actual cultivation of source-labelled L2797-VHb produces reported daptomycin titers of 113 mg/l in shake flasks and 786 mg/l in a 15-L fermenter. Flask and reactor media, precursor delivery, inoculum history and sampling differ. The record preserves the source's 9-L working-volume label alongside the supplement's 9-L initial medium and 450-mL inoculum, without summing or reconciling them.",
+  "organism": {
+    "reported_name": "Streptomyces roseosporus",
+    "strain_label": "L2797-VHb",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+        "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+        "claim": "The selected producer is the source-labelled engineered Streptomyces roseosporus L2797-VHb. The same label is used for the flask result and the later 15-L fed-batch result. L2790 and L2797 are distinct earlier strains; neither their results nor their labels are substituted for L2797-VHb. No independent strain-collection accession or taxonomy mapping is assigned.",
+        "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis; Figures 3A and 4B",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Same engineered-strain production of daptomycin at flask and fed-batch reactor scales. Earlier strains, genetic-construction experiments, simulated low-oxygen tests and metabolic-network predictions are separate contexts.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+        "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+        "claim": "The selected producer is the source-labelled engineered Streptomyces roseosporus L2797-VHb. The same label is used for the flask result and the later 15-L fed-batch result. L2790 and L2797 are distinct earlier strains; neither their results nor their labels are substituted for L2797-VHb. No independent strain-collection accession or taxonomy mapping is assigned.",
+        "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis; Figures 3A and 4B",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+        "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+        "claim": "The source reports L2797-VHb daptomycin titer of 113 mg/l in shake flasks and a 15-L fed-batch result reaching 786 mg/l. Figure 3A samples the flask cultures at 144 h; Figure 4B samples the fermenter every 24 h from 96 to 264 h. Both figure captions state triplicate fermentation. The actual plots show error bars, but their statistic and numerical sizes are not defined beside these prose literals.",
+        "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis, single paragraph beginning “To test the ability of L2797”, later L2797-VHb statements; Figures 3A and 4B captions and actual plots",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+        "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+        "claim": "The abstract explicitly states that the L2797-VHb flask titer of 113 mg/l was further increased to 786 mg/l in a 15-L fermenter. Discussion distinguishes sodium decanoate addition in flasks from decanoic acid feed in the reactor. The cultivation protocols also differ in medium, inoculum history and sampling time. This is an observed same-strain scale-transfer report, not a matched scale-only effect or statistical equivalence test.",
+        "locator": "Abstract; Discussion, decanoic-acid and sodium-decanoate paragraphs; fermentation supplement; Figures 3A and 4B",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+        "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+        "claim": "The source's 17 mg/l flask result concerns L2790, the 635 mg/l reactor result concerns L2797, and the reported 24% increase compares L2797-VHb with L2797 in the reactor. These are not the selected same-strain flask/reactor endpoints or a scale-transfer ratio. Metabolic-network modeling and a separate simulated low-oxygen growth test do not provide observed manufacturing-scale conditions.",
+        "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis; Figure 4B; Materials and Methods: Building of Metabolic Network Models Based on Genome",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "flask-l2797-vhb",
+      "name": "L2797-VHb shake-flask production",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Production in a 250-mL Erlenmeyer flask with 35 mL YEME medium and a separately added 1 mL second-stage inoculum. The general protocol specifies 30°C, 250 rpm and 7 days; the selected Figure 3A assay is explicitly at 144 h. The supplement prints a shaker arc of 26 cm, which is not silently changed to mm. Precursor additions begin at 72 h; their timing and chemistry differ from the reactor protocol.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "mL",
+            "basis": "Source capacity of the production Erlenmeyer flask; seed flasks are not additional production conditions.",
+            "evidence": [
+              {
+                "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9058172.1/Data_Sheet_3.docx",
+                "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+                "claim": "The fermentation supplement describes the shake-flask protocol for L2790 and its derivatives: a 250 mL Erlenmeyer flask contains 35 mL YEME medium before addition of 1 mL second-stage culture. Culture conditions are 30°C and 250 rpm, with a source-stated shaker arc of 26 cm, and the general protocol runs 7 days. Precursor solution is added from 72 h every 12 h. These production volumes are separate from the preceding seed stages.",
+                "locator": "Supplementary Fermentation Process Document (Data_Sheet_3.docx), first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "35",
+            "qualifier": "REPORTED",
+            "value": 35,
+            "unit": "mL",
+            "basis": "YEME medium present before the separately described 1 mL inoculum. No post-inoculation working volume is calculated.",
+            "evidence": [
+              {
+                "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9058172.1/Data_Sheet_3.docx",
+                "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+                "claim": "The fermentation supplement describes the shake-flask protocol for L2790 and its derivatives: a 250 mL Erlenmeyer flask contains 35 mL YEME medium before addition of 1 mL second-stage culture. Culture conditions are 30°C and 250 rpm, with a source-stated shaker arc of 26 cm, and the general protocol runs 7 days. Precursor solution is added from 72 h every 12 h. These production volumes are separate from the preceding seed stages.",
+                "locator": "Supplementary Fermentation Process Document (Data_Sheet_3.docx), first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "1",
+            "qualifier": "REPORTED",
+            "value": 1,
+            "unit": "mL",
+            "basis": "Second-stage seed culture added to the production flask; this is not the initial 100-μL stock or the 0.5-mL intermediate seed transfer.",
+            "evidence": [
+              {
+                "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9058172.1/Data_Sheet_3.docx",
+                "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+                "claim": "The fermentation supplement describes the shake-flask protocol for L2790 and its derivatives: a 250 mL Erlenmeyer flask contains 35 mL YEME medium before addition of 1 mL second-stage culture. Culture conditions are 30°C and 250 rpm, with a source-stated shaker arc of 26 cm, and the general protocol runs 7 days. Precursor solution is added from 72 h every 12 h. These production volumes are separate from the preceding seed stages.",
+                "locator": "Supplementary Fermentation Process Document (Data_Sheet_3.docx), first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "YEME fermentation medium, named in the supplement. The current primary text refers the complete shake-flask formulation to previous work. Discussion identifies sodium decanoate as the flask precursor; its solution concentration is not established in the inspected current-source protocol.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+            "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+            "claim": "The flask fermentation medium is referred to earlier publications in the main Methods and identified as YEME in the fermentation supplement; its complete formulation is not restated in the inspected current-source protocol. The reactor fermentation medium contains 7.2% maltodextrin, 1.2% yeast powder, 1.0% glucose, 0.08% (NH4)2Fe(SO4)2·6H2O, 0.72% molasses and 0.1% defoamer GPE. These percentage bases are not expanded to an unreported w/v convention or converted to g/L.",
+            "locator": "Materials and Methods: Strains and Media; Supplementary Fermentation Process Document, first and second paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9058172.1/Data_Sheet_3.docx",
+            "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+            "claim": "The fermentation supplement describes the shake-flask protocol for L2790 and its derivatives: a 250 mL Erlenmeyer flask contains 35 mL YEME medium before addition of 1 mL second-stage culture. Culture conditions are 30°C and 250 rpm, with a source-stated shaker arc of 26 cm, and the general protocol runs 7 days. Precursor solution is added from 72 h every 12 h. These production volumes are separate from the preceding seed stages.",
+            "locator": "Supplementary Fermentation Process Document (Data_Sheet_3.docx), first paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+            "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+            "claim": "The abstract explicitly states that the L2797-VHb flask titer of 113 mg/l was further increased to 786 mg/l in a 15-L fermenter. Discussion distinguishes sodium decanoate addition in flasks from decanoic acid feed in the reactor. The cultivation protocols also differ in medium, inoculum history and sampling time. This is an observed same-strain scale-transfer report, not a matched scale-only effect or statistical equivalence test.",
+            "locator": "Abstract; Discussion, decanoic-acid and sodium-decanoate paragraphs; fermentation supplement; Figures 3A and 4B",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The selected producer is the source-labelled engineered Streptomyces roseosporus L2797-VHb. The same label is used for the flask result and the later 15-L fed-batch result. L2790 and L2797 are distinct earlier strains; neither their results nor their labels are substituted for L2797-VHb. No independent strain-collection accession or taxonomy mapping is assigned.",
+          "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis; Figures 3A and 4B",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9058172.1/Data_Sheet_3.docx",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The fermentation supplement describes the shake-flask protocol for L2790 and its derivatives: a 250 mL Erlenmeyer flask contains 35 mL YEME medium before addition of 1 mL second-stage culture. Culture conditions are 30°C and 250 rpm, with a source-stated shaker arc of 26 cm, and the general protocol runs 7 days. Precursor solution is added from 72 h every 12 h. These production volumes are separate from the preceding seed stages.",
+          "locator": "Supplementary Fermentation Process Document (Data_Sheet_3.docx), first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The source reports L2797-VHb daptomycin titer of 113 mg/l in shake flasks and a 15-L fed-batch result reaching 786 mg/l. Figure 3A samples the flask cultures at 144 h; Figure 4B samples the fermenter every 24 h from 96 to 264 h. Both figure captions state triplicate fermentation. The actual plots show error bars, but their statistic and numerical sizes are not defined beside these prose literals.",
+          "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis, single paragraph beginning “To test the ability of L2797”, later L2797-VHb statements; Figures 3A and 4B captions and actual plots",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The flask fermentation medium is referred to earlier publications in the main Methods and identified as YEME in the fermentation supplement; its complete formulation is not restated in the inspected current-source protocol. The reactor fermentation medium contains 7.2% maltodextrin, 1.2% yeast powder, 1.0% glucose, 0.08% (NH4)2Fe(SO4)2·6H2O, 0.72% molasses and 0.1% defoamer GPE. These percentage bases are not expanded to an unreported w/v convention or converted to g/L.",
+          "locator": "Materials and Methods: Strains and Media; Supplementary Fermentation Process Document, first and second paragraphs",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The abstract explicitly states that the L2797-VHb flask titer of 113 mg/l was further increased to 786 mg/l in a 15-L fermenter. Discussion distinguishes sodium decanoate addition in flasks from decanoic acid feed in the reactor. The cultivation protocols also differ in medium, inoculum history and sampling time. This is an observed same-strain scale-transfer report, not a matched scale-only effect or statistical equivalence test.",
+          "locator": "Abstract; Discussion, decanoic-acid and sodium-decanoate paragraphs; fermentation supplement; Figures 3A and 4B",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "fermenter-l2797-vhb",
+      "name": "L2797-VHb 15-L fed-batch production",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed fed-batch production in the source 15-L fermenter system. The common supplement describes 30°C, 10 L/min air flow, 0.03 MPa pressure, 200 rpm for the first 12 h and then DO cascade control with a 30% threshold during an 11-day protocol. Feeding starts at 96 h. The initial 450-mL seed derives from a separate flask seed stage. The main text's 450-rpm ceiling and frequent near-zero DO describe the earlier L2797 test and are not assigned to this L2797-VHb condition.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "15",
+            "qualifier": "REPORTED",
+            "value": 15,
+            "unit": "L",
+            "basis": "Source fermenter size, distinct from working and initial-medium volume roles.",
+            "evidence": [
+              {
+                "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9058172.1/Data_Sheet_3.docx",
+                "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+                "claim": "The common fermenter protocol for the studied S. roseosporus strains adds 450 mL secondary seed culture into 9 L fermentation medium in a 15 L fermenter. The secondary seed is prepared in three separate 1 L flasks containing 150 mL medium each; these are seed-stage vessels, not production-scale conditions. Reactor cultivation lasts 11 days at 30°C, 10 L/min air flow and 0.03 MPa fermenter pressure. Stirring is 200 rpm for the first 12 h, followed by a DO cascade with a 30% threshold. Feeding starts at 96 h.",
+                "locator": "Supplementary Fermentation Process Document (Data_Sheet_3.docx), second paragraph",
+                "source_license": "CC-BY-4.0"
+              },
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+                "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+                "claim": "The Results describes the 15-L fermenter experiment with 9 L working volume and then compares L2797 and L2797-VHb in that fed-batch system. The common supplementary protocol instead describes 9 L fermentation medium before addition of 450 mL seed. Both reported volume roles are retained; their before/after-inoculation relationship is unresolved, and no 9.45-L working volume is calculated.",
+                "locator": "Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis, single paragraph beginning “To test the ability of L2797”, opening volume statement and later L2797-VHb statements; Figure 4B; Supplementary Fermentation Process Document, second paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "9",
+            "qualifier": "REPORTED",
+            "value": 9,
+            "unit": "L",
+            "basis": "Main Results explicitly labels the shared 15-L fermenter experiment as 9 L working volume before discussing the two-strain comparison. The supplement instead calls 9 L the medium before seed addition. The relation between these source labels remains unresolved.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+                "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+                "claim": "The Results describes the 15-L fermenter experiment with 9 L working volume and then compares L2797 and L2797-VHb in that fed-batch system. The common supplementary protocol instead describes 9 L fermentation medium before addition of 450 mL seed. Both reported volume roles are retained; their before/after-inoculation relationship is unresolved, and no 9.45-L working volume is calculated.",
+                "locator": "Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis, single paragraph beginning “To test the ability of L2797”, opening volume statement and later L2797-VHb statements; Figure 4B; Supplementary Fermentation Process Document, second paragraph",
+                "source_license": "CC-BY-4.0"
+              },
+              {
+                "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9058172.1/Data_Sheet_3.docx",
+                "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+                "claim": "The common fermenter protocol for the studied S. roseosporus strains adds 450 mL secondary seed culture into 9 L fermentation medium in a 15 L fermenter. The secondary seed is prepared in three separate 1 L flasks containing 150 mL medium each; these are seed-stage vessels, not production-scale conditions. Reactor cultivation lasts 11 days at 30°C, 10 L/min air flow and 0.03 MPa fermenter pressure. Stirring is 200 rpm for the first 12 h, followed by a DO cascade with a 30% threshold. Feeding starts at 96 h.",
+                "locator": "Supplementary Fermentation Process Document (Data_Sheet_3.docx), second paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "9",
+            "qualifier": "REPORTED",
+            "value": 9,
+            "unit": "L",
+            "basis": "Supplement describes 9 L fermentation medium before addition of 450 mL secondary seed. This is retained separately from the main Results working-volume label; no summed volume is inferred.",
+            "evidence": [
+              {
+                "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9058172.1/Data_Sheet_3.docx",
+                "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+                "claim": "The common fermenter protocol for the studied S. roseosporus strains adds 450 mL secondary seed culture into 9 L fermentation medium in a 15 L fermenter. The secondary seed is prepared in three separate 1 L flasks containing 150 mL medium each; these are seed-stage vessels, not production-scale conditions. Reactor cultivation lasts 11 days at 30°C, 10 L/min air flow and 0.03 MPa fermenter pressure. Stirring is 200 rpm for the first 12 h, followed by a DO cascade with a 30% threshold. Feeding starts at 96 h.",
+                "locator": "Supplementary Fermentation Process Document (Data_Sheet_3.docx), second paragraph",
+                "source_license": "CC-BY-4.0"
+              },
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+                "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+                "claim": "The Results describes the 15-L fermenter experiment with 9 L working volume and then compares L2797 and L2797-VHb in that fed-batch system. The common supplementary protocol instead describes 9 L fermentation medium before addition of 450 mL seed. Both reported volume roles are retained; their before/after-inoculation relationship is unresolved, and no 9.45-L working volume is calculated.",
+                "locator": "Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis, single paragraph beginning “To test the ability of L2797”, opening volume statement and later L2797-VHb statements; Figure 4B; Supplementary Fermentation Process Document, second paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "450",
+            "qualifier": "REPORTED",
+            "value": 450,
+            "unit": "mL",
+            "basis": "Secondary seed culture transferred into the 15-L production fermenter. The preceding three 1-L seed flasks are not represented as production scales.",
+            "evidence": [
+              {
+                "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9058172.1/Data_Sheet_3.docx",
+                "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+                "claim": "The common fermenter protocol for the studied S. roseosporus strains adds 450 mL secondary seed culture into 9 L fermentation medium in a 15 L fermenter. The secondary seed is prepared in three separate 1 L flasks containing 150 mL medium each; these are seed-stage vessels, not production-scale conditions. Reactor cultivation lasts 11 days at 30°C, 10 L/min air flow and 0.03 MPa fermenter pressure. Stirring is 200 rpm for the first 12 h, followed by a DO cascade with a 30% threshold. Feeding starts at 96 h.",
+                "locator": "Supplementary Fermentation Process Document (Data_Sheet_3.docx), second paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source reactor fermentation medium: 7.2% maltodextrin, 1.2% yeast powder, 1.0% glucose, 0.08% (NH4)2Fe(SO4)2·6H2O, 0.72% molasses and 0.1% defoamer GPE. Percentage mass/volume bases are not expanded. Discussion identifies decanoic acid as the reactor feed precursor; the source seed media and feeding-medium composition are not substituted for the initial production formulation.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+            "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+            "claim": "The flask fermentation medium is referred to earlier publications in the main Methods and identified as YEME in the fermentation supplement; its complete formulation is not restated in the inspected current-source protocol. The reactor fermentation medium contains 7.2% maltodextrin, 1.2% yeast powder, 1.0% glucose, 0.08% (NH4)2Fe(SO4)2·6H2O, 0.72% molasses and 0.1% defoamer GPE. These percentage bases are not expanded to an unreported w/v convention or converted to g/L.",
+            "locator": "Materials and Methods: Strains and Media; Supplementary Fermentation Process Document, first and second paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9058172.1/Data_Sheet_3.docx",
+            "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+            "claim": "The common fermenter protocol for the studied S. roseosporus strains adds 450 mL secondary seed culture into 9 L fermentation medium in a 15 L fermenter. The secondary seed is prepared in three separate 1 L flasks containing 150 mL medium each; these are seed-stage vessels, not production-scale conditions. Reactor cultivation lasts 11 days at 30°C, 10 L/min air flow and 0.03 MPa fermenter pressure. Stirring is 200 rpm for the first 12 h, followed by a DO cascade with a 30% threshold. Feeding starts at 96 h.",
+            "locator": "Supplementary Fermentation Process Document (Data_Sheet_3.docx), second paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+            "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+            "claim": "The abstract explicitly states that the L2797-VHb flask titer of 113 mg/l was further increased to 786 mg/l in a 15-L fermenter. Discussion distinguishes sodium decanoate addition in flasks from decanoic acid feed in the reactor. The cultivation protocols also differ in medium, inoculum history and sampling time. This is an observed same-strain scale-transfer report, not a matched scale-only effect or statistical equivalence test.",
+            "locator": "Abstract; Discussion, decanoic-acid and sodium-decanoate paragraphs; fermentation supplement; Figures 3A and 4B",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The selected producer is the source-labelled engineered Streptomyces roseosporus L2797-VHb. The same label is used for the flask result and the later 15-L fed-batch result. L2790 and L2797 are distinct earlier strains; neither their results nor their labels are substituted for L2797-VHb. No independent strain-collection accession or taxonomy mapping is assigned.",
+          "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis; Figures 3A and 4B",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9058172.1/Data_Sheet_3.docx",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The common fermenter protocol for the studied S. roseosporus strains adds 450 mL secondary seed culture into 9 L fermentation medium in a 15 L fermenter. The secondary seed is prepared in three separate 1 L flasks containing 150 mL medium each; these are seed-stage vessels, not production-scale conditions. Reactor cultivation lasts 11 days at 30°C, 10 L/min air flow and 0.03 MPa fermenter pressure. Stirring is 200 rpm for the first 12 h, followed by a DO cascade with a 30% threshold. Feeding starts at 96 h.",
+          "locator": "Supplementary Fermentation Process Document (Data_Sheet_3.docx), second paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The Results describes the 15-L fermenter experiment with 9 L working volume and then compares L2797 and L2797-VHb in that fed-batch system. The common supplementary protocol instead describes 9 L fermentation medium before addition of 450 mL seed. Both reported volume roles are retained; their before/after-inoculation relationship is unresolved, and no 9.45-L working volume is calculated.",
+          "locator": "Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis, single paragraph beginning “To test the ability of L2797”, opening volume statement and later L2797-VHb statements; Figure 4B; Supplementary Fermentation Process Document, second paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The source reports L2797-VHb daptomycin titer of 113 mg/l in shake flasks and a 15-L fed-batch result reaching 786 mg/l. Figure 3A samples the flask cultures at 144 h; Figure 4B samples the fermenter every 24 h from 96 to 264 h. Both figure captions state triplicate fermentation. The actual plots show error bars, but their statistic and numerical sizes are not defined beside these prose literals.",
+          "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis, single paragraph beginning “To test the ability of L2797”, later L2797-VHb statements; Figures 3A and 4B captions and actual plots",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The flask fermentation medium is referred to earlier publications in the main Methods and identified as YEME in the fermentation supplement; its complete formulation is not restated in the inspected current-source protocol. The reactor fermentation medium contains 7.2% maltodextrin, 1.2% yeast powder, 1.0% glucose, 0.08% (NH4)2Fe(SO4)2·6H2O, 0.72% molasses and 0.1% defoamer GPE. These percentage bases are not expanded to an unreported w/v convention or converted to g/L.",
+          "locator": "Materials and Methods: Strains and Media; Supplementary Fermentation Process Document, first and second paragraphs",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The abstract explicitly states that the L2797-VHb flask titer of 113 mg/l was further increased to 786 mg/l in a 15-L fermenter. Discussion distinguishes sodium decanoate addition in flasks from decanoic acid feed in the reactor. The cultivation protocols also differ in medium, inoculum history and sampling time. This is an observed same-strain scale-transfer report, not a matched scale-only effect or statistical equivalence test.",
+          "locator": "Abstract; Discussion, decanoic-acid and sodium-decanoate paragraphs; fermentation supplement; Figures 3A and 4B",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The source's 17 mg/l flask result concerns L2790, the 635 mg/l reactor result concerns L2797, and the reported 24% increase compares L2797-VHb with L2797 in the reactor. These are not the selected same-strain flask/reactor endpoints or a scale-transfer ratio. Metabolic-network modeling and a separate simulated low-oxygen growth test do not provide observed manufacturing-scale conditions.",
+          "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis; Figure 4B; Materials and Methods: Building of Metabolic Network Models Based on Genome",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "flask-daptomycin",
+      "condition_id": "flask-l2797-vhb",
+      "endpoint": "TITER",
+      "name": "Daptomycin concentration",
+      "quantity": {
+        "reported_value": "113",
+        "qualifier": "REPORTED",
+        "value": 113,
+        "unit": "mg/l",
+        "basis": "Source-reported fermentation daptomycin titer assessed by HPLC. The selected current source does not fully restate sample preparation, so no broth-fraction or recovery-normalized denominator is asserted.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+            "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+            "claim": "The source reports L2797-VHb daptomycin titer of 113 mg/l in shake flasks and a 15-L fed-batch result reaching 786 mg/l. Figure 3A samples the flask cultures at 144 h; Figure 4B samples the fermenter every 24 h from 96 to 264 h. Both figure captions state triplicate fermentation. The actual plots show error bars, but their statistic and numerical sizes are not defined beside these prose literals.",
+            "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis, single paragraph beginning “To test the ability of L2797”, later L2797-VHb statements; Figures 3A and 4B captions and actual plots",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+            "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+            "claim": "Daptomycin is analyzed by C18 reversed-phase HPLC with UV detection at 215 nm. The HPLC procedure and sample preparation are referred to Luo et al. (2018a), rather than fully reproduced in the current article. The selected concentrations are retained as source-reported fermentation titers without asserting an independently verified broth fraction, extraction recovery or calibration range.",
+            "locator": "Materials and Methods: Analysis of Daptomycin by High-Performance Liquid Chromatography; Figures 3A and 4B captions",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Figure 3A explicitly collects culture samples at 144 h. Fermentations are triplicate and the plot displays error bars; their statistic and numerical interval are not specified for the prose literal 113. The supplementary seven-day protocol is not substituted for this sampling time."
+    },
+    {
+      "measurement_id": "fermenter-daptomycin",
+      "condition_id": "fermenter-l2797-vhb",
+      "endpoint": "TITER",
+      "name": "Daptomycin concentration",
+      "quantity": {
+        "reported_value": "786",
+        "qualifier": "REPORTED",
+        "value": 786,
+        "unit": "mg/l",
+        "basis": "Source-reported highest L2797-VHb fermentation daptomycin titer assessed by HPLC in the 15-L fed-batch system. Sample fraction and analytical recovery are not independently reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+            "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+            "claim": "The source reports L2797-VHb daptomycin titer of 113 mg/l in shake flasks and a 15-L fed-batch result reaching 786 mg/l. Figure 3A samples the flask cultures at 144 h; Figure 4B samples the fermenter every 24 h from 96 to 264 h. Both figure captions state triplicate fermentation. The actual plots show error bars, but their statistic and numerical sizes are not defined beside these prose literals.",
+            "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis, single paragraph beginning “To test the ability of L2797”, later L2797-VHb statements; Figures 3A and 4B captions and actual plots",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+            "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+            "claim": "Daptomycin is analyzed by C18 reversed-phase HPLC with UV detection at 215 nm. The HPLC procedure and sample preparation are referred to Luo et al. (2018a), rather than fully reproduced in the current article. The selected concentrations are retained as source-reported fermentation titers without asserting an independently verified broth fraction, extraction recovery or calibration range.",
+            "locator": "Materials and Methods: Analysis of Daptomycin by High-Performance Liquid Chromatography; Figures 3A and 4B captions",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Figure 4B samples every 24 h from 96 to 264 h and the actual L2797-VHb trace reaches its highest plotted point at the last 264-h sample. The exact 786 mg/l value is taken from Results prose, not graph digitization. Fermentations are triplicate; plotted error bars have no defined statistic or numerical uncertainty for this prose literal."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "l2797-vhb-observed-titer-transfer",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "flask-l2797-vhb",
+        "fermenter-l2797-vhb"
+      ],
+      "measurement_ids": [
+        "flask-daptomycin",
+        "fermenter-daptomycin"
+      ],
+      "endpoint": "TITER",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The abstract explicitly compares actual flask and fermenter production by the same L2797-VHb strain, and Figures 3A and 4B identify the corresponding experiments. Matched comparability is not established: media, precursor chemical form and feeding schedule, seed history, control regime and selected sample times differ. HPLC is the common assay family, but sample preparation is referred to previous work. The main/supplement volume labels are not reconciled.",
+      "interpretation": "The selected source reports 113 mg/l at the 144-h flask sample and 786 mg/l as the highest fermenter result in the 96–264-h series. No new fold change, uncertainty interval, scale-only effect or statistical-equivalence claim is calculated. The 24% parent-versus-engineered reactor increase is a different comparison.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The selected producer is the source-labelled engineered Streptomyces roseosporus L2797-VHb. The same label is used for the flask result and the later 15-L fed-batch result. L2790 and L2797 are distinct earlier strains; neither their results nor their labels are substituted for L2797-VHb. No independent strain-collection accession or taxonomy mapping is assigned.",
+          "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis; Figures 3A and 4B",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The source reports L2797-VHb daptomycin titer of 113 mg/l in shake flasks and a 15-L fed-batch result reaching 786 mg/l. Figure 3A samples the flask cultures at 144 h; Figure 4B samples the fermenter every 24 h from 96 to 264 h. Both figure captions state triplicate fermentation. The actual plots show error bars, but their statistic and numerical sizes are not defined beside these prose literals.",
+          "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis, single paragraph beginning “To test the ability of L2797”, later L2797-VHb statements; Figures 3A and 4B captions and actual plots",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The abstract explicitly states that the L2797-VHb flask titer of 113 mg/l was further increased to 786 mg/l in a 15-L fermenter. Discussion distinguishes sodium decanoate addition in flasks from decanoic acid feed in the reactor. The cultivation protocols also differ in medium, inoculum history and sampling time. This is an observed same-strain scale-transfer report, not a matched scale-only effect or statistical equivalence test.",
+          "locator": "Abstract; Discussion, decanoic-acid and sodium-decanoate paragraphs; fermentation supplement; Figures 3A and 4B",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "Daptomycin is analyzed by C18 reversed-phase HPLC with UV detection at 215 nm. The HPLC procedure and sample preparation are referred to Luo et al. (2018a), rather than fully reproduced in the current article. The selected concentrations are retained as source-reported fermentation titers without asserting an independently verified broth fraction, extraction recovery or calibration range.",
+          "locator": "Materials and Methods: Analysis of Daptomycin by High-Performance Liquid Chromatography; Figures 3A and 4B captions",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The Results describes the 15-L fermenter experiment with 9 L working volume and then compares L2797 and L2797-VHb in that fed-batch system. The common supplementary protocol instead describes 9 L fermentation medium before addition of 450 mL seed. Both reported volume roles are retained; their before/after-inoculation relationship is unresolved, and no 9.45-L working volume is calculated.",
+          "locator": "Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis, single paragraph beginning “To test the ability of L2797”, opening volume statement and later L2797-VHb statements; Figure 4B; Supplementary Fermentation Process Document, second paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+          "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+          "claim": "The source's 17 mg/l flask result concerns L2790, the 635 mg/l reactor result concerns L2797, and the reported 24% increase compares L2797-VHb with L2797 in the reactor. These are not the selected same-strain flask/reactor endpoints or a scale-transfer ratio. Metabolic-network modeling and a separate simulated low-oxygen growth test do not provide observed manufacturing-scale conditions.",
+          "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis; Figure 4B; Materials and Methods: Building of Metabolic Network Models Based on Genome",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "L2790, L2797 and L2797-VHb are distinct source strains. Only L2797-VHb is the biological identity for this transfer; earlier strain titers and their engineering comparisons are excluded.",
+    "The main text labels the 15-L system as 9 L working volume, while the fermentation supplement describes 9 L medium before 450 mL seed addition. Both source roles are retained; no 9.45-L working volume or final-broth volume is inferred.",
+    "The 35-mL flask value is initial YEME medium before 1 mL seed. A working-volume total is not derived. Separate seed vessels and intermediate seed additions are excluded as production scales.",
+    "The flask Figure 3A result is explicitly at 144 h despite a general seven-day protocol. Reactor Figure 4B follows 96–264-h samples; its terminal L2797-VHb point is the highest plotted point. These observations are not a common-time comparison.",
+    "The figures display error bars and their captions state triplicate fermentation, but the inspected current-source text does not define the error statistic or numerical intervals for 113 and 786 mg/l. No graphical uncertainties are reconstructed.",
+    "Flask YEME formulation and full HPLC sample preparation are referred to previous publications, which were not independently read. No complete-medium recipe, supernatant fraction, calibration range, extraction recovery or analytical comparability is inferred from those citations.",
+    "Flask sodium decanoate and reactor decanoic-acid feed, along with different media and seed histories, prevent attribution of the reported difference solely to vessel scale. The 24% increase in the source compares L2797-VHb with L2797 in the reactor.",
+    "The supplement prints a 26-cm shaking arc for the flask protocol but 26 millimeters for the later reactor-seed flask stage. These are different source statements and are not silently harmonized.",
+    "The source's 450-rpm maximum and often near-zero DO describe the preceding L2797 reactor experiment, not a directly reported oxygen trajectory for L2797-VHb.",
+    "Metabolic-network models, simulated low-oxygen growth, genetic-construction details, purification quality and clinical/commercial claims are outside this cultivation-scale record. No PISCES resource or process-equivalence assertion is made."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+      "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+      "claim": "The selected producer is the source-labelled engineered Streptomyces roseosporus L2797-VHb. The same label is used for the flask result and the later 15-L fed-batch result. L2790 and L2797 are distinct earlier strains; neither their results nor their labels are substituted for L2797-VHb. No independent strain-collection accession or taxonomy mapping is assigned.",
+      "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis; Figures 3A and 4B",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9058172.1/Data_Sheet_3.docx",
+      "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+      "claim": "The fermentation supplement describes the shake-flask protocol for L2790 and its derivatives: a 250 mL Erlenmeyer flask contains 35 mL YEME medium before addition of 1 mL second-stage culture. Culture conditions are 30°C and 250 rpm, with a source-stated shaker arc of 26 cm, and the general protocol runs 7 days. Precursor solution is added from 72 h every 12 h. These production volumes are separate from the preceding seed stages.",
+      "locator": "Supplementary Fermentation Process Document (Data_Sheet_3.docx), first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9058172.1/Data_Sheet_3.docx",
+      "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+      "claim": "The common fermenter protocol for the studied S. roseosporus strains adds 450 mL secondary seed culture into 9 L fermentation medium in a 15 L fermenter. The secondary seed is prepared in three separate 1 L flasks containing 150 mL medium each; these are seed-stage vessels, not production-scale conditions. Reactor cultivation lasts 11 days at 30°C, 10 L/min air flow and 0.03 MPa fermenter pressure. Stirring is 200 rpm for the first 12 h, followed by a DO cascade with a 30% threshold. Feeding starts at 96 h.",
+      "locator": "Supplementary Fermentation Process Document (Data_Sheet_3.docx), second paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+      "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+      "claim": "The Results describes the 15-L fermenter experiment with 9 L working volume and then compares L2797 and L2797-VHb in that fed-batch system. The common supplementary protocol instead describes 9 L fermentation medium before addition of 450 mL seed. Both reported volume roles are retained; their before/after-inoculation relationship is unresolved, and no 9.45-L working volume is calculated.",
+      "locator": "Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis, single paragraph beginning “To test the ability of L2797”, opening volume statement and later L2797-VHb statements; Figure 4B; Supplementary Fermentation Process Document, second paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+      "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+      "claim": "The flask fermentation medium is referred to earlier publications in the main Methods and identified as YEME in the fermentation supplement; its complete formulation is not restated in the inspected current-source protocol. The reactor fermentation medium contains 7.2% maltodextrin, 1.2% yeast powder, 1.0% glucose, 0.08% (NH4)2Fe(SO4)2·6H2O, 0.72% molasses and 0.1% defoamer GPE. These percentage bases are not expanded to an unreported w/v convention or converted to g/L.",
+      "locator": "Materials and Methods: Strains and Media; Supplementary Fermentation Process Document, first and second paragraphs",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+      "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+      "claim": "The source reports L2797-VHb daptomycin titer of 113 mg/l in shake flasks and a 15-L fed-batch result reaching 786 mg/l. Figure 3A samples the flask cultures at 144 h; Figure 4B samples the fermenter every 24 h from 96 to 264 h. Both figure captions state triplicate fermentation. The actual plots show error bars, but their statistic and numerical sizes are not defined beside these prose literals.",
+      "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis, single paragraph beginning “To test the ability of L2797”, later L2797-VHb statements; Figures 3A and 4B captions and actual plots",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+      "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+      "claim": "Daptomycin is analyzed by C18 reversed-phase HPLC with UV detection at 215 nm. The HPLC procedure and sample preparation are referred to Luo et al. (2018a), rather than fully reproduced in the current article. The selected concentrations are retained as source-reported fermentation titers without asserting an independently verified broth fraction, extraction recovery or calibration range.",
+      "locator": "Materials and Methods: Analysis of Daptomycin by High-Performance Liquid Chromatography; Figures 3A and 4B captions",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+      "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+      "claim": "The abstract explicitly states that the L2797-VHb flask titer of 113 mg/l was further increased to 786 mg/l in a 15-L fermenter. Discussion distinguishes sodium decanoate addition in flasks from decanoic acid feed in the reactor. The cultivation protocols also differ in medium, inoculum history and sampling time. This is an observed same-strain scale-transfer report, not a matched scale-only effect or statistical equivalence test.",
+      "locator": "Abstract; Discussion, decanoic-acid and sodium-decanoate paragraphs; fermentation supplement; Figures 3A and 4B",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+      "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+      "claim": "The source's 17 mg/l flask result concerns L2790, the 635 mg/l reactor result concerns L2797, and the reported 24% increase compares L2797-VHb with L2797 in the reactor. These are not the selected same-strain flask/reactor endpoints or a scale-transfer ratio. Metabolic-network modeling and a separate simulated low-oxygen growth test do not provide observed manufacturing-scale conditions.",
+      "locator": "Abstract; Results and Discussion: Fermentation Process Engineering to Enhance Daptomycin Biosynthesis; Figure 4B; Materials and Methods: Building of Metabolic Network Models Based on Genome",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2022.872397",
+      "title": "Lyu et al. (2022). Improving the Yield and Quality of Daptomycin in Streptomyces roseosporus by Multilevel Metabolic Engineering",
+      "claim": "The article-specific publisher and NLM JATS permissions credit ©2022 Lyu, Bu, Fang, Zhu, Xu, Ma, Gao, Chen and Li and explicitly link Creative Commons Attribution 4.0. The article identifies Data_Sheet_3.docx as its Supplementary Fermentation Process Document; the NLM public metadata lists that same asset. No separate rights exception was found in the selected supplement or figure captions.",
+      "locator": "Publisher/NLM article permissions; Supplementary Material DS3; https://creativecommons.org/licenses/by/4.0/",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "flask-l2797-vhb",
+      "reason": "Actual post-inoculation working and final-broth volumes are not explicitly established; initial medium and seed are kept separate."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "fermenter-l2797-vhb",
+      "reason": "The 9-L working versus pre-inoculation medium labels have an unresolved relationship; final-broth volume is not established after seed and feeds."
+    },
+    {
+      "scope": "media",
+      "condition_id": "flask-l2797-vhb",
+      "reason": "Current-source protocol names YEME but refers the full formulation to earlier work; precursor-solution concentration is not independently established."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Current Methods refers full sample preparation to earlier work; the sample fraction and analytical recovery are unresolved. Triplicate plotted error bars have no specified statistic or numeric interval for the selected prose titers."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Same-strain observed production is explicitly compared, but medium, precursor delivery, seed history and sampling time differ. Matched or causal scale-only comparability is not established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource match was established for the selected source."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T10:32:05Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Curate L2797-VHb observed daptomycin scale transfer",
+      "history_file": "history/records/streptomyces-roseosporus-l2797-vhb-daptomycin-scale-transfer/2026-12-13T103205Z-codex-discover-bacterial-19c30a.yaml"
+    }
+  ]
+}

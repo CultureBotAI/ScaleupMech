@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/streptomyces-roseosporus-l2797-vhb-daptomycin-scale-transfer.yaml",
+    "slug": "streptomyces-roseosporus-l2797-vhb-daptomycin-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T103205Z-codex-discover-bacterial-19c30a",
+    "timestamp": "2026-12-13T10:32:05Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate L2797-VHb observed daptomycin scale transfer",
+      "details": "Preserve nine reported quantities, flask versus reactor medium and timing, and unresolved 9L volume roles. Pre-apply independent review corrections align comparison endpoint names and single-paragraph primary-source anchors."
+    }
+  ]
+}

@@ -1,0 +1,886 @@
+{
+  "id": "ScaleupMech:nannochloropsis-sp-ccap21178-tag-content-scale-context",
+  "name": "Nannochloropsis sp. CCAP 211/78 semi-continuous TAG content at laboratory and outdoor scales",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Six observed semi-continuous cultivation conditions retain cellular triacylglycerol (TAG) content for SC1, SC2 and SC3 in a 1.9 L working-volume laboratory reactor and a 170 L culture-volume outdoor reactor. The source’s qualitative discussion of nitrogen and light stress is retained, while differences in control conditions, cycle summaries and sampling prevent these observations from being encoded as three controlled pairwise transfer claims.",
+  "organism": {
+    "reported_name": "Nannochloropsis sp.",
+    "strain_label": "CCAP 211/78",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+        "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+        "claim": "The cultivation organism is reported as Nannochloropsis sp. CCAP 211/78. The outdoor inoculum subsection refers to the flask precultures described for the laboratory cultures; no species-level name or taxonomy mapping is assigned here.",
+        "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions; Outdoor cultivations, Inoculum production and cultivation conditions; journal p. 3169 (PDF p. 3).",
+        "source_license": "CC BY 4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Semi-continuous microalgal TAG accumulation following nitrogen depletion, with partial harvest and nutrient replenishment. SC1, SC2 and SC3 identify harvest one, two and three days after depletion. Laboratory day/night illumination was physically applied to actual cultures; the outdoor runs experienced seasonal natural light. The paper also includes batch experiments and calculated productivity scenarios, which are outside the selected TAG-content cohort.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+        "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+        "claim": "Semi-continuous cultures were partly harvested one, two or three days after nitrogen depletion (SC1, SC2 and SC3), then replenished to start the next cycle at 1 g L−1 biomass. Each cycle started with 5 mM extracellular N in laboratory cultures and 2.5 mM outdoors. Preliminary tests typically found nitrogen depletion 24 h after nitrogen addition; this is not a fixed duration established for every outdoor cycle.",
+        "locator": "Materials and methods, Experimental approach, continuation on journal p. 3169 (PDF p. 3); Tables 1 and 3, pp. 3170 and 3172 (PDF pp. 4 and 6).",
+        "source_license": "CC BY 4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+        "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+        "claim": "Laboratory cultivation used an airlift-loop photobioreactor with a reported 1.9 L working volume, pH 7.5 and temperature 25 °C. The Light supply subsection describes a physically applied sinusoidal day/night light program, with sunrise at 6 AM, sunset at 10 PM and maximum 1500 μmol photons m−2 s−1 at 2 PM. Each semi-continuous run was stopped after three consecutive constant cycle repetitions.",
+        "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions and Light supply; journal p. 3169 (PDF p. 3).",
+        "source_license": "CC BY 4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+        "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+        "claim": "Outdoor experiments at AlgaePARC, Wageningen, used identical vertically stacked horizontal tubular reactors with a reported 170 L culture volume. One reactor was operated as batch and the other as semi-continuous. Outdoor operation used natural light, pH 7.5 and temperature controlled between 20 and 30 °C. The stated culture volume is not relabeled as nominal vessel capacity.",
+        "locator": "Materials and methods, Outdoor cultivations, opening paragraph; Inoculum production and cultivation conditions; Operational settings for the outdoor reactors; journal p. 3169 (PDF p. 3).",
+        "source_license": "CC BY 4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+        "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+        "claim": "The article compares batch and semi-continuous strategies at laboratory and outdoor scales. Its abstract describes lower stress outdoors relative to the nitrogen present and the available irradiance, with low and similar outdoor semi-continuous TAG contents of 10–13%. This is the authors’ qualitative explanation; the six retained SC observations are not presented here as three controlled pairwise scale effects or as a new significance analysis.",
+        "locator": "Abstract, journal p. 3167 (PDF p. 1); Introduction, final study-aim paragraph, p. 3168 (PDF p. 2); Tables 3 and 5, pp. 3172 and 3175 (PDF pp. 6 and 9).",
+        "source_license": "CC BY 4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "ccap21178-lab-sc1",
+      "name": "SC1 laboratory semi-continuous cultivation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed SC1 semi-continuous cultivation, harvested 1 day after nitrogen depletion. Airlift-loop reactor at 25 °C and pH 7.5, using the physically applied day/night light program. The summary covers three consecutive stable cycles. The abstract’s two-day full-cycle description has a different origin from the one-day-after-depletion harvest label.",
+      "strain_context": {
+        "summary": "Source-reported Nannochloropsis sp. CCAP 211/78; no species or accession substitution.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "The cultivation organism is reported as Nannochloropsis sp. CCAP 211/78. The outdoor inoculum subsection refers to the flask precultures described for the laboratory cultures; no species-level name or taxonomy mapping is assigned here.",
+            "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions; Outdoor cultivations, Inoculum production and cultivation conditions; journal p. 3169 (PDF p. 3).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "WORKING_VOLUME",
+          "component": "Airlift-loop photobioreactor",
+          "quantity": {
+            "reported_value": "1.9",
+            "qualifier": "REPORTED",
+            "value": 1.9,
+            "unit": "L",
+            "basis": "Explicit working volume of the common laboratory airlift-loop photobioreactor used for this run; not nominal capacity.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+                "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+                "claim": "Laboratory cultivation used an airlift-loop photobioreactor with a reported 1.9 L working volume, pH 7.5 and temperature 25 °C. The Light supply subsection describes a physically applied sinusoidal day/night light program, with sunrise at 6 AM, sunset at 10 PM and maximum 1500 μmol photons m−2 s−1 at 2 PM. Each semi-continuous run was stopped after three consecutive constant cycle repetitions.",
+                "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions and Light supply; journal p. 3169 (PDF p. 3).",
+                "source_license": "CC BY 4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Disinfected, filtered natural seawater enriched with the reported nutrient stock. Reactor semi-continuous cycles were replenished to start with 5 mM extracellular nitrogen. The preculture-specific HEPES and 25 mM NaNO3 provisions are not assigned as the production-cycle nitrogen dose.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "All laboratory and outdoor pre-cultivation and cultivation steps used disinfected, filtered natural seawater from the Oosterschelde enriched with the reported nutrient stock. The listed HEPES and 25 mM NaNO3 provisions are expressly for Erlenmeyer precultures; reactor nitrogen supply follows Experimental approach.",
+            "locator": "Materials and methods, Growth medium; journal p. 3168 (PDF p. 2).",
+            "source_license": "CC BY 4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Semi-continuous cultures were partly harvested one, two or three days after nitrogen depletion (SC1, SC2 and SC3), then replenished to start the next cycle at 1 g L−1 biomass. Each cycle started with 5 mM extracellular N in laboratory cultures and 2.5 mM outdoors. Preliminary tests typically found nitrogen depletion 24 h after nitrogen addition; this is not a fixed duration established for every outdoor cycle.",
+            "locator": "Materials and methods, Experimental approach, continuation on journal p. 3169 (PDF p. 3); Tables 1 and 3, pp. 3170 and 3172 (PDF pp. 4 and 6).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Laboratory cultivation used an airlift-loop photobioreactor with a reported 1.9 L working volume, pH 7.5 and temperature 25 °C. The Light supply subsection describes a physically applied sinusoidal day/night light program, with sunrise at 6 AM, sunset at 10 PM and maximum 1500 μmol photons m−2 s−1 at 2 PM. Each semi-continuous run was stopped after three consecutive constant cycle repetitions.",
+          "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions and Light supply; journal p. 3169 (PDF p. 3).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Semi-continuous cultures were partly harvested one, two or three days after nitrogen depletion (SC1, SC2 and SC3), then replenished to start the next cycle at 1 g L−1 biomass. Each cycle started with 5 mM extracellular N in laboratory cultures and 2.5 mM outdoors. Preliminary tests typically found nitrogen depletion 24 h after nitrogen addition; this is not a fixed duration established for every outdoor cycle.",
+          "locator": "Materials and methods, Experimental approach, continuation on journal p. 3169 (PDF p. 3); Tables 1 and 3, pp. 3170 and 3172 (PDF pp. 4 and 6).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Table 3 reports cellular TAG content fTAG of 0.22 ± 0.00, 0.28 ± 0.01 and 0.33 ± 0.01 g g−1 for laboratory SC1, SC2 and SC3, respectively, as averages ± standard deviation (n = 3). The Results identify these as three consecutive steady-state cycle repetitions (#1–#3), not independent reactor replicates. Figure 3 displays biomass trajectories; its black symbols mark nitrogen depletion and do not supply the TAG content values.",
+          "locator": "Table 3, fTAG row and caption, journal p. 3172 (PDF p. 6); Results, Lab-scale semi-continuous cultivations, p. 3171 (PDF p. 5); Figure 3 and caption, p. 3173 (PDF p. 7).",
+          "source_license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "ccap21178-lab-sc2",
+      "name": "SC2 laboratory semi-continuous cultivation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed SC2 semi-continuous cultivation, harvested 2 days after nitrogen depletion. Airlift-loop reactor at 25 °C and pH 7.5, using the physically applied day/night light program. The summary covers three consecutive stable cycles.",
+      "strain_context": {
+        "summary": "Source-reported Nannochloropsis sp. CCAP 211/78; no species or accession substitution.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "The cultivation organism is reported as Nannochloropsis sp. CCAP 211/78. The outdoor inoculum subsection refers to the flask precultures described for the laboratory cultures; no species-level name or taxonomy mapping is assigned here.",
+            "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions; Outdoor cultivations, Inoculum production and cultivation conditions; journal p. 3169 (PDF p. 3).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "WORKING_VOLUME",
+          "component": "Airlift-loop photobioreactor",
+          "quantity": {
+            "reported_value": "1.9",
+            "qualifier": "REPORTED",
+            "value": 1.9,
+            "unit": "L",
+            "basis": "Explicit working volume of the common laboratory airlift-loop photobioreactor used for this run; not nominal capacity.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+                "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+                "claim": "Laboratory cultivation used an airlift-loop photobioreactor with a reported 1.9 L working volume, pH 7.5 and temperature 25 °C. The Light supply subsection describes a physically applied sinusoidal day/night light program, with sunrise at 6 AM, sunset at 10 PM and maximum 1500 μmol photons m−2 s−1 at 2 PM. Each semi-continuous run was stopped after three consecutive constant cycle repetitions.",
+                "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions and Light supply; journal p. 3169 (PDF p. 3).",
+                "source_license": "CC BY 4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Disinfected, filtered natural seawater enriched with the reported nutrient stock. Reactor semi-continuous cycles were replenished to start with 5 mM extracellular nitrogen. The preculture-specific HEPES and 25 mM NaNO3 provisions are not assigned as the production-cycle nitrogen dose.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "All laboratory and outdoor pre-cultivation and cultivation steps used disinfected, filtered natural seawater from the Oosterschelde enriched with the reported nutrient stock. The listed HEPES and 25 mM NaNO3 provisions are expressly for Erlenmeyer precultures; reactor nitrogen supply follows Experimental approach.",
+            "locator": "Materials and methods, Growth medium; journal p. 3168 (PDF p. 2).",
+            "source_license": "CC BY 4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Semi-continuous cultures were partly harvested one, two or three days after nitrogen depletion (SC1, SC2 and SC3), then replenished to start the next cycle at 1 g L−1 biomass. Each cycle started with 5 mM extracellular N in laboratory cultures and 2.5 mM outdoors. Preliminary tests typically found nitrogen depletion 24 h after nitrogen addition; this is not a fixed duration established for every outdoor cycle.",
+            "locator": "Materials and methods, Experimental approach, continuation on journal p. 3169 (PDF p. 3); Tables 1 and 3, pp. 3170 and 3172 (PDF pp. 4 and 6).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Laboratory cultivation used an airlift-loop photobioreactor with a reported 1.9 L working volume, pH 7.5 and temperature 25 °C. The Light supply subsection describes a physically applied sinusoidal day/night light program, with sunrise at 6 AM, sunset at 10 PM and maximum 1500 μmol photons m−2 s−1 at 2 PM. Each semi-continuous run was stopped after three consecutive constant cycle repetitions.",
+          "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions and Light supply; journal p. 3169 (PDF p. 3).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Semi-continuous cultures were partly harvested one, two or three days after nitrogen depletion (SC1, SC2 and SC3), then replenished to start the next cycle at 1 g L−1 biomass. Each cycle started with 5 mM extracellular N in laboratory cultures and 2.5 mM outdoors. Preliminary tests typically found nitrogen depletion 24 h after nitrogen addition; this is not a fixed duration established for every outdoor cycle.",
+          "locator": "Materials and methods, Experimental approach, continuation on journal p. 3169 (PDF p. 3); Tables 1 and 3, pp. 3170 and 3172 (PDF pp. 4 and 6).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Table 3 reports cellular TAG content fTAG of 0.22 ± 0.00, 0.28 ± 0.01 and 0.33 ± 0.01 g g−1 for laboratory SC1, SC2 and SC3, respectively, as averages ± standard deviation (n = 3). The Results identify these as three consecutive steady-state cycle repetitions (#1–#3), not independent reactor replicates. Figure 3 displays biomass trajectories; its black symbols mark nitrogen depletion and do not supply the TAG content values.",
+          "locator": "Table 3, fTAG row and caption, journal p. 3172 (PDF p. 6); Results, Lab-scale semi-continuous cultivations, p. 3171 (PDF p. 5); Figure 3 and caption, p. 3173 (PDF p. 7).",
+          "source_license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "ccap21178-lab-sc3",
+      "name": "SC3 laboratory semi-continuous cultivation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed SC3 semi-continuous cultivation, harvested 3 days after nitrogen depletion. Airlift-loop reactor at 25 °C and pH 7.5, using the physically applied day/night light program. The summary covers three consecutive stable cycles.",
+      "strain_context": {
+        "summary": "Source-reported Nannochloropsis sp. CCAP 211/78; no species or accession substitution.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "The cultivation organism is reported as Nannochloropsis sp. CCAP 211/78. The outdoor inoculum subsection refers to the flask precultures described for the laboratory cultures; no species-level name or taxonomy mapping is assigned here.",
+            "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions; Outdoor cultivations, Inoculum production and cultivation conditions; journal p. 3169 (PDF p. 3).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "WORKING_VOLUME",
+          "component": "Airlift-loop photobioreactor",
+          "quantity": {
+            "reported_value": "1.9",
+            "qualifier": "REPORTED",
+            "value": 1.9,
+            "unit": "L",
+            "basis": "Explicit working volume of the common laboratory airlift-loop photobioreactor used for this run; not nominal capacity.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+                "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+                "claim": "Laboratory cultivation used an airlift-loop photobioreactor with a reported 1.9 L working volume, pH 7.5 and temperature 25 °C. The Light supply subsection describes a physically applied sinusoidal day/night light program, with sunrise at 6 AM, sunset at 10 PM and maximum 1500 μmol photons m−2 s−1 at 2 PM. Each semi-continuous run was stopped after three consecutive constant cycle repetitions.",
+                "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions and Light supply; journal p. 3169 (PDF p. 3).",
+                "source_license": "CC BY 4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Disinfected, filtered natural seawater enriched with the reported nutrient stock. Reactor semi-continuous cycles were replenished to start with 5 mM extracellular nitrogen. The preculture-specific HEPES and 25 mM NaNO3 provisions are not assigned as the production-cycle nitrogen dose.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "All laboratory and outdoor pre-cultivation and cultivation steps used disinfected, filtered natural seawater from the Oosterschelde enriched with the reported nutrient stock. The listed HEPES and 25 mM NaNO3 provisions are expressly for Erlenmeyer precultures; reactor nitrogen supply follows Experimental approach.",
+            "locator": "Materials and methods, Growth medium; journal p. 3168 (PDF p. 2).",
+            "source_license": "CC BY 4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Semi-continuous cultures were partly harvested one, two or three days after nitrogen depletion (SC1, SC2 and SC3), then replenished to start the next cycle at 1 g L−1 biomass. Each cycle started with 5 mM extracellular N in laboratory cultures and 2.5 mM outdoors. Preliminary tests typically found nitrogen depletion 24 h after nitrogen addition; this is not a fixed duration established for every outdoor cycle.",
+            "locator": "Materials and methods, Experimental approach, continuation on journal p. 3169 (PDF p. 3); Tables 1 and 3, pp. 3170 and 3172 (PDF pp. 4 and 6).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Laboratory cultivation used an airlift-loop photobioreactor with a reported 1.9 L working volume, pH 7.5 and temperature 25 °C. The Light supply subsection describes a physically applied sinusoidal day/night light program, with sunrise at 6 AM, sunset at 10 PM and maximum 1500 μmol photons m−2 s−1 at 2 PM. Each semi-continuous run was stopped after three consecutive constant cycle repetitions.",
+          "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions and Light supply; journal p. 3169 (PDF p. 3).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Semi-continuous cultures were partly harvested one, two or three days after nitrogen depletion (SC1, SC2 and SC3), then replenished to start the next cycle at 1 g L−1 biomass. Each cycle started with 5 mM extracellular N in laboratory cultures and 2.5 mM outdoors. Preliminary tests typically found nitrogen depletion 24 h after nitrogen addition; this is not a fixed duration established for every outdoor cycle.",
+          "locator": "Materials and methods, Experimental approach, continuation on journal p. 3169 (PDF p. 3); Tables 1 and 3, pp. 3170 and 3172 (PDF pp. 4 and 6).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Table 3 reports cellular TAG content fTAG of 0.22 ± 0.00, 0.28 ± 0.01 and 0.33 ± 0.01 g g−1 for laboratory SC1, SC2 and SC3, respectively, as averages ± standard deviation (n = 3). The Results identify these as three consecutive steady-state cycle repetitions (#1–#3), not independent reactor replicates. Figure 3 displays biomass trajectories; its black symbols mark nitrogen depletion and do not supply the TAG content values.",
+          "locator": "Table 3, fTAG row and caption, journal p. 3172 (PDF p. 6); Results, Lab-scale semi-continuous cultivations, p. 3171 (PDF p. 5); Figure 3 and caption, p. 3173 (PDF p. 7).",
+          "source_license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "ccap21178-outdoor-sc1",
+      "name": "SC1 outdoor semi-continuous cultivation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed SC1 semi-continuous cultivation, harvested 1 day after nitrogen depletion. Vertically stacked horizontal tubular reactor outdoors at AlgaePARC, pH 7.5 and temperature regulated between 20 and 30 °C. Table 1 operational period: 16 July–8 August 2014; 9 harvest events. Cycles were not constant repetitions.",
+      "strain_context": {
+        "summary": "Source-reported Nannochloropsis sp. CCAP 211/78; no species or accession substitution.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "The cultivation organism is reported as Nannochloropsis sp. CCAP 211/78. The outdoor inoculum subsection refers to the flask precultures described for the laboratory cultures; no species-level name or taxonomy mapping is assigned here.",
+            "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions; Outdoor cultivations, Inoculum production and cultivation conditions; journal p. 3169 (PDF p. 3).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "component": "Vertically stacked horizontal tubular photobioreactor",
+          "quantity": {
+            "reported_value": "170",
+            "qualifier": "REPORTED",
+            "value": 170,
+            "unit": "L",
+            "basis": "Explicit culture volume of the outdoor vertically stacked horizontal tubular reactor used for this semi-continuous run; not nominal capacity or a sum of seed volumes.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+                "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+                "claim": "Outdoor experiments at AlgaePARC, Wageningen, used identical vertically stacked horizontal tubular reactors with a reported 170 L culture volume. One reactor was operated as batch and the other as semi-continuous. Outdoor operation used natural light, pH 7.5 and temperature controlled between 20 and 30 °C. The stated culture volume is not relabeled as nominal vessel capacity.",
+                "locator": "Materials and methods, Outdoor cultivations, opening paragraph; Inoculum production and cultivation conditions; Operational settings for the outdoor reactors; journal p. 3169 (PDF p. 3).",
+                "source_license": "CC BY 4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Disinfected, filtered natural seawater enriched with the reported nutrient stock. Reactor semi-continuous cycles were replenished to start with 2.5 mM extracellular nitrogen. The preculture-specific HEPES and 25 mM NaNO3 provisions are not assigned as the production-cycle nitrogen dose.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "All laboratory and outdoor pre-cultivation and cultivation steps used disinfected, filtered natural seawater from the Oosterschelde enriched with the reported nutrient stock. The listed HEPES and 25 mM NaNO3 provisions are expressly for Erlenmeyer precultures; reactor nitrogen supply follows Experimental approach.",
+            "locator": "Materials and methods, Growth medium; journal p. 3168 (PDF p. 2).",
+            "source_license": "CC BY 4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Semi-continuous cultures were partly harvested one, two or three days after nitrogen depletion (SC1, SC2 and SC3), then replenished to start the next cycle at 1 g L−1 biomass. Each cycle started with 5 mM extracellular N in laboratory cultures and 2.5 mM outdoors. Preliminary tests typically found nitrogen depletion 24 h after nitrogen addition; this is not a fixed duration established for every outdoor cycle.",
+            "locator": "Materials and methods, Experimental approach, continuation on journal p. 3169 (PDF p. 3); Tables 1 and 3, pp. 3170 and 3172 (PDF pp. 4 and 6).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Outdoor experiments at AlgaePARC, Wageningen, used identical vertically stacked horizontal tubular reactors with a reported 170 L culture volume. One reactor was operated as batch and the other as semi-continuous. Outdoor operation used natural light, pH 7.5 and temperature controlled between 20 and 30 °C. The stated culture volume is not relabeled as nominal vessel capacity.",
+          "locator": "Materials and methods, Outdoor cultivations, opening paragraph; Inoculum production and cultivation conditions; Operational settings for the outdoor reactors; journal p. 3169 (PDF p. 3).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Semi-continuous cultures were partly harvested one, two or three days after nitrogen depletion (SC1, SC2 and SC3), then replenished to start the next cycle at 1 g L−1 biomass. Each cycle started with 5 mM extracellular N in laboratory cultures and 2.5 mM outdoors. Preliminary tests typically found nitrogen depletion 24 h after nitrogen addition; this is not a fixed duration established for every outdoor cycle.",
+          "locator": "Materials and methods, Experimental approach, continuation on journal p. 3169 (PDF p. 3); Tables 1 and 3, pp. 3170 and 3172 (PDF pp. 4 and 6).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Table 5 reports cellular TAG content fTAG of 0.10 ± 0.05, 0.13 ± 0.02 and 0.13 ± 0.01 g g−1 for outdoor SC1, SC2 and SC3, respectively, as averages ± standard deviation with n = 9, 3 and 5. These counts match the harvest-event counts in Table 1. Outdoor cycle repetitions did not achieve constant biomass concentrations at harvest. Figure 4 shows biomass and daily irradiance, with black symbols marking harvest days; the TAG values are taken from Table 5, not digitized from the figure.",
+          "locator": "Table 5, fTAG row and caption, journal p. 3175 (PDF p. 9); Table 1, p. 3170 (PDF p. 4); Results, Outdoor semi-continuous cultivations, p. 3172 (PDF p. 6); Figure 4 and caption, p. 3174 (PDF p. 8).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Table 1 gives SC1 as 16 July–8 August 2014 with nine harvest events, SC2 as 19–28 August 2014 with three events, and SC3 as 10 September–6 October 2014 with five events. The Methods separately state that SC2 was stopped after 14 days because biofilm impaired light penetration. The SC2 date range and the stated duration are retained as distinct source statements without reconciliation.",
+          "locator": "Materials and methods, Operational settings for the outdoor reactors, final paragraph; Table 1, Operational period and harvest-event columns; journal p. 3170 (PDF p. 4).",
+          "source_license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "ccap21178-outdoor-sc2",
+      "name": "SC2 outdoor semi-continuous cultivation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed SC2 semi-continuous cultivation, harvested 2 days after nitrogen depletion. Vertically stacked horizontal tubular reactor outdoors at AlgaePARC, pH 7.5 and temperature regulated between 20 and 30 °C. Table 1 operational period: 19–28 August 2014; 3 harvest events. Cycles were not constant repetitions. Methods separately report stopping after 14 days because biofilm impaired light penetration; this is not reconciled with the Table 1 date range.",
+      "strain_context": {
+        "summary": "Source-reported Nannochloropsis sp. CCAP 211/78; no species or accession substitution.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "The cultivation organism is reported as Nannochloropsis sp. CCAP 211/78. The outdoor inoculum subsection refers to the flask precultures described for the laboratory cultures; no species-level name or taxonomy mapping is assigned here.",
+            "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions; Outdoor cultivations, Inoculum production and cultivation conditions; journal p. 3169 (PDF p. 3).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "component": "Vertically stacked horizontal tubular photobioreactor",
+          "quantity": {
+            "reported_value": "170",
+            "qualifier": "REPORTED",
+            "value": 170,
+            "unit": "L",
+            "basis": "Explicit culture volume of the outdoor vertically stacked horizontal tubular reactor used for this semi-continuous run; not nominal capacity or a sum of seed volumes.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+                "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+                "claim": "Outdoor experiments at AlgaePARC, Wageningen, used identical vertically stacked horizontal tubular reactors with a reported 170 L culture volume. One reactor was operated as batch and the other as semi-continuous. Outdoor operation used natural light, pH 7.5 and temperature controlled between 20 and 30 °C. The stated culture volume is not relabeled as nominal vessel capacity.",
+                "locator": "Materials and methods, Outdoor cultivations, opening paragraph; Inoculum production and cultivation conditions; Operational settings for the outdoor reactors; journal p. 3169 (PDF p. 3).",
+                "source_license": "CC BY 4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Disinfected, filtered natural seawater enriched with the reported nutrient stock. Reactor semi-continuous cycles were replenished to start with 2.5 mM extracellular nitrogen. The preculture-specific HEPES and 25 mM NaNO3 provisions are not assigned as the production-cycle nitrogen dose.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "All laboratory and outdoor pre-cultivation and cultivation steps used disinfected, filtered natural seawater from the Oosterschelde enriched with the reported nutrient stock. The listed HEPES and 25 mM NaNO3 provisions are expressly for Erlenmeyer precultures; reactor nitrogen supply follows Experimental approach.",
+            "locator": "Materials and methods, Growth medium; journal p. 3168 (PDF p. 2).",
+            "source_license": "CC BY 4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Semi-continuous cultures were partly harvested one, two or three days after nitrogen depletion (SC1, SC2 and SC3), then replenished to start the next cycle at 1 g L−1 biomass. Each cycle started with 5 mM extracellular N in laboratory cultures and 2.5 mM outdoors. Preliminary tests typically found nitrogen depletion 24 h after nitrogen addition; this is not a fixed duration established for every outdoor cycle.",
+            "locator": "Materials and methods, Experimental approach, continuation on journal p. 3169 (PDF p. 3); Tables 1 and 3, pp. 3170 and 3172 (PDF pp. 4 and 6).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Outdoor experiments at AlgaePARC, Wageningen, used identical vertically stacked horizontal tubular reactors with a reported 170 L culture volume. One reactor was operated as batch and the other as semi-continuous. Outdoor operation used natural light, pH 7.5 and temperature controlled between 20 and 30 °C. The stated culture volume is not relabeled as nominal vessel capacity.",
+          "locator": "Materials and methods, Outdoor cultivations, opening paragraph; Inoculum production and cultivation conditions; Operational settings for the outdoor reactors; journal p. 3169 (PDF p. 3).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Semi-continuous cultures were partly harvested one, two or three days after nitrogen depletion (SC1, SC2 and SC3), then replenished to start the next cycle at 1 g L−1 biomass. Each cycle started with 5 mM extracellular N in laboratory cultures and 2.5 mM outdoors. Preliminary tests typically found nitrogen depletion 24 h after nitrogen addition; this is not a fixed duration established for every outdoor cycle.",
+          "locator": "Materials and methods, Experimental approach, continuation on journal p. 3169 (PDF p. 3); Tables 1 and 3, pp. 3170 and 3172 (PDF pp. 4 and 6).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Table 5 reports cellular TAG content fTAG of 0.10 ± 0.05, 0.13 ± 0.02 and 0.13 ± 0.01 g g−1 for outdoor SC1, SC2 and SC3, respectively, as averages ± standard deviation with n = 9, 3 and 5. These counts match the harvest-event counts in Table 1. Outdoor cycle repetitions did not achieve constant biomass concentrations at harvest. Figure 4 shows biomass and daily irradiance, with black symbols marking harvest days; the TAG values are taken from Table 5, not digitized from the figure.",
+          "locator": "Table 5, fTAG row and caption, journal p. 3175 (PDF p. 9); Table 1, p. 3170 (PDF p. 4); Results, Outdoor semi-continuous cultivations, p. 3172 (PDF p. 6); Figure 4 and caption, p. 3174 (PDF p. 8).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Table 1 gives SC1 as 16 July–8 August 2014 with nine harvest events, SC2 as 19–28 August 2014 with three events, and SC3 as 10 September–6 October 2014 with five events. The Methods separately state that SC2 was stopped after 14 days because biofilm impaired light penetration. The SC2 date range and the stated duration are retained as distinct source statements without reconciliation.",
+          "locator": "Materials and methods, Operational settings for the outdoor reactors, final paragraph; Table 1, Operational period and harvest-event columns; journal p. 3170 (PDF p. 4).",
+          "source_license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "ccap21178-outdoor-sc3",
+      "name": "SC3 outdoor semi-continuous cultivation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed SC3 semi-continuous cultivation, harvested 3 days after nitrogen depletion. Vertically stacked horizontal tubular reactor outdoors at AlgaePARC, pH 7.5 and temperature regulated between 20 and 30 °C. Table 1 operational period: 10 September–6 October 2014; 5 harvest events. Cycles were not constant repetitions. Results report nitrogen depletion after 2–3 days; the harvest timing remains referenced to depletion.",
+      "strain_context": {
+        "summary": "Source-reported Nannochloropsis sp. CCAP 211/78; no species or accession substitution.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "The cultivation organism is reported as Nannochloropsis sp. CCAP 211/78. The outdoor inoculum subsection refers to the flask precultures described for the laboratory cultures; no species-level name or taxonomy mapping is assigned here.",
+            "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions; Outdoor cultivations, Inoculum production and cultivation conditions; journal p. 3169 (PDF p. 3).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "component": "Vertically stacked horizontal tubular photobioreactor",
+          "quantity": {
+            "reported_value": "170",
+            "qualifier": "REPORTED",
+            "value": 170,
+            "unit": "L",
+            "basis": "Explicit culture volume of the outdoor vertically stacked horizontal tubular reactor used for this semi-continuous run; not nominal capacity or a sum of seed volumes.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+                "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+                "claim": "Outdoor experiments at AlgaePARC, Wageningen, used identical vertically stacked horizontal tubular reactors with a reported 170 L culture volume. One reactor was operated as batch and the other as semi-continuous. Outdoor operation used natural light, pH 7.5 and temperature controlled between 20 and 30 °C. The stated culture volume is not relabeled as nominal vessel capacity.",
+                "locator": "Materials and methods, Outdoor cultivations, opening paragraph; Inoculum production and cultivation conditions; Operational settings for the outdoor reactors; journal p. 3169 (PDF p. 3).",
+                "source_license": "CC BY 4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Disinfected, filtered natural seawater enriched with the reported nutrient stock. Reactor semi-continuous cycles were replenished to start with 2.5 mM extracellular nitrogen. The preculture-specific HEPES and 25 mM NaNO3 provisions are not assigned as the production-cycle nitrogen dose.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "All laboratory and outdoor pre-cultivation and cultivation steps used disinfected, filtered natural seawater from the Oosterschelde enriched with the reported nutrient stock. The listed HEPES and 25 mM NaNO3 provisions are expressly for Erlenmeyer precultures; reactor nitrogen supply follows Experimental approach.",
+            "locator": "Materials and methods, Growth medium; journal p. 3168 (PDF p. 2).",
+            "source_license": "CC BY 4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Semi-continuous cultures were partly harvested one, two or three days after nitrogen depletion (SC1, SC2 and SC3), then replenished to start the next cycle at 1 g L−1 biomass. Each cycle started with 5 mM extracellular N in laboratory cultures and 2.5 mM outdoors. Preliminary tests typically found nitrogen depletion 24 h after nitrogen addition; this is not a fixed duration established for every outdoor cycle.",
+            "locator": "Materials and methods, Experimental approach, continuation on journal p. 3169 (PDF p. 3); Tables 1 and 3, pp. 3170 and 3172 (PDF pp. 4 and 6).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Outdoor experiments at AlgaePARC, Wageningen, used identical vertically stacked horizontal tubular reactors with a reported 170 L culture volume. One reactor was operated as batch and the other as semi-continuous. Outdoor operation used natural light, pH 7.5 and temperature controlled between 20 and 30 °C. The stated culture volume is not relabeled as nominal vessel capacity.",
+          "locator": "Materials and methods, Outdoor cultivations, opening paragraph; Inoculum production and cultivation conditions; Operational settings for the outdoor reactors; journal p. 3169 (PDF p. 3).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Semi-continuous cultures were partly harvested one, two or three days after nitrogen depletion (SC1, SC2 and SC3), then replenished to start the next cycle at 1 g L−1 biomass. Each cycle started with 5 mM extracellular N in laboratory cultures and 2.5 mM outdoors. Preliminary tests typically found nitrogen depletion 24 h after nitrogen addition; this is not a fixed duration established for every outdoor cycle.",
+          "locator": "Materials and methods, Experimental approach, continuation on journal p. 3169 (PDF p. 3); Tables 1 and 3, pp. 3170 and 3172 (PDF pp. 4 and 6).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Table 5 reports cellular TAG content fTAG of 0.10 ± 0.05, 0.13 ± 0.02 and 0.13 ± 0.01 g g−1 for outdoor SC1, SC2 and SC3, respectively, as averages ± standard deviation with n = 9, 3 and 5. These counts match the harvest-event counts in Table 1. Outdoor cycle repetitions did not achieve constant biomass concentrations at harvest. Figure 4 shows biomass and daily irradiance, with black symbols marking harvest days; the TAG values are taken from Table 5, not digitized from the figure.",
+          "locator": "Table 5, fTAG row and caption, journal p. 3175 (PDF p. 9); Table 1, p. 3170 (PDF p. 4); Results, Outdoor semi-continuous cultivations, p. 3172 (PDF p. 6); Figure 4 and caption, p. 3174 (PDF p. 8).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "Table 1 gives SC1 as 16 July–8 August 2014 with nine harvest events, SC2 as 19–28 August 2014 with three events, and SC3 as 10 September–6 October 2014 with five events. The Methods separately state that SC2 was stopped after 14 days because biofilm impaired light penetration. The SC2 date range and the stated duration are retained as distinct source statements without reconciliation.",
+          "locator": "Materials and methods, Operational settings for the outdoor reactors, final paragraph; Table 1, Operational period and harvest-event columns; journal p. 3170 (PDF p. 4).",
+          "source_license": "CC BY 4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+          "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+          "claim": "For outdoor SC3 the Results report nitrogen depletion after 2–3 days rather than the 24 h typical of the preliminary tests. Harvest timing after depletion is not converted here to a common total cycle duration.",
+          "locator": "Results, Outdoor semi-continuous cultivations, SC3 discussion, journal p. 3172 (PDF p. 6); Materials and methods, Experimental approach, journal p. 3169 (PDF p. 3).",
+          "source_license": "CC BY 4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "ccap21178-lab-sc1-tag-content",
+      "condition_id": "ccap21178-lab-sc1",
+      "endpoint": "OTHER",
+      "name": "Cellular TAG content (fTAG)",
+      "quantity": {
+        "reported_value": "0.22 ± 0.00",
+        "qualifier": "REPORTED",
+        "value": 0.22,
+        "unit": "g g−1",
+        "basis": "Source fTAG cellular TAG content in harvested biomass, reported in g g−1; Table 3 mean ± standard deviation, n = 3, from three consecutive stable cycle repetitions (#1–#3) within this run. The main article does not restate a dry-versus-wet biomass mass basis and the cited analytical methods were not independently read.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Table 3 reports cellular TAG content fTAG of 0.22 ± 0.00, 0.28 ± 0.01 and 0.33 ± 0.01 g g−1 for laboratory SC1, SC2 and SC3, respectively, as averages ± standard deviation (n = 3). The Results identify these as three consecutive steady-state cycle repetitions (#1–#3), not independent reactor replicates. Figure 3 displays biomass trajectories; its black symbols mark nitrogen depletion and do not supply the TAG content values.",
+            "locator": "Table 3, fTAG row and caption, journal p. 3172 (PDF p. 6); Results, Lab-scale semi-continuous cultivations, p. 3171 (PDF p. 5); Figure 3 and caption, p. 3173 (PDF p. 7).",
+            "source_license": "CC BY 4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Outdoor biomass samples were taken between 9 AM and 10 AM, and laboratory samples at 2 PM. Biomass concentration was measured daily by OD750 and dry weight, while cellular TAG content was measured only in harvested biomass. The main article refers the TAG method to Breuer et al. (2012) and Breuer et al. (2013a), without restating extraction, recovery or the dry-versus-wet biomass normalization. Those cited methods have not been independently read for this record.",
+            "locator": "Materials and methods, Offline measurements; journal p. 3170 (PDF p. 4).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "SC1: harvest 1 day after nitrogen depletion. Laboratory biomass samples were taken at 2 PM. The reported mean and standard deviation summarize stable cycles #1–#3. Cellular TAG was measured only in harvested biomass; daily OD750/dry-weight sampling is a separate measurement stream."
+    },
+    {
+      "measurement_id": "ccap21178-lab-sc2-tag-content",
+      "condition_id": "ccap21178-lab-sc2",
+      "endpoint": "OTHER",
+      "name": "Cellular TAG content (fTAG)",
+      "quantity": {
+        "reported_value": "0.28 ± 0.01",
+        "qualifier": "REPORTED",
+        "value": 0.28,
+        "unit": "g g−1",
+        "basis": "Source fTAG cellular TAG content in harvested biomass, reported in g g−1; Table 3 mean ± standard deviation, n = 3, from three consecutive stable cycle repetitions (#1–#3) within this run. The main article does not restate a dry-versus-wet biomass mass basis and the cited analytical methods were not independently read.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Table 3 reports cellular TAG content fTAG of 0.22 ± 0.00, 0.28 ± 0.01 and 0.33 ± 0.01 g g−1 for laboratory SC1, SC2 and SC3, respectively, as averages ± standard deviation (n = 3). The Results identify these as three consecutive steady-state cycle repetitions (#1–#3), not independent reactor replicates. Figure 3 displays biomass trajectories; its black symbols mark nitrogen depletion and do not supply the TAG content values.",
+            "locator": "Table 3, fTAG row and caption, journal p. 3172 (PDF p. 6); Results, Lab-scale semi-continuous cultivations, p. 3171 (PDF p. 5); Figure 3 and caption, p. 3173 (PDF p. 7).",
+            "source_license": "CC BY 4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Outdoor biomass samples were taken between 9 AM and 10 AM, and laboratory samples at 2 PM. Biomass concentration was measured daily by OD750 and dry weight, while cellular TAG content was measured only in harvested biomass. The main article refers the TAG method to Breuer et al. (2012) and Breuer et al. (2013a), without restating extraction, recovery or the dry-versus-wet biomass normalization. Those cited methods have not been independently read for this record.",
+            "locator": "Materials and methods, Offline measurements; journal p. 3170 (PDF p. 4).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "SC2: harvest 2 days after nitrogen depletion. Laboratory biomass samples were taken at 2 PM. The reported mean and standard deviation summarize stable cycles #1–#3. Cellular TAG was measured only in harvested biomass; daily OD750/dry-weight sampling is a separate measurement stream."
+    },
+    {
+      "measurement_id": "ccap21178-lab-sc3-tag-content",
+      "condition_id": "ccap21178-lab-sc3",
+      "endpoint": "OTHER",
+      "name": "Cellular TAG content (fTAG)",
+      "quantity": {
+        "reported_value": "0.33 ± 0.01",
+        "qualifier": "REPORTED",
+        "value": 0.33,
+        "unit": "g g−1",
+        "basis": "Source fTAG cellular TAG content in harvested biomass, reported in g g−1; Table 3 mean ± standard deviation, n = 3, from three consecutive stable cycle repetitions (#1–#3) within this run. The main article does not restate a dry-versus-wet biomass mass basis and the cited analytical methods were not independently read.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Table 3 reports cellular TAG content fTAG of 0.22 ± 0.00, 0.28 ± 0.01 and 0.33 ± 0.01 g g−1 for laboratory SC1, SC2 and SC3, respectively, as averages ± standard deviation (n = 3). The Results identify these as three consecutive steady-state cycle repetitions (#1–#3), not independent reactor replicates. Figure 3 displays biomass trajectories; its black symbols mark nitrogen depletion and do not supply the TAG content values.",
+            "locator": "Table 3, fTAG row and caption, journal p. 3172 (PDF p. 6); Results, Lab-scale semi-continuous cultivations, p. 3171 (PDF p. 5); Figure 3 and caption, p. 3173 (PDF p. 7).",
+            "source_license": "CC BY 4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Outdoor biomass samples were taken between 9 AM and 10 AM, and laboratory samples at 2 PM. Biomass concentration was measured daily by OD750 and dry weight, while cellular TAG content was measured only in harvested biomass. The main article refers the TAG method to Breuer et al. (2012) and Breuer et al. (2013a), without restating extraction, recovery or the dry-versus-wet biomass normalization. Those cited methods have not been independently read for this record.",
+            "locator": "Materials and methods, Offline measurements; journal p. 3170 (PDF p. 4).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "SC3: harvest 3 days after nitrogen depletion. Laboratory biomass samples were taken at 2 PM. The reported mean and standard deviation summarize stable cycles #1–#3. Cellular TAG was measured only in harvested biomass; daily OD750/dry-weight sampling is a separate measurement stream."
+    },
+    {
+      "measurement_id": "ccap21178-outdoor-sc1-tag-content",
+      "condition_id": "ccap21178-outdoor-sc1",
+      "endpoint": "OTHER",
+      "name": "Cellular TAG content (fTAG)",
+      "quantity": {
+        "reported_value": "0.10 ± 0.05",
+        "qualifier": "REPORTED",
+        "value": 0.1,
+        "unit": "g g−1",
+        "basis": "Source fTAG cellular TAG content in harvested biomass, reported in g g−1; Table 5 mean ± standard deviation, n = 9, from 9 repeated harvest observations, matching the Table 1 harvest-event count; not independent reactor replicates. The main article does not restate a dry-versus-wet biomass mass basis and the cited analytical methods were not independently read.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Table 5 reports cellular TAG content fTAG of 0.10 ± 0.05, 0.13 ± 0.02 and 0.13 ± 0.01 g g−1 for outdoor SC1, SC2 and SC3, respectively, as averages ± standard deviation with n = 9, 3 and 5. These counts match the harvest-event counts in Table 1. Outdoor cycle repetitions did not achieve constant biomass concentrations at harvest. Figure 4 shows biomass and daily irradiance, with black symbols marking harvest days; the TAG values are taken from Table 5, not digitized from the figure.",
+            "locator": "Table 5, fTAG row and caption, journal p. 3175 (PDF p. 9); Table 1, p. 3170 (PDF p. 4); Results, Outdoor semi-continuous cultivations, p. 3172 (PDF p. 6); Figure 4 and caption, p. 3174 (PDF p. 8).",
+            "source_license": "CC BY 4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Outdoor biomass samples were taken between 9 AM and 10 AM, and laboratory samples at 2 PM. Biomass concentration was measured daily by OD750 and dry weight, while cellular TAG content was measured only in harvested biomass. The main article refers the TAG method to Breuer et al. (2012) and Breuer et al. (2013a), without restating extraction, recovery or the dry-versus-wet biomass normalization. Those cited methods have not been independently read for this record.",
+            "locator": "Materials and methods, Offline measurements; journal p. 3170 (PDF p. 4).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "SC1: harvest 1 day after nitrogen depletion. Outdoor biomass samples were taken between 9 AM and 10 AM during the Table 1 period 16 July–8 August 2014. Table 5 n = 9 describes harvest observations; outdoor cycles varied. The productivity-specific exclusion of cycle #0 is not assumed to define this TAG-content summary. Cellular TAG was measured only in harvested biomass; daily OD750/dry-weight sampling is a separate measurement stream."
+    },
+    {
+      "measurement_id": "ccap21178-outdoor-sc2-tag-content",
+      "condition_id": "ccap21178-outdoor-sc2",
+      "endpoint": "OTHER",
+      "name": "Cellular TAG content (fTAG)",
+      "quantity": {
+        "reported_value": "0.13 ± 0.02",
+        "qualifier": "REPORTED",
+        "value": 0.13,
+        "unit": "g g−1",
+        "basis": "Source fTAG cellular TAG content in harvested biomass, reported in g g−1; Table 5 mean ± standard deviation, n = 3, from 3 repeated harvest observations, matching the Table 1 harvest-event count; not independent reactor replicates. The main article does not restate a dry-versus-wet biomass mass basis and the cited analytical methods were not independently read.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Table 5 reports cellular TAG content fTAG of 0.10 ± 0.05, 0.13 ± 0.02 and 0.13 ± 0.01 g g−1 for outdoor SC1, SC2 and SC3, respectively, as averages ± standard deviation with n = 9, 3 and 5. These counts match the harvest-event counts in Table 1. Outdoor cycle repetitions did not achieve constant biomass concentrations at harvest. Figure 4 shows biomass and daily irradiance, with black symbols marking harvest days; the TAG values are taken from Table 5, not digitized from the figure.",
+            "locator": "Table 5, fTAG row and caption, journal p. 3175 (PDF p. 9); Table 1, p. 3170 (PDF p. 4); Results, Outdoor semi-continuous cultivations, p. 3172 (PDF p. 6); Figure 4 and caption, p. 3174 (PDF p. 8).",
+            "source_license": "CC BY 4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Outdoor biomass samples were taken between 9 AM and 10 AM, and laboratory samples at 2 PM. Biomass concentration was measured daily by OD750 and dry weight, while cellular TAG content was measured only in harvested biomass. The main article refers the TAG method to Breuer et al. (2012) and Breuer et al. (2013a), without restating extraction, recovery or the dry-versus-wet biomass normalization. Those cited methods have not been independently read for this record.",
+            "locator": "Materials and methods, Offline measurements; journal p. 3170 (PDF p. 4).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "SC2: harvest 2 days after nitrogen depletion. Outdoor biomass samples were taken between 9 AM and 10 AM during the Table 1 period 19–28 August 2014. Table 5 n = 3 describes harvest observations; outdoor cycles varied. The productivity-specific exclusion of cycle #0 is not assumed to define this TAG-content summary. Cellular TAG was measured only in harvested biomass; daily OD750/dry-weight sampling is a separate measurement stream."
+    },
+    {
+      "measurement_id": "ccap21178-outdoor-sc3-tag-content",
+      "condition_id": "ccap21178-outdoor-sc3",
+      "endpoint": "OTHER",
+      "name": "Cellular TAG content (fTAG)",
+      "quantity": {
+        "reported_value": "0.13 ± 0.01",
+        "qualifier": "REPORTED",
+        "value": 0.13,
+        "unit": "g g−1",
+        "basis": "Source fTAG cellular TAG content in harvested biomass, reported in g g−1; Table 5 mean ± standard deviation, n = 5, from 5 repeated harvest observations, matching the Table 1 harvest-event count; not independent reactor replicates. The main article does not restate a dry-versus-wet biomass mass basis and the cited analytical methods were not independently read.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Table 5 reports cellular TAG content fTAG of 0.10 ± 0.05, 0.13 ± 0.02 and 0.13 ± 0.01 g g−1 for outdoor SC1, SC2 and SC3, respectively, as averages ± standard deviation with n = 9, 3 and 5. These counts match the harvest-event counts in Table 1. Outdoor cycle repetitions did not achieve constant biomass concentrations at harvest. Figure 4 shows biomass and daily irradiance, with black symbols marking harvest days; the TAG values are taken from Table 5, not digitized from the figure.",
+            "locator": "Table 5, fTAG row and caption, journal p. 3175 (PDF p. 9); Table 1, p. 3170 (PDF p. 4); Results, Outdoor semi-continuous cultivations, p. 3172 (PDF p. 6); Figure 4 and caption, p. 3174 (PDF p. 8).",
+            "source_license": "CC BY 4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+            "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+            "claim": "Outdoor biomass samples were taken between 9 AM and 10 AM, and laboratory samples at 2 PM. Biomass concentration was measured daily by OD750 and dry weight, while cellular TAG content was measured only in harvested biomass. The main article refers the TAG method to Breuer et al. (2012) and Breuer et al. (2013a), without restating extraction, recovery or the dry-versus-wet biomass normalization. Those cited methods have not been independently read for this record.",
+            "locator": "Materials and methods, Offline measurements; journal p. 3170 (PDF p. 4).",
+            "source_license": "CC BY 4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "SC3: harvest 3 days after nitrogen depletion. Outdoor biomass samples were taken between 9 AM and 10 AM during the Table 1 period 10 September–6 October 2014. Table 5 n = 5 describes harvest observations; outdoor cycles varied. The productivity-specific exclusion of cycle #0 is not assumed to define this TAG-content summary. Cellular TAG was measured only in harvested biomass; daily OD750/dry-weight sampling is a separate measurement stream."
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "limitations": [
+    "The source reports Nannochloropsis sp. CCAP 211/78. No species-level taxonomic resolution, collection synonym or independent accession mapping is inferred.",
+    "The six conditions are SC1–SC3 runs in two cultivation settings. A shared SC label identifies days after nitrogen depletion, not an otherwise matched experimental treatment. Nitrogen dosing, light exposure, temperature, sampling time and outdoor season differ.",
+    "Laboratory Table 3 summaries cover three consecutive stable cycles (#1–#3) within each run. Outdoor Table 5 n = 9, 3 and 5 correspond to repeated harvest observations; they are not independent reactor replicates. The reported 0.00 standard deviation is preserved as a rounded source literal, not proof of zero variability.",
+    "The main article reports cellular TAG content as fTAG in g g−1 in harvested biomass and delegates the analytical method to Breuer et al. (2012, 2013a). Those cited methods were not independently read; a dry/wet mass denominator, extraction recovery, analytical replicate count or assay-specific uncertainty is not supplied by this curation.",
+    "The laboratory SC1 two-day cycle in the abstract and one-day-after-depletion harvest in Table 3 have different clock origins. Typical 24 h nitrogen depletion from preliminary tests is not imposed on every outdoor cycle; outdoor SC3 is reported to deplete nitrogen after 2–3 days.",
+    "For outdoor SC2, Table 1 gives 19–28 August 2014, while Methods state that the run stopped after 14 days because biofilm impaired light penetration. No corrected date range or calculated duration is substituted.",
+    "The exclusion of startup cycle #0 is stated for productivity calculations. The article does not separately establish whether that exclusion defines the outdoor TAG-content summary; it is not assumed here.",
+    "The 1.9 L value is explicitly working volume and the 170 L value explicitly culture volume. Nominal capacities and final broth volumes are not inferred; preculture and inoculum-production vessel volumes are outside these six conditions.",
+    "The authors’ lower-stress explanation for outdoor TAG content is retained as source interpretation. No statistical equivalence, new significance test, isolated volume effect or numerical lab/outdoor ratio is claimed.",
+    "Figure 3 black markers indicate nitrogen depletion, while Figure 4 black markers indicate harvest days. Both show biomass trajectories rather than the selected TAG-content means; no graphical digitization was used.",
+    "Batch outcomes, light-normalized yields, volumetric and areal productivities, and modeled batch harvest/restart scenarios are excluded. Nile Red and FTIR appear as future monitoring suggestions, not as the reported assay used for these observations."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+      "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+      "claim": "The cultivation organism is reported as Nannochloropsis sp. CCAP 211/78. The outdoor inoculum subsection refers to the flask precultures described for the laboratory cultures; no species-level name or taxonomy mapping is assigned here.",
+      "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions; Outdoor cultivations, Inoculum production and cultivation conditions; journal p. 3169 (PDF p. 3).",
+      "source_license": "CC BY 4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+      "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+      "claim": "All laboratory and outdoor pre-cultivation and cultivation steps used disinfected, filtered natural seawater from the Oosterschelde enriched with the reported nutrient stock. The listed HEPES and 25 mM NaNO3 provisions are expressly for Erlenmeyer precultures; reactor nitrogen supply follows Experimental approach.",
+      "locator": "Materials and methods, Growth medium; journal p. 3168 (PDF p. 2).",
+      "source_license": "CC BY 4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+      "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+      "claim": "Semi-continuous cultures were partly harvested one, two or three days after nitrogen depletion (SC1, SC2 and SC3), then replenished to start the next cycle at 1 g L−1 biomass. Each cycle started with 5 mM extracellular N in laboratory cultures and 2.5 mM outdoors. Preliminary tests typically found nitrogen depletion 24 h after nitrogen addition; this is not a fixed duration established for every outdoor cycle.",
+      "locator": "Materials and methods, Experimental approach, continuation on journal p. 3169 (PDF p. 3); Tables 1 and 3, pp. 3170 and 3172 (PDF pp. 4 and 6).",
+      "source_license": "CC BY 4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+      "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+      "claim": "Laboratory cultivation used an airlift-loop photobioreactor with a reported 1.9 L working volume, pH 7.5 and temperature 25 °C. The Light supply subsection describes a physically applied sinusoidal day/night light program, with sunrise at 6 AM, sunset at 10 PM and maximum 1500 μmol photons m−2 s−1 at 2 PM. Each semi-continuous run was stopped after three consecutive constant cycle repetitions.",
+      "locator": "Materials and methods, Lab-scale cultivations, Inoculum production and cultivation conditions and Light supply; journal p. 3169 (PDF p. 3).",
+      "source_license": "CC BY 4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+      "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+      "claim": "Outdoor experiments at AlgaePARC, Wageningen, used identical vertically stacked horizontal tubular reactors with a reported 170 L culture volume. One reactor was operated as batch and the other as semi-continuous. Outdoor operation used natural light, pH 7.5 and temperature controlled between 20 and 30 °C. The stated culture volume is not relabeled as nominal vessel capacity.",
+      "locator": "Materials and methods, Outdoor cultivations, opening paragraph; Inoculum production and cultivation conditions; Operational settings for the outdoor reactors; journal p. 3169 (PDF p. 3).",
+      "source_license": "CC BY 4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+      "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+      "claim": "Outdoor biomass samples were taken between 9 AM and 10 AM, and laboratory samples at 2 PM. Biomass concentration was measured daily by OD750 and dry weight, while cellular TAG content was measured only in harvested biomass. The main article refers the TAG method to Breuer et al. (2012) and Breuer et al. (2013a), without restating extraction, recovery or the dry-versus-wet biomass normalization. Those cited methods have not been independently read for this record.",
+      "locator": "Materials and methods, Offline measurements; journal p. 3170 (PDF p. 4).",
+      "source_license": "CC BY 4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+      "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+      "claim": "Table 3 reports cellular TAG content fTAG of 0.22 ± 0.00, 0.28 ± 0.01 and 0.33 ± 0.01 g g−1 for laboratory SC1, SC2 and SC3, respectively, as averages ± standard deviation (n = 3). The Results identify these as three consecutive steady-state cycle repetitions (#1–#3), not independent reactor replicates. Figure 3 displays biomass trajectories; its black symbols mark nitrogen depletion and do not supply the TAG content values.",
+      "locator": "Table 3, fTAG row and caption, journal p. 3172 (PDF p. 6); Results, Lab-scale semi-continuous cultivations, p. 3171 (PDF p. 5); Figure 3 and caption, p. 3173 (PDF p. 7).",
+      "source_license": "CC BY 4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+      "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+      "claim": "Table 5 reports cellular TAG content fTAG of 0.10 ± 0.05, 0.13 ± 0.02 and 0.13 ± 0.01 g g−1 for outdoor SC1, SC2 and SC3, respectively, as averages ± standard deviation with n = 9, 3 and 5. These counts match the harvest-event counts in Table 1. Outdoor cycle repetitions did not achieve constant biomass concentrations at harvest. Figure 4 shows biomass and daily irradiance, with black symbols marking harvest days; the TAG values are taken from Table 5, not digitized from the figure.",
+      "locator": "Table 5, fTAG row and caption, journal p. 3175 (PDF p. 9); Table 1, p. 3170 (PDF p. 4); Results, Outdoor semi-continuous cultivations, p. 3172 (PDF p. 6); Figure 4 and caption, p. 3174 (PDF p. 8).",
+      "source_license": "CC BY 4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+      "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+      "claim": "Table 1 gives SC1 as 16 July–8 August 2014 with nine harvest events, SC2 as 19–28 August 2014 with three events, and SC3 as 10 September–6 October 2014 with five events. The Methods separately state that SC2 was stopped after 14 days because biofilm impaired light penetration. The SC2 date range and the stated duration are retained as distinct source statements without reconciliation.",
+      "locator": "Materials and methods, Operational settings for the outdoor reactors, final paragraph; Table 1, Operational period and harvest-event columns; journal p. 3170 (PDF p. 4).",
+      "source_license": "CC BY 4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+      "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+      "claim": "For outdoor SC3 the Results report nitrogen depletion after 2–3 days rather than the 24 h typical of the preliminary tests. Harvest timing after depletion is not converted here to a common total cycle duration.",
+      "locator": "Results, Outdoor semi-continuous cultivations, SC3 discussion, journal p. 3172 (PDF p. 6); Materials and methods, Experimental approach, journal p. 3169 (PDF p. 3).",
+      "source_license": "CC BY 4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+      "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+      "claim": "The article compares batch and semi-continuous strategies at laboratory and outdoor scales. Its abstract describes lower stress outdoors relative to the nitrogen present and the available irradiance, with low and similar outdoor semi-continuous TAG contents of 10–13%. This is the authors’ qualitative explanation; the six retained SC observations are not presented here as three controlled pairwise scale effects or as a new significance analysis.",
+      "locator": "Abstract, journal p. 3167 (PDF p. 1); Introduction, final study-aim paragraph, p. 3168 (PDF p. 2); Tables 3 and 5, pp. 3172 and 3175 (PDF pp. 6 and 9).",
+      "source_license": "CC BY 4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10811-016-0897-1",
+      "title": "Batch and semi-continuous microalgal TAG production in lab-scale and outdoor photobioreactors",
+      "claim": "The abstract describes laboratory SC1 as a two-day cycle, whereas the SC1 label in Table 3 specifies harvest one day after nitrogen depletion. These use different clock origins. The first-harvest (cycle #0) exclusion is stated for semi-continuous productivity calculations, and is not automatically extended here to the outdoor TAG-content averages.",
+      "locator": "Abstract, journal p. 3167 (PDF p. 1); Table 3 caption, p. 3172 (PDF p. 6); Calculations and definitions, Time-averaged biomass and TAG productivity for batch and semi-continuous cultivations, continuation on p. 3171 (PDF p. 5).",
+      "source_license": "CC BY 4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "comparability",
+      "reason": "The paper explicitly discusses laboratory/outdoor stress context and compares batch versus semi-continuous strategies. It does not establish three controlled SC1-to-SC1, SC2-to-SC2 and SC3-to-SC3 scale-effect comparisons for these six TAG summaries. The context observations are retained without pairwise comparison objects or a newly calculated contrast."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "TAG content is reported as fTAG (g g−1) in harvested biomass. The main article delegates the analytical details to Breuer et al. (2012, 2013a); those full methods were not read here, so the precise dry-versus-wet mass basis, recovery, analytical replication and normalization remain unresolved. The numeric table literals and their cycle/harvest-level standard deviations are preserved."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No PISCES resource was verified for this source-specific cultivation context; no process-equivalence or flowsheet claim is made."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T14:59:38Z",
+      "curator": "codex-review-yanglinensis",
+      "action": "CREATE",
+      "summary": "Curate CCAP 211/78 semicontinuous TAG-content context",
+      "history_file": "history/records/nannochloropsis-sp-ccap21178-tag-content-scale-context/2026-12-13T145938Z-codex-review-yanglinensis-45c467.yaml"
+    }
+  ]
+}

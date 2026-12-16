@@ -1,0 +1,800 @@
+{
+  "id": "ScaleupMech:metschnikowia-pulcherrima-ncyc4331-batch-lipid-scale-transfer",
+  "name": "Metschnikowia pulcherrima NCYC 4331 phosphoric-acid batch lipid scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Actual phosphoric-acid-controlled batch cultivation of NCYC 4331 at 2-L and 50-L working volumes. Table 1 condition-specific biomass and lipid maxima are retained separately from calculated lipid productivity. The nitric-acid batch arm and all semi-continuous experiments, including the 250-L working-volume arm, are excluded from this narrow comparison.",
+  "organism": {
+    "reported_name": "Metschnikowia pulcherrima",
+    "strain_label": "NCYC 4331",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+        "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+        "claim": "The organism subsection identifies Metschnikowia pulcherrima strain NCYC 4331 from the National Collection of Yeast Cultures and states that it had been evolved towards increased fermentation inhibitor tolerance. The source strain label is retained without an inferred taxonomy identifier or a newly specified genotype.",
+        "locator": "Materials and methods: Organism and media, first paragraph",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Production of cell-associated microbial lipids from glucose syrup by an evolved oleaginous yeast. This record compares the source phosphoric-acid batch rows only; the larger semi-continuous operation has different medium, inoculation and broth-exchange context.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+        "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+        "claim": "The organism subsection identifies Metschnikowia pulcherrima strain NCYC 4331 from the National Collection of Yeast Cultures and states that it had been evolved towards increased fermentation inhibitor tolerance. The source strain label is retained without an inferred taxonomy identifier or a newly specified genotype.",
+        "locator": "Materials and methods: Organism and media, first paragraph",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+        "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+        "claim": "Batch medium contains 24% (w/v) glucose syrup and 3 g L−1 yeast extract and is inoculated with 4% (v/v) preculture. Deionised water is used at 2 L and tap water at 50 and 250 L. The semi-continuous medium uses different yeast-extract and inoculation levels and is outside this batch comparison.",
+        "locator": "Materials and methods: Organism and media, final paragraph",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://link.springer.com/article/10.1186/s13068-020-01756-2/tables/1",
+        "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+        "claim": "In Table 1, the phosphoric-acid batch rows give, for 2 L and 50 L working volume respectively: Xmax 37.8 ± 0.2 and 46.3 g L−1; Lmax 14.0 ± 0.2 and 15.8 g L−1; PL 0.11 ± 0.00 and 0.10 g L−1 h−1; and tf 4 and 7 d. The separate 2-L nitric-acid row has Lmax 14.6 ± 0.6 and PL 0.06 ± 0.00. The abstract’s 14.6 lipid concentration is not substituted for the matched phosphoric-acid row.",
+        "locator": "Table 1, Batch / Phosphoric acid rows with Vw 2 and 50 L, and Batch / Nitric acid row; Table 1 footnotes; Abstract Results",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+        "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+        "claim": "Table 1 and the Scale comparison and productivity subsection explicitly compare actual cultures at different working volumes, using constant vvm and controlled parameters within each operation mode. The authors describe generally similar scale performance and slightly higher 50-L batch lipid concentration, while also noting reactor-design differences. The selected batch rows differ in water source, sampling and replication, and are not a statistical equivalence test or an isolated causal scale-effect estimate.",
+        "locator": "Results and discussion: Maltooligosaccharide uptake by M. pulcherrima and Scale comparison and productivity; Table 1 and footnotes; Figure 6 caption",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "batch-2l-phosphoric",
+      "name": "Phosphoric-acid batch, 2 L working volume",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed batch culture in a source-described 2-L total-volume reactor with 2-L working volume and two Rushton impellers. The 2-L system uses a 40 μm micro-sparger and deionised water. Table 1 reports tf 4 d at maximum DCW; experiments are duplicates. Common Methods gives 20 °C, pH 4 using NaOH/phosphoric acid, DO 50%, 0.5 vvm and 100–500 rpm, with a second 4% (v/v) preculture addition after five days. The time of Lmax is not assigned from tf.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2,
+            "unit": "L",
+            "basis": "Source-described total reactor volume, separately reported from working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+                "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+                "claim": "The fermentation Methods explicitly distinguish total volume and working volume: 2 L total with 2 L working volume, 70 L total with 50 L working volume, and 350 L total with 250 L working volume. The first two systems support the selected batch comparison. The equal 2-L total and working labels are retained as printed; seed-flask and sampling volumes do not replace them.",
+                "locator": "Materials and methods: Fermentation, first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2,
+            "unit": "L",
+            "basis": "Explicit source working volume for the batch system; no summation of medium and inoculum.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+                "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+                "claim": "The fermentation Methods explicitly distinguish total volume and working volume: 2 L total with 2 L working volume, 70 L total with 50 L working volume, and 350 L total with 250 L working volume. The first two systems support the selected batch comparison. The equal 2-L total and working labels are retained as printed; seed-flask and sampling volumes do not replace them.",
+                "locator": "Materials and methods: Fermentation, first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "24% (w/v) glucose syrup and 3 g L−1 yeast extract; inoculated with 4% (v/v) preculture. Deionised water at this scale. Seed soy–malt medium and semi-continuous feed media are separate contexts.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "Batch medium contains 24% (w/v) glucose syrup and 3 g L−1 yeast extract and is inoculated with 4% (v/v) preculture. Deionised water is used at 2 L and tap water at 50 and 250 L. The semi-continuous medium uses different yeast-extract and inoculation levels and is outside this batch comparison.",
+            "locator": "Materials and methods: Organism and media, final paragraph",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "The organism subsection identifies Metschnikowia pulcherrima strain NCYC 4331 from the National Collection of Yeast Cultures and states that it had been evolved towards increased fermentation inhibitor tolerance. The source strain label is retained without an inferred taxonomy identifier or a newly specified genotype.",
+          "locator": "Materials and methods: Organism and media, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "The fermentation Methods explicitly distinguish total volume and working volume: 2 L total with 2 L working volume, 70 L total with 50 L working volume, and 350 L total with 250 L working volume. The first two systems support the selected batch comparison. The equal 2-L total and working labels are retained as printed; seed-flask and sampling volumes do not replace them.",
+          "locator": "Materials and methods: Fermentation, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Batch medium contains 24% (w/v) glucose syrup and 3 g L−1 yeast extract and is inoculated with 4% (v/v) preculture. Deionised water is used at 2 L and tap water at 50 and 250 L. The semi-continuous medium uses different yeast-extract and inoculation levels and is outside this batch comparison.",
+          "locator": "Materials and methods: Organism and media, final paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "The source keeps temperature, pH, dissolved oxygen, nutrient and inoculation conditions constant within each operation mode as a base for scale comparison. Constant gas volumetric flow rate is the scale-up criterion and agitation maintains DO. Reported conditions are 20 °C, pH 4, DO 50%, 0.5 vvm and 100–500 rpm. The selected batch arms use NaOH and phosphoric acid; nitric acid is tested separately only at 2 L.",
+          "locator": "Materials and methods: Fermentation, first paragraph beginning “Fermentation experiments were conducted”, scale-comparison conditions and controls",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Methods describes seven-day batch experiments and a further 4% (v/v) preculture addition after five days. Sampling differs: approximately 5 mL twice daily until glucose depletion then daily at 2 L, and approximately 20 mL three times daily at 50 L except once daily on weekends. Figure 1 displays 2-L trajectories extending beyond the seven-day statement. Table 1 defines batch tf separately as time at maximum DCW, not total duration or necessarily the instant of maximum lipid concentration. No missing timepoint or volume is calculated.",
+          "locator": "Materials and methods: Fermentation, batch-duration and sampling paragraph; Figure 1; Table 1 footnote",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Batch fermentations are duplicates at 2 L and a singlicate at 50 L. Table 1 denotes duplicate values as mean ± standard error; biological-experiment errors are SE. Figure 1 shows the 2-L duplicate profiles with solid/filled phosphoric-acid and dashed/open nitric-acid traces and omits rate error bars for clarity. Figure 2 identifies the 50-L singlicate. A printed ±0.00 is retained as display precision rather than interpreted as zero uncertainty.",
+          "locator": "Materials and methods: Replication; Table 1 footnotes; Figures 1 and 2 captions and directly inspected plots",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "batch-50l-phosphoric",
+      "name": "Phosphoric-acid batch, 50 L working volume",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed batch culture in a source-described 70-L total-volume reactor with 50-L working volume and two Rushton impellers. The 70-L system uses a ring sparger and tap water. Table 1 reports tf 7 d at maximum DCW; the experiment is a singlicate. Common Methods gives 20 °C, pH 4 using NaOH/phosphoric acid, DO 50%, 0.5 vvm and 100–500 rpm, with a second 4% (v/v) preculture addition after five days. The time of Lmax is not assigned from tf.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "70",
+            "qualifier": "REPORTED",
+            "value": 70,
+            "unit": "L",
+            "basis": "Source-described total reactor volume, separately reported from working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+                "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+                "claim": "The fermentation Methods explicitly distinguish total volume and working volume: 2 L total with 2 L working volume, 70 L total with 50 L working volume, and 350 L total with 250 L working volume. The first two systems support the selected batch comparison. The equal 2-L total and working labels are retained as printed; seed-flask and sampling volumes do not replace them.",
+                "locator": "Materials and methods: Fermentation, first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "L",
+            "basis": "Explicit source working volume for the batch system; no summation of medium and inoculum.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+                "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+                "claim": "The fermentation Methods explicitly distinguish total volume and working volume: 2 L total with 2 L working volume, 70 L total with 50 L working volume, and 350 L total with 250 L working volume. The first two systems support the selected batch comparison. The equal 2-L total and working labels are retained as printed; seed-flask and sampling volumes do not replace them.",
+                "locator": "Materials and methods: Fermentation, first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "24% (w/v) glucose syrup and 3 g L−1 yeast extract; inoculated with 4% (v/v) preculture. Tap water at this scale. Seed soy–malt medium and semi-continuous feed media are separate contexts.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "Batch medium contains 24% (w/v) glucose syrup and 3 g L−1 yeast extract and is inoculated with 4% (v/v) preculture. Deionised water is used at 2 L and tap water at 50 and 250 L. The semi-continuous medium uses different yeast-extract and inoculation levels and is outside this batch comparison.",
+            "locator": "Materials and methods: Organism and media, final paragraph",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "The organism subsection identifies Metschnikowia pulcherrima strain NCYC 4331 from the National Collection of Yeast Cultures and states that it had been evolved towards increased fermentation inhibitor tolerance. The source strain label is retained without an inferred taxonomy identifier or a newly specified genotype.",
+          "locator": "Materials and methods: Organism and media, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "The fermentation Methods explicitly distinguish total volume and working volume: 2 L total with 2 L working volume, 70 L total with 50 L working volume, and 350 L total with 250 L working volume. The first two systems support the selected batch comparison. The equal 2-L total and working labels are retained as printed; seed-flask and sampling volumes do not replace them.",
+          "locator": "Materials and methods: Fermentation, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Batch medium contains 24% (w/v) glucose syrup and 3 g L−1 yeast extract and is inoculated with 4% (v/v) preculture. Deionised water is used at 2 L and tap water at 50 and 250 L. The semi-continuous medium uses different yeast-extract and inoculation levels and is outside this batch comparison.",
+          "locator": "Materials and methods: Organism and media, final paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "The source keeps temperature, pH, dissolved oxygen, nutrient and inoculation conditions constant within each operation mode as a base for scale comparison. Constant gas volumetric flow rate is the scale-up criterion and agitation maintains DO. Reported conditions are 20 °C, pH 4, DO 50%, 0.5 vvm and 100–500 rpm. The selected batch arms use NaOH and phosphoric acid; nitric acid is tested separately only at 2 L.",
+          "locator": "Materials and methods: Fermentation, first paragraph beginning “Fermentation experiments were conducted”, scale-comparison conditions and controls",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Methods describes seven-day batch experiments and a further 4% (v/v) preculture addition after five days. Sampling differs: approximately 5 mL twice daily until glucose depletion then daily at 2 L, and approximately 20 mL three times daily at 50 L except once daily on weekends. Figure 1 displays 2-L trajectories extending beyond the seven-day statement. Table 1 defines batch tf separately as time at maximum DCW, not total duration or necessarily the instant of maximum lipid concentration. No missing timepoint or volume is calculated.",
+          "locator": "Materials and methods: Fermentation, batch-duration and sampling paragraph; Figure 1; Table 1 footnote",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Batch fermentations are duplicates at 2 L and a singlicate at 50 L. Table 1 denotes duplicate values as mean ± standard error; biological-experiment errors are SE. Figure 1 shows the 2-L duplicate profiles with solid/filled phosphoric-acid and dashed/open nitric-acid traces and omits rate error bars for clarity. Figure 2 identifies the 50-L singlicate. A printed ±0.00 is retained as display precision rather than interpreted as zero uncertainty.",
+          "locator": "Materials and methods: Replication; Table 1 footnotes; Figures 1 and 2 captions and directly inspected plots",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "batch-2l-phosphoric-dcw",
+      "condition_id": "batch-2l-phosphoric",
+      "endpoint": "BIOMASS",
+      "name": "Maximum dry cell weight",
+      "quantity": {
+        "reported_value": "37.8 ± 0.2",
+        "qualifier": "REPORTED",
+        "value": 37.8,
+        "unit": "g L−1",
+        "basis": "Source Xmax, dry cell weight from a known broth volume after pellet lyophilisation; not optical-density biomass or lipid mass.",
+        "evidence": [
+          {
+            "reference": "https://link.springer.com/article/10.1186/s13068-020-01756-2/tables/1",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "In Table 1, the phosphoric-acid batch rows give, for 2 L and 50 L working volume respectively: Xmax 37.8 ± 0.2 and 46.3 g L−1; Lmax 14.0 ± 0.2 and 15.8 g L−1; PL 0.11 ± 0.00 and 0.10 g L−1 h−1; and tf 4 and 7 d. The separate 2-L nitric-acid row has Lmax 14.6 ± 0.6 and PL 0.06 ± 0.00. The abstract’s 14.6 lipid concentration is not substituted for the matched phosphoric-acid row.",
+            "locator": "Table 1, Batch / Phosphoric acid rows with Vw 2 and 50 L, and Batch / Nitric acid row; Table 1 footnotes; Abstract Results",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "Dry cell weight is determined by centrifuging a known fermentation-broth volume and lyophilising its pellet overnight. Lipid content is measured using an adapted Bligh and Dyer extraction of dried cells. The table reports fermentation lipid concentration Lmax, distinct from lipid fraction of dry biomass. Concentrations are not corrected for water evaporation or sampling. No extraction-to-broth conversion is performed by this record.",
+            "locator": "Materials and methods: Analytical methods, first paragraph and concentration-correction sentence; Table 1 symbol definitions",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "Batch fermentations are duplicates at 2 L and a singlicate at 50 L. Table 1 denotes duplicate values as mean ± standard error; biological-experiment errors are SE. Figure 1 shows the 2-L duplicate profiles with solid/filled phosphoric-acid and dashed/open nitric-acid traces and omits rate error bars for clarity. Figure 2 identifies the 50-L singlicate. A printed ±0.00 is retained as display precision rather than interpreted as zero uncertainty.",
+            "locator": "Materials and methods: Replication; Table 1 footnotes; Figures 1 and 2 captions and directly inspected plots",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 1 duplicate mean ± standard error. Xmax occurs at source tf 4 d. Values and uncertainty are transcribed without new calculations."
+    },
+    {
+      "measurement_id": "batch-2l-phosphoric-lipid",
+      "condition_id": "batch-2l-phosphoric",
+      "endpoint": "TITER",
+      "name": "Maximum lipid concentration",
+      "quantity": {
+        "reported_value": "14.0 ± 0.2",
+        "qualifier": "REPORTED",
+        "value": 14.0,
+        "unit": "g L−1",
+        "basis": "Source Lmax fermentation lipid concentration derived from experimental biomass/lipid analysis; lipids are extracted from dried yeast cells, not an extracellular product. The separately reported lipid percentage is not substituted for this concentration.",
+        "evidence": [
+          {
+            "reference": "https://link.springer.com/article/10.1186/s13068-020-01756-2/tables/1",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "In Table 1, the phosphoric-acid batch rows give, for 2 L and 50 L working volume respectively: Xmax 37.8 ± 0.2 and 46.3 g L−1; Lmax 14.0 ± 0.2 and 15.8 g L−1; PL 0.11 ± 0.00 and 0.10 g L−1 h−1; and tf 4 and 7 d. The separate 2-L nitric-acid row has Lmax 14.6 ± 0.6 and PL 0.06 ± 0.00. The abstract’s 14.6 lipid concentration is not substituted for the matched phosphoric-acid row.",
+            "locator": "Table 1, Batch / Phosphoric acid rows with Vw 2 and 50 L, and Batch / Nitric acid row; Table 1 footnotes; Abstract Results",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "Dry cell weight is determined by centrifuging a known fermentation-broth volume and lyophilising its pellet overnight. Lipid content is measured using an adapted Bligh and Dyer extraction of dried cells. The table reports fermentation lipid concentration Lmax, distinct from lipid fraction of dry biomass. Concentrations are not corrected for water evaporation or sampling. No extraction-to-broth conversion is performed by this record.",
+            "locator": "Materials and methods: Analytical methods, first paragraph and concentration-correction sentence; Table 1 symbol definitions",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "Batch fermentations are duplicates at 2 L and a singlicate at 50 L. Table 1 denotes duplicate values as mean ± standard error; biological-experiment errors are SE. Figure 1 shows the 2-L duplicate profiles with solid/filled phosphoric-acid and dashed/open nitric-acid traces and omits rate error bars for clarity. Figure 2 identifies the 50-L singlicate. A printed ±0.00 is retained as display precision rather than interpreted as zero uncertainty.",
+            "locator": "Materials and methods: Replication; Table 1 footnotes; Figures 1 and 2 captions and directly inspected plots",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 1 duplicate mean ± standard error. Table Lmax is a maximum over the batch; its exact sampling instant is not independently reported beside this value. Values and uncertainty are transcribed without new calculations."
+    },
+    {
+      "measurement_id": "batch-2l-phosphoric-lipid-productivity",
+      "condition_id": "batch-2l-phosphoric",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Lipid productivity",
+      "quantity": {
+        "reported_value": "0.11 ± 0.00",
+        "qualifier": "REPORTED",
+        "value": 0.11,
+        "unit": "g L−1 h−1",
+        "basis": "Source PL calculation: total lipids produced divided by tf, where batch tf is the time at maximum DCW. It is not rL,max and is not recomputed from Lmax.",
+        "evidence": [
+          {
+            "reference": "https://link.springer.com/article/10.1186/s13068-020-01756-2/tables/1",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "In Table 1, the phosphoric-acid batch rows give, for 2 L and 50 L working volume respectively: Xmax 37.8 ± 0.2 and 46.3 g L−1; Lmax 14.0 ± 0.2 and 15.8 g L−1; PL 0.11 ± 0.00 and 0.10 g L−1 h−1; and tf 4 and 7 d. The separate 2-L nitric-acid row has Lmax 14.6 ± 0.6 and PL 0.06 ± 0.00. The abstract’s 14.6 lipid concentration is not substituted for the matched phosphoric-acid row.",
+            "locator": "Table 1, Batch / Phosphoric acid rows with Vw 2 and 50 L, and Batch / Nitric acid row; Table 1 footnotes; Abstract Results",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "Dry cell weight is determined by centrifuging a known fermentation-broth volume and lyophilising its pellet overnight. Lipid content is measured using an adapted Bligh and Dyer extraction of dried cells. The table reports fermentation lipid concentration Lmax, distinct from lipid fraction of dry biomass. Concentrations are not corrected for water evaporation or sampling. No extraction-to-broth conversion is performed by this record.",
+            "locator": "Materials and methods: Analytical methods, first paragraph and concentration-correction sentence; Table 1 symbol definitions",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "Batch fermentations are duplicates at 2 L and a singlicate at 50 L. Table 1 denotes duplicate values as mean ± standard error; biological-experiment errors are SE. Figure 1 shows the 2-L duplicate profiles with solid/filled phosphoric-acid and dashed/open nitric-acid traces and omits rate error bars for clarity. Figure 2 identifies the 50-L singlicate. A printed ±0.00 is retained as display precision rather than interpreted as zero uncertainty.",
+            "locator": "Materials and methods: Replication; Table 1 footnotes; Figures 1 and 2 captions and directly inspected plots",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "The source calculates biomass productivity as total DCW produced divided by tf and lipid productivity analogously using total lipids produced. For a batch, tf is the fermentation time at maximum DCW; for semi-continuous processing it is total fermentation time. The selected PL quantities are the source calculations, not recalculated rates or maximum instantaneous lipid-production rates.",
+            "locator": "Materials and methods: Analytical methods, productivity equations and definitions; Table 1 footnotes",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 1 duplicate mean ± standard error. Table PL uses the source-defined batch tf 4 d at maximum DCW. Values and uncertainty are transcribed without new calculations."
+    },
+    {
+      "measurement_id": "batch-50l-phosphoric-dcw",
+      "condition_id": "batch-50l-phosphoric",
+      "endpoint": "BIOMASS",
+      "name": "Maximum dry cell weight",
+      "quantity": {
+        "reported_value": "46.3",
+        "qualifier": "REPORTED",
+        "value": 46.3,
+        "unit": "g L−1",
+        "basis": "Source Xmax, dry cell weight from a known broth volume after pellet lyophilisation; not optical-density biomass or lipid mass.",
+        "evidence": [
+          {
+            "reference": "https://link.springer.com/article/10.1186/s13068-020-01756-2/tables/1",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "In Table 1, the phosphoric-acid batch rows give, for 2 L and 50 L working volume respectively: Xmax 37.8 ± 0.2 and 46.3 g L−1; Lmax 14.0 ± 0.2 and 15.8 g L−1; PL 0.11 ± 0.00 and 0.10 g L−1 h−1; and tf 4 and 7 d. The separate 2-L nitric-acid row has Lmax 14.6 ± 0.6 and PL 0.06 ± 0.00. The abstract’s 14.6 lipid concentration is not substituted for the matched phosphoric-acid row.",
+            "locator": "Table 1, Batch / Phosphoric acid rows with Vw 2 and 50 L, and Batch / Nitric acid row; Table 1 footnotes; Abstract Results",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "Dry cell weight is determined by centrifuging a known fermentation-broth volume and lyophilising its pellet overnight. Lipid content is measured using an adapted Bligh and Dyer extraction of dried cells. The table reports fermentation lipid concentration Lmax, distinct from lipid fraction of dry biomass. Concentrations are not corrected for water evaporation or sampling. No extraction-to-broth conversion is performed by this record.",
+            "locator": "Materials and methods: Analytical methods, first paragraph and concentration-correction sentence; Table 1 symbol definitions",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "Batch fermentations are duplicates at 2 L and a singlicate at 50 L. Table 1 denotes duplicate values as mean ± standard error; biological-experiment errors are SE. Figure 1 shows the 2-L duplicate profiles with solid/filled phosphoric-acid and dashed/open nitric-acid traces and omits rate error bars for clarity. Figure 2 identifies the 50-L singlicate. A printed ±0.00 is retained as display precision rather than interpreted as zero uncertainty.",
+            "locator": "Materials and methods: Replication; Table 1 footnotes; Figures 1 and 2 captions and directly inspected plots",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 1 singlicate value, without a replicate uncertainty term. Xmax occurs at source tf 7 d. Values and uncertainty are transcribed without new calculations."
+    },
+    {
+      "measurement_id": "batch-50l-phosphoric-lipid",
+      "condition_id": "batch-50l-phosphoric",
+      "endpoint": "TITER",
+      "name": "Maximum lipid concentration",
+      "quantity": {
+        "reported_value": "15.8",
+        "qualifier": "REPORTED",
+        "value": 15.8,
+        "unit": "g L−1",
+        "basis": "Source Lmax fermentation lipid concentration derived from experimental biomass/lipid analysis; lipids are extracted from dried yeast cells, not an extracellular product. The separately reported lipid percentage is not substituted for this concentration.",
+        "evidence": [
+          {
+            "reference": "https://link.springer.com/article/10.1186/s13068-020-01756-2/tables/1",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "In Table 1, the phosphoric-acid batch rows give, for 2 L and 50 L working volume respectively: Xmax 37.8 ± 0.2 and 46.3 g L−1; Lmax 14.0 ± 0.2 and 15.8 g L−1; PL 0.11 ± 0.00 and 0.10 g L−1 h−1; and tf 4 and 7 d. The separate 2-L nitric-acid row has Lmax 14.6 ± 0.6 and PL 0.06 ± 0.00. The abstract’s 14.6 lipid concentration is not substituted for the matched phosphoric-acid row.",
+            "locator": "Table 1, Batch / Phosphoric acid rows with Vw 2 and 50 L, and Batch / Nitric acid row; Table 1 footnotes; Abstract Results",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "Dry cell weight is determined by centrifuging a known fermentation-broth volume and lyophilising its pellet overnight. Lipid content is measured using an adapted Bligh and Dyer extraction of dried cells. The table reports fermentation lipid concentration Lmax, distinct from lipid fraction of dry biomass. Concentrations are not corrected for water evaporation or sampling. No extraction-to-broth conversion is performed by this record.",
+            "locator": "Materials and methods: Analytical methods, first paragraph and concentration-correction sentence; Table 1 symbol definitions",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "Batch fermentations are duplicates at 2 L and a singlicate at 50 L. Table 1 denotes duplicate values as mean ± standard error; biological-experiment errors are SE. Figure 1 shows the 2-L duplicate profiles with solid/filled phosphoric-acid and dashed/open nitric-acid traces and omits rate error bars for clarity. Figure 2 identifies the 50-L singlicate. A printed ±0.00 is retained as display precision rather than interpreted as zero uncertainty.",
+            "locator": "Materials and methods: Replication; Table 1 footnotes; Figures 1 and 2 captions and directly inspected plots",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 1 singlicate value, without a replicate uncertainty term. Table Lmax is a maximum over the batch; its exact sampling instant is not independently reported beside this value. Values and uncertainty are transcribed without new calculations."
+    },
+    {
+      "measurement_id": "batch-50l-phosphoric-lipid-productivity",
+      "condition_id": "batch-50l-phosphoric",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Lipid productivity",
+      "quantity": {
+        "reported_value": "0.10",
+        "qualifier": "REPORTED",
+        "value": 0.1,
+        "unit": "g L−1 h−1",
+        "basis": "Source PL calculation: total lipids produced divided by tf, where batch tf is the time at maximum DCW. It is not rL,max and is not recomputed from Lmax.",
+        "evidence": [
+          {
+            "reference": "https://link.springer.com/article/10.1186/s13068-020-01756-2/tables/1",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "In Table 1, the phosphoric-acid batch rows give, for 2 L and 50 L working volume respectively: Xmax 37.8 ± 0.2 and 46.3 g L−1; Lmax 14.0 ± 0.2 and 15.8 g L−1; PL 0.11 ± 0.00 and 0.10 g L−1 h−1; and tf 4 and 7 d. The separate 2-L nitric-acid row has Lmax 14.6 ± 0.6 and PL 0.06 ± 0.00. The abstract’s 14.6 lipid concentration is not substituted for the matched phosphoric-acid row.",
+            "locator": "Table 1, Batch / Phosphoric acid rows with Vw 2 and 50 L, and Batch / Nitric acid row; Table 1 footnotes; Abstract Results",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "Dry cell weight is determined by centrifuging a known fermentation-broth volume and lyophilising its pellet overnight. Lipid content is measured using an adapted Bligh and Dyer extraction of dried cells. The table reports fermentation lipid concentration Lmax, distinct from lipid fraction of dry biomass. Concentrations are not corrected for water evaporation or sampling. No extraction-to-broth conversion is performed by this record.",
+            "locator": "Materials and methods: Analytical methods, first paragraph and concentration-correction sentence; Table 1 symbol definitions",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "Batch fermentations are duplicates at 2 L and a singlicate at 50 L. Table 1 denotes duplicate values as mean ± standard error; biological-experiment errors are SE. Figure 1 shows the 2-L duplicate profiles with solid/filled phosphoric-acid and dashed/open nitric-acid traces and omits rate error bars for clarity. Figure 2 identifies the 50-L singlicate. A printed ±0.00 is retained as display precision rather than interpreted as zero uncertainty.",
+            "locator": "Materials and methods: Replication; Table 1 footnotes; Figures 1 and 2 captions and directly inspected plots",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+            "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+            "claim": "The source calculates biomass productivity as total DCW produced divided by tf and lipid productivity analogously using total lipids produced. For a batch, tf is the fermentation time at maximum DCW; for semi-continuous processing it is total fermentation time. The selected PL quantities are the source calculations, not recalculated rates or maximum instantaneous lipid-production rates.",
+            "locator": "Materials and methods: Analytical methods, productivity equations and definitions; Table 1 footnotes",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 1 singlicate value, without a replicate uncertainty term. Table PL uses the source-defined batch tf 7 d at maximum DCW. Values and uncertainty are transcribed without new calculations."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "phosphoric-batch-dcw",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "batch-2l-phosphoric",
+        "batch-50l-phosphoric"
+      ],
+      "measurement_ids": [
+        "batch-2l-phosphoric-dcw",
+        "batch-50l-phosphoric-dcw"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly compares the same NCYC 4331 strain in phosphoric-acid-controlled batch culture at 2 and 50 L working volume, using common temperature, pH, DO, nutrient and inoculation conditions and constant vvm. Table 1 binds the selected maxima and productivity to these actual conditions. The source describes similar overall scale performance, with higher 50-L biomass and slightly higher lipid concentration. This is source-reported process/endpoint comparability; differences in water source, replication, sampling and maxima timing prevent interpreting it as a statistical equivalence test or an isolated scale effect.",
+      "interpretation": "The selected table results describe actual cultivation at both scales. The authors’ general assessment of similar scale performance is retained as context, while each maximum and calculated productivity remains tied to its own condition and source-defined time basis. No new fold change or ratio is calculated.",
+      "evidence": [
+        {
+          "reference": "https://link.springer.com/article/10.1186/s13068-020-01756-2/tables/1",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "In Table 1, the phosphoric-acid batch rows give, for 2 L and 50 L working volume respectively: Xmax 37.8 ± 0.2 and 46.3 g L−1; Lmax 14.0 ± 0.2 and 15.8 g L−1; PL 0.11 ± 0.00 and 0.10 g L−1 h−1; and tf 4 and 7 d. The separate 2-L nitric-acid row has Lmax 14.6 ± 0.6 and PL 0.06 ± 0.00. The abstract’s 14.6 lipid concentration is not substituted for the matched phosphoric-acid row.",
+          "locator": "Table 1, Batch / Phosphoric acid rows with Vw 2 and 50 L, and Batch / Nitric acid row; Table 1 footnotes; Abstract Results",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Table 1 and the Scale comparison and productivity subsection explicitly compare actual cultures at different working volumes, using constant vvm and controlled parameters within each operation mode. The authors describe generally similar scale performance and slightly higher 50-L batch lipid concentration, while also noting reactor-design differences. The selected batch rows differ in water source, sampling and replication, and are not a statistical equivalence test or an isolated causal scale-effect estimate.",
+          "locator": "Results and discussion: Maltooligosaccharide uptake by M. pulcherrima and Scale comparison and productivity; Table 1 and footnotes; Figure 6 caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Batch medium contains 24% (w/v) glucose syrup and 3 g L−1 yeast extract and is inoculated with 4% (v/v) preculture. Deionised water is used at 2 L and tap water at 50 and 250 L. The semi-continuous medium uses different yeast-extract and inoculation levels and is outside this batch comparison.",
+          "locator": "Materials and methods: Organism and media, final paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Methods describes seven-day batch experiments and a further 4% (v/v) preculture addition after five days. Sampling differs: approximately 5 mL twice daily until glucose depletion then daily at 2 L, and approximately 20 mL three times daily at 50 L except once daily on weekends. Figure 1 displays 2-L trajectories extending beyond the seven-day statement. Table 1 defines batch tf separately as time at maximum DCW, not total duration or necessarily the instant of maximum lipid concentration. No missing timepoint or volume is calculated.",
+          "locator": "Materials and methods: Fermentation, batch-duration and sampling paragraph; Figure 1; Table 1 footnote",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Batch fermentations are duplicates at 2 L and a singlicate at 50 L. Table 1 denotes duplicate values as mean ± standard error; biological-experiment errors are SE. Figure 1 shows the 2-L duplicate profiles with solid/filled phosphoric-acid and dashed/open nitric-acid traces and omits rate error bars for clarity. Figure 2 identifies the 50-L singlicate. A printed ±0.00 is retained as display precision rather than interpreted as zero uncertainty.",
+          "locator": "Materials and methods: Replication; Table 1 footnotes; Figures 1 and 2 captions and directly inspected plots",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "phosphoric-batch-lipid",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "batch-2l-phosphoric",
+        "batch-50l-phosphoric"
+      ],
+      "measurement_ids": [
+        "batch-2l-phosphoric-lipid",
+        "batch-50l-phosphoric-lipid"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly compares the same NCYC 4331 strain in phosphoric-acid-controlled batch culture at 2 and 50 L working volume, using common temperature, pH, DO, nutrient and inoculation conditions and constant vvm. Table 1 binds the selected maxima and productivity to these actual conditions. The source describes similar overall scale performance, with higher 50-L biomass and slightly higher lipid concentration. This is source-reported process/endpoint comparability; differences in water source, replication, sampling and maxima timing prevent interpreting it as a statistical equivalence test or an isolated scale effect.",
+      "interpretation": "The selected table results describe actual cultivation at both scales. The authors’ general assessment of similar scale performance is retained as context, while each maximum and calculated productivity remains tied to its own condition and source-defined time basis. No new fold change or ratio is calculated.",
+      "evidence": [
+        {
+          "reference": "https://link.springer.com/article/10.1186/s13068-020-01756-2/tables/1",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "In Table 1, the phosphoric-acid batch rows give, for 2 L and 50 L working volume respectively: Xmax 37.8 ± 0.2 and 46.3 g L−1; Lmax 14.0 ± 0.2 and 15.8 g L−1; PL 0.11 ± 0.00 and 0.10 g L−1 h−1; and tf 4 and 7 d. The separate 2-L nitric-acid row has Lmax 14.6 ± 0.6 and PL 0.06 ± 0.00. The abstract’s 14.6 lipid concentration is not substituted for the matched phosphoric-acid row.",
+          "locator": "Table 1, Batch / Phosphoric acid rows with Vw 2 and 50 L, and Batch / Nitric acid row; Table 1 footnotes; Abstract Results",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Table 1 and the Scale comparison and productivity subsection explicitly compare actual cultures at different working volumes, using constant vvm and controlled parameters within each operation mode. The authors describe generally similar scale performance and slightly higher 50-L batch lipid concentration, while also noting reactor-design differences. The selected batch rows differ in water source, sampling and replication, and are not a statistical equivalence test or an isolated causal scale-effect estimate.",
+          "locator": "Results and discussion: Maltooligosaccharide uptake by M. pulcherrima and Scale comparison and productivity; Table 1 and footnotes; Figure 6 caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Batch medium contains 24% (w/v) glucose syrup and 3 g L−1 yeast extract and is inoculated with 4% (v/v) preculture. Deionised water is used at 2 L and tap water at 50 and 250 L. The semi-continuous medium uses different yeast-extract and inoculation levels and is outside this batch comparison.",
+          "locator": "Materials and methods: Organism and media, final paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Methods describes seven-day batch experiments and a further 4% (v/v) preculture addition after five days. Sampling differs: approximately 5 mL twice daily until glucose depletion then daily at 2 L, and approximately 20 mL three times daily at 50 L except once daily on weekends. Figure 1 displays 2-L trajectories extending beyond the seven-day statement. Table 1 defines batch tf separately as time at maximum DCW, not total duration or necessarily the instant of maximum lipid concentration. No missing timepoint or volume is calculated.",
+          "locator": "Materials and methods: Fermentation, batch-duration and sampling paragraph; Figure 1; Table 1 footnote",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Batch fermentations are duplicates at 2 L and a singlicate at 50 L. Table 1 denotes duplicate values as mean ± standard error; biological-experiment errors are SE. Figure 1 shows the 2-L duplicate profiles with solid/filled phosphoric-acid and dashed/open nitric-acid traces and omits rate error bars for clarity. Figure 2 identifies the 50-L singlicate. A printed ±0.00 is retained as display precision rather than interpreted as zero uncertainty.",
+          "locator": "Materials and methods: Replication; Table 1 footnotes; Figures 1 and 2 captions and directly inspected plots",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "phosphoric-batch-lipid-productivity",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "batch-2l-phosphoric",
+        "batch-50l-phosphoric"
+      ],
+      "measurement_ids": [
+        "batch-2l-phosphoric-lipid-productivity",
+        "batch-50l-phosphoric-lipid-productivity"
+      ],
+      "endpoint": "VOLUMETRIC_RATE",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly compares the same NCYC 4331 strain in phosphoric-acid-controlled batch culture at 2 and 50 L working volume, using common temperature, pH, DO, nutrient and inoculation conditions and constant vvm. Table 1 binds the selected maxima and productivity to these actual conditions. The source describes similar overall scale performance, with higher 50-L biomass and slightly higher lipid concentration. This is source-reported process/endpoint comparability; differences in water source, replication, sampling and maxima timing prevent interpreting it as a statistical equivalence test or an isolated scale effect.",
+      "interpretation": "The selected table results describe actual cultivation at both scales. The authors’ general assessment of similar scale performance is retained as context, while each maximum and calculated productivity remains tied to its own condition and source-defined time basis. No new fold change or ratio is calculated.",
+      "evidence": [
+        {
+          "reference": "https://link.springer.com/article/10.1186/s13068-020-01756-2/tables/1",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "In Table 1, the phosphoric-acid batch rows give, for 2 L and 50 L working volume respectively: Xmax 37.8 ± 0.2 and 46.3 g L−1; Lmax 14.0 ± 0.2 and 15.8 g L−1; PL 0.11 ± 0.00 and 0.10 g L−1 h−1; and tf 4 and 7 d. The separate 2-L nitric-acid row has Lmax 14.6 ± 0.6 and PL 0.06 ± 0.00. The abstract’s 14.6 lipid concentration is not substituted for the matched phosphoric-acid row.",
+          "locator": "Table 1, Batch / Phosphoric acid rows with Vw 2 and 50 L, and Batch / Nitric acid row; Table 1 footnotes; Abstract Results",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Table 1 and the Scale comparison and productivity subsection explicitly compare actual cultures at different working volumes, using constant vvm and controlled parameters within each operation mode. The authors describe generally similar scale performance and slightly higher 50-L batch lipid concentration, while also noting reactor-design differences. The selected batch rows differ in water source, sampling and replication, and are not a statistical equivalence test or an isolated causal scale-effect estimate.",
+          "locator": "Results and discussion: Maltooligosaccharide uptake by M. pulcherrima and Scale comparison and productivity; Table 1 and footnotes; Figure 6 caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Batch medium contains 24% (w/v) glucose syrup and 3 g L−1 yeast extract and is inoculated with 4% (v/v) preculture. Deionised water is used at 2 L and tap water at 50 and 250 L. The semi-continuous medium uses different yeast-extract and inoculation levels and is outside this batch comparison.",
+          "locator": "Materials and methods: Organism and media, final paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Methods describes seven-day batch experiments and a further 4% (v/v) preculture addition after five days. Sampling differs: approximately 5 mL twice daily until glucose depletion then daily at 2 L, and approximately 20 mL three times daily at 50 L except once daily on weekends. Figure 1 displays 2-L trajectories extending beyond the seven-day statement. Table 1 defines batch tf separately as time at maximum DCW, not total duration or necessarily the instant of maximum lipid concentration. No missing timepoint or volume is calculated.",
+          "locator": "Materials and methods: Fermentation, batch-duration and sampling paragraph; Figure 1; Table 1 footnote",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "Batch fermentations are duplicates at 2 L and a singlicate at 50 L. Table 1 denotes duplicate values as mean ± standard error; biological-experiment errors are SE. Figure 1 shows the 2-L duplicate profiles with solid/filled phosphoric-acid and dashed/open nitric-acid traces and omits rate error bars for clarity. Figure 2 identifies the 50-L singlicate. A printed ±0.00 is retained as display precision rather than interpreted as zero uncertainty.",
+          "locator": "Materials and methods: Replication; Table 1 footnotes; Figures 1 and 2 captions and directly inspected plots",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+          "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+          "claim": "The source calculates biomass productivity as total DCW produced divided by tf and lipid productivity analogously using total lipids produced. For a batch, tf is the fermentation time at maximum DCW; for semi-continuous processing it is total fermentation time. The selected PL quantities are the source calculations, not recalculated rates or maximum instantaneous lipid-production rates.",
+          "locator": "Materials and methods: Analytical methods, productivity equations and definitions; Table 1 footnotes",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The explicit smallest-vessel total and working volumes are both 2 L in Methods. No headspace, inoculum sum, working-volume correction or final-broth amount is inferred.",
+    "The 2-L nitric-acid Lmax 14.6 ± 0.6 is excluded. The retained matched phosphoric-acid row is 14.0 ± 0.2; the abstract’s 14.6 concentration and 0.11 productivity are not combined into a new condition.",
+    "Methods describes seven-day batch runs, while Figure 1 shows 2-L trajectories beyond seven days. Table 1 tf is explicitly time at maximum DCW, with 4 and 7 d for the selected rows. It is not automatically the time of maximum lipid concentration or total run duration.",
+    "Water source, sampling frequency and replication differ across scales. The 2-L values are duplicate means ± SE, while 50 L is a singlicate. No statistical equivalence, numerical ratio or causal scale-only effect is inferred.",
+    "Maximum lipid concentration and maximum biomass need not be simultaneous. Source-calculated PL is retained separately and no value is recomputed from the maxima.",
+    "The separately reported semi-continuous 2- and 250-L working-volume experiments, all nitric-acid experiments, fatty-acid composition, substrate uptake/yield calculations and process-economic claims are outside this record. Figure 6 was read to verify the operation-mode separation.",
+    "No PISCES resource mapping or process-equivalence assertion is made."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+      "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+      "claim": "The organism subsection identifies Metschnikowia pulcherrima strain NCYC 4331 from the National Collection of Yeast Cultures and states that it had been evolved towards increased fermentation inhibitor tolerance. The source strain label is retained without an inferred taxonomy identifier or a newly specified genotype.",
+      "locator": "Materials and methods: Organism and media, first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+      "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+      "claim": "The fermentation Methods explicitly distinguish total volume and working volume: 2 L total with 2 L working volume, 70 L total with 50 L working volume, and 350 L total with 250 L working volume. The first two systems support the selected batch comparison. The equal 2-L total and working labels are retained as printed; seed-flask and sampling volumes do not replace them.",
+      "locator": "Materials and methods: Fermentation, first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+      "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+      "claim": "Batch medium contains 24% (w/v) glucose syrup and 3 g L−1 yeast extract and is inoculated with 4% (v/v) preculture. Deionised water is used at 2 L and tap water at 50 and 250 L. The semi-continuous medium uses different yeast-extract and inoculation levels and is outside this batch comparison.",
+      "locator": "Materials and methods: Organism and media, final paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+      "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+      "claim": "The source keeps temperature, pH, dissolved oxygen, nutrient and inoculation conditions constant within each operation mode as a base for scale comparison. Constant gas volumetric flow rate is the scale-up criterion and agitation maintains DO. Reported conditions are 20 °C, pH 4, DO 50%, 0.5 vvm and 100–500 rpm. The selected batch arms use NaOH and phosphoric acid; nitric acid is tested separately only at 2 L.",
+      "locator": "Materials and methods: Fermentation, first paragraph beginning “Fermentation experiments were conducted”, scale-comparison conditions and controls",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+      "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+      "claim": "Methods describes seven-day batch experiments and a further 4% (v/v) preculture addition after five days. Sampling differs: approximately 5 mL twice daily until glucose depletion then daily at 2 L, and approximately 20 mL three times daily at 50 L except once daily on weekends. Figure 1 displays 2-L trajectories extending beyond the seven-day statement. Table 1 defines batch tf separately as time at maximum DCW, not total duration or necessarily the instant of maximum lipid concentration. No missing timepoint or volume is calculated.",
+      "locator": "Materials and methods: Fermentation, batch-duration and sampling paragraph; Figure 1; Table 1 footnote",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://link.springer.com/article/10.1186/s13068-020-01756-2/tables/1",
+      "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+      "claim": "In Table 1, the phosphoric-acid batch rows give, for 2 L and 50 L working volume respectively: Xmax 37.8 ± 0.2 and 46.3 g L−1; Lmax 14.0 ± 0.2 and 15.8 g L−1; PL 0.11 ± 0.00 and 0.10 g L−1 h−1; and tf 4 and 7 d. The separate 2-L nitric-acid row has Lmax 14.6 ± 0.6 and PL 0.06 ± 0.00. The abstract’s 14.6 lipid concentration is not substituted for the matched phosphoric-acid row.",
+      "locator": "Table 1, Batch / Phosphoric acid rows with Vw 2 and 50 L, and Batch / Nitric acid row; Table 1 footnotes; Abstract Results",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+      "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+      "claim": "Dry cell weight is determined by centrifuging a known fermentation-broth volume and lyophilising its pellet overnight. Lipid content is measured using an adapted Bligh and Dyer extraction of dried cells. The table reports fermentation lipid concentration Lmax, distinct from lipid fraction of dry biomass. Concentrations are not corrected for water evaporation or sampling. No extraction-to-broth conversion is performed by this record.",
+      "locator": "Materials and methods: Analytical methods, first paragraph and concentration-correction sentence; Table 1 symbol definitions",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+      "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+      "claim": "The source calculates biomass productivity as total DCW produced divided by tf and lipid productivity analogously using total lipids produced. For a batch, tf is the fermentation time at maximum DCW; for semi-continuous processing it is total fermentation time. The selected PL quantities are the source calculations, not recalculated rates or maximum instantaneous lipid-production rates.",
+      "locator": "Materials and methods: Analytical methods, productivity equations and definitions; Table 1 footnotes",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+      "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+      "claim": "Batch fermentations are duplicates at 2 L and a singlicate at 50 L. Table 1 denotes duplicate values as mean ± standard error; biological-experiment errors are SE. Figure 1 shows the 2-L duplicate profiles with solid/filled phosphoric-acid and dashed/open nitric-acid traces and omits rate error bars for clarity. Figure 2 identifies the 50-L singlicate. A printed ±0.00 is retained as display precision rather than interpreted as zero uncertainty.",
+      "locator": "Materials and methods: Replication; Table 1 footnotes; Figures 1 and 2 captions and directly inspected plots",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+      "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+      "claim": "Table 1 and the Scale comparison and productivity subsection explicitly compare actual cultures at different working volumes, using constant vvm and controlled parameters within each operation mode. The authors describe generally similar scale performance and slightly higher 50-L batch lipid concentration, while also noting reactor-design differences. The selected batch rows differ in water source, sampling and replication, and are not a statistical equivalence test or an isolated causal scale-effect estimate.",
+      "locator": "Results and discussion: Maltooligosaccharide uptake by M. pulcherrima and Scale comparison and productivity; Table 1 and footnotes; Figure 6 caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s13068-020-01756-2",
+      "title": "Abeln et al. (2020). Semi-continuous pilot-scale microbial oil production with Metschnikowia pulcherrima on starch hydrolysate",
+      "claim": "The primary article credits The Author(s) 2020 and states CC BY 4.0, with the standard exception for third-party material carrying a different credit line.",
+      "locator": "Publisher Rights and permissions; primary PMC Copyright and License information, https://pmc.ncbi.nlm.nih.gov/articles/PMC7367368/",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "reason": "Absolute inoculum additions, initial-medium and final-broth volumes are not established for the selected batch arms. The separately stated percentages and nominal/working labels are not combined."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The exact sampling instant of each Lmax is not independently assigned by Table 1; its tf denotes the DCW maximum. The seven-day Methods statement and longer Figure 1 trajectories are not reconciled. The 50-L singlicate supplies no replicate uncertainty for its table values."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Source-reported process/endpoint comparability is retained for the same-strain phosphoric-acid batch pair. Different water source, replication, sampling and maxima timing leave statistical equivalence and an isolated causal scale effect unestablished."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified external PISCES match was established for this study."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T10:32:03Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate NCYC 4331 phosphoric-acid batch lipid scale transfer",
+      "history_file": "history/records/metschnikowia-pulcherrima-ncyc4331-batch-lipid-scale-transfer/2026-12-13T103203Z-codex-discover-yeast-fungal-49e55d.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T10:51:21Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Correct NCYC4331 batch-control source paragraph locators",
+      "history_file": "history/records/metschnikowia-pulcherrima-ncyc4331-batch-lipid-scale-transfer/2026-12-13T105121Z-codex-researcher-acba4c.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T13:22:55Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Align NCYC 4331 concentration comparisons with source-reported directions",
+      "history_file": "history/records/metschnikowia-pulcherrima-ncyc4331-batch-lipid-scale-transfer/2026-12-13T132255Z-codex-researcher-e95e6d.yaml"
+    }
+  ]
+}

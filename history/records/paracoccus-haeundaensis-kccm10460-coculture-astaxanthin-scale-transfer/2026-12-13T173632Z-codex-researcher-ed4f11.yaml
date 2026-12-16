@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/paracoccus-haeundaensis-kccm10460-coculture-astaxanthin-scale-transfer.yaml",
+    "slug": "paracoccus-haeundaensis-kccm10460-coculture-astaxanthin-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T173632Z-codex-researcher-ed4f11",
+    "timestamp": "2026-12-13T17:36:32Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Clarify actual applied CREATE provenance for issue 51",
+      "details": "This append-only provenance clarification identifies the original CREATE history/records/paracoccus-haeundaensis-kccm10460-coculture-astaxanthin-scale-transfer/2026-12-13T172208Z-codex-discover-bacterial-aa1e24.yaml (SHA-256 a1a913b4be39eaa0bb2bf4daa31ea32298322f8c2c01539683fd281960517942). The native transaction was executed by Codex root with --apply and returned exit 0 at 2026-12-13T17:22:09.232498+00:00; its recorded CREATE timestamp is 2026-12-13T17:22:08Z. The original trailing dry-run execution claim was stale prose copied from the earlier validation command. The actual successful apply, original curator attribution and immutable original event are retained. This EDIT adds a factual clarification and its inline history reference; every scientific field, complete quantity and original history entry remains unchanged. Independent canonical provenance finding 20261213T172955Z-create-history-provenance-initial/F1 and https://github.com/CultureBotAI/ScaleupMech/issues/51 identify the discrepancy. Root's actual execution receipt is paracoccus-kccm10460-native-apply-v1-receipt.json; neither this clarification nor schema validation adds an independent scientific verdict."
+    }
+  ]
+}
