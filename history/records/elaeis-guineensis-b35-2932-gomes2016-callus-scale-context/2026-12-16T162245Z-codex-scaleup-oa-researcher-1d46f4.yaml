@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/elaeis-guineensis-b35-2932-gomes2016-callus-scale-context.yaml",
+    "slug": "elaeis-guineensis-b35-2932-gomes2016-callus-scale-context"
+  },
+  "session": {
+    "id": "2026-12-16T162245Z-codex-scaleup-oa-researcher-1d46f4",
+    "timestamp": "2026-12-16T16:22:45Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-oa-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate source-reported oil-palm cultivation scale context",
+      "details": "Preserve source variety, stage, volume components, table uncertainty and source-version limitations; overlapping C2328 outcomes counted once."
+    }
+  ]
+}
