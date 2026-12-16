@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/musa-cemsa-three-quarter-aragon2010-acclimatization-scale-context.yaml",
+    "slug": "musa-cemsa-three-quarter-aragon2010-acclimatization-scale-context"
+  },
+  "session": {
+    "id": "2026-12-16T143431Z-codex-scaleup-oa-researcher-39ca47",
+    "timestamp": "2026-12-16T14:34:31Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-oa-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "AUDIT",
+      "outcome": "changed",
+      "summary": "Correct AI-agent attribution for the Aragon2010 CREATE event without rewriting history",
+      "details": "Append-only attribution correction for history/records/musa-cemsa-three-quarter-aragon2010-acclimatization-scale-context/2026-12-16T141715Z-codex-scaleup-oa-researcher-7dcba7.yaml, SHA256 adf3ddacfd4de595da9907def799a31002c79bdbb8ccb35f9758401190780c2f, field /session/actors/0. That CREATE was performed by the AI agent codex-scaleup-oa-researcher using model GPT-Rosalind in Codex. Its actor was incorrectly serialized as human, with model and agent_tool omitted, because the original invocation omitted the explicit agent flags and inherited the native human default. The corrected attribution is type=ai_agent; name=codex-scaleup-oa-researcher; model=GPT-Rosalind; agent_tool=Codex. Original native review 20261216T142705Z-aragon2010-native-original-fungal/F2 records issue aragon2010-native-create-actor-attribution. Preserve the original CREATE sidecar and first curation event unchanged; this AUDIT adds the explicit correction without rewriting historical bytes. No scientific identity, conditions, quantities, comparisons, source evidence or limitations changed. Future campaign admissions require explicit actor/type/model/tool flags through the agent-history preflight guard."
+    }
+  ]
+}
