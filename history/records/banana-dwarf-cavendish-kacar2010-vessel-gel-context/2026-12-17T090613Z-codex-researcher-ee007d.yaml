@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/banana-dwarf-cavendish-kacar2010-vessel-gel-context.yaml",
+    "slug": "banana-dwarf-cavendish-kacar2010-vessel-gel-context"
+  },
+  "session": {
+    "id": "2026-12-17T090613Z-codex-researcher-ee007d",
+    "timestamp": "2026-12-17T09:06:13Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Kaçar2010 Dwarf Cavendish vessel and gel context",
+      "details": "Curate the complete Kaçar et al. 2010 study, DOI 10.4238/vol9-1gmr744, preserving the reported Musa acuminata L.A. Colla cultivar Dwarf Cavendish without assigning an exact clone, accession or external taxonomy identifier. Retain the three vessel types and four gelling-agent treatments as twelve experimental arms, distinct source marginal and overall summary contexts, and a separate establishment context. Preserve all 300 table values and the source-reported 90% establishment value with their original literals, units, source populations and evidence tiers. Source Mean and marginal values remain reported calculations; no new aggregation is computed. All nominal vessel and medium or culture volumes are unreported. Keep vessel identity, gelling-agent formulation, passage columns and source-local significance letters explicit, with the four-versus-five subculture discrepancy, unreported sampling details and prose/table contradictions retained as limitations. Complete independent scientific review passed with limitations and no findings; its original canonical bytes and base remain unchanged, with a separate current-input binding after the unrelated Ayenew commit. Preserve the original FUNPEC-RP attribution without inferring a retroactive Creative Commons licence. Source full text remains external. PISCES is unverified and links-only. This record describes source-supported vessel and medium cultivation context; it does not establish measured volume transfer or manufacturing-scale cultivation."
+    }
+  ]
+}
