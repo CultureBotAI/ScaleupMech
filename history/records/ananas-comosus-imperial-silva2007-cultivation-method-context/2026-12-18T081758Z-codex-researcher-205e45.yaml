@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/ananas-comosus-imperial-silva2007-cultivation-method-context.yaml",
+    "slug": "ananas-comosus-imperial-silva2007-cultivation-method-context"
+  },
+  "session": {
+    "id": "2026-12-18T081758Z-codex-researcher-205e45",
+    "timestamp": "2026-12-18T08:17:58Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Imperial pineapple cultivation-method context from Silva 2007",
+      "details": "Read Silva et al. 2007, DOI 10.1590/S0100-204X2007000900006, across all four pages, methods, Table 1 and discussion. Preserve the source-reported Ananas comosus (L.) Merr. cultivar Imperial without inferring an authenticated strain or clone identifier. The record contains one antecedent and nine main cultivation conditions, 45 reported table means with their statistical letters, 18 distinct nominal or medium volumes, and five context-only endpoint comparisons. Retain source quantities and method, loading, medium, timing, denominator and replication limitations; do not infer summed vessel capacities, working volumes, manufacturing transfer or isolated volume effects. Independent full scientific review 20261218T081225Z-imperial2007-final-independent passes with limitations and resolves F1-F4 through the genuine prior canonical observations. This CREATE preserves the accepted final scientific payload exactly and adds only its authored history. Native integration review remains separate."
+    }
+  ]
+}
