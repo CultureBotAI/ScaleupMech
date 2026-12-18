@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/cattleya-nobilior-freitas2021-medium-closure-irradiance-context.yaml",
+    "slug": "cattleya-nobilior-freitas2021-medium-closure-irradiance-context"
+  },
+  "session": {
+    "id": "2026-12-18T132636Z-codex-researcher-6bd3aa",
+    "timestamp": "2026-12-18T13:26:36Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add source-reported Cattleya nobilior medium, closure and irradiance context",
+      "details": "Freitas et al. (2021), DOI 10.1590/1983-40632021v5167131. Preserve seed-derived identity, preparatory and experimental volume roles, 20 factorial arms, marginal/statistical contexts, exact reported quantities and scoped comparisons. Retain source conflicts and unmeasured-mechanism limits. Correct fourteen annotation word-boundary/punctuation leaves without changing quantities or comparisons."
+    }
+  ]
+}
