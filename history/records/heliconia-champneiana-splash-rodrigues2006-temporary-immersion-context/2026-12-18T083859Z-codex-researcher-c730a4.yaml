@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/heliconia-champneiana-splash-rodrigues2006-temporary-immersion-context.yaml",
+    "slug": "heliconia-champneiana-splash-rodrigues2006-temporary-immersion-context"
+  },
+  "session": {
+    "id": "2026-12-18T083859Z-codex-researcher-c730a4",
+    "timestamp": "2026-12-18T08:38:59Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Clarify Dunnett interpretation and source evidence placement for Heliconia",
+      "details": "Clarification of the immutable CREATE 2026-12-18T082045Z-codex-researcher-1d9334: its reference to source statistical conflicts was an unsupported interpretation. Methods report a Dunnett test level a = 0,05 and the Table 1 asterisk footnote reports P<0,005; these statements are compatible and do not provide exact comparison P values. Preserve both literals, the T1 table/prose difference and the separate conflicting final-volume trend. The linked EDIT corrects the statistical annotations and evidence locators and attaches the existing qualitative mortality evidence to T8. No reported measurement, SD, unit, quantity basis, volume role, condition or comparison outcome is changed. The original CREATE and original scientific review remain immutable historical observations. Original CREATE sidecar: history/records/heliconia-champneiana-splash-rodrigues2006-temporary-immersion-context/2026-12-18T082045Z-codex-researcher-1d9334.yaml; SHA-256 05bdeb6d2ba5f059510bbf9f003f4eb5c897ab18f30567e7e90409b3e0fbfa1f. New independent findings: 20261218T083441Z-heliconia2006-native-scientific-followup-fungal/F1 (heliconia2006-dunnett-alpha-p-interpretation), 20261218T083441Z-heliconia2006-native-scientific-followup-fungal/F2 (heliconia2006-evidence-locators-and-t8-placement)."
+    }
+  ]
+}
