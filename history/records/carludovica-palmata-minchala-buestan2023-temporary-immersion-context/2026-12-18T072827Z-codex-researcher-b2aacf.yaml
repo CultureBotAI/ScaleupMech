@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/carludovica-palmata-minchala-buestan2023-temporary-immersion-context.yaml",
+    "slug": "carludovica-palmata-minchala-buestan2023-temporary-immersion-context"
+  },
+  "session": {
+    "id": "2026-12-18T072827Z-codex-researcher-b2aacf",
+    "timestamp": "2026-12-18T07:28:27Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "AUDIT",
+      "outcome": "changed",
+      "summary": "Clarify Figure 3b shoot-length endpoint in the preserved Iraca CREATE note",
+      "details": "Clarification of the CREATE event in history/records/carludovica-palmata-minchala-buestan2023-temporary-immersion-context/2026-12-18T070641Z-codex-researcher-8673d4.yaml (SHA-256 985b4efcc6c086e980b63bbf605a799a0f4ad0f125d06a33232240d2640b46a9), /events/0/details. Its phrase \"Figure 3b versus prose leaf-number ordering conflict\" misnames the endpoint. The conflict concerns shoot length (SL, cm), not leaf number (LN). The source prose assigns 2.61 cm to TIB1min and 2.03 cm to TIB3min, whereas Figure 3b visually places the TIB3min bar above the TIB1min bar; both bars carry group a. Preserve the printed prose values and graphical ordering as distinct source representations, without digitizing bar heights, swapping values or resolving the conflict. The accepted private and native scientific payload already represent this correctly. This AUDIT event appends the clarification while preserving the original CREATE sidecar and every prior history entry byte-for-byte; all scientific fields remain unchanged. It addresses 20261218T072022Z-iraca2023-native218-original-technical-fungal/F1 (issue_key iraca2023-create-conflict-endpoint). Evidence: Minchala-Buestan et al. 2023 DOI 10.1007/s11627-023-10362-4, Figure 3b and accompanying shoot-length results; root frozen facts /figure3/shoot_length_conflict and /comparison_prose/shoot_length_cm. Public issue creation is pending the existing repository-visibility decision; no public issue URL is asserted."
+    }
+  ]
+}
