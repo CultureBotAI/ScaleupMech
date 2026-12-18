@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/cattleya-walkeriana-silva2014-ventilation-sucrose-context.yaml",
+    "slug": "cattleya-walkeriana-silva2014-ventilation-sucrose-context"
+  },
+  "session": {
+    "id": "2026-12-18T141235Z-codex-researcher-53fc32",
+    "timestamp": "2026-12-18T14:12:35Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add source-reported Cattleya walkeriana ventilation and sucrose context",
+      "details": "Silva et al. (2014), DOI 10.1590/0034-737X201461060001. Preserve the source organism label and missing strain identity, eight physical treatment contexts, separate nominal vessel and contained-medium volumes, exact growth and anatomy quantities, source-reported fitted equations and scoped comparisons. Keep unresolved figure labeling, timing and unmeasured-mechanism limits explicit."
+    }
+  ]
+}
