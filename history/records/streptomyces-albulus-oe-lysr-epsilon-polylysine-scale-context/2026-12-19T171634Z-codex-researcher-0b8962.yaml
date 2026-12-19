@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/streptomyces-albulus-oe-lysr-epsilon-polylysine-scale-context.yaml",
+    "slug": "streptomyces-albulus-oe-lysr-epsilon-polylysine-scale-context"
+  },
+  "session": {
+    "id": "2026-12-19T171634Z-codex-researcher-0b8962",
+    "timestamp": "2026-12-19T17:16:34Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Create source-labelled OE-LysR cultivation-scale context",
+      "details": "Read original Liao2026 PMC XML, all eight figures and original DOCX supplement. Preserve nominal/medium/inoculum/initial-working volumes, extract versus live-cell treatment, organism-label and endpoint-timing discrepancies; no inferred conversion or scale-only comparison."
+    }
+  ]
+}
