@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/streptomyces-albulus-pd-1-epsilon-polylysine-scale-context.yaml",
+    "slug": "streptomyces-albulus-pd-1-epsilon-polylysine-scale-context"
+  },
+  "session": {
+    "id": "2026-12-19T191505Z-codex-researcher-5495d5",
+    "timestamp": "2026-12-19T19:15:05Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Create source-labelled PD-1 cultivation-scale context",
+      "details": "Read the complete Xu2015 original publisher PDF, all five figures and both tables. Preserve separate method-fill and table-loading series, literal uncertainty, source-calculated increases, nominal reactor capacity, unspecified broth volumes and unresolved DO wording. Do not infer taxonomy, volume sums, graph values, unit conversions or an isolated scale effect."
+    }
+  ]
+}
