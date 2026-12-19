@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-cli1057-postigo2022-ethanol-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-cli1057-postigo2022-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-19T112355Z-codex-researcher-9934b3",
+    "timestamp": "2026-12-19T11:23:55Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Create source-complete CLI1057 cultivation-scale context record",
+      "details": "Curated Postigo et al. 2022, DOI 10.3390/foods11223717, from the full open-access primary source. Preserve the reported Saccharomyces cerevisiae CLI1057 identity, five observed conditions, 47 measurements, six volume observations and eight explicitly scoped context comparisons. Retain reported quantity literals, units, uncertainty and assay/condition limits; do not infer numerical plot values or manufacturing equivalence. Independent scientific review 20261219T111533Z-postigo2022-cli1057-ledger-independent resolves both preceding findings against this exact target and the one-field ledger binding correction. The immutable target is admitted without scientific-content changes through the maintained CREATE history transaction."
+    }
+  ]
+}
