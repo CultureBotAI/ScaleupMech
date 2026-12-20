@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/streptococcus-thermophilus-mtcc5461-whey-biomass-scale-context.yaml",
+    "slug": "streptococcus-thermophilus-mtcc5461-whey-biomass-scale-context"
+  },
+  "session": {
+    "id": "2026-12-20T150824Z-gpt-rosalind-codex-root-8284f6",
+    "timestamp": "2026-12-20T15:08:24Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "GPT-Rosalind/Codex /root",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Macwan 2018 mtcc5461 cultivation-scale evidence",
+      "details": "Preserve complete primary-source conditions and endpoints, exact quantity literals, missing units and strains, volume roles, calculated pilot tiers and unresolved source conflicts. Independent complete scientific review 20261220T145432Z-macwan2018-mtcc5461-complete-independent accepted with explicit limitations. No new normalized scale comparison."
+    }
+  ]
+}
