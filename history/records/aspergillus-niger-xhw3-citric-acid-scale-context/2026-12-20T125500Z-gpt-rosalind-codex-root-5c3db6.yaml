@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/aspergillus-niger-xhw3-citric-acid-scale-context.yaml",
+    "slug": "aspergillus-niger-xhw3-citric-acid-scale-context"
+  },
+  "session": {
+    "id": "2026-12-20T125500Z-gpt-rosalind-codex-root-5c3db6",
+    "timestamp": "2026-12-20T12:55:00Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "GPT-Rosalind/Codex /root",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add source-specific XHW3 flask cultivation evidence",
+      "details": "Complete source-specific Hu et al. 2014 cultivation evidence. Preserve source biological identity, exact reported quantities, volume roles, source calculations and unresolved reporting conflicts. Canonical independent scientific review 20261220T123928Z-hu2014-xhw3-complete-independent accepted with pass_with_limitations; no new findings."
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "id": "ScaleupMech:aspergillus-niger-xhw3-citric-acid-scale-context",
+  "name": "Aspergillus niger XHW3 flask citric-acid and dry-biomass context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Source-labelled XHW3 shake-flask screening retains exact citric-acid and dry-biomass concentrations. The reported 250 ml apparatus designation supplies no liquid fill. The paper does not report XHW3 reactor cultivation.",
+  "organism": {
+    "reported_name": "Aspergillus niger",
+    "strain_label": "XHW3",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1631/jzus.B1400132",
+        "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+        "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+        "claim": "The article identifies XHW3 as an Aspergillus niger mutant obtained after X-ray irradiation, distinct from carbon-ion-derived H4002. XHW3 is tested in shake-flask screening; the expanded reactor experiments are specifically H4002. No collection accession or taxonomy crosswalk is inferred for XHW3.",
+        "locator": "Title/Abstract p 1006/PDF 1; Section 2.2 and beginning Section 3.1 p 1007/PDF 2; Section 3.1 and Figure 1 p 1008/PDF 3; Section 3.2 pp 1008–1009/PDF 3–4."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "XHW3 is an X-ray-derived mutant screened on agar and subsequently quantified in corn-meal-hydrolysate flasks. Its culture remains separate from H4002 expanded experiments. Preliminary agar:200 g/L potato juice, 20 g/L sucrose, 20 g/L agar, 0.2 g/L bromocresol green; no added production endpoint or volume is inferred.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1631/jzus.B1400132",
+        "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+        "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+        "claim": "The article identifies XHW3 as an Aspergillus niger mutant obtained after X-ray irradiation, distinct from carbon-ion-derived H4002. XHW3 is tested in shake-flask screening; the expanded reactor experiments are specifically H4002. No collection accession or taxonomy crosswalk is inferred for XHW3.",
+        "locator": "Title/Abstract p 1006/PDF 1; Section 2.2 and beginning Section 3.1 p 1007/PDF 2; Section 3.1 and Figure 1 p 1008/PDF 3; Section 3.2 pp 1008–1009/PDF 3–4."
+      },
+      {
+        "reference": "https://doi.org/10.1631/jzus.B1400132",
+        "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+        "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+        "claim": "The production flask medium has 166.2 g/L sugar and 5 g/L soybean cake. Section 2.2 prepares corn meals at 0.25 g/ml with α-amylase at 95–98 °C for 30 min in a separate 10-L hydrolysis apparatus; filtered hydrolysate starts atpH5.15 and flask medium is autoclaved 115 °C for 30 min. The preliminary screening agar contains 200 g/L potato juice, 20 g/L sucrose, 20 g/L agar and 0.2 g/L bromocresol green. These preparation quantities do not define culture fills or an additional quantified production culture.",
+        "locator": "Section 2.2 Isolation of mutants p 1007/PDF 2; Figure 1 caption p 1008/PDF 3."
+      },
+      {
+        "reference": "https://doi.org/10.1631/jzus.B1400132",
+        "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+        "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+        "claim": "Section 3.1 lists parental, H4002 and XHW3 citric-acid concentrations in that order:70.25±5.30, 76.55±1.48 and 72.80±0.56 g/L. The corresponding dry biomasses are 34.62±0.71, 31.62±0.31 and 32.17±1.49 g/L. Therefore the directly assigned XHW3 values are 72.80±0.56 and 32.17±1.49; no subtraction or graph digitization is used. Figure 1 identifies XHW3 and reports 89 h, 36.8±0.4 °C, initial pH5.15, mean±SD, n=3 or 4.",
+        "locator": "Section 3.1 acrosspp 1007–1008/PDF 2–3; actual Figure 1a/b and caption p 1008/PDF 3."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "xhw3-corn-hydrolysate-flask",
+      "name": "XHW3 corn-meal-hydrolysate flask screening culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual 250 ml-designated shake-flask culture; Figure 1 caption 89 h, 36.8±0.4 °C andinitial pH5.15. Liquid fill, inoculum and shaker speed unreported.",
+      "strain_context": {
+        "summary": "Source-labelled XHW3; no parental or H4002 result is reassigned.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1631/jzus.B1400132",
+            "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+            "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+            "claim": "The article identifies XHW3 as an Aspergillus niger mutant obtained after X-ray irradiation, distinct from carbon-ion-derived H4002. XHW3 is tested in shake-flask screening; the expanded reactor experiments are specifically H4002. No collection accession or taxonomy crosswalk is inferred for XHW3.",
+            "locator": "Title/Abstract p 1006/PDF 1; Section 2.2 and beginning Section 3.1 p 1007/PDF 2; Section 3.1 and Figure 1 p 1008/PDF 3; Section 3.2 pp 1008–1009/PDF 3–4."
+          },
+          {
+            "reference": "https://doi.org/10.1631/jzus.B1400132",
+            "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+            "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+            "claim": "Section 3.1 lists parental, H4002 and XHW3 citric-acid concentrations in that order:70.25±5.30, 76.55±1.48 and 72.80±0.56 g/L. The corresponding dry biomasses are 34.62±0.71, 31.62±0.31 and 32.17±1.49 g/L. Therefore the directly assigned XHW3 values are 72.80±0.56 and 32.17±1.49; no subtraction or graph digitization is used. Figure 1 identifies XHW3 and reports 89 h, 36.8±0.4 °C, initial pH5.15, mean±SD, n=3 or 4.",
+            "locator": "Section 3.1 acrosspp 1007–1008/PDF 2–3; actual Figure 1a/b and caption p 1008/PDF 3."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "Production shake flask",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "ml",
+            "basis": "Section 2.2 production flask designation shared by screening cultures; no liquid fill stated. The separate 10-L hydrolysis apparatus and 5 ml analytical aliquot are not cultivation volumes.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1631/jzus.B1400132",
+                "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+                "claim": "Section 2.2 designates the production shake flask as 250 ml. Its medium contains corn-meal hydrolysate with 166.2 g/L sugar and 5 g/L soybean cake; the hydrolysate has initial pH 5.15. The source does not state the flask liquid fill or inoculum amount. The separate 10-L apparatus in this paragraph prepares the hydrolysate and supplies no selected cultivation endpoint.",
+                "locator": "Section 2.2 Isolation of mutants, printed p. 1007 / PDF p. 2, sentences describing hydrolysate preparation and the shake flash (250 ml).",
+                "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git."
+              },
+              {
+                "reference": "https://doi.org/10.1631/jzus.B1400132",
+                "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+                "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+                "claim": "The production flask medium has 166.2 g/L sugar and 5 g/L soybean cake. Section 2.2 prepares corn meals at 0.25 g/ml with α-amylase at 95–98 °C for 30 min in a separate 10-L hydrolysis apparatus; filtered hydrolysate starts atpH5.15 and flask medium is autoclaved 115 °C for 30 min. The preliminary screening agar contains 200 g/L potato juice, 20 g/L sucrose, 20 g/L agar and 0.2 g/L bromocresol green. These preparation quantities do not define culture fills or an additional quantified production culture.",
+                "locator": "Section 2.2 Isolation of mutants p 1007/PDF 2; Figure 1 caption p 1008/PDF 3."
+              },
+              {
+                "reference": "https://doi.org/10.1631/jzus.B1400132",
+                "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+                "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+                "claim": "The article identifies XHW3 as an Aspergillus niger mutant obtained after X-ray irradiation, distinct from carbon-ion-derived H4002. XHW3 is tested in shake-flask screening; the expanded reactor experiments are specifically H4002. No collection accession or taxonomy crosswalk is inferred for XHW3.",
+                "locator": "Title/Abstract p 1006/PDF 1; Section 2.2 and beginning Section 3.1 p 1007/PDF 2; Section 3.1 and Figure 1 p 1008/PDF 3; Section 3.2 pp 1008–1009/PDF 3–4."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Corn-meal hydrolysate with 166.2 g/L sugar and 5 g/L soybean cake; initial pH5.15. Preparation uses 0.25 g/ml corn meals andα-amylase at 95–98 °C for 30 min in a separate 10-L hydrolysis apparatus, filtration, and autoclaving 115 °C for 30 min.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1631/jzus.B1400132",
+            "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+            "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+            "claim": "The production flask medium has 166.2 g/L sugar and 5 g/L soybean cake. Section 2.2 prepares corn meals at 0.25 g/ml with α-amylase at 95–98 °C for 30 min in a separate 10-L hydrolysis apparatus; filtered hydrolysate starts atpH5.15 and flask medium is autoclaved 115 °C for 30 min. The preliminary screening agar contains 200 g/L potato juice, 20 g/L sucrose, 20 g/L agar and 0.2 g/L bromocresol green. These preparation quantities do not define culture fills or an additional quantified production culture.",
+            "locator": "Section 2.2 Isolation of mutants p 1007/PDF 2; Figure 1 caption p 1008/PDF 3."
+          },
+          {
+            "reference": "https://doi.org/10.1631/jzus.B1400132",
+            "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+            "claim": "Section 2.2 designates the production shake flask as 250 ml. Its medium contains corn-meal hydrolysate with 166.2 g/L sugar and 5 g/L soybean cake; the hydrolysate has initial pH 5.15. The source does not state the flask liquid fill or inoculum amount. The separate 10-L apparatus in this paragraph prepares the hydrolysate and supplies no selected cultivation endpoint.",
+            "locator": "Section 2.2 Isolation of mutants, printed p. 1007 / PDF p. 2, sentences describing hydrolysate preparation and the shake flash (250 ml).",
+            "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1631/jzus.B1400132",
+          "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+          "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+          "claim": "The article identifies XHW3 as an Aspergillus niger mutant obtained after X-ray irradiation, distinct from carbon-ion-derived H4002. XHW3 is tested in shake-flask screening; the expanded reactor experiments are specifically H4002. No collection accession or taxonomy crosswalk is inferred for XHW3.",
+          "locator": "Title/Abstract p 1006/PDF 1; Section 2.2 and beginning Section 3.1 p 1007/PDF 2; Section 3.1 and Figure 1 p 1008/PDF 3; Section 3.2 pp 1008–1009/PDF 3–4."
+        },
+        {
+          "reference": "https://doi.org/10.1631/jzus.B1400132",
+          "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+          "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+          "claim": "Section 3.1 lists parental, H4002 and XHW3 citric-acid concentrations in that order:70.25±5.30, 76.55±1.48 and 72.80±0.56 g/L. The corresponding dry biomasses are 34.62±0.71, 31.62±0.31 and 32.17±1.49 g/L. Therefore the directly assigned XHW3 values are 72.80±0.56 and 32.17±1.49; no subtraction or graph digitization is used. Figure 1 identifies XHW3 and reports 89 h, 36.8±0.4 °C, initial pH5.15, mean±SD, n=3 or 4.",
+          "locator": "Section 3.1 acrosspp 1007–1008/PDF 2–3; actual Figure 1a/b and caption p 1008/PDF 3."
+        },
+        {
+          "reference": "https://doi.org/10.1631/jzus.B1400132",
+          "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+          "claim": "Section 2.2 designates the production shake flask as 250 ml. Its medium contains corn-meal hydrolysate with 166.2 g/L sugar and 5 g/L soybean cake; the hydrolysate has initial pH 5.15. The source does not state the flask liquid fill or inoculum amount. The separate 10-L apparatus in this paragraph prepares the hydrolysate and supplies no selected cultivation endpoint.",
+          "locator": "Section 2.2 Isolation of mutants, printed p. 1007 / PDF p. 2, sentences describing hydrolysate preparation and the shake flash (250 ml).",
+          "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git."
+        },
+        {
+          "reference": "https://doi.org/10.1631/jzus.B1400132",
+          "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+          "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+          "claim": "The production flask medium has 166.2 g/L sugar and 5 g/L soybean cake. Section 2.2 prepares corn meals at 0.25 g/ml with α-amylase at 95–98 °C for 30 min in a separate 10-L hydrolysis apparatus; filtered hydrolysate starts atpH5.15 and flask medium is autoclaved 115 °C for 30 min. The preliminary screening agar contains 200 g/L potato juice, 20 g/L sucrose, 20 g/L agar and 0.2 g/L bromocresol green. These preparation quantities do not define culture fills or an additional quantified production culture.",
+          "locator": "Section 2.2 Isolation of mutants p 1007/PDF 2; Figure 1 caption p 1008/PDF 3."
+        },
+        {
+          "reference": "https://doi.org/10.1631/jzus.B1400132",
+          "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+          "claim": "Section 2.4 measures citric-acid concentration in culture filtrate by sodium-hydroxide titration using phenolphthalein. The selected g/L concentrations are empirical assay results, retained as OBSERVED. The article does not print the titration-to-concentration formula or a separate filtrate-sampling protocol for each retained culture. Its separately described 5 ml broth aliquot is for dry-cell-mass determination and is not a culture fill or the specified citric-acid titration aliquot.",
+          "locator": "Section 2.4 Analytical methods, printed p. 1007 / PDF p. 2, first and dry-cell-mass sentences; selected concentration prose in Sections 3.1 and 3.2, printed pp. 1007–1008.",
+          "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git."
+        },
+        {
+          "reference": "https://doi.org/10.1631/jzus.B1400132",
+          "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+          "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+          "claim": "Section 2.4 determines dry cell mass from mycelium in a 5 ml analytical broth aliquot centrifuged at 4000 r/min for 5 min, washed thoroughly and dried to constant weight. Section 3.1 assigns dry biomass 31.62±0.31 g/L to H4002 and 32.17±1.49 g/L to XHW3, separately from 34.62±0.71 g/L for the parent. Figure 1 caption provides 89 h, 36.8±0.4 °C, initial pH5.15 and mean±SD, n=3 or 4; it does not choose a strain-specific n.",
+          "locator": "Section 2.4 p 1007/PDF 2; Section 3.1 continuation and actual Figure 1a/caption p 1008/PDF 3."
+        },
+        {
+          "reference": "https://doi.org/10.1631/jzus.B1400132",
+          "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+          "claim": "Section 2.4 says all experiments were repeated two or three times. Figure 1 instead gives mean±SD, n=3 or 4, while Figure 2 gives mean±SD, n=3. These differently scoped statements are retained without choosing a common replicate count or claiming independently defined biological versus analytical replication.",
+          "locator": "Section 2.4, final sentence, printed p. 1007; actual Figure 1 caption, printed p. 1008; actual Figure 2 caption, printed p. 1009.",
+          "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "xhw3-flask-citric-acid",
+      "condition_id": "xhw3-corn-hydrolysate-flask",
+      "name": "Culture-filtrate citric-acid concentration",
+      "endpoint": "TITER",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "72.80±0.56",
+        "qualifier": "REPORTED",
+        "value": 72.8,
+        "unit": "g/L",
+        "basis": "Direct source XHW3 mean with printed precision and±term retained; culture-filtrate concentration measured by titration. No aliquot or conversion formula is invented.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1631/jzus.B1400132",
+            "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+            "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+            "claim": "Section 3.1 lists parental, H4002 and XHW3 citric-acid concentrations in that order:70.25±5.30, 76.55±1.48 and 72.80±0.56 g/L. The corresponding dry biomasses are 34.62±0.71, 31.62±0.31 and 32.17±1.49 g/L. Therefore the directly assigned XHW3 values are 72.80±0.56 and 32.17±1.49; no subtraction or graph digitization is used. Figure 1 identifies XHW3 and reports 89 h, 36.8±0.4 °C, initial pH5.15, mean±SD, n=3 or 4.",
+            "locator": "Section 3.1 acrosspp 1007–1008/PDF 2–3; actual Figure 1a/b and caption p 1008/PDF 3."
+          },
+          {
+            "reference": "https://doi.org/10.1631/jzus.B1400132",
+            "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+            "claim": "Section 2.4 measures citric-acid concentration in culture filtrate by sodium-hydroxide titration using phenolphthalein. The selected g/L concentrations are empirical assay results, retained as OBSERVED. The article does not print the titration-to-concentration formula or a separate filtrate-sampling protocol for each retained culture. Its separately described 5 ml broth aliquot is for dry-cell-mass determination and is not a culture fill or the specified citric-acid titration aliquot.",
+            "locator": "Section 2.4 Analytical methods, printed p. 1007 / PDF p. 2, first and dry-cell-mass sentences; selected concentration prose in Sections 3.1 and 3.2, printed pp. 1007–1008.",
+            "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git."
+          },
+          {
+            "reference": "https://doi.org/10.1631/jzus.B1400132",
+            "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+            "claim": "Section 2.4 says all experiments were repeated two or three times. Figure 1 instead gives mean±SD, n=3 or 4, while Figure 2 gives mean±SD, n=3. These differently scoped statements are retained without choosing a common replicate count or claiming independently defined biological versus analytical replication.",
+            "locator": "Section 2.4, final sentence, printed p. 1007; actual Figure 1 caption, printed p. 1008; actual Figure 2 caption, printed p. 1009.",
+            "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git."
+          }
+        ]
+      },
+      "sampling_context": "Figure 1 culture context 89 h, 36.8±0.4 °C, initial pH5.15. Captionmean±SD, n=3 or 4; Methods two or three repeats. Strain-specific n, analytical versus biological independence and a separate sampling schedule remain unspecified."
+    },
+    {
+      "measurement_id": "xhw3-flask-dry-biomass",
+      "condition_id": "xhw3-corn-hydrolysate-flask",
+      "name": "Dry biomass concentration",
+      "endpoint": "BIOMASS",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "32.17±1.49",
+        "qualifier": "REPORTED",
+        "value": 32.17,
+        "unit": "g/L",
+        "basis": "Direct source XHW3 dry-biomass mean and±term; washed mycelium dried to constant weight. The analytical 5 ml sample is not culture fill.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1631/jzus.B1400132",
+            "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+            "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+            "claim": "Section 3.1 lists parental, H4002 and XHW3 citric-acid concentrations in that order:70.25±5.30, 76.55±1.48 and 72.80±0.56 g/L. The corresponding dry biomasses are 34.62±0.71, 31.62±0.31 and 32.17±1.49 g/L. Therefore the directly assigned XHW3 values are 72.80±0.56 and 32.17±1.49; no subtraction or graph digitization is used. Figure 1 identifies XHW3 and reports 89 h, 36.8±0.4 °C, initial pH5.15, mean±SD, n=3 or 4.",
+            "locator": "Section 3.1 acrosspp 1007–1008/PDF 2–3; actual Figure 1a/b and caption p 1008/PDF 3."
+          },
+          {
+            "reference": "https://doi.org/10.1631/jzus.B1400132",
+            "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+            "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+            "claim": "Section 2.4 determines dry cell mass from mycelium in a 5 ml analytical broth aliquot centrifuged at 4000 r/min for 5 min, washed thoroughly and dried to constant weight. Section 3.1 assigns dry biomass 31.62±0.31 g/L to H4002 and 32.17±1.49 g/L to XHW3, separately from 34.62±0.71 g/L for the parent. Figure 1 caption provides 89 h, 36.8±0.4 °C, initial pH5.15 and mean±SD, n=3 or 4; it does not choose a strain-specific n.",
+            "locator": "Section 2.4 p 1007/PDF 2; Section 3.1 continuation and actual Figure 1a/caption p 1008/PDF 3."
+          },
+          {
+            "reference": "https://doi.org/10.1631/jzus.B1400132",
+            "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+            "claim": "Section 2.4 says all experiments were repeated two or three times. Figure 1 instead gives mean±SD, n=3 or 4, while Figure 2 gives mean±SD, n=3. These differently scoped statements are retained without choosing a common replicate count or claiming independently defined biological versus analytical replication.",
+            "locator": "Section 2.4, final sentence, printed p. 1007; actual Figure 1 caption, printed p. 1008; actual Figure 2 caption, printed p. 1009.",
+            "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git."
+          }
+        ]
+      },
+      "sampling_context": "Figure 1 culture context 89 h, 36.8±0.4 °C, initial pH5.15. Captionmean±SD, n=3 or 4; Methods two or three repeats. Strain-specific n, analytical versus biological independence and a separate sampling schedule remain unspecified."
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "XHW3 is a reported mutant label without a verified collection accession or taxonomy mapping."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "xhw3-corn-hydrolysate-flask",
+      "reason": "The 250 ml flask designation gives no working, initial-medium, inoculum or final-broth fill."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "xhw3-corn-hydrolysate-flask",
+      "reason": "Figure 1mean±SD, n=3 or 4 does not assign an XHW3-specific n; Methods two or three repeats differ in scope. Biological/analytical independence, titration aliquot/formula and a separate sampling schedule are unreported."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Only one XHW3 apparatus context is quantified. H4002 reactor conditions and its relative production percentages are not XHW3 observations; no scale-transfer comparison is supplied."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource was linked."
+    }
+  ],
+  "limitations": [
+    "Exact source species and XHW3 label retained without inferred accession.",
+    "SCALE_CONTEXT only; no XHW3 reactor or industrial run is reported.",
+    "Apparatus designation remains REPORTED_VOLUME_UNSPECIFIED; no culture fill or converted unit is introduced.",
+    "No Figure 1b absolute rate is digitized or inferred from 89 h. H4002 percentages and parental values remain outside this target.",
+    "Printed 72.80 precision and both±terms remain in reported_value. Caption replication is not reconciled with the Methods repeat count.",
+    "Original copyright retained; no verified CC/open-reuse licence. Cached original stays outside the repository."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1631/jzus.B1400132",
+      "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+      "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+      "claim": "The article identifies XHW3 as an Aspergillus niger mutant obtained after X-ray irradiation, distinct from carbon-ion-derived H4002. XHW3 is tested in shake-flask screening; the expanded reactor experiments are specifically H4002. No collection accession or taxonomy crosswalk is inferred for XHW3.",
+      "locator": "Title/Abstract p 1006/PDF 1; Section 2.2 and beginning Section 3.1 p 1007/PDF 2; Section 3.1 and Figure 1 p 1008/PDF 3; Section 3.2 pp 1008–1009/PDF 3–4."
+    },
+    {
+      "reference": "https://doi.org/10.1631/jzus.B1400132",
+      "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+      "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+      "claim": "Section 3.1 lists parental, H4002 and XHW3 citric-acid concentrations in that order:70.25±5.30, 76.55±1.48 and 72.80±0.56 g/L. The corresponding dry biomasses are 34.62±0.71, 31.62±0.31 and 32.17±1.49 g/L. Therefore the directly assigned XHW3 values are 72.80±0.56 and 32.17±1.49; no subtraction or graph digitization is used. Figure 1 identifies XHW3 and reports 89 h, 36.8±0.4 °C, initial pH5.15, mean±SD, n=3 or 4.",
+      "locator": "Section 3.1 acrosspp 1007–1008/PDF 2–3; actual Figure 1a/b and caption p 1008/PDF 3."
+    },
+    {
+      "reference": "https://doi.org/10.1631/jzus.B1400132",
+      "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+      "claim": "Section 2.2 designates the production shake flask as 250 ml. Its medium contains corn-meal hydrolysate with 166.2 g/L sugar and 5 g/L soybean cake; the hydrolysate has initial pH 5.15. The source does not state the flask liquid fill or inoculum amount. The separate 10-L apparatus in this paragraph prepares the hydrolysate and supplies no selected cultivation endpoint.",
+      "locator": "Section 2.2 Isolation of mutants, printed p. 1007 / PDF p. 2, sentences describing hydrolysate preparation and the shake flash (250 ml).",
+      "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git."
+    },
+    {
+      "reference": "https://doi.org/10.1631/jzus.B1400132",
+      "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+      "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+      "claim": "The production flask medium has 166.2 g/L sugar and 5 g/L soybean cake. Section 2.2 prepares corn meals at 0.25 g/ml with α-amylase at 95–98 °C for 30 min in a separate 10-L hydrolysis apparatus; filtered hydrolysate starts atpH5.15 and flask medium is autoclaved 115 °C for 30 min. The preliminary screening agar contains 200 g/L potato juice, 20 g/L sucrose, 20 g/L agar and 0.2 g/L bromocresol green. These preparation quantities do not define culture fills or an additional quantified production culture.",
+      "locator": "Section 2.2 Isolation of mutants p 1007/PDF 2; Figure 1 caption p 1008/PDF 3."
+    },
+    {
+      "reference": "https://doi.org/10.1631/jzus.B1400132",
+      "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+      "claim": "Section 2.4 measures citric-acid concentration in culture filtrate by sodium-hydroxide titration using phenolphthalein. The selected g/L concentrations are empirical assay results, retained as OBSERVED. The article does not print the titration-to-concentration formula or a separate filtrate-sampling protocol for each retained culture. Its separately described 5 ml broth aliquot is for dry-cell-mass determination and is not a culture fill or the specified citric-acid titration aliquot.",
+      "locator": "Section 2.4 Analytical methods, printed p. 1007 / PDF p. 2, first and dry-cell-mass sentences; selected concentration prose in Sections 3.1 and 3.2, printed pp. 1007–1008.",
+      "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git."
+    },
+    {
+      "reference": "https://doi.org/10.1631/jzus.B1400132",
+      "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+      "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git.",
+      "claim": "Section 2.4 determines dry cell mass from mycelium in a 5 ml analytical broth aliquot centrifuged at 4000 r/min for 5 min, washed thoroughly and dried to constant weight. Section 3.1 assigns dry biomass 31.62±0.31 g/L to H4002 and 32.17±1.49 g/L to XHW3, separately from 34.62±0.71 g/L for the parent. Figure 1 caption provides 89 h, 36.8±0.4 °C, initial pH5.15 and mean±SD, n=3 or 4; it does not choose a strain-specific n.",
+      "locator": "Section 2.4 p 1007/PDF 2; Section 3.1 continuation and actual Figure 1a/caption p 1008/PDF 3."
+    },
+    {
+      "reference": "https://doi.org/10.1631/jzus.B1400132",
+      "title": "Hu et al. (2014). A mutation of Aspergillus niger for hyper-production of citric acid from corn meal hydrolysate in a bioreactor. Journal of Zhejiang University-SCIENCE B 15(11):1006–1010.",
+      "claim": "Section 2.4 says all experiments were repeated two or three times. Figure 1 instead gives mean±SD, n=3 or 4, while Figure 2 gives mean±SD, n=3. These differently scoped statements are retained without choosing a common replicate count or claiming independently defined biological versus analytical replication.",
+      "locator": "Section 2.4, final sentence, printed p. 1007; actual Figure 1 caption, printed p. 1008; actual Figure 2 caption, printed p. 1009.",
+      "source_license": "Copyright Zhejiang University and Springer-Verlag Berlin Heidelberg 2014. The official university journal supplies anonymous full HTML and a public PDF link. No article-specific Creative Commons or open-reuse licence was established; redistribution rights remain unknown. The original is retained outside Git."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-20T12:55:00Z",
+      "curator": "GPT-Rosalind/Codex /root",
+      "action": "CREATE",
+      "summary": "Add source-specific XHW3 flask cultivation evidence",
+      "history_file": "history/records/aspergillus-niger-xhw3-citric-acid-scale-context/2026-12-20T125500Z-gpt-rosalind-codex-root-5c3db6.yaml"
+    }
+  ]
+}
