@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/bacillus-subtilis-atcc-21332-fish-peptone-scale-transfer.yaml",
+    "slug": "bacillus-subtilis-atcc-21332-fish-peptone-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-19T234616Z-codex-researcher-c84303",
+    "timestamp": "2026-12-19T23:46:16Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Create Bacillus subtilis ATCC 21332 fish-peptone scale transfer",
+      "details": "Read the complete thirteen-page Hu2021 OA article and all eight figures, including the four printed Figure 4 biomass cells. Preserve all five bench concentrations, preparation cultures, distinct nominal/working/added-water volumes, source bench-to-batch CMD comparison, study-level unallocated literals, and separate 129 mg/L pilot culture at 24 h from around 274 mg/L collected foam. No graph digitization, new ratio, unit conversion, inferred culture fill or productivity denominator."
+    }
+  ]
+}

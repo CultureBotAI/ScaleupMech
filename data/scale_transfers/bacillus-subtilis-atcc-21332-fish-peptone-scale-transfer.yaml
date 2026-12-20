@@ -1,0 +1,1874 @@
+{
+  "id": "ScaleupMech:bacillus-subtilis-atcc-21332-fish-peptone-scale-transfer",
+  "name": "Bacillus subtilis ATCC 21332 fish-peptone scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Source-reported fish-peptone bench-to-batch cultivation transfer with an explicit CMD comparison, plus a 100 L working-volume pilot culture. Retains all five bench concentrations, preparation stages, exact pilot biomass table cells and distinct culture-sample versus collected-foam surfactin concentrations.",
+  "organism": {
+    "reported_name": "Bacillus subtilis",
+    "strain_label": "ATCC 21332",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/catal11040456",
+        "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+        "claim": "The experimental organism is source-reported Bacillus subtilis ATCC 21332. The collection label is retained as reported; no independent collection authentication or taxonomy mapping is established. Other strains mentioned in the bibliography are not additional experimental subjects.",
+        "locator": "Abstract, PDF p. 1; Introduction final paragraph, p. 2; Methods 3.1, pp. 7–8",
+        "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Hu et al. cultivated source-reported Bacillus subtilis ATCC 21332 on fish-waste hydrolysate across a five-concentration bench experiment, a 7 L working-volume batch reactor and a 100 L working-volume pilot reactor. Maintenance and seed cultures are preparation stages. The bench label 20 mL coexists with Methods wording for Twenty milliliters of added water in a nominal 50 mL flask. The source explicitly compares bench and batch CMD; the batch/pilot trend comparison remains qualitative because CMD and HPLC concentration differ. Foam is a sample fraction from the pilot cultivation. Discussion 2.2 reports study-level surface tension 29.4 mN/m and CMD 60.7 without an explicit arm/time assignment; both exact literals are retained here without creating a pooled culture or assigning a graph-derived condition. Hydrolysis, extraction and analytical volumes are not added to cultivation volumes; no unit-operation or TEA model is imported.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/catal11040456",
+        "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+        "claim": "The experimental organism is source-reported Bacillus subtilis ATCC 21332. The collection label is retained as reported; no independent collection authentication or taxonomy mapping is established. Other strains mentioned in the bibliography are not additional experimental subjects.",
+        "locator": "Abstract, PDF p. 1; Introduction final paragraph, p. 2; Methods 3.1, pp. 7–8",
+        "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+      },
+      {
+        "reference": "https://doi.org/10.3390/catal11040456",
+        "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+        "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+        "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+        "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+      },
+      {
+        "reference": "https://doi.org/10.3390/catal11040456",
+        "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+        "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+        "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+        "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+      },
+      {
+        "reference": "https://doi.org/10.3390/catal11040456",
+        "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+        "claim": "The authors explicitly compare bench and batch conditions: surface tension is similar, while critical micelle dilution decreases from around 60 to 50. The comparison concerns the selected bench medium and the subsequent 7 L working-volume culture. Discussion also says that generally a ventilation volume of 1 vvm is provided under a batch-scale condition; this contextual wording is not silently strengthened into a numerical Methods setpoint. Operating conditions and observation durations differ, precluding an isolated scale-only causal interpretation.",
+        "locator": "Results and Discussion 2.3, PDF pp. 4–5; Figures 2–3; Methods 3.3–3.4, p. 9",
+        "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+      },
+      {
+        "reference": "https://doi.org/10.3390/catal11040456",
+        "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+        "claim": "The authors describe similar surface-tension and biosurfactant-content trends in batch and pilot cultivations. The plotted batch content proxy is critical micelle dilution, whereas the pilot surfactin concentration is quantified by HPLC. The source does not supply a matched numerical batch-to-pilot mass-titer pair or an equivalence test.",
+        "locator": "Results 2.3–2.4 and Figures 3–4, PDF pp. 5–6; Methods 3.3–3.6, pp. 9–11",
+        "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+      },
+      {
+        "reference": "https://doi.org/10.3390/catal11040456",
+        "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+        "claim": "Results reports surfactin around 274 mg/L in foam collected in the recovery tank and says the concentration was doubled relative to the sample collected at 24 h. Foam collection time is not separately specified. This source-reported comparison is retained without recomputing 274/129, inventing a fold value, or treating the recovery tank as an additional culture.",
+        "locator": "Results 2.4, PDF p. 6, opening continuation paragraph above Figure 4",
+        "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+      },
+      {
+        "reference": "https://doi.org/10.3390/catal11040456",
+        "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+        "claim": "The Discussion reports surface tension 29.4 mN/m and critical micelle dilution 60.7 for this study. It does not explicitly allocate these precise literals to one bench concentration and sampling time. They remain study-scoped statements rather than an invented pooled culture or a graph-inferred arm assignment.",
+        "locator": "Results and Discussion 2.2, PDF p. 4, paragraph comparing the study with literature",
+        "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+      },
+      {
+        "reference": "https://doi.org/10.3390/catal11040456",
+        "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+        "claim": "Fish waste is enzymatically hydrolyzed to prepare the substrate. The 1000 mL flask, 200 g fish and 200 mL water refer to non-cultivation hydrolysis. Reported around 44.2% hydrolysis, 89% drying weight loss and 22.96% conversion are substrate-processing outcomes, not microbial yields. Hydrolysis pH 7 and extraction pH 2.0 are not culture pH. Results describes drying over 3–4 days while Methods says 3 days. Figure 1 amino-acid composition and Figure 6 hydrolysis diagram remain substrate context; no graph values or process flowsheet payload is imported.",
+        "locator": "Results 2.1 and Figure 1, PDF pp. 2–3; Methods 3.2 and Figure 6, p. 8; Methods 3.6, pp. 10–11",
+        "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "maintenance",
+      "name": "Nutrient-medium maintenance and activation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Nutrient agar or broth at 30 °C; solid-medium/Petri-dish activation for 24 h at 30 °C before colony transfer. Storage at −80 °C is a separate preservation step. No production endpoint is reported.",
+      "volumes": [],
+      "medium": {
+        "summary": "Nutrient agar or nutrient broth; no reconstructed commercial formulation.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The organism was maintained or activated on nutrient agar or nutrient broth at 30 °C. Methods describes solid medium in a Petri dish incubated for 24 h at 30 °C before colony transfer. Storage at −80 °C is preservation, not a cultivation temperature. No absolute volume is supplied for this preparation.",
+            "locator": "Methods 3.1 and 3.3, PDF pp. 7–9",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "strain_context": {
+        "summary": "Source-reported Bacillus subtilis ATCC 21332; no independent authentication or taxon mapping.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The experimental organism is source-reported Bacillus subtilis ATCC 21332. The collection label is retained as reported; no independent collection authentication or taxonomy mapping is established. Other strains mentioned in the bibliography are not additional experimental subjects.",
+            "locator": "Abstract, PDF p. 1; Introduction final paragraph, p. 2; Methods 3.1, pp. 7–8",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The organism was maintained or activated on nutrient agar or nutrient broth at 30 °C. Methods describes solid medium in a Petri dish incubated for 24 h at 30 °C before colony transfer. Storage at −80 °C is preservation, not a cultivation temperature. No absolute volume is supplied for this preparation.",
+          "locator": "Methods 3.1 and 3.3, PDF pp. 7–9",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        }
+      ]
+    },
+    {
+      "condition_id": "seed",
+      "name": "Erlenmeyer seed culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Single-colony inoculation after medium sterilization at 121 °C for 20 min; 120 rpm, 30 °C and 24 h. The common inoculum is 2% (v/v); no absolute volume is calculated.",
+      "volumes": [],
+      "medium": {
+        "summary": "NaCl 5 g/L, protease peptone 5 g/L, beef extract 3 g/L and distilled water.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Seed medium contains NaCl 5 g/L, protease peptone 5 g/L and beef extract 3 g/L in distilled water. It is sterilized at 121 °C for 20 min. A single colony is transferred to an Erlenmeyer flask and incubated at 120 rpm and 30 °C for 24 h. Seed vessel and culture volumes are not stated. Methods 3.3 specifies 2% (v/v) inoculum for all experiments; this does not establish an absolute inoculum volume.",
+            "locator": "Methods 3.3, PDF pp. 8–9",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "strain_context": {
+        "summary": "Source-reported Bacillus subtilis ATCC 21332; no independent authentication or taxon mapping.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The experimental organism is source-reported Bacillus subtilis ATCC 21332. The collection label is retained as reported; no independent collection authentication or taxonomy mapping is established. Other strains mentioned in the bibliography are not additional experimental subjects.",
+            "locator": "Abstract, PDF p. 1; Introduction final paragraph, p. 2; Methods 3.1, pp. 7–8",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Seed medium contains NaCl 5 g/L, protease peptone 5 g/L and beef extract 3 g/L in distilled water. It is sterilized at 121 °C for 20 min. A single colony is transferred to an Erlenmeyer flask and incubated at 120 rpm and 30 °C for 24 h. Seed vessel and culture volumes are not stated. Methods 3.3 specifies 2% (v/v) inoculum for all experiments; this does not establish an absolute inoculum volume.",
+          "locator": "Methods 3.3, PDF pp. 8–9",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        }
+      ]
+    },
+    {
+      "condition_id": "bench-20",
+      "name": "20 g/L fish-peptone bench flask",
+      "kind": "OBSERVED_CULTURE",
+      "description": "50 mL Erlenmeyer flask with the source-described Twenty milliliters of added distilled water; heading calls the bench scale 20 mL. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Three parallel runs per concentration and triplicate evaluations are distinct statements. No total culture-fill volume, pH setpoint or quantitative error statistic is inferred.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Erlenmeyer flask",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "mL",
+            "basis": "Nominal Erlenmeyer flask capacity, separate from added water and culture fill.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/catal11040456",
+                "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+                "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+                "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+                "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "Added distilled water",
+          "quantity": {
+            "reported_value": "Twenty milliliters",
+            "qualifier": "REPORTED",
+            "value": 20,
+            "unit": "milliliters",
+            "basis": "Methods 3.3 literal added-water amount. Numeric 20 transcribes the spelled number; the water portion is not an explicitly measured total working or final culture volume. The heading separately says 20 mL.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/catal11040456",
+                "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+                "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+                "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+                "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Fish peptone 20 g/L, FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L; distilled water. Fish-waste red-meat versus fish-head wording remains unresolved.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+            "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+            "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Fish waste is enzymatically hydrolyzed to prepare the substrate. The 1000 mL flask, 200 g fish and 200 mL water refer to non-cultivation hydrolysis. Reported around 44.2% hydrolysis, 89% drying weight loss and 22.96% conversion are substrate-processing outcomes, not microbial yields. Hydrolysis pH 7 and extraction pH 2.0 are not culture pH. Results describes drying over 3–4 days while Methods says 3 days. Figure 1 amino-acid composition and Figure 6 hydrolysis diagram remain substrate context; no graph values or process flowsheet payload is imported.",
+            "locator": "Results 2.1 and Figure 1, PDF pp. 2–3; Methods 3.2 and Figure 6, p. 8; Methods 3.6, pp. 10–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The Abstract calls 274 mg/L the highest productivity and Conclusions calls it productivity in fish-waste-based fermentation medium, whereas Results explicitly assigns around 274 mg/L to collected foam. No time denominator is given. The substrate is called tuna red meat waste but Results 2.1 also says tuna fish head hydrolysate. Section 2.2 uses batch-scale wording within the bench concentration experiment. These wording tensions are retained without replacing the 129 mg/L pilot-culture endpoint or reassigning the bench cultures to the 7 L reactor.",
+            "locator": "Abstract, PDF p. 1; Results 2.1–2.2, pp. 2–4; Results 2.4, pp. 5–6; Conclusions 4, p. 11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "strain_context": {
+        "summary": "Source-reported Bacillus subtilis ATCC 21332; no independent authentication or taxon mapping.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The experimental organism is source-reported Bacillus subtilis ATCC 21332. The collection label is retained as reported; no independent collection authentication or taxonomy mapping is established. Other strains mentioned in the bibliography are not additional experimental subjects.",
+            "locator": "Abstract, PDF p. 1; Introduction final paragraph, p. 2; Methods 3.1, pp. 7–8",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+          "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+          "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Fish waste is enzymatically hydrolyzed to prepare the substrate. The 1000 mL flask, 200 g fish and 200 mL water refer to non-cultivation hydrolysis. Reported around 44.2% hydrolysis, 89% drying weight loss and 22.96% conversion are substrate-processing outcomes, not microbial yields. Hydrolysis pH 7 and extraction pH 2.0 are not culture pH. Results describes drying over 3–4 days while Methods says 3 days. Figure 1 amino-acid composition and Figure 6 hydrolysis diagram remain substrate context; no graph values or process flowsheet payload is imported.",
+          "locator": "Results 2.1 and Figure 1, PDF pp. 2–3; Methods 3.2 and Figure 6, p. 8; Methods 3.6, pp. 10–11",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The Abstract calls 274 mg/L the highest productivity and Conclusions calls it productivity in fish-waste-based fermentation medium, whereas Results explicitly assigns around 274 mg/L to collected foam. No time denominator is given. The substrate is called tuna red meat waste but Results 2.1 also says tuna fish head hydrolysate. Section 2.2 uses batch-scale wording within the bench concentration experiment. These wording tensions are retained without replacing the 129 mg/L pilot-culture endpoint or reassigning the bench cultures to the 7 L reactor.",
+          "locator": "Abstract, PDF p. 1; Results 2.1–2.2, pp. 2–4; Results 2.4, pp. 5–6; Conclusions 4, p. 11",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        }
+      ]
+    },
+    {
+      "condition_id": "bench-30",
+      "name": "30 g/L fish-peptone bench flask",
+      "kind": "OBSERVED_CULTURE",
+      "description": "50 mL Erlenmeyer flask with the source-described Twenty milliliters of added distilled water; heading calls the bench scale 20 mL. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Three parallel runs per concentration and triplicate evaluations are distinct statements. No total culture-fill volume, pH setpoint or quantitative error statistic is inferred.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Erlenmeyer flask",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "mL",
+            "basis": "Nominal Erlenmeyer flask capacity, separate from added water and culture fill.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/catal11040456",
+                "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+                "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+                "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+                "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "Added distilled water",
+          "quantity": {
+            "reported_value": "Twenty milliliters",
+            "qualifier": "REPORTED",
+            "value": 20,
+            "unit": "milliliters",
+            "basis": "Methods 3.3 literal added-water amount. Numeric 20 transcribes the spelled number; the water portion is not an explicitly measured total working or final culture volume. The heading separately says 20 mL.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/catal11040456",
+                "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+                "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+                "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+                "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Fish peptone 30 g/L, FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L; distilled water. Fish-waste red-meat versus fish-head wording remains unresolved.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+            "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+            "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Fish waste is enzymatically hydrolyzed to prepare the substrate. The 1000 mL flask, 200 g fish and 200 mL water refer to non-cultivation hydrolysis. Reported around 44.2% hydrolysis, 89% drying weight loss and 22.96% conversion are substrate-processing outcomes, not microbial yields. Hydrolysis pH 7 and extraction pH 2.0 are not culture pH. Results describes drying over 3–4 days while Methods says 3 days. Figure 1 amino-acid composition and Figure 6 hydrolysis diagram remain substrate context; no graph values or process flowsheet payload is imported.",
+            "locator": "Results 2.1 and Figure 1, PDF pp. 2–3; Methods 3.2 and Figure 6, p. 8; Methods 3.6, pp. 10–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The Abstract calls 274 mg/L the highest productivity and Conclusions calls it productivity in fish-waste-based fermentation medium, whereas Results explicitly assigns around 274 mg/L to collected foam. No time denominator is given. The substrate is called tuna red meat waste but Results 2.1 also says tuna fish head hydrolysate. Section 2.2 uses batch-scale wording within the bench concentration experiment. These wording tensions are retained without replacing the 129 mg/L pilot-culture endpoint or reassigning the bench cultures to the 7 L reactor.",
+            "locator": "Abstract, PDF p. 1; Results 2.1–2.2, pp. 2–4; Results 2.4, pp. 5–6; Conclusions 4, p. 11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "strain_context": {
+        "summary": "Source-reported Bacillus subtilis ATCC 21332; no independent authentication or taxon mapping.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The experimental organism is source-reported Bacillus subtilis ATCC 21332. The collection label is retained as reported; no independent collection authentication or taxonomy mapping is established. Other strains mentioned in the bibliography are not additional experimental subjects.",
+            "locator": "Abstract, PDF p. 1; Introduction final paragraph, p. 2; Methods 3.1, pp. 7–8",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+          "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+          "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Fish waste is enzymatically hydrolyzed to prepare the substrate. The 1000 mL flask, 200 g fish and 200 mL water refer to non-cultivation hydrolysis. Reported around 44.2% hydrolysis, 89% drying weight loss and 22.96% conversion are substrate-processing outcomes, not microbial yields. Hydrolysis pH 7 and extraction pH 2.0 are not culture pH. Results describes drying over 3–4 days while Methods says 3 days. Figure 1 amino-acid composition and Figure 6 hydrolysis diagram remain substrate context; no graph values or process flowsheet payload is imported.",
+          "locator": "Results 2.1 and Figure 1, PDF pp. 2–3; Methods 3.2 and Figure 6, p. 8; Methods 3.6, pp. 10–11",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The Abstract calls 274 mg/L the highest productivity and Conclusions calls it productivity in fish-waste-based fermentation medium, whereas Results explicitly assigns around 274 mg/L to collected foam. No time denominator is given. The substrate is called tuna red meat waste but Results 2.1 also says tuna fish head hydrolysate. Section 2.2 uses batch-scale wording within the bench concentration experiment. These wording tensions are retained without replacing the 129 mg/L pilot-culture endpoint or reassigning the bench cultures to the 7 L reactor.",
+          "locator": "Abstract, PDF p. 1; Results 2.1–2.2, pp. 2–4; Results 2.4, pp. 5–6; Conclusions 4, p. 11",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        }
+      ]
+    },
+    {
+      "condition_id": "bench-40",
+      "name": "40 g/L fish-peptone bench flask",
+      "kind": "OBSERVED_CULTURE",
+      "description": "50 mL Erlenmeyer flask with the source-described Twenty milliliters of added distilled water; heading calls the bench scale 20 mL. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Three parallel runs per concentration and triplicate evaluations are distinct statements. No total culture-fill volume, pH setpoint or quantitative error statistic is inferred.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Erlenmeyer flask",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "mL",
+            "basis": "Nominal Erlenmeyer flask capacity, separate from added water and culture fill.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/catal11040456",
+                "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+                "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+                "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+                "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "Added distilled water",
+          "quantity": {
+            "reported_value": "Twenty milliliters",
+            "qualifier": "REPORTED",
+            "value": 20,
+            "unit": "milliliters",
+            "basis": "Methods 3.3 literal added-water amount. Numeric 20 transcribes the spelled number; the water portion is not an explicitly measured total working or final culture volume. The heading separately says 20 mL.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/catal11040456",
+                "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+                "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+                "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+                "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Fish peptone 40 g/L, FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L; distilled water. Fish-waste red-meat versus fish-head wording remains unresolved.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+            "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+            "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Fish waste is enzymatically hydrolyzed to prepare the substrate. The 1000 mL flask, 200 g fish and 200 mL water refer to non-cultivation hydrolysis. Reported around 44.2% hydrolysis, 89% drying weight loss and 22.96% conversion are substrate-processing outcomes, not microbial yields. Hydrolysis pH 7 and extraction pH 2.0 are not culture pH. Results describes drying over 3–4 days while Methods says 3 days. Figure 1 amino-acid composition and Figure 6 hydrolysis diagram remain substrate context; no graph values or process flowsheet payload is imported.",
+            "locator": "Results 2.1 and Figure 1, PDF pp. 2–3; Methods 3.2 and Figure 6, p. 8; Methods 3.6, pp. 10–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The Abstract calls 274 mg/L the highest productivity and Conclusions calls it productivity in fish-waste-based fermentation medium, whereas Results explicitly assigns around 274 mg/L to collected foam. No time denominator is given. The substrate is called tuna red meat waste but Results 2.1 also says tuna fish head hydrolysate. Section 2.2 uses batch-scale wording within the bench concentration experiment. These wording tensions are retained without replacing the 129 mg/L pilot-culture endpoint or reassigning the bench cultures to the 7 L reactor.",
+            "locator": "Abstract, PDF p. 1; Results 2.1–2.2, pp. 2–4; Results 2.4, pp. 5–6; Conclusions 4, p. 11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "strain_context": {
+        "summary": "Source-reported Bacillus subtilis ATCC 21332; no independent authentication or taxon mapping.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The experimental organism is source-reported Bacillus subtilis ATCC 21332. The collection label is retained as reported; no independent collection authentication or taxonomy mapping is established. Other strains mentioned in the bibliography are not additional experimental subjects.",
+            "locator": "Abstract, PDF p. 1; Introduction final paragraph, p. 2; Methods 3.1, pp. 7–8",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+          "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+          "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Fish waste is enzymatically hydrolyzed to prepare the substrate. The 1000 mL flask, 200 g fish and 200 mL water refer to non-cultivation hydrolysis. Reported around 44.2% hydrolysis, 89% drying weight loss and 22.96% conversion are substrate-processing outcomes, not microbial yields. Hydrolysis pH 7 and extraction pH 2.0 are not culture pH. Results describes drying over 3–4 days while Methods says 3 days. Figure 1 amino-acid composition and Figure 6 hydrolysis diagram remain substrate context; no graph values or process flowsheet payload is imported.",
+          "locator": "Results 2.1 and Figure 1, PDF pp. 2–3; Methods 3.2 and Figure 6, p. 8; Methods 3.6, pp. 10–11",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The Abstract calls 274 mg/L the highest productivity and Conclusions calls it productivity in fish-waste-based fermentation medium, whereas Results explicitly assigns around 274 mg/L to collected foam. No time denominator is given. The substrate is called tuna red meat waste but Results 2.1 also says tuna fish head hydrolysate. Section 2.2 uses batch-scale wording within the bench concentration experiment. These wording tensions are retained without replacing the 129 mg/L pilot-culture endpoint or reassigning the bench cultures to the 7 L reactor.",
+          "locator": "Abstract, PDF p. 1; Results 2.1–2.2, pp. 2–4; Results 2.4, pp. 5–6; Conclusions 4, p. 11",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        }
+      ]
+    },
+    {
+      "condition_id": "bench-50",
+      "name": "50 g/L fish-peptone bench flask",
+      "kind": "OBSERVED_CULTURE",
+      "description": "50 mL Erlenmeyer flask with the source-described Twenty milliliters of added distilled water; heading calls the bench scale 20 mL. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Three parallel runs per concentration and triplicate evaluations are distinct statements. No total culture-fill volume, pH setpoint or quantitative error statistic is inferred.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Erlenmeyer flask",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "mL",
+            "basis": "Nominal Erlenmeyer flask capacity, separate from added water and culture fill.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/catal11040456",
+                "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+                "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+                "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+                "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "Added distilled water",
+          "quantity": {
+            "reported_value": "Twenty milliliters",
+            "qualifier": "REPORTED",
+            "value": 20,
+            "unit": "milliliters",
+            "basis": "Methods 3.3 literal added-water amount. Numeric 20 transcribes the spelled number; the water portion is not an explicitly measured total working or final culture volume. The heading separately says 20 mL.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/catal11040456",
+                "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+                "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+                "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+                "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Fish peptone 50 g/L, FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L; distilled water. Fish-waste red-meat versus fish-head wording remains unresolved.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+            "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+            "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Fish waste is enzymatically hydrolyzed to prepare the substrate. The 1000 mL flask, 200 g fish and 200 mL water refer to non-cultivation hydrolysis. Reported around 44.2% hydrolysis, 89% drying weight loss and 22.96% conversion are substrate-processing outcomes, not microbial yields. Hydrolysis pH 7 and extraction pH 2.0 are not culture pH. Results describes drying over 3–4 days while Methods says 3 days. Figure 1 amino-acid composition and Figure 6 hydrolysis diagram remain substrate context; no graph values or process flowsheet payload is imported.",
+            "locator": "Results 2.1 and Figure 1, PDF pp. 2–3; Methods 3.2 and Figure 6, p. 8; Methods 3.6, pp. 10–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The Abstract calls 274 mg/L the highest productivity and Conclusions calls it productivity in fish-waste-based fermentation medium, whereas Results explicitly assigns around 274 mg/L to collected foam. No time denominator is given. The substrate is called tuna red meat waste but Results 2.1 also says tuna fish head hydrolysate. Section 2.2 uses batch-scale wording within the bench concentration experiment. These wording tensions are retained without replacing the 129 mg/L pilot-culture endpoint or reassigning the bench cultures to the 7 L reactor.",
+            "locator": "Abstract, PDF p. 1; Results 2.1–2.2, pp. 2–4; Results 2.4, pp. 5–6; Conclusions 4, p. 11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "strain_context": {
+        "summary": "Source-reported Bacillus subtilis ATCC 21332; no independent authentication or taxon mapping.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The experimental organism is source-reported Bacillus subtilis ATCC 21332. The collection label is retained as reported; no independent collection authentication or taxonomy mapping is established. Other strains mentioned in the bibliography are not additional experimental subjects.",
+            "locator": "Abstract, PDF p. 1; Introduction final paragraph, p. 2; Methods 3.1, pp. 7–8",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+          "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+          "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Fish waste is enzymatically hydrolyzed to prepare the substrate. The 1000 mL flask, 200 g fish and 200 mL water refer to non-cultivation hydrolysis. Reported around 44.2% hydrolysis, 89% drying weight loss and 22.96% conversion are substrate-processing outcomes, not microbial yields. Hydrolysis pH 7 and extraction pH 2.0 are not culture pH. Results describes drying over 3–4 days while Methods says 3 days. Figure 1 amino-acid composition and Figure 6 hydrolysis diagram remain substrate context; no graph values or process flowsheet payload is imported.",
+          "locator": "Results 2.1 and Figure 1, PDF pp. 2–3; Methods 3.2 and Figure 6, p. 8; Methods 3.6, pp. 10–11",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The Abstract calls 274 mg/L the highest productivity and Conclusions calls it productivity in fish-waste-based fermentation medium, whereas Results explicitly assigns around 274 mg/L to collected foam. No time denominator is given. The substrate is called tuna red meat waste but Results 2.1 also says tuna fish head hydrolysate. Section 2.2 uses batch-scale wording within the bench concentration experiment. These wording tensions are retained without replacing the 129 mg/L pilot-culture endpoint or reassigning the bench cultures to the 7 L reactor.",
+          "locator": "Abstract, PDF p. 1; Results 2.1–2.2, pp. 2–4; Results 2.4, pp. 5–6; Conclusions 4, p. 11",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        }
+      ]
+    },
+    {
+      "condition_id": "bench-60",
+      "name": "60 g/L fish-peptone bench flask",
+      "kind": "OBSERVED_CULTURE",
+      "description": "50 mL Erlenmeyer flask with the source-described Twenty milliliters of added distilled water; heading calls the bench scale 20 mL. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Three parallel runs per concentration and triplicate evaluations are distinct statements. No total culture-fill volume, pH setpoint or quantitative error statistic is inferred.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Erlenmeyer flask",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "mL",
+            "basis": "Nominal Erlenmeyer flask capacity, separate from added water and culture fill.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/catal11040456",
+                "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+                "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+                "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+                "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "Added distilled water",
+          "quantity": {
+            "reported_value": "Twenty milliliters",
+            "qualifier": "REPORTED",
+            "value": 20,
+            "unit": "milliliters",
+            "basis": "Methods 3.3 literal added-water amount. Numeric 20 transcribes the spelled number; the water portion is not an explicitly measured total working or final culture volume. The heading separately says 20 mL.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/catal11040456",
+                "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+                "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+                "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+                "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Fish peptone 60 g/L, FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L; distilled water. Fish-waste red-meat versus fish-head wording remains unresolved.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+            "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+            "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Fish waste is enzymatically hydrolyzed to prepare the substrate. The 1000 mL flask, 200 g fish and 200 mL water refer to non-cultivation hydrolysis. Reported around 44.2% hydrolysis, 89% drying weight loss and 22.96% conversion are substrate-processing outcomes, not microbial yields. Hydrolysis pH 7 and extraction pH 2.0 are not culture pH. Results describes drying over 3–4 days while Methods says 3 days. Figure 1 amino-acid composition and Figure 6 hydrolysis diagram remain substrate context; no graph values or process flowsheet payload is imported.",
+            "locator": "Results 2.1 and Figure 1, PDF pp. 2–3; Methods 3.2 and Figure 6, p. 8; Methods 3.6, pp. 10–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The Abstract calls 274 mg/L the highest productivity and Conclusions calls it productivity in fish-waste-based fermentation medium, whereas Results explicitly assigns around 274 mg/L to collected foam. No time denominator is given. The substrate is called tuna red meat waste but Results 2.1 also says tuna fish head hydrolysate. Section 2.2 uses batch-scale wording within the bench concentration experiment. These wording tensions are retained without replacing the 129 mg/L pilot-culture endpoint or reassigning the bench cultures to the 7 L reactor.",
+            "locator": "Abstract, PDF p. 1; Results 2.1–2.2, pp. 2–4; Results 2.4, pp. 5–6; Conclusions 4, p. 11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "strain_context": {
+        "summary": "Source-reported Bacillus subtilis ATCC 21332; no independent authentication or taxon mapping.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The experimental organism is source-reported Bacillus subtilis ATCC 21332. The collection label is retained as reported; no independent collection authentication or taxonomy mapping is established. Other strains mentioned in the bibliography are not additional experimental subjects.",
+            "locator": "Abstract, PDF p. 1; Introduction final paragraph, p. 2; Methods 3.1, pp. 7–8",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+          "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+          "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Fish waste is enzymatically hydrolyzed to prepare the substrate. The 1000 mL flask, 200 g fish and 200 mL water refer to non-cultivation hydrolysis. Reported around 44.2% hydrolysis, 89% drying weight loss and 22.96% conversion are substrate-processing outcomes, not microbial yields. Hydrolysis pH 7 and extraction pH 2.0 are not culture pH. Results describes drying over 3–4 days while Methods says 3 days. Figure 1 amino-acid composition and Figure 6 hydrolysis diagram remain substrate context; no graph values or process flowsheet payload is imported.",
+          "locator": "Results 2.1 and Figure 1, PDF pp. 2–3; Methods 3.2 and Figure 6, p. 8; Methods 3.6, pp. 10–11",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The Abstract calls 274 mg/L the highest productivity and Conclusions calls it productivity in fish-waste-based fermentation medium, whereas Results explicitly assigns around 274 mg/L to collected foam. No time denominator is given. The substrate is called tuna red meat waste but Results 2.1 also says tuna fish head hydrolysate. Section 2.2 uses batch-scale wording within the bench concentration experiment. These wording tensions are retained without replacing the 129 mg/L pilot-culture endpoint or reassigning the bench cultures to the 7 L reactor.",
+          "locator": "Abstract, PDF p. 1; Results 2.1–2.2, pp. 2–4; Results 2.4, pp. 5–6; Conclusions 4, p. 11",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        }
+      ]
+    },
+    {
+      "condition_id": "batch-7l",
+      "name": "BioFlo 120 batch culture at 7 L working volume",
+      "kind": "OBSERVED_CULTURE",
+      "description": "14 L total vessel and 7 L working volume. Sterilization 121 °C for 20 min; 2% inoculum, with (v/v) basis in the common Methods. Setpoints: 30 °C, dissolved oxygen 50% with reference basis unspecified, 120 rpm. Air pump supplies gas; Methods gives no numerical flow setting. Discussion separately says generally 1 vvm under a batch-scale condition. Foamdoctor F2875 added after foaming, dose unreported. Samples every 4 h before 24 h, then every 12 h through the fourth day; two parallel samples per time and triplicate evaluations do not establish reactor biological N. Source describes rapid 12–24 h changes, stable ST/CMD after 36 h and maximum concentration between 24–36 h, then selects 48 h for pilot work. No culture pH setpoint is supplied.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "BioFlo 120 reactor",
+          "quantity": {
+            "reported_value": "14",
+            "qualifier": "REPORTED",
+            "value": 14,
+            "unit": "L",
+            "basis": "Source total vessel volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/catal11040456",
+                "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+                "claim": "A BioFlo 120 reactor has 14 L total volume and 7 L working volume. Optimized fish peptone and manganese follow the bench experiments; Results 2.2 selects 20 g/L fish peptone. The medium includes FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L, sterilized at 121 °C for 20 min, with 2% inoculum. Setpoints are 30 °C, dissolved oxygen 50% and stirring 120 rpm. The oxygen percentage reference is not defined. An air pump supplies gas; Methods supplies no numerical batch gas-flow setting. Foamdoctor F2875 is added after foaming, without a stated dose. A pH sensor is not evidence of a reported pH setpoint.",
+                "locator": "Methods 3.4 and Figure 7, PDF p. 9; selected medium in Results 2.2, pp. 3–4",
+                "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "component": "BioFlo 120 reactor",
+          "quantity": {
+            "reported_value": "7",
+            "qualifier": "REPORTED",
+            "value": 7,
+            "unit": "L",
+            "basis": "Source explicitly stated working volume; not final broth or a sum of other components.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/catal11040456",
+                "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+                "claim": "A BioFlo 120 reactor has 14 L total volume and 7 L working volume. Optimized fish peptone and manganese follow the bench experiments; Results 2.2 selects 20 g/L fish peptone. The medium includes FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L, sterilized at 121 °C for 20 min, with 2% inoculum. Setpoints are 30 °C, dissolved oxygen 50% and stirring 120 rpm. The oxygen percentage reference is not defined. An air pump supplies gas; Methods supplies no numerical batch gas-flow setting. Foamdoctor F2875 is added after foaming, without a stated dose. A pH sensor is not evidence of a reported pH setpoint.",
+                "locator": "Methods 3.4 and Figure 7, PDF p. 9; selected medium in Results 2.2, pp. 3–4",
+                "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Optimized fish peptone from the preceding bench selection, 20 g/L in Results 2.2; FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. The selected recipe link is explicit across Results 2.2 and Methods 3.4.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "A BioFlo 120 reactor has 14 L total volume and 7 L working volume. Optimized fish peptone and manganese follow the bench experiments; Results 2.2 selects 20 g/L fish peptone. The medium includes FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L, sterilized at 121 °C for 20 min, with 2% inoculum. Setpoints are 30 °C, dissolved oxygen 50% and stirring 120 rpm. The oxygen percentage reference is not defined. An air pump supplies gas; Methods supplies no numerical batch gas-flow setting. Foamdoctor F2875 is added after foaming, without a stated dose. A pH sensor is not evidence of a reported pH setpoint.",
+            "locator": "Methods 3.4 and Figure 7, PDF p. 9; selected medium in Results 2.2, pp. 3–4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Batch samples are taken every 4 h before 24 h and every 12 h thereafter through the fourth day. Each time has two parallel samples with triplicate evaluations, not a separately stated biological reactor count. Figure 3 labels 0, 12, 24, 36, 48, 60, 72, 84 and 96 h. Prose describes rapid changes during 12–24 h, stable surface tension and critical micelle dilution after 36 h, maximal concentration during 24–36 h, and selection of 48 h for subsequent pilot work. No graph heights are transcribed as exact observations.",
+            "locator": "Methods 3.4, PDF p. 9; Results 2.3 opening paragraph, p. 4; Figure 3, p. 5",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+            "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The authors explicitly compare bench and batch conditions: surface tension is similar, while critical micelle dilution decreases from around 60 to 50. The comparison concerns the selected bench medium and the subsequent 7 L working-volume culture. Discussion also says that generally a ventilation volume of 1 vvm is provided under a batch-scale condition; this contextual wording is not silently strengthened into a numerical Methods setpoint. Operating conditions and observation durations differ, precluding an isolated scale-only causal interpretation.",
+            "locator": "Results and Discussion 2.3, PDF pp. 4–5; Figures 2–3; Methods 3.3–3.4, p. 9",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Seed medium contains NaCl 5 g/L, protease peptone 5 g/L and beef extract 3 g/L in distilled water. It is sterilized at 121 °C for 20 min. A single colony is transferred to an Erlenmeyer flask and incubated at 120 rpm and 30 °C for 24 h. Seed vessel and culture volumes are not stated. Methods 3.3 specifies 2% (v/v) inoculum for all experiments; this does not establish an absolute inoculum volume.",
+            "locator": "Methods 3.3, PDF pp. 8–9",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "strain_context": {
+        "summary": "Source-reported Bacillus subtilis ATCC 21332; no independent authentication or taxon mapping.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The experimental organism is source-reported Bacillus subtilis ATCC 21332. The collection label is retained as reported; no independent collection authentication or taxonomy mapping is established. Other strains mentioned in the bibliography are not additional experimental subjects.",
+            "locator": "Abstract, PDF p. 1; Introduction final paragraph, p. 2; Methods 3.1, pp. 7–8",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "A BioFlo 120 reactor has 14 L total volume and 7 L working volume. Optimized fish peptone and manganese follow the bench experiments; Results 2.2 selects 20 g/L fish peptone. The medium includes FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L, sterilized at 121 °C for 20 min, with 2% inoculum. Setpoints are 30 °C, dissolved oxygen 50% and stirring 120 rpm. The oxygen percentage reference is not defined. An air pump supplies gas; Methods supplies no numerical batch gas-flow setting. Foamdoctor F2875 is added after foaming, without a stated dose. A pH sensor is not evidence of a reported pH setpoint.",
+          "locator": "Methods 3.4 and Figure 7, PDF p. 9; selected medium in Results 2.2, pp. 3–4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Batch samples are taken every 4 h before 24 h and every 12 h thereafter through the fourth day. Each time has two parallel samples with triplicate evaluations, not a separately stated biological reactor count. Figure 3 labels 0, 12, 24, 36, 48, 60, 72, 84 and 96 h. Prose describes rapid changes during 12–24 h, stable surface tension and critical micelle dilution after 36 h, maximal concentration during 24–36 h, and selection of 48 h for subsequent pilot work. No graph heights are transcribed as exact observations.",
+          "locator": "Methods 3.4, PDF p. 9; Results 2.3 opening paragraph, p. 4; Figure 3, p. 5",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+          "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The authors explicitly compare bench and batch conditions: surface tension is similar, while critical micelle dilution decreases from around 60 to 50. The comparison concerns the selected bench medium and the subsequent 7 L working-volume culture. Discussion also says that generally a ventilation volume of 1 vvm is provided under a batch-scale condition; this contextual wording is not silently strengthened into a numerical Methods setpoint. Operating conditions and observation durations differ, precluding an isolated scale-only causal interpretation.",
+          "locator": "Results and Discussion 2.3, PDF pp. 4–5; Figures 2–3; Methods 3.3–3.4, p. 9",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Seed medium contains NaCl 5 g/L, protease peptone 5 g/L and beef extract 3 g/L in distilled water. It is sterilized at 121 °C for 20 min. A single colony is transferred to an Erlenmeyer flask and incubated at 120 rpm and 30 °C for 24 h. Seed vessel and culture volumes are not stated. Methods 3.3 specifies 2% (v/v) inoculum for all experiments; this does not establish an absolute inoculum volume.",
+          "locator": "Methods 3.3, PDF pp. 8–9",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        }
+      ]
+    },
+    {
+      "condition_id": "pilot-100l",
+      "name": "Pilot culture at 100 L working volume",
+      "kind": "OBSERVED_CULTURE",
+      "description": "200 L fermentation tank, 100 L working volume. Sterilization 121 °C for 20 min; 2% inoculum, common (v/v) basis; 30 °C, dissolved oxygen 50% with reference basis unspecified, 120 rpm and 1 vvm ventilation. Outlet samples at 0, 10, 24 and 48 h. No pH setpoint or biological reactor N is supplied. Seed and foam-recovery vessels have no reported capacities. Collected foam is a fraction of this cultivation, not another culture. The source says collected-foam surfactin concentration was doubled relative to the sample collected at 24 h. This is a reported comparative calculation in words; no new numeric ratio is computed.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Pilot fermentation tank",
+          "quantity": {
+            "reported_value": "200",
+            "qualifier": "REPORTED",
+            "value": 200,
+            "unit": "L",
+            "basis": "Nominal fermentation-tank capacity; separate seed and recovery vessels are not added.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/catal11040456",
+                "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+                "claim": "The Zhenjiang Dongfang fermentation tank is 200 L with 100 L working volume. Optimized fish peptone and manganese follow the bench experiments, whose selected fish-peptone concentration is 20 g/L; FeSO4 is 5 × 10−4 g/L and MnSO4 0.15 g/L. Medium sterilization is 121 °C for 20 min, with 2% inoculum; the common (v/v) basis is stated in Methods 3.3. Setpoints are 30 °C, dissolved oxygen 50%, stirring 120 rpm and ventilation 1 vvm. Outlet sampling times are 0, 10, 24 and 48 h. Seed and foam-recovery tanks are separate equipment without reported capacities. Pump connections do not establish a fed-batch schedule.",
+                "locator": "Methods 3.5 and Figure 8, PDF p. 10; Results 2.2 selected medium, pp. 3–4; Methods 3.3, p. 9; Results 2.4 recovery-tank paragraph, p. 6",
+                "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "component": "Pilot fermentation tank",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "L",
+            "basis": "Source explicitly stated working volume; no final broth volume inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/catal11040456",
+                "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+                "claim": "The Zhenjiang Dongfang fermentation tank is 200 L with 100 L working volume. Optimized fish peptone and manganese follow the bench experiments, whose selected fish-peptone concentration is 20 g/L; FeSO4 is 5 × 10−4 g/L and MnSO4 0.15 g/L. Medium sterilization is 121 °C for 20 min, with 2% inoculum; the common (v/v) basis is stated in Methods 3.3. Setpoints are 30 °C, dissolved oxygen 50%, stirring 120 rpm and ventilation 1 vvm. Outlet sampling times are 0, 10, 24 and 48 h. Seed and foam-recovery tanks are separate equipment without reported capacities. Pump connections do not establish a fed-batch schedule.",
+                "locator": "Methods 3.5 and Figure 8, PDF p. 10; Results 2.2 selected medium, pp. 3–4; Methods 3.3, p. 9; Results 2.4 recovery-tank paragraph, p. 6",
+                "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Optimized fish peptone from the bench selection, 20 g/L in Results 2.2; FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. No independent pilot medium optimization or feeding schedule is inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The Zhenjiang Dongfang fermentation tank is 200 L with 100 L working volume. Optimized fish peptone and manganese follow the bench experiments, whose selected fish-peptone concentration is 20 g/L; FeSO4 is 5 × 10−4 g/L and MnSO4 0.15 g/L. Medium sterilization is 121 °C for 20 min, with 2% inoculum; the common (v/v) basis is stated in Methods 3.3. Setpoints are 30 °C, dissolved oxygen 50%, stirring 120 rpm and ventilation 1 vvm. Outlet sampling times are 0, 10, 24 and 48 h. Seed and foam-recovery tanks are separate equipment without reported capacities. Pump connections do not establish a fed-batch schedule.",
+            "locator": "Methods 3.5 and Figure 8, PDF p. 10; Results 2.2 selected medium, pp. 3–4; Methods 3.3, p. 9; Results 2.4 recovery-tank paragraph, p. 6",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+            "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results reports the highest surfactin concentration of 129 mg/L in the pilot fermentation sample collected at 24 h. This is distinct from the subsequently discussed collected-foam sample. HPLC is the quantitative assay; no numerical uncertainty is supplied for this prose concentration.",
+            "locator": "Results 2.4, PDF p. 5; Figure 4, p. 6; Methods 3.6, pp. 10–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results reports surfactin around 274 mg/L in foam collected in the recovery tank and says the concentration was doubled relative to the sample collected at 24 h. Foam collection time is not separately specified. This source-reported comparison is retained without recomputing 274/129, inventing a fold value, or treating the recovery tank as an additional culture.",
+            "locator": "Results 2.4, PDF p. 6, opening continuation paragraph above Figure 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The embedded Figure 4 table reports pilot biomass concentration at 0 h as 0.0194 g/L, 10 h as 0.5347 g/L, 24 h as 1.9467 g/L and 48 h as 1.8408 g/L. The inspected article does not identify these values as dry cell weight or specify the biomass assay method. Prose growth phases, including 6–24 h growth and 12–36 h plateau wording, do not add numerical measurement times.",
+            "locator": "Figure 4 embedded table and Results 2.4, PDF pp. 5–6",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Seed medium contains NaCl 5 g/L, protease peptone 5 g/L and beef extract 3 g/L in distilled water. It is sterilized at 121 °C for 20 min. A single colony is transferred to an Erlenmeyer flask and incubated at 120 rpm and 30 °C for 24 h. Seed vessel and culture volumes are not stated. Methods 3.3 specifies 2% (v/v) inoculum for all experiments; this does not establish an absolute inoculum volume.",
+            "locator": "Methods 3.3, PDF pp. 8–9",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "strain_context": {
+        "summary": "Source-reported Bacillus subtilis ATCC 21332; no independent authentication or taxon mapping.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The experimental organism is source-reported Bacillus subtilis ATCC 21332. The collection label is retained as reported; no independent collection authentication or taxonomy mapping is established. Other strains mentioned in the bibliography are not additional experimental subjects.",
+            "locator": "Abstract, PDF p. 1; Introduction final paragraph, p. 2; Methods 3.1, pp. 7–8",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The Zhenjiang Dongfang fermentation tank is 200 L with 100 L working volume. Optimized fish peptone and manganese follow the bench experiments, whose selected fish-peptone concentration is 20 g/L; FeSO4 is 5 × 10−4 g/L and MnSO4 0.15 g/L. Medium sterilization is 121 °C for 20 min, with 2% inoculum; the common (v/v) basis is stated in Methods 3.3. Setpoints are 30 °C, dissolved oxygen 50%, stirring 120 rpm and ventilation 1 vvm. Outlet sampling times are 0, 10, 24 and 48 h. Seed and foam-recovery tanks are separate equipment without reported capacities. Pump connections do not establish a fed-batch schedule.",
+          "locator": "Methods 3.5 and Figure 8, PDF p. 10; Results 2.2 selected medium, pp. 3–4; Methods 3.3, p. 9; Results 2.4 recovery-tank paragraph, p. 6",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+          "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Results reports the highest surfactin concentration of 129 mg/L in the pilot fermentation sample collected at 24 h. This is distinct from the subsequently discussed collected-foam sample. HPLC is the quantitative assay; no numerical uncertainty is supplied for this prose concentration.",
+          "locator": "Results 2.4, PDF p. 5; Figure 4, p. 6; Methods 3.6, pp. 10–11",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Results reports surfactin around 274 mg/L in foam collected in the recovery tank and says the concentration was doubled relative to the sample collected at 24 h. Foam collection time is not separately specified. This source-reported comparison is retained without recomputing 274/129, inventing a fold value, or treating the recovery tank as an additional culture.",
+          "locator": "Results 2.4, PDF p. 6, opening continuation paragraph above Figure 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The embedded Figure 4 table reports pilot biomass concentration at 0 h as 0.0194 g/L, 10 h as 0.5347 g/L, 24 h as 1.9467 g/L and 48 h as 1.8408 g/L. The inspected article does not identify these values as dry cell weight or specify the biomass assay method. Prose growth phases, including 6–24 h growth and 12–36 h plateau wording, do not add numerical measurement times.",
+          "locator": "Figure 4 embedded table and Results 2.4, PDF pp. 5–6",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Seed medium contains NaCl 5 g/L, protease peptone 5 g/L and beef extract 3 g/L in distilled water. It is sterilized at 121 °C for 20 min. A single colony is transferred to an Erlenmeyer flask and incubated at 120 rpm and 30 °C for 24 h. Seed vessel and culture volumes are not stated. Methods 3.3 specifies 2% (v/v) inoculum for all experiments; this does not establish an absolute inoculum volume.",
+          "locator": "Methods 3.3, PDF pp. 8–9",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "bench-20-st",
+      "condition_id": "bench-20",
+      "endpoint": "OTHER",
+      "name": "Surface tension",
+      "quantity": {
+        "reported_value": "around 28",
+        "qualifier": "APPROXIMATE",
+        "value": 28,
+        "unit": "mN/m",
+        "basis": "Source group-level approximate description for all five bench fish-peptone concentrations, retained for this included arm. Not a separately digitized arm-specific mean.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+            "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+            "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Bench supernatant is collected after centrifugation at 8000 g for 10 min. Surface tension uses a Sigma 700 plate method with 20 mL assay liquid in a Petri dish; results average three independent measurements. Critical micelle dilution is the dilution ratio at which surface tension just exceeds 40 mN/m, with triplicate measurement. No unit symbol is printed for critical micelle dilution, and no conversion from this proxy to mass concentration is justified.",
+            "locator": "Methods 3.3 and 3.6, PDF pp. 9–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Bench experiment cultured for seven days; no separate time stamp for this prose estimate. Supernatant ST assay; no numerical error statistic transcribed."
+    },
+    {
+      "measurement_id": "bench-30-st",
+      "condition_id": "bench-30",
+      "endpoint": "OTHER",
+      "name": "Surface tension",
+      "quantity": {
+        "reported_value": "around 28",
+        "qualifier": "APPROXIMATE",
+        "value": 28,
+        "unit": "mN/m",
+        "basis": "Source group-level approximate description for all five bench fish-peptone concentrations, retained for this included arm. Not a separately digitized arm-specific mean.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+            "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+            "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Bench supernatant is collected after centrifugation at 8000 g for 10 min. Surface tension uses a Sigma 700 plate method with 20 mL assay liquid in a Petri dish; results average three independent measurements. Critical micelle dilution is the dilution ratio at which surface tension just exceeds 40 mN/m, with triplicate measurement. No unit symbol is printed for critical micelle dilution, and no conversion from this proxy to mass concentration is justified.",
+            "locator": "Methods 3.3 and 3.6, PDF pp. 9–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Bench experiment cultured for seven days; no separate time stamp for this prose estimate. Supernatant ST assay; no numerical error statistic transcribed."
+    },
+    {
+      "measurement_id": "bench-40-st",
+      "condition_id": "bench-40",
+      "endpoint": "OTHER",
+      "name": "Surface tension",
+      "quantity": {
+        "reported_value": "around 28",
+        "qualifier": "APPROXIMATE",
+        "value": 28,
+        "unit": "mN/m",
+        "basis": "Source group-level approximate description for all five bench fish-peptone concentrations, retained for this included arm. Not a separately digitized arm-specific mean.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+            "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+            "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Bench supernatant is collected after centrifugation at 8000 g for 10 min. Surface tension uses a Sigma 700 plate method with 20 mL assay liquid in a Petri dish; results average three independent measurements. Critical micelle dilution is the dilution ratio at which surface tension just exceeds 40 mN/m, with triplicate measurement. No unit symbol is printed for critical micelle dilution, and no conversion from this proxy to mass concentration is justified.",
+            "locator": "Methods 3.3 and 3.6, PDF pp. 9–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Bench experiment cultured for seven days; no separate time stamp for this prose estimate. Supernatant ST assay; no numerical error statistic transcribed."
+    },
+    {
+      "measurement_id": "bench-50-st",
+      "condition_id": "bench-50",
+      "endpoint": "OTHER",
+      "name": "Surface tension",
+      "quantity": {
+        "reported_value": "around 28",
+        "qualifier": "APPROXIMATE",
+        "value": 28,
+        "unit": "mN/m",
+        "basis": "Source group-level approximate description for all five bench fish-peptone concentrations, retained for this included arm. Not a separately digitized arm-specific mean.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+            "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+            "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Bench supernatant is collected after centrifugation at 8000 g for 10 min. Surface tension uses a Sigma 700 plate method with 20 mL assay liquid in a Petri dish; results average three independent measurements. Critical micelle dilution is the dilution ratio at which surface tension just exceeds 40 mN/m, with triplicate measurement. No unit symbol is printed for critical micelle dilution, and no conversion from this proxy to mass concentration is justified.",
+            "locator": "Methods 3.3 and 3.6, PDF pp. 9–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Bench experiment cultured for seven days; no separate time stamp for this prose estimate. Supernatant ST assay; no numerical error statistic transcribed."
+    },
+    {
+      "measurement_id": "bench-60-st",
+      "condition_id": "bench-60",
+      "endpoint": "OTHER",
+      "name": "Surface tension",
+      "quantity": {
+        "reported_value": "around 28",
+        "qualifier": "APPROXIMATE",
+        "value": 28,
+        "unit": "mN/m",
+        "basis": "Source group-level approximate description for all five bench fish-peptone concentrations, retained for this included arm. Not a separately digitized arm-specific mean.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+            "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+            "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Bench supernatant is collected after centrifugation at 8000 g for 10 min. Surface tension uses a Sigma 700 plate method with 20 mL assay liquid in a Petri dish; results average three independent measurements. Critical micelle dilution is the dilution ratio at which surface tension just exceeds 40 mN/m, with triplicate measurement. No unit symbol is printed for critical micelle dilution, and no conversion from this proxy to mass concentration is justified.",
+            "locator": "Methods 3.3 and 3.6, PDF pp. 9–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Bench experiment cultured for seven days; no separate time stamp for this prose estimate. Supernatant ST assay; no numerical error statistic transcribed."
+    },
+    {
+      "measurement_id": "bench-20-cmd",
+      "condition_id": "bench-20",
+      "endpoint": "OTHER",
+      "name": "Critical micelle dilution",
+      "quantity": {
+        "reported_value": "around 60",
+        "qualifier": "APPROXIMATE",
+        "value": 60,
+        "unit": "unit not stated",
+        "basis": "Critical micelle dilution: dilution ratio at which surface tension just exceeds 40 mN/m. Source supplies no unit symbol; this is not a mass titer or volumetric rate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+            "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+            "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Bench supernatant is collected after centrifugation at 8000 g for 10 min. Surface tension uses a Sigma 700 plate method with 20 mL assay liquid in a Petri dish; results average three independent measurements. Critical micelle dilution is the dilution ratio at which surface tension just exceeds 40 mN/m, with triplicate measurement. No unit symbol is printed for critical micelle dilution, and no conversion from this proxy to mass concentration is justified.",
+            "locator": "Methods 3.3 and 3.6, PDF pp. 9–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Selected 20 g/L bench condition; seven-day cultivation. Approximate prose outcome, no graph-derived precision or numerical uncertainty."
+    },
+    {
+      "measurement_id": "batch-cmd",
+      "condition_id": "batch-7l",
+      "endpoint": "OTHER",
+      "name": "Critical micelle dilution",
+      "quantity": {
+        "reported_value": "50",
+        "qualifier": "REPORTED",
+        "value": 50,
+        "unit": "unit not stated",
+        "basis": "Critical micelle dilution: dilution ratio at which surface tension just exceeds 40 mN/m. Source supplies no unit symbol; this is not a mass titer or volumetric rate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The authors explicitly compare bench and batch conditions: surface tension is similar, while critical micelle dilution decreases from around 60 to 50. The comparison concerns the selected bench medium and the subsequent 7 L working-volume culture. Discussion also says that generally a ventilation volume of 1 vvm is provided under a batch-scale condition; this contextual wording is not silently strengthened into a numerical Methods setpoint. Operating conditions and observation durations differ, precluding an isolated scale-only causal interpretation.",
+            "locator": "Results and Discussion 2.3, PDF pp. 4–5; Figures 2–3; Methods 3.3–3.4, p. 9",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Batch samples are taken every 4 h before 24 h and every 12 h thereafter through the fourth day. Each time has two parallel samples with triplicate evaluations, not a separately stated biological reactor count. Figure 3 labels 0, 12, 24, 36, 48, 60, 72, 84 and 96 h. Prose describes rapid changes during 12–24 h, stable surface tension and critical micelle dilution after 36 h, maximal concentration during 24–36 h, and selection of 48 h for subsequent pilot work. No graph heights are transcribed as exact observations.",
+            "locator": "Methods 3.4, PDF p. 9; Results 2.3 opening paragraph, p. 4; Figure 3, p. 5",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Bench supernatant is collected after centrifugation at 8000 g for 10 min. Surface tension uses a Sigma 700 plate method with 20 mL assay liquid in a Petri dish; results average three independent measurements. Critical micelle dilution is the dilution ratio at which surface tension just exceeds 40 mN/m, with triplicate measurement. No unit symbol is printed for critical micelle dilution, and no conversion from this proxy to mass concentration is justified.",
+            "locator": "Methods 3.3 and 3.6, PDF pp. 9–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Explicit bench-to-batch comparison in Results 2.3. This prose value has no uniquely specified sampling time; do not assign it to every Figure 3 time point or to a matched seven-day endpoint."
+    },
+    {
+      "measurement_id": "pilot-bulk-surfactin-24h",
+      "condition_id": "pilot-100l",
+      "endpoint": "TITER",
+      "name": "Surfactin concentration",
+      "quantity": {
+        "reported_value": "129",
+        "qualifier": "REPORTED",
+        "value": 129,
+        "unit": "mg/L",
+        "basis": "Surfactin mass concentration in the pilot fermentation sample at 24 h; source calls it the highest. This is the culture sample, distinct from collected foam.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results reports the highest surfactin concentration of 129 mg/L in the pilot fermentation sample collected at 24 h. This is distinct from the subsequently discussed collected-foam sample. HPLC is the quantitative assay; no numerical uncertainty is supplied for this prose concentration.",
+            "locator": "Results 2.4, PDF p. 5; Figure 4, p. 6; Methods 3.6, pp. 10–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The Zhenjiang Dongfang fermentation tank is 200 L with 100 L working volume. Optimized fish peptone and manganese follow the bench experiments, whose selected fish-peptone concentration is 20 g/L; FeSO4 is 5 × 10−4 g/L and MnSO4 0.15 g/L. Medium sterilization is 121 °C for 20 min, with 2% inoculum; the common (v/v) basis is stated in Methods 3.3. Setpoints are 30 °C, dissolved oxygen 50%, stirring 120 rpm and ventilation 1 vvm. Outlet sampling times are 0, 10, 24 and 48 h. Seed and foam-recovery tanks are separate equipment without reported capacities. Pump connections do not establish a fed-batch schedule.",
+            "locator": "Methods 3.5 and Figure 8, PDF p. 10; Results 2.2 selected medium, pp. 3–4; Methods 3.3, p. 9; Results 2.4 recovery-tank paragraph, p. 6",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "HPLC is used for quantitative analysis; ESI-MS compares the product with a surfactin standard as identity context. Figure 5 spectra are not cultivation titers. Purification mentions 7 L fermentation broth, 30 mL supernatant and 5 mL analytical portions or solvent. These do not establish a new cultivation, final reactor broth volume or recovery correction.",
+            "locator": "Results 2.5 and Figure 5, PDF pp. 6–7; Methods 3.6, pp. 10–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Pilot outlet sample at 24 h; HPLC quantitative analysis. No numerical standard deviation or independent reactor count is supplied."
+    },
+    {
+      "measurement_id": "pilot-foam-surfactin",
+      "condition_id": "pilot-100l",
+      "endpoint": "TITER",
+      "name": "Surfactin concentration",
+      "quantity": {
+        "reported_value": "around 274",
+        "qualifier": "APPROXIMATE",
+        "value": 274,
+        "unit": "mg/L",
+        "basis": "Surfactin mass concentration in collected recovery-tank foam, not a bulk-culture titer, total mass, yield or mass-per-time rate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "Results reports surfactin around 274 mg/L in foam collected in the recovery tank and says the concentration was doubled relative to the sample collected at 24 h. Foam collection time is not separately specified. This source-reported comparison is retained without recomputing 274/129, inventing a fold value, or treating the recovery tank as an additional culture.",
+            "locator": "Results 2.4, PDF p. 6, opening continuation paragraph above Figure 4",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "HPLC is used for quantitative analysis; ESI-MS compares the product with a surfactin standard as identity context. Figure 5 spectra are not cultivation titers. Purification mentions 7 L fermentation broth, 30 mL supernatant and 5 mL analytical portions or solvent. These do not establish a new cultivation, final reactor broth volume or recovery correction.",
+            "locator": "Results 2.5 and Figure 5, PDF pp. 6–7; Methods 3.6, pp. 10–11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The Abstract calls 274 mg/L the highest productivity and Conclusions calls it productivity in fish-waste-based fermentation medium, whereas Results explicitly assigns around 274 mg/L to collected foam. No time denominator is given. The substrate is called tuna red meat waste but Results 2.1 also says tuna fish head hydrolysate. Section 2.2 uses batch-scale wording within the bench concentration experiment. These wording tensions are retained without replacing the 129 mg/L pilot-culture endpoint or reassigning the bench cultures to the 7 L reactor.",
+            "locator": "Abstract, PDF p. 1; Results 2.1–2.2, pp. 2–4; Results 2.4, pp. 5–6; Conclusions 4, p. 11",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Collected foam fraction of pilot cultivation; collection time is not separately stated. Results compares it with the 24 h culture sample. Abstract/Conclusions use broader productivity wording without a time denominator."
+    },
+    {
+      "measurement_id": "pilot-biomass-0h",
+      "condition_id": "pilot-100l",
+      "endpoint": "BIOMASS",
+      "name": "Biomass concentration",
+      "quantity": {
+        "reported_value": "0.0194",
+        "qualifier": "REPORTED",
+        "value": 0.0194,
+        "unit": "g/L",
+        "basis": "Figure 4 printed biomass concentration. Dry/wet basis and assay method are not specified; no dry-cell-weight interpretation is added.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The embedded Figure 4 table reports pilot biomass concentration at 0 h as 0.0194 g/L, 10 h as 0.5347 g/L, 24 h as 1.9467 g/L and 48 h as 1.8408 g/L. The inspected article does not identify these values as dry cell weight or specify the biomass assay method. Prose growth phases, including 6–24 h growth and 12–36 h plateau wording, do not add numerical measurement times.",
+            "locator": "Figure 4 embedded table and Results 2.4, PDF pp. 5–6",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The Zhenjiang Dongfang fermentation tank is 200 L with 100 L working volume. Optimized fish peptone and manganese follow the bench experiments, whose selected fish-peptone concentration is 20 g/L; FeSO4 is 5 × 10−4 g/L and MnSO4 0.15 g/L. Medium sterilization is 121 °C for 20 min, with 2% inoculum; the common (v/v) basis is stated in Methods 3.3. Setpoints are 30 °C, dissolved oxygen 50%, stirring 120 rpm and ventilation 1 vvm. Outlet sampling times are 0, 10, 24 and 48 h. Seed and foam-recovery tanks are separate equipment without reported capacities. Pump connections do not establish a fed-batch schedule.",
+            "locator": "Methods 3.5 and Figure 8, PDF p. 10; Results 2.2 selected medium, pp. 3–4; Methods 3.3, p. 9; Results 2.4 recovery-tank paragraph, p. 6",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Pilot culture at 0 h, as printed in the Figure 4 embedded table and Methods sampling schedule. No numerical uncertainty is supplied."
+    },
+    {
+      "measurement_id": "pilot-biomass-10h",
+      "condition_id": "pilot-100l",
+      "endpoint": "BIOMASS",
+      "name": "Biomass concentration",
+      "quantity": {
+        "reported_value": "0.5347",
+        "qualifier": "REPORTED",
+        "value": 0.5347,
+        "unit": "g/L",
+        "basis": "Figure 4 printed biomass concentration. Dry/wet basis and assay method are not specified; no dry-cell-weight interpretation is added.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The embedded Figure 4 table reports pilot biomass concentration at 0 h as 0.0194 g/L, 10 h as 0.5347 g/L, 24 h as 1.9467 g/L and 48 h as 1.8408 g/L. The inspected article does not identify these values as dry cell weight or specify the biomass assay method. Prose growth phases, including 6–24 h growth and 12–36 h plateau wording, do not add numerical measurement times.",
+            "locator": "Figure 4 embedded table and Results 2.4, PDF pp. 5–6",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The Zhenjiang Dongfang fermentation tank is 200 L with 100 L working volume. Optimized fish peptone and manganese follow the bench experiments, whose selected fish-peptone concentration is 20 g/L; FeSO4 is 5 × 10−4 g/L and MnSO4 0.15 g/L. Medium sterilization is 121 °C for 20 min, with 2% inoculum; the common (v/v) basis is stated in Methods 3.3. Setpoints are 30 °C, dissolved oxygen 50%, stirring 120 rpm and ventilation 1 vvm. Outlet sampling times are 0, 10, 24 and 48 h. Seed and foam-recovery tanks are separate equipment without reported capacities. Pump connections do not establish a fed-batch schedule.",
+            "locator": "Methods 3.5 and Figure 8, PDF p. 10; Results 2.2 selected medium, pp. 3–4; Methods 3.3, p. 9; Results 2.4 recovery-tank paragraph, p. 6",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Pilot culture at 10 h, as printed in the Figure 4 embedded table and Methods sampling schedule. No numerical uncertainty is supplied."
+    },
+    {
+      "measurement_id": "pilot-biomass-24h",
+      "condition_id": "pilot-100l",
+      "endpoint": "BIOMASS",
+      "name": "Biomass concentration",
+      "quantity": {
+        "reported_value": "1.9467",
+        "qualifier": "REPORTED",
+        "value": 1.9467,
+        "unit": "g/L",
+        "basis": "Figure 4 printed biomass concentration. Dry/wet basis and assay method are not specified; no dry-cell-weight interpretation is added.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The embedded Figure 4 table reports pilot biomass concentration at 0 h as 0.0194 g/L, 10 h as 0.5347 g/L, 24 h as 1.9467 g/L and 48 h as 1.8408 g/L. The inspected article does not identify these values as dry cell weight or specify the biomass assay method. Prose growth phases, including 6–24 h growth and 12–36 h plateau wording, do not add numerical measurement times.",
+            "locator": "Figure 4 embedded table and Results 2.4, PDF pp. 5–6",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The Zhenjiang Dongfang fermentation tank is 200 L with 100 L working volume. Optimized fish peptone and manganese follow the bench experiments, whose selected fish-peptone concentration is 20 g/L; FeSO4 is 5 × 10−4 g/L and MnSO4 0.15 g/L. Medium sterilization is 121 °C for 20 min, with 2% inoculum; the common (v/v) basis is stated in Methods 3.3. Setpoints are 30 °C, dissolved oxygen 50%, stirring 120 rpm and ventilation 1 vvm. Outlet sampling times are 0, 10, 24 and 48 h. Seed and foam-recovery tanks are separate equipment without reported capacities. Pump connections do not establish a fed-batch schedule.",
+            "locator": "Methods 3.5 and Figure 8, PDF p. 10; Results 2.2 selected medium, pp. 3–4; Methods 3.3, p. 9; Results 2.4 recovery-tank paragraph, p. 6",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Pilot culture at 24 h, as printed in the Figure 4 embedded table and Methods sampling schedule. No numerical uncertainty is supplied."
+    },
+    {
+      "measurement_id": "pilot-biomass-48h",
+      "condition_id": "pilot-100l",
+      "endpoint": "BIOMASS",
+      "name": "Biomass concentration",
+      "quantity": {
+        "reported_value": "1.8408",
+        "qualifier": "REPORTED",
+        "value": 1.8408,
+        "unit": "g/L",
+        "basis": "Figure 4 printed biomass concentration. Dry/wet basis and assay method are not specified; no dry-cell-weight interpretation is added.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The embedded Figure 4 table reports pilot biomass concentration at 0 h as 0.0194 g/L, 10 h as 0.5347 g/L, 24 h as 1.9467 g/L and 48 h as 1.8408 g/L. The inspected article does not identify these values as dry cell weight or specify the biomass assay method. Prose growth phases, including 6–24 h growth and 12–36 h plateau wording, do not add numerical measurement times.",
+            "locator": "Figure 4 embedded table and Results 2.4, PDF pp. 5–6",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          },
+          {
+            "reference": "https://doi.org/10.3390/catal11040456",
+            "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+            "claim": "The Zhenjiang Dongfang fermentation tank is 200 L with 100 L working volume. Optimized fish peptone and manganese follow the bench experiments, whose selected fish-peptone concentration is 20 g/L; FeSO4 is 5 × 10−4 g/L and MnSO4 0.15 g/L. Medium sterilization is 121 °C for 20 min, with 2% inoculum; the common (v/v) basis is stated in Methods 3.3. Setpoints are 30 °C, dissolved oxygen 50%, stirring 120 rpm and ventilation 1 vvm. Outlet sampling times are 0, 10, 24 and 48 h. Seed and foam-recovery tanks are separate equipment without reported capacities. Pump connections do not establish a fed-batch schedule.",
+            "locator": "Methods 3.5 and Figure 8, PDF p. 10; Results 2.2 selected medium, pp. 3–4; Methods 3.3, p. 9; Results 2.4 recovery-tank paragraph, p. 6",
+            "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Pilot culture at 48 h, as printed in the Figure 4 embedded table and Methods sampling schedule. No numerical uncertainty is supplied."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "bench-to-batch-cmd",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "bench-20",
+        "batch-7l"
+      ],
+      "measurement_ids": [
+        "bench-20-cmd",
+        "batch-cmd"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Results 2.3 explicitly compares the selected bench condition with the 7 L working-volume batch culture using the same CMD proxy, stating a decrease from around 60 to 50. The strain and selected-medium route are source-linked. Bench cultivation lasts seven days, while the batch experiment follows a different schedule and does not assign this prose value a unique time. Agitation, aeration and antifoam differ; no matched statistical equivalence or scale-only causal attribution is established.",
+      "interpretation": "Observed cultivation at the two scales with a source-reported decrease in CMD. No fold change, percentage loss, scale ratio or conversion to surfactin mass concentration is calculated. Pilot HPLC titers are not included in this numeric comparison.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The authors explicitly compare bench and batch conditions: surface tension is similar, while critical micelle dilution decreases from around 60 to 50. The comparison concerns the selected bench medium and the subsequent 7 L working-volume culture. Discussion also says that generally a ventilation volume of 1 vvm is provided under a batch-scale condition; this contextual wording is not silently strengthened into a numerical Methods setpoint. Operating conditions and observation durations differ, precluding an isolated scale-only causal interpretation.",
+          "locator": "Results and Discussion 2.3, PDF pp. 4–5; Figures 2–3; Methods 3.3–3.4, p. 9",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+          "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+          "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "A BioFlo 120 reactor has 14 L total volume and 7 L working volume. Optimized fish peptone and manganese follow the bench experiments; Results 2.2 selects 20 g/L fish peptone. The medium includes FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L, sterilized at 121 °C for 20 min, with 2% inoculum. Setpoints are 30 °C, dissolved oxygen 50% and stirring 120 rpm. The oxygen percentage reference is not defined. An air pump supplies gas; Methods supplies no numerical batch gas-flow setting. Foamdoctor F2875 is added after foaming, without a stated dose. A pH sensor is not evidence of a reported pH setpoint.",
+          "locator": "Methods 3.4 and Figure 7, PDF p. 9; selected medium in Results 2.2, pp. 3–4",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Batch samples are taken every 4 h before 24 h and every 12 h thereafter through the fourth day. Each time has two parallel samples with triplicate evaluations, not a separately stated biological reactor count. Figure 3 labels 0, 12, 24, 36, 48, 60, 72, 84 and 96 h. Prose describes rapid changes during 12–24 h, stable surface tension and critical micelle dilution after 36 h, maximal concentration during 24–36 h, and selection of 48 h for subsequent pilot work. No graph heights are transcribed as exact observations.",
+          "locator": "Methods 3.4, PDF p. 9; Results 2.3 opening paragraph, p. 4; Figure 3, p. 5",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        },
+        {
+          "reference": "https://doi.org/10.3390/catal11040456",
+          "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+          "claim": "Bench supernatant is collected after centrifugation at 8000 g for 10 min. Surface tension uses a Sigma 700 plate method with 20 mL assay liquid in a Petri dish; results average three independent measurements. Critical micelle dilution is the dilution ratio at which surface tension just exceeds 40 mN/m, with triplicate measurement. No unit symbol is printed for critical micelle dilution, and no conversion from this proxy to mass concentration is justified.",
+          "locator": "Methods 3.3 and 3.6, PDF pp. 9–11",
+          "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "Biological identity is the source label Bacillus subtilis ATCC 21332; other cited organisms and strains are not additional subjects.",
+    "Nominal capacities, working volumes, added water and relative inoculum statements are distinct. Twenty milliliters is preserved as written; numeric 20 is a transcription of the spelled number, not a derived culture fill.",
+    "Five around-28 mN/m entries preserve one source group-level description for the five bench arms. They are not five separately reported exact means or digitized graph points.",
+    "Study-level 29.4 mN/m and CMD 60.7 are retained without an unsupported exact-arm/time assignment.",
+    "CMD is a dilution proxy; no source unit symbol is printed and no mass titer, yield or rate is calculated from it.",
+    "Batch and pilot recipes follow the explicit optimized-medium link to the selected 20 g/L bench condition. Experimental clocks and operations differ; source comparisons do not establish a scale-only effect.",
+    "Discussion generally-1-vvm batch wording remains contextual; Methods explicitly supplies 1 vvm only for the pilot condition.",
+    "The four pilot biomass values are printed Figure 4 table entries. No dry/wet basis, assay method, numerical uncertainty or additional graph values are inferred.",
+    "Results assigns 129 mg/L at 24 h to the pilot culture sample and around 274 mg/L to collected foam. Abstract/Conclusions productivity wording lacks a time denominator and does not override the material distinction.",
+    "The source word doubled is retained as a reported comparison without recomputing a ratio. Foam is not an invented additional cultivation condition.",
+    "Culture pH, dissolved-oxygen percentage reference, antifoam dose, final broth volumes and biological reactor replicate counts remain unspecified.",
+    "Tuna red meat versus fish head, bench-section batch-scale wording, and 3–4 versus 3 days drying wording remain unresolved source tensions.",
+    "Figure 1 substrate composition, Figure 5 spectra, Figure 6 hydrolysis and purification volumes are context; no non-cultivation yield, graph digitization or process model is imported.",
+    "Source extraction exposes duplicate hidden peer-review text on some pages; final visible pages and their page numbering were read. The complete article and publisher navigation provide only bounded supplementary/data-availability evidence.",
+    "No unit conversions, calculated ratios, inferred strain identifier, modeled production result or observed manufacturing-scale fermentation is added."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "The experimental organism is source-reported Bacillus subtilis ATCC 21332. The collection label is retained as reported; no independent collection authentication or taxonomy mapping is established. Other strains mentioned in the bibliography are not additional experimental subjects.",
+      "locator": "Abstract, PDF p. 1; Introduction final paragraph, p. 2; Methods 3.1, pp. 7–8",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "The organism was maintained or activated on nutrient agar or nutrient broth at 30 °C. Methods describes solid medium in a Petri dish incubated for 24 h at 30 °C before colony transfer. Storage at −80 °C is preservation, not a cultivation temperature. No absolute volume is supplied for this preparation.",
+      "locator": "Methods 3.1 and 3.3, PDF pp. 7–9",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "Seed medium contains NaCl 5 g/L, protease peptone 5 g/L and beef extract 3 g/L in distilled water. It is sterilized at 121 °C for 20 min. A single colony is transferred to an Erlenmeyer flask and incubated at 120 rpm and 30 °C for 24 h. Seed vessel and culture volumes are not stated. Methods 3.3 specifies 2% (v/v) inoculum for all experiments; this does not establish an absolute inoculum volume.",
+      "locator": "Methods 3.3, PDF pp. 8–9",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "The bench experiment tests fish peptone at 20, 30, 40, 50 and 60 g/L, with FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L. Methods says Twenty milliliters of distilled water was added to each 50 mL Erlenmeyer flask. The section heading separately labels the scale 20 mL. The added-water amount is not explicitly a measured total working or final culture volume. Cultivation uses 2% (v/v) inoculum, 130 rpm, 30 °C and seven days. Each concentration has three parallel runs and evaluations are triplicate; those statements are not multiplied into a new replicate count.",
+      "locator": "Methods 3.3, PDF p. 9; Figure 2 labels, p. 4",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "Results describes surface tension for all five fish-peptone concentrations as around 28 mN/m and selects 20 g/L with the highest critical micelle dilution, around 60. These are source prose estimates; arm-specific graph heights or error bars are not digitized. Critical micelle dilution is an assay proxy, not a measured mass-per-time production rate.",
+      "locator": "Results 2.2, PDF pp. 3–4; Figure 2, p. 4",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "The Discussion reports surface tension 29.4 mN/m and critical micelle dilution 60.7 for this study. It does not explicitly allocate these precise literals to one bench concentration and sampling time. They remain study-scoped statements rather than an invented pooled culture or a graph-inferred arm assignment.",
+      "locator": "Results and Discussion 2.2, PDF p. 4, paragraph comparing the study with literature",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "A BioFlo 120 reactor has 14 L total volume and 7 L working volume. Optimized fish peptone and manganese follow the bench experiments; Results 2.2 selects 20 g/L fish peptone. The medium includes FeSO4 5 × 10−4 g/L and MnSO4 0.15 g/L, sterilized at 121 °C for 20 min, with 2% inoculum. Setpoints are 30 °C, dissolved oxygen 50% and stirring 120 rpm. The oxygen percentage reference is not defined. An air pump supplies gas; Methods supplies no numerical batch gas-flow setting. Foamdoctor F2875 is added after foaming, without a stated dose. A pH sensor is not evidence of a reported pH setpoint.",
+      "locator": "Methods 3.4 and Figure 7, PDF p. 9; selected medium in Results 2.2, pp. 3–4",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "Batch samples are taken every 4 h before 24 h and every 12 h thereafter through the fourth day. Each time has two parallel samples with triplicate evaluations, not a separately stated biological reactor count. Figure 3 labels 0, 12, 24, 36, 48, 60, 72, 84 and 96 h. Prose describes rapid changes during 12–24 h, stable surface tension and critical micelle dilution after 36 h, maximal concentration during 24–36 h, and selection of 48 h for subsequent pilot work. No graph heights are transcribed as exact observations.",
+      "locator": "Methods 3.4, PDF p. 9; Results 2.3 opening paragraph, p. 4; Figure 3, p. 5",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "The authors explicitly compare bench and batch conditions: surface tension is similar, while critical micelle dilution decreases from around 60 to 50. The comparison concerns the selected bench medium and the subsequent 7 L working-volume culture. Discussion also says that generally a ventilation volume of 1 vvm is provided under a batch-scale condition; this contextual wording is not silently strengthened into a numerical Methods setpoint. Operating conditions and observation durations differ, precluding an isolated scale-only causal interpretation.",
+      "locator": "Results and Discussion 2.3, PDF pp. 4–5; Figures 2–3; Methods 3.3–3.4, p. 9",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "The Zhenjiang Dongfang fermentation tank is 200 L with 100 L working volume. Optimized fish peptone and manganese follow the bench experiments, whose selected fish-peptone concentration is 20 g/L; FeSO4 is 5 × 10−4 g/L and MnSO4 0.15 g/L. Medium sterilization is 121 °C for 20 min, with 2% inoculum; the common (v/v) basis is stated in Methods 3.3. Setpoints are 30 °C, dissolved oxygen 50%, stirring 120 rpm and ventilation 1 vvm. Outlet sampling times are 0, 10, 24 and 48 h. Seed and foam-recovery tanks are separate equipment without reported capacities. Pump connections do not establish a fed-batch schedule.",
+      "locator": "Methods 3.5 and Figure 8, PDF p. 10; Results 2.2 selected medium, pp. 3–4; Methods 3.3, p. 9; Results 2.4 recovery-tank paragraph, p. 6",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "Results reports the highest surfactin concentration of 129 mg/L in the pilot fermentation sample collected at 24 h. This is distinct from the subsequently discussed collected-foam sample. HPLC is the quantitative assay; no numerical uncertainty is supplied for this prose concentration.",
+      "locator": "Results 2.4, PDF p. 5; Figure 4, p. 6; Methods 3.6, pp. 10–11",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "Results reports surfactin around 274 mg/L in foam collected in the recovery tank and says the concentration was doubled relative to the sample collected at 24 h. Foam collection time is not separately specified. This source-reported comparison is retained without recomputing 274/129, inventing a fold value, or treating the recovery tank as an additional culture.",
+      "locator": "Results 2.4, PDF p. 6, opening continuation paragraph above Figure 4",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "The embedded Figure 4 table reports pilot biomass concentration at 0 h as 0.0194 g/L, 10 h as 0.5347 g/L, 24 h as 1.9467 g/L and 48 h as 1.8408 g/L. The inspected article does not identify these values as dry cell weight or specify the biomass assay method. Prose growth phases, including 6–24 h growth and 12–36 h plateau wording, do not add numerical measurement times.",
+      "locator": "Figure 4 embedded table and Results 2.4, PDF pp. 5–6",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "The authors describe similar surface-tension and biosurfactant-content trends in batch and pilot cultivations. The plotted batch content proxy is critical micelle dilution, whereas the pilot surfactin concentration is quantified by HPLC. The source does not supply a matched numerical batch-to-pilot mass-titer pair or an equivalence test.",
+      "locator": "Results 2.3–2.4 and Figures 3–4, PDF pp. 5–6; Methods 3.3–3.6, pp. 9–11",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "Bench supernatant is collected after centrifugation at 8000 g for 10 min. Surface tension uses a Sigma 700 plate method with 20 mL assay liquid in a Petri dish; results average three independent measurements. Critical micelle dilution is the dilution ratio at which surface tension just exceeds 40 mN/m, with triplicate measurement. No unit symbol is printed for critical micelle dilution, and no conversion from this proxy to mass concentration is justified.",
+      "locator": "Methods 3.3 and 3.6, PDF pp. 9–11",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "HPLC is used for quantitative analysis; ESI-MS compares the product with a surfactin standard as identity context. Figure 5 spectra are not cultivation titers. Purification mentions 7 L fermentation broth, 30 mL supernatant and 5 mL analytical portions or solvent. These do not establish a new cultivation, final reactor broth volume or recovery correction.",
+      "locator": "Results 2.5 and Figure 5, PDF pp. 6–7; Methods 3.6, pp. 10–11",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "The Abstract calls 274 mg/L the highest productivity and Conclusions calls it productivity in fish-waste-based fermentation medium, whereas Results explicitly assigns around 274 mg/L to collected foam. No time denominator is given. The substrate is called tuna red meat waste but Results 2.1 also says tuna fish head hydrolysate. Section 2.2 uses batch-scale wording within the bench concentration experiment. These wording tensions are retained without replacing the 129 mg/L pilot-culture endpoint or reassigning the bench cultures to the 7 L reactor.",
+      "locator": "Abstract, PDF p. 1; Results 2.1–2.2, pp. 2–4; Results 2.4, pp. 5–6; Conclusions 4, p. 11",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "Fish waste is enzymatically hydrolyzed to prepare the substrate. The 1000 mL flask, 200 g fish and 200 mL water refer to non-cultivation hydrolysis. Reported around 44.2% hydrolysis, 89% drying weight loss and 22.96% conversion are substrate-processing outcomes, not microbial yields. Hydrolysis pH 7 and extraction pH 2.0 are not culture pH. Results describes drying over 3–4 days while Methods says 3 days. Figure 1 amino-acid composition and Figure 6 hydrolysis diagram remain substrate context; no graph values or process flowsheet payload is imported.",
+      "locator": "Results 2.1 and Figure 1, PDF pp. 2–3; Methods 3.2 and Figure 6, p. 8; Methods 3.6, pp. 10–11",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    },
+    {
+      "reference": "https://doi.org/10.3390/catal11040456",
+      "title": "Multi-Scale Biosurfactant Production by Bacillus subtilis Using Tuna Fish Waste as Substrate",
+      "claim": "The article offers raw data on request. The complete inspected PDF and publisher article navigation did not identify a supplementary file or linked raw-data repository. This is a bounded observation about those surfaces, not a global absence claim.",
+      "locator": "Data Availability Statement, PDF p. 11; complete PDF pp. 1–13; publisher article navigation inspected 2026-12-19",
+      "source_license": "CC-BY-4.0; Hu et al., 2021, © the authors. Article-specific licence verified on the original PDF and publisher page; original retained outside the repository."
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "maintenance",
+      "reason": "Culture volume and nominal vessel capacity are not stated; a relative inoculum percentage does not establish an absolute volume."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "maintenance",
+      "reason": "No quantitative production endpoint is reported for this preparation culture."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "seed",
+      "reason": "Culture volume and nominal vessel capacity are not stated; a relative inoculum percentage does not establish an absolute volume."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "seed",
+      "reason": "No quantitative production endpoint is reported for this preparation culture."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "bench-20",
+      "reason": "Only nominal capacity and added-water amount are explicit. Total working/actual culture, absolute inoculum and final broth volumes are not separately established."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "bench-20",
+      "reason": "The around-28 mN/m statement covers all concentrations collectively; exact arm-specific means and uncertainty are not printed in prose and are not digitized from Figure 2."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "bench-30",
+      "reason": "Only nominal capacity and added-water amount are explicit. Total working/actual culture, absolute inoculum and final broth volumes are not separately established."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "bench-30",
+      "reason": "The around-28 mN/m statement covers all concentrations collectively; exact arm-specific means and uncertainty are not printed in prose and are not digitized from Figure 2."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "bench-40",
+      "reason": "Only nominal capacity and added-water amount are explicit. Total working/actual culture, absolute inoculum and final broth volumes are not separately established."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "bench-40",
+      "reason": "The around-28 mN/m statement covers all concentrations collectively; exact arm-specific means and uncertainty are not printed in prose and are not digitized from Figure 2."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "bench-50",
+      "reason": "Only nominal capacity and added-water amount are explicit. Total working/actual culture, absolute inoculum and final broth volumes are not separately established."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "bench-50",
+      "reason": "The around-28 mN/m statement covers all concentrations collectively; exact arm-specific means and uncertainty are not printed in prose and are not digitized from Figure 2."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "bench-60",
+      "reason": "Only nominal capacity and added-water amount are explicit. Total working/actual culture, absolute inoculum and final broth volumes are not separately established."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "bench-60",
+      "reason": "The around-28 mN/m statement covers all concentrations collectively; exact arm-specific means and uncertainty are not printed in prose and are not digitized from Figure 2."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "batch-7l",
+      "reason": "Initial-medium, absolute inoculum, actual-culture and final-broth volumes are not separately reported; do not calculate them from the working volume."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "batch-7l",
+      "reason": "No independent reactor replicate count, culture pH setpoint or reference basis for dissolved oxygen 50% is specified."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "pilot-100l",
+      "reason": "Initial-medium, absolute inoculum, actual-culture and final-broth volumes are not separately reported; do not calculate them from the working volume."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "pilot-100l",
+      "reason": "No independent reactor replicate count, culture pH setpoint or reference basis for dissolved oxygen 50% is specified."
+    },
+    {
+      "scope": "strain",
+      "reason": "ATCC 21332 is source-reported; no external collection authentication or NCBI taxonomy mapping was performed."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Precise study-level ST 29.4 mN/m and CMD 60.7 lack explicit arm/time allocation and remain sourced prose rather than falsely localized numerical measurements."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "pilot-100l",
+      "reason": "Biomass assay method and dry/wet basis are unspecified. Foam collection time, recovery yield and a time denominator for the word productivity are not established."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The explicit bench/batch CMD comparison is not a matched-time or scale-only causal experiment. Batch CMD and pilot HPLC titer are different endpoints. Foam versus culture sample is a within-cultivation material contrast, not an additional scale transfer."
+    },
+    {
+      "scope": "measurements",
+      "reason": "No source-reported OTR, kLa, numeric mass-per-time productivity, microbial yield, or complete numerical response table for all graph points was established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No PISCES resource metadata was inspected or verified; no external resource link or process equivalence is asserted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-19T23:46:16Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Create Bacillus subtilis ATCC 21332 fish-peptone scale transfer",
+      "history_file": "history/records/bacillus-subtilis-atcc-21332-fish-peptone-scale-transfer/2026-12-19T234616Z-codex-researcher-c84303.yaml"
+    }
+  ]
+}
