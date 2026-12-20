@@ -1,0 +1,177 @@
+{
+  "id": "ScaleupMech:saccharomyces-cerevisiae-vi24-guerrini2021-must-screen-scale-context",
+  "name": "Saccharomyces cerevisiae VI 24 cultivation contexts in Guerrini et al. 2021",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Source-reported cultivation and resulting material, with distinct stages, volume roles and explicit reporting limits.",
+  "organism": {
+    "reported_name": "Saccharomyces cerevisiae",
+    "strain_label": "VI 24",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/fermentation7030099",
+        "title": "Guerrini et al. (2021). Selection of Indigenous Saccharomyces cerevisiae Strains and Exploitation of a Pilot-Plant to Produce Fresh Yeast Starter Cultures in a Winery",
+        "claim": "The paper reports native Saccharomyces cerevisiae strain VI 24 from the winery isolate collection. It is not one of the six selected for subsequent laboratory characterization. Inter-delta typing does not establish an external accession; generic commercial Starter 1–12 labels are not mapped to this strain.",
+        "locator": "Pages 6–8 §3.1–3.2, Figure 2 and Table 1",
+        "source_license": "CC BY 4.0; copyright 2021 by the authors, original article PDF page 1."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Observed cultivation context; only explicitly supported comparisons are represented.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/fermentation7030099",
+        "title": "Guerrini et al. (2021). Selection of Indigenous Saccharomyces cerevisiae Strains and Exploitation of a Pilot-Plant to Produce Fresh Yeast Starter Cultures in a Winery",
+        "claim": "The paper reports native Saccharomyces cerevisiae strain VI 24 from the winery isolate collection. It is not one of the six selected for subsequent laboratory characterization. Inter-delta typing does not establish an external accession; generic commercial Starter 1–12 labels are not mapped to this strain.",
+        "locator": "Pages 6–8 §3.1–3.2, Figure 2 and Table 1",
+        "source_license": "CC BY 4.0; copyright 2021 by the authors, original article PDF page 1."
+      },
+      {
+        "reference": "https://doi.org/10.3390/fermentation7030099",
+        "title": "Guerrini et al. (2021). Selection of Indigenous Saccharomyces cerevisiae Strains and Exploitation of a Pilot-Plant to Produce Fresh Yeast Starter Cultures in a Winery",
+        "claim": "All 18 source-labelled native strains were screened in 250 mL Erlenmeyer flasks containing 160 mL sterile grape must, at 25 °C in duplicate, with approximately 2 × 10^6 CFU/mL initial cells. Inoculum volume and actual final fill are unreported. Daily weight loss was followed until constant weight for three days.",
+        "locator": "Page 3 §2.3; pages 6–8 §3.1 and Table 1 caption",
+        "source_license": "CC BY 4.0; copyright 2021 by the authors, original article PDF page 1."
+      },
+      {
+        "reference": "https://doi.org/10.3390/fermentation7030099",
+        "title": "Guerrini et al. (2021). Selection of Indigenous Saccharomyces cerevisiae Strains and Exploitation of a Pilot-Plant to Produce Fresh Yeast Starter Cultures in a Winery",
+        "claim": "Table 1 reports plus/minus screening flags, not exact titer observations. Its SO2 production criterion differs from the separate Methods SO2-resistance agar test at 100–300 mg/L. The qualitative BIGGY H2S assay and agar incubation settings are not liquid-culture conditions. VI 26 has five plus flags but is not among the selected six.",
+        "locator": "Page 3 §2.3; page 6 §3.1; pages 7–8 Table 1 and footnote",
+        "source_license": "CC BY 4.0; copyright 2021 by the authors, original article PDF page 1."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "vi24-screen-160ml",
+      "name": "160 mL preliminary sterile-must screen",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Source duplicate liquid screen at 25 °C. Fermentation vigour (CO2 >6 g/100 mL after48 h): -; Residual sugar (<2 g/L after7 Days): +; Acetic acid (<0.5 g/L): +; SO2 (<50 mg/L) *: +; H2S (Low-Producer) *: -",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250.0,
+            "unit": "mL",
+            "basis": "Erlenmeyer flask capacity; not culture fill.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation7030099",
+                "title": "Guerrini et al. (2021). Selection of Indigenous Saccharomyces cerevisiae Strains and Exploitation of a Pilot-Plant to Produce Fresh Yeast Starter Cultures in a Winery",
+                "claim": "All 18 source-labelled native strains were screened in 250 mL Erlenmeyer flasks containing 160 mL sterile grape must, at 25 °C in duplicate, with approximately 2 × 10^6 CFU/mL initial cells. Inoculum volume and actual final fill are unreported. Daily weight loss was followed until constant weight for three days.",
+                "locator": "Page 3 §2.3; pages 6–8 §3.1 and Table 1 caption",
+                "source_license": "CC BY 4.0; copyright 2021 by the authors, original article PDF page 1."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "160",
+            "qualifier": "REPORTED",
+            "value": 160.0,
+            "unit": "mL",
+            "basis": "Sterile grape must before inoculation; not a sum including inoculum.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation7030099",
+                "title": "Guerrini et al. (2021). Selection of Indigenous Saccharomyces cerevisiae Strains and Exploitation of a Pilot-Plant to Produce Fresh Yeast Starter Cultures in a Winery",
+                "claim": "All 18 source-labelled native strains were screened in 250 mL Erlenmeyer flasks containing 160 mL sterile grape must, at 25 °C in duplicate, with approximately 2 × 10^6 CFU/mL initial cells. Inoculum volume and actual final fill are unreported. Daily weight loss was followed until constant weight for three days.",
+                "locator": "Page 3 §2.3; pages 6–8 §3.1 and Table 1 caption",
+                "source_license": "CC BY 4.0; copyright 2021 by the authors, original article PDF page 1."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Sterile grape must; initial composition retained exactly in the source evidence.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation7030099",
+            "title": "Guerrini et al. (2021). Selection of Indigenous Saccharomyces cerevisiae Strains and Exploitation of a Pilot-Plant to Produce Fresh Yeast Starter Cultures in a Winery",
+            "claim": "Screening must: glucose 121 g/L, fructose 109 g/L, malic acid 1.28 g/L, total acidity 4.43 g/L, NH3 56 mg/L, alphaN 117 mg/L, total SO2 22 ppm and pH 3.37. These are source-reported initial composition values; no acidity-equivalent convention or new nitrogen sum is inferred.",
+            "locator": "Page 3 §2.3",
+            "source_license": "CC BY 4.0; copyright 2021 by the authors, original article PDF page 1."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation7030099",
+          "title": "Guerrini et al. (2021). Selection of Indigenous Saccharomyces cerevisiae Strains and Exploitation of a Pilot-Plant to Produce Fresh Yeast Starter Cultures in a Winery",
+          "claim": "All 18 source-labelled native strains were screened in 250 mL Erlenmeyer flasks containing 160 mL sterile grape must, at 25 °C in duplicate, with approximately 2 × 10^6 CFU/mL initial cells. Inoculum volume and actual final fill are unreported. Daily weight loss was followed until constant weight for three days.",
+          "locator": "Page 3 §2.3; pages 6–8 §3.1 and Table 1 caption",
+          "source_license": "CC BY 4.0; copyright 2021 by the authors, original article PDF page 1."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation7030099",
+          "title": "Guerrini et al. (2021). Selection of Indigenous Saccharomyces cerevisiae Strains and Exploitation of a Pilot-Plant to Produce Fresh Yeast Starter Cultures in a Winery",
+          "claim": "Table 1 row VI 24: Fermentation vigour (CO2 >6 g/100 mL after48 h): -; Residual sugar (<2 g/L after7 Days): +; Acetic acid (<0.5 g/L): +; SO2 (<50 mg/L) *: +; H2S (Low-Producer) *: -. Plus means presence and minus absence of the stated phenotype/criterion. The asterisk is at fermentation end. These are categorical observations, not exact numerical outcomes.",
+          "locator": "Pages 7–8 Table 1, exact strain row, headers and footnote",
+          "source_license": "CC BY 4.0; copyright 2021 by the authors, original article PDF page 1."
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation7030099",
+          "title": "Guerrini et al. (2021). Selection of Indigenous Saccharomyces cerevisiae Strains and Exploitation of a Pilot-Plant to Produce Fresh Yeast Starter Cultures in a Winery",
+          "claim": "Table 1 reports plus/minus screening flags, not exact titer observations. Its SO2 production criterion differs from the separate Methods SO2-resistance agar test at 100–300 mg/L. The qualitative BIGGY H2S assay and agar incubation settings are not liquid-culture conditions. VI 26 has five plus flags but is not among the selected six.",
+          "locator": "Page 3 §2.3; page 6 §3.1; pages 7–8 Table 1 and footnote",
+          "source_license": "CC BY 4.0; copyright 2021 by the authors, original article PDF page 1."
+        }
+      ]
+    }
+  ],
+  "measurements": [],
+  "comparisons": [],
+  "pisces_links": [],
+  "limitations": [
+    "Source labels are preserved without a collection accession or independent taxonomic mapping. No missing volume, concentration, yield denominator or graphical point is inferred.",
+    "This screening-only proposal has no numerical fermentation measurement; scientific eligibility for native admission requires independent review."
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "The reported label is retained; a verified culture-collection accession or independent taxonomy crosswalk is not supplied."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No resource-specific PISCES match has been verified; no flowsheet or techno-economic content is imported."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "vi24-screen-160ml",
+      "reason": "Five categorical screening flags are reported. No exact numerical result is supplied for this strain at this scale; no values are invented from threshold headers."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "vi24-screen-160ml",
+      "reason": "Inoculum volume, actual post-inoculation fill and final broth volume are unreported."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Only one preliminary liquid-culture scale and categorical screening flags are reported for this label. No matched quantitative comparison between cultivation scales is established."
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/fermentation7030099",
+      "title": "Guerrini et al. (2021). Selection of Indigenous Saccharomyces cerevisiae Strains and Exploitation of a Pilot-Plant to Produce Fresh Yeast Starter Cultures in a Winery",
+      "claim": "The paper reports native Saccharomyces cerevisiae strain VI 24 from the winery isolate collection. It is not one of the six selected for subsequent laboratory characterization. Inter-delta typing does not establish an external accession; generic commercial Starter 1–12 labels are not mapped to this strain.",
+      "locator": "Pages 6–8 §3.1–3.2, Figure 2 and Table 1",
+      "source_license": "CC BY 4.0; copyright 2021 by the authors, original article PDF page 1."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-20T22:14:03Z",
+      "curator": "GPT-Rosalind/Codex /root",
+      "action": "CREATE",
+      "summary": "Curate VI 24 cultivation evidence from Guerrini 2021",
+      "history_file": "history/records/saccharomyces-cerevisiae-vi24-guerrini2021-must-screen-scale-context/2026-12-20T221403Z-gpt-rosalind-codex-root-e9b7e1.yaml"
+    }
+  ]
+}
