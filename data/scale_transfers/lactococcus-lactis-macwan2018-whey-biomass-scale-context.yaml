@@ -1,0 +1,415 @@
+{
+  "id": "ScaleupMech:lactococcus-lactis-macwan2018-whey-biomass-scale-context",
+  "name": "Lactococcus lactis (strain unreported) Macwan2018 whey biomass scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Organism-level June laboratory and pilot whey cultivation, with strain unreported. Dry-biomass entries preserve a per-liter basis with missing mass unit. Pilot pellet viability is a separate endpoint; no normalized scale comparison is constructed.",
+  "organism": {
+    "reported_name": "Lactococcus lactis",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+        "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+        "locator": "Methods, p. 46, culture provider and separate laboratory inoculations; actual Tables 1–3, p. 49, Lactococcus lactis rows",
+        "claim": "Lactococcus lactis is reported among cultures acquired from the Dairy Microbiology Department, AAU, Anand, Gujarat and individually inoculated for laboratory biomass production. Tables 1–3 report its laboratory/pilot results. No strain label or accession is supplied; no adjacent MTCC label or inferred taxonomy mapping is assigned. Downstream mixed starters are separate.",
+        "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Actual whey-based cultivation first at laboratory scale and then in a controlled fermenter supplies dry biomass. Source-specific medium, assay, volume and timepoint statements are retained separately; downstream mixed dairy-product production is outside the selected culture cohort.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+        "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+        "claim": "The June laboratory protocol prepares 500 ml of optimized whey-based medium, sterilizes it at 121°C for 20 min, inoculates the cultures separately at 2% and incubates them at 40°C for 12 h. The 500 ml describes prepared initial medium, not a reported vessel capacity or final broth volume. The Results state that the whole medium is centrifuged after 12 h. Activation at 42°C for 8–12 h is a separate preceding step.",
+        "locator": "Materials and Methods, p. 46, Production of cell biomass at Laboratory Scale; Results and Discussion, p. 48, Laboratory Scale for Biomass Production",
+        "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+      },
+      {
+        "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+        "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+        "claim": "The June abstract labels the pilot scale 3 liters; it does not state whether that amount is working, initial or final culture volume. Methods separately specify a 5 lit fully automatic fermenter, 2% (w/v) inoculum, pH-controlled batch cultivation, 80 rpm agitation and dissolved oxygen below 20%. After 12 h, samples are collected from 1 lit of thoroughly mixed fermented medium. That 1 lit is an analytical sampling amount, not reactor fill. The pilot temperature and pH setpoint are not numerically supplied in this protocol.",
+        "locator": "Abstract, p. 45; Materials and Methods, p. 46, Production of cell Biomass at Pilot Scale",
+        "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+      },
+      {
+        "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+        "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+        "claim": "The June paper explicitly describes laboratory then pilot scale-up and states that the study is consistent with literature reporting higher biomass in a bioreactor. Its numerical about-two-times discussion follows a cited other-strain study, so no new ratio or strain-specific significance is inferred here. Culture controls, incomplete mass units, replicate reporting and assay discrepancies prevent a normalized typed comparison in this narrow record. Duplicate viable-count plates are analytical replication for a different endpoint, not evidence of duplicate biomass fermentations. Mixed dairy-product formulations and their sensory outcomes are excluded.",
+        "locator": "Results and Discussion, p. 48, Scaling up of the optimized process to a pilot scale for production of biomass; p. 49, right-column paragraphs beginning Above reported study and Total viable count; Materials and Methods, p. 46, Total Viable Counts; downstream sections, pp. 50–54",
+        "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "lactococcus-june-laboratory",
+      "name": "June paper: 500 ml laboratory medium",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Lactococcus lactis is inoculated separately into the June optimized whey medium at 2% and incubated at 40°C for 12 h. The 500 ml is the prepared medium charge; no laboratory vessel capacity or final fill is inferred. This is a publication-specific reporting context, with the selected dry-biomass basis taken only from the June table.",
+      "volumes": [
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "500",
+            "qualifier": "REPORTED",
+            "value": 500,
+            "unit": "ml",
+            "basis": "June Methods/Results amount of prepared laboratory whey medium before culture addition; not vessel capacity, inoculum volume or final broth.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+                "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+                "claim": "The June laboratory protocol prepares 500 ml of optimized whey-based medium, sterilizes it at 121°C for 20 min, inoculates the cultures separately at 2% and incubates them at 40°C for 12 h. The 500 ml describes prepared initial medium, not a reported vessel capacity or final broth volume. The Results state that the whole medium is centrifuged after 12 h. Activation at 42°C for 8–12 h is a separate preceding step.",
+                "locator": "Materials and Methods, p. 46, Production of cell biomass at Laboratory Scale; Results and Discussion, p. 48, Laboratory Scale for Biomass Production",
+                "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "June whey-based optimized/standardized medium prepared as standardized in the authors’ laboratory. A complete growth-medium recipe is not supplied here. The specific December MTCC 5463 recipe and later mixed dairy-product formulations are not imported.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+            "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+            "claim": "The June laboratory protocol prepares 500 ml of optimized whey-based medium, sterilizes it at 121°C for 20 min, inoculates the cultures separately at 2% and incubates them at 40°C for 12 h. The 500 ml describes prepared initial medium, not a reported vessel capacity or final broth volume. The Results state that the whole medium is centrifuged after 12 h. Activation at 42°C for 8–12 h is a separate preceding step.",
+            "locator": "Materials and Methods, p. 46, Production of cell biomass at Laboratory Scale; Results and Discussion, p. 48, Laboratory Scale for Biomass Production",
+            "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+          "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+          "locator": "Methods, p. 46, culture provider and separate laboratory inoculations; actual Tables 1–3, p. 49, Lactococcus lactis rows",
+          "claim": "Lactococcus lactis is reported among cultures acquired from the Dairy Microbiology Department, AAU, Anand, Gujarat and individually inoculated for laboratory biomass production. Tables 1–3 report its laboratory/pilot results. No strain label or accession is supplied; no adjacent MTCC label or inferred taxonomy mapping is assigned. Downstream mixed starters are separate.",
+          "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+        },
+        {
+          "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+          "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+          "claim": "The June laboratory protocol prepares 500 ml of optimized whey-based medium, sterilizes it at 121°C for 20 min, inoculates the cultures separately at 2% and incubates them at 40°C for 12 h. The 500 ml describes prepared initial medium, not a reported vessel capacity or final broth volume. The Results state that the whole medium is centrifuged after 12 h. Activation at 42°C for 8–12 h is a separate preceding step.",
+          "locator": "Materials and Methods, p. 46, Production of cell biomass at Laboratory Scale; Results and Discussion, p. 48, Laboratory Scale for Biomass Production",
+          "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+        },
+        {
+          "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+          "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+          "claim": "The June Methods describe centrifugation at 6000 x g for 20 min at 4°C, two saline washes (0.85% w/v) and gravimetric wet yield. The laboratory Results instead describe 6000 rpm for 20 min at 4°C, one phosphate-buffer-saline wash (0.85%) and oven drying to constant moisture at 102 ± 2°C. The laboratory Table 1 entries are retained as observed dry-biomass assay results. The separate pilot paragraph on p. 49 explicitly describes the 12 h Table 2 dry yield as calculated, so its selected pilot result is retained as REPORTED_CALCULATION. The detailed pilot dry-assay calculation is not specified. Neither centrifugal-speed unit nor wash procedure is silently reconciled; no new dry-mass, concentration or biomass-per-substrate calculation is made by the curator.",
+          "locator": "Materials and Methods, p. 46, Production of cell biomass at Laboratory Scale; Results and Discussion, p. 48, Laboratory Scale for Biomass Production, pellet-preparation paragraph; Table 1, p. 49; pilot subsection and Table 2, p. 49",
+          "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+        }
+      ]
+    },
+    {
+      "condition_id": "lactococcus-june-pilot",
+      "name": "June paper: pilot designation and fermenter apparatus",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The abstract’s 3 liters pilot designation remains unclassified as a liquid-volume role. Methods separately label the apparatus a 5 lit fully automatic fermenter. The selected endpoint follows 12 h of pH-controlled batch culture at 80 rpm and dissolved oxygen below 20%. The 1 lit analytical sampling amount does not establish working fill; pilot temperature and pH setpoint are not numerically assigned.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "3",
+            "qualifier": "REPORTED",
+            "value": 3,
+            "unit": "liters",
+            "basis": "June abstract pilot-scale designation; working, initial and final culture-volume roles are not specified. Kept separate from the Methods apparatus size and analytical sample.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+                "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+                "claim": "The June abstract labels the pilot scale 3 liters; it does not state whether that amount is working, initial or final culture volume. Methods separately specify a 5 lit fully automatic fermenter, 2% (w/v) inoculum, pH-controlled batch cultivation, 80 rpm agitation and dissolved oxygen below 20%. After 12 h, samples are collected from 1 lit of thoroughly mixed fermented medium. That 1 lit is an analytical sampling amount, not reactor fill. The pilot temperature and pH setpoint are not numerically supplied in this protocol.",
+                "locator": "Abstract, p. 45; Materials and Methods, p. 46, Production of cell Biomass at Pilot Scale",
+                "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "lit",
+            "basis": "June Methods apparatus designation, a 5 lit fully automatic fermenter, represented as nominal vessel size. It is not a reported liquid fill; the abstract’s 3 liters is separately unclassified.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+                "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+                "claim": "The June abstract labels the pilot scale 3 liters; it does not state whether that amount is working, initial or final culture volume. Methods separately specify a 5 lit fully automatic fermenter, 2% (w/v) inoculum, pH-controlled batch cultivation, 80 rpm agitation and dissolved oxygen below 20%. After 12 h, samples are collected from 1 lit of thoroughly mixed fermented medium. That 1 lit is an analytical sampling amount, not reactor fill. The pilot temperature and pH setpoint are not numerically supplied in this protocol.",
+                "locator": "Abstract, p. 45; Materials and Methods, p. 46, Production of cell Biomass at Pilot Scale",
+                "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "June optimized whey-based medium with 2% (w/v) culture, under pH control. The laboratory 40°C condition and a complete December growth-medium recipe are not projected onto this pilot protocol.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+            "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+            "claim": "The June abstract labels the pilot scale 3 liters; it does not state whether that amount is working, initial or final culture volume. Methods separately specify a 5 lit fully automatic fermenter, 2% (w/v) inoculum, pH-controlled batch cultivation, 80 rpm agitation and dissolved oxygen below 20%. After 12 h, samples are collected from 1 lit of thoroughly mixed fermented medium. That 1 lit is an analytical sampling amount, not reactor fill. The pilot temperature and pH setpoint are not numerically supplied in this protocol.",
+            "locator": "Abstract, p. 45; Materials and Methods, p. 46, Production of cell Biomass at Pilot Scale",
+            "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+          "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+          "locator": "Methods, p. 46, culture provider and separate laboratory inoculations; actual Tables 1–3, p. 49, Lactococcus lactis rows",
+          "claim": "Lactococcus lactis is reported among cultures acquired from the Dairy Microbiology Department, AAU, Anand, Gujarat and individually inoculated for laboratory biomass production. Tables 1–3 report its laboratory/pilot results. No strain label or accession is supplied; no adjacent MTCC label or inferred taxonomy mapping is assigned. Downstream mixed starters are separate.",
+          "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+        },
+        {
+          "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+          "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+          "claim": "The June abstract labels the pilot scale 3 liters; it does not state whether that amount is working, initial or final culture volume. Methods separately specify a 5 lit fully automatic fermenter, 2% (w/v) inoculum, pH-controlled batch cultivation, 80 rpm agitation and dissolved oxygen below 20%. After 12 h, samples are collected from 1 lit of thoroughly mixed fermented medium. That 1 lit is an analytical sampling amount, not reactor fill. The pilot temperature and pH setpoint are not numerically supplied in this protocol.",
+          "locator": "Abstract, p. 45; Materials and Methods, p. 46, Production of cell Biomass at Pilot Scale",
+          "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+        },
+        {
+          "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+          "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+          "claim": "The June Methods describe centrifugation at 6000 x g for 20 min at 4°C, two saline washes (0.85% w/v) and gravimetric wet yield. The laboratory Results instead describe 6000 rpm for 20 min at 4°C, one phosphate-buffer-saline wash (0.85%) and oven drying to constant moisture at 102 ± 2°C. The laboratory Table 1 entries are retained as observed dry-biomass assay results. The separate pilot paragraph on p. 49 explicitly describes the 12 h Table 2 dry yield as calculated, so its selected pilot result is retained as REPORTED_CALCULATION. The detailed pilot dry-assay calculation is not specified. Neither centrifugal-speed unit nor wash procedure is silently reconciled; no new dry-mass, concentration or biomass-per-substrate calculation is made by the curator.",
+          "locator": "Materials and Methods, p. 46, Production of cell biomass at Laboratory Scale; Results and Discussion, p. 48, Laboratory Scale for Biomass Production, pellet-preparation paragraph; Table 1, p. 49; pilot subsection and Table 2, p. 49",
+          "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+        },
+        {
+          "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+          "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+          "claim": "The June paper explicitly describes laboratory then pilot scale-up and states that the study is consistent with literature reporting higher biomass in a bioreactor. Its numerical about-two-times discussion follows a cited other-strain study, so no new ratio or strain-specific significance is inferred here. Culture controls, incomplete mass units, replicate reporting and assay discrepancies prevent a normalized typed comparison in this narrow record. Duplicate viable-count plates are analytical replication for a different endpoint, not evidence of duplicate biomass fermentations. Mixed dairy-product formulations and their sensory outcomes are excluded.",
+          "locator": "Results and Discussion, p. 48, Scaling up of the optimized process to a pilot scale for production of biomass; p. 49, right-column paragraphs beginning Above reported study and Total viable count; Materials and Methods, p. 46, Total Viable Counts; downstream sections, pp. 50–54",
+          "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+        },
+        {
+          "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+          "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+          "locator": "Actual Table 3 and adjoining pilot Results, p. 49; Methods Total Viable Counts, p. 46",
+          "claim": "Lactococcus lactis (strain unreported) has a reported pilot viable count of 9.91 log cfu/g in pelleted biomass after 12 h. The wet/dry gram basis is unspecified. Generic Methods log cfu/ml wording does not replace the explicit per-gram endpoint. Duplicate agar plates are technical analysis, not independent fermentation n. No uncertainty is supplied for this entry.",
+          "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "lactococcus-june-lab-dry-biomass",
+      "condition_id": "lactococcus-june-laboratory",
+      "endpoint": "BIOMASS",
+      "name": "June dry biomass with mass unit unreported",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "1.30",
+        "qualifier": "REPORTED",
+        "value": 1.3,
+        "unit": "per liter",
+        "basis": "June Table 1, exact Lactococcus lactis row in the laboratory experiment, headed Dry Yield of biomass per liter. Only the denominator phrase is supplied: the mass unit is missing, so this is not asserted to be g/L. Source dry-biomass assay after 12 h; uncertainty and independent biomass-culture n are not reported. No unit restoration, dry-mass conversion or yield per substrate is inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+            "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+            "claim": "The June Methods describe centrifugation at 6000 x g for 20 min at 4°C, two saline washes (0.85% w/v) and gravimetric wet yield. The laboratory Results instead describe 6000 rpm for 20 min at 4°C, one phosphate-buffer-saline wash (0.85%) and oven drying to constant moisture at 102 ± 2°C. The laboratory Table 1 entries are retained as observed dry-biomass assay results. The separate pilot paragraph on p. 49 explicitly describes the 12 h Table 2 dry yield as calculated, so its selected pilot result is retained as REPORTED_CALCULATION. The detailed pilot dry-assay calculation is not specified. Neither centrifugal-speed unit nor wash procedure is silently reconciled; no new dry-mass, concentration or biomass-per-substrate calculation is made by the curator.",
+            "locator": "Materials and Methods, p. 46, Production of cell biomass at Laboratory Scale; Results and Discussion, p. 48, Laboratory Scale for Biomass Production, pellet-preparation paragraph; Table 1, p. 49; pilot subsection and Table 2, p. 49",
+            "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+          },
+          {
+            "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+            "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+            "locator": "Actual Tables 1–2, p. 49, Lactococcus lactis rows; laboratory Results, p. 48; pilot Results, p. 49",
+            "claim": "Lactococcus lactis has laboratory dry biomass 1.30 and pilot dry biomass 3.11, under per-liter headings lacking a mass unit. The adjoining Results give 12 h. Do not restore g/L, infer absolute dry mass, add uncertainty or assign biological n. Pilot dry yield is explicitly described as calculated; laboratory dry-pellet assay remains observed with method inconsistencies retained.",
+            "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+          }
+        ]
+      },
+      "sampling_context": "June laboratory endpoint after 12 h. Table 1 supplies the value and incomplete per-liter basis; the adjacent Results supply the clock. This is not a growth-rate estimate or the separate viable-cell count."
+    },
+    {
+      "measurement_id": "lactococcus-june-pilot-dry-biomass",
+      "condition_id": "lactococcus-june-pilot",
+      "endpoint": "BIOMASS",
+      "name": "June dry biomass with mass unit unreported",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "3.11",
+        "qualifier": "REPORTED",
+        "value": 3.11,
+        "unit": "per liter",
+        "basis": "June Table 2, exact Lactococcus lactis row in the pilot fermenter experiment, headed Dry Yield of biomass per liter. Only the denominator phrase is supplied: the mass unit is missing, so this is not asserted to be g/L. Source dry-biomass assay after 12 h; uncertainty and independent biomass-culture n are not reported. No unit restoration, dry-mass conversion or yield per substrate is inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+            "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+            "claim": "The June Methods describe centrifugation at 6000 x g for 20 min at 4°C, two saline washes (0.85% w/v) and gravimetric wet yield. The laboratory Results instead describe 6000 rpm for 20 min at 4°C, one phosphate-buffer-saline wash (0.85%) and oven drying to constant moisture at 102 ± 2°C. The laboratory Table 1 entries are retained as observed dry-biomass assay results. The separate pilot paragraph on p. 49 explicitly describes the 12 h Table 2 dry yield as calculated, so its selected pilot result is retained as REPORTED_CALCULATION. The detailed pilot dry-assay calculation is not specified. Neither centrifugal-speed unit nor wash procedure is silently reconciled; no new dry-mass, concentration or biomass-per-substrate calculation is made by the curator.",
+            "locator": "Materials and Methods, p. 46, Production of cell biomass at Laboratory Scale; Results and Discussion, p. 48, Laboratory Scale for Biomass Production, pellet-preparation paragraph; Table 1, p. 49; pilot subsection and Table 2, p. 49",
+            "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+          },
+          {
+            "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+            "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+            "locator": "Actual Tables 1–2, p. 49, Lactococcus lactis rows; laboratory Results, p. 48; pilot Results, p. 49",
+            "claim": "Lactococcus lactis has laboratory dry biomass 1.30 and pilot dry biomass 3.11, under per-liter headings lacking a mass unit. The adjoining Results give 12 h. Do not restore g/L, infer absolute dry mass, add uncertainty or assign biological n. Pilot dry yield is explicitly described as calculated; laboratory dry-pellet assay remains observed with method inconsistencies retained.",
+            "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+          }
+        ]
+      },
+      "sampling_context": "June pilot fermenter endpoint after 12 h. Table 2 supplies the value and incomplete per-liter basis; the adjacent Results supply the clock. This is not a growth-rate estimate or the separate viable-cell count."
+    },
+    {
+      "measurement_id": "lactococcus-june-pilot-pellet-viable-count",
+      "condition_id": "lactococcus-june-pilot",
+      "endpoint": "OTHER",
+      "name": "Pilot total viable count in pelleted biomass",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "9.91",
+        "qualifier": "REPORTED",
+        "value": 9.91,
+        "unit": "log cfu/g",
+        "basis": "Per gram of pelleted biomass; wet/dry mass basis unreported. No exponentiation, conversion to broth counts, SD or biological n is inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+            "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+            "locator": "Actual Table 3 and adjoining pilot Results, p. 49; Methods Total Viable Counts, p. 46",
+            "claim": "Lactococcus lactis (strain unreported) has a reported pilot viable count of 9.91 log cfu/g in pelleted biomass after 12 h. The wet/dry gram basis is unspecified. Generic Methods log cfu/ml wording does not replace the explicit per-gram endpoint. Duplicate agar plates are technical analysis, not independent fermentation n. No uncertainty is supplied for this entry.",
+            "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+          }
+        ]
+      },
+      "sampling_context": "Pelleted biomass after 12 h of pilot fermentation, separate from dry biomass and downstream starter resuscitation."
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "limitations": [
+    "The selected cohort is SCALE_CONTEXT with no comparison objects. The source explicitly describes actual laboratory-to-pilot cultivation, but this record preserves source assertions without constructing a normalized pair or asserting a scale-only effect.",
+    "June Tables 1 and 2 give a per-liter dry-biomass heading with no mass unit. The unit field deliberately preserves only per liter and is physically incomplete; neither a g/L label nor an absolute dry mass is inferred. The source’s word yield is not treated as biomass per substrate consumed.",
+    "The June 500 ml is initial prepared medium; 3 liters is an unclassified pilot designation; 5 lit labels the fermenter apparatus; 1 lit is analytical sampling. No working fill, final volume, culture-volume sum, inoculum volume or scale ratio is calculated from these statements.",
+    "June Methods describe 6000 x g and two saline washes, while laboratory Results describe 6000 rpm and one phosphate-buffer-saline wash. The selected results are labelled dry biomass; these assay details are not silently reconciled or converted. Pilot-specific dry-assay preparation is incompletely resolved.",
+    "No independent biomass-cultivation replicate count, biomass uncertainty, source raw data or batch-level pairing is supplied for the selected June entries. Duplicate viable-count plates pertain to a different analytical endpoint. No SD, SE or biological n is invented.",
+    "The June laboratory incubation is 40°C for 12 h. Pilot temperature and pH setpoint are not numerically supplied. The general statement that optimum conditions were held constant does not supply missing values or prove equal operation across scales.",
+    "The June optimized whey recipe is not fully specified. Culture activation, production cultures, frozen biomass resuscitation, mixed dairy starters and downstream products are distinct stages. The latter stages and their sensory/composition endpoints are excluded.",
+    "The about-two-times discussion follows a cited external study and is not used as a newly calculated strain-specific ratio. The cited studies, standards, independent culture-collection records and source raw data were not accessed as primary evidence for this candidate.",
+    "Cached article-specific journal HTML records CC BY 4.0; fresh access was unavailable on 2026-12-20; the original PDF retains an All rights reserved notice. Both version/source-specific statements are preserved. Generic journal licence text is not substituted for the article page; no source original is added to Git.",
+    "No strain label is reported for Lactococcus lactis; all results are source-organism-specific and cannot be assigned to an inferred strain.",
+    "Pilot viable counts are per gram of pelleted biomass with wet/dry basis unspecified. Generic Methods log cfu/ml and endpoint log cfu/g statements remain distinct; plate duplication is not biological replication."
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "lactococcus-june-laboratory",
+      "reason": "The June 500 ml denotes prepared medium. Vessel capacity, exact inoculum volume and actual/final culture fill are not reported; no volume is derived from 2%."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "lactococcus-june-pilot",
+      "reason": "The June 3 liters designation does not establish its working/initial/final role. The 5 lit apparatus size and 1 lit analytical sampling amount are distinct; actual/final culture fill and inoculum volume remain unreported."
+    },
+    {
+      "scope": "media",
+      "condition_id": "lactococcus-june-laboratory",
+      "reason": "The June source identifies an optimized whey medium but does not provide its complete growth recipe; the December MTCC 5463 recipe is not assigned to this context."
+    },
+    {
+      "scope": "media",
+      "condition_id": "lactococcus-june-pilot",
+      "reason": "Exact growth-medium composition, numerical pilot temperature and pH setpoint are not established by the June pilot protocol."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "lactococcus-june-laboratory",
+      "reason": "The June dry-biomass mass unit, uncertainty and independent fermentation count are absent; Methods and Results disagree on centrifugal-speed unit and wash procedure. The partial per-liter heading remains explicit."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "lactococcus-june-pilot",
+      "reason": "The June pilot biomass entry lacks its mass unit and uncertainty/independent fermentation count. The exact pilot dry-pellet preparation is not separately resolved from the source’s inconsistent general/laboratory preparation descriptions."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Successful scale-up and qualitative higher-biomass prose do not resolve the missing June mass unit, assay discrepancies, controls or independent replication. No normalized or statistical cross-scale comparison is typed."
+    },
+    {
+      "scope": "strain",
+      "reason": "The source reports Lactococcus lactis without a strain label or accession. Provider attribution does not identify a strain; adjacent MTCC labels and taxonomy mappings are not inferred."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource was established."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "lactococcus-june-pilot",
+      "reason": "Pellet wet/dry gram basis, uncertainty and independent fermentation n are unreported; generic assay and endpoint count units differ."
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+      "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+      "locator": "Methods, p. 46, culture provider and separate laboratory inoculations; actual Tables 1–3, p. 49, Lactococcus lactis rows",
+      "claim": "Lactococcus lactis is reported among cultures acquired from the Dairy Microbiology Department, AAU, Anand, Gujarat and individually inoculated for laboratory biomass production. Tables 1–3 report its laboratory/pilot results. No strain label or accession is supplied; no adjacent MTCC label or inferred taxonomy mapping is assigned. Downstream mixed starters are separate.",
+      "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+    },
+    {
+      "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+      "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+      "claim": "The June laboratory protocol prepares 500 ml of optimized whey-based medium, sterilizes it at 121°C for 20 min, inoculates the cultures separately at 2% and incubates them at 40°C for 12 h. The 500 ml describes prepared initial medium, not a reported vessel capacity or final broth volume. The Results state that the whole medium is centrifuged after 12 h. Activation at 42°C for 8–12 h is a separate preceding step.",
+      "locator": "Materials and Methods, p. 46, Production of cell biomass at Laboratory Scale; Results and Discussion, p. 48, Laboratory Scale for Biomass Production",
+      "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+    },
+    {
+      "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+      "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+      "claim": "The June abstract labels the pilot scale 3 liters; it does not state whether that amount is working, initial or final culture volume. Methods separately specify a 5 lit fully automatic fermenter, 2% (w/v) inoculum, pH-controlled batch cultivation, 80 rpm agitation and dissolved oxygen below 20%. After 12 h, samples are collected from 1 lit of thoroughly mixed fermented medium. That 1 lit is an analytical sampling amount, not reactor fill. The pilot temperature and pH setpoint are not numerically supplied in this protocol.",
+      "locator": "Abstract, p. 45; Materials and Methods, p. 46, Production of cell Biomass at Pilot Scale",
+      "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+    },
+    {
+      "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+      "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+      "claim": "The June paper explicitly describes laboratory then pilot scale-up and states that the study is consistent with literature reporting higher biomass in a bioreactor. Its numerical about-two-times discussion follows a cited other-strain study, so no new ratio or strain-specific significance is inferred here. Culture controls, incomplete mass units, replicate reporting and assay discrepancies prevent a normalized typed comparison in this narrow record. Duplicate viable-count plates are analytical replication for a different endpoint, not evidence of duplicate biomass fermentations. Mixed dairy-product formulations and their sensory outcomes are excluded.",
+      "locator": "Results and Discussion, p. 48, Scaling up of the optimized process to a pilot scale for production of biomass; p. 49, right-column paragraphs beginning Above reported study and Total viable count; Materials and Methods, p. 46, Total Viable Counts; downstream sections, pp. 50–54",
+      "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+    },
+    {
+      "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+      "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+      "claim": "The June Methods describe centrifugation at 6000 x g for 20 min at 4°C, two saline washes (0.85% w/v) and gravimetric wet yield. The laboratory Results instead describe 6000 rpm for 20 min at 4°C, one phosphate-buffer-saline wash (0.85%) and oven drying to constant moisture at 102 ± 2°C. The laboratory Table 1 entries are retained as observed dry-biomass assay results. The separate pilot paragraph on p. 49 explicitly describes the 12 h Table 2 dry yield as calculated, so its selected pilot result is retained as REPORTED_CALCULATION. The detailed pilot dry-assay calculation is not specified. Neither centrifugal-speed unit nor wash procedure is silently reconciled; no new dry-mass, concentration or biomass-per-substrate calculation is made by the curator.",
+      "locator": "Materials and Methods, p. 46, Production of cell biomass at Laboratory Scale; Results and Discussion, p. 48, Laboratory Scale for Biomass Production, pellet-preparation paragraph; Table 1, p. 49; pilot subsection and Table 2, p. 49",
+      "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+    },
+    {
+      "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+      "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+      "locator": "Actual Table 3 and adjoining pilot Results, p. 49; Methods Total Viable Counts, p. 46",
+      "claim": "Lactococcus lactis (strain unreported) has a reported pilot viable count of 9.91 log cfu/g in pelleted biomass after 12 h. The wet/dry gram basis is unspecified. Generic Methods log cfu/ml wording does not replace the explicit per-gram endpoint. Duplicate agar plates are technical analysis, not independent fermentation n. No uncertainty is supplied for this entry.",
+      "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+    },
+    {
+      "reference": "https://doi.org/10.30954/2321-712X.01.2018.6",
+      "title": "Macwan et al. (June 2018). Development of Fermented Dairy Products from Lactic Acid Bacterial Biomass Grown in Whey based Medium",
+      "locator": "Actual Tables 1–2, p. 49, Lactococcus lactis rows; laboratory Results, p. 48; pilot Results, p. 49",
+      "claim": "Lactococcus lactis has laboratory dry biomass 1.30 and pilot dry biomass 3.11, under per-liter headings lacking a mass unit. The adjoining Results give 12 h. Do not restore g/L, infer absolute dry mass, add uncertainty or assign biological n. Pilot dry yield is explicitly described as calculated; laboratory dry-pellet assay remains observed with method inconsistencies retained.",
+      "source_license": "The shared catalog records an article-specific CC BY 4.0 notice at https://intjfermentedfoods.com/Journal/abstract/id/MzE5Nw==. The inspected original PDF retains © 2018 New Delhi Publishers, All rights reserved. These version-specific statements remain distinct; fresh landing-page access was unavailable on 2026-12-20. The original stays outside Git."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-20T15:08:27Z",
+      "curator": "GPT-Rosalind/Codex /root",
+      "action": "CREATE",
+      "summary": "Curate Macwan 2018 lactococcus cultivation-scale evidence",
+      "history_file": "history/records/lactococcus-lactis-macwan2018-whey-biomass-scale-context/2026-12-20T150827Z-gpt-rosalind-codex-root-f6b4cc.yaml"
+    }
+  ]
+}
