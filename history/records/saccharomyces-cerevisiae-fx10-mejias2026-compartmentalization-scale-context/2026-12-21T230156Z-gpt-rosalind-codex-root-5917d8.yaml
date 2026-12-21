@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-fx10-mejias2026-compartmentalization-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-fx10-mejias2026-compartmentalization-scale-context"
+  },
+  "session": {
+    "id": "2026-12-21T230156Z-gpt-rosalind-codex-root-5917d8",
+    "timestamp": "2026-12-21T23:01:56Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "GPT-Rosalind/Codex /root",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate FX10 compartmentalization cultivation contexts from Mejias-Ortiz 2026.",
+      "details": "Complete primary and supplementary sources assessed independently in 20261221T225651Z-mejias2026-fx10-complete-independent. Preserve all5 conditions,12 component volumes,101 measurements,33 context comparisons and64 labelled table positions. Source contradictions remain explicit; no invented volatile identity, summed working volume or scale equivalence."
+    }
+  ]
+}
