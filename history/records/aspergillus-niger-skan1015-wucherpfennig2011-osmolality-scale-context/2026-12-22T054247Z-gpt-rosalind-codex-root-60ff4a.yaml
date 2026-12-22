@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/aspergillus-niger-skan1015-wucherpfennig2011-osmolality-scale-context.yaml",
+    "slug": "aspergillus-niger-skan1015-wucherpfennig2011-osmolality-scale-context"
+  },
+  "session": {
+    "id": "2026-12-22T054247Z-gpt-rosalind-codex-root-60ff4a",
+    "timestamp": "2026-12-22T05:42:47Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "GPT-Rosalind/Codex /root",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct CREATE provenance wording for assay controls and biomass shock incubations.",
+      "details": "Correct the experimental-material description in the CREATE provenance at history/records/aspergillus-niger-skan1015-wucherpfennig2011-osmolality-scale-context/2026-12-22T051918Z-gpt-rosalind-codex-root-3cdd7a.yaml (SHA256 4d462a14e0267fae387b38441602fd2e276039d09a3782ebd4fc5f9f2c7a6075). Wucherpfennig2011, DOI 10.1186/1475-2859-10-58, PDF p. 3 describes a sterile-filtered culture-supernatant assay-interference control. PDF p. 4 and Figure 3 describe separate osmotic-shock/control incubations containing harvested fungal biomass. These procedures must not be conflated. This append-only EDIT corrects the historical wording identified by 20261222T053355Z-wucherpfennig2011-two-strain-native-independent; the original CREATE sidecar and its link remain unchanged. No scientific record field, quantity, condition, comparison, source interpretation or identifier changes."
+    }
+  ]
+}
