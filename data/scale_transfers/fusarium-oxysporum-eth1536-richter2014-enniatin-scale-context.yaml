@@ -1,0 +1,123 @@
+{
+  "id": "ScaleupMech:fusarium-oxysporum-eth1536-richter2014-enniatin-scale-context",
+  "name": "Richter2014 ETH1536 enniatin cultivation evidence",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Source-reported cultivation evidence for Fusarium oxysporum ETH1536; preserve strain-specific experimental scope and unresolved source details.",
+  "organism": {
+    "reported_name": "Fusarium oxysporum",
+    "strain_label": "ETH1536",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+        "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+        "locator": "PDF p. 4, Heterologous expression Results, named producer control; p. 11, Table 1",
+        "claim": "Fusarium oxysporum ETH1536 is an explicitly source-named experimental strain. No taxonomy CURIE or collection identifier is inferred. Table 1 describes wild type.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Current-study F. oxysporum ETH1536 producer control with unspecified cultivation scale. Historical ETH 1536 titers and the species-only Figure 6 comparator are not assigned to this current control.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+        "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+        "locator": "PDF p. 4, Heterologous expression Results, named producer control; p. 11, Table 1",
+        "claim": "Fusarium oxysporum ETH1536 is an explicitly source-named experimental strain. No taxonomy CURIE or collection identifier is inferred. Table 1 describes wild type.",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+        "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+        "locator": "PDF p. 4, Heterologous expression Results; p. 11, Table 1",
+        "claim": "Fusarium oxysporum strain ETH1536 is explicitly a current control. Its cultivation volume, medium and numerical outcome are not strain-bound. Table 1 describes wild type; the historical Discussion mentions randomly mutagenized ETH 1536, a distinct source context.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "current-producer-control",
+      "name": "Current original-producer control",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The page 4 experiment explicitly includes ETH1536. Figure 3 omits it; 20 ml and 40 h are not silently assigned. Extraction/chemical-reference evidence is retained separately from cultivation outcomes.",
+      "strain_context": {
+        "summary": "Reported strain ETH1536.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+            "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+            "locator": "PDF p. 4, Heterologous expression Results, named producer control; p. 11, Table 1",
+            "claim": "Fusarium oxysporum ETH1536 is an explicitly source-named experimental strain. No taxonomy CURIE or collection identifier is inferred. Table 1 describes wild type.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+          "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+          "locator": "PDF p. 4, Heterologous expression Results; p. 11, Table 1",
+          "claim": "Fusarium oxysporum strain ETH1536 is explicitly a current control. Its cultivation volume, medium and numerical outcome are not strain-bound. Table 1 describes wild type; the historical Discussion mentions randomly mutagenized ETH 1536, a distinct source context.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [],
+  "comparisons": [],
+  "pisces_links": [],
+  "limitations": [
+    "Source literals, qualifiers, units and bases are retained without new ratios, conversions, graph digitization or inferred final volumes.",
+    "Reported cultivations do not establish manufacturing-scale operation; shared source observations are not new independent replicates.",
+    "No culture-collection accession or taxonomy mapping is inferred from the reported name.",
+    "The current Table 1 wild-type description and historical random-mutagenesis discussion are not reconciled; Figure 6 species identity does not prove this strain."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+      "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+      "locator": "PDF p. 4, Heterologous expression Results, named producer control; p. 11, Table 1",
+      "claim": "Fusarium oxysporum ETH1536 is an explicitly source-named experimental strain. No taxonomy CURIE or collection identifier is inferred. Table 1 describes wild type.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "pisces",
+      "reason": "No external PISCES resource metadata was verified for this strain/source; no process-equivalence claim."
+    },
+    {
+      "scope": "media",
+      "reason": "A strain- and condition-specific medium is not explicitly supplied; no other arm is silently inherited.",
+      "condition_id": "current-producer-control"
+    },
+    {
+      "scope": "volumes",
+      "reason": "No condition-specific cultivation volume is explicitly reported; no vessel or other-arm volume is inferred.",
+      "condition_id": "current-producer-control"
+    },
+    {
+      "scope": "measurements",
+      "reason": "No quantitative current ETH1536 cultivation outcome is supplied; historical titers and the species-only Figure 6 panel are not assigned.",
+      "condition_id": "current-producer-control"
+    },
+    {
+      "scope": "comparability",
+      "reason": "No source-supported cross-scale comparison of quantitative outcomes is established for this strain; DS3.1 results are not inherited."
+    },
+    {
+      "scope": "measurements",
+      "reason": "No strain- and condition-specific OTR or kLa result is reported in this article or its supplements. Dissolved-oxygen signals and morphology interpretations are not substituted for transfer coefficients."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-22T08:43:23Z",
+      "curator": "gpt-rosalind-codex-root",
+      "action": "CREATE",
+      "summary": "Curate Richter2014 ETH1536 cultivation-scale evidence",
+      "history_file": "history/records/fusarium-oxysporum-eth1536-richter2014-enniatin-scale-context/2026-12-22T084323Z-gpt-rosalind-codex-root-59f38c.yaml"
+    }
+  ]
+}
