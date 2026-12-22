@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/aspergillus-niger-ds32-richter2014-enniatin-scale-context.yaml",
+    "slug": "aspergillus-niger-ds32-richter2014-enniatin-scale-context"
+  },
+  "session": {
+    "id": "2026-12-22T084254Z-gpt-rosalind-codex-root-847b40",
+    "timestamp": "2026-12-22T08:42:54Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Richter2014 DS3.2 cultivation-scale evidence",
+      "details": "Curate the complete Richter2014 primary study (DOI 10.1186/s40694-014-0004-9), all 13 pages, seven main figures, Table 1 and both supplements. Complete independent scientific cohort review 20261222T083322Z-richter2014-sixteen-strain-complete-independent covers every source-scoped strain projection. Preserve source-reported identities and spelling/vector conflicts, exact quantity literals and qualifiers, denominator and sampling context, nominal versus initial/actual/unspecified volumes, analytical versus cultivation observations, and observed transfer versus single-scale context. Retain initial analytical limitations, qualified outcomes, material/media/protocol differences and missing strain-specific OTR/kLa. No unlabelled graph values, inferred taxonomy, summed working volume, new ratio or unsupported process equivalence."
+    }
+  ]
+}
