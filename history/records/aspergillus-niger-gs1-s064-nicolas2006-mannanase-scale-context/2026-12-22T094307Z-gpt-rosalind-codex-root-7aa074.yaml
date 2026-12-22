@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/aspergillus-niger-gs1-s064-nicolas2006-mannanase-scale-context.yaml",
+    "slug": "aspergillus-niger-gs1-s064-nicolas2006-mannanase-scale-context"
+  },
+  "session": {
+    "id": "2026-12-22T094307Z-gpt-rosalind-codex-root-7aa074",
+    "timestamp": "2026-12-22T09:43:07Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Nicolas2006 GS1-S064 cultivation-scale evidence",
+      "details": "Curate the complete De Nicolas-Santiago2006 primary study, DOI 10.2225/vol9-issue1-fulltext-2, all 11 pages, seven tables and three figures. Full six-strain scientific successor 20261222T092930Z-nicolas2006-six-strain-complete-successor-independent resolves the original qualified-outcome and locator findings. Preserve source strain labels, selected-only versus detailed-strain scope, nominal/initial/inoculum volumes, exact quantity literals, denominators, uncertainty and source calculation tiers. Retain conflicting units, positive exponents, clocks, ratio directions, statistical letters and morphology statements explicitly. Shared cellophane observations have unknown individual strain allocation. Spore-area significance does not establish diameter significance. Cultivation-scale context is not observed industrial scale transfer; no inferred taxonomy, unit conversion, new ratio, graph-derived number or unsupported comparison."
+    }
+  ]
+}
