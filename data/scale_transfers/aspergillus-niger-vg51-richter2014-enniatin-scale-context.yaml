@@ -1,0 +1,201 @@
+{
+  "id": "ScaleupMech:aspergillus-niger-vg51-richter2014-enniatin-scale-context",
+  "name": "Richter2014 VG5.1 enniatin cultivation evidence",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Source-reported cultivation evidence for Aspergillus niger VG5.1; preserve strain-specific experimental scope and unresolved source details.",
+  "organism": {
+    "reported_name": "Aspergillus niger",
+    "strain_label": "VG5.1",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+        "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+        "locator": "PDF p. 4, Results and Figure 3; p. 11, Table 1; Additional file 1, Figure S1, control lane",
+        "claim": "Aspergillus niger VG5.1 is an explicitly source-named experimental strain. No taxonomy CURIE or collection identifier is inferred. Table 1 gives pyrG+, ΔkusA, pVG2.2, single copy; this is the esyn1-free control.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Current-study enniatin cultivation. Single-scale strain evidence; DS3.1 bioreactor results are not inherited by this strain.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+        "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+        "locator": "PDF p. 4, Results and Figure 3; p. 11, Table 1; Additional file 1, Figure S1, control lane",
+        "claim": "Aspergillus niger VG5.1 is an explicitly source-named experimental strain. No taxonomy CURIE or collection identifier is inferred. Table 1 gives pyrG+, ΔkusA, pVG2.2, single copy; this is the esyn1-free control.",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+        "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+        "locator": "PDF p. 4, Results and Figure 3",
+        "claim": "Ten named pDS4.2 transformants were screened in liquid shake-flask culture. Figure 3 reports 20 ml complete medium, 5 × 10^6 spores/ml, 40 h and induction after 16 h using 20 μg/ml Dox. DS3.1 produced the highest overall enniatin concentration, about 1 mg · l−1, extracted from biomass plus supernatant. N402, VG5.1 and all pDS4.2 strains without Dox had minute detectable amounts, not exact zero. Individual other bar heights are not numerically labelled. Dox exposure is not explicitly assigned to the two control strains.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "initial-screen",
+      "name": "Initial shake-flask screen",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Figure 3 screen; overall enniatin extracted from biomass plus supernatant. Minute detectable enniatin in this control is not exact zero; Dox exposure is unspecified.",
+      "strain_context": {
+        "summary": "Reported strain VG5.1.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+            "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+            "locator": "PDF p. 4, Results and Figure 3; p. 11, Table 1; Additional file 1, Figure S1, control lane",
+            "claim": "Aspergillus niger VG5.1 is an explicitly source-named experimental strain. No taxonomy CURIE or collection identifier is inferred. Table 1 gives pyrG+, ΔkusA, pVG2.2, single copy; this is the esyn1-free control.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+          "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+          "locator": "PDF p. 4, Results and Figure 3",
+          "claim": "Ten named pDS4.2 transformants were screened in liquid shake-flask culture. Figure 3 reports 20 ml complete medium, 5 × 10^6 spores/ml, 40 h and induction after 16 h using 20 μg/ml Dox. DS3.1 produced the highest overall enniatin concentration, about 1 mg · l−1, extracted from biomass plus supernatant. N402, VG5.1 and all pDS4.2 strains without Dox had minute detectable amounts, not exact zero. Individual other bar heights are not numerically labelled. Dox exposure is not explicitly assigned to the two control strains.",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "medium": {
+        "summary": "CM; full basal formulation is delegated to reference 51.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+            "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+            "locator": "PDF p. 4, Results and Figure 3",
+            "claim": "Ten named pDS4.2 transformants were screened in liquid shake-flask culture. Figure 3 reports 20 ml complete medium, 5 × 10^6 spores/ml, 40 h and induction after 16 h using 20 μg/ml Dox. DS3.1 produced the highest overall enniatin concentration, about 1 mg · l−1, extracted from biomass plus supernatant. N402, VG5.1 and all pDS4.2 strains without Dox had minute detectable amounts, not exact zero. Individual other bar heights are not numerically labelled. Dox exposure is not explicitly assigned to the two control strains.",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+            "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+            "locator": "PDF pp. 10–11, Strains, media and molecular techniques",
+            "claim": "MM contains 1% (w · v−1) glucose and 0.1% (w · v−1) casamino acids; CM adds 0.5% (w · v−1) yeast extract. The full basal recipe is delegated to reference 51. No unreported salts or percentage bases are supplied here.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "20",
+            "qualifier": "REPORTED",
+            "unit": "ml",
+            "basis": "Reported complete-medium amount in the initial screen; not nominal flask capacity.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+                "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+                "locator": "PDF p. 4, Results and Figure 3",
+                "claim": "Ten named pDS4.2 transformants were screened in liquid shake-flask culture. Figure 3 reports 20 ml complete medium, 5 × 10^6 spores/ml, 40 h and induction after 16 h using 20 μg/ml Dox. DS3.1 produced the highest overall enniatin concentration, about 1 mg · l−1, extracted from biomass plus supernatant. N402, VG5.1 and all pDS4.2 strains without Dox had minute detectable amounts, not exact zero. Individual other bar heights are not numerically labelled. Dox exposure is not explicitly assigned to the two control strains.",
+                "source_license": "CC-BY-4.0"
+              }
+            ],
+            "value": 20
+          }
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "initial-screen-inoculum",
+      "condition_id": "initial-screen",
+      "endpoint": "OTHER",
+      "name": "Spore inoculum concentration",
+      "quantity": {
+        "reported_value": "5 × 10^6",
+        "qualifier": "REPORTED",
+        "unit": "spores/ml",
+        "basis": "Spores per ml of screen medium.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+            "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+            "locator": "PDF p. 4, Results and Figure 3",
+            "claim": "Ten named pDS4.2 transformants were screened in liquid shake-flask culture. Figure 3 reports 20 ml complete medium, 5 × 10^6 spores/ml, 40 h and induction after 16 h using 20 μg/ml Dox. DS3.1 produced the highest overall enniatin concentration, about 1 mg · l−1, extracted from biomass plus supernatant. N402, VG5.1 and all pDS4.2 strains without Dox had minute detectable amounts, not exact zero. Individual other bar heights are not numerically labelled. Dox exposure is not explicitly assigned to the two control strains.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 5000000.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported condition or outcome in PDF p. 4, Results and Figure 3; no more specific sampling clock is inferred."
+    },
+    {
+      "measurement_id": "initial-screen-time",
+      "condition_id": "initial-screen",
+      "endpoint": "OTHER",
+      "name": "Cultivation time",
+      "quantity": {
+        "reported_value": "40",
+        "qualifier": "REPORTED",
+        "unit": "h",
+        "basis": "Figure 3 total cultivation time.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+            "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+            "locator": "PDF p. 4, Results and Figure 3",
+            "claim": "Ten named pDS4.2 transformants were screened in liquid shake-flask culture. Figure 3 reports 20 ml complete medium, 5 × 10^6 spores/ml, 40 h and induction after 16 h using 20 μg/ml Dox. DS3.1 produced the highest overall enniatin concentration, about 1 mg · l−1, extracted from biomass plus supernatant. N402, VG5.1 and all pDS4.2 strains without Dox had minute detectable amounts, not exact zero. Individual other bar heights are not numerically labelled. Dox exposure is not explicitly assigned to the two control strains.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 40
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported condition or outcome in PDF p. 4, Results and Figure 3; no more specific sampling clock is inferred."
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "limitations": [
+    "Source literals, qualifiers, units and bases are retained without new ratios, conversions, graph digitization or inferred final volumes.",
+    "Reported cultivations do not establish manufacturing-scale operation; shared source observations are not new independent replicates.",
+    "No culture-collection accession or taxonomy mapping is inferred from the reported name."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1186/s40694-014-0004-9",
+      "title": "Engineering of Aspergillus niger for the production of secondary metabolites",
+      "locator": "PDF p. 4, Results and Figure 3; p. 11, Table 1; Additional file 1, Figure S1, control lane",
+      "claim": "Aspergillus niger VG5.1 is an explicitly source-named experimental strain. No taxonomy CURIE or collection identifier is inferred. Table 1 gives pyrG+, ΔkusA, pVG2.2, single copy; this is the esyn1-free control.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "pisces",
+      "reason": "No external PISCES resource metadata was verified for this strain/source; no process-equivalence claim."
+    },
+    {
+      "scope": "measurements",
+      "reason": "The exact strain-specific enniatin concentration is not numerically supplied; no bar height or minute amount is converted to an exact value.",
+      "condition_id": "initial-screen"
+    },
+    {
+      "scope": "comparability",
+      "reason": "No source-supported cross-scale comparison of quantitative outcomes is established for this strain; DS3.1 results are not inherited."
+    },
+    {
+      "scope": "measurements",
+      "reason": "No strain- and condition-specific OTR or kLa result is reported in this article or its supplements. Dissolved-oxygen signals and morphology interpretations are not substituted for transfer coefficients."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-22T08:43:12Z",
+      "curator": "gpt-rosalind-codex-root",
+      "action": "CREATE",
+      "summary": "Curate Richter2014 VG5.1 cultivation-scale evidence",
+      "history_file": "history/records/aspergillus-niger-vg51-richter2014-enniatin-scale-context/2026-12-22T084312Z-gpt-rosalind-codex-root-6ffff8.yaml"
+    }
+  ]
+}
