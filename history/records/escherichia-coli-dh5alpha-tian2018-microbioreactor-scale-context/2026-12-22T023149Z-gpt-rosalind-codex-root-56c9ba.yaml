@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/escherichia-coli-dh5alpha-tian2018-microbioreactor-scale-context.yaml",
+    "slug": "escherichia-coli-dh5alpha-tian2018-microbioreactor-scale-context"
+  },
+  "session": {
+    "id": "2026-12-22T023149Z-gpt-rosalind-codex-root-56c9ba",
+    "timestamp": "2026-12-22T02:31:49Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "GPT-Rosalind/Codex /root",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Tian2018 Escherichia coli DH5α cultivation-scale evidence.",
+      "details": "Complete Tian2018 primary article, nine figures and Table 1 independently reviewed in 20261222T021801Z-tian2018-nine-strain-correction-independent. All nine records, 43 conditions, 56 volumes, 172 measurements and 35 comparisons assessed. Linked successor resolves F1-F3 while preserving the original review. Preserve Methods/Figure 4 agitation conflict, endpoint-specific S3/S6 comparability, organism-specific qualitative monitoring, source identity and media, volume roles, OD/gas-calculated quantities, unspecified yield denominator and unsuccessful S5/S6 verification. No graph digitization, new ratios or inferred volume."
+    }
+  ]
+}
