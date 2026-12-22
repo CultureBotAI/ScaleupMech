@@ -1,0 +1,1178 @@
+{
+  "id": "ScaleupMech:candida-bombicola-atcc22214-yang2021-nir-scale-context",
+  "name": "Candida bombicola ATCC 22214 cultivation-scale context with near-infrared monitoring (Yang et al., 2021)",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Observed Candida bombicola ATCC 22214 fermentation in a 5-L bioreactor with 2.5 L initial working volume. Normal and NIR regulation provide same-scale product-titer and control-performance context.",
+  "organism": {
+    "reported_name": "Candida bombicola",
+    "strain_label": "ATCC 22214",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+        "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+        "locator": "PDF p. 3, Strains, media and culture conditions",
+        "claim": "Candida bombicola ATCC 22214 was bought from Guangdong Culture Collection Center, China. Preserve the reported species label and explicitly printed strain label without substituting a taxonomic synonym.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Study of NIR monitoring across three distinct fermentation systems: L-LA, sodium gluconate and sophorolipids. This record covers only Candida bombicola ATCC 22214. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition. General product analysis uses HPLC; Table 3 does not label its per-cell determination method. The NIR control arm is actual cultivation, while spectral concentration estimates retain model-derived status.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+        "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+        "locator": "PDF p. 3, Strains, media and culture conditions",
+        "claim": "Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "normal-5l",
+      "name": "Candida bombicola ATCC 22214 — normal 5-L culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Normal regulation arm. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition. General Methods volumes, medium and operating settings are attached as the shared protocol; they are not independent arm-specific fill measurements. Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred.",
+      "strain_context": {
+        "summary": "Candida bombicola ATCC 22214 was bought from Guangdong Culture Collection Center, China. Preserve the reported species label and explicitly printed strain label without substituting a taxonomic synonym.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "Candida bombicola ATCC 22214 was bought from Guangdong Culture Collection Center, China. Preserve the reported species label and explicitly printed strain label without substituting a taxonomic synonym.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "medium": {
+        "summary": "Initial fermentation medium contained (g/L): glucose 100, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10. Rapeseed oil was continuously fed to maintain lower than 10 g/L; glucose was added per 12 h to keep 30–50 g/L in the general Methods protocol. The application experiment separately gives Normal/NIR control periods of 6/3 h. These different passages are retained without reconciling the schedules or calculating feed amounts.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions, medium and feeding sentences; PDF p. 5, NIR model application, SL control-period sentence",
+            "claim": "Initial fermentation medium contained (g/L): glucose 100, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10. Rapeseed oil was continuously fed to maintain lower than 10 g/L; glucose was added per 12 h to keep 30–50 g/L in the general Methods protocol. The application experiment separately gives Normal/NIR control periods of 6/3 h. These different passages are retained without reconciling the schedules or calculating feed amounts.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "Nominal bioreactor vessel in the general organism-specific Methods protocol; not a liquid fill or analytical volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+                "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+                "locator": "PDF p. 3, Strains, media and culture conditions",
+                "claim": "Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+                "source_license": "CC-BY-4.0"
+              }
+            ],
+            "value": 5.0
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "2.5",
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "Explicitly reported initial working volume in the organism-specific Methods protocol. Initial qualifier retained; not a final broth volume, added inoculum volume or separate per-arm volume measurement.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+                "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+                "locator": "PDF p. 3, Strains, media and culture conditions",
+                "claim": "Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+                "source_license": "CC-BY-4.0"
+              }
+            ],
+            "value": 2.5
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 3, Strains, media and culture conditions",
+          "claim": "Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+          "claim": "Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "nir-5l",
+      "name": "Candida bombicola ATCC 22214 — nir 5-L culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "NIR model regulation arm of actual fermentation; NIR is the sensing/control method, not a simulated culture. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition. General Methods volumes, medium and operating settings are attached as the shared protocol; they are not independent arm-specific fill measurements. Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred.",
+      "strain_context": {
+        "summary": "Candida bombicola ATCC 22214 was bought from Guangdong Culture Collection Center, China. Preserve the reported species label and explicitly printed strain label without substituting a taxonomic synonym.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "Candida bombicola ATCC 22214 was bought from Guangdong Culture Collection Center, China. Preserve the reported species label and explicitly printed strain label without substituting a taxonomic synonym.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "medium": {
+        "summary": "Initial fermentation medium contained (g/L): glucose 100, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10. Rapeseed oil was continuously fed to maintain lower than 10 g/L; glucose was added per 12 h to keep 30–50 g/L in the general Methods protocol. The application experiment separately gives Normal/NIR control periods of 6/3 h. These different passages are retained without reconciling the schedules or calculating feed amounts.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions, medium and feeding sentences; PDF p. 5, NIR model application, SL control-period sentence",
+            "claim": "Initial fermentation medium contained (g/L): glucose 100, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10. Rapeseed oil was continuously fed to maintain lower than 10 g/L; glucose was added per 12 h to keep 30–50 g/L in the general Methods protocol. The application experiment separately gives Normal/NIR control periods of 6/3 h. These different passages are retained without reconciling the schedules or calculating feed amounts.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "Nominal bioreactor vessel in the general organism-specific Methods protocol; not a liquid fill or analytical volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+                "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+                "locator": "PDF p. 3, Strains, media and culture conditions",
+                "claim": "Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+                "source_license": "CC-BY-4.0"
+              }
+            ],
+            "value": 5.0
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "2.5",
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "Explicitly reported initial working volume in the organism-specific Methods protocol. Initial qualifier retained; not a final broth volume, added inoculum volume or separate per-arm volume measurement.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+                "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+                "locator": "PDF p. 3, Strains, media and culture conditions",
+                "claim": "Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+                "source_license": "CC-BY-4.0"
+              }
+            ],
+            "value": 2.5
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 3, Strains, media and culture conditions",
+          "claim": "Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+          "claim": "Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "normal-inoculum",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "Inoculum percentage",
+      "quantity": {
+        "reported_value": "2.9",
+        "qualifier": "REPORTED",
+        "unit": "%",
+        "basis": "Inoculum percent basis is not specified; no v/v or inoculum volume inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "Inoculum percentage: 2.9 %. Inoculum percent basis is not specified; no v/v or inoculum volume inferred. Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 2.9
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-inoculum-od",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "Inoculum optical density at 600 nm",
+      "quantity": {
+        "reported_value": "80",
+        "qualifier": "REPORTED",
+        "unit": "OD at 600 nm",
+        "basis": "Optical density of the inoculum, not reactor biomass or an absolute cell concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "Inoculum optical density at 600 nm: 80 OD at 600 nm. Optical density of the inoculum, not reactor biomass or an absolute cell concentration. Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 80.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-temperature",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "Cultivation temperature",
+      "quantity": {
+        "reported_value": "25",
+        "qualifier": "REPORTED",
+        "unit": "℃",
+        "basis": "Reported cultivation temperature.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "Cultivation temperature: 25 ℃. Reported cultivation temperature. Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 25.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-aeration",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "Aeration setting",
+      "quantity": {
+        "reported_value": "0.5",
+        "qualifier": "REPORTED",
+        "unit": "vvm",
+        "basis": "Reported vvm setting; no flow conversion.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "Aeration setting: 0.5 vvm. Reported vvm setting; no flow conversion. Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 0.5
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-agitation",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "Initial agitation setting",
+      "quantity": {
+        "reported_value": "200",
+        "qualifier": "REPORTED",
+        "unit": "rpm",
+        "basis": "Initial agitation only; subsequent stepwise values are not reported.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "Initial agitation setting: 200 rpm. Initial agitation only; subsequent stepwise values are not reported. Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 200.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-ph",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "Controlled culture pH",
+      "quantity": {
+        "reported_value": "3.5",
+        "qualifier": "REPORTED",
+        "unit": "pH",
+        "basis": "Controlled process pH.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "Controlled culture pH: 3.5 pH. Controlled process pH. Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 3.5
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-base",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "NaOH solution concentration",
+      "quantity": {
+        "reported_value": "4",
+        "qualifier": "REPORTED",
+        "unit": "M",
+        "basis": "Concentration of pH-control solution; not a broth concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "NaOH solution concentration: 4 M. Concentration of pH-control solution; not a broth concentration. Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 4.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-oil-cap",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "General protocol rapeseed-oil concentration limit",
+      "quantity": {
+        "reported_value": "lower than 10",
+        "qualifier": "LESS_THAN",
+        "unit": "g/L",
+        "basis": "General continuous-feed target in broth; strict upper bound, not a measured final titer.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions, medium and feeding sentences; PDF p. 5, NIR model application, SL control-period sentence",
+            "claim": "General protocol rapeseed-oil concentration limit: lower than 10 g/L. General continuous-feed target in broth; strict upper bound, not a measured final titer. Initial fermentation medium contained (g/L): glucose 100, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10. Rapeseed oil was continuously fed to maintain lower than 10 g/L; glucose was added per 12 h to keep 30–50 g/L in the general Methods protocol. The application experiment separately gives Normal/NIR control periods of 6/3 h. These different passages are retained without reconciling the schedules or calculating feed amounts.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 10
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-glucose-feed-period",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "General protocol glucose-addition interval",
+      "quantity": {
+        "reported_value": "12",
+        "qualifier": "REPORTED",
+        "unit": "h",
+        "basis": "Methods says glucose was added per 12 h; distinct from application-specific 6/3-h control periods.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions, medium and feeding sentences; PDF p. 5, NIR model application, SL control-period sentence",
+            "claim": "General protocol glucose-addition interval: 12 h. Methods says glucose was added per 12 h; distinct from application-specific 6/3-h control periods. Initial fermentation medium contained (g/L): glucose 100, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10. Rapeseed oil was continuously fed to maintain lower than 10 g/L; glucose was added per 12 h to keep 30–50 g/L in the general Methods protocol. The application experiment separately gives Normal/NIR control periods of 6/3 h. These different passages are retained without reconciling the schedules or calculating feed amounts.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 12.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-glucose-feed-range",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "General protocol glucose concentration range",
+      "quantity": {
+        "reported_value": "30–50",
+        "qualifier": "RANGE",
+        "unit": "g/L",
+        "basis": "General glucose-feed target range in broth; not an absolute measured terminal value.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions, medium and feeding sentences; PDF p. 5, NIR model application, SL control-period sentence",
+            "claim": "General protocol glucose concentration range: 30–50 g/L. General glucose-feed target range in broth; not an absolute measured terminal value. Initial fermentation medium contained (g/L): glucose 100, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10. Rapeseed oil was continuously fed to maintain lower than 10 g/L; glucose was added per 12 h to keep 30–50 g/L in the general Methods protocol. The application experiment separately gives Normal/NIR control periods of 6/3 h. These different passages are retained without reconciling the schedules or calculating feed amounts.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "lower_bound": 30,
+        "upper_bound": 50
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-inoculum",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Inoculum percentage",
+      "quantity": {
+        "reported_value": "2.9",
+        "qualifier": "REPORTED",
+        "unit": "%",
+        "basis": "Inoculum percent basis is not specified; no v/v or inoculum volume inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "Inoculum percentage: 2.9 %. Inoculum percent basis is not specified; no v/v or inoculum volume inferred. Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 2.9
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-inoculum-od",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Inoculum optical density at 600 nm",
+      "quantity": {
+        "reported_value": "80",
+        "qualifier": "REPORTED",
+        "unit": "OD at 600 nm",
+        "basis": "Optical density of the inoculum, not reactor biomass or an absolute cell concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "Inoculum optical density at 600 nm: 80 OD at 600 nm. Optical density of the inoculum, not reactor biomass or an absolute cell concentration. Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 80.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-temperature",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Cultivation temperature",
+      "quantity": {
+        "reported_value": "25",
+        "qualifier": "REPORTED",
+        "unit": "℃",
+        "basis": "Reported cultivation temperature.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "Cultivation temperature: 25 ℃. Reported cultivation temperature. Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 25.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-aeration",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Aeration setting",
+      "quantity": {
+        "reported_value": "0.5",
+        "qualifier": "REPORTED",
+        "unit": "vvm",
+        "basis": "Reported vvm setting; no flow conversion.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "Aeration setting: 0.5 vvm. Reported vvm setting; no flow conversion. Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 0.5
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-agitation",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Initial agitation setting",
+      "quantity": {
+        "reported_value": "200",
+        "qualifier": "REPORTED",
+        "unit": "rpm",
+        "basis": "Initial agitation only; subsequent stepwise values are not reported.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "Initial agitation setting: 200 rpm. Initial agitation only; subsequent stepwise values are not reported. Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 200.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-ph",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Controlled culture pH",
+      "quantity": {
+        "reported_value": "3.5",
+        "qualifier": "REPORTED",
+        "unit": "pH",
+        "basis": "Controlled process pH.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "Controlled culture pH: 3.5 pH. Controlled process pH. Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 3.5
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-base",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "NaOH solution concentration",
+      "quantity": {
+        "reported_value": "4",
+        "qualifier": "REPORTED",
+        "unit": "M",
+        "basis": "Concentration of pH-control solution; not a broth concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions",
+            "claim": "NaOH solution concentration: 4 M. Concentration of pH-control solution; not a broth concentration. Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 4.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-oil-cap",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "General protocol rapeseed-oil concentration limit",
+      "quantity": {
+        "reported_value": "lower than 10",
+        "qualifier": "LESS_THAN",
+        "unit": "g/L",
+        "basis": "General continuous-feed target in broth; strict upper bound, not a measured final titer.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions, medium and feeding sentences; PDF p. 5, NIR model application, SL control-period sentence",
+            "claim": "General protocol rapeseed-oil concentration limit: lower than 10 g/L. General continuous-feed target in broth; strict upper bound, not a measured final titer. Initial fermentation medium contained (g/L): glucose 100, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10. Rapeseed oil was continuously fed to maintain lower than 10 g/L; glucose was added per 12 h to keep 30–50 g/L in the general Methods protocol. The application experiment separately gives Normal/NIR control periods of 6/3 h. These different passages are retained without reconciling the schedules or calculating feed amounts.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 10
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-glucose-feed-period",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "General protocol glucose-addition interval",
+      "quantity": {
+        "reported_value": "12",
+        "qualifier": "REPORTED",
+        "unit": "h",
+        "basis": "Methods says glucose was added per 12 h; distinct from application-specific 6/3-h control periods.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions, medium and feeding sentences; PDF p. 5, NIR model application, SL control-period sentence",
+            "claim": "General protocol glucose-addition interval: 12 h. Methods says glucose was added per 12 h; distinct from application-specific 6/3-h control periods. Initial fermentation medium contained (g/L): glucose 100, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10. Rapeseed oil was continuously fed to maintain lower than 10 g/L; glucose was added per 12 h to keep 30–50 g/L in the general Methods protocol. The application experiment separately gives Normal/NIR control periods of 6/3 h. These different passages are retained without reconciling the schedules or calculating feed amounts.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 12.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-glucose-feed-range",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "General protocol glucose concentration range",
+      "quantity": {
+        "reported_value": "30–50",
+        "qualifier": "RANGE",
+        "unit": "g/L",
+        "basis": "General glucose-feed target range in broth; not an absolute measured terminal value.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 3, Strains, media and culture conditions, medium and feeding sentences; PDF p. 5, NIR model application, SL control-period sentence",
+            "claim": "General protocol glucose concentration range: 30–50 g/L. General glucose-feed target range in broth; not an absolute measured terminal value. Initial fermentation medium contained (g/L): glucose 100, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10. Rapeseed oil was continuously fed to maintain lower than 10 g/L; glucose was added per 12 h to keep 30–50 g/L in the general Methods protocol. The application experiment separately gives Normal/NIR control periods of 6/3 h. These different passages are retained without reconciling the schedules or calculating feed amounts.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "lower_bound": 30,
+        "upper_bound": 50
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-titer",
+      "condition_id": "normal-5l",
+      "endpoint": "TITER",
+      "name": "Sophorolipids titer",
+      "quantity": {
+        "reported_value": "150.56",
+        "qualifier": "REPORTED",
+        "unit": "g/L",
+        "basis": "Source-reported product concentration per litre in Table 3. NIR model names the control arm of actual cultivation. Although general Methods describes off-line HPLC, Table 3 does not separately assign an analytical determination method to its cells.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 11, Table 3, Normal row, SLs (g/L)",
+            "claim": "Sophorolipids titer: 150.56 g/L. Source-reported product concentration per litre in Table 3. NIR model names the control arm of actual cultivation. Although general Methods describes off-line HPLC, Table 3 does not separately assign an analytical determination method to its cells. SLs (g/L) is 150.56 g/L in the Normal row. Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 150.56
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred."
+    },
+    {
+      "measurement_id": "nir-titer",
+      "condition_id": "nir-5l",
+      "endpoint": "TITER",
+      "name": "Sophorolipids titer",
+      "quantity": {
+        "reported_value": "190.84",
+        "qualifier": "REPORTED",
+        "unit": "g/L",
+        "basis": "Source-reported product concentration per litre in Table 3. NIR model names the control arm of actual cultivation. Although general Methods describes off-line HPLC, Table 3 does not separately assign an analytical determination method to its cells.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 11, Table 3, NIR model row, SLs (g/L)",
+            "claim": "Sophorolipids titer: 190.84 g/L. Source-reported product concentration per litre in Table 3. NIR model names the control arm of actual cultivation. Although general Methods describes off-line HPLC, Table 3 does not separately assign an analytical determination method to its cells. SLs (g/L) is 190.84 g/L in the NIR model row. Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 190.84
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred."
+    },
+    {
+      "measurement_id": "nir-reported-titer-increase",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Source-reported titer increase versus Normal regulation",
+      "quantity": {
+        "reported_value": "26.8",
+        "qualifier": "REPORTED",
+        "unit": "%",
+        "basis": "Source-reported relative titer statement versus Normal regulation. Exact wording is increased to; the calculation/denominator formula is not supplied and is not reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, final NIR model application sentence before Table 3",
+            "claim": "Source-reported titer increase versus Normal regulation: 26.8 %. Source-reported relative titer statement versus Normal regulation. Exact wording is increased to; the calculation/denominator formula is not supplied and is not reconstructed. The source says the titers of SG and SLs \"increased to 11.8% and 26.8%, respectively\". Retain this reported percentage and unusual wording; do not recalculate it from Table 3 or treat it as absolute concentration.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 26.8
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Application comparison; no exact titer timepoint or numerical uncertainty reported.",
+      "reference_condition_id": "normal-5l"
+    },
+    {
+      "measurement_id": "normal-control-period",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "Application-specific control period",
+      "quantity": {
+        "reported_value": "6",
+        "qualifier": "REPORTED",
+        "unit": "h",
+        "basis": "Control period reported for this regulation method; not cultivation duration, residence time or general glucose-addition interval.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+            "claim": "Application-specific control period: 6 h. Control period reported for this regulation method; not cultivation duration, residence time or general glucose-addition interval. Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 6.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "NIR model application (PDF p. 5); Normal-to-NIR period comparison."
+    },
+    {
+      "measurement_id": "nir-control-period",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Application-specific control period",
+      "quantity": {
+        "reported_value": "3",
+        "qualifier": "REPORTED",
+        "unit": "h",
+        "basis": "Control period reported for this regulation method; not cultivation duration, residence time or general glucose-addition interval.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+            "claim": "Application-specific control period: 3 h. Control period reported for this regulation method; not cultivation duration, residence time or general glucose-addition interval. Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 3.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "NIR model application (PDF p. 5); Normal-to-NIR period comparison."
+    },
+    {
+      "measurement_id": "normal-rapeseed-oil-control-error",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "rapeseed-oil control error",
+      "quantity": {
+        "reported_value": "1.9",
+        "qualifier": "REPORTED",
+        "unit": "g/L",
+        "basis": "Source-reported control error in concentration units; its definition, aggregation interval and reference target are not specified. Not identified as standard deviation, RMSEP or confidence interval.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+            "claim": "rapeseed-oil control error: 1.9 g/L. Source-reported control error in concentration units; its definition, aggregation interval and reference target are not specified. Not identified as standard deviation, RMSEP or confidence interval. Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 1.9
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "NIR model application comparison; these reported error calculations are distinct from spectral-model error statistics."
+    },
+    {
+      "measurement_id": "nir-rapeseed-oil-control-error",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "rapeseed-oil control error",
+      "quantity": {
+        "reported_value": "0.3",
+        "qualifier": "REPORTED",
+        "unit": "g/L",
+        "basis": "Source-reported control error in concentration units; its definition, aggregation interval and reference target are not specified. Not identified as standard deviation, RMSEP or confidence interval.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+            "claim": "rapeseed-oil control error: 0.3 g/L. Source-reported control error in concentration units; its definition, aggregation interval and reference target are not specified. Not identified as standard deviation, RMSEP or confidence interval. Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 0.3
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "NIR model application comparison; these reported error calculations are distinct from spectral-model error statistics."
+    },
+    {
+      "measurement_id": "normal-glucose-control-error",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "glucose control error",
+      "quantity": {
+        "reported_value": "8.4",
+        "qualifier": "REPORTED",
+        "unit": "g/L",
+        "basis": "Source-reported control error in concentration units; its definition, aggregation interval and reference target are not specified. Not identified as standard deviation, RMSEP or confidence interval.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+            "claim": "glucose control error: 8.4 g/L. Source-reported control error in concentration units; its definition, aggregation interval and reference target are not specified. Not identified as standard deviation, RMSEP or confidence interval. Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 8.4
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "NIR model application comparison; these reported error calculations are distinct from spectral-model error statistics."
+    },
+    {
+      "measurement_id": "nir-glucose-control-error",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "glucose control error",
+      "quantity": {
+        "reported_value": "2.8",
+        "qualifier": "REPORTED",
+        "unit": "g/L",
+        "basis": "Source-reported control error in concentration units; its definition, aggregation interval and reference target are not specified. Not identified as standard deviation, RMSEP or confidence interval.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+            "claim": "glucose control error: 2.8 g/L. Source-reported control error in concentration units; its definition, aggregation interval and reference target are not specified. Not identified as standard deviation, RMSEP or confidence interval. Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 2.8
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "NIR model application comparison; these reported error calculations are distinct from spectral-model error statistics."
+    },
+    {
+      "measurement_id": "nir-oil-concentration",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Residual rapeseed-oil concentration",
+      "quantity": {
+        "reported_value": "about 2.1",
+        "qualifier": "APPROXIMATE",
+        "unit": "g/L",
+        "basis": "Reported NIR-monitored/controlled broth concentration; about applies to the joint 2.1 g/L and 40.3 g/L phrase. No corresponding Normal mean concentration or independent off-line determination is supplied numerically.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+            "claim": "Residual rapeseed-oil concentration: about 2.1 g/L. Reported NIR-monitored/controlled broth concentration; about applies to the joint 2.1 g/L and 40.3 g/L phrase. No corresponding Normal mean concentration or independent off-line determination is supplied numerically. Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 2.1
+      },
+      "evidence_level": "MODEL_PREDICTED",
+      "sampling_context": "PDF p. 5 application paragraph, Fig. 9b; not an exact terminal concentration."
+    },
+    {
+      "measurement_id": "nir-glucose-concentration",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Residual glucose concentration",
+      "quantity": {
+        "reported_value": "about 40.3",
+        "qualifier": "APPROXIMATE",
+        "unit": "g/L",
+        "basis": "Reported NIR-monitored/controlled broth concentration; about applies to the joint 2.1 g/L and 40.3 g/L phrase. No corresponding Normal mean concentration or independent off-line determination is supplied numerically.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+            "claim": "Residual glucose concentration: about 40.3 g/L. Reported NIR-monitored/controlled broth concentration; about applies to the joint 2.1 g/L and 40.3 g/L phrase. No corresponding Normal mean concentration or independent off-line determination is supplied numerically. Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 40.3
+      },
+      "evidence_level": "MODEL_PREDICTED",
+      "sampling_context": "PDF p. 5 application paragraph, Fig. 9b; not an exact terminal concentration."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "normal-versus-nir-titer",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "normal-5l",
+        "nir-5l"
+      ],
+      "measurement_ids": [
+        "normal-titer",
+        "nir-titer"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly contrasts Normal and NIR model regulation within this organism-specific fermentation system (PDF p. 5 and Fig. 9/Table 3). General Methods gives the common vessel/medium protocol; complete arm-specific feed amounts, sampling alignment and control-error definition are not supplied. Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred.",
+      "interpretation": "Same-scale control-method contrast only. No observed scale transfer, cross-organism comparison, new percentage calculation or process equivalence is asserted.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+          "claim": "Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "reported-relative-titer-increase",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "normal-5l",
+        "nir-5l"
+      ],
+      "measurement_ids": [
+        "nir-reported-titer-increase"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly contrasts Normal and NIR model regulation within this organism-specific fermentation system (PDF p. 5 and Fig. 9/Table 3). General Methods gives the common vessel/medium protocol; complete arm-specific feed amounts, sampling alignment and control-error definition are not supplied. A single source-reported relative measurement identifies its Normal reference; no missing absolute endpoint or percentage formula is invented.",
+      "interpretation": "Same-scale control-method contrast only. No observed scale transfer, cross-organism comparison, new percentage calculation or process equivalence is asserted.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, final NIR model application sentence before Table 3",
+          "claim": "The source says the titers of SG and SLs \"increased to 11.8% and 26.8%, respectively\". Retain this reported percentage and unusual wording; do not recalculate it from Table 3 or treat it as absolute concentration.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "control-period",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "normal-5l",
+        "nir-5l"
+      ],
+      "measurement_ids": [
+        "normal-control-period",
+        "nir-control-period"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly contrasts Normal and NIR model regulation within this organism-specific fermentation system (PDF p. 5 and Fig. 9/Table 3). General Methods gives the common vessel/medium protocol; complete arm-specific feed amounts, sampling alignment and control-error definition are not supplied. The paired periods describe monitoring/control intervals, not sampling-matched fermentation durations.",
+      "interpretation": "Same-scale control-method contrast only. No observed scale transfer, cross-organism comparison, new percentage calculation or process equivalence is asserted.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+          "claim": "Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "rapeseed-oil-control-error",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "normal-5l",
+        "nir-5l"
+      ],
+      "measurement_ids": [
+        "normal-rapeseed-oil-control-error",
+        "nir-rapeseed-oil-control-error"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly contrasts Normal and NIR model regulation within this organism-specific fermentation system (PDF p. 5 and Fig. 9/Table 3). General Methods gives the common vessel/medium protocol; complete arm-specific feed amounts, sampling alignment and control-error definition are not supplied. Error definition/time window unreported; Paired numerical errors are retained without a newly calculated reduction.",
+      "interpretation": "Same-scale control-method contrast only. No observed scale transfer, cross-organism comparison, new percentage calculation or process equivalence is asserted.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+          "claim": "Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "glucose-control-error",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "normal-5l",
+        "nir-5l"
+      ],
+      "measurement_ids": [
+        "normal-glucose-control-error",
+        "nir-glucose-control-error"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly contrasts Normal and NIR model regulation within this organism-specific fermentation system (PDF p. 5 and Fig. 9/Table 3). General Methods gives the common vessel/medium protocol; complete arm-specific feed amounts, sampling alignment and control-error definition are not supplied. Error definition/time window unreported; Paired numerical errors are retained without a newly calculated reduction.",
+      "interpretation": "Same-scale control-method contrast only. No observed scale transfer, cross-organism comparison, new percentage calculation or process equivalence is asserted.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+          "claim": "Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "This is organism-specific cultivation-scale context. All described vessels for this fermentation system are 5 L nominal; model validation or Normal/NIR regulation does not demonstrate a scale transfer.",
+    "Operating settings and repeated shared protocol entries are not independent measured outcomes or extra biological replicates. Actual cultivation remains distinct from model-derived composition estimates.",
+    "All listed medium quantities are retained literally in g/L. Unreported feed amounts, final composition, inoculum-volume conversion, process yield and productivity are not calculated.",
+    "Analytical sample/solvent/injection volumes, storage conditions, calibration ranges and model-quality statistics are outside cultivation-volume and production-endpoint fields. Figures are not digitized.",
+    "Main prose sample counts 100/30 differ from Table 1 counts 102(31), 103(32), 105(35); no normalization or cultivation replicate count is inferred.",
+    "Supplement author-list and Fig. S5 NH/P discrepancies, main spectral-axis wording, and Table 2 model-set/title ambiguity remain unresolved analytical context.",
+    "Future industrial applicability and multi-scale cellular sensing are prospective statements, not observed manufacturing fermentation or a scale-down target.",
+    "The general 12-h glucose-addition schedule and application 6/3-h control periods refer to different source passages; no unified schedule is invented. Inoculum OD80 and ambiguous DO above 40–25% remain in their reported contexts.",
+    "Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred. The 11.8%/26.8% titer statement remains a reported calculation with the source wording increased to; no percentage is recomputed."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF p. 3, Strains, media and culture conditions",
+      "claim": "Candida bombicola ATCC 22214 was bought from Guangdong Culture Collection Center, China. Preserve the reported species label and explicitly printed strain label without substituting a taxonomic synonym.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF p. 3, Strains, media and culture conditions",
+      "claim": "Candida bombicola ATCC 22214: 5-L bioreactor, 2.5 L initial working volume. 2.9% inoculum with percent basis unreported; optical density 80 at 600 nm describes the inoculum, not reactor biomass. Cultivation used 25 ℃, 0.5 vvm, initial agitation 200 rpm, pH 3.5 maintained with 4 M NaOH. The source says DO was controlled \"above 40–25%\" by stepwise agitation. That reversed-order phrase and unspecified percent basis remain unresolved; no ordered numerical DO range is assigned. Storage at −80 ℃ in 20% glycerol is storage context, not a cultivation condition.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF p. 3, Strains, media and culture conditions, medium and feeding sentences; PDF p. 5, NIR model application, SL control-period sentence",
+      "claim": "Initial fermentation medium contained (g/L): glucose 100, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10. Rapeseed oil was continuously fed to maintain lower than 10 g/L; glucose was added per 12 h to keep 30–50 g/L in the general Methods protocol. The application experiment separately gives Normal/NIR control periods of 6/3 h. These different passages are retained without reconciling the schedules or calculating feed amounts.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF p. 5, NIR model validation; p. 11, Fig. 8; PDF p. 4, statistical analysis",
+      "claim": "Three independent batches of each L-LA, SG and SLs fermentation were used to validate NIR models. Fig. 8 lines are NIR predictions and points are off-line reference determinations; no plotted cultivation endpoint is digitized. The general Methods states triplicate experiments and mean/standard-deviation reporting.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF pp. 3–5, analytical methods and NIR model establishment/validation; p. 5, Table 1; p. 9, Table 2; pp. 6–11, Figs. 2–8",
+      "claim": "Non-invasive DA7440 near-infrared measurements estimate broth composition using partial least-squares regression. Analytical aliquots, assay preparation, injection volumes, calibration ranges, regression coefficients, RMSEP and R² are analytical context, not cultivation scale, culture titers or scale-down experiments. Methods uses 900–1650 nm excluding 1350–1410 nm, whereas Figs. 2–4 label their axis Wave number (cm⁻¹); no conversion resolves this wording. Table 2 title and model-set labels remain as printed.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://static-content.springer.com/esm/art%3A10.1186%2Fs40643-021-00452-9/MediaObjects/40643_2021_452_MOESM1_ESM.docx",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production — Additional file 1",
+      "locator": "Additional file 1, complete text, Tables S1–S2 and Figs. S1–S9",
+      "claim": "Supplementary content concerns spectral calibration/preprocessing and analytical model verification, with no additional cultivation vessel scale or strain. Its author list differs from the main article. Fig. S5 caption names NH whereas its graph is labelled P; this is retained as an unresolved analytical labelling discrepancy. Publisher DOI link and exact title bind the file; no author-list reconciliation or model value is inferred."
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+      "claim": "Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource is established by this source. No link, process equivalence, flowsheet or techno-economic content is inferred."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred."
+    },
+    {
+      "scope": "comparability",
+      "reason": "No within-strain comparison across cultivation scales is established. Different organisms and initial working volumes are separate fermentation systems, not scale-transfer stages."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "DO phrase above 40–25% has reversed bounds and unspecified percent reference. Preserve it as sourced text; no ordered numerical range or saturation basis is invented."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "normal-5l",
+      "reason": "Only nominal vessel and initial working volume are supplied by the general Methods protocol. Inoculum amount as a liquid volume, actual/final broth volumes and independent per-arm fill measurements are unreported."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "nir-5l",
+      "reason": "Only nominal vessel and initial working volume are supplied by the general Methods protocol. Inoculum amount as a liquid volume, actual/final broth volumes and independent per-arm fill measurements are unreported."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-22T00:55:52Z",
+      "curator": "GPT-Rosalind/Codex /root",
+      "action": "CREATE",
+      "summary": "Curate Yang2021 SL NIR cultivation-scale context.",
+      "history_file": "history/records/candida-bombicola-atcc22214-yang2021-nir-scale-context/2026-12-22T005552Z-gpt-rosalind-codex-root-a36bc7.yaml"
+    }
+  ]
+}
