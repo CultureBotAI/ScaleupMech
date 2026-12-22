@@ -1,0 +1,347 @@
+{
+  "id": "ScaleupMech:lactobacillus-paracasei-ncbio01-yang2021-nir-scale-context",
+  "name": "Lactobacillus paracasei NCBIO01 cultivation-scale context with near-infrared monitoring (Yang et al., 2021)",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Observed Lactobacillus paracasei NCBIO01 fermentation in a 5-L bioreactor with 4 L initial working volume. NIR model development/validation provides analytical context without a reported numerical cross-scale endpoint.",
+  "organism": {
+    "reported_name": "Lactobacillus paracasei",
+    "strain_label": "NCBIO01",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+        "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+        "locator": "PDF p. 2, Strains, media and culture conditions",
+        "claim": "Lactobacillus paracasei NCBIO01 was preserved by National Center of Bio-Engineering and Technology, NCBIO Shanghai. No collection accession or taxonomy mapping is inferred.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Study of NIR monitoring across three distinct fermentation systems: L-LA, sodium gluconate and sophorolipids. This record covers only Lactobacillus paracasei NCBIO01. 20% (v/v) inoculum, 37 ℃, 0.025 vvm, 150 rpm, pH 6.0 maintained with 25% NH4OH. Different oxygen levels were supplied by changing agitation; no exact DO level is supplied. The full Methods paragraph is duplicated verbatim, representing one described protocol. General offline L-LA/glucose analysis uses SBA-40C biosensor.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+        "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+        "locator": "PDF p. 2, Strains, media and culture conditions",
+        "claim": "Lactobacillus paracasei NCBIO01: 5-L ordinary glass bioreactor, 4 L initial working volume. 20% (v/v) inoculum, 37 ℃, 0.025 vvm, 150 rpm, pH 6.0 maintained with 25% NH4OH. Different oxygen levels were supplied by changing agitation; no exact DO level is supplied. The full Methods paragraph is duplicated verbatim, representing one described protocol.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "protocol-5l",
+      "name": "Lactobacillus paracasei NCBIO01 — protocol 5-L culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "General observed cultivation protocol used for NIR model development and validation. 20% (v/v) inoculum, 37 ℃, 0.025 vvm, 150 rpm, pH 6.0 maintained with 25% NH4OH. Different oxygen levels were supplied by changing agitation; no exact DO level is supplied. The full Methods paragraph is duplicated verbatim, representing one described protocol.",
+      "strain_context": {
+        "summary": "Lactobacillus paracasei NCBIO01 was preserved by National Center of Bio-Engineering and Technology, NCBIO Shanghai. No collection accession or taxonomy mapping is inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Lactobacillus paracasei NCBIO01 was preserved by National Center of Bio-Engineering and Technology, NCBIO Shanghai. No collection accession or taxonomy mapping is inferred.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "medium": {
+        "summary": "Fermentation medium contained (g/L): glucose 250, yeast extract 13.33, peptone 13.33, beef extract 13.33, sodium acetate anhydrous 0.67, NaCl 0.0133, FeSO4 0.0133, MnSO4 0.0133, MgSO4·7H2O 0.0133.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions, medium and feeding sentences",
+            "claim": "Fermentation medium contained (g/L): glucose 250, yeast extract 13.33, peptone 13.33, beef extract 13.33, sodium acetate anhydrous 0.67, NaCl 0.0133, FeSO4 0.0133, MnSO4 0.0133, MgSO4·7H2O 0.0133.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "Nominal bioreactor vessel in the general organism-specific Methods protocol; not a liquid fill or analytical volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+                "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+                "locator": "PDF p. 2, Strains, media and culture conditions",
+                "claim": "Lactobacillus paracasei NCBIO01: 5-L ordinary glass bioreactor, 4 L initial working volume. 20% (v/v) inoculum, 37 ℃, 0.025 vvm, 150 rpm, pH 6.0 maintained with 25% NH4OH. Different oxygen levels were supplied by changing agitation; no exact DO level is supplied. The full Methods paragraph is duplicated verbatim, representing one described protocol.",
+                "source_license": "CC-BY-4.0"
+              }
+            ],
+            "value": 5.0
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "4",
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "Explicitly reported initial working volume in the organism-specific Methods protocol. Initial qualifier retained; not a final broth volume, added inoculum volume or separate per-arm volume measurement.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+                "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+                "locator": "PDF p. 2, Strains, media and culture conditions",
+                "claim": "Lactobacillus paracasei NCBIO01: 5-L ordinary glass bioreactor, 4 L initial working volume. 20% (v/v) inoculum, 37 ℃, 0.025 vvm, 150 rpm, pH 6.0 maintained with 25% NH4OH. Different oxygen levels were supplied by changing agitation; no exact DO level is supplied. The full Methods paragraph is duplicated verbatim, representing one described protocol.",
+                "source_license": "CC-BY-4.0"
+              }
+            ],
+            "value": 4.0
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 2, Strains, media and culture conditions",
+          "claim": "Lactobacillus paracasei NCBIO01: 5-L ordinary glass bioreactor, 4 L initial working volume. 20% (v/v) inoculum, 37 ℃, 0.025 vvm, 150 rpm, pH 6.0 maintained with 25% NH4OH. Different oxygen levels were supplied by changing agitation; no exact DO level is supplied. The full Methods paragraph is duplicated verbatim, representing one described protocol.",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, NIR model validation; p. 11, Fig. 8; PDF p. 4, statistical analysis",
+          "claim": "Three independent batches of each L-LA, SG and SLs fermentation were used to validate NIR models. Fig. 8 lines are NIR predictions and points are off-line reference determinations; no plotted cultivation endpoint is digitized. The general Methods states triplicate experiments and mean/standard-deviation reporting.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "protocol-inoculum",
+      "condition_id": "protocol-5l",
+      "endpoint": "OTHER",
+      "name": "Inoculum percentage",
+      "quantity": {
+        "reported_value": "20",
+        "qualifier": "REPORTED",
+        "unit": "% (v/v)",
+        "basis": "Reported volume/volume inoculum percentage.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Inoculum percentage: 20 % (v/v). Reported volume/volume inoculum percentage. Lactobacillus paracasei NCBIO01: 5-L ordinary glass bioreactor, 4 L initial working volume. 20% (v/v) inoculum, 37 ℃, 0.025 vvm, 150 rpm, pH 6.0 maintained with 25% NH4OH. Different oxygen levels were supplied by changing agitation; no exact DO level is supplied. The full Methods paragraph is duplicated verbatim, representing one described protocol.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 20.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "protocol-temperature",
+      "condition_id": "protocol-5l",
+      "endpoint": "OTHER",
+      "name": "Cultivation temperature",
+      "quantity": {
+        "reported_value": "37",
+        "qualifier": "REPORTED",
+        "unit": "℃",
+        "basis": "Reported cultivation temperature.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Cultivation temperature: 37 ℃. Reported cultivation temperature. Lactobacillus paracasei NCBIO01: 5-L ordinary glass bioreactor, 4 L initial working volume. 20% (v/v) inoculum, 37 ℃, 0.025 vvm, 150 rpm, pH 6.0 maintained with 25% NH4OH. Different oxygen levels were supplied by changing agitation; no exact DO level is supplied. The full Methods paragraph is duplicated verbatim, representing one described protocol.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 37.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "protocol-aeration",
+      "condition_id": "protocol-5l",
+      "endpoint": "OTHER",
+      "name": "Aeration setting",
+      "quantity": {
+        "reported_value": "0.025",
+        "qualifier": "REPORTED",
+        "unit": "vvm",
+        "basis": "Reported vvm setting; no flow conversion or additional denominator is invented.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Aeration setting: 0.025 vvm. Reported vvm setting; no flow conversion or additional denominator is invented. Lactobacillus paracasei NCBIO01: 5-L ordinary glass bioreactor, 4 L initial working volume. 20% (v/v) inoculum, 37 ℃, 0.025 vvm, 150 rpm, pH 6.0 maintained with 25% NH4OH. Different oxygen levels were supplied by changing agitation; no exact DO level is supplied. The full Methods paragraph is duplicated verbatim, representing one described protocol.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 0.025
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "protocol-agitation",
+      "condition_id": "protocol-5l",
+      "endpoint": "OTHER",
+      "name": "Agitation setting",
+      "quantity": {
+        "reported_value": "150",
+        "qualifier": "REPORTED",
+        "unit": "rpm",
+        "basis": "Reported agitation setting; adjustments supply different oxygen levels.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Agitation setting: 150 rpm. Reported agitation setting; adjustments supply different oxygen levels. Lactobacillus paracasei NCBIO01: 5-L ordinary glass bioreactor, 4 L initial working volume. 20% (v/v) inoculum, 37 ℃, 0.025 vvm, 150 rpm, pH 6.0 maintained with 25% NH4OH. Different oxygen levels were supplied by changing agitation; no exact DO level is supplied. The full Methods paragraph is duplicated verbatim, representing one described protocol.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 150.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "protocol-ph",
+      "condition_id": "protocol-5l",
+      "endpoint": "OTHER",
+      "name": "Controlled culture pH",
+      "quantity": {
+        "reported_value": "6.0",
+        "qualifier": "REPORTED",
+        "unit": "pH",
+        "basis": "Controlled process pH.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Controlled culture pH: 6.0 pH. Controlled process pH. Lactobacillus paracasei NCBIO01: 5-L ordinary glass bioreactor, 4 L initial working volume. 20% (v/v) inoculum, 37 ℃, 0.025 vvm, 150 rpm, pH 6.0 maintained with 25% NH4OH. Different oxygen levels were supplied by changing agitation; no exact DO level is supplied. The full Methods paragraph is duplicated verbatim, representing one described protocol.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 6.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "protocol-base",
+      "condition_id": "protocol-5l",
+      "endpoint": "OTHER",
+      "name": "NH4OH solution concentration",
+      "quantity": {
+        "reported_value": "25",
+        "qualifier": "REPORTED",
+        "unit": "%",
+        "basis": "pH-control solution concentration; percent mass/volume basis unreported.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "NH4OH solution concentration: 25 %. pH-control solution concentration; percent mass/volume basis unreported. Lactobacillus paracasei NCBIO01: 5-L ordinary glass bioreactor, 4 L initial working volume. 20% (v/v) inoculum, 37 ℃, 0.025 vvm, 150 rpm, pH 6.0 maintained with 25% NH4OH. Different oxygen levels were supplied by changing agitation; no exact DO level is supplied. The full Methods paragraph is duplicated verbatim, representing one described protocol.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 25.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    }
+  ],
+  "comparisons": [],
+  "limitations": [
+    "This is organism-specific cultivation-scale context. All described vessels for this fermentation system are 5 L nominal; model validation or Normal/NIR regulation does not demonstrate a scale transfer.",
+    "Operating settings and repeated shared protocol entries are not independent measured outcomes or extra biological replicates. Actual cultivation remains distinct from model-derived composition estimates.",
+    "All listed medium quantities are retained literally in g/L. Unreported feed amounts, final composition, inoculum-volume conversion, process yield and productivity are not calculated.",
+    "Analytical sample/solvent/injection volumes, storage conditions, calibration ranges and model-quality statistics are outside cultivation-volume and production-endpoint fields. Figures are not digitized.",
+    "Main prose sample counts 100/30 differ from Table 1 counts 102(31), 103(32), 105(35); no normalization or cultivation replicate count is inferred.",
+    "Supplement author-list and Fig. S5 NH/P discrepancies, main spectral-axis wording, and Table 2 model-set/title ambiguity remain unresolved analytical context.",
+    "Future industrial applicability and multi-scale cellular sensing are prospective statements, not observed manufacturing fermentation or a scale-down target.",
+    "The duplicated L. paracasei Methods paragraph is represented once; no separate culture arm or exact L-LA endpoint is created from the duplication or a model calibration range."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF p. 2, Strains, media and culture conditions",
+      "claim": "Lactobacillus paracasei NCBIO01 was preserved by National Center of Bio-Engineering and Technology, NCBIO Shanghai. No collection accession or taxonomy mapping is inferred.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF p. 2, Strains, media and culture conditions",
+      "claim": "Lactobacillus paracasei NCBIO01: 5-L ordinary glass bioreactor, 4 L initial working volume. 20% (v/v) inoculum, 37 ℃, 0.025 vvm, 150 rpm, pH 6.0 maintained with 25% NH4OH. Different oxygen levels were supplied by changing agitation; no exact DO level is supplied. The full Methods paragraph is duplicated verbatim, representing one described protocol.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF p. 2, Strains, media and culture conditions, medium and feeding sentences",
+      "claim": "Fermentation medium contained (g/L): glucose 250, yeast extract 13.33, peptone 13.33, beef extract 13.33, sodium acetate anhydrous 0.67, NaCl 0.0133, FeSO4 0.0133, MnSO4 0.0133, MgSO4·7H2O 0.0133.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF p. 5, NIR model validation; p. 11, Fig. 8; PDF p. 4, statistical analysis",
+      "claim": "Three independent batches of each L-LA, SG and SLs fermentation were used to validate NIR models. Fig. 8 lines are NIR predictions and points are off-line reference determinations; no plotted cultivation endpoint is digitized. The general Methods states triplicate experiments and mean/standard-deviation reporting.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF pp. 3–5, analytical methods and NIR model establishment/validation; p. 5, Table 1; p. 9, Table 2; pp. 6–11, Figs. 2–8",
+      "claim": "Non-invasive DA7440 near-infrared measurements estimate broth composition using partial least-squares regression. Analytical aliquots, assay preparation, injection volumes, calibration ranges, regression coefficients, RMSEP and R² are analytical context, not cultivation scale, culture titers or scale-down experiments. Methods uses 900–1650 nm excluding 1350–1410 nm, whereas Figs. 2–4 label their axis Wave number (cm⁻¹); no conversion resolves this wording. Table 2 title and model-set labels remain as printed.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://static-content.springer.com/esm/art%3A10.1186%2Fs40643-021-00452-9/MediaObjects/40643_2021_452_MOESM1_ESM.docx",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production — Additional file 1",
+      "locator": "Additional file 1, complete text, Tables S1–S2 and Figs. S1–S9",
+      "claim": "Supplementary content concerns spectral calibration/preprocessing and analytical model verification, with no additional cultivation vessel scale or strain. Its author list differs from the main article. Fig. S5 caption names NH whereas its graph is labelled P; this is retained as an unresolved analytical labelling discrepancy. Publisher DOI link and exact title bind the file; no author-list reconciliation or model value is inferred."
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource is established by this source. No link, process equivalence, flowsheet or techno-economic content is inferred."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The source gives no exact printed final L-LA titer/timepoint in this projection. Calibration ranges and spectral-model statistics are not final cultivation endpoints; no graph digitization."
+    },
+    {
+      "scope": "comparability",
+      "reason": "No within-strain comparison across cultivation scales is established. Different organisms and initial working volumes are separate fermentation systems, not scale-transfer stages."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "protocol-5l",
+      "reason": "Only nominal vessel and initial working volume are supplied by the general Methods protocol. Inoculum amount as a liquid volume, actual/final broth volumes and independent per-arm fill measurements are unreported."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-22T00:55:48Z",
+      "curator": "GPT-Rosalind/Codex /root",
+      "action": "CREATE",
+      "summary": "Curate Yang2021 LA NIR cultivation-scale context.",
+      "history_file": "history/records/lactobacillus-paracasei-ncbio01-yang2021-nir-scale-context/2026-12-22T005548Z-gpt-rosalind-codex-root-745729.yaml"
+    }
+  ]
+}
