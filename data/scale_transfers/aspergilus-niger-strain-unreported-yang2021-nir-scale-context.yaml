@@ -1,0 +1,938 @@
+{
+  "id": "ScaleupMech:aspergilus-niger-strain-unreported-yang2021-nir-scale-context",
+  "name": "Aspergilus niger (strain unreported) cultivation-scale context with near-infrared monitoring (Yang et al., 2021)",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Observed Aspergilus niger (strain unreported) fermentation in a 5-L bioreactor with 3 L initial working volume. Normal and NIR regulation provide same-scale product-titer and control-performance context.",
+  "organism": {
+    "reported_name": "Aspergilus niger",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+        "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+        "locator": "PDF p. 2, Strains, media and culture conditions",
+        "claim": "The source reports Aspergilus niger, supplied by Shangdong Fu Yang Biotechnology Co., Ltd. Preserve the printed single-l species spelling. No strain label, accession or taxonomy mapping is reported or inferred.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Study of NIR monitoring across three distinct fermentation systems: L-LA, sodium gluconate and sophorolipids. This record covers only Aspergilus niger (strain unreported). 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH. General product analysis uses HPLC; Table 3 does not label its per-cell determination method. The NIR control arm is actual cultivation, while spectral concentration estimates retain model-derived status.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+        "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+        "locator": "PDF p. 2, Strains, media and culture conditions",
+        "claim": "Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "normal-5l",
+      "name": "Aspergilus niger (strain unreported) — normal 5-L culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Normal regulation arm, termed conventional pulse feed in the SG application. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH. General Methods volumes, medium and operating settings are attached as the shared protocol; they are not independent arm-specific fill measurements. Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred.",
+      "strain_context": {
+        "summary": "The source reports Aspergilus niger, supplied by Shangdong Fu Yang Biotechnology Co., Ltd. Preserve the printed single-l species spelling. No strain label, accession or taxonomy mapping is reported or inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "The source reports Aspergilus niger, supplied by Shangdong Fu Yang Biotechnology Co., Ltd. Preserve the printed single-l species spelling. No strain label, accession or taxonomy mapping is reported or inferred.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "medium": {
+        "summary": "Initial fermentation medium contained (g/L): glucose 250, KH2PO4 0.5, (NH4)2SO4 2.355, (NH4)2HPO4O 1.8, corn steep liquor 10. The printed formula (NH4)2HPO4O is unresolved and is not silently corrected. The application experiment contrasts conventional pulse feed with NIR regulation; full arm-specific feeds and final medium compositions are unreported.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions, medium and feeding sentences",
+            "claim": "Initial fermentation medium contained (g/L): glucose 250, KH2PO4 0.5, (NH4)2SO4 2.355, (NH4)2HPO4O 1.8, corn steep liquor 10. The printed formula (NH4)2HPO4O is unresolved and is not silently corrected. The application experiment contrasts conventional pulse feed with NIR regulation; full arm-specific feeds and final medium compositions are unreported.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "Nominal bioreactor vessel in the general organism-specific Methods protocol; not a liquid fill or analytical volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+                "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+                "locator": "PDF p. 2, Strains, media and culture conditions",
+                "claim": "Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+                "source_license": "CC-BY-4.0"
+              }
+            ],
+            "value": 5.0
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "3",
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "Explicitly reported initial working volume in the organism-specific Methods protocol. Initial qualifier retained; not a final broth volume, added inoculum volume or separate per-arm volume measurement.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+                "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+                "locator": "PDF p. 2, Strains, media and culture conditions",
+                "claim": "Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+                "source_license": "CC-BY-4.0"
+              }
+            ],
+            "value": 3.0
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 2, Strains, media and culture conditions",
+          "claim": "Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+          "claim": "Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "nir-5l",
+      "name": "Aspergilus niger (strain unreported) — nir 5-L culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "NIR model regulation arm of actual fermentation; NIR is the sensing/control method, not a simulated culture. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH. General Methods volumes, medium and operating settings are attached as the shared protocol; they are not independent arm-specific fill measurements. Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred.",
+      "strain_context": {
+        "summary": "The source reports Aspergilus niger, supplied by Shangdong Fu Yang Biotechnology Co., Ltd. Preserve the printed single-l species spelling. No strain label, accession or taxonomy mapping is reported or inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "The source reports Aspergilus niger, supplied by Shangdong Fu Yang Biotechnology Co., Ltd. Preserve the printed single-l species spelling. No strain label, accession or taxonomy mapping is reported or inferred.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "medium": {
+        "summary": "Initial fermentation medium contained (g/L): glucose 250, KH2PO4 0.5, (NH4)2SO4 2.355, (NH4)2HPO4O 1.8, corn steep liquor 10. The printed formula (NH4)2HPO4O is unresolved and is not silently corrected. The application experiment contrasts conventional pulse feed with NIR regulation; full arm-specific feeds and final medium compositions are unreported.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions, medium and feeding sentences",
+            "claim": "Initial fermentation medium contained (g/L): glucose 250, KH2PO4 0.5, (NH4)2SO4 2.355, (NH4)2HPO4O 1.8, corn steep liquor 10. The printed formula (NH4)2HPO4O is unresolved and is not silently corrected. The application experiment contrasts conventional pulse feed with NIR regulation; full arm-specific feeds and final medium compositions are unreported.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "Nominal bioreactor vessel in the general organism-specific Methods protocol; not a liquid fill or analytical volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+                "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+                "locator": "PDF p. 2, Strains, media and culture conditions",
+                "claim": "Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+                "source_license": "CC-BY-4.0"
+              }
+            ],
+            "value": 5.0
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "3",
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "Explicitly reported initial working volume in the organism-specific Methods protocol. Initial qualifier retained; not a final broth volume, added inoculum volume or separate per-arm volume measurement.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+                "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+                "locator": "PDF p. 2, Strains, media and culture conditions",
+                "claim": "Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+                "source_license": "CC-BY-4.0"
+              }
+            ],
+            "value": 3.0
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 2, Strains, media and culture conditions",
+          "claim": "Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+          "claim": "Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "normal-inoculum",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "Inoculum percentage",
+      "quantity": {
+        "reported_value": "10",
+        "qualifier": "REPORTED",
+        "unit": "%",
+        "basis": "Inoculum percent basis is not specified; no v/v or inoculum volume inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Inoculum percentage: 10 %. Inoculum percent basis is not specified; no v/v or inoculum volume inferred. Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 10.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-temperature",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "Cultivation temperature",
+      "quantity": {
+        "reported_value": "38",
+        "qualifier": "REPORTED",
+        "unit": "℃",
+        "basis": "Reported cultivation temperature.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Cultivation temperature: 38 ℃. Reported cultivation temperature. Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 38.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-aeration",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "Aeration setting",
+      "quantity": {
+        "reported_value": "1.2",
+        "qualifier": "REPORTED",
+        "unit": "vvm",
+        "basis": "Reported vvm setting; no flow conversion.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Aeration setting: 1.2 vvm. Reported vvm setting; no flow conversion. Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 1.2
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-agitation",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "Agitation setting",
+      "quantity": {
+        "reported_value": "500–700",
+        "qualifier": "RANGE",
+        "unit": "rpm",
+        "basis": "Reported agitation range.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Agitation setting: 500–700 rpm. Reported agitation range. Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "lower_bound": 500,
+        "upper_bound": 700
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-ph",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "Controlled culture pH",
+      "quantity": {
+        "reported_value": "5.3",
+        "qualifier": "REPORTED",
+        "unit": "pH",
+        "basis": "Controlled process pH.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Controlled culture pH: 5.3 pH. Controlled process pH. Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 5.3
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-base",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "NaOH solution concentration",
+      "quantity": {
+        "reported_value": "7.5",
+        "qualifier": "REPORTED",
+        "unit": "M",
+        "basis": "Concentration of pH-control solution; not a broth concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "NaOH solution concentration: 7.5 M. Concentration of pH-control solution; not a broth concentration. Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 7.5
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-inoculum",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Inoculum percentage",
+      "quantity": {
+        "reported_value": "10",
+        "qualifier": "REPORTED",
+        "unit": "%",
+        "basis": "Inoculum percent basis is not specified; no v/v or inoculum volume inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Inoculum percentage: 10 %. Inoculum percent basis is not specified; no v/v or inoculum volume inferred. Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 10.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-temperature",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Cultivation temperature",
+      "quantity": {
+        "reported_value": "38",
+        "qualifier": "REPORTED",
+        "unit": "℃",
+        "basis": "Reported cultivation temperature.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Cultivation temperature: 38 ℃. Reported cultivation temperature. Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 38.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-aeration",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Aeration setting",
+      "quantity": {
+        "reported_value": "1.2",
+        "qualifier": "REPORTED",
+        "unit": "vvm",
+        "basis": "Reported vvm setting; no flow conversion.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Aeration setting: 1.2 vvm. Reported vvm setting; no flow conversion. Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 1.2
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-agitation",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Agitation setting",
+      "quantity": {
+        "reported_value": "500–700",
+        "qualifier": "RANGE",
+        "unit": "rpm",
+        "basis": "Reported agitation range.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Agitation setting: 500–700 rpm. Reported agitation range. Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "lower_bound": 500,
+        "upper_bound": 700
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-ph",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Controlled culture pH",
+      "quantity": {
+        "reported_value": "5.3",
+        "qualifier": "REPORTED",
+        "unit": "pH",
+        "basis": "Controlled process pH.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "Controlled culture pH: 5.3 pH. Controlled process pH. Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 5.3
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "nir-base",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "NaOH solution concentration",
+      "quantity": {
+        "reported_value": "7.5",
+        "qualifier": "REPORTED",
+        "unit": "M",
+        "basis": "Concentration of pH-control solution; not a broth concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 2, Strains, media and culture conditions",
+            "claim": "NaOH solution concentration: 7.5 M. Concentration of pH-control solution; not a broth concentration. Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 7.5
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported operating specification in the shared Methods protocol; not an independently measured production outcome. Repeated arm entries are the same protocol, not additional biological replicates."
+    },
+    {
+      "measurement_id": "normal-titer",
+      "condition_id": "normal-5l",
+      "endpoint": "TITER",
+      "name": "Sodium gluconate titer",
+      "quantity": {
+        "reported_value": "470.25",
+        "qualifier": "REPORTED",
+        "unit": "g/L",
+        "basis": "Source-reported product concentration per litre in Table 3. NIR model names the control arm of actual cultivation. Although general Methods describes off-line HPLC, Table 3 does not separately assign an analytical determination method to its cells.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 11, Table 3, Normal row, SG titer (g/L)",
+            "claim": "Sodium gluconate titer: 470.25 g/L. Source-reported product concentration per litre in Table 3. NIR model names the control arm of actual cultivation. Although general Methods describes off-line HPLC, Table 3 does not separately assign an analytical determination method to its cells. SG titer (g/L) is 470.25 g/L in the Normal row. Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 470.25
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred."
+    },
+    {
+      "measurement_id": "nir-titer",
+      "condition_id": "nir-5l",
+      "endpoint": "TITER",
+      "name": "Sodium gluconate titer",
+      "quantity": {
+        "reported_value": "525.61",
+        "qualifier": "REPORTED",
+        "unit": "g/L",
+        "basis": "Source-reported product concentration per litre in Table 3. NIR model names the control arm of actual cultivation. Although general Methods describes off-line HPLC, Table 3 does not separately assign an analytical determination method to its cells.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 11, Table 3, NIR model row, SG titer (g/L)",
+            "claim": "Sodium gluconate titer: 525.61 g/L. Source-reported product concentration per litre in Table 3. NIR model names the control arm of actual cultivation. Although general Methods describes off-line HPLC, Table 3 does not separately assign an analytical determination method to its cells. SG titer (g/L) is 525.61 g/L in the NIR model row. Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 525.61
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred."
+    },
+    {
+      "measurement_id": "nir-reported-titer-increase",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Source-reported titer increase versus Normal regulation",
+      "quantity": {
+        "reported_value": "11.8",
+        "qualifier": "REPORTED",
+        "unit": "%",
+        "basis": "Source-reported relative titer statement versus Normal regulation. Exact wording is increased to; the calculation/denominator formula is not supplied and is not reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, final NIR model application sentence before Table 3",
+            "claim": "Source-reported titer increase versus Normal regulation: 11.8 %. Source-reported relative titer statement versus Normal regulation. Exact wording is increased to; the calculation/denominator formula is not supplied and is not reconstructed. The source says the titers of SG and SLs \"increased to 11.8% and 26.8%, respectively\". Retain this reported percentage and unusual wording; do not recalculate it from Table 3 or treat it as absolute concentration.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 11.8
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Application comparison; no exact titer timepoint or numerical uncertainty reported.",
+      "reference_condition_id": "normal-5l"
+    },
+    {
+      "measurement_id": "normal-control-period",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "Application-specific control period",
+      "quantity": {
+        "reported_value": "3",
+        "qualifier": "REPORTED",
+        "unit": "h",
+        "basis": "Control period reported for this regulation method; not cultivation duration, residence time or general glucose-addition interval.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+            "claim": "Application-specific control period: 3 h. Control period reported for this regulation method; not cultivation duration, residence time or general glucose-addition interval. Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 3.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "NIR model application (PDF p. 5); Normal-to-NIR period comparison."
+    },
+    {
+      "measurement_id": "nir-control-period",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Application-specific control period",
+      "quantity": {
+        "reported_value": "1",
+        "qualifier": "REPORTED",
+        "unit": "h",
+        "basis": "Control period reported for this regulation method; not cultivation duration, residence time or general glucose-addition interval.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+            "claim": "Application-specific control period: 1 h. Control period reported for this regulation method; not cultivation duration, residence time or general glucose-addition interval. Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 1.0
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "NIR model application (PDF p. 5); Normal-to-NIR period comparison."
+    },
+    {
+      "measurement_id": "normal-glucose-control-error",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "glucose control error",
+      "quantity": {
+        "reported_value": "up to 11.1",
+        "qualifier": "AT_MOST",
+        "unit": "g/L",
+        "basis": "Source-reported control error in concentration units; its definition, aggregation interval and reference target are not specified. Not identified as standard deviation, RMSEP or confidence interval.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+            "claim": "glucose control error: up to 11.1 g/L. Source-reported control error in concentration units; its definition, aggregation interval and reference target are not specified. Not identified as standard deviation, RMSEP or confidence interval. Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 11.1
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "NIR model application comparison; these reported error calculations are distinct from spectral-model error statistics."
+    },
+    {
+      "measurement_id": "nir-glucose-control-error",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "glucose control error",
+      "quantity": {
+        "reported_value": "2.0",
+        "qualifier": "REPORTED",
+        "unit": "g/L",
+        "basis": "Source-reported control error in concentration units; its definition, aggregation interval and reference target are not specified. Not identified as standard deviation, RMSEP or confidence interval.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+            "claim": "glucose control error: 2.0 g/L. Source-reported control error in concentration units; its definition, aggregation interval and reference target are not specified. Not identified as standard deviation, RMSEP or confidence interval. Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 2.0
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "NIR model application comparison; these reported error calculations are distinct from spectral-model error statistics."
+    },
+    {
+      "measurement_id": "normal-glucose-concentration",
+      "condition_id": "normal-5l",
+      "endpoint": "OTHER",
+      "name": "Residual glucose concentration",
+      "quantity": {
+        "reported_value": "82.9",
+        "qualifier": "REPORTED",
+        "unit": "g/L",
+        "basis": "Reported average residual glucose in conventional pulse-feed regulation; averaging window and replicate denominator are not stated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+            "claim": "Residual glucose concentration: 82.9 g/L. Reported average residual glucose in conventional pulse-feed regulation; averaging window and replicate denominator are not stated. Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 82.9
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "PDF p. 5 application paragraph; no terminal sampling time inferred."
+    },
+    {
+      "measurement_id": "nir-glucose-concentration",
+      "condition_id": "nir-5l",
+      "endpoint": "OTHER",
+      "name": "Residual glucose concentration",
+      "quantity": {
+        "reported_value": "80.1",
+        "qualifier": "REPORTED",
+        "unit": "g/L",
+        "basis": "Reported concentration maintained using NIR prediction/control. An independently measured off-line value for this application statistic is not specified; retain model-derived determination context.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+            "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+            "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+            "claim": "Residual glucose concentration: 80.1 g/L. Reported concentration maintained using NIR prediction/control. An independently measured off-line value for this application statistic is not specified; retain model-derived determination context. Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+            "source_license": "CC-BY-4.0"
+          }
+        ],
+        "value": 80.1
+      },
+      "evidence_level": "MODEL_PREDICTED",
+      "sampling_context": "PDF p. 5 application paragraph, Fig. 9a; not a product titer or exact final-time measurement."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "normal-versus-nir-titer",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "normal-5l",
+        "nir-5l"
+      ],
+      "measurement_ids": [
+        "normal-titer",
+        "nir-titer"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly contrasts Normal and NIR model regulation within this organism-specific fermentation system (PDF p. 5 and Fig. 9/Table 3). General Methods gives the common vessel/medium protocol; complete arm-specific feed amounts, sampling alignment and control-error definition are not supplied. Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred.",
+      "interpretation": "Same-scale control-method contrast only. No observed scale transfer, cross-organism comparison, new percentage calculation or process equivalence is asserted.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+          "claim": "Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "reported-relative-titer-increase",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "normal-5l",
+        "nir-5l"
+      ],
+      "measurement_ids": [
+        "nir-reported-titer-increase"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly contrasts Normal and NIR model regulation within this organism-specific fermentation system (PDF p. 5 and Fig. 9/Table 3). General Methods gives the common vessel/medium protocol; complete arm-specific feed amounts, sampling alignment and control-error definition are not supplied. A single source-reported relative measurement identifies its Normal reference; no missing absolute endpoint or percentage formula is invented.",
+      "interpretation": "Same-scale control-method contrast only. No observed scale transfer, cross-organism comparison, new percentage calculation or process equivalence is asserted.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, final NIR model application sentence before Table 3",
+          "claim": "The source says the titers of SG and SLs \"increased to 11.8% and 26.8%, respectively\". Retain this reported percentage and unusual wording; do not recalculate it from Table 3 or treat it as absolute concentration.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "control-period",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "normal-5l",
+        "nir-5l"
+      ],
+      "measurement_ids": [
+        "normal-control-period",
+        "nir-control-period"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly contrasts Normal and NIR model regulation within this organism-specific fermentation system (PDF p. 5 and Fig. 9/Table 3). General Methods gives the common vessel/medium protocol; complete arm-specific feed amounts, sampling alignment and control-error definition are not supplied. The paired periods describe monitoring/control intervals, not sampling-matched fermentation durations.",
+      "interpretation": "Same-scale control-method contrast only. No observed scale transfer, cross-organism comparison, new percentage calculation or process equivalence is asserted.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+          "claim": "Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "glucose-control-error",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "normal-5l",
+        "nir-5l"
+      ],
+      "measurement_ids": [
+        "normal-glucose-control-error",
+        "nir-glucose-control-error"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly contrasts Normal and NIR model regulation within this organism-specific fermentation system (PDF p. 5 and Fig. 9/Table 3). General Methods gives the common vessel/medium protocol; complete arm-specific feed amounts, sampling alignment and control-error definition are not supplied. Error definition/time window unreported; Normal is an up-to bound whereas NIR is an unqualified value.",
+      "interpretation": "Same-scale control-method contrast only. No observed scale transfer, cross-organism comparison, new percentage calculation or process equivalence is asserted.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+          "claim": "Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "glucose-concentration",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "normal-5l",
+        "nir-5l"
+      ],
+      "measurement_ids": [
+        "normal-glucose-concentration",
+        "nir-glucose-concentration"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly contrasts Normal and NIR model regulation within this organism-specific fermentation system (PDF p. 5 and Fig. 9/Table 3). General Methods gives the common vessel/medium protocol; complete arm-specific feed amounts, sampling alignment and control-error definition are not supplied. Normal is described as an average; NIR is a maintained model-derived concentration. Equal sampling/averaging bases are not established.",
+      "interpretation": "Same-scale control-method contrast only. No observed scale transfer, cross-organism comparison, new percentage calculation or process equivalence is asserted.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+          "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+          "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+          "claim": "Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "This is organism-specific cultivation-scale context. All described vessels for this fermentation system are 5 L nominal; model validation or Normal/NIR regulation does not demonstrate a scale transfer.",
+    "Operating settings and repeated shared protocol entries are not independent measured outcomes or extra biological replicates. Actual cultivation remains distinct from model-derived composition estimates.",
+    "All listed medium quantities are retained literally in g/L. Unreported feed amounts, final composition, inoculum-volume conversion, process yield and productivity are not calculated.",
+    "Analytical sample/solvent/injection volumes, storage conditions, calibration ranges and model-quality statistics are outside cultivation-volume and production-endpoint fields. Figures are not digitized.",
+    "Main prose sample counts 100/30 differ from Table 1 counts 102(31), 103(32), 105(35); no normalization or cultivation replicate count is inferred.",
+    "Supplement author-list and Fig. S5 NH/P discrepancies, main spectral-axis wording, and Table 2 model-set/title ambiguity remain unresolved analytical context.",
+    "Future industrial applicability and multi-scale cellular sensing are prospective statements, not observed manufacturing fermentation or a scale-down target.",
+    "The printed Aspergilus spelling and malformed medium formula (NH4)2HPO4O are preserved without inferred corrections.",
+    "The >50 g/L glucose/yellow-pigment statement is the source rationale for control, not a new measured inhibition-threshold experiment or numeric product-quality outcome.",
+    "Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred. The 11.8%/26.8% titer statement remains a reported calculation with the source wording increased to; no percentage is recomputed."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF p. 2, Strains, media and culture conditions",
+      "claim": "The source reports Aspergilus niger, supplied by Shangdong Fu Yang Biotechnology Co., Ltd. Preserve the printed single-l species spelling. No strain label, accession or taxonomy mapping is reported or inferred.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF p. 2, Strains, media and culture conditions",
+      "claim": "Aspergilus niger (strain unreported): 5-L bioreactor, 3 L initial working volume. 10% inoculum with percent basis unreported, 38 ℃, 1.2 vvm, 500–700 rpm, pH 5.3 maintained with 7.5 M NaOH.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF p. 2, Strains, media and culture conditions, medium and feeding sentences",
+      "claim": "Initial fermentation medium contained (g/L): glucose 250, KH2PO4 0.5, (NH4)2SO4 2.355, (NH4)2HPO4O 1.8, corn steep liquor 10. The printed formula (NH4)2HPO4O is unresolved and is not silently corrected. The application experiment contrasts conventional pulse feed with NIR regulation; full arm-specific feeds and final medium compositions are unreported.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF p. 5, NIR model validation; p. 11, Fig. 8; PDF p. 4, statistical analysis",
+      "claim": "Three independent batches of each L-LA, SG and SLs fermentation were used to validate NIR models. Fig. 8 lines are NIR predictions and points are off-line reference determinations; no plotted cultivation endpoint is digitized. The general Methods states triplicate experiments and mean/standard-deviation reporting.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF pp. 3–5, analytical methods and NIR model establishment/validation; p. 5, Table 1; p. 9, Table 2; pp. 6–11, Figs. 2–8",
+      "claim": "Non-invasive DA7440 near-infrared measurements estimate broth composition using partial least-squares regression. Analytical aliquots, assay preparation, injection volumes, calibration ranges, regression coefficients, RMSEP and R² are analytical context, not cultivation scale, culture titers or scale-down experiments. Methods uses 900–1650 nm excluding 1350–1410 nm, whereas Figs. 2–4 label their axis Wave number (cm⁻¹); no conversion resolves this wording. Table 2 title and model-set labels remain as printed.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://static-content.springer.com/esm/art%3A10.1186%2Fs40643-021-00452-9/MediaObjects/40643_2021_452_MOESM1_ESM.docx",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production — Additional file 1",
+      "locator": "Additional file 1, complete text, Tables S1–S2 and Figs. S1–S9",
+      "claim": "Supplementary content concerns spectral calibration/preprocessing and analytical model verification, with no additional cultivation vessel scale or strain. Its author list differs from the main article. Fig. S5 caption names NH whereas its graph is labelled P; this is retained as an unresolved analytical labelling discrepancy. Publisher DOI link and exact title bind the file; no author-list reconciliation or model value is inferred."
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-021-00452-9",
+      "title": "Application of near-infrared spectroscopy technology in the complex fermentation system to achieve high-efficiency production",
+      "locator": "PDF p. 5, NIR model application; p. 11, Fig. 9 and Table 3",
+      "claim": "Normal and NIR model regulation are contrasted within SG and SLs fermentation. Table 3 reports SG titers 470.25/525.61 g/L and SLs 150.56/190.84 g/L for Normal/NIR model, respectively. These are cultivation outcomes under different control approaches, not a different vessel scale or simulated cultivation.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource is established by this source. No link, process equivalence, flowsheet or techno-economic content is inferred."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Table 3 supplies no sampling time, numerical uncertainty, averaging interval or per-arm liquid-volume restatement. The general Methods says experiments were performed in triplicate and presents means and standard deviations; the three independent batches specifically described for model validation do not establish a separate Table 3 replicate denominator. No numerical uncertainty or final volume is inferred."
+    },
+    {
+      "scope": "comparability",
+      "reason": "No within-strain comparison across cultivation scales is established. Different organisms and initial working volumes are separate fermentation systems, not scale-transfer stages."
+    },
+    {
+      "scope": "strain",
+      "reason": "Aspergilus niger is reported without a strain label or accession; supplier identity cannot supply a strain identifier."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "normal-5l",
+      "reason": "Only nominal vessel and initial working volume are supplied by the general Methods protocol. Inoculum amount as a liquid volume, actual/final broth volumes and independent per-arm fill measurements are unreported."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "nir-5l",
+      "reason": "Only nominal vessel and initial working volume are supplied by the general Methods protocol. Inoculum amount as a liquid volume, actual/final broth volumes and independent per-arm fill measurements are unreported."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-22T00:55:50Z",
+      "curator": "GPT-Rosalind/Codex /root",
+      "action": "CREATE",
+      "summary": "Curate Yang2021 SG NIR cultivation-scale context.",
+      "history_file": "history/records/aspergilus-niger-strain-unreported-yang2021-nir-scale-context/2026-12-22T005550Z-gpt-rosalind-codex-root-485938.yaml"
+    }
+  ]
+}
