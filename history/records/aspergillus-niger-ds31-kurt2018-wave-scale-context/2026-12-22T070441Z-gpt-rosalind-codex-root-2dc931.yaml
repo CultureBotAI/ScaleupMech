@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/aspergillus-niger-ds31-kurt2018-wave-scale-context.yaml",
+    "slug": "aspergillus-niger-ds31-kurt2018-wave-scale-context"
+  },
+  "session": {
+    "id": "2026-12-22T070441Z-gpt-rosalind-codex-root-2dc931",
+    "timestamp": "2026-12-22T07:04:41Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Kurt2018 DS3.1 wave-mixed cultivation context",
+      "details": "Curate the complete nine-page Kurt2018 primary source (DOI 10.1186/s12934-018-0975-y), including four figures and two tables. Independent cohort review 20261222T064836Z-kurt2018-two-strain-complete-successor-independent covers both strain projections: 7 conditions, 28 volume quantities, 144 measurements, 13 context-only comparisons and 342 evidence placements. F1 and F2 are resolved; preserve the original review and source limitations. Retain exact DS3.1 and ÖV4.10 identities, separate nominal vessel, initial medium, feed and reported scale volumes, different precursor feeds, reported calculations, post-100-hour pooled sampling, and unresolved enniatin units, RQ caption/prose, panel references and printed equations. Qualified morphology, reproducibility, late oxygen-consumption and byproduct interpretations remain source-attributed. Historical STR observations are assessed as quoted by Kurt2018; the separately read Richter2014 source is outside this record evidence base. No inferred strain mapping, untreated ÖV4.10 arm, graph-derived titer, new ratio, summed working volume, causal proof or manufacturing-scale transfer."
+    }
+  ]
+}

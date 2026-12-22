@@ -1,0 +1,1109 @@
+schema_version: 1.0.0
+review_id: 20261222T072748Z-kurt2018-two-strain-native-count-correction
+kind: category
+repository: CultureBotAI/ScaleupMech
+title: Kurt2018 DS3.1 and ÖV4.10 native review — corrected scientific-field count
+started_at: '2026-12-22T07:27:48.062994Z'
+finished_at: '2026-12-22T07:27:48.064075Z'
+reviewer:
+  identity: GPT-Rosalind/Codex /root/review_awad
+  kind: agent
+  model: GPT-Rosalind
+  independence: independent
+  independence_basis: Reviewer did not author candidates, writer helper or native
+    transactions. Same reviewer explicitly reuses its completed full scientific original/successor
+    judgments, and independently checks current integration. No delegation. This append-only
+    report-provenance correction is by the same reviewer; it is not a new independent
+    primary-science audit.
+skill: review-yaml-category; review-yaml-record; curate-scale-transfer and native
+  profile
+completion: completed
+verdict: pass_with_limitations
+native_verdict: Complete native technical continuity accepted within declared scope;
+  no new findings.
+scientific_review: false
+summary: Complete two-target technical observation reusing the accepted full integration
+  audit. Corrects the prior private report E2 count from 26 to 24 scientific fields
+  (12 per candidate, history excluded). Native records, scientific judgment and original
+  F1/F2 lineage are unchanged; no new candidate or integration defect.
+source:
+  git_revision: 20b1c962287a180c45fc569f061dc059d79878aa
+  state: working_tree
+  inputs:
+  - path: .claude/skills/curate-scale-transfer/SKILL.md
+    sha256: 15fca523e4368cc466fd470e63a1be16da98e0f714ec7e7f0dc7eab73d7d1166
+    role: context
+  - path: .claude/skills/review-yaml-category/SKILL.md
+    sha256: 0674b1999be59101a00c52ee5a011009c6f7d1cb407bda008783db0abfadbf0f
+    role: context
+  - path: .claude/skills/review-yaml-record/SKILL.md
+    sha256: dc0617b3fffe86dd0307c7bfe001d289fe534075395392ba3224ca83048e5e31
+    role: context
+  - path: .temp/oa-20261213/arslan2018-narince-root-source-v1/native_support.py
+    sha256: b379f1bfdaa330fdf5a385efb9329a99fc0221c601de44c79800ed8a9743dfc8
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-independent-v1/audit.py
+    sha256: 4537ee45c2a58b2ed89746d5e67a55e3968394d53e0b3b711ba6f651b578cb40
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-independent-v1/canonical-before.json
+    sha256: de9fcc3421b348ad6ef5ada6a5692fb041bced91ab8cdbc81fc8b04db7eb6365
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-independent-v1/delivery.json
+    sha256: 530c7c87fd24f9f7442b74de6029064ee0685670973a9cfb7ce8f0bd214254c6
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-independent-v1/finding-F1-scope.json
+    sha256: 2b601f2fb00dbc52c645b9e84cc8014f6b6d56d3618203df202dd92f72a88d80
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-independent-v1/finding-F2-occurrences.json
+    sha256: 58b2f6d016ff9c674173b2572c966f8e9420a9b7becadee032b4f18886034b3a
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-independent-v1/fresh-source-confirmation.json
+    sha256: 0e94e5f4f7302512f53ec27ab97c7fdac50a839d8d0967bc91cf6052665f6d74
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-independent-v1/guard.py
+    sha256: 99511dbdb065d7c49bf0207464a1f90ed8eefde4bfadc18277f7a9e825f98d68
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-independent-v1/review.md
+    sha256: 3403f69ab90bbeddcffe740e8989de66457e1187ba13fe30bac73666dd7371d3
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-independent-v1/review.yaml
+    sha256: 6037ffb5328ad02bccf122ce437904bdca01def5cbd31280030e981d3f311fd2
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-independent-v1/scientific-proof.json
+    sha256: bc307b4420b366eb73024072717ebc53318cee948bfaf9460432210df974515d
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-independent-v1/source-facts-complete.json
+    sha256: bba3b43a63b37678aa4feb5d169d0b944a49d4f4adfdb59ec1b202f07981782b
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-independent-v1/source-facts-figures.json
+    sha256: 78934b636481fbd0fc3fe09b07e9c7a3d031500b6cfcab1d7052a0ef916cf49a
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-independent-v1/terminal-observation.json
+    sha256: 8e5cc437783c1bded5e6e40a5d96defdd0f41dea6d59e4f15106c81af31c6f09
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/artifact-manifest.json
+    sha256: aef47d943653b1510b901617cee45bbf6639a10e32045be62a971bfa39de088d
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/audit.py
+    sha256: 685b8fc0a06ec45e2741f8fb2ea1e78a1b6f008315538e597389cf801940dbb4
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/changed-field-coverage.json
+    sha256: 6312bd6c6da5b69a52c6add6229e2d6975f75c48312589257878b91d2e1d79f5
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/common.py
+    sha256: 71be61c041118a3e0c6386143c9ba89fc4b6e8fbc325ad2790a3296c36ff5311
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/control-outcomes.json
+    sha256: 4379893ff9a3d2b0bed09bfe0ec5b6db4501773b8264375c1c4002eb9a3ab301
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/control-summary.json
+    sha256: 0d44966b255a53736c04c58887e1b4784f261daaa80b833d725d49509713788a
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/controls.py
+    sha256: add1c0c3a7d8e3365a920ee1d8160a50690e3817d3d7ef6d2b1712863cedc663
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/delivery.json
+    sha256: 1988979c049bfabe43b1e88839b6b263767abf9cd4c7c2dfcc64195c2211ac1f
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/evidence-placement-coverage.json
+    sha256: 359610c2d342bb1846bee0de6173dfcdde4df33b63b4c7ac0a2f41fb281d9b4f
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/final-validation.json
+    sha256: ab6cb939262f3244d10a1b411f50ce5393c3e92e89515c5ac657cb70e7b34e73
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/fresh-source-facts.json
+    sha256: d580a87b83ae7fd1e9b6b9b956cbce57f6471c214f857c447fed9026af02efdb
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/input-manifest.json
+    sha256: b0627996cc5a9adaf490d3e17aed0c1dde164d9872d4c9f61e8f04e9b7befaf8
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/lineage.json
+    sha256: 1a5a5b3f1d9ab991605a103e262488b3ad9635952a4d03c036eb4a9fc321d0ef
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/preflight.json
+    sha256: d65a76cb03f5c9470f90865fe440fb57bbc0fad8fc2542bde0af980f56ab03f7
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/quantity-and-table-coverage.json
+    sha256: af944494cbb2401b75374c3d672154bb7199591c6892c93fd2c2cbd519a2a03f
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/read_current.py
+    sha256: 5b2126b17957239b6197fb34f4a946c9c96a251200b6ed1b9bd761e4c684b217
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/render-batch.json
+    sha256: 9bd5f5c7a18a3f7b63e2701a4b8494a7b5dda6bb22db82e3b963e45b788d3b1c
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/render-release.json
+    sha256: e78f46cca0a89616b0fed951c343500e1374f257849128449eb062006bd735bb
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/review.md
+    sha256: 9adaead8169c75686e5ee66264b371f8b70328bb97c308695f7189b8c6184cb8
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/review.yaml
+    sha256: d9df8bfb488f75dd115c61ef9710b02a32562a6ece79bfae4f4fb44fbe3504b8
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/root-gate-continuity.json
+    sha256: b77d8fad171f809796a4b163b1cc17a9853a0f24a07b62434bcd5295bacbf9a3
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/scientific-proof.json
+    sha256: 943159ebc928446d33a4f2524a7b1b430f84e74b8734fccb0829f3259b8f81e5
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/shared-measurement-equivalence.json
+    sha256: efa78ef8bc033dbdbde3f5bfcdcf65b20214013f84a64af5410aba1295c4daf3
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/terminal-observation.json
+    sha256: 6071c15ebe35088321d24bd96b4f9cc5be3399b3b3aa0100dad64a8504f202ae
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/audit.py
+    sha256: 1db0e6095e9fbba3a03f964c41e4c2edeffe1938a469e51a47188fb3b78ba654
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/control-final-summary.json
+    sha256: d757f026b2fca73e96bc3e87711c7c0e422d95d917b2cbd8ca7992ee5e8cde19
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/control-outcomes.json
+    sha256: 7ac4a8b46f9ac1825f89b7b6a1d000425b629ac6d0af1cac30a06e83c97d4cd2
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/control-retry-outcomes.json
+    sha256: 379d02f84b1ae49ea46b03273a220169744cf40449f303c9d8bec45caed03e5d
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/control-summary.json
+    sha256: d9960b25ba6470528803935263a453df012fad7dd3073d446b789025c10bb4b8
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/control-valid-enum-outcomes.json
+    sha256: 6b022b1b870766cfa25cd31df1399d210c5cf6f148b800d2da004eadc9a1ddba
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/controls.py
+    sha256: 82e1a80d841cd42c996e54306ddbf79a056ae69ff55b0d859242d8f6c15349fe
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/count-correction-controls.json
+    sha256: 777516233e88325c8d0f5f0c1f74f362810593e412deb595fa6e06fb3dcd7dcd
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/count-correction-proof.json
+    sha256: cf671e5ec1197ad7faed803342b491b5ac94f52b106c806fc4a140106670e8c4
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/count_control.py
+    sha256: 4e9c93aeb62965ac3dd978f72594022e0c8ae9bcee1c567653febc7cb08e6174
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/delivery.json
+    sha256: fd36bc4a6ca65c7623e26bf2d57b0c5eab2c73835e52635fadb467a9143042b0
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/diagnostic-audit-completion-enum.json
+    sha256: 8f72f7c157945602d9831489abf05957ecd334787e7f831fd9b1d5258a10879a
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/diagnostic-control-field-name.json
+    sha256: a0a934ce950c51e7471167faa16c0b6fc3fd540a3e779c93b4552e921fb44ddf
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/field-equivalence.json
+    sha256: 8627e5d8212745861d630529b6a08721a3f99ef6a82b54dbf56656403116681b
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/guard.py
+    sha256: 97dd91bd156cfa39d57f6732352662cb2b85c3a53a72165e631efd3aa65c9059
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/integration-proof.json
+    sha256: 3dcf0b5579843f6a3ac81768c37e0fc18261ca109a497cdc5cd4c0ea3a9fa1b5
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/lineage-proof.json
+    sha256: 1eebfa4b7d51dce06f27d5b53646e6c60e264a2af159a4a457742fd6b4968bb2
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/preflight.json
+    sha256: 1aee2c36c1373b73a4a2abc187cdc278abbb4c2aee14124e695a5db991edac94
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/private-issue-native-review-count.md
+    sha256: 49308f2755fc6bf1f10f79ecddb273344523e9580809b4002bf4e5e3b8bbb6d4
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/review.md
+    sha256: 03afeed1829303f5e9b0315b5055a2bfae2fe0dd9b5e01df67ef871b454945ae
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/review.yaml
+    sha256: bb0b8413e52e0d12c0114579c3756e37b51edb9c505731cacef82f6c1074ab26
+    role: context
+  - path: .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/terminal-observation.json
+    sha256: 06636ba32e3b9737961aade5315fc133730fc1dea5d8e82c84afd9e03596cf49
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/article-layout.txt
+    sha256: c286810bf7fe82fa39bae8b683fdf8ad6359c869fc72b5b58a7566960dbcdfea
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/article.pdf
+    sha256: 4f4e3e9abb139e04a059186cd4eafba62d8a1149846568f9921a2dc558f94148
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/aspergillus-niger-ds31-kurt2018-wave-scale-context.json
+    sha256: 7faf8b84d2cf492335e83dde308429d76fdacb165ff0c38449023e6388d9b4e0
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/aspergillus-niger-ov410-kurt2018-wave-scale-context.json
+    sha256: 42dc75dca11cb4d39b45af3822124f336eb78c6c16c6a250aa7122b9f1becd82
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/build_candidates.py
+    sha256: 3a271123ab68cff85fdae02bd77b3a888a7ade701607ec598f8f4b230f0b9176
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/candidate-authoring-native-shape.json
+    sha256: fb4d0b9658477fc389f0e5e726cbc0d62384b44fa27851a0df12b4c20f8fad96
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/identifier-assignment.json
+    sha256: a6f04449250b6f094fbdbe633a6ad800d9b5b5b4f65e2c38c6a60fa08bc2d890
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/aspergillus-niger-ds31-kurt2018-wave-scale-context.json
+    sha256: 3cab9b150655cbfb8f08f49556db0493dbbb4a46827c27d4551227bd3e46f6e1
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/aspergillus-niger-ov410-kurt2018-wave-scale-context.json
+    sha256: 5d2374b9a932e391f56e676228af06c0958a43af9b3c94d562132791af1ecdd3
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/build_current.py
+    sha256: 962015e995118f4067fedd6a401d1a8dc5edfd51b1fea6d23e05a9b1270fb6a7
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/candidate-authoring.json
+    sha256: 923c3da2ed762c766ff6996cebc958b97cd1383f5c49740ab99bc9e7d473daa0
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/correction-intent.json
+    sha256: c0cd366f10070ffed1712a8790f6d0fdcb399c9682b8dc373ab1ac2ecf8b385d
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/ds31-native-preview-lock-authorized.json
+    sha256: 6c30dd98f2d2f80b7532a777557bf229272ece18c0bb44494bb9645f5683cd2a
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/ds31-native-preview.json
+    sha256: cdd907a8ba2800c06933dde6160de2a6fdddc82ef4b32b78dacc379439ff468a
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/fresh-candidate-controls.json
+    sha256: 1b574ab4ccf607528c91cc6ceaae656f2dccd835feb61c4504adf750f2207851
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/gates-completion.json
+    sha256: a8c7114b7de56dc47e9b3ca86c17b66350ce6bf8a0b0115e6365a5f3de06b5b1
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/independent-successor-review-request.json
+    sha256: e7417303632b48d542a9c83cc4816606339eb2bf0bb5dc62131e50918edbca0d
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/intake_successor.py
+    sha256: 901941f681de784d7c3287476922a4c22beef328b4e01aaf8bf84c0884638bf4
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/native-check.json
+    sha256: ea9301769558ea847ca029f672ba7087f11ad916e00647b8e3a0326260b34477
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/native-lock-retry-intent.json
+    sha256: 5884b3b12d6388add41122af1f6771494dd56f5f7e90c5d14a90740784354cf2
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/ov410-native-preview-lock-authorized.json
+    sha256: 535c2c7c6f220c9cbad5f53958dd9a6718fbc820da44b8bcc4a2630b4f76c826
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/prepare_successor.py
+    sha256: 51dc2cf92cb212ea736550bd15f66088080d10219e1c3f6214f660c0ff1d0f24
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/publication-observation.json
+    sha256: c4e86c130c1ad2bb67801d635158d876d897ad3bb7b462f099c5b9d0f2e2a332
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/registry-after-successor-review.json
+    sha256: ae30e561d32eb60908f1534544993417a19a650eb9e2e443c5af43cc6b44e1e5
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/run_gates.py
+    sha256: bb28837beb0ad94d747fe797ace3ca0cac08b75a5cc666f78ebc789299892de7
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/source-confirmation.json
+    sha256: 9b9f6da59c3eebf564edd1ae17e1bec418d12dd2bc1ac0ef8ab500c909fb4abd
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/successor-input-manifest.json
+    sha256: 74ce649c9ddfab2aeac4e092b69fde64f8dc14827044341ae8835e7a9d1e9bb1
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/successor-intake-first-failure.json
+    sha256: 55300be4a9d0a5f75a62a55d7b854947974b6acd9b3a461bb9ea925b8ee76093
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/successor-review-intake.json
+    sha256: e07c0dee8cd11ef8ae06ede224d600890f539f18da7bfb3e844d3df99bec6bf2
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/successor-review-save-command.json
+    sha256: 7f8e1c617f4c6d421a06c1ec0302b60c4540a16f3defccaec877c079c8715019
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/successor-review-saved.json
+    sha256: b20078fe021c24a8d9007e7e5e9e37bf365d6087bf7e25ad9f78fd2db250b9e0
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/vendored-check.json
+    sha256: 0ccaf678e9a3bc79b4d5f769c89fae520e25da75fe4c4c5141767425256dceea
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/verify_correction.py
+    sha256: d878753f65bc36b76ee5d20900cc278a1432bbe36aff77874a706d97396eb268
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/ds31-native-apply.json
+    sha256: 3ff8638d17ac8c808baf0aec8ca311d87deafce7234b36b7c103463cc19e0c2a
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/ds31-native-command.json
+    sha256: 7ceb8c62d6097a1318e35ccf0472891db9ec4f2263f8c7ce7216fc2c8f49f1d4
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/ds31-native-dry-run.json
+    sha256: 5ff4ffccc3515361583f7db4e83e3faa5a0fe0fcafa9249cfaa36118dd6d2ef1
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/ds31-native-equivalence.json
+    sha256: 31d9ed828cb85bcf3aa0779f9d2c160fadc2c3d64e099fa1e3c53c9170a34689
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/ds31-write-journal.json
+    sha256: 632906d4c8d4e7118239da4008e1f4615275813e25b59eaf3555e1d41fd802aa
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/identity-refresh.json
+    sha256: e5d89d3c509cffcd5c148bbed60e72aff7815da615f5e3a7bb03bd17ad7da02a
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/native-check.json
+    sha256: 150f803f08234079ded39a969118a108c407e37d923e76165004470c04398608
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/native-equivalence.json
+    sha256: bf19ed89792f2606107e8dea3bdbde75e788767dbf05ef4f39f2834877beddc5
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/native-gates-completion.json
+    sha256: 915d2d2598802867bf41e3b3aff6e5626b1df160b90e66ab682606fc967a1915
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/ov410-native-apply.json
+    sha256: c4e68b8411dbda4aa41c991eb58191b988fb530e371f87912ed2c8653baa3d01
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/ov410-native-command.json
+    sha256: e3cb0c848fffbc180ac40658ced8551f5d8d99b3016d198ac19d40910bfb831b
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/ov410-native-dry-run.json
+    sha256: e2348dad35e41128e0b65b8bd9ab7d6795a7e86f94945b2692f39cd1d5af6074
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/ov410-native-equivalence.json
+    sha256: 25b6aa75ccc4f312fbfa7fbc72e463dc0655a5ff0686dcc3c8d40ef286239aee
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/ov410-write-journal.json
+    sha256: ae67d1ed2ce0ae8815135b5797d7b6f691abe2f81d4a016f7825cdbc339f42ed
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/prepared-intent.json
+    sha256: 71361f69e47050119083a7f329cd858aaeeaf42d72bd12b9dfb85339d45e0caa
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/publication-observation.json
+    sha256: a5a058e7e77a3e9258ab409b4b6acf56d5e5ee811664cd34a6b9f69f318f8191
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/root-terminal-observations.json
+    sha256: fa8a1304018504076356e046f64c3256efde65808a1b9128fcd5475d612cf78d
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/selected-identity-transition.json
+    sha256: c3c85dfb35413c759aae98a032bddcd2b1a127f5e8890af9aef94bf5a7dc48a3
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/technical-input-manifest.json
+    sha256: 9902cd2cb45e232043f23d03d0fdac0a266323acaa2cabc77f5eabdac36c61bd
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/technical-review-request.json
+    sha256: 9874c0973abff70b36b339dd2cf1074c1b64f0427ecc0cb9d3005a27b906fa2c
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/vendored-check.json
+    sha256: 13b436018bc7cb3e44e55fa814922a26fde66d3692a22d4495a8adce5304cc5a
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native-shape-controls.json
+    sha256: 5eedc8f6f4b01fde1494b9061148a4e6e09346b9b7939be55fd19392beeb35eb
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native_work.py
+    sha256: 90101a20816a99bb9f717de48a392fb63e1c1d367f19f07eccf037e80331f293
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/original-review-intake.json
+    sha256: d11bdb96a627c16bbc717e5073a3d36a3b95b46519ed90cd852e3beae834ba9e
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/original-review-saved.json
+    sha256: 95d5713c98e32faaadf53f53994a66e483072982387ba46f1b1bb967cc17f4d8
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/prepare_native_review.py
+    sha256: 3882591751525250761d9a0eb901939a2ddb4f86ddc987eba040480d6b867d12
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/registry-after-original-review.json
+    sha256: d95c127933a60437580067b8da33b30a19a7ed1726caa7ee710dd45e2a18c61f
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/repair_native_shape.py
+    sha256: 9f345aaa575d75104f1137dd6ee4c03807ff379266845bf052f57ccc98e17613
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/source-reading.json
+    sha256: 87cec4a09a3c7656925015ce7028e333c41bceb3e8201940848a8f491e341ee9
+    role: context
+  - path: .temp/oa-20261213/kurt2018-wave-root-source-v1/source-validation-native-shape.json
+    sha256: bc25087aee2998c99f70e8cdeb2e76facd1e68e1f35816ade1543fcc46275411
+    role: context
+  - path: .temp/oa-20261213/storage-policy-20261215.json
+    sha256: 8e71409b236b91b9906ebe07569375c55a576398b6fd4b6f8396e3b0ca9167bc
+    role: context
+  - path: AGENTS.md
+    sha256: 121383a325204eccff91e11e7f7ee309f8fdfb78c106050c498ff88a0fb911f2
+    role: context
+  - path: README.md
+    sha256: 6215f397e65e6c245d82d4ff97e4aaa3d7162d4f16b509724b7ee24a552430fc
+    role: context
+  - path: data/scale_transfers/aspergillus-niger-ds31-kurt2018-wave-scale-context.yaml
+    sha256: cee1260f8832363c158e9eed575fc1f1f749aef468190dbee9d6604902cd5e88
+    role: target
+  - path: data/scale_transfers/aspergillus-niger-ov410-kurt2018-wave-scale-context.yaml
+    sha256: fb7a606737715f7da0cf088872ec30f042373d9ae81f9524b4a5fa26d26ae10c
+    role: target
+  - path: docs/record-review-profile.md
+    sha256: f2faaf44603e804e377f10f63d9ed5a523b8557e610f68c20bf02c24a02fd0d4
+    role: context
+  - path: docs/record-reviews.md
+    sha256: eaedec5783b40925a3f0e159dfd1202c315a12e98c8859526378ceea5c547822
+    role: context
+  - path: history/records/aspergillus-niger-ds31-kurt2018-wave-scale-context/2026-12-22T070441Z-gpt-rosalind-codex-root-2dc931.yaml
+    sha256: 8b6e9dd484fe20886f652e89978230ee6294855f6e9bfb3e9b8ecf5a86dd1540
+    role: context
+  - path: history/records/aspergillus-niger-ov410-kurt2018-wave-scale-context/2026-12-22T070443Z-gpt-rosalind-codex-root-c52326.yaml
+    sha256: 33590367a00490ae85f89f043454c135264d552bd45c66e1490fc80a9fcdc133
+    role: context
+  - path: justfile
+    sha256: 32dbaefb92028101a0f0cf33abc3be0d7fe6ea125ea055f056519045210c25d8
+    role: context
+  - path: reviews/structured/20261219T061139Z-postigo2021-s04-original-independent/review.md
+    sha256: ed978088678f4b265e378238d823863629aef33c4c05e8ec79cc160325f14357
+    role: context
+  - path: reviews/structured/20261219T061139Z-postigo2021-s04-original-independent/review.yaml
+    sha256: 8464231f7e6b965314d6be717167846ca01abb3e7ce366db74e1dfea793acdd3
+    role: context
+  - path: reviews/structured/20261219T063114Z-postigo2021-s04-primary-successor-independent/review.md
+    sha256: e4c7bc070a61023fb3e79d3a0bf332c7a77a34cfddb54a0f2ca2ab70a123792f
+    role: context
+  - path: reviews/structured/20261219T063114Z-postigo2021-s04-primary-successor-independent/review.yaml
+    sha256: cd76b669e29999a19758b19e8e7d973ca60256fe27ae621f43061cb96a5e919d
+    role: context
+  - path: reviews/structured/20261222T061538Z-kurt2018-two-strain-complete-independent/review.md
+    sha256: 3403f69ab90bbeddcffe740e8989de66457e1187ba13fe30bac73666dd7371d3
+    role: context
+  - path: reviews/structured/20261222T061538Z-kurt2018-two-strain-complete-independent/review.yaml
+    sha256: 6037ffb5328ad02bccf122ce437904bdca01def5cbd31280030e981d3f311fd2
+    role: context
+  - path: reviews/structured/20261222T064836Z-kurt2018-two-strain-complete-successor-independent/review.md
+    sha256: 9adaead8169c75686e5ee66264b371f8b70328bb97c308695f7189b8c6184cb8
+    role: context
+  - path: reviews/structured/20261222T064836Z-kurt2018-two-strain-complete-successor-independent/review.yaml
+    sha256: d9df8bfb488f75dd115c61ef9710b02a32562a6ece79bfae4f4fb44fbe3504b8
+    role: context
+  - path: schema/record_review.yaml
+    sha256: 229baf9b69118a1fe318e4c31085c0820e4e3d1365e7b04d6ace451b7c35f9bb
+    role: context
+  - path: scripts/record_review.py
+    sha256: 95a4ec41e38ec47ba3578e76838c46a0adbf47e49ad3636524735d08cfcb1c4d
+    role: context
+  - path: src/scaleupmech/schema/scaleupmech.yaml
+    sha256: f6837fbd7cbf708bb6abc30dcb327d126b9a114473c2c4edf261c44d866d9061
+    role: context
+  - path: src/scaleupmech/validate.py
+    sha256: 429b74dbbe4aac82e1adf31f60f00e7c5c0cccbe6730d42bb93c9e6bfb3dbd3e
+    role: context
+  - path: workspace/write-journals/write-67jl5x51.json
+    sha256: ae67d1ed2ce0ae8815135b5797d7b6f691abe2f81d4a016f7825cdbc339f42ed
+    role: context
+  - path: workspace/write-journals/write-kad16q03.json
+    sha256: 632906d4c8d4e7118239da4008e1f4615275813e25b59eaf3555e1d41fd802aa
+    role: context
+targets:
+- target_id: ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  kind: maintained
+  path: data/scale_transfers/aspergillus-niger-ds31-kurt2018-wave-scale-context.yaml
+  label: Kurt2018 ds31 native integration
+  owner_paths:
+  - repository: CultureBotAI/ScaleupMech
+    path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native_work.py
+    role: native transaction caller
+  - repository: CultureBotAI/ScaleupMech
+    path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/build_current.py
+    role: accepted scientific producer
+- target_id: ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  kind: maintained
+  path: data/scale_transfers/aspergillus-niger-ov410-kurt2018-wave-scale-context.yaml
+  label: Kurt2018 ov410 native integration
+  owner_paths:
+  - repository: CultureBotAI/ScaleupMech
+    path: .temp/oa-20261213/kurt2018-wave-root-source-v1/native_work.py
+    role: native transaction caller
+  - repository: CultureBotAI/ScaleupMech
+    path: .temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/build_current.py
+    role: accepted scientific producer
+scope:
+  description: Both complete native Kurt2018 records, CREATE histories, two scientific
+    review pairs, transactions, gates and canonical preservation.
+  selection: Exactly the two native targets pinned by the request; all fields and
+    eight owned canonical files, no sampling.
+  coverage: full
+  population_size: 2
+  reviewed_target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  exclusions:
+  - target: Richter2014 and unrelated private authoring
+    reason: Not part of accepted Kurt-only evidence; no new source acquisition or
+      scientific integration.
+  - target: Canonical save, Git publication and held S04 report content
+    reason: Root owns saving/Git; held S04 bytes only verified for preservation.
+checks:
+- check_id: C1
+  name: Full native field, history and preserved input audit
+  status: passed
+  required: true
+  summary: Both complete native scientific payloads equal the accepted candidates;
+    maintained per-record validation, exact inline/sidecar linkage, complete journals
+    and chronology pass. Reviewer audit completed at actual 0/353324, session 98414
+    closed.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E1
+  - E2
+  - E7
+  - E8
+  - E9
+  - E10
+  - E11
+  command: .venv/bin/python -B .temp/oa-20261213/kurt2018-two-strain-native-independent-v1/audit.py
+  exit_code: 0
+- check_id: C2
+  name: Canonical scientific lineage and render continuity
+  status: passed
+  required: true
+  summary: Both original and successor pairs are byte-exact to their delivered private
+    pairs, maintained-valid and correctly rendered. Both exact F1/F2 issue keys, predecessors,
+    statuses and target coverage persist.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E3
+  - E4
+  - E6
+- check_id: C3
+  name: Required native gates, reused with attribution
+  status: passed
+  required: true
+  summary: Actual unchanged post-apply just check and check-vendored receipts pass;
+    718-pair registry was after scientific save and before native admission. No broad
+    gate replay was needed.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E12
+  - E13
+  - E14
+  - E15
+  command: 'Root receipts: just check; just check-vendored; record_review.py check
+    --require-reviews --base 20b1c962287a180c45fc569f061dc059d79878aa'
+  exit_code: 0
+- check_id: C4
+  name: Finite adverse integration controls
+  status: passed
+  required: true
+  summary: 58 effective fresh-process cases passed expected outcomes; 55 deliberate
+    counterexamples rejected. Real process diagnostics distinguish expected rejection
+    from two initial constructor failures.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E17
+  - E18
+  - E21
+  exit_code: 0
+- check_id: C5
+  name: Preservation and Git/input freeze
+  status: passed
+  required: true
+  summary: All direct input pins, complete baseline canonical rows, exact owned additions,
+    held S04 bytes, HEAD and clean tracked/index state verified.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E16
+  - E1
+  exit_code: 0
+- check_id: C6
+  name: Maintained inspect/validate/render
+  status: passed
+  required: true
+  summary: Maintained inspection captured current native targets as maintained. Complete
+    review validates and Markdown is generated by the maintained renderer; no canonical
+    save invoked.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E1
+  - E6
+  exit_code: 0
+- check_id: D1
+  name: Historical reviewer enum assertion
+  status: failed
+  required: false
+  summary: Retained reviewer-only assertion failure before proof output; corrected
+    schema enum and successful subsequent audit. No unresolved target failure.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E20
+  exit_code: 1
+- check_id: D2
+  name: Historical reviewer mutation constructors
+  status: failed
+  required: false
+  summary: Retained parent process 97629 actual exit 1/3ff8bb after two malformed
+    negative constructors. Focused retries and valid-enum additions now pass expected
+    outcomes; unaffected cases were not repeated.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E21
+  - E17
+  exit_code: 1
+- check_id: C7
+  name: Scientific-field count correction
+  status: passed
+  required: true
+  summary: Actual ledger has 24 scientific field rows, twelve per candidate, excluding
+    curation_history. Fresh positive 24 exits 0; former 26 exits 1 as expected. All
+    prior complete integration checks are explicitly reused.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E2
+  - E23
+  - E24
+  exit_code: 0
+evidence:
+- evidence_id: E1
+  kind: record_content
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-two-strain-native-independent-v1/integration-proof.json
+  locator: Complete two-record and transaction audit
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Both complete native files and CREATE sidecars read; exact recursive accepted-candidate
+    equality, real inline history, native validation, chronology and preservation
+    checked.
+  snapshot_sha256: 3dcf0b5579843f6a3ac81768c37e0fc18261ca109a497cdc5cd4c0ea3a9fa1b5
+- evidence_id: E2
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-two-strain-native-independent-v1/field-equivalence.json
+  locator: All 24 top-level scientific fields across both records (12 per candidate;
+    curation_history excluded); 3,811 scalar values
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Every parsed scientific field equals the accepted candidate. Only the real
+    writer-created curation_history is additional; all quantities, local evidence
+    and source boundaries are included.
+  snapshot_sha256: 8627e5d8212745861d630529b6a08721a3f99ef6a82b54dbf56656403116681b
+- evidence_id: E3
+  kind: record_content
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/reviews/structured/20261222T061538Z-kurt2018-two-strain-complete-independent/review.yaml
+  locator: Whole original scientific report; F1/F2
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Same reviewer’s full nine-page/four-figure/two-table scientific review
+    is reused explicitly. Original F1 major/open and F2 minor/open remain immutable
+    historical observations.
+  snapshot_sha256: 6037ffb5328ad02bccf122ce437904bdca01def5cbd31280030e981d3f311fd2
+- evidence_id: E4
+  kind: record_content
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/reviews/structured/20261222T064836Z-kurt2018-two-strain-complete-successor-independent/review.yaml
+  locator: Whole accepted scientific successor; F1/F2 and exact previous_occurrences
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Complete accepted successor covers both strain projections and resolves
+    both original issue keys with exact canonical predecessor identities and both
+    target IDs. Canonical YAML and Markdown are byte-exact to private delivered pairs.
+  snapshot_sha256: d9df8bfb488f75dd115c61ef9710b02a32562a6ece79bfae4f4fb44fbe3504b8
+- evidence_id: E5
+  kind: record_content
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-two-strain-complete-successor-independent-v1/fresh-source-facts.json
+  locator: Prior source reading and qualified outcomes
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Reused source-derived facts distinguish historical STR from current wave
+    conditions, precursor feeds, volume roles, source calculations, sampling, qualified
+    physiology and retained source conflicts. This technical review makes no fresh
+    full-primary-reading claim.
+  snapshot_sha256: d580a87b83ae7fd1e9b6b9b956cbce57f6471c214f857c447fed9026af02efdb
+- evidence_id: E6
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-two-strain-native-independent-v1/lineage-proof.json
+  locator: All canonical review.yaml files including hidden/ignored paths
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Only the exact original/successor scientific reports match these target
+    IDs in the current canonical registry. Both validate and render through the maintained
+    helper; terminal scientific dispositions are already established in that chain.
+  snapshot_sha256: 1eebfa4b7d51dce06f27d5b53646e6c60e264a2af159a4a457742fd6b4968bb2
+- evidence_id: E7
+  kind: record_content
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/history/records/aspergillus-niger-ds31-kurt2018-wave-scale-context/2026-12-22T070441Z-gpt-rosalind-codex-root-2dc931.yaml
+  locator: Entire DS3.1 CREATE sidecar
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Actual AI-agent attribution, timestamp, target path, CREATE event and truthful
+    source-scoped cohort details agree with the native inline event and supported
+    writer command.
+  snapshot_sha256: 8b6e9dd484fe20886f652e89978230ee6294855f6e9bfb3e9b8ecf5a86dd1540
+- evidence_id: E8
+  kind: record_content
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/history/records/aspergillus-niger-ov410-kurt2018-wave-scale-context/2026-12-22T070443Z-gpt-rosalind-codex-root-c52326.yaml
+  locator: Entire ÖV4.10 CREATE sidecar
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Actual AI-agent attribution and exact target/event linkage. Shared prose
+    explicitly reports cohort-wide counts and excludes silent Richter2014 integration
+    or an untreated ÖV4.10 arm.
+  snapshot_sha256: 33590367a00490ae85f89f043454c135264d552bd45c66e1490fc80a9fcdc133
+- evidence_id: E9
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/native-equivalence.json
+  locator: Both actual dry-run/apply commands and resulting files
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Root transaction receipts are independently checked against the current
+    native/candidate/history bytes. Each successful dry-run precedes its apply; preview
+    sidecar names are not misrepresented as written files.
+  snapshot_sha256: bf19ed89792f2606107e8dea3bdbde75e788767dbf05ef4f39f2834877beddc5
+- evidence_id: E10
+  kind: record_content
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/ds31-write-journal.json
+  locator: Complete journal; created record and history
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Durable journal snapshot is byte-exact to its live COMPLETE journal; exactly
+    the two DS3.1 paths were created, with no changed files or previous data.
+  snapshot_sha256: 632906d4c8d4e7118239da4008e1f4615275813e25b59eaf3555e1d41fd802aa
+- evidence_id: E11
+  kind: record_content
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/ov410-write-journal.json
+  locator: Complete journal; created record and history
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Durable journal snapshot is byte-exact to its live COMPLETE journal; exactly
+    the two ÖV4.10 paths were created. Current presence does not promise indefinite
+    retention.
+  snapshot_sha256: ae67d1ed2ce0ae8815135b5797d7b6f691abe2f81d4a016f7825cdbc339f42ed
+- evidence_id: E12
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/native-check.json
+  locator: Actual post-apply just check receipt
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Root command exited 0 after validating 396 records, passing 275 tests and
+    seven subtests, with three skips. Current native bytes and canonical digest remain
+    those checked.
+  snapshot_sha256: 150f803f08234079ded39a969118a108c407e37d923e76165004470c04398608
+- evidence_id: E13
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/vendored-check.json
+  locator: Actual post-apply check-vendored receipt
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: All 22 governed artifacts matched the pinned revision; actual child exit
+    0. No governed file was changed by this review.
+  snapshot_sha256: 13b436018bc7cb3e44e55fa814922a26fde66d3692a22d4495a8adce5304cc5a
+- evidence_id: E14
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/registry-after-successor-review.json
+  locator: Actual 718-bundle registry check before native admission
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Registry check completed after scientific save, before the two native applies.
+    No review file changed during admission; this is not falsely described as a newly
+    run post-apply registry check.
+  snapshot_sha256: ae30e561d32eb60908f1534544993417a19a650eb9e2e443c5af43cc6b44e1e5
+- evidence_id: E15
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/root-terminal-observations.json
+  locator: Actual enclosing save, plan, apply and gate observations
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Root save/registry session 54453 closed 0/b38056; plan 86292 closed 0/26c310;
+    apply 27280 closed 0/8c7cae; native gates 73839 closed 0/34cfe5. Attribution is
+    to retained root observations, not reviewer polling.
+  snapshot_sha256: fa8a1304018504076356e046f64c3256efde65808a1b9128fcd5475d612cf78d
+- evidence_id: E16
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-two-strain-native-independent-v1/preflight.json
+  locator: HEAD, all canonical files, exact additions and held files
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: All 2,260 baseline canonical files preserved; exactly eight owned additions.
+    Current total 2,268, with four S04 files unchanged and untracked. Tracked/index
+    diffs clean; ignored-inclusive enumeration used.
+  snapshot_sha256: 1aee2c36c1373b73a4a2abc187cdc278abbb4c2aee14124e695a5db991edac94
+- evidence_id: E17
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-two-strain-native-independent-v1/control-final-summary.json
+  locator: 58 effective fresh-process cases and retained constructor failures
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Three positive and 55 adverse cases meet expected outcomes, including schema-valid
+    calculation-tier/comparability changes. Two initial mutation-constructor failures
+    were not counted as valid rejections; only those cases were rerun.
+  snapshot_sha256: d757f026b2fca73e96bc3e87711c7c0e422d95d917b2cbd8ca7992ee5e8cde19
+- evidence_id: E18
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-wave-root-source-v1/independent-review-remediation/successor-intake-first-failure.json
+  locator: Actual pre-save failure and exact sparse correction
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Root’s spaced-JSON digest consumer failed before saving. Its old helper
+    bytes reconstruct exactly in memory; five fresh digest controls distinguish compact
+    correct encoding, former spacing, altered value, missing field and Unicode escaping.
+  snapshot_sha256: 55300be4a9d0a5f75a62a55d7b854947974b6acd9b3a461bb9ea925b8ee76093
+- evidence_id: E19
+  kind: record_content
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-wave-root-source-v1/native_work.py
+  locator: Supported writer caller and pinned shared support
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Inspected caller verifies accepted successor/source bindings and registry,
+    then runs just new-history dry-run/apply with explicit ai_agent/model/tool, checks
+    exact equality, and preserves durable journal bytes. It was not executed by the
+    reviewer.
+  snapshot_sha256: 90101a20816a99bb9f717de48a392fb63e1c1d367f19f07eccf037e80331f293
+- evidence_id: E20
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-two-strain-native-independent-v1/diagnostic-audit-completion-enum.json
+  locator: Reviewer preflight assertion diagnostic
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Actual reviewer audit exited 1 because its first guard used complete instead
+    of schema value completed. Sparse correction retained; completed audit then exited
+    0 with no input changes.
+  snapshot_sha256: 8f72f7c157945602d9831489abf05957ecd334787e7f831fd9b1d5258a10879a
+- evidence_id: E21
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-two-strain-native-independent-v1/diagnostic-control-field-name.json
+  locator: Reviewer finite-control constructor diagnostic
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: supports
+  summary: Initial calculation-tier mutation used evidence_tier instead of native
+    evidence_level and raised StopIteration. Original outcomes retained; subsequent
+    focused retries use the actual field, with additional valid-enum controls.
+  snapshot_sha256: a0a934ce950c51e7471167faa16c0b6fc3fd540a3e779c93b4552e921fb44ddf
+- evidence_id: E22
+  kind: record_content
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-wave-root-source-v1/native-integration/publication-observation.json
+  locator: Retained root visibility observation
+  accessed_at: '2026-12-22T07:16:33.737277Z'
+  support: context_only
+  summary: Remote was observed PUBLIC. The keep-private publication hold remains;
+    no public action, Git mutation or canonical save is part of this review.
+  snapshot_sha256: a5a058e7e77a3e9258ab409b4b6acf56d5e5ee811664cd34a6b9f69f318f8191
+- evidence_id: E23
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-two-strain-native-independent-v1/count-correction-proof.json
+  locator: Exact 24 ledger rows and both 12-field accepted candidates; original private
+    E2 correction
+  accessed_at: '2026-12-22T07:27:48.064017Z'
+  support: supports
+  summary: Verified full two-target key sets and exclusion of two native curation_history
+    fields. Links preserved private YAML/Markdown/delivery hashes and stable private
+    issue key without inventing a finding ancestor.
+  snapshot_sha256: cf671e5ec1197ad7faed803342b491b5ac94f52b106c806fc4a140106670e8c4
+- evidence_id: E24
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-two-strain-native-independent-v1/count-correction-controls.json
+  locator: Two fresh-process field-count controls
+  accessed_at: '2026-12-22T07:27:48.064048Z'
+  support: supports
+  summary: Actual positive count 24 accepted and former count 26 rejected against
+    the full shared two-target ledger/candidates.
+  snapshot_sha256: 777516233e88325c8d0f5f0c1f74f362810593e412deb595fa6e06fb3dcd7dcd
+assessments:
+- assessment_id: A1
+  area: identity
+  topic: Distinct DS3.1 and ÖV4.10 native projections
+  outcome: supported
+  summary: Exact source strain labels and record IDs remain distinct. DS3.1 has four
+    conditions, 16 volumes, 87 measurements and ten context comparisons; ÖV4.10 has
+    three conditions, 12 volumes, 57 measurements and three context comparisons. Shared
+    source observations do not merge strain identities.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E1
+  - E2
+  - E4
+- assessment_id: A2
+  area: quantity
+  topic: Whole scientific payload and local evidence preservation
+  outcome: supported
+  summary: All 172 quantities and 342 EvidenceItem placements are retained exactly,
+    including literal values, qualifiers, uncertainty, units, denominators, time contexts,
+    comparison endpoints and all 21 Table 1 positions/36 placements. All 3,811 scientific
+    scalar values were compared; no field sampling.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E1
+  - E2
+  - E4
+  - E5
+- assessment_id: A3
+  area: evidence
+  topic: Explicit reuse of complete accepted scientific judgment
+  outcome: supported
+  summary: Reuses this reviewer’s original full nine-page/four-figure/two-table reading
+    and full successor assessment. The accepted successor’s source boundaries, reported-calculation
+    tiers and qualified physiology survive native admission unchanged; this technical
+    report does not create a new scientific acceptance or claim fresh source blindness.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E3
+  - E4
+  - E5
+- assessment_id: A4
+  area: consistency
+  topic: Source-defined material, time and scale boundaries
+  outcome: supported
+  summary: Historical STR observations remain Kurt-quoted context. Separate nominal,
+    working/unspecified, initial-medium and feed volumes are not summed. Different
+    precursor feeds, pooled post-100-hour sampling and absent untreated ÖV4.10 remain
+    explicit. Unresolved enniatin-unit, RQ-caption/prose, panel-reference and equation
+    conflicts remain visible; no manufacturing-transfer or new causal inference was
+    introduced.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E2
+  - E4
+  - E5
+  - E7
+  - E8
+- assessment_id: A5
+  area: provenance
+  topic: Truthful CREATE attribution and cohort history prose
+  outcome: supported
+  summary: Both actual sidecars identify gpt-rosalind-codex-root as ai_agent with
+    gpt-rosalind/codex, link the right record and inline timestamp/event, and contain
+    accurate strain-specific summaries. Shared details explicitly attribute cohort
+    totals to both projections and exclude Richter2014 from this record evidence base.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E7
+  - E8
+  - E9
+  - E19
+- assessment_id: A6
+  area: provenance
+  topic: Supported writer ordering and complete journals
+  outcome: supported
+  summary: Scientific acceptance, canonical save and registry validation precede both
+    fresh dry-runs/applies. DS3.1 then ÖV4.10 were created serially; each dry-run
+    applied false and each actual apply created one native file plus one CREATE sidecar.
+    Both live complete journals match durable snapshots byte-for-byte.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E9
+  - E10
+  - E11
+  - E14
+  - E15
+  - E19
+- assessment_id: A7
+  area: consistency
+  topic: Exact original-to-successor finding lineage
+  outcome: supported
+  summary: Original F1 scaleupmech.kurt2018-qualified-physiology-completeness and
+    F2 scaleupmech.kurt2018-local-source-locator-coverage remain open in the original
+    immutable report. The accepted successor resolves each through exact repository/review/finding
+    predecessors and both affected targets. This technical report verifies that existing
+    disposition, without manufacturing new finding ancestry.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E3
+  - E4
+  - E6
+- assessment_id: A8
+  area: completeness
+  topic: Full baseline, eight owned files and four held exclusions
+  outcome: supported
+  summary: The complete 2,260-file pre-cohort baseline is byte-preserved. Four scientific
+    review files plus two native/history pairs account for all eight additions; excluding
+    just the four native/history additions recovers the 2,264-file pre-native digest.
+    Four held S04 files remain unchanged and untracked.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E1
+  - E16
+- assessment_id: A9
+  area: consistency
+  topic: Retained failures and correctly attributed gates
+  outcome: supported
+  summary: The root digest-consumer failure and historical shared-lock preview failure
+    remain retained; neither is silently promoted. Successful current admission/gate
+    exits have actual root terminal observations. Reviewer-only enum and constructor
+    failures remain explicit alongside focused corrected outcomes.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E12
+  - E13
+  - E14
+  - E15
+  - E17
+  - E18
+  - E20
+  - E21
+- assessment_id: A10
+  area: provenance
+  topic: Append-only private report count correction
+  outcome: supported
+  summary: The prior private E2 count was incorrect; this observation states 24 scientific
+    fields and preserves the original pair and delivery. Exact 3811 scalar comparisons,
+    every scientific payload field, both native/history pairs, both scientific pairs
+    and full two-target coverage remain unchanged. No candidate finding predecessor
+    is invented.
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  evidence_ids:
+  - E2
+  - E23
+  - E24
+findings: []
+actions: []
+boundary_decisions:
+- action: retain
+  target_ids:
+  - ScaleupMech:aspergillus-niger-ds31-kurt2018-wave-scale-context
+  - ScaleupMech:aspergillus-niger-ov410-kurt2018-wave-scale-context
+  rationale: Retain separate source strain records and their exact history sidecars;
+    shared scientific cohort reports preserve distinct biological/precursor contexts.
+  evidence_ids:
+  - E1
+  - E4
+  - E7
+  - E8
+limitations:
+- Technical review explicitly reuses completed original/successor full source readings.
+  It is not a new full primary-source review, independent Richter2014 assessment or
+  permission to publish.
+- Native gates are attributed to actual retained root commands/terminals. The 718-pair
+  registry check preceded native admission; all scientific review files remain unchanged.
+  Broad suites were not repeated.
+- Live journal presence was verified at review time against durable snapshots. Writer
+  retention may later prune completed live journals; this is not a guarantee of permanence.
+- Source conflicts and graph-only limits remain as scientifically accepted. Candidate
+  equivalence and finite mutation tests do not independently prove source truth.
+- Public repository visibility keeps publication held. No canonical, native, Git or
+  provider mutation was performed.
+notes:
+- 'session_repository_roots: /Users/marcin/agent-work/ScaleupMech/researcher-20261213'
+- 'session_state_paths: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-two-strain-native-independent-v1'
+- No source/corpus/packet copies or fixture trees created; no new renders or disposable
+  artifacts were needed.
+- Original and successor report bytes remain immutable; findings[] denotes no new
+  technical defect, not silent closure of historical findings.
+- Append-only report correction of private review 20261222T071633Z-kurt2018-two-strain-native-independent
+  at /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-two-strain-native-independent-v1/review.yaml
+  SHA256 bb0b8413e52e0d12c0114579c3756e37b51edb9c505731cacef82f6c1074ab26 and /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-two-strain-native-independent-v1/review.md
+  SHA256 03afeed1829303f5e9b0315b5055a2bfae2fe0dd9b5e01df67ef871b454945ae.
+- Stable private issue key scaleupmech.kurt2018-native-review-top-level-field-count;
+  draft /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kurt2018-two-strain-native-independent-v1/private-issue-native-review-count.md.
+  Original private findings[] has no predecessor finding to cite.
+- Completed full technical audit, native gates and scientific judgments are reused
+  with original timestamps/terminal attribution. Only count/provenance and output
+  validation were freshly checked; no broad suites or source acquisition.
