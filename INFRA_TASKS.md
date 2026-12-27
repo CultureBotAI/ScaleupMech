@@ -21,6 +21,11 @@ tasks:
     status: note
     issue_url: null
     disposition: Local repair and independent re-review complete; issue publication remains pending under the repository-visibility hold.
+  - task_id: record-open-issue-preflight
+    summary: Check live record and study issues before native admission or correction.
+    status: note
+    issue_url: https://github.com/CultureBotAI/ScaleupMech/issues/108
+    disposition: Owner instruction recorded in native curation and review guidance; applies to current admission practice without activating the inert workflow candidate.
 ```
 <!-- mech-infra-tasks:end -->
 
@@ -115,3 +120,9 @@ Lambert's actual native CREATE preserves every scientific field and passes
 strict record/history validation. The full gate validates 123 records with
 275 tests and seven subtests passing; all 22 governed artifacts match their
 pin. This is a local resolution, not a published issue or hosted-check result.
+
+## record-open-issue-preflight
+
+Revision 1, owner instruction of 2026-12-27. Issues [106](https://github.com/CultureBotAI/ScaleupMech/issues/106) and [108](https://github.com/CultureBotAI/ScaleupMech/issues/108) identified source-scope defects in the Franquès wine records despite earlier passing reviews. The native curation skill and record-review profile now require a live issue check using record, strain and study identifiers, including matching issue comments, immediately before history apply. An unresolved finding cannot be displaced by an earlier clean review; disagreements require evidence on the issue, and local remediation requires independent re-review before publication.
+
+The first retained issue inventory is `.temp/oa-20261213/franques2018-issues106-108-root-v1/issue-preflight.json`, SHA-256 `22debf0edb0ae2edf5c1f5a637dd2dde6ffe7eb9904379ecae2e91e47b4b4846`. The same directory retains the immediate pre-apply issue check, source corrections, native previews and regression evidence. This is a native working rule, effective for the current owner-authorized task. It does not change a workflow parent, schema, governed pin, immutable review or active-cycle snapshot, and does not activate a runtime cycle.
