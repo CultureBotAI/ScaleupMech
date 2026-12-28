@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/vaccinium-membranaceum-vm31c-barua2025-shoot-count-scale-transfer.yaml",
+    "slug": "vaccinium-membranaceum-vm31c-barua2025-shoot-count-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-28T151510Z-gpt-rosalind-codex-root-a72224",
+    "timestamp": "2026-12-28T15:15:10Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete VM31C cultivation and assay-preparation evidence",
+      "details": "Retain 79 reported outcomes, 13 typed volumes and 14 source-scoped comparisons from the complete original Barua 2025 study. Preserve all stage, unit and value conflicts and the earlier RITA medium correction. Resolve issue #129 with source-specific preparation for five sample groups and 43 assay outcomes, without new conversions or culture volumes. Independent successor: 20261228T151118Z-barua2025-vm31c-assay-successor-independent."
+    }
+  ]
+}
