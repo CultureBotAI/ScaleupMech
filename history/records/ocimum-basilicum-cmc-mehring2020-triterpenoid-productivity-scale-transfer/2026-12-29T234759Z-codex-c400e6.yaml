@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/ocimum-basilicum-cmc-mehring2020-triterpenoid-productivity-scale-transfer.yaml",
+    "slug": "ocimum-basilicum-cmc-mehring2020-triterpenoid-productivity-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-29T234759Z-codex-c400e6",
+    "timestamp": "2026-12-29T23:47:59Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "Codex",
+        "model": "gpt-rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Update Mehring basil supplementary evidence and retain the S3 unit conflict",
+      "details": "Address issue #181 using the three inspected supplementary figures: retain author-attributed microscopy, bind the DDC-only biomass figure separately from the CMC result, and preserve main-text mg/ml*d alongside the Figure S3 Productivity [mg/l*d] axis as an unresolved conflict. Remove stale current-access statements; retain genuine reporting gaps and omit unverified supplementary licences. Preserve all 40 reported quantity transcriptions, 14 volume observations, 18 comparisons, earlier #135/#136 corrections and existing history. No unit conversion or numerical graph extraction. Fresh-process source-regression controls retained. Independent resolving review: 20261229T234611Z-basil-mehring2020-issue181-successor-independent."
+    }
+  ]
+}
