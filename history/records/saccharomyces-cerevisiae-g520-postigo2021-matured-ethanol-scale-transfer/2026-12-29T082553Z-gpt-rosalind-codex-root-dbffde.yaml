@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-g520-postigo2021-matured-ethanol-scale-transfer.yaml",
+    "slug": "saccharomyces-cerevisiae-g520-postigo2021-matured-ethanol-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-29T082553Z-gpt-rosalind-codex-root-dbffde",
+    "timestamp": "2026-12-29T08:25:53Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete Postigo2021 G 520 laboratory and brewery evidence",
+      "details": "Retain 105 numeric source occurrences, all 59 main-table positions, all 37 supplementary positions, 35 consumer counts and five consumer-prose values. Preserve source-local SD conflicts, all six cultivation volumes, the original ethanol observations and 13 comparison definitions. Retain the initial adverse review and resolve its four context findings through the accepted full successor. Independent review: 20261229T081721Z-g520-postigo2021-resolved-independent."
+    }
+  ]
+}
