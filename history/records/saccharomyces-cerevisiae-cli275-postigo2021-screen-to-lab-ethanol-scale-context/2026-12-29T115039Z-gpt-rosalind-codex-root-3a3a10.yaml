@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-cli275-postigo2021-screen-to-lab-ethanol-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-cli275-postigo2021-screen-to-lab-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T115039Z-gpt-rosalind-codex-root-3a3a10",
+    "timestamp": "2026-12-29T11:50:39Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete CLI 275 laboratory brewing evidence",
+      "details": "Inspect Postigo2021 primary article and all 37 Table S1 positions. Retain 39 numerical outcomes, fourteen supplementary non-detections plus melatonin nd, four original cultivation-volume objects and the ethanol numerical core. Preserve assay-specific preparation, statistical scope, sensory and PCA qualifications. Independent scientific review: 20261229T114714Z-cli275-postigo2021-complete-independent."
+    }
+  ]
+}
