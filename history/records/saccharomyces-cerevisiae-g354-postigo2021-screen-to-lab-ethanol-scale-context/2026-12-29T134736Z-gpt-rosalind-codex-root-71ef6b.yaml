@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-g354-postigo2021-screen-to-lab-ethanol-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-g354-postigo2021-screen-to-lab-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T134736Z-gpt-rosalind-codex-root-71ef6b",
+    "timestamp": "2026-12-29T13:47:36Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete G 354 laboratory brewing evidence",
+      "details": "Inspect the primary article and all 37 Postigo2021 Table S1 positions. Retain 36 numerical outcomes, seventeen supplementary non-detections and separate melatonin nd, four original cultivation volumes and the ethanol numerical core. Address issue163 by correcting the G 354 2-phenylethyl acetate group to d in Table S1, removing the spurious conflict and distinguishing G 487 group cd despite identical printed means and deviations. Preserve the original adverse review. Independent scientific review: 20261229T134426Z-g354-postigo2021-resolved-independent."
+    }
+  ]
+}
