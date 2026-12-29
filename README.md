@@ -35,6 +35,8 @@ The first command validates without writing. Apply stages the record and canonic
 
 ## Governance and release state
 
-The scaffold uses immutable claw bootstrap pin `88e719d5480d0008d6ce082510dcd066775f232b`, also used by the installed dependency and lockfile. This is a local bootstrap, not a completed fleet release. Registration, private-repository audit support, the active release lane and common-pin committed-main audit remain separate gates.
+ScaleupMech uses [CLAW revision `80c13d234d7cd0a71878da93797129f46c46121c`](https://github.com/CultureBotAI/culturebotai-claw/commit/80c13d234d7cd0a71878da93797129f46c46121c) for its 22 governed files, project dependency and lockfile. Run `just check-vendored` to verify the installation. The template checker has its own version pin.
+
+[CLAW #1543](https://github.com/CultureBotAI/culturebotai-claw/pull/1543) binds the public audit to this revision. [CLAW #1536](https://github.com/CultureBotAI/culturebotai-claw/pull/1536) tracks fleet membership for governed file synchronization. Scientific records, automated curation and queue activation each require separate review.
 
 Independent adversarial review, issues for confirmed findings, fixes, re-review and green hosted checks precede the user's merge decision. Merge queue automation remains paused. Native CI invokes no research provider. Original code and schemas use CC0; scientific records use CC-BY-4.0 while cited sources and governed files retain their own rights and notices.
