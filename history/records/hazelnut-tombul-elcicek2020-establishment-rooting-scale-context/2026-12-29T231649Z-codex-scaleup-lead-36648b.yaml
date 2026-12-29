@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/hazelnut-tombul-elcicek2020-establishment-rooting-scale-context.yaml",
+    "slug": "hazelnut-tombul-elcicek2020-establishment-rooting-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T231649Z-codex-scaleup-lead-36648b",
+    "timestamp": "2026-12-29T23:16:49Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Separate source access notes from verified licences",
+      "details": "Address issue #92 by omitting 438 unverified source_license entries. Preserve source references, attribution, locators, measured values and prior history. Keep access restrictions and provenance in the limitations."
+    }
+  ]
+}

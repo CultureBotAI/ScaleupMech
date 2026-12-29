@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/curcuma-longa-l35-1-cousins2008-microrhizome-scale-context.yaml",
+    "slug": "curcuma-longa-l35-1-cousins2008-microrhizome-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T231058Z-codex-scaleup-lead-51b85a",
+    "timestamp": "2026-12-29T23:10:58Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remove the obsolete draft-history sentence from the Cousins 2008 record",
+      "details": "Address issue #91 by deleting only the second sentence of the sixteenth limitation. Preserve the taxon and PISCES statement, all scientific content and the original CREATE event."
+    }
+  ]
+}
