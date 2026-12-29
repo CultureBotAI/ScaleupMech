@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-cli1109-postigo2021-screen-to-lab-ethanol-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-cli1109-postigo2021-screen-to-lab-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T101636Z-gpt-rosalind-codex-root-df2ad8",
+    "timestamp": "2026-12-29T10:16:36Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete Postigo2021 CLI 1109 laboratory evidence",
+      "details": "Retain 39 reported numerical outcomes and all 37 supplementary positions, including fifteen non-detections. Preserve four cultivation volume objects and the original ethanol numerical core; complete source-specific assay preparation, retain table-specific statistics and conflicting sensory/PCA statements, and avoid a paired cross-scale inference. Independent review: 20261229T101427Z-cli1109-postigo2021-resolved-independent."
+    }
+  ]
+}
