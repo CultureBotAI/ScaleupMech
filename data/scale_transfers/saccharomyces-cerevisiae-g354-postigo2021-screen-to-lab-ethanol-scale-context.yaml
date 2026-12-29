@@ -850,7 +850,7 @@
       "condition_id": "g354-lab-1l",
       "endpoint": "OTHER",
       "name": "Q1",
-      "evidence_level": "OBSERVED",
+      "evidence_level": "REPORTED_CALCULATION",
       "quantity": {
         "reported_value": "3.89 ± 0.25",
         "value": 3.89,
@@ -881,14 +881,14 @@
           }
         ]
       },
-      "sampling_context": "Matured beer from the 1 L laboratory phase, degassed before chemical analysis. The exact elapsed assay day is unreported; the approximately 7–10-day cohort fermentation duration does not establish it."
+      "sampling_context": "Matured beer from the 1 L laboratory phase, degassed before chemical analysis. The exact elapsed assay day is unreported; the approximately 7–10-day cohort fermentation duration does not establish it. The evidence classification describes the calibrated Table 5 value in mmol TE L−1; the underlying e-BQC response in µC is not transcribed here."
     },
     {
       "measurement_id": "g354-lab-q2",
       "condition_id": "g354-lab-1l",
       "endpoint": "OTHER",
       "name": "Q2",
-      "evidence_level": "OBSERVED",
+      "evidence_level": "REPORTED_CALCULATION",
       "quantity": {
         "reported_value": "9.14 ± 0.37",
         "value": 9.14,
@@ -919,7 +919,7 @@
           }
         ]
       },
-      "sampling_context": "Matured beer from the 1 L laboratory phase, degassed before chemical analysis. The exact elapsed assay day is unreported; the approximately 7–10-day cohort fermentation duration does not establish it."
+      "sampling_context": "Matured beer from the 1 L laboratory phase, degassed before chemical analysis. The exact elapsed assay day is unreported; the approximately 7–10-day cohort fermentation duration does not establish it. The evidence classification describes the calibrated Table 5 value in mmol TE L−1; the underlying e-BQC response in µC is not transcribed here."
     },
     {
       "measurement_id": "g354-lab-qt",
@@ -1177,7 +1177,7 @@
       "condition_id": "g354-lab-1l",
       "endpoint": "TITER",
       "name": "Total Higher alcohols",
-      "evidence_level": "REPORTED_CALCULATION",
+      "evidence_level": "OBSERVED",
       "quantity": {
         "reported_value": "94.75 ± 1.73",
         "value": 94.75,
@@ -1501,7 +1501,7 @@
       "condition_id": "g354-lab-1l",
       "endpoint": "TITER",
       "name": "Total Esters",
-      "evidence_level": "REPORTED_CALCULATION",
+      "evidence_level": "OBSERVED",
       "quantity": {
         "reported_value": "1.27 ± 0.12",
         "value": 1.27,
@@ -1714,7 +1714,7 @@
       "condition_id": "g354-lab-1l",
       "endpoint": "TITER",
       "name": "Total acids",
-      "evidence_level": "REPORTED_CALCULATION",
+      "evidence_level": "OBSERVED",
       "quantity": {
         "reported_value": "14.74 ± 0.18",
         "value": 14.74,
@@ -1838,6 +1838,11 @@
       "scope": "measurement_basis",
       "condition_id": "g354-lab-1l",
       "reason": "PC2 percentages differ between the prose and plotted axis. The source does not resolve the difference, and numerical radar or PCA coordinates have not been inferred."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "g354-lab-1l",
+      "reason": "The volatile class totals are retained as empirical results reported for the GC-FID assay. Methods §2.3.2 and the Table S1 headings and footnote do not specify how the class totals or their uncertainties were derived. That derivation remains unresolved; no sum, propagated uncertainty or separate calculation is reconstructed. The explicit Qt equation belongs to the distinct antioxidant assay."
     }
   ],
   "limitations": [
@@ -1851,7 +1856,9 @@
     "The CDR VDK class result and the supplementary GC diacetyl non-detection concern distinct assays. No inferred concentration, zero or numerical detection limit reconciles them.",
     "Only the main-article CC BY 4.0 statement is verified. Supplementary citations omit source_license because an item-specific grant has not been established.",
     "The original four complete cultivation-volume objects and ethanol numerical core are preserved. Assay aliquots and injection volumes are not added to cultivation amounts.",
-    "Qualitative aroma, antioxidant and PCA interpretations remain attributed to the source. No health benefit, mechanism, graphical point estimate, new ratio or study-specific PISCES equivalence is inferred."
+    "Qualitative aroma, antioxidant and PCA interpretations remain attributed to the source. No health benefit, mechanism, graphical point estimate, new ratio or study-specific PISCES equivalence is inferred.",
+    "The volatile class totals are retained as empirical results reported for the GC-FID assay. Methods §2.3.2 and the Table S1 headings and footnote do not specify how the class totals or their uncertainties were derived. That derivation remains unresolved; no sum, propagated uncertainty or separate calculation is reconstructed. The explicit Qt equation belongs to the distinct antioxidant assay.",
+    "For Q1 and Q2, REPORTED_CALCULATION describes the Trolox-equivalent Table 5 values (mmol TE L−1), derived by the authors from the measured e-BQC responses using their respective calibration curves. The underlying responses in micro-Coulombs are distinct from these calibrated table values. These results do not denote the concentration of a single antioxidant. Qt retains its separately stated Q1 + Q2 equation. No value is recalculated."
   ],
   "evidence": [
     {
@@ -1965,6 +1972,26 @@
       "claim": "Input wort sugars are reported as maltotriose 13.98 ± 1.63, maltose 58.66 ± 3.74, glucose 12.53 ± 4.59 and fructose 2.26 ± 0.17 g L−1. They remain input descriptions, without a calculated consumption amount.",
       "locator": "Table 1 footnote, p.7.",
       "source_license": "CC BY 4.0, explicitly printed on the publisher article PDF p. 1; attribution to the authors and MDPI is retained. This statement concerns the main article only."
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation7040290",
+      "title": "Postigo, V., García, M., Cabellos, J.M. and Arroyo, T. (2021). Wine Saccharomyces Yeasts for Beer Fermentation. Fermentation 7, 290.",
+      "claim": "The volatile class totals are retained as empirical results reported for the GC-FID assay. Methods §2.3.2 and the Table S1 headings and footnote do not specify how the class totals or their uncertainties were derived. That derivation remains unresolved; no sum, propagated uncertainty or separate calculation is reconstructed. The explicit Qt equation belongs to the distinct antioxidant assay.",
+      "locator": "Methods §2.3.2, pp.3–4, for individual-compound GC-FID analysis and calibration; §2.3.4, p.4, for the separate antioxidant Qt equation.",
+      "source_license": "CC BY 4.0, explicitly printed on the publisher article PDF p. 1; attribution to the authors and MDPI is retained. This statement concerns the main article only."
+    },
+    {
+      "reference": "https://www.mdpi.com/article/10.3390/fermentation7040290/s1",
+      "title": "Postigo, V., García, M., Cabellos, J.M. and Arroyo, T. (2021). Wine Saccharomyces Yeasts for Beer Fermentation. Fermentation 7, 290. Table S1 supplement.",
+      "claim": "Table S1 reports the four volatile class totals, their means and standard deviations, and non-detections for some entries. Its headings and footnote provide no separate aggregation formula or uncertainty calculation; individual non-detections are preserved without assigned zero values.",
+      "locator": "Table S1, Total Higher alcohols row on supplementary p.1; Total Esters, Total acids and Total aldehydes/cetones rows and footnote on supplementary p.2; G 354 column."
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation7040290",
+      "title": "Postigo, V., García, M., Cabellos, J.M. and Arroyo, T. (2021). Wine Saccharomyces Yeasts for Beer Fermentation. Fermentation 7, 290.",
+      "claim": "For Q1 and Q2, REPORTED_CALCULATION describes the Trolox-equivalent Table 5 values (mmol TE L−1), derived by the authors from the measured e-BQC responses using their respective calibration curves. The underlying responses in micro-Coulombs are distinct from these calibrated table values. These results do not denote the concentration of a single antioxidant. Qt retains its separately stated Q1 + Q2 equation. No value is recalculated.",
+      "locator": "Methods §2.3.4, p.4, measured Q1/Q2 responses and separate Trolox calibration curves; Table 5, p.11, G 354 row, Q1/Q2 columns and footnote.",
+      "source_license": "CC BY 4.0, explicitly printed on the publisher article PDF p. 1; attribution to the authors and MDPI is retained. This statement concerns the main article only."
     }
   ],
   "curation_history": [
@@ -1974,6 +2001,13 @@
       "action": "CREATE",
       "summary": "Curate complete G 354 laboratory brewing evidence",
       "history_file": "history/records/saccharomyces-cerevisiae-g354-postigo2021-screen-to-lab-ethanol-scale-context/2026-12-29T134736Z-gpt-rosalind-codex-root-71ef6b.yaml"
+    },
+    {
+      "timestamp": "2026-12-29T15:15:49Z",
+      "curator": "gpt-rosalind-codex-root",
+      "action": "EDIT",
+      "summary": "Reconcile Postigo2021 g354 source evidence levels",
+      "history_file": "history/records/saccharomyces-cerevisiae-g354-postigo2021-screen-to-lab-ethanol-scale-context/2026-12-29T151549Z-gpt-rosalind-codex-root-27b664.yaml"
     }
   ]
 }
