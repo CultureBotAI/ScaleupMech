@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-g502-postigo2021-screen-to-lab-ethanol-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-g502-postigo2021-screen-to-lab-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T174124Z-gpt-rosalind-codex-root-d401c3",
+    "timestamp": "2026-12-29T17:41:24Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete G 502 laboratory brewing evidence",
+      "details": "Read Postigo2021 main article and all 37 Table S1 positions for G 502. Preserve 38 numerical outcomes, sixteen supplementary non-detections, four complete cultivation-volume objects and the original ethanol core. Keep both CDR upper bounds, quantified melatonin, aldehyde/cetone total nd, unresolved volatile aggregation, calibrated Q1/Q2, assay preparation, local statistics and sensory/PCA limitations. Correct issue166 throughout the source ledger, quantity basis and local citations: 1-hexanol group c; ethyl isovalerate 0.14 ± 0.00, group d. Independent scientific review: 20261229T173938Z-g502-postigo2021-complete-independent."
+    }
+  ]
+}
