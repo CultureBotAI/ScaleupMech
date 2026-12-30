@@ -849,3 +849,98 @@ def test_pisces_identity_rejects_terminal_newlines(record, fields):
         link[field] += "\n"
     with pytest.raises(Exception):
         validate_record(record)
+
+
+@pytest.mark.parametrize(
+    "joined",
+    ["shoots,height", "before;after", "endpoints.Detailed", "sourcecalculations",
+     "andwashed", "andcarbohydrate", "twofermentationtrials", "Initialmedium", "andacclimatization"],
+)
+def test_joined_curator_prose_reports_record_and_nested_path(record, joined):
+    claim = record["measurements"][0]["quantity"]["evidence"][0]
+    claim["claim"] = f"Text {joined} in a curator note."
+    with pytest.raises(ValueError, match=r"ScaleupMech:fixture /measurements/0/quantity/evidence/0/claim: possible missing space") as error:
+        validate_record(record)
+    assert joined in str(error.value)
+
+
+def test_prose_preserves_source_notation_and_nonprose_fields(record):
+    record["limitations"] = [
+        "Coef.Conting.Cramer and Coef.Conting.Pearson, Front.Microbiol.2016, "
+        "Cbiomass,max and cis,cis-Muconic acid. The comma in 0,75 and groups a,b stay.",
+        "Trans,trans-muconic acid and cis,trans-muconic acid",
+        "https://example.org/source,table and standalone terms like orchid and androgen",
+    ]
+    record["organism"]["reported_name"] = "Reported,label"
+    record["evidence"][0].update(title="Title,subtitle", locator="Chapter,paragraph")
+    record["measurements"][0]["quantity"].update(reported_value="Printed,value", unit="Print,unit")
+    record["curation_history"][0]["summary"] = "Historical,immutable"
+    before = deepcopy(record)
+    validate_record(record)
+    assert record == before
+    record["limitations"][0] += " Curator,comment."
+    with pytest.raises(ValueError, match="/limitations/0: possible missing space"):
+        validate_record(record)
+
+
+@pytest.mark.parametrize("apply", [False, True])
+def test_history_refuses_joined_prose_before_staging(repo, record, apply):
+    record.pop("curation_history")
+    record["conditions"][0]["medium"]["summary"] = "Synthetic,medium"
+    source = repo / "input.yaml"
+    source.write_text(json.dumps(record))
+    args = Namespace(
+        record="data/scale_transfers/fixture.yaml", input=str(source), actor="fixture",
+        actor_type="human", summary="Synthetic test", details="Fixture only",
+        action="CREATE", model=None, agent_tool=None, apply=apply,
+    )
+    with pytest.raises(ValueError, match="/conditions/0/medium/summary: possible missing space"):
+        new_history(repo, args)
+    assert not (repo / args.record).exists()
+    assert not list((repo / "history").rglob("*.yaml"))
+
+
+def test_joined_prose_in_an_existing_record_can_be_repaired(repo, record):
+    record.pop("curation_history")
+    source = repo / "input.yaml"
+    source.write_text(json.dumps(record))
+    args = Namespace(
+        record="data/scale_transfers/fixture.yaml", input=str(source), actor="fixture",
+        actor_type="human", summary="Synthetic test", details="Fixture only",
+        action="CREATE", model=None, agent_tool=None, apply=True,
+    )
+    new_history(repo, args)
+    target = repo / args.record
+    original = load(target.read_text())
+    old = deepcopy(original)
+    old["description"] = "Synthetic,example"
+    target.write_text(json.dumps(old))
+    with pytest.raises(ValueError, match="/description: possible missing space"):
+        validate_repository(repo)
+    args.action = "EDIT"
+    source.write_text(json.dumps(old))
+    with pytest.raises(ValueError, match="possible missing space"):
+        new_history(repo, args)
+    assert load(target.read_text()) == old
+    source.write_text(json.dumps(original))
+    new_history(repo, args)
+    saved = load(target.read_text())
+    assert saved["curation_history"][:-1] == original["curation_history"]
+    assert saved["description"] == original["description"]
+    assert validate_repository(repo) == 1
+
+
+def test_prose_in_links_is_checked_without_changing_external_labels(record):
+    record["pisces_links"] = [{
+        "resource_identifier": "SFID-999999999",
+        "label": "External,label",
+        "url": "https://projectpisces.org/flowsheets/999999999",
+        "relation": "CONTEXT_ONLY",
+        "scope": "Synthetic link for testing only",
+        "accessed_at": "2026-11-09T00:00:00Z",
+        "evidence": evidence(),
+    }]
+    validate_record(record)
+    record["pisces_links"][0]["evidence"][0]["claim"] = "Curator,claim"
+    with pytest.raises(ValueError, match="/pisces_links/0/evidence/0/claim: possible missing space"):
+        validate_record(record)

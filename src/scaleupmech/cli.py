@@ -60,7 +60,9 @@ def new_history(root: Path, args) -> dict:
             raise ValueError("record ID must match target filename")
         old = load(target.read_text()) if target.exists() else None
         if old is not None:
-            validate_record(old)
+            # A legacy join must not prevent its own repair. Both the input and
+            # staged record still receive the complete validation below.
+            validate_record(old, check_prose=False)
             validate_history_links(root, old, str(target_path))
             if record.get("curation_history", []) != old["curation_history"]:
                 raise ValueError("input must preserve existing curation history exactly")
