@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/tetraselmis-sp-kmmcc1293-biomass-scale-transfer.yaml",
+    "slug": "tetraselmis-sp-kmmcc1293-biomass-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-29T231729Z-codex-scaleup-lead-778dd6",
+    "timestamp": "2026-12-29T23:17:29Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Separate source access notes from verified licences",
+      "details": "Address issue #92 by omitting 2 unverified source_license entries. Preserve source references, attribution, locators, measured values and prior history. Keep access restrictions and provenance in the limitations."
+    }
+  ]
+}

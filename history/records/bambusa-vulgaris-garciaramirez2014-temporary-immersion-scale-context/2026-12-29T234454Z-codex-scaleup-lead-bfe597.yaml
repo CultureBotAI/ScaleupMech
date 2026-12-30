@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/bambusa-vulgaris-garciaramirez2014-temporary-immersion-scale-context.yaml",
+    "slug": "bambusa-vulgaris-garciaramirez2014-temporary-immersion-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T234454Z-codex-scaleup-lead-bfe597",
+    "timestamp": "2026-12-29T23:44:54Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 431 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}

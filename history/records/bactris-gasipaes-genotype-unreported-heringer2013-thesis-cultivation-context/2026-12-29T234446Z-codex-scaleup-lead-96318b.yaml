@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/bactris-gasipaes-genotype-unreported-heringer2013-thesis-cultivation-context.yaml",
+    "slug": "bactris-gasipaes-genotype-unreported-heringer2013-thesis-cultivation-context"
+  },
+  "session": {
+    "id": "2026-12-29T234446Z-codex-scaleup-lead-96318b",
+    "timestamp": "2026-12-29T23:44:46Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 121 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/torulaspora-delbrueckii-214-arslan2018-narince-scale-context.yaml",
+    "slug": "torulaspora-delbrueckii-214-arslan2018-narince-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T235312Z-codex-scaleup-lead-e57e04",
+    "timestamp": "2026-12-29T23:53:12Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 3 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}

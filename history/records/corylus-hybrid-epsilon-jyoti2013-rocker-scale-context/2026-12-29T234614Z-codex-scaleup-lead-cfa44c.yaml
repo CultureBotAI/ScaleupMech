@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/corylus-hybrid-epsilon-jyoti2013-rocker-scale-context.yaml",
+    "slug": "corylus-hybrid-epsilon-jyoti2013-rocker-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T234614Z-codex-scaleup-lead-cfa44c",
+    "timestamp": "2026-12-29T23:46:14Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 62 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}

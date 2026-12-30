@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/eucalyptus-tag31-mcalister2003-multiplication-scale-context.yaml",
+    "slug": "eucalyptus-tag31-mcalister2003-multiplication-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T233415Z-codex-scaleup-lead-89ee21",
+    "timestamp": "2026-12-29T23:34:15Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore prose spacing and distinguish access notes from licences",
+      "details": "Address issue #98 by restoring missing spaces in 389 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged. Address #92 by omitting 422 unverified source_license fields and retaining access context in limitations."
+    }
+  ]
+}
