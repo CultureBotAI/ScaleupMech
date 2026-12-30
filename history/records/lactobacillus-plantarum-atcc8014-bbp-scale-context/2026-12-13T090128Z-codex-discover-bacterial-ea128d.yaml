@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/lactobacillus-plantarum-atcc8014-bbp-scale-context.yaml",
+    "slug": "lactobacillus-plantarum-atcc8014-bbp-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T090128Z-codex-discover-bacterial-ea128d",
+    "timestamp": "2026-12-13T09:01:28Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add ATCC 8014 BBP cultivation scale context",
+      "details": "Preserve observed BBP cultures separately from fitted growth parameters, changed sucrose concentration and the distinct MRS reference; retain explicit sampling-time and model-unit discrepancies."
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "id": "ScaleupMech:pediococcus-acidilactici-72n-mm2-scale-transfer",
+  "name": "Pediococcus acidilactici 72 N MM2 viable-cell scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Actual MM2 batch cultures of the reported 72 N strain, abbreviated P72N, in 5 L and 50 L vessels with 3.5 L and 35 L working volumes. Both selected viable-cell maxima occur at 12 h. The source comparison is retained with its shared protocol and limits on assay detail, pH interpretation and between-scale statistical inference.",
+  "organism": {
+    "reported_name": "Pediococcus acidilactici",
+    "strain_label": "72 N",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+        "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+        "claim": "The study identifies Pediococcus acidilactici strain 72 N, abbreviated P72N, obtained from the culture collection at the Faculty of Veterinary Science, Chulalongkorn University and originally isolated from feces of Thai indigenous pigs. The source supplies no separate culture-deposit accession in this identity passage; P72N is the paper abbreviation, not an inferred external accession.",
+        "locator": "Materials and methods: LAB source and Preparation of cell suspensions, first paragraph (JATS Sec20)",
+        "source_license": "CC-BY-NC-ND-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "A narrow observed cultivation transfer using the final MM2 formulation. Earlier optimization models, other formulations and flask arms, stress tolerance, metabolomics, feeding efficacy and downstream product use are excluded.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+        "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+        "claim": "The final MM2 formulation used for subsequent fermentation contains 10 g/L dextrose, 45 g/L yeast extract, 1 g/L Tween 80, 2 g/L C6H14N2O7, 2 g/L K2HPO4, 5 g/L CH3COONa, 0.1 g/L MgSO4·7H2O and 0.05 g/L MnSO4·H2O. The source identifies these salts in its OVAT Methods. MM2 is distinct from the model-optimal formulation and the preceding MM1 with 20 g/L dextrose. Both selected reactor cultures explicitly use MM2.",
+        "locator": "Results: Response surface methodology (RSM), final two paragraphs (Sec5); Materials and methods: One-Variable-at-A-Time (OVAT) method, ingredient identities (Sec22); Scale-up fermentation (Sec27); Figure 4 caption",
+        "source_license": "CC-BY-NC-ND-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+        "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+        "claim": "Methods identifies a 5 L bioreactor and a 50 L fermenter, both B.E. Marubishi, with total working volumes 3.5 L and 35 L, respectively. The vessel-size labels and explicit working amounts are retained separately. Results repeats these assignments. No absolute seed, initial-medium or final-broth volume is calculated.",
+        "locator": "Materials and methods: Scale-up fermentation, sole paragraph (Sec27); Results: Scale-up fermentation in a 5 L bioreactor (Sec8), first paragraph; Scale-up fermentation in a 50 L fermenter (Sec9), first paragraph",
+        "source_license": "CC-BY-NC-ND-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+        "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+        "claim": "The authors explicitly compare the MM2 cultures in 5 L and 50 L vessels as giving nearly the same cell yields, with 12 h selected as the shorter harvest time. Both conditions use P72N, MM2, 37 °C, 120 rpm, the stated sampling schedule and the same reported viable-cell endpoint. This narrative comparability does not establish statistical equivalence, matched oxygen transfer or a causal volume effect.",
+        "locator": "Results: Scale-up fermentation in a 50 L fermenter, final paragraph (Sec9); Table 3; Materials and methods: Scale-up fermentation (Sec27); Discussion, paragraph beginning The results from the fermentation experiments",
+        "source_license": "CC-BY-NC-ND-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "mm2-5l",
+      "name": "MM2 batch in 5 L vessel, 3.5 L working volume",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed P72N batch culture in the source-labelled 5 L B.E. Marubishi vessel, with explicitly reported total working volume 3.5 L. The selected viable-cell endpoint is the 12 h time-course maximum within a 24 h experiment. The source pH wording is retained without claiming that pH remained constant.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Reported vessel size, distinct from the explicitly stated working amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+                "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+                "claim": "Methods identifies a 5 L bioreactor and a 50 L fermenter, both B.E. Marubishi, with total working volumes 3.5 L and 35 L, respectively. The vessel-size labels and explicit working amounts are retained separately. Results repeats these assignments. No absolute seed, initial-medium or final-broth volume is calculated.",
+                "locator": "Materials and methods: Scale-up fermentation, sole paragraph (Sec27); Results: Scale-up fermentation in a 5 L bioreactor (Sec8), first paragraph; Scale-up fermentation in a 50 L fermenter (Sec9), first paragraph",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "3.5",
+            "qualifier": "REPORTED",
+            "value": 3.5,
+            "unit": "L",
+            "basis": "Explicit total working volume of the selected batch; not an inferred sum of medium and seed.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+                "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+                "claim": "Methods identifies a 5 L bioreactor and a 50 L fermenter, both B.E. Marubishi, with total working volumes 3.5 L and 35 L, respectively. The vessel-size labels and explicit working amounts are retained separately. Results repeats these assignments. No absolute seed, initial-medium or final-broth volume is calculated.",
+                "locator": "Materials and methods: Scale-up fermentation, sole paragraph (Sec27); Results: Scale-up fermentation in a 5 L bioreactor (Sec8), first paragraph; Scale-up fermentation in a 50 L fermenter (Sec9), first paragraph",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source final formulation MM2 with 10 g/L dextrose and 45 g/L yeast extract, plus the reported salts and Tween 80.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+            "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+            "claim": "The final MM2 formulation used for subsequent fermentation contains 10 g/L dextrose, 45 g/L yeast extract, 1 g/L Tween 80, 2 g/L C6H14N2O7, 2 g/L K2HPO4, 5 g/L CH3COONa, 0.1 g/L MgSO4·7H2O and 0.05 g/L MnSO4·H2O. The source identifies these salts in its OVAT Methods. MM2 is distinct from the model-optimal formulation and the preceding MM1 with 20 g/L dextrose. Both selected reactor cultures explicitly use MM2.",
+            "locator": "Results: Response surface methodology (RSM), final two paragraphs (Sec5); Materials and methods: One-Variable-at-A-Time (OVAT) method, ingredient identities (Sec22); Scale-up fermentation (Sec27); Figure 4 caption",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "Methods identifies a 5 L bioreactor and a 50 L fermenter, both B.E. Marubishi, with total working volumes 3.5 L and 35 L, respectively. The vessel-size labels and explicit working amounts are retained separately. Results repeats these assignments. No absolute seed, initial-medium or final-broth volume is calculated.",
+          "locator": "Materials and methods: Scale-up fermentation, sole paragraph (Sec27); Results: Scale-up fermentation in a 5 L bioreactor (Sec8), first paragraph; Scale-up fermentation in a 50 L fermenter (Sec9), first paragraph",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The final MM2 formulation used for subsequent fermentation contains 10 g/L dextrose, 45 g/L yeast extract, 1 g/L Tween 80, 2 g/L C6H14N2O7, 2 g/L K2HPO4, 5 g/L CH3COONa, 0.1 g/L MgSO4·7H2O and 0.05 g/L MnSO4·H2O. The source identifies these salts in its OVAT Methods. MM2 is distinct from the model-optimal formulation and the preceding MM1 with 20 g/L dextrose. Both selected reactor cultures explicitly use MM2.",
+          "locator": "Results: Response surface methodology (RSM), final two paragraphs (Sec5); Materials and methods: One-Variable-at-A-Time (OVAT) method, ingredient identities (Sec22); Scale-up fermentation (Sec27); Figure 4 caption",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The selected batch cultures are described as 24 h fermentations at 37 °C, 120 rpm and a pH value of 6.5 ± 0.05, with cell viability, pH and residual sugars examined every 3 h. Methods says the experiment was performed in triplicate. The measured pH trajectory declines markedly, so the Methods pH wording is not interpreted as continuous control at 6.5. Aeration, dissolved-oxygen control and vessel geometry are not specified in this scale-up subsection.",
+          "locator": "Materials and methods: Scale-up fermentation (Sec27); Results: the 5 L and 50 L scale-up subsections (Sec8–Sec9); actual Figure 4; Supplementary Table S6",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The scale-up protocol describes two consecutive subcultured inocula, with flask preparation from cell suspensions of approximately 10^8 CFU/mL and incubation for 18 h at 37 °C and 120 rpm. Each sterilized reactor medium receives 1% inoculum from flask culture. This does not establish that the 5 L production culture seeded the 50 L culture, or provide a separately reported absolute inoculum amount.",
+          "locator": "Materials and methods: Scale-up fermentation, seed preparation and inoculation sentences (Sec27)",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The selected endpoint is the reported viable cell concentration in log CFU/ml, measured from actual fermentation samples. The scale-up Methods reports examination of cell viability at 3 h intervals but does not restate the detailed plating protocol. Drop-plate counting is explicitly described in the earlier OVAT, PBD and RSM subsections; it is retained only as broader assay context rather than asserted as a fully specified reactor-specific assay. No logarithm-base conversion or new absolute CFU estimate is made.",
+          "locator": "Materials and methods: Scale-up fermentation (Sec27); One-Variable-at-A-Time (OVAT) method (Sec22), Plackett-Burman design (Sec23), and Response surface methodology (Sec24); Results Sec8–Sec9; Table 3",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The Statistical analysis subsection states that data are presented as mean ± standard deviation. Scale-up Methods states triplicate experiments. Supplementary Table S6 explicitly labels its values as mean ± SD and limits the superscript significance comparison to each column. This is not a demonstrated statistical equivalence test between 5 L and 50 L conditions or a new estimate of independent reactor replication.",
+          "locator": "Materials and methods: Statistical analysis (Sec30); Scale-up fermentation (Sec27); Supplementary Table S6, footnotes",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The 5 L vessel with 3.5 L working volume reaches its reported maximum viable cell number at 12 h, 9.66±0.09 log CFU/ml. Table 3 repeats the central value 9.66 at the selected 12 h harvest time; Supplementary Table S6 repeats the complete uncertainty literal. This is an observed time-course result, not the RSM prediction or final 24 h count.",
+          "locator": "Results: Scale-up fermentation in a 5 L bioreactor, first paragraph (Sec8); Table 3, 5 L row; Figure 4A; Supplementary Table S6, 12 h row, 5 L cell-number column",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12041572.1/41598_2025_99826_MOESM2_ESM.docx",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "Supplementary Table S6 provides cell-number columns for 5 L and 50 L cultures. Its 12 h row gives 9.66±0.09 and 9.79±0.01 log CFU/ml, respectively. The footnote defines mean ± standard deviations and states that superscripts compare entries within each column. The measured pH columns decline during the run, leaving the Methods pH-control interpretation unresolved.",
+          "locator": "Supplementary Table S6, caption, complete headers, 12 h cell-number row, pH trajectory and footnotes",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12041572.1/41598_2025_99826_Fig4_HTML.jpg",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The actual Figure 4 has panel A for the 5 L culture and panel B for the 50 L culture. Cell number uses the right-hand log CFU/mL axis, while pH and residual sugar use the left axis. The displayed viable-cell trajectories peak around the selected 12 h sampling point and decline before 24 h. Exact values come from the Results and Table S6, not graph digitization.",
+          "locator": "Figure 4, actual panels A and B, legends, axes and plotted cell-number series",
+          "source_license": "CC-BY-NC-ND-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "mm2-50l",
+      "name": "MM2 batch in 50 L vessel, 35 L working volume",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed P72N batch culture in the source-labelled 50 L B.E. Marubishi vessel, with explicitly reported total working volume 35 L. The selected viable-cell endpoint is the 12 h time-course maximum within a 24 h experiment. The source pH wording is retained without claiming that pH remained constant.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "L",
+            "basis": "Reported vessel size, distinct from the explicitly stated working amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+                "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+                "claim": "Methods identifies a 5 L bioreactor and a 50 L fermenter, both B.E. Marubishi, with total working volumes 3.5 L and 35 L, respectively. The vessel-size labels and explicit working amounts are retained separately. Results repeats these assignments. No absolute seed, initial-medium or final-broth volume is calculated.",
+                "locator": "Materials and methods: Scale-up fermentation, sole paragraph (Sec27); Results: Scale-up fermentation in a 5 L bioreactor (Sec8), first paragraph; Scale-up fermentation in a 50 L fermenter (Sec9), first paragraph",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "35",
+            "qualifier": "REPORTED",
+            "value": 35,
+            "unit": "L",
+            "basis": "Explicit total working volume of the selected batch; not an inferred sum of medium and seed.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+                "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+                "claim": "Methods identifies a 5 L bioreactor and a 50 L fermenter, both B.E. Marubishi, with total working volumes 3.5 L and 35 L, respectively. The vessel-size labels and explicit working amounts are retained separately. Results repeats these assignments. No absolute seed, initial-medium or final-broth volume is calculated.",
+                "locator": "Materials and methods: Scale-up fermentation, sole paragraph (Sec27); Results: Scale-up fermentation in a 5 L bioreactor (Sec8), first paragraph; Scale-up fermentation in a 50 L fermenter (Sec9), first paragraph",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source final formulation MM2 with 10 g/L dextrose and 45 g/L yeast extract, plus the reported salts and Tween 80.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+            "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+            "claim": "The final MM2 formulation used for subsequent fermentation contains 10 g/L dextrose, 45 g/L yeast extract, 1 g/L Tween 80, 2 g/L C6H14N2O7, 2 g/L K2HPO4, 5 g/L CH3COONa, 0.1 g/L MgSO4·7H2O and 0.05 g/L MnSO4·H2O. The source identifies these salts in its OVAT Methods. MM2 is distinct from the model-optimal formulation and the preceding MM1 with 20 g/L dextrose. Both selected reactor cultures explicitly use MM2.",
+            "locator": "Results: Response surface methodology (RSM), final two paragraphs (Sec5); Materials and methods: One-Variable-at-A-Time (OVAT) method, ingredient identities (Sec22); Scale-up fermentation (Sec27); Figure 4 caption",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "Methods identifies a 5 L bioreactor and a 50 L fermenter, both B.E. Marubishi, with total working volumes 3.5 L and 35 L, respectively. The vessel-size labels and explicit working amounts are retained separately. Results repeats these assignments. No absolute seed, initial-medium or final-broth volume is calculated.",
+          "locator": "Materials and methods: Scale-up fermentation, sole paragraph (Sec27); Results: Scale-up fermentation in a 5 L bioreactor (Sec8), first paragraph; Scale-up fermentation in a 50 L fermenter (Sec9), first paragraph",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The final MM2 formulation used for subsequent fermentation contains 10 g/L dextrose, 45 g/L yeast extract, 1 g/L Tween 80, 2 g/L C6H14N2O7, 2 g/L K2HPO4, 5 g/L CH3COONa, 0.1 g/L MgSO4·7H2O and 0.05 g/L MnSO4·H2O. The source identifies these salts in its OVAT Methods. MM2 is distinct from the model-optimal formulation and the preceding MM1 with 20 g/L dextrose. Both selected reactor cultures explicitly use MM2.",
+          "locator": "Results: Response surface methodology (RSM), final two paragraphs (Sec5); Materials and methods: One-Variable-at-A-Time (OVAT) method, ingredient identities (Sec22); Scale-up fermentation (Sec27); Figure 4 caption",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The selected batch cultures are described as 24 h fermentations at 37 °C, 120 rpm and a pH value of 6.5 ± 0.05, with cell viability, pH and residual sugars examined every 3 h. Methods says the experiment was performed in triplicate. The measured pH trajectory declines markedly, so the Methods pH wording is not interpreted as continuous control at 6.5. Aeration, dissolved-oxygen control and vessel geometry are not specified in this scale-up subsection.",
+          "locator": "Materials and methods: Scale-up fermentation (Sec27); Results: the 5 L and 50 L scale-up subsections (Sec8–Sec9); actual Figure 4; Supplementary Table S6",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The scale-up protocol describes two consecutive subcultured inocula, with flask preparation from cell suspensions of approximately 10^8 CFU/mL and incubation for 18 h at 37 °C and 120 rpm. Each sterilized reactor medium receives 1% inoculum from flask culture. This does not establish that the 5 L production culture seeded the 50 L culture, or provide a separately reported absolute inoculum amount.",
+          "locator": "Materials and methods: Scale-up fermentation, seed preparation and inoculation sentences (Sec27)",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The selected endpoint is the reported viable cell concentration in log CFU/ml, measured from actual fermentation samples. The scale-up Methods reports examination of cell viability at 3 h intervals but does not restate the detailed plating protocol. Drop-plate counting is explicitly described in the earlier OVAT, PBD and RSM subsections; it is retained only as broader assay context rather than asserted as a fully specified reactor-specific assay. No logarithm-base conversion or new absolute CFU estimate is made.",
+          "locator": "Materials and methods: Scale-up fermentation (Sec27); One-Variable-at-A-Time (OVAT) method (Sec22), Plackett-Burman design (Sec23), and Response surface methodology (Sec24); Results Sec8–Sec9; Table 3",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The Statistical analysis subsection states that data are presented as mean ± standard deviation. Scale-up Methods states triplicate experiments. Supplementary Table S6 explicitly labels its values as mean ± SD and limits the superscript significance comparison to each column. This is not a demonstrated statistical equivalence test between 5 L and 50 L conditions or a new estimate of independent reactor replication.",
+          "locator": "Materials and methods: Statistical analysis (Sec30); Scale-up fermentation (Sec27); Supplementary Table S6, footnotes",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The 50 L vessel with 35 L working volume reaches its reported maximum viable cell number at 12 h, 9.79±0.01 log CFU/ml. Table 3 repeats the central value 9.79 at the 12 h harvest time; Supplementary Table S6 repeats the complete literal. This is distinct from the final 24 h sample.",
+          "locator": "Results: Scale-up fermentation in a 50 L fermenter, first paragraph (Sec9); Table 3, 50 L row; Figure 4B; Supplementary Table S6, 12 h row, 50 L cell-number column",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12041572.1/41598_2025_99826_MOESM2_ESM.docx",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "Supplementary Table S6 provides cell-number columns for 5 L and 50 L cultures. Its 12 h row gives 9.66±0.09 and 9.79±0.01 log CFU/ml, respectively. The footnote defines mean ± standard deviations and states that superscripts compare entries within each column. The measured pH columns decline during the run, leaving the Methods pH-control interpretation unresolved.",
+          "locator": "Supplementary Table S6, caption, complete headers, 12 h cell-number row, pH trajectory and footnotes",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12041572.1/41598_2025_99826_Fig4_HTML.jpg",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The actual Figure 4 has panel A for the 5 L culture and panel B for the 50 L culture. Cell number uses the right-hand log CFU/mL axis, while pH and residual sugar use the left axis. The displayed viable-cell trajectories peak around the selected 12 h sampling point and decline before 24 h. Exact values come from the Results and Table S6, not graph digitization.",
+          "locator": "Figure 4, actual panels A and B, legends, axes and plotted cell-number series",
+          "source_license": "CC-BY-NC-ND-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "mm2-5l-12h-max",
+      "condition_id": "mm2-5l",
+      "endpoint": "BIOMASS",
+      "name": "Time-course maximum viable cell concentration",
+      "quantity": {
+        "reported_value": "9.66±0.09",
+        "qualifier": "REPORTED",
+        "value": 9.66,
+        "unit": "log CFU/ml",
+        "basis": "Reported viable-cell concentration per millilitre in the source logarithmic unit, mean ± standard deviation. No conversion to absolute CFU/mL, new yield denominator or replicate-level reconstruction is supplied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+            "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+            "claim": "The 5 L vessel with 3.5 L working volume reaches its reported maximum viable cell number at 12 h, 9.66±0.09 log CFU/ml. Table 3 repeats the central value 9.66 at the selected 12 h harvest time; Supplementary Table S6 repeats the complete uncertainty literal. This is an observed time-course result, not the RSM prediction or final 24 h count.",
+            "locator": "Results: Scale-up fermentation in a 5 L bioreactor, first paragraph (Sec8); Table 3, 5 L row; Figure 4A; Supplementary Table S6, 12 h row, 5 L cell-number column",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+            "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+            "claim": "The selected endpoint is the reported viable cell concentration in log CFU/ml, measured from actual fermentation samples. The scale-up Methods reports examination of cell viability at 3 h intervals but does not restate the detailed plating protocol. Drop-plate counting is explicitly described in the earlier OVAT, PBD and RSM subsections; it is retained only as broader assay context rather than asserted as a fully specified reactor-specific assay. No logarithm-base conversion or new absolute CFU estimate is made.",
+            "locator": "Materials and methods: Scale-up fermentation (Sec27); One-Variable-at-A-Time (OVAT) method (Sec22), Plackett-Burman design (Sec23), and Response surface methodology (Sec24); Results Sec8–Sec9; Table 3",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+            "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+            "claim": "The Statistical analysis subsection states that data are presented as mean ± standard deviation. Scale-up Methods states triplicate experiments. Supplementary Table S6 explicitly labels its values as mean ± SD and limits the superscript significance comparison to each column. This is not a demonstrated statistical equivalence test between 5 L and 50 L conditions or a new estimate of independent reactor replication.",
+            "locator": "Materials and methods: Statistical analysis (Sec30); Scale-up fermentation (Sec27); Supplementary Table S6, footnotes",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12041572.1/41598_2025_99826_MOESM2_ESM.docx",
+            "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+            "claim": "Supplementary Table S6 provides cell-number columns for 5 L and 50 L cultures. Its 12 h row gives 9.66±0.09 and 9.79±0.01 log CFU/ml, respectively. The footnote defines mean ± standard deviations and states that superscripts compare entries within each column. The measured pH columns decline during the run, leaving the Methods pH-control interpretation unresolved.",
+            "locator": "Supplementary Table S6, caption, complete headers, 12 h cell-number row, pH trajectory and footnotes",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported time-course maximum at 12 h during a 24 h batch. Samples were examined every 3 h. The result is separate from the final 24 h count and from the medium-optimization model prediction."
+    },
+    {
+      "measurement_id": "mm2-50l-12h-max",
+      "condition_id": "mm2-50l",
+      "endpoint": "BIOMASS",
+      "name": "Time-course maximum viable cell concentration",
+      "quantity": {
+        "reported_value": "9.79±0.01",
+        "qualifier": "REPORTED",
+        "value": 9.79,
+        "unit": "log CFU/ml",
+        "basis": "Reported viable-cell concentration per millilitre in the source logarithmic unit, mean ± standard deviation. No conversion to absolute CFU/mL, new yield denominator or replicate-level reconstruction is supplied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+            "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+            "claim": "The 50 L vessel with 35 L working volume reaches its reported maximum viable cell number at 12 h, 9.79±0.01 log CFU/ml. Table 3 repeats the central value 9.79 at the 12 h harvest time; Supplementary Table S6 repeats the complete literal. This is distinct from the final 24 h sample.",
+            "locator": "Results: Scale-up fermentation in a 50 L fermenter, first paragraph (Sec9); Table 3, 50 L row; Figure 4B; Supplementary Table S6, 12 h row, 50 L cell-number column",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+            "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+            "claim": "The selected endpoint is the reported viable cell concentration in log CFU/ml, measured from actual fermentation samples. The scale-up Methods reports examination of cell viability at 3 h intervals but does not restate the detailed plating protocol. Drop-plate counting is explicitly described in the earlier OVAT, PBD and RSM subsections; it is retained only as broader assay context rather than asserted as a fully specified reactor-specific assay. No logarithm-base conversion or new absolute CFU estimate is made.",
+            "locator": "Materials and methods: Scale-up fermentation (Sec27); One-Variable-at-A-Time (OVAT) method (Sec22), Plackett-Burman design (Sec23), and Response surface methodology (Sec24); Results Sec8–Sec9; Table 3",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+            "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+            "claim": "The Statistical analysis subsection states that data are presented as mean ± standard deviation. Scale-up Methods states triplicate experiments. Supplementary Table S6 explicitly labels its values as mean ± SD and limits the superscript significance comparison to each column. This is not a demonstrated statistical equivalence test between 5 L and 50 L conditions or a new estimate of independent reactor replication.",
+            "locator": "Materials and methods: Statistical analysis (Sec30); Scale-up fermentation (Sec27); Supplementary Table S6, footnotes",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12041572.1/41598_2025_99826_MOESM2_ESM.docx",
+            "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+            "claim": "Supplementary Table S6 provides cell-number columns for 5 L and 50 L cultures. Its 12 h row gives 9.66±0.09 and 9.79±0.01 log CFU/ml, respectively. The footnote defines mean ± standard deviations and states that superscripts compare entries within each column. The measured pH columns decline during the run, leaving the Methods pH-control interpretation unresolved.",
+            "locator": "Supplementary Table S6, caption, complete headers, 12 h cell-number row, pH trajectory and footnotes",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported time-course maximum at 12 h during a 24 h batch. Samples were examined every 3 h. The result is separate from the final 24 h count and from the medium-optimization model prediction."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "mm2-5l-to-50l",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "mm2-5l",
+        "mm2-50l"
+      ],
+      "measurement_ids": [
+        "mm2-5l-12h-max",
+        "mm2-50l-12h-max"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source directly compares these observed P72N cultures as having nearly the same cell yields at a common selected 12 h harvest time. Both use final MM2, 37 °C, 120 rpm and the same 3 h sampling schedule; vessel sizes and explicit working volumes are separately reported. Table S6 significance letters compare timepoints within each column, not scales. Detailed reactor assay execution, gas-transfer conditions and pH-control implementation remain unresolved; this is narrative source comparability rather than statistical equivalence or a causal scale-effect claim.",
+      "interpretation": "Preserve the two reported 12 h mean ± SD viable-cell concentrations and the authors’ qualified comparability statement. No new fold change, percent difference, productivity or scale-dependent mechanism is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The authors explicitly compare the MM2 cultures in 5 L and 50 L vessels as giving nearly the same cell yields, with 12 h selected as the shorter harvest time. Both conditions use P72N, MM2, 37 °C, 120 rpm, the stated sampling schedule and the same reported viable-cell endpoint. This narrative comparability does not establish statistical equivalence, matched oxygen transfer or a causal volume effect.",
+          "locator": "Results: Scale-up fermentation in a 50 L fermenter, final paragraph (Sec9); Table 3; Materials and methods: Scale-up fermentation (Sec27); Discussion, paragraph beginning The results from the fermentation experiments",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "Methods identifies a 5 L bioreactor and a 50 L fermenter, both B.E. Marubishi, with total working volumes 3.5 L and 35 L, respectively. The vessel-size labels and explicit working amounts are retained separately. Results repeats these assignments. No absolute seed, initial-medium or final-broth volume is calculated.",
+          "locator": "Materials and methods: Scale-up fermentation, sole paragraph (Sec27); Results: Scale-up fermentation in a 5 L bioreactor (Sec8), first paragraph; Scale-up fermentation in a 50 L fermenter (Sec9), first paragraph",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The final MM2 formulation used for subsequent fermentation contains 10 g/L dextrose, 45 g/L yeast extract, 1 g/L Tween 80, 2 g/L C6H14N2O7, 2 g/L K2HPO4, 5 g/L CH3COONa, 0.1 g/L MgSO4·7H2O and 0.05 g/L MnSO4·H2O. The source identifies these salts in its OVAT Methods. MM2 is distinct from the model-optimal formulation and the preceding MM1 with 20 g/L dextrose. Both selected reactor cultures explicitly use MM2.",
+          "locator": "Results: Response surface methodology (RSM), final two paragraphs (Sec5); Materials and methods: One-Variable-at-A-Time (OVAT) method, ingredient identities (Sec22); Scale-up fermentation (Sec27); Figure 4 caption",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The selected batch cultures are described as 24 h fermentations at 37 °C, 120 rpm and a pH value of 6.5 ± 0.05, with cell viability, pH and residual sugars examined every 3 h. Methods says the experiment was performed in triplicate. The measured pH trajectory declines markedly, so the Methods pH wording is not interpreted as continuous control at 6.5. Aeration, dissolved-oxygen control and vessel geometry are not specified in this scale-up subsection.",
+          "locator": "Materials and methods: Scale-up fermentation (Sec27); Results: the 5 L and 50 L scale-up subsections (Sec8–Sec9); actual Figure 4; Supplementary Table S6",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The Statistical analysis subsection states that data are presented as mean ± standard deviation. Scale-up Methods states triplicate experiments. Supplementary Table S6 explicitly labels its values as mean ± SD and limits the superscript significance comparison to each column. This is not a demonstrated statistical equivalence test between 5 L and 50 L conditions or a new estimate of independent reactor replication.",
+          "locator": "Materials and methods: Statistical analysis (Sec30); Scale-up fermentation (Sec27); Supplementary Table S6, footnotes",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The 5 L vessel with 3.5 L working volume reaches its reported maximum viable cell number at 12 h, 9.66±0.09 log CFU/ml. Table 3 repeats the central value 9.66 at the selected 12 h harvest time; Supplementary Table S6 repeats the complete uncertainty literal. This is an observed time-course result, not the RSM prediction or final 24 h count.",
+          "locator": "Results: Scale-up fermentation in a 5 L bioreactor, first paragraph (Sec8); Table 3, 5 L row; Figure 4A; Supplementary Table S6, 12 h row, 5 L cell-number column",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The 50 L vessel with 35 L working volume reaches its reported maximum viable cell number at 12 h, 9.79±0.01 log CFU/ml. Table 3 repeats the central value 9.79 at the 12 h harvest time; Supplementary Table S6 repeats the complete literal. This is distinct from the final 24 h sample.",
+          "locator": "Results: Scale-up fermentation in a 50 L fermenter, first paragraph (Sec9); Table 3, 50 L row; Figure 4B; Supplementary Table S6, 12 h row, 50 L cell-number column",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12041572.1/41598_2025_99826_MOESM2_ESM.docx",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "Supplementary Table S6 provides cell-number columns for 5 L and 50 L cultures. Its 12 h row gives 9.66±0.09 and 9.79±0.01 log CFU/ml, respectively. The footnote defines mean ± standard deviations and states that superscripts compare entries within each column. The measured pH columns decline during the run, leaving the Methods pH-control interpretation unresolved.",
+          "locator": "Supplementary Table S6, caption, complete headers, 12 h cell-number row, pH trajectory and footnotes",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12041572.1/41598_2025_99826_Fig4_HTML.jpg",
+          "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+          "claim": "The actual Figure 4 has panel A for the 5 L culture and panel B for the 50 L culture. Cell number uses the right-hand log CFU/mL axis, while pH and residual sugar use the left axis. The displayed viable-cell trajectories peak around the selected 12 h sampling point and decline before 24 h. Exact values come from the Results and Table S6, not graph digitization.",
+          "locator": "Figure 4, actual panels A and B, legends, axes and plotted cell-number series",
+          "source_license": "CC-BY-NC-ND-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The selected result is viable-cell concentration in the source unit log CFU/ml, not a substrate yield, dry biomass concentration or volumetric productivity. No logarithm-base assumption or conversion is added.",
+    "The final MM2 recipe contains 10 g/L dextrose; it is distinct from MM1 and from the RSM model-optimal recipe. Model predictions and earlier optimization responses are not substituted for observed reactor outcomes.",
+    "Methods gives a pH value of 6.5 ± 0.05, but the actual Figure 4 and Table S6 pH trajectories decline markedly. Continuous maintenance at that value is not claimed; the exact control implementation and nominal versus initial pH interpretation remain unresolved.",
+    "The scale-up protocol states triplicate experiments, and the general statistics and Table S6 define mean ± SD. The retained evidence does not specify reactor allocation or fully distinguish independent biological from analytical replicate structure.",
+    "The reactor subsection reports cell-viability examination but does not repeat plating details. The drop-plate method is explicit in earlier optimization subsections and is not silently promoted to a fully specified reactor-specific assay.",
+    "Vessel size and total working volume are explicit. Absolute inoculum, initial-medium and final-broth amounts are not reported separately; no amount is calculated from the 1% inoculum statement, and the 5 L production culture is not inferred to seed the 50 L run.",
+    "The common 12 h maxima are not final 24 h measurements. Table 3 omits the uncertainty terms that Results and Table S6 provide, so the complete primary literals are retained.",
+    "The authors’ nearly-same-yields statement is narrative source comparability. Table S6 statistical annotations compare entries within columns and do not demonstrate between-scale equivalence or isolate volume from unreported mixing and gas-transfer variables.",
+    "P72N is the paper abbreviation for strain 72 N, not a culture-deposit accession. No external taxonomy or strain-accession mapping is inferred.",
+    "The record excludes stress tolerance, metabolomic outcomes, health or animal-feeding benefits, cost comparisons and downstream formulation. These are not cultivation-scale endpoints in this record."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+      "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+      "claim": "The study identifies Pediococcus acidilactici strain 72 N, abbreviated P72N, obtained from the culture collection at the Faculty of Veterinary Science, Chulalongkorn University and originally isolated from feces of Thai indigenous pigs. The source supplies no separate culture-deposit accession in this identity passage; P72N is the paper abbreviation, not an inferred external accession.",
+      "locator": "Materials and methods: LAB source and Preparation of cell suspensions, first paragraph (JATS Sec20)",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+      "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+      "claim": "Methods identifies a 5 L bioreactor and a 50 L fermenter, both B.E. Marubishi, with total working volumes 3.5 L and 35 L, respectively. The vessel-size labels and explicit working amounts are retained separately. Results repeats these assignments. No absolute seed, initial-medium or final-broth volume is calculated.",
+      "locator": "Materials and methods: Scale-up fermentation, sole paragraph (Sec27); Results: Scale-up fermentation in a 5 L bioreactor (Sec8), first paragraph; Scale-up fermentation in a 50 L fermenter (Sec9), first paragraph",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+      "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+      "claim": "The final MM2 formulation used for subsequent fermentation contains 10 g/L dextrose, 45 g/L yeast extract, 1 g/L Tween 80, 2 g/L C6H14N2O7, 2 g/L K2HPO4, 5 g/L CH3COONa, 0.1 g/L MgSO4·7H2O and 0.05 g/L MnSO4·H2O. The source identifies these salts in its OVAT Methods. MM2 is distinct from the model-optimal formulation and the preceding MM1 with 20 g/L dextrose. Both selected reactor cultures explicitly use MM2.",
+      "locator": "Results: Response surface methodology (RSM), final two paragraphs (Sec5); Materials and methods: One-Variable-at-A-Time (OVAT) method, ingredient identities (Sec22); Scale-up fermentation (Sec27); Figure 4 caption",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+      "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+      "claim": "The selected batch cultures are described as 24 h fermentations at 37 °C, 120 rpm and a pH value of 6.5 ± 0.05, with cell viability, pH and residual sugars examined every 3 h. Methods says the experiment was performed in triplicate. The measured pH trajectory declines markedly, so the Methods pH wording is not interpreted as continuous control at 6.5. Aeration, dissolved-oxygen control and vessel geometry are not specified in this scale-up subsection.",
+      "locator": "Materials and methods: Scale-up fermentation (Sec27); Results: the 5 L and 50 L scale-up subsections (Sec8–Sec9); actual Figure 4; Supplementary Table S6",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+      "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+      "claim": "The scale-up protocol describes two consecutive subcultured inocula, with flask preparation from cell suspensions of approximately 10^8 CFU/mL and incubation for 18 h at 37 °C and 120 rpm. Each sterilized reactor medium receives 1% inoculum from flask culture. This does not establish that the 5 L production culture seeded the 50 L culture, or provide a separately reported absolute inoculum amount.",
+      "locator": "Materials and methods: Scale-up fermentation, seed preparation and inoculation sentences (Sec27)",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+      "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+      "claim": "The selected endpoint is the reported viable cell concentration in log CFU/ml, measured from actual fermentation samples. The scale-up Methods reports examination of cell viability at 3 h intervals but does not restate the detailed plating protocol. Drop-plate counting is explicitly described in the earlier OVAT, PBD and RSM subsections; it is retained only as broader assay context rather than asserted as a fully specified reactor-specific assay. No logarithm-base conversion or new absolute CFU estimate is made.",
+      "locator": "Materials and methods: Scale-up fermentation (Sec27); One-Variable-at-A-Time (OVAT) method (Sec22), Plackett-Burman design (Sec23), and Response surface methodology (Sec24); Results Sec8–Sec9; Table 3",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+      "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+      "claim": "The Statistical analysis subsection states that data are presented as mean ± standard deviation. Scale-up Methods states triplicate experiments. Supplementary Table S6 explicitly labels its values as mean ± SD and limits the superscript significance comparison to each column. This is not a demonstrated statistical equivalence test between 5 L and 50 L conditions or a new estimate of independent reactor replication.",
+      "locator": "Materials and methods: Statistical analysis (Sec30); Scale-up fermentation (Sec27); Supplementary Table S6, footnotes",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+      "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+      "claim": "The 5 L vessel with 3.5 L working volume reaches its reported maximum viable cell number at 12 h, 9.66±0.09 log CFU/ml. Table 3 repeats the central value 9.66 at the selected 12 h harvest time; Supplementary Table S6 repeats the complete uncertainty literal. This is an observed time-course result, not the RSM prediction or final 24 h count.",
+      "locator": "Results: Scale-up fermentation in a 5 L bioreactor, first paragraph (Sec8); Table 3, 5 L row; Figure 4A; Supplementary Table S6, 12 h row, 5 L cell-number column",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+      "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+      "claim": "The 50 L vessel with 35 L working volume reaches its reported maximum viable cell number at 12 h, 9.79±0.01 log CFU/ml. Table 3 repeats the central value 9.79 at the 12 h harvest time; Supplementary Table S6 repeats the complete literal. This is distinct from the final 24 h sample.",
+      "locator": "Results: Scale-up fermentation in a 50 L fermenter, first paragraph (Sec9); Table 3, 50 L row; Figure 4B; Supplementary Table S6, 12 h row, 50 L cell-number column",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+      "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+      "claim": "The authors explicitly compare the MM2 cultures in 5 L and 50 L vessels as giving nearly the same cell yields, with 12 h selected as the shorter harvest time. Both conditions use P72N, MM2, 37 °C, 120 rpm, the stated sampling schedule and the same reported viable-cell endpoint. This narrative comparability does not establish statistical equivalence, matched oxygen transfer or a causal volume effect.",
+      "locator": "Results: Scale-up fermentation in a 50 L fermenter, final paragraph (Sec9); Table 3; Materials and methods: Scale-up fermentation (Sec27); Discussion, paragraph beginning The results from the fermentation experiments",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12041572.1/41598_2025_99826_MOESM2_ESM.docx",
+      "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+      "claim": "Supplementary Table S6 provides cell-number columns for 5 L and 50 L cultures. Its 12 h row gives 9.66±0.09 and 9.79±0.01 log CFU/ml, respectively. The footnote defines mean ± standard deviations and states that superscripts compare entries within each column. The measured pH columns decline during the run, leaving the Methods pH-control interpretation unresolved.",
+      "locator": "Supplementary Table S6, caption, complete headers, 12 h cell-number row, pH trajectory and footnotes",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12041572.1/41598_2025_99826_Fig4_HTML.jpg",
+      "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+      "claim": "The actual Figure 4 has panel A for the 5 L culture and panel B for the 50 L culture. Cell number uses the right-hand log CFU/mL axis, while pH and residual sugar use the left axis. The displayed viable-cell trajectories peak around the selected 12 h sampling point and decline before 24 h. Exact values come from the Results and Table S6, not graph digitization.",
+      "locator": "Figure 4, actual panels A and B, legends, axes and plotted cell-number series",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-99826-8",
+      "title": "Myo et al. (2025). Industrial production and functional profiling of probiotic Pediococcus acidilactici 72 N for potential use as a swine feed additive",
+      "claim": "The primary article credits The Author(s) 2025 and uses Creative Commons Attribution-NonCommercial-NoDerivatives 4.0. Its statement includes images and other third-party material unless a separate credit line says otherwise. No separate rights exception was identified for retained Figure 4 or Table S6.",
+      "locator": "Article-specific JATS permissions block; Figure 4 caption; Supplementary Material 2, Table S6",
+      "source_license": "CC-BY-NC-ND-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "The source names the local culture collection and strain but supplies no separate deposit accession in the retained identity passage."
+    },
+    {
+      "scope": "volumes",
+      "reason": "Absolute inoculum, separate initial-medium and final-broth volumes are not established."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Detailed reactor-specific plating execution and independent replicate allocation are unresolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "pH-control implementation and gas-transfer conditions are insufficiently specified for a matched causal volume comparison or statistical equivalence claim."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource mapping was established."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T13:01:48Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Curate P72N MM2 laboratory and pilot viable-cell scale transfer",
+      "history_file": "history/records/pediococcus-acidilactici-72n-mm2-scale-transfer/2026-12-13T130148Z-codex-discover-bacterial-90fcd8.yaml"
+    }
+  ]
+}

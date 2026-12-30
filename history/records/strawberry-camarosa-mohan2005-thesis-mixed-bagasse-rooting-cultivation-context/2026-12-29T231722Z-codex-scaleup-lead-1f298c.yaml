@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/strawberry-camarosa-mohan2005-thesis-mixed-bagasse-rooting-cultivation-context.yaml",
+    "slug": "strawberry-camarosa-mohan2005-thesis-mixed-bagasse-rooting-cultivation-context"
+  },
+  "session": {
+    "id": "2026-12-29T231722Z-codex-scaleup-lead-1f298c",
+    "timestamp": "2026-12-29T23:17:22Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Separate source access notes from verified licences",
+      "details": "Address issue #92 by omitting 328 unverified source_license entries. Preserve source references, attribution, locators, measured values and prior history. Keep access restrictions and provenance in the limitations."
+    }
+  ]
+}

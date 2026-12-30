@@ -1,0 +1,417 @@
+{
+  "id": "ScaleupMech:tetraselmis-sp-ctp4-salinity2019-biomass-scale-context",
+  "name": "Tetraselmis sp. CTP4 laboratory-salinity and pilot biomass context, 2019",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Actual laboratory salinity cultures and the subsequent outdoor pilot first growth stage retain two reactor designations, one explicitly grouped final-biomass range, one day-12 concentration and one source-reported mean productivity. Different salinities, times and environments limit cross-scale interpretation.",
+  "organism": {
+    "reported_name": "Tetraselmis sp.",
+    "strain_label": "CTP4",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+        "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+        "claim": "All experiments in this paper use Tetraselmis sp. CTP4, reported as isolated from Ria Formosa, Portugal. The study explicitly follows laboratory salinity experiments with pilot cultivation. Its 2019 observations are distinct from the earlier 2018 industrial-scale study cited by the authors. No species epithet, external strain collection accession or equivalence with another strain is inferred.",
+        "locator": "Title and Abstract, p. 1; Sections 2.1 and 2.2, p. 2; Sections 3.1 and 3.3, pp. 3–4",
+        "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Related laboratory salinity testing and pilot cultivation in the 2019 Heliyon study. The separate 2018 industrial study, biochemical endpoints, later growth cycles and post-harvest sedimentation are outside this retained cultivation cohort.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+        "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+        "claim": "All experiments in this paper use Tetraselmis sp. CTP4, reported as isolated from Ria Formosa, Portugal. The study explicitly follows laboratory salinity experiments with pilot cultivation. Its 2019 observations are distinct from the earlier 2018 industrial-scale study cited by the authors. No species epithet, external strain collection accession or equivalence with another strain is inferred.",
+        "locator": "Title and Abstract, p. 1; Sections 2.1 and 2.2, p. 2; Sections 3.1 and 3.3, pp. 3–4",
+        "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+        "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+        "claim": "The source explicitly describes the pilot experiment as following the laboratory study and selects the intermediate salinity for contamination control and reduced salt use. Laboratory salinities share a source-described similar growth pattern, but no matched-time laboratory-to-pilot biomass or productivity significance test is reported. The laboratory range covers three salinities at 20 days, while the selected pilot values concern 10 g L−1 at day 12. SCALE_CONTEXT preserves these related experiments without a cross-scale effect, ratio, equivalence or new comparison object.",
+        "locator": "Introduction closing paragraph, p. 2; Section 3.1, p. 3; Section 3.3, pp. 4–5",
+        "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+        "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+        "claim": "Methods state pilot culture-temperature control at 25–30 °C. Results describe a mean temperature near 16 °C with higher values near 23 °C on days 4–6, while Figure 3 identifies weather registered on site. Culture-control settings and site-weather observations are not silently equated; the relationship of those descriptions remains uncertain. For later excluded growth stages, Methods says an additional four days and Results says five, while the Figure 3 caption says 18 days and the plotted axis extends to day 20. These later clock descriptions are not used to alter the explicitly reported first-stage day 12.",
+        "locator": "Section 2.6, p. 2; Section 3.3, pp. 4–5; actual Figure 3 axes and caption, p. 5",
+        "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "ctp4-2019-laboratory-salinity-cohort",
+      "name": "CTP4 laboratory cohort of three separate salinity arms",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Grouped description of actual 5, 10 and 20 g L−1 salt treatments in separate airlift cultures. Only the source range across their 20-day final biomass outcomes is retained; this is not one mixed culture or an assignment of either bound to a particular salinity.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "Reported reactor designation for each laboratory airlift culture, not a pooled amount or an explicitly identified working fill.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+                "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+                "claim": "The laboratory cultures use source-designated 5-L glass airlift reactors under approximately 25 °C, continuous light at 100 μmol photons m−2 s−1, filtered compressed air supplemented with CO2, and Guillard F2 medium. Three separate synthetic-seawater salinity arms use 5, 10 or 20 g L−1 sodium chloride and experiments are carried out in triplicate. The reactor designation does not explicitly state cultivated liquid fill, working volume or nominal vessel capacity. This record retains one explicitly grouped laboratory context for the source aggregate range; it does not combine cultures or assign the range bounds to individual salinities.",
+                "locator": "Section 2.2, p. 2; Section 3.1, p. 3; actual Figure 2A and caption, p. 4",
+                "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+              }
+            ],
+            "value": 5
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Guillard F2 in synthetic seawater; separate 5, 10 and 20 g L−1 NaCl treatments with the stated laboratory light, air/CO2 and temperature protocol.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+            "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+            "claim": "The laboratory cultures use source-designated 5-L glass airlift reactors under approximately 25 °C, continuous light at 100 μmol photons m−2 s−1, filtered compressed air supplemented with CO2, and Guillard F2 medium. Three separate synthetic-seawater salinity arms use 5, 10 or 20 g L−1 sodium chloride and experiments are carried out in triplicate. The reactor designation does not explicitly state cultivated liquid fill, working volume or nominal vessel capacity. This record retains one explicitly grouped laboratory context for the source aggregate range; it does not combine cultures or assign the range bounds to individual salinities.",
+            "locator": "Section 2.2, p. 2; Section 3.1, p. 3; actual Figure 2A and caption, p. 4",
+            "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+          "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+          "claim": "All experiments in this paper use Tetraselmis sp. CTP4, reported as isolated from Ria Formosa, Portugal. The study explicitly follows laboratory salinity experiments with pilot cultivation. Its 2019 observations are distinct from the earlier 2018 industrial-scale study cited by the authors. No species epithet, external strain collection accession or equivalence with another strain is inferred.",
+          "locator": "Title and Abstract, p. 1; Sections 2.1 and 2.2, p. 2; Sections 3.1 and 3.3, pp. 3–4",
+          "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+          "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+          "claim": "The laboratory cultures use source-designated 5-L glass airlift reactors under approximately 25 °C, continuous light at 100 μmol photons m−2 s−1, filtered compressed air supplemented with CO2, and Guillard F2 medium. Three separate synthetic-seawater salinity arms use 5, 10 or 20 g L−1 sodium chloride and experiments are carried out in triplicate. The reactor designation does not explicitly state cultivated liquid fill, working volume or nominal vessel capacity. This record retains one explicitly grouped laboratory context for the source aggregate range; it does not combine cultures or assign the range bounds to individual salinities.",
+          "locator": "Section 2.2, p. 2; Section 3.1, p. 3; actual Figure 2A and caption, p. 4",
+          "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+          "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+          "claim": "After 20 days of laboratory cultivation, the Results describe final biomass dry weights across the three salinity arms as 1.2–1.5 g L−1. This is a reported range across treatment outcomes, not a numerical endpoint for the selected 10 g L−1 arm, a pooled-culture result or a confidence interval. Figure 2A plots the separate growth series without exact numerical endpoint labels; its caption identifies SD bars from three replicates. The author-reported p > 0.05 compares laboratory salinities, not laboratory versus pilot cultivation. On direct inspection, Figure 2A does not clearly reproduce both ends of the prose range in its plotted final means. The range is retained as the exact narrative report, with this qualitative prose-versus-figure discrepancy unresolved; no individual graphical value or replacement bound is estimated.",
+          "locator": "Section 3.1, p. 3; actual Figure 2A and complete caption, p. 4; Section 2.8, p. 3",
+          "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+          "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+          "claim": "Growth assessment includes optical density at 540 nm and dry-weight determination by filtration through 0.45-μm cellulose filters, ammonium-formate washing and drying in a moisture analyser at 120 °C. The selected concentration outcomes are dry weight, not OD readings or downstream concentrated paste. Pilot growth is assessed daily by both OD and dry weight. The source reports triplicate experiments, and figure captions describe SD from three replicates; no numeric SD is reconstructed for the prose range or pilot values.",
+          "locator": "Section 2.3 and Section 2.6 closing sentences, p. 2; Section 2.8, p. 3; actual Figures 2 and 3 captions, pp. 4–5",
+          "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+        }
+      ]
+    },
+    {
+      "condition_id": "ctp4-2019-pilot-first-growth-stage",
+      "name": "CTP4 outdoor pilot first growth stage at 10 g L−1 salt",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual first growth stage before the first harvest in source-designated 2.5-m³ tubular PBRs. Selected day-12 biomass and first-stage mean productivity precede the later semi-continuous cycles and sedimentation.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "2.5",
+            "qualifier": "REPORTED",
+            "unit": "m³",
+            "basis": "Source tubular-PBR scale designation; working liquid volume, nominal capacity and instantaneous cultivation fill are not explicitly distinguished.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+                "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+                "claim": "Pilot cultivation uses source-designated 2.5-m³ outdoor tubular photobioreactors at 10 g L−1 salt, with n = 3. The source gives a pH-8 CO2 control, stated culture-temperature control at 25–30 °C and culture-flow setting. Its reactor designation does not explicitly identify working liquid volume or nominal capacity. The first growth stage lasts 12 days before the first harvest. Subsequent replacement portions and the separate 1-m³ sedimentation tank with 0.75-m³ working volume are not cultivation-fill measurements for this retained stage.",
+                "locator": "Sections 2.6 and 2.7, pp. 2–3; Section 3.3, pp. 4–5; actual Figure 3, p. 5",
+                "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+              }
+            ],
+            "value": 2.5
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Guillard F2, source-selected 10 g L−1 salinity, automatic CO2 pH-8 control and stated pilot operating conditions. Outdoor weather and culture-control statements remain separately attributed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+            "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+            "claim": "The laboratory cultures use source-designated 5-L glass airlift reactors under approximately 25 °C, continuous light at 100 μmol photons m−2 s−1, filtered compressed air supplemented with CO2, and Guillard F2 medium. Three separate synthetic-seawater salinity arms use 5, 10 or 20 g L−1 sodium chloride and experiments are carried out in triplicate. The reactor designation does not explicitly state cultivated liquid fill, working volume or nominal vessel capacity. This record retains one explicitly grouped laboratory context for the source aggregate range; it does not combine cultures or assign the range bounds to individual salinities.",
+            "locator": "Section 2.2, p. 2; Section 3.1, p. 3; actual Figure 2A and caption, p. 4",
+            "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+            "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+            "claim": "Pilot cultivation uses source-designated 2.5-m³ outdoor tubular photobioreactors at 10 g L−1 salt, with n = 3. The source gives a pH-8 CO2 control, stated culture-temperature control at 25–30 °C and culture-flow setting. Its reactor designation does not explicitly identify working liquid volume or nominal capacity. The first growth stage lasts 12 days before the first harvest. Subsequent replacement portions and the separate 1-m³ sedimentation tank with 0.75-m³ working volume are not cultivation-fill measurements for this retained stage.",
+            "locator": "Sections 2.6 and 2.7, pp. 2–3; Section 3.3, pp. 4–5; actual Figure 3, p. 5",
+            "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+            "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+            "claim": "Methods state pilot culture-temperature control at 25–30 °C. Results describe a mean temperature near 16 °C with higher values near 23 °C on days 4–6, while Figure 3 identifies weather registered on site. Culture-control settings and site-weather observations are not silently equated; the relationship of those descriptions remains uncertain. For later excluded growth stages, Methods says an additional four days and Results says five, while the Figure 3 caption says 18 days and the plotted axis extends to day 20. These later clock descriptions are not used to alter the explicitly reported first-stage day 12.",
+            "locator": "Section 2.6, p. 2; Section 3.3, pp. 4–5; actual Figure 3 axes and caption, p. 5",
+            "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+          "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+          "claim": "All experiments in this paper use Tetraselmis sp. CTP4, reported as isolated from Ria Formosa, Portugal. The study explicitly follows laboratory salinity experiments with pilot cultivation. Its 2019 observations are distinct from the earlier 2018 industrial-scale study cited by the authors. No species epithet, external strain collection accession or equivalence with another strain is inferred.",
+          "locator": "Title and Abstract, p. 1; Sections 2.1 and 2.2, p. 2; Sections 3.1 and 3.3, pp. 3–4",
+          "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+          "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+          "claim": "Pilot cultivation uses source-designated 2.5-m³ outdoor tubular photobioreactors at 10 g L−1 salt, with n = 3. The source gives a pH-8 CO2 control, stated culture-temperature control at 25–30 °C and culture-flow setting. Its reactor designation does not explicitly identify working liquid volume or nominal capacity. The first growth stage lasts 12 days before the first harvest. Subsequent replacement portions and the separate 1-m³ sedimentation tank with 0.75-m³ working volume are not cultivation-fill measurements for this retained stage.",
+          "locator": "Sections 2.6 and 2.7, pp. 2–3; Section 3.3, pp. 4–5; actual Figure 3, p. 5",
+          "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+          "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+          "claim": "The first pilot growth stage reaches early stationary phase at 12 days with biomass concentration 2.3 g L−1 dry weight. During that stage the source reports mean volumetric productivity 0.17 g L−1 d−1. The concentration is the observed dry-weight endpoint; productivity is retained as a source-reported calculated rate, not recomputed from the concentration and time. The exact productivity equation, baseline/interval convention and numeric uncertainties for these two prose values are not supplied.",
+          "locator": "Section 2.6, p. 2; Section 3.3, final paragraph on p. 4; actual Figure 3 biomass panel and caption, p. 5",
+          "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+          "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+          "claim": "Growth assessment includes optical density at 540 nm and dry-weight determination by filtration through 0.45-μm cellulose filters, ammonium-formate washing and drying in a moisture analyser at 120 °C. The selected concentration outcomes are dry weight, not OD readings or downstream concentrated paste. Pilot growth is assessed daily by both OD and dry weight. The source reports triplicate experiments, and figure captions describe SD from three replicates; no numeric SD is reconstructed for the prose range or pilot values.",
+          "locator": "Section 2.3 and Section 2.6 closing sentences, p. 2; Section 2.8, p. 3; actual Figures 2 and 3 captions, pp. 4–5",
+          "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+          "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+          "claim": "Methods state pilot culture-temperature control at 25–30 °C. Results describe a mean temperature near 16 °C with higher values near 23 °C on days 4–6, while Figure 3 identifies weather registered on site. Culture-control settings and site-weather observations are not silently equated; the relationship of those descriptions remains uncertain. For later excluded growth stages, Methods says an additional four days and Results says five, while the Figure 3 caption says 18 days and the plotted axis extends to day 20. These later clock descriptions are not used to alter the explicitly reported first-stage day 12.",
+          "locator": "Section 2.6, p. 2; Section 3.3, pp. 4–5; actual Figure 3 axes and caption, p. 5",
+          "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "ctp4-2019-lab-final-biomass-range",
+      "condition_id": "ctp4-2019-laboratory-salinity-cohort",
+      "endpoint": "BIOMASS",
+      "name": "Final biomass dry-weight range across laboratory salinities",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "1.2–1.5",
+        "qualifier": "RANGE",
+        "unit": "g L−1",
+        "basis": "Source narrative range across final concentrations of three separately grown salinity treatments. The bounds are not assigned to individual treatments, and this is not the uncertainty interval of a pooled mean.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+            "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+            "claim": "After 20 days of laboratory cultivation, the Results describe final biomass dry weights across the three salinity arms as 1.2–1.5 g L−1. This is a reported range across treatment outcomes, not a numerical endpoint for the selected 10 g L−1 arm, a pooled-culture result or a confidence interval. Figure 2A plots the separate growth series without exact numerical endpoint labels; its caption identifies SD bars from three replicates. The author-reported p > 0.05 compares laboratory salinities, not laboratory versus pilot cultivation. On direct inspection, Figure 2A does not clearly reproduce both ends of the prose range in its plotted final means. The range is retained as the exact narrative report, with this qualitative prose-versus-figure discrepancy unresolved; no individual graphical value or replacement bound is estimated.",
+            "locator": "Section 3.1, p. 3; actual Figure 2A and complete caption, p. 4; Section 2.8, p. 3",
+            "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+            "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+            "claim": "Growth assessment includes optical density at 540 nm and dry-weight determination by filtration through 0.45-μm cellulose filters, ammonium-formate washing and drying in a moisture analyser at 120 °C. The selected concentration outcomes are dry weight, not OD readings or downstream concentrated paste. Pilot growth is assessed daily by both OD and dry weight. The source reports triplicate experiments, and figure captions describe SD from three replicates; no numeric SD is reconstructed for the prose range or pilot values.",
+            "locator": "Section 2.3 and Section 2.6 closing sentences, p. 2; Section 2.8, p. 3; actual Figures 2 and 3 captions, pp. 4–5",
+            "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+          }
+        ],
+        "lower_bound": 1.2,
+        "upper_bound": 1.5
+      },
+      "sampling_context": "End of the 20-day laboratory study. Figure 2A shows distinct treatment series and SD bars from three replicates; exact per-arm terminal means or numeric uncertainties are not transcribed from the graph."
+    },
+    {
+      "measurement_id": "ctp4-2019-pilot-day12-biomass",
+      "condition_id": "ctp4-2019-pilot-first-growth-stage",
+      "endpoint": "BIOMASS",
+      "name": "First-stage pilot biomass dry-weight concentration",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "2.3",
+        "qualifier": "REPORTED",
+        "unit": "g L−1",
+        "basis": "Dry-weight concentration at early stationary phase in the first pilot growth stage, before the first harvest; not the later sedimentation input, concentrate or paste.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+            "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+            "claim": "The first pilot growth stage reaches early stationary phase at 12 days with biomass concentration 2.3 g L−1 dry weight. During that stage the source reports mean volumetric productivity 0.17 g L−1 d−1. The concentration is the observed dry-weight endpoint; productivity is retained as a source-reported calculated rate, not recomputed from the concentration and time. The exact productivity equation, baseline/interval convention and numeric uncertainties for these two prose values are not supplied.",
+            "locator": "Section 2.6, p. 2; Section 3.3, final paragraph on p. 4; actual Figure 3 biomass panel and caption, p. 5",
+            "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+            "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+            "claim": "Growth assessment includes optical density at 540 nm and dry-weight determination by filtration through 0.45-μm cellulose filters, ammonium-formate washing and drying in a moisture analyser at 120 °C. The selected concentration outcomes are dry weight, not OD readings or downstream concentrated paste. Pilot growth is assessed daily by both OD and dry weight. The source reports triplicate experiments, and figure captions describe SD from three replicates; no numeric SD is reconstructed for the prose range or pilot values.",
+            "locator": "Section 2.3 and Section 2.6 closing sentences, p. 2; Section 2.8, p. 3; actual Figures 2 and 3 captions, pp. 4–5",
+            "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+          }
+        ],
+        "value": 2.3
+      },
+      "sampling_context": "12 days, first growth stage. Source reports n = 3 and graphical SD, but does not print a numeric SD attached to this prose concentration; no graph-based interval is reconstructed."
+    },
+    {
+      "measurement_id": "ctp4-2019-pilot-first-stage-volumetric-productivity",
+      "condition_id": "ctp4-2019-pilot-first-growth-stage",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "First-stage mean volumetric biomass productivity",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "0.17",
+        "qualifier": "REPORTED",
+        "unit": "g L−1 d−1",
+        "basis": "Source-reported mean volumetric biomass productivity during the first pilot growth stage. Units and stage are preserved; the exact rate equation, biomass baseline, averaging convention and numeric uncertainty are unreported and are not reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+            "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+            "claim": "The first pilot growth stage reaches early stationary phase at 12 days with biomass concentration 2.3 g L−1 dry weight. During that stage the source reports mean volumetric productivity 0.17 g L−1 d−1. The concentration is the observed dry-weight endpoint; productivity is retained as a source-reported calculated rate, not recomputed from the concentration and time. The exact productivity equation, baseline/interval convention and numeric uncertainties for these two prose values are not supplied.",
+            "locator": "Section 2.6, p. 2; Section 3.3, final paragraph on p. 4; actual Figure 3 biomass panel and caption, p. 5",
+            "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+            "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+            "claim": "Growth assessment includes optical density at 540 nm and dry-weight determination by filtration through 0.45-μm cellulose filters, ammonium-formate washing and drying in a moisture analyser at 120 °C. The selected concentration outcomes are dry weight, not OD readings or downstream concentrated paste. Pilot growth is assessed daily by both OD and dry weight. The source reports triplicate experiments, and figure captions describe SD from three replicates; no numeric SD is reconstructed for the prose range or pilot values.",
+            "locator": "Section 2.3 and Section 2.6 closing sentences, p. 2; Section 2.8, p. 3; actual Figures 2 and 3 captions, pp. 4–5",
+            "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+          }
+        ],
+        "value": 0.17
+      },
+      "sampling_context": "First pilot growth stage ending at day 12, before the first harvest. This is a reported stage-mean rate, not an instantaneous rate or a newly divided concentration."
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "limitations": [
+    "The laboratory context explicitly groups three separate salinity treatments because the source reports one range across their final concentrations. Its bounds are not assigned to individual arms, interpreted as replicate uncertainty or treated as a mixed culture. On direct inspection, Figure 2A does not clearly reproduce both ends of the prose range in its plotted final means. The range is retained as the exact narrative report, with this qualitative prose-versus-figure discrepancy unresolved; no individual graphical value or replacement bound is estimated.",
+    "Both reactor quantities are source scale designations without explicit nominal-versus-working roles. No liquid fill, inoculum volume, component sum or unit conversion is inferred.",
+    "The laboratory observations are at 20 days across three salinities. Pilot outcomes concern the selected 10 g L−1 arm at day 12; source laboratory p > 0.05 does not establish cross-scale comparability or equivalence.",
+    "The pilot culture-temperature control and site-weather descriptions have different stated values and uncertain correspondence. Neither is silently relabeled as the other or used to infer matched thermal exposure.",
+    "The source provides replicate/SD descriptions for the plotted series but no numeric SD for the selected prose range or pilot values. The complete experimental-unit hierarchy and independent repeat count are not fully established.",
+    "The mean productivity is author-reported. Its exact formula, initial-biomass baseline, averaging interval convention and uncertainty are not reconstructed from concentration or duration.",
+    "Later cycle durations differ between Methods and Results, and Figure 3 has an 18-day caption alongside an axis through day 20. Only the explicitly stated first-stage day 12 is selected.",
+    "Sedimentation vessel volumes, transferred portions, removal percentages and concentrated-biomass values describe downstream material and are excluded from the retained cultivation quantities.",
+    "No external strain collection mapping, genomic equivalence, complete supplement/video assessment or independently read cited full method is claimed. Earlier CTP4 publications are not used as substitute evidence for these 2019 observations."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+      "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+      "claim": "All experiments in this paper use Tetraselmis sp. CTP4, reported as isolated from Ria Formosa, Portugal. The study explicitly follows laboratory salinity experiments with pilot cultivation. Its 2019 observations are distinct from the earlier 2018 industrial-scale study cited by the authors. No species epithet, external strain collection accession or equivalence with another strain is inferred.",
+      "locator": "Title and Abstract, p. 1; Sections 2.1 and 2.2, p. 2; Sections 3.1 and 3.3, pp. 3–4",
+      "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+      "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+      "claim": "The laboratory cultures use source-designated 5-L glass airlift reactors under approximately 25 °C, continuous light at 100 μmol photons m−2 s−1, filtered compressed air supplemented with CO2, and Guillard F2 medium. Three separate synthetic-seawater salinity arms use 5, 10 or 20 g L−1 sodium chloride and experiments are carried out in triplicate. The reactor designation does not explicitly state cultivated liquid fill, working volume or nominal vessel capacity. This record retains one explicitly grouped laboratory context for the source aggregate range; it does not combine cultures or assign the range bounds to individual salinities.",
+      "locator": "Section 2.2, p. 2; Section 3.1, p. 3; actual Figure 2A and caption, p. 4",
+      "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+      "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+      "claim": "After 20 days of laboratory cultivation, the Results describe final biomass dry weights across the three salinity arms as 1.2–1.5 g L−1. This is a reported range across treatment outcomes, not a numerical endpoint for the selected 10 g L−1 arm, a pooled-culture result or a confidence interval. Figure 2A plots the separate growth series without exact numerical endpoint labels; its caption identifies SD bars from three replicates. The author-reported p > 0.05 compares laboratory salinities, not laboratory versus pilot cultivation. On direct inspection, Figure 2A does not clearly reproduce both ends of the prose range in its plotted final means. The range is retained as the exact narrative report, with this qualitative prose-versus-figure discrepancy unresolved; no individual graphical value or replacement bound is estimated.",
+      "locator": "Section 3.1, p. 3; actual Figure 2A and complete caption, p. 4; Section 2.8, p. 3",
+      "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+      "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+      "claim": "Pilot cultivation uses source-designated 2.5-m³ outdoor tubular photobioreactors at 10 g L−1 salt, with n = 3. The source gives a pH-8 CO2 control, stated culture-temperature control at 25–30 °C and culture-flow setting. Its reactor designation does not explicitly identify working liquid volume or nominal capacity. The first growth stage lasts 12 days before the first harvest. Subsequent replacement portions and the separate 1-m³ sedimentation tank with 0.75-m³ working volume are not cultivation-fill measurements for this retained stage.",
+      "locator": "Sections 2.6 and 2.7, pp. 2–3; Section 3.3, pp. 4–5; actual Figure 3, p. 5",
+      "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+      "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+      "claim": "The first pilot growth stage reaches early stationary phase at 12 days with biomass concentration 2.3 g L−1 dry weight. During that stage the source reports mean volumetric productivity 0.17 g L−1 d−1. The concentration is the observed dry-weight endpoint; productivity is retained as a source-reported calculated rate, not recomputed from the concentration and time. The exact productivity equation, baseline/interval convention and numeric uncertainties for these two prose values are not supplied.",
+      "locator": "Section 2.6, p. 2; Section 3.3, final paragraph on p. 4; actual Figure 3 biomass panel and caption, p. 5",
+      "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+      "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+      "claim": "Growth assessment includes optical density at 540 nm and dry-weight determination by filtration through 0.45-μm cellulose filters, ammonium-formate washing and drying in a moisture analyser at 120 °C. The selected concentration outcomes are dry weight, not OD readings or downstream concentrated paste. Pilot growth is assessed daily by both OD and dry weight. The source reports triplicate experiments, and figure captions describe SD from three replicates; no numeric SD is reconstructed for the prose range or pilot values.",
+      "locator": "Section 2.3 and Section 2.6 closing sentences, p. 2; Section 2.8, p. 3; actual Figures 2 and 3 captions, pp. 4–5",
+      "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+      "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+      "claim": "The source explicitly describes the pilot experiment as following the laboratory study and selects the intermediate salinity for contamination control and reduced salt use. Laboratory salinities share a source-described similar growth pattern, but no matched-time laboratory-to-pilot biomass or productivity significance test is reported. The laboratory range covers three salinities at 20 days, while the selected pilot values concern 10 g L−1 at day 12. SCALE_CONTEXT preserves these related experiments without a cross-scale effect, ratio, equivalence or new comparison object.",
+      "locator": "Introduction closing paragraph, p. 2; Section 3.1, p. 3; Section 3.3, pp. 4–5",
+      "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+      "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+      "claim": "Methods state pilot culture-temperature control at 25–30 °C. Results describe a mean temperature near 16 °C with higher values near 23 °C on days 4–6, while Figure 3 identifies weather registered on site. Culture-control settings and site-weather observations are not silently equated; the relationship of those descriptions remains uncertain. For later excluded growth stages, Methods says an additional four days and Results says five, while the Figure 3 caption says 18 days and the plotted axis extends to day 20. These later clock descriptions are not used to alter the explicitly reported first-stage day 12.",
+      "locator": "Section 2.6, p. 2; Section 3.3, pp. 4–5; actual Figure 3 axes and caption, p. 5",
+      "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.heliyon.2019.e01553",
+      "title": "Trovão et al. (2019). Growth performance, biochemical composition and sedimentation velocity of Tetraselmis sp. CTP4 under different salinities using low-cost lab- and pilot-scale systems",
+      "claim": "The article-specific first page states copyright 2019 The Authors, publication by Elsevier and the CC BY-NC-ND 4.0 licence. The source is the published Heliyon article e01553; separately cited prior papers and uninspected supplementary video are not assigned this licence by inference.",
+      "locator": "Publisher PDF first-page title, DOI and copyright/licence footer, p. 1",
+      "source_license": "CC BY-NC-ND 4.0; article-specific first-page copyright and licence notice"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "No collection accession or taxonomic species assignment is reported for CTP4 in the retained source."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "ctp4-2019-laboratory-salinity-cohort",
+      "reason": "Actual liquid fill, working volume, initial medium and inoculum amounts for each laboratory culture are not explicitly reported."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "ctp4-2019-pilot-first-growth-stage",
+      "reason": "Nominal versus working role of 2.5 m³ and actual fill at the selected pilot sampling time are unresolved."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Exact laboratory per-arm endpoint values and pilot numerical uncertainties require original numerical data; the reported rate calculation convention is unspecified."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Matched salinity, clock, medium history, environment and independent replicate structure across the selected scales are not established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource mapping was established."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T16:51:17Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Curate CTP4 2019 laboratory and pilot biomass context",
+      "history_file": "history/records/tetraselmis-sp-ctp4-salinity2019-biomass-scale-context/2026-12-13T165117Z-codex-researcher-ae6dc3.yaml"
+    }
+  ]
+}

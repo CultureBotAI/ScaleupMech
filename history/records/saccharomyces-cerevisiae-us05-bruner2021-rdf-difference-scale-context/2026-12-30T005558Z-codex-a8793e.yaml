@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-us05-bruner2021-rdf-difference-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-us05-bruner2021-rdf-difference-scale-context"
+  },
+  "session": {
+    "id": "2026-12-30T005558Z-codex-a8793e",
+    "timestamp": "2026-12-30T00:55:58Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "Codex",
+        "model": "gpt-rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate US-05 propagation and pilot/bench dry-hop evidence",
+      "details": "Preserve both reported RDF differences and prior source-scope corrections; add shared seed propagation, medium context, strain-specific treatment statistics and inspected supplier supplement without inferring missing culture volumes. Independent scientific review: 20261230T004903Z-bruner2021-us05-complete-successor-independent."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/nephroselmis-sp-kge8-biomass-productivity-scale-transfer.yaml",
+    "slug": "nephroselmis-sp-kge8-biomass-productivity-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-27T070822Z-gpt-rosalind-codex-root-423bc5",
+    "timestamp": "2026-12-27T07:08:22Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete Park2019 KGE8 cultivation results",
+      "details": "Preserve source-reported Nephroselmis sp. KGE8 identity, laboratory and pilot rates, stage-specific first/second biomass concentrations, lipid and FAME results, gas composition and source conflicts. Distinguish vessel capacity from working fill, reported calculations from direct observations, and stage/harvest context from biological replication. No graph digitization, new ratios, inferred denominators or reconstructed clocks. Independent scientific review: 20261227T070449Z-park2019-kge8-qualitative-successor-independent."
+    }
+  ]
+}

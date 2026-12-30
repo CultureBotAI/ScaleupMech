@@ -1,0 +1,529 @@
+{
+  "id": "ScaleupMech:pseudomonas-putida-kt2440-dflag-sk4-rhamnolipid-scale-transfer",
+  "name": "Pseudomonas putida KT2440 Δflag SK4 rhamnolipid-mixture scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Actual cultivation of source strain KT2440 Δflag SK4 in 500-mL shake flasks and a 1.3-L nominal stirred-tank reactor with 1.0-L working volume. The source reports 1.1 g/L in the 24-h flask experiment and about 1.5 g/L at the end of the 10-h reactor batch. Its rhamnolipid definition includes a small HAA fraction. Different sampling times, phosphate-buffer descriptions, controls and foam recirculation limit a scale-only interpretation; the theoretical technical process used for LCA is excluded.",
+  "organism": {
+    "reported_name": "Pseudomonas putida",
+    "strain_label": "KT2440 Δflag SK4",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+        "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+        "claim": "Table 1 identifies P. putida KT2440 Δflag SK4, with ΔPP_4328-PP_4344 and ΔPP_4351-PP_4397, rhlAB integrated at attTn7 and the P14ffg promoter. The scale-up Results explicitly selects this strain. The nondeleted KT2440 SK4 and the separate inducible SK40 strain are not the selected production organism. The source-reported species and complete strain label are retained without a new taxonomic mapping or collection accession.",
+        "locator": "Table 1, P. putida strains used for biosurfactant production, KT2440 Δflag SK4 row; Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, first paragraph",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Chromosomally encoded rhamnolipid-mixture production on glucose with the source flagellar-deletion SK4 strain. The observed comparison is limited to the selected flask experiment and the actual reactor batch with foam return; no theoretical large-scale result or purified-product endpoint is substituted.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+        "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+        "claim": "Table 1 identifies P. putida KT2440 Δflag SK4, with ΔPP_4328-PP_4344 and ΔPP_4351-PP_4397, rhlAB integrated at attTn7 and the P14ffg promoter. The scale-up Results explicitly selects this strain. The nondeleted KT2440 SK4 and the separate inducible SK40 strain are not the selected production organism. The source-reported species and complete strain label are retained without a new taxonomic mapping or collection accession.",
+        "locator": "Table 1, P. putida strains used for biosurfactant production, KT2440 Δflag SK4 row; Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, first paragraph",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+        "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+        "claim": "Quantification starts with cell-free culture broth, followed by acetonitrile treatment, centrifugation and filtration, then reversed-phase chromatography with charged aerosol detection. The paper explicitly defines rhamnolipids as its natural product mixture containing mono-rhamnolipids plus a small fraction of the aglycon HAA. The retained concentration therefore does not denote purified mono-rhamnolipid alone, a downstream extract concentration or a whole-culture total mass.",
+        "locator": "Materials and Methods: Analytics / Quantification of Rhamnolipids, S2.SS5.SSS5, both paragraphs",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+        "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+        "claim": "The authors explicitly compare the reactor titer with the shake-flask experiment using the same flagellum-knockout strain, reporting a 38% higher concentration while cautioning that an exact comparison is difficult because of the lower Figure 6 titers. The 38% is an attributed source calculation, not a new calculation or a separate observed assay result. The selected samples occur at 24 h in the flask and at the end of the 10-h reactor batch. The source comparison does not isolate vessel scale from buffering, control, initial density, timing and foam-recirculation differences.",
+        "locator": "Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, fourth paragraph; Figure 6 and Figure 8 captions; Fermentation Methods; Supplement section 1.2",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+        "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+        "claim": "The LCA-related technical process is explicitly described as two theoretical process chains developed from laboratory results rather than an examined connected system. Its larger technical-scale fermentation and seed stages are excluded from observed cultivation conditions. The separate inducible-expression RAMOS cultures, parent strains, downstream recovery and other substrate scenarios are also outside this selected same-strain transfer.",
+        "locator": "Materials and Methods: Environmental Assessment of Rhamnolipid Production / Process Development; Results: Process Development for Subsequent LCA, first paragraph; selected strain/condition definitions in Table 1 and Figures 6 and 8",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "dflag-sk4-flask",
+      "name": "KT2440 Δflag SK4 24-h flask experiment",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual Figure 6 flask cultivation at 30°C, 300 rpm and 50 mm shaking diameter, with initial OD600 0.1 from a minimal-medium preculture. The selected sample is at 24 h. The stated 50 mL filling volume remains unclassified among initial, working and final volume roles; the separately described deep-well cultures are excluded.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "500",
+            "qualifier": "REPORTED",
+            "value": 500,
+            "unit": "mL",
+            "basis": "The shake-flask capacity specified in Figure 6, separate from its reported filling volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+                "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+                "claim": "Figure 6 specifies 500-mL shake flasks with 50 mL filling volume, Delft medium containing 10 g/L glucose, 300 rpm, a 50 mm shaking diameter and initial optical density 0.1, sampled after 24 h. The applicable Flask Cultivations method gives 30°C and OD600 0.1 from a minimal-medium preculture for SK4 knockout strains. The source calls 50 mL filling volume without separately declaring an initial-medium, working or final-broth role. The 1 mL deep-well alternative is not substituted for the Figure 6 flask experiment.",
+                "locator": "Materials and Methods: Cultivation Conditions / Flask Cultivations, S2.SS2.SSS3; Figure 6 caption; Results: Chassis Optimization by Decreasing the Metabolic and Energetic Burden of the Cell, second paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "mL",
+            "basis": "Source literal role is filling volume; the source does not separately label it initial medium, working, actual culture or final broth in this caption. No inoculum addition or volume conversion is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+                "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+                "claim": "Figure 6 specifies 500-mL shake flasks with 50 mL filling volume, Delft medium containing 10 g/L glucose, 300 rpm, a 50 mm shaking diameter and initial optical density 0.1, sampled after 24 h. The applicable Flask Cultivations method gives 30°C and OD600 0.1 from a minimal-medium preculture for SK4 knockout strains. The source calls 50 mL filling volume without separately declaring an initial-medium, working or final-broth role. The 1 mL deep-well alternative is not substituted for the Figure 6 flask experiment.",
+                "locator": "Materials and Methods: Cultivation Conditions / Flask Cultivations, S2.SS2.SSS3; Figure 6 caption; Results: Chassis Optimization by Decreasing the Metabolic and Energetic Burden of the Cell, second paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Figure 6 specifies Delft minimal medium with 10 g/L glucose. Supplement section 1.2 describes Delft with phosphate-buffer capacity increased 3-fold and lists 11.64 g/L K2HPO4, 4.89 g/L NaH2PO4, 2 g/L (NH4)2SO4, EDTA and mineral salts. The source does not separately restate a complete Figure 6 recipe; no identical phosphate formulation with the standard-buffered reactor is asserted.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+            "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+            "claim": "Figure 6 specifies 500-mL shake flasks with 50 mL filling volume, Delft medium containing 10 g/L glucose, 300 rpm, a 50 mm shaking diameter and initial optical density 0.1, sampled after 24 h. The applicable Flask Cultivations method gives 30°C and OD600 0.1 from a minimal-medium preculture for SK4 knockout strains. The source calls 50 mL filling volume without separately declaring an initial-medium, working or final-broth role. The 1 mL deep-well alternative is not substituted for the Figure 6 flask experiment.",
+            "locator": "Materials and Methods: Cultivation Conditions / Flask Cultivations, S2.SS2.SSS3; Figure 6 caption; Results: Chassis Optimization by Decreasing the Metabolic and Energetic Burden of the Cell, second paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7468518.1/Data_Sheet_1.PDF",
+            "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+            "claim": "Supplement section 1.2 describes the Delft mineral medium with standard phosphate buffer capacity increased 3-fold and lists 11.64 g/L K2HPO4, 4.89 g/L NaH2PO4 and 2 g/L (NH4)2SO4, together with EDTA and specified mineral salts. Main-text Figure 6 names Delft with 10 g/L glucose, while the reactor Methods explicitly specifies standard phosphate buffer concentrations. The source descriptions are retained separately; an identical phosphate recipe is not asserted and standard concentrations are not calculated by dividing the supplemented values.",
+            "locator": "Supplementary Material, section 1.2 Media, PDF page 2, paragraph beginning Adapted mineral salt medium; main-text Figure 6 caption and Fermentation Methods",
+            "source_license": "Article CC-BY-4.0; the associated supplement has no separate licence notice"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "Table 1 identifies P. putida KT2440 Δflag SK4, with ΔPP_4328-PP_4344 and ΔPP_4351-PP_4397, rhlAB integrated at attTn7 and the P14ffg promoter. The scale-up Results explicitly selects this strain. The nondeleted KT2440 SK4 and the separate inducible SK40 strain are not the selected production organism. The source-reported species and complete strain label are retained without a new taxonomic mapping or collection accession.",
+          "locator": "Table 1, P. putida strains used for biosurfactant production, KT2440 Δflag SK4 row; Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "Figure 6 specifies 500-mL shake flasks with 50 mL filling volume, Delft medium containing 10 g/L glucose, 300 rpm, a 50 mm shaking diameter and initial optical density 0.1, sampled after 24 h. The applicable Flask Cultivations method gives 30°C and OD600 0.1 from a minimal-medium preculture for SK4 knockout strains. The source calls 50 mL filling volume without separately declaring an initial-medium, working or final-broth role. The 1 mL deep-well alternative is not substituted for the Figure 6 flask experiment.",
+          "locator": "Materials and Methods: Cultivation Conditions / Flask Cultivations, S2.SS2.SSS3; Figure 6 caption; Results: Chassis Optimization by Decreasing the Metabolic and Energetic Burden of the Cell, second paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "The first Foam Recycling Results paragraph reports the highest flask titer as 1.1 g/L for the high-expression/lowered-intrinsic-burden experiment and explicitly selects KT2440 Δflag SK4 for scale-up. The preceding Chassis Optimization Results and Figure 6 identify Δflag as the highest-producing mutant in the 24-h experiment. The 1.1 g/L literal is taken from prose, not calculated from the separately stated 0.47 g/L parental value or 130% increase and not digitized from the bar height.",
+          "locator": "Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, first paragraph; Chassis Optimization by Decreasing the Metabolic and Energetic Burden of the Cell, second paragraph; Figure 6 caption and actual Δflag bar",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7468518.1/Data_Sheet_1.PDF",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "Supplement section 1.2 describes the Delft mineral medium with standard phosphate buffer capacity increased 3-fold and lists 11.64 g/L K2HPO4, 4.89 g/L NaH2PO4 and 2 g/L (NH4)2SO4, together with EDTA and specified mineral salts. Main-text Figure 6 names Delft with 10 g/L glucose, while the reactor Methods explicitly specifies standard phosphate buffer concentrations. The source descriptions are retained separately; an identical phosphate recipe is not asserted and standard concentrations are not calculated by dividing the supplemented values.",
+          "locator": "Supplementary Material, section 1.2 Media, PDF page 2, paragraph beginning Adapted mineral salt medium; main-text Figure 6 caption and Fermentation Methods",
+          "source_license": "Article CC-BY-4.0; the associated supplement has no separate licence notice"
+        },
+        {
+          "reference": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2020.00976/full",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "Actual Figure 6 shows the Δflag bar separately from WT and the PHA mutants, with visible capped error bars. Figure 8A displays separate reactor and foam product trajectories through 10 h, also with visible error bars. Both captions tie errors to biological duplicates without defining SD, SE or another statistic. Neither graphic is digitized and no numerical uncertainty is inferred for the prose titers.",
+          "locator": "Actual Figures 6 and 8A and their captions; publisher-linked NLM originals fbioe-08-00976-g006.jpg and fbioe-08-00976-g008.jpg",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "dflag-sk4-reactor",
+      "name": "KT2440 Δflag SK4 10-h reactor batch with foam return",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual BioFlo 120 stirred-tank batch, 30°C, controlled pH 7 ± 0.05, DO above 30%, 0.1 L/min (0.1 vvm) aeration and initial OD600 0.5. The reported agitation cascade is 300–1,200 rpm for 0–1 h and 500–1,200 rpm for 1–10 h. Foam recirculation begins one hour after inoculation. The selected endpoint is the end of the 10-h batch; the auxiliary foam collector is not added to cultivation working volume.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "1.3",
+            "qualifier": "REPORTED",
+            "value": 1.3,
+            "unit": "L",
+            "basis": "Explicit nominal volume of the cultivation reactor, not the foam collection bottle.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+                "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+                "claim": "The BioFlo 120 glass stirred-tank reactor has explicit nominal volume 1.3 L and working volume 1.0 L, with two Rushton turbines. Batch cultivation uses Delft medium with standard phosphate buffer concentrations, 10 g/L glucose, 30°C, controlled pH 7 ± 0.05, DO above 30%, airflow 0.1 L/min (0.1 vvm) and initial OD600 0.5. The agitation cascade is 300–1,200 rpm for 0–1 h and 500–1,200 rpm for 1–10 h. Collapsed foam is returned to the reactor, with recirculation started one hour after inoculation; the auxiliary foam collection bottle is not a separate cultivation scale or part of a summed working volume.",
+                "locator": "Materials and Methods: Cultivation Conditions / Fermentation, S2.SS2.SSS5, first and final paragraphs; Figure 8 caption; Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "1.0",
+            "qualifier": "REPORTED",
+            "value": 1.0,
+            "unit": "L",
+            "basis": "Explicit working volume in Fermentation Methods; no inoculum, auxiliary-collector or final-broth amount is added.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+                "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+                "claim": "The BioFlo 120 glass stirred-tank reactor has explicit nominal volume 1.3 L and working volume 1.0 L, with two Rushton turbines. Batch cultivation uses Delft medium with standard phosphate buffer concentrations, 10 g/L glucose, 30°C, controlled pH 7 ± 0.05, DO above 30%, airflow 0.1 L/min (0.1 vvm) and initial OD600 0.5. The agitation cascade is 300–1,200 rpm for 0–1 h and 500–1,200 rpm for 1–10 h. Collapsed foam is returned to the reactor, with recirculation started one hour after inoculation; the auxiliary foam collection bottle is not a separate cultivation scale or part of a summed working volume.",
+                "locator": "Materials and Methods: Cultivation Conditions / Fermentation, S2.SS2.SSS5, first and final paragraphs; Figure 8 caption; Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Delft medium with 10 g/L glucose as sole carbon source. Fermentation Methods explicitly states standard phosphate buffer concentrations, unlike the threefold-buffer Delft recipe printed in supplement section 1.2. Exact standard phosphate concentrations are not calculated from that recipe. Controlled pH is reported separately from medium composition.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+            "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+            "claim": "The BioFlo 120 glass stirred-tank reactor has explicit nominal volume 1.3 L and working volume 1.0 L, with two Rushton turbines. Batch cultivation uses Delft medium with standard phosphate buffer concentrations, 10 g/L glucose, 30°C, controlled pH 7 ± 0.05, DO above 30%, airflow 0.1 L/min (0.1 vvm) and initial OD600 0.5. The agitation cascade is 300–1,200 rpm for 0–1 h and 500–1,200 rpm for 1–10 h. Collapsed foam is returned to the reactor, with recirculation started one hour after inoculation; the auxiliary foam collection bottle is not a separate cultivation scale or part of a summed working volume.",
+            "locator": "Materials and Methods: Cultivation Conditions / Fermentation, S2.SS2.SSS5, first and final paragraphs; Figure 8 caption; Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7468518.1/Data_Sheet_1.PDF",
+            "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+            "claim": "Supplement section 1.2 describes the Delft mineral medium with standard phosphate buffer capacity increased 3-fold and lists 11.64 g/L K2HPO4, 4.89 g/L NaH2PO4 and 2 g/L (NH4)2SO4, together with EDTA and specified mineral salts. Main-text Figure 6 names Delft with 10 g/L glucose, while the reactor Methods explicitly specifies standard phosphate buffer concentrations. The source descriptions are retained separately; an identical phosphate recipe is not asserted and standard concentrations are not calculated by dividing the supplemented values.",
+            "locator": "Supplementary Material, section 1.2 Media, PDF page 2, paragraph beginning Adapted mineral salt medium; main-text Figure 6 caption and Fermentation Methods",
+            "source_license": "Article CC-BY-4.0; the associated supplement has no separate licence notice"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "Table 1 identifies P. putida KT2440 Δflag SK4, with ΔPP_4328-PP_4344 and ΔPP_4351-PP_4397, rhlAB integrated at attTn7 and the P14ffg promoter. The scale-up Results explicitly selects this strain. The nondeleted KT2440 SK4 and the separate inducible SK40 strain are not the selected production organism. The source-reported species and complete strain label are retained without a new taxonomic mapping or collection accession.",
+          "locator": "Table 1, P. putida strains used for biosurfactant production, KT2440 Δflag SK4 row; Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "The BioFlo 120 glass stirred-tank reactor has explicit nominal volume 1.3 L and working volume 1.0 L, with two Rushton turbines. Batch cultivation uses Delft medium with standard phosphate buffer concentrations, 10 g/L glucose, 30°C, controlled pH 7 ± 0.05, DO above 30%, airflow 0.1 L/min (0.1 vvm) and initial OD600 0.5. The agitation cascade is 300–1,200 rpm for 0–1 h and 500–1,200 rpm for 1–10 h. Collapsed foam is returned to the reactor, with recirculation started one hour after inoculation; the auxiliary foam collection bottle is not a separate cultivation scale or part of a summed working volume.",
+          "locator": "Materials and Methods: Cultivation Conditions / Fermentation, S2.SS2.SSS5, first and final paragraphs; Figure 8 caption; Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7468518.1/Data_Sheet_1.PDF",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "Supplement section 1.2 describes the Delft mineral medium with standard phosphate buffer capacity increased 3-fold and lists 11.64 g/L K2HPO4, 4.89 g/L NaH2PO4 and 2 g/L (NH4)2SO4, together with EDTA and specified mineral salts. Main-text Figure 6 names Delft with 10 g/L glucose, while the reactor Methods explicitly specifies standard phosphate buffer concentrations. The source descriptions are retained separately; an identical phosphate recipe is not asserted and standard concentrations are not calculated by dividing the supplemented values.",
+          "locator": "Supplementary Material, section 1.2 Media, PDF page 2, paragraph beginning Adapted mineral salt medium; main-text Figure 6 caption and Fermentation Methods",
+          "source_license": "Article CC-BY-4.0; the associated supplement has no separate licence notice"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "The scale-up Results reports about 1.5 g/L rhamnolipid at the end of the 10-h fermentation with KT2440 Δflag SK4. Figure 8A distinguishes reactor and foam concentrations; the selected endpoint is the reactor result, not a pooled reactor-plus-foam mass balance or foam-enriched concentration. The approximation in the prose is preserved. The experiment was performed in biological duplicates, and the figure caption attributes error bars to biological duplicates without specifying their statistic or a numerical uncertainty for the selected prose value.",
+          "locator": "Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, paragraphs beginning The batch fermentations and The fermentations were carried out; Figure 8A actual reactor/foam series and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2020.00976/full",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "Actual Figure 6 shows the Δflag bar separately from WT and the PHA mutants, with visible capped error bars. Figure 8A displays separate reactor and foam product trajectories through 10 h, also with visible error bars. Both captions tie errors to biological duplicates without defining SD, SE or another statistic. Neither graphic is digitized and no numerical uncertainty is inferred for the prose titers.",
+          "locator": "Actual Figures 6 and 8A and their captions; publisher-linked NLM originals fbioe-08-00976-g006.jpg and fbioe-08-00976-g008.jpg",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "flask-rhamnolipid-mixture",
+      "condition_id": "dflag-sk4-flask",
+      "endpoint": "TITER",
+      "name": "Rhamnolipid mixture concentration",
+      "quantity": {
+        "reported_value": "1.1",
+        "qualifier": "REPORTED",
+        "value": 1.1,
+        "unit": "g/L",
+        "basis": "Reported concentration in the flask culture sample, quantified from cell-free broth by chromatography with charged aerosol detection. The paper-defined product mixture contains mono-rhamnolipids and a small HAA fraction; this is not a purified-product concentration or a value back-calculated from the parent strain.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+            "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+            "claim": "The first Foam Recycling Results paragraph reports the highest flask titer as 1.1 g/L for the high-expression/lowered-intrinsic-burden experiment and explicitly selects KT2440 Δflag SK4 for scale-up. The preceding Chassis Optimization Results and Figure 6 identify Δflag as the highest-producing mutant in the 24-h experiment. The 1.1 g/L literal is taken from prose, not calculated from the separately stated 0.47 g/L parental value or 130% increase and not digitized from the bar height.",
+            "locator": "Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, first paragraph; Chassis Optimization by Decreasing the Metabolic and Energetic Burden of the Cell, second paragraph; Figure 6 caption and actual Δflag bar",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+            "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+            "claim": "Quantification starts with cell-free culture broth, followed by acetonitrile treatment, centrifugation and filtration, then reversed-phase chromatography with charged aerosol detection. The paper explicitly defines rhamnolipids as its natural product mixture containing mono-rhamnolipids plus a small fraction of the aglycon HAA. The retained concentration therefore does not denote purified mono-rhamnolipid alone, a downstream extract concentration or a whole-culture total mass.",
+            "locator": "Materials and Methods: Analytics / Quantification of Rhamnolipids, S2.SS5.SSS5, both paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2020.00976/full",
+            "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+            "claim": "Actual Figure 6 shows the Δflag bar separately from WT and the PHA mutants, with visible capped error bars. Figure 8A displays separate reactor and foam product trajectories through 10 h, also with visible error bars. Both captions tie errors to biological duplicates without defining SD, SE or another statistic. Neither graphic is digitized and no numerical uncertainty is inferred for the prose titers.",
+            "locator": "Actual Figures 6 and 8A and their captions; publisher-linked NLM originals fbioe-08-00976-g006.jpg and fbioe-08-00976-g008.jpg",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "The Figure 6 experiment is sampled after 24 h and its error bars are based on biological duplicates. Visible capped bars are present, but their statistic and a numeric uncertainty for the 1.1 g/L prose literal are not stated. No bar is digitized."
+    },
+    {
+      "measurement_id": "reactor-rhamnolipid-mixture",
+      "condition_id": "dflag-sk4-reactor",
+      "endpoint": "TITER",
+      "name": "Rhamnolipid mixture concentration",
+      "quantity": {
+        "reported_value": "about 1.5",
+        "qualifier": "APPROXIMATE",
+        "value": 1.5,
+        "unit": "g/L",
+        "basis": "Approximate source-reported concentration at the end of the reactor batch. Figure 8A separately identifies the reactor product series; foam concentration is not pooled with it. The common analytical definition includes mono-rhamnolipids plus a small HAA fraction.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+            "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+            "claim": "The scale-up Results reports about 1.5 g/L rhamnolipid at the end of the 10-h fermentation with KT2440 Δflag SK4. Figure 8A distinguishes reactor and foam concentrations; the selected endpoint is the reactor result, not a pooled reactor-plus-foam mass balance or foam-enriched concentration. The approximation in the prose is preserved. The experiment was performed in biological duplicates, and the figure caption attributes error bars to biological duplicates without specifying their statistic or a numerical uncertainty for the selected prose value.",
+            "locator": "Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, paragraphs beginning The batch fermentations and The fermentations were carried out; Figure 8A actual reactor/foam series and caption",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+            "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+            "claim": "Quantification starts with cell-free culture broth, followed by acetonitrile treatment, centrifugation and filtration, then reversed-phase chromatography with charged aerosol detection. The paper explicitly defines rhamnolipids as its natural product mixture containing mono-rhamnolipids plus a small fraction of the aglycon HAA. The retained concentration therefore does not denote purified mono-rhamnolipid alone, a downstream extract concentration or a whole-culture total mass.",
+            "locator": "Materials and Methods: Analytics / Quantification of Rhamnolipids, S2.SS5.SSS5, both paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2020.00976/full",
+            "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+            "claim": "Actual Figure 6 shows the Δflag bar separately from WT and the PHA mutants, with visible capped error bars. Figure 8A displays separate reactor and foam product trajectories through 10 h, also with visible error bars. Both captions tie errors to biological duplicates without defining SD, SE or another statistic. Neither graphic is digitized and no numerical uncertainty is inferred for the prose titers.",
+            "locator": "Actual Figures 6 and 8A and their captions; publisher-linked NLM originals fbioe-08-00976-g006.jpg and fbioe-08-00976-g008.jpg",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "End of the 10-h fermentation. Results and Figure 8 identify biological duplicates. The graphic shows error bars without a stated statistic; no numeric uncertainty is supplied alongside about 1.5 g/L and no graphical interval is digitized."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "flask-to-reactor-rhamnolipid",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "dflag-sk4-flask",
+        "dflag-sk4-reactor"
+      ],
+      "measurement_ids": [
+        "flask-rhamnolipid-mixture",
+        "reactor-rhamnolipid-mixture"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly compares the same KT2440 Δflag SK4 strain at flask and reactor scales and reports higher reactor concentration. Both use Delft with 10 g/L glucose and the same paper-defined mixture assay. Sampling differs (24 versus 10 h), and standard versus increased phosphate buffering, initial OD, control, mixing and foam return preclude assuming all other conditions matched. The authors themselves caution that an exact comparison is difficult; no between-scale significance test or isolated scale effect is established.",
+      "interpretation": "Retain the reported 1.1 g/L flask result and approximate 1.5 g/L reactor result without a new ratio. The source’s 38% increase is an attributed calculation in the comparison narrative, not a separate measured concentration or a curator calculation. Reported yield and space-time-yield statements are outside this selected titer pair.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "The first Foam Recycling Results paragraph reports the highest flask titer as 1.1 g/L for the high-expression/lowered-intrinsic-burden experiment and explicitly selects KT2440 Δflag SK4 for scale-up. The preceding Chassis Optimization Results and Figure 6 identify Δflag as the highest-producing mutant in the 24-h experiment. The 1.1 g/L literal is taken from prose, not calculated from the separately stated 0.47 g/L parental value or 130% increase and not digitized from the bar height.",
+          "locator": "Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, first paragraph; Chassis Optimization by Decreasing the Metabolic and Energetic Burden of the Cell, second paragraph; Figure 6 caption and actual Δflag bar",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "The scale-up Results reports about 1.5 g/L rhamnolipid at the end of the 10-h fermentation with KT2440 Δflag SK4. Figure 8A distinguishes reactor and foam concentrations; the selected endpoint is the reactor result, not a pooled reactor-plus-foam mass balance or foam-enriched concentration. The approximation in the prose is preserved. The experiment was performed in biological duplicates, and the figure caption attributes error bars to biological duplicates without specifying their statistic or a numerical uncertainty for the selected prose value.",
+          "locator": "Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, paragraphs beginning The batch fermentations and The fermentations were carried out; Figure 8A actual reactor/foam series and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "The authors explicitly compare the reactor titer with the shake-flask experiment using the same flagellum-knockout strain, reporting a 38% higher concentration while cautioning that an exact comparison is difficult because of the lower Figure 6 titers. The 38% is an attributed source calculation, not a new calculation or a separate observed assay result. The selected samples occur at 24 h in the flask and at the end of the 10-h reactor batch. The source comparison does not isolate vessel scale from buffering, control, initial density, timing and foam-recirculation differences.",
+          "locator": "Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, fourth paragraph; Figure 6 and Figure 8 captions; Fermentation Methods; Supplement section 1.2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "Quantification starts with cell-free culture broth, followed by acetonitrile treatment, centrifugation and filtration, then reversed-phase chromatography with charged aerosol detection. The paper explicitly defines rhamnolipids as its natural product mixture containing mono-rhamnolipids plus a small fraction of the aglycon HAA. The retained concentration therefore does not denote purified mono-rhamnolipid alone, a downstream extract concentration or a whole-culture total mass.",
+          "locator": "Materials and Methods: Analytics / Quantification of Rhamnolipids, S2.SS5.SSS5, both paragraphs",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7468518.1/Data_Sheet_1.PDF",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "Supplement section 1.2 describes the Delft mineral medium with standard phosphate buffer capacity increased 3-fold and lists 11.64 g/L K2HPO4, 4.89 g/L NaH2PO4 and 2 g/L (NH4)2SO4, together with EDTA and specified mineral salts. Main-text Figure 6 names Delft with 10 g/L glucose, while the reactor Methods explicitly specifies standard phosphate buffer concentrations. The source descriptions are retained separately; an identical phosphate recipe is not asserted and standard concentrations are not calculated by dividing the supplemented values.",
+          "locator": "Supplementary Material, section 1.2 Media, PDF page 2, paragraph beginning Adapted mineral salt medium; main-text Figure 6 caption and Fermentation Methods",
+          "source_license": "Article CC-BY-4.0; the associated supplement has no separate licence notice"
+        },
+        {
+          "reference": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2020.00976/full",
+          "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+          "claim": "Actual Figure 6 shows the Δflag bar separately from WT and the PHA mutants, with visible capped error bars. Figure 8A displays separate reactor and foam product trajectories through 10 h, also with visible error bars. Both captions tie errors to biological duplicates without defining SD, SE or another statistic. Neither graphic is digitized and no numerical uncertainty is inferred for the prose titers.",
+          "locator": "Actual Figures 6 and 8A and their captions; publisher-linked NLM originals fbioe-08-00976-g006.jpg and fbioe-08-00976-g008.jpg",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The 50 mL flask filling volume has no separately declared initial-medium, working or final-broth role in the selected caption. It remains REPORTED_VOLUME_UNSPECIFIED; no extra inoculum or volume sum is calculated.",
+    "The flask sample is at 24 h and the reactor result is at the end of a 10-h batch. They are not common-time observations or proof that production dynamics are equivalent.",
+    "The 1.1 g/L flask literal is from the scale-up Results summary, linked to the Figure 6 Δflag experiment; it is neither digitized nor calculated from the parental 0.47 g/L and relative increase. Other parent and inducible-strain values remain excluded.",
+    "The reactor prose says about 1.5 g/L. Its approximation is retained despite less-qualified summary wording elsewhere; neither reactor nor foam plot supplies a replacement exact value.",
+    "The paper-defined rhamnolipid product includes a small HAA fraction. No purified mono-rhamnolipid mass fraction or purity correction is available for the selected pair.",
+    "Both selected experiments use biological duplicates and visible graphical error bars. The relevant captions do not define SD, SE or another statistic, and no numerical uncertainty is given for the selected prose titers.",
+    "Supplement section 1.2 lists Delft with phosphate capacity increased 3-fold, whereas reactor Methods specifies standard phosphate concentrations. The complete flask-specific recipe and numeric standard reactor phosphate recipe are not independently restated here. No dividing, concentration repair or identical-medium assertion is made.",
+    "Initial density, mixing, aeration, control, sampling and foam return differ. The source-reported 38% increase remains an attributed calculation with its own comparison caveat; it is not evidence that scale alone caused the concentration difference.",
+    "Figure 8 separates reactor and foam phases. The reported reactor titer is not a total-product mass balance, foam-enriched sample or sum of auxiliary and cultivation volumes.",
+    "The larger technical-scale process in the environmental assessment is theoretical and was not examined as a connected cultivation system. Its modeled process and seed-stage volumes, downstream recovery and environmental metrics are not imported as observed scale-transfer evidence.",
+    "No verified PISCES resource mapping, process-equivalence assertion, flowsheet payload or economic conclusion is included."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+      "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+      "claim": "Table 1 identifies P. putida KT2440 Δflag SK4, with ΔPP_4328-PP_4344 and ΔPP_4351-PP_4397, rhlAB integrated at attTn7 and the P14ffg promoter. The scale-up Results explicitly selects this strain. The nondeleted KT2440 SK4 and the separate inducible SK40 strain are not the selected production organism. The source-reported species and complete strain label are retained without a new taxonomic mapping or collection accession.",
+      "locator": "Table 1, P. putida strains used for biosurfactant production, KT2440 Δflag SK4 row; Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+      "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+      "claim": "Figure 6 specifies 500-mL shake flasks with 50 mL filling volume, Delft medium containing 10 g/L glucose, 300 rpm, a 50 mm shaking diameter and initial optical density 0.1, sampled after 24 h. The applicable Flask Cultivations method gives 30°C and OD600 0.1 from a minimal-medium preculture for SK4 knockout strains. The source calls 50 mL filling volume without separately declaring an initial-medium, working or final-broth role. The 1 mL deep-well alternative is not substituted for the Figure 6 flask experiment.",
+      "locator": "Materials and Methods: Cultivation Conditions / Flask Cultivations, S2.SS2.SSS3; Figure 6 caption; Results: Chassis Optimization by Decreasing the Metabolic and Energetic Burden of the Cell, second paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+      "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+      "claim": "The BioFlo 120 glass stirred-tank reactor has explicit nominal volume 1.3 L and working volume 1.0 L, with two Rushton turbines. Batch cultivation uses Delft medium with standard phosphate buffer concentrations, 10 g/L glucose, 30°C, controlled pH 7 ± 0.05, DO above 30%, airflow 0.1 L/min (0.1 vvm) and initial OD600 0.5. The agitation cascade is 300–1,200 rpm for 0–1 h and 500–1,200 rpm for 1–10 h. Collapsed foam is returned to the reactor, with recirculation started one hour after inoculation; the auxiliary foam collection bottle is not a separate cultivation scale or part of a summed working volume.",
+      "locator": "Materials and Methods: Cultivation Conditions / Fermentation, S2.SS2.SSS5, first and final paragraphs; Figure 8 caption; Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7468518.1/Data_Sheet_1.PDF",
+      "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+      "claim": "Supplement section 1.2 describes the Delft mineral medium with standard phosphate buffer capacity increased 3-fold and lists 11.64 g/L K2HPO4, 4.89 g/L NaH2PO4 and 2 g/L (NH4)2SO4, together with EDTA and specified mineral salts. Main-text Figure 6 names Delft with 10 g/L glucose, while the reactor Methods explicitly specifies standard phosphate buffer concentrations. The source descriptions are retained separately; an identical phosphate recipe is not asserted and standard concentrations are not calculated by dividing the supplemented values.",
+      "locator": "Supplementary Material, section 1.2 Media, PDF page 2, paragraph beginning Adapted mineral salt medium; main-text Figure 6 caption and Fermentation Methods",
+      "source_license": "Article CC-BY-4.0; the associated supplement has no separate licence notice"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+      "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+      "claim": "Quantification starts with cell-free culture broth, followed by acetonitrile treatment, centrifugation and filtration, then reversed-phase chromatography with charged aerosol detection. The paper explicitly defines rhamnolipids as its natural product mixture containing mono-rhamnolipids plus a small fraction of the aglycon HAA. The retained concentration therefore does not denote purified mono-rhamnolipid alone, a downstream extract concentration or a whole-culture total mass.",
+      "locator": "Materials and Methods: Analytics / Quantification of Rhamnolipids, S2.SS5.SSS5, both paragraphs",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+      "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+      "claim": "The first Foam Recycling Results paragraph reports the highest flask titer as 1.1 g/L for the high-expression/lowered-intrinsic-burden experiment and explicitly selects KT2440 Δflag SK4 for scale-up. The preceding Chassis Optimization Results and Figure 6 identify Δflag as the highest-producing mutant in the 24-h experiment. The 1.1 g/L literal is taken from prose, not calculated from the separately stated 0.47 g/L parental value or 130% increase and not digitized from the bar height.",
+      "locator": "Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, first paragraph; Chassis Optimization by Decreasing the Metabolic and Energetic Burden of the Cell, second paragraph; Figure 6 caption and actual Δflag bar",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+      "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+      "claim": "The scale-up Results reports about 1.5 g/L rhamnolipid at the end of the 10-h fermentation with KT2440 Δflag SK4. Figure 8A distinguishes reactor and foam concentrations; the selected endpoint is the reactor result, not a pooled reactor-plus-foam mass balance or foam-enriched concentration. The approximation in the prose is preserved. The experiment was performed in biological duplicates, and the figure caption attributes error bars to biological duplicates without specifying their statistic or a numerical uncertainty for the selected prose value.",
+      "locator": "Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, paragraphs beginning The batch fermentations and The fermentations were carried out; Figure 8A actual reactor/foam series and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+      "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+      "claim": "The authors explicitly compare the reactor titer with the shake-flask experiment using the same flagellum-knockout strain, reporting a 38% higher concentration while cautioning that an exact comparison is difficult because of the lower Figure 6 titers. The 38% is an attributed source calculation, not a new calculation or a separate observed assay result. The selected samples occur at 24 h in the flask and at the end of the 10-h reactor batch. The source comparison does not isolate vessel scale from buffering, control, initial density, timing and foam-recirculation differences.",
+      "locator": "Results: Foam Recycling in a Bioreactor Setup Allows Efficient Rhamnolipid Production, fourth paragraph; Figure 6 and Figure 8 captions; Fermentation Methods; Supplement section 1.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2020.00976/full",
+      "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+      "claim": "Actual Figure 6 shows the Δflag bar separately from WT and the PHA mutants, with visible capped error bars. Figure 8A displays separate reactor and foam product trajectories through 10 h, also with visible error bars. Both captions tie errors to biological duplicates without defining SD, SE or another statistic. Neither graphic is digitized and no numerical uncertainty is inferred for the prose titers.",
+      "locator": "Actual Figures 6 and 8A and their captions; publisher-linked NLM originals fbioe-08-00976-g006.jpg and fbioe-08-00976-g008.jpg",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+      "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+      "claim": "The LCA-related technical process is explicitly described as two theoretical process chains developed from laboratory results rather than an examined connected system. Its larger technical-scale fermentation and seed stages are excluded from observed cultivation conditions. The separate inducible-expression RAMOS cultures, parent strains, downstream recovery and other substrate scenarios are also outside this selected same-strain transfer.",
+      "locator": "Materials and Methods: Environmental Assessment of Rhamnolipid Production / Process Development; Results: Process Development for Subsequent LCA, first paragraph; selected strain/condition definitions in Table 1 and Figures 6 and 8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00976",
+      "title": "Tiso et al. (2020). Integration of Genetic and Process Engineering for Optimized Rhamnolipid Production Using Pseudomonas putida",
+      "claim": "The article identifies DOI 10.3389/fbioe.2020.00976, Frontiers in Bioengineering and Biotechnology volume 8, article 976, published 20 August 2020. Article-specific permissions credit Tiso and coauthors and explicitly link the Creative Commons Attribution 4.0 licence. The associated six-page Supplementary Material is linked by the article and NLM metadata; it carries no separate licence notice in the inspected text.",
+      "locator": "Article bibliographic metadata and permissions block; Supplementary Material link; NLM PMC7468518.1 metadata and Supplementary Material pages 1–6",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "dflag-sk4-flask",
+      "reason": "The source calls 50 mL filling volume without separately declaring its role among initial medium, working volume and final broth. Absolute inoculum and final amounts are not supplied for the selected experiment."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "dflag-sk4-reactor",
+      "reason": "Nominal and working volumes are explicit; distinct absolute inoculum and final-broth volumes remain unestablished. Foam-collector capacity is not a cultivation volume."
+    },
+    {
+      "scope": "media",
+      "condition_id": "dflag-sk4-reactor",
+      "reason": "Fermentation Methods specifies standard phosphate concentrations but the linked Delft recipe prints threefold-buffer values. Numeric standard reactor phosphate concentrations are not inferred by division."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Numerical uncertainty and the error-bar statistic for the selected prose concentrations remain unreported in their passages. The approximate reactor value and product-mixture definition are retained; no purity or phase-total result is invented."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source directly compares the same strain but explicitly cautions about exact comparison. Different endpoint times, phosphate descriptions, initial density, control and foam return limit scale-only attribution; no matched-time or between-scale statistical equivalence is established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource mapping was established for this source."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T10:32:16Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Curate KT2440 deltaflag SK4 rhamnolipid scale transfer",
+      "history_file": "history/records/pseudomonas-putida-kt2440-dflag-sk4-rhamnolipid-scale-transfer/2026-12-13T103216Z-codex-discover-bacterial-8282bf.yaml"
+    }
+  ]
+}

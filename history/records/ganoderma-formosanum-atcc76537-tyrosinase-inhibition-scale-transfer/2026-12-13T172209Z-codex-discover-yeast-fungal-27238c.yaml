@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/ganoderma-formosanum-atcc76537-tyrosinase-inhibition-scale-transfer.yaml",
+    "slug": "ganoderma-formosanum-atcc76537-tyrosinase-inhibition-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T172209Z-codex-discover-yeast-fungal-27238c",
+    "timestamp": "2026-12-13T17:22:09Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate ATCC76537 functional-assay scale transfer",
+      "details": "Retain two actual cultures, three distinct volume roles and two source-calculated tyrosinase inhibition percentages with explicit source comparison. The day8 endpoint belongs to the ten-day carrier-concentration experiment, separate from repeated batches. Exactly25 private strings resolve issue49 while preserving all five numeric cores and unrelated leaves. Assay material, Kojic-acid normalization, unequal clocks and replicate gaps remain explicit. Fungal authored; bacterial independently reviewed initial and exact successor; root performs dry-run only."
+    }
+  ]
+}

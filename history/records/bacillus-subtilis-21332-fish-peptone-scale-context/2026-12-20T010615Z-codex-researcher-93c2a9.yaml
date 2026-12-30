@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/bacillus-subtilis-21332-fish-peptone-scale-context.yaml",
+    "slug": "bacillus-subtilis-21332-fish-peptone-scale-context"
+  },
+  "session": {
+    "id": "2026-12-20T010615Z-codex-researcher-93c2a9",
+    "timestamp": "2026-12-20T01:06:15Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Create Bacillus subtilis 21332 fish-peptone flask cultivation context",
+      "details": "Read the full sixteen-page Zhu2020 OA paper, all figures and tables, and the full Data Sheet 1 supplement. Preserve source strain 21332, its supported media and cultivation contexts, exact prose endpoints and explicit missing per-condition measurements. Separate nominal vessels and initial medium from final culture fill, trace stock from comprehensive-medium minerals, and broth activity from recovered-product properties. Retain the Methods/Figure 4 concentration discrepancy, cross-passage FL-maximum binding and control presentation limits where applicable. The qualitative EI24 statement is linked to its p.9 result and p.5 method. No new graph values, ratios, volume calculations, taxonomy mapping, ATCC prefix or scale-transfer conclusion. Preserve the source-reported qualitative inhibition above 30 g L−1 peptone for the N3-1P/21332 comprehensive-medium series, with its exact p.10 Results evidence and no inferred numerical decrease, significance or causal mechanism."
+    }
+  ]
+}

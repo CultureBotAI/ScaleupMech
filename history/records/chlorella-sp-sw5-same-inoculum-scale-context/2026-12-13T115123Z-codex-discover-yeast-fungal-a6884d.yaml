@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/chlorella-sp-sw5-same-inoculum-scale-context.yaml",
+    "slug": "chlorella-sp-sw5-same-inoculum-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T115123Z-codex-discover-yeast-fungal-a6884d",
+    "timestamp": "2026-12-13T11:51:23Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate SW5 same-inoculum growth and lipid scale context",
+      "details": "Preserve actual culture volumes, source-calculated growth rates and week-six lipid fractions. Keep within-scale statistics, nitrate stock-versus-medium ambiguity, unresolved rate windows and analytical sample masses distinct."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/chromochloris-zofingiensis-atcc30412-biomass-scale-transfer.yaml",
+    "slug": "chromochloris-zofingiensis-atcc30412-biomass-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-18T232750Z-codex-researcher-fd4e63",
+    "timestamp": "2026-12-18T23:27:50Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add reviewed ATCC30412 biomass scale-transfer evidence",
+      "details": "Chen et al.2022, DOI10.3389/fbioe.2022.834230. Preserve the reported Chromochloris zofingiensis ATCC30412 identity without a new taxonomy or strain-equivalence mapping. Actual seed, optimized7.5L bench and500L pilot fed-batch contexts remain separate. Retain250ml nominal flask and100ml initial medium,7.5L nominal vessel,3L explicit initial working volume,5L culture-volume upper operating bound and500L nominal pilot designation. Do not infer pilot fill, absolute inoculum, endpoint culture volume or final broth. Three dry-cell biomass concentrations retain source literals:160gL−1 bench comparator with no stated clock in pilot Results;221.3gL−1 separate bench maximum onDay12 in Discussion;182.3gL−1 pilot onDay9. Preserve source disagreement and Abstract duration versus explicit Results/Discussion day attribution. The source14% comparison refers only to160and182.3, without recomputation, matched-time inference or a verified cross-scale statistical test. Concentrations are not substrate-normalized yields. Triplicate measurements do not establish independent fermenter replication; scalar SDs remain unreported. Keep partial modified Endo medium information, literal nitrogen-to-carbon32:1 wording and pilot-control gaps. Separate optimization/induction, hormone, astaxanthin and lipid populations were reviewed and remain outside this explicitly biomass-transfer record. Their Day10/Day16 results do not supply the comparator clock. Current independent full scientific reading covers all13primary pages,7figures,2tables and the complete DataSheet1.docx supplement, including its two-panel figure and two tables. Source originals remain private/shared-library objects. The record final custody limitation describes original draft acquisition, before this later supplementary acquisition and review. Supplement official provider metadata,OOXML integrity andMD5 were verified; local import is durable andDrive publication remains pending. The source statesCCBY. Three genuine current scientific reports preserve F1day-attribution and F2six repeated seed-medium locator observations and actual resolutions; older ID-less reviews remain historical without invented canonical ancestry. All9whole quantities,6volumes,3measurements and1comparison retain accepted bytes. Current admission inspection rebinds exact unchanged scientific inputs after the unrelated H403 commit. No external PISCES resource or flowsheet/TEA content."
+    }
+  ]
+}

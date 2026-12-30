@@ -1,0 +1,760 @@
+{
+  "id": "ScaleupMech:aspergillus-oryzae-ag-gag-rola-xylanase-scale-context",
+  "name": "Aspergillus oryzae AGΔ-GAGΔ-ΔrolA XynF1 activity scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Actual cultivation of the source XynF1-overexpressing AGΔ-GAGΔ-ΔrolA strain in flask, 4-L and 200-L systems, retaining activity endpoints at 72, 120 and 160 h. Vessel designations, initial medium charges, initial working volume and inoculum remain distinct. Different medium, feeding, handling and replication preclude a matched scale-only comparison. The actual 3000-L arm and CFD results are excluded from the numeric activity comparison.",
+  "organism": {
+    "reported_name": "Aspergillus oryzae",
+    "strain_label": "AGΔ-GAGΔ-ΔrolA",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+        "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+        "claim": "The target is the XynF1-overexpressing Aspergillus oryzae AGΔ-GAGΔ-ΔrolA production strain. Section 2.2 describes its engineered background and production-strain naming, while Supplementary Table S1 explicitly distinguishes the target from WT, WT-ΔrolA and AGΔ-GAGΔ. A malformed control shorthand in section 2.2 is not silently repaired into a new target identity. No culture-collection accession or independent taxonomy mapping is assigned.",
+        "locator": "Section 2.2 Strains, first through third paragraphs (s2-2); Supplementary Table S1, target row; Figures 1, 2 and 4 legends",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13809584.1/DataSheet1.pdf",
+        "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+        "claim": "Supplementary Table S1 reports the AGΔ-GAGΔ-ΔrolA production strain genotype as ΔligD::sC, ΔadeA::ptrA, agsA::loxP, agsB::loxP, agsC::loxP, sphZugeZ::loxP, ΔrolA::adeA, PglaA142-xynF1::niaD. This literal source-row identity is not an independently reconstructed genome or a genotype assigned to the parent strain.",
+        "locator": "Supplementary Material, printed page 8, Table S1, AGΔ-GAGΔ-ΔrolA row",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "XynF1 activity from the engineered production strain across three actually cultivated scales. Within-scale parent/target contrasts, final recovered-volume calculations, biomass and wall-growth outcomes, and CFD predictions are outside the selected endpoint context.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+        "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+        "claim": "The target is the XynF1-overexpressing Aspergillus oryzae AGΔ-GAGΔ-ΔrolA production strain. Section 2.2 describes its engineered background and production-strain naming, while Supplementary Table S1 explicitly distinguishes the target from WT, WT-ΔrolA and AGΔ-GAGΔ. A malformed control shorthand in section 2.2 is not silently repaired into a new target identity. No culture-collection accession or independent taxonomy mapping is assigned.",
+        "locator": "Section 2.2 Strains, first through third paragraphs (s2-2); Supplementary Table S1, target row; Figures 1, 2 and 4 legends",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13809584.1/DataSheet1.pdf",
+        "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+        "claim": "Supplementary Table S1 reports the AGΔ-GAGΔ-ΔrolA production strain genotype as ΔligD::sC, ΔadeA::ptrA, agsA::loxP, agsB::loxP, agsC::loxP, sphZugeZ::loxP, ΔrolA::adeA, PglaA142-xynF1::niaD. This literal source-row identity is not an independently reconstructed genome or a genotype assigned to the parent strain.",
+        "locator": "Supplementary Material, printed page 8, Table S1, AGΔ-GAGΔ-ΔrolA row",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+        "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+        "claim": "The source reports the same target production strain in actual flask, laboratory and pilot cultures. Their selected activity endpoints occur at 72, 120 and 160 h and differ in basal medium, feed formulation and schedule, agitation/aeration, wall-growth handling and replication. No matched cross-scale comparison of these three absolute activities is established. The source relative improvements mainly compare target and parent strains within a scale. This record retains only scale context, not a new transfer ratio, equivalence test or causal scale effect.",
+        "locator": "Sections 2.1, 2.3 and 2.4; section 3.1 second and fifth paragraphs; section 3.3 second paragraph; Figures 1, 2 and 4 captions",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+        "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+        "claim": "Observed pilot initial working volumes are 120 L and 1800 L. Supplementary Table S3 gives different liquid volumes, 150 L and 2000 L, for the CFD models. Main Table 1 and Supplementary Tables S3–S4 are model conditions/results; Table S5 separately identifies limited measured-power validation and missing measurements. CFD liquid volumes, predicted hydrodynamics and model ratios are not substituted for actual culture volumes or activity observations.",
+        "locator": "Sections 2.3 and 2.7; primary Table 1; linked Supplementary Material, printed pages 10–12, Tables S3–S5",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+        "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+        "claim": "The target is actually cultivated at 3000 L, with source initial working volume 1800 L and separate 84-mL inoculum. Figure 4B shows that culture, and Results describes its activity profile qualitatively as similar to the target at 200 L. The inspected prose and tables do not provide an exact absolute xylanase-activity literal for the 3000-L condition. This actual larger culture is excluded from the selected quantitative comparison; no plotted endpoint is digitized and it is not reclassified as a simulation.",
+        "locator": "Section 2.3, fourth and fifth paragraphs; section 3.3, second paragraph; actual Figure 4B and caption",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "rola-flask-72h",
+      "name": "AGΔ-GAGΔ-ΔrolA Sakaguchi flask culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "A 500-mL flask contains 100 mL medium before the stated sampling/feeding programme. Culture is at 30°C for 72 h with rotational then reciprocating shaking at 125 rpm. Sampling and equal stated feed additions occur at 48 and 72 h, and wall growth is scraped and resuspended at 48 h. Final culture volume is not inferred.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "500",
+            "qualifier": "REPORTED",
+            "value": 500,
+            "unit": "mL",
+            "basis": "Reported Sakaguchi flask size.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+                "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+                "claim": "The source uses 500-mL Sakaguchi flasks containing 100 mL medium, with final inoculum concentration 5 × 10^5 conidia mL−1. Cultures are incubated at 30°C for 72 h, rotational agitation for 0–12 h and reciprocating agitation for 12–72 h, both 125 rpm. At 48 and 72 h, 10 mL is sampled and 10 mL feeding medium is then added; attached biomass is scraped and resuspended after the 48-h sampling. The 100-mL medium charge is not relabelled final working volume or combined with feed to calculate a broth total.",
+                "locator": "Section 2.3 Fermentation, first paragraph (s2-3)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "mL",
+            "basis": "Medium contained in the flask before the reported feed and sample sequence; not a final recovered working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+                "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+                "claim": "The source uses 500-mL Sakaguchi flasks containing 100 mL medium, with final inoculum concentration 5 × 10^5 conidia mL−1. Cultures are incubated at 30°C for 72 h, rotational agitation for 0–12 h and reciprocating agitation for 12–72 h, both 125 rpm. At 48 and 72 h, 10 mL is sampled and 10 mL feeding medium is then added; attached biomass is scraped and resuspended after the 48-h sampling. The 100-mL medium charge is not relabelled final working volume or combined with feed to calculate a broth total.",
+                "locator": "Section 2.3 Fermentation, first paragraph (s2-3)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source modified defined medium with glucose and inorganic nitrogen, distinct from reactor basal media. Flask feed is 25% glucose and 4% urea; section 2.1 gives the full recipe and common additives.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "The selected scales use different source media and feeds. Flask basal medium is a modified defined glucose/inorganic-nitrogen medium, with feed containing 25% glucose and 4% urea. Laboratory basal medium contains glucose, peptone, yeast extract and meat extract, with feed containing 30% glucose, 0.5% peptone and 0.5% meat extract. Pilot basal medium uses 2% glucose, 1.5% yeast extract and salts, with feed containing 50% glucose and 1.5% yeast extract. Section 2.1 separately gives complete recipes and common additives. These formulations are not combined into one matched medium.",
+            "locator": "Section 2.1 Medium, flask, laboratory, pilot and common-additive paragraphs (s2-1); section 2.3 Fermentation, first, second and fifth paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "The source uses 500-mL Sakaguchi flasks containing 100 mL medium, with final inoculum concentration 5 × 10^5 conidia mL−1. Cultures are incubated at 30°C for 72 h, rotational agitation for 0–12 h and reciprocating agitation for 12–72 h, both 125 rpm. At 48 and 72 h, 10 mL is sampled and 10 mL feeding medium is then added; attached biomass is scraped and resuspended after the 48-h sampling. The 100-mL medium charge is not relabelled final working volume or combined with feed to calculate a broth total.",
+            "locator": "Section 2.3 Fermentation, first paragraph (s2-3)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The target is the XynF1-overexpressing Aspergillus oryzae AGΔ-GAGΔ-ΔrolA production strain. Section 2.2 describes its engineered background and production-strain naming, while Supplementary Table S1 explicitly distinguishes the target from WT, WT-ΔrolA and AGΔ-GAGΔ. A malformed control shorthand in section 2.2 is not silently repaired into a new target identity. No culture-collection accession or independent taxonomy mapping is assigned.",
+          "locator": "Section 2.2 Strains, first through third paragraphs (s2-2); Supplementary Table S1, target row; Figures 1, 2 and 4 legends",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The source uses 500-mL Sakaguchi flasks containing 100 mL medium, with final inoculum concentration 5 × 10^5 conidia mL−1. Cultures are incubated at 30°C for 72 h, rotational agitation for 0–12 h and reciprocating agitation for 12–72 h, both 125 rpm. At 48 and 72 h, 10 mL is sampled and 10 mL feeding medium is then added; attached biomass is scraped and resuspended after the 48-h sampling. The 100-mL medium charge is not relabelled final working volume or combined with feed to calculate a broth total.",
+          "locator": "Section 2.3 Fermentation, first paragraph (s2-3)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The target AGΔ-GAGΔ-ΔrolA flask culture has source-reported xylanase activity 916.2 ± 33.6 U mL−1 at 72 h. The adjacent 805.4 ± 38.7 value belongs to AGΔ-GAGΔ. Actual Figure 1D distinguishes those strains and shows capped bars; the caption defines error bars as standard error of the mean of three replicates. The 14% statement is a within-scale strain contrast, not a cross-scale result.",
+          "locator": "Section 3.1 Reduced wall growth and increased enzyme production in RolA-deficient strains, second paragraph (s3-1); actual Figure 1D and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "For laboratory and pilot samples, section 2.4 describes filtration of aliquots through Miracloth and measurement of XynF1 activity in the filtrate by the cited Ishibashi et al. (2026) method. Figure captions call the endpoint culture supernatant; Figure 1D uses that label for the flask arm, whose fraction-preparation details are not separately restated in this passage. The record retains the source activity per mL, without treating it as protein mass, purified-enzyme recovery, whole-cell activity or a fermentation productivity rate. The current paper does not restate the complete assay unit definition; the cited DOI 10.1016/j.jbiosc.2025.10.011 was not read in full because verified access metadata identifies subscription-required full text.",
+          "locator": "Section 2.4, first paragraph (s2-4); Figure 1D, Figure 2E and Figure 4B captions; reference Ishibashi et al. (2026), B13",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "Figures 1 and 2 define standard error of the mean of three replicates for the retained flask and laboratory activity panels. Figure 2F–H uses separately worded shaded uncertainty, which is not imported into enzyme measurements. Pilot Figure 4 and Methods instead specify single independent fermentations and no statistical comparisons. The plotted between-strain tests at smaller scales do not establish significance between the selected scales.",
+          "locator": "Figure 1 caption; Figure 2 caption, panel-specific error descriptions; Figure 4 caption; section 2.3, fifth paragraph",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "rola-4l-120h",
+      "name": "AGΔ-GAGΔ-ΔrolA 4-L laboratory culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "A 4-L reactor contains 2.1 L medium. Culture is maintained at 30°C and pH 5.0, with 300 rpm for 0–24 h and 786 rpm thereafter, air 1.68 L min−1, and feed 4 mL L−1 h−1 from 24–120 h. The selected activity is at 120 h. The initial medium charge is separate from measured final liquid recovery; no volume is computed from feed and sample amounts.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "4",
+            "qualifier": "REPORTED",
+            "value": 4,
+            "unit": "L",
+            "basis": "Reported laboratory bioreactor size.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+                "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+                "claim": "The laboratory bioreactor is labelled 4 L and contains 2.1 L medium. It operates at 300 rpm for 0–24 h and 786 rpm thereafter, with aeration 1.68 L min−1, 30°C, and pH 5.0 controlled by 10% aqueous NH4. Feed is supplied at 4 mL L−1 h−1 from 24 to 120 h. The 2.1 L is the stated medium charge; final recovered culture volume is a separate measurement and is not inferred.",
+                "locator": "Section 2.3 Fermentation, second paragraph (s2-3); section 2.4 Quantification of mycelial dry weight, enzyme activity, wall growth, and working volume, second paragraph (s2-4)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "2.1",
+            "qualifier": "REPORTED",
+            "value": 2.1,
+            "unit": "L",
+            "basis": "The source says the reactor contains 2.1 L of medium before the feeding programme; this is not the plotted final working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+                "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+                "claim": "The laboratory bioreactor is labelled 4 L and contains 2.1 L medium. It operates at 300 rpm for 0–24 h and 786 rpm thereafter, with aeration 1.68 L min−1, 30°C, and pH 5.0 controlled by 10% aqueous NH4. Feed is supplied at 4 mL L−1 h−1 from 24 to 120 h. The 2.1 L is the stated medium charge; final recovered culture volume is a separate measurement and is not inferred.",
+                "locator": "Section 2.3 Fermentation, second paragraph (s2-3); section 2.4 Quantification of mycelial dry weight, enzyme activity, wall growth, and working volume, second paragraph (s2-4)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source laboratory basal medium with glucose, peptone, yeast extract, meat extract and salts/buffer; feed has 30% glucose, 0.5% peptone and 0.5% meat extract. It is not equated with the flask or pilot medium.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "The selected scales use different source media and feeds. Flask basal medium is a modified defined glucose/inorganic-nitrogen medium, with feed containing 25% glucose and 4% urea. Laboratory basal medium contains glucose, peptone, yeast extract and meat extract, with feed containing 30% glucose, 0.5% peptone and 0.5% meat extract. Pilot basal medium uses 2% glucose, 1.5% yeast extract and salts, with feed containing 50% glucose and 1.5% yeast extract. Section 2.1 separately gives complete recipes and common additives. These formulations are not combined into one matched medium.",
+            "locator": "Section 2.1 Medium, flask, laboratory, pilot and common-additive paragraphs (s2-1); section 2.3 Fermentation, first, second and fifth paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "The laboratory bioreactor is labelled 4 L and contains 2.1 L medium. It operates at 300 rpm for 0–24 h and 786 rpm thereafter, with aeration 1.68 L min−1, 30°C, and pH 5.0 controlled by 10% aqueous NH4. Feed is supplied at 4 mL L−1 h−1 from 24 to 120 h. The 2.1 L is the stated medium charge; final recovered culture volume is a separate measurement and is not inferred.",
+            "locator": "Section 2.3 Fermentation, second paragraph (s2-3); section 2.4 Quantification of mycelial dry weight, enzyme activity, wall growth, and working volume, second paragraph (s2-4)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The target is the XynF1-overexpressing Aspergillus oryzae AGΔ-GAGΔ-ΔrolA production strain. Section 2.2 describes its engineered background and production-strain naming, while Supplementary Table S1 explicitly distinguishes the target from WT, WT-ΔrolA and AGΔ-GAGΔ. A malformed control shorthand in section 2.2 is not silently repaired into a new target identity. No culture-collection accession or independent taxonomy mapping is assigned.",
+          "locator": "Section 2.2 Strains, first through third paragraphs (s2-2); Supplementary Table S1, target row; Figures 1, 2 and 4 legends",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The laboratory bioreactor is labelled 4 L and contains 2.1 L medium. It operates at 300 rpm for 0–24 h and 786 rpm thereafter, with aeration 1.68 L min−1, 30°C, and pH 5.0 controlled by 10% aqueous NH4. Feed is supplied at 4 mL L−1 h−1 from 24 to 120 h. The 2.1 L is the stated medium charge; final recovered culture volume is a separate measurement and is not inferred.",
+          "locator": "Section 2.3 Fermentation, second paragraph (s2-3); section 2.4 Quantification of mycelial dry weight, enzyme activity, wall growth, and working volume, second paragraph (s2-4)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The target AGΔ-GAGΔ-ΔrolA laboratory-reactor culture reaches source-reported xylanase activity 10,111 U mL−1 at 120 h. The adjacent 7,090 value belongs to AGΔ-GAGΔ. Actual Figure 2E shows the selected target bar with uncertainty; its caption defines standard error of the mean among three replicates for panels B–E. The prose supplies no numerical uncertainty for 10,111, and no value is extracted from the plotted bar length.",
+          "locator": "Section 3.1, fifth paragraph (s3-1), opening xylanase-activity sentence; actual Figure 2E and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "For laboratory and pilot samples, section 2.4 describes filtration of aliquots through Miracloth and measurement of XynF1 activity in the filtrate by the cited Ishibashi et al. (2026) method. Figure captions call the endpoint culture supernatant; Figure 1D uses that label for the flask arm, whose fraction-preparation details are not separately restated in this passage. The record retains the source activity per mL, without treating it as protein mass, purified-enzyme recovery, whole-cell activity or a fermentation productivity rate. The current paper does not restate the complete assay unit definition; the cited DOI 10.1016/j.jbiosc.2025.10.011 was not read in full because verified access metadata identifies subscription-required full text.",
+          "locator": "Section 2.4, first paragraph (s2-4); Figure 1D, Figure 2E and Figure 4B captions; reference Ishibashi et al. (2026), B13",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "Figures 1 and 2 define standard error of the mean of three replicates for the retained flask and laboratory activity panels. Figure 2F–H uses separately worded shaded uncertainty, which is not imported into enzyme measurements. Pilot Figure 4 and Methods instead specify single independent fermentations and no statistical comparisons. The plotted between-strain tests at smaller scales do not establish significance between the selected scales.",
+          "locator": "Figure 1 caption; Figure 2 caption, panel-specific error descriptions; Figure 4 caption; section 2.3, fifth paragraph",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "rola-200l-160h",
+      "name": "AGΔ-GAGΔ-ΔrolA 200-L pilot culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "A 200-L single-use bioreactor has explicitly initial working volume 120 L and separately stated 40-mL inoculum. Culture is at 30°C for 160 h, with 250 rpm for 0–24 h and 390 rpm thereafter, air 96 L min−1, pH 5.0 using aqueous ammonia, and feed 2.5 mL L−1 h−1 during 24–144 h. One independent fermentation supplies the selected activity endpoint. No inoculum sum or CFD liquid volume replaces the reported starting working volume.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "200",
+            "qualifier": "REPORTED",
+            "value": 200,
+            "unit": "L",
+            "basis": "Source single-use bioreactor size designation.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+                "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+                "claim": "The target is actually cultivated in a 200-L single-use bioreactor with explicitly initial working volume 120 L and separately reported inoculum 40 mL, added to a final concentration of 5 × 10^4 conidia mL−1. Agitation is 250 rpm for 0–24 h and 390 rpm thereafter; ambient-air flow is 96 L min−1. Pilot operation is at 30°C for 160 h, with feed at 2.5 mL L−1 h−1 from 24 to 144 h and pH 5.0 controlled by 10% aqueous NH4 at 200 L. The initial working volume and inoculum are not summed into another working-volume value.",
+                "locator": "Section 2.3 Fermentation, third and fifth paragraphs (s2-3)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "120",
+            "qualifier": "REPORTED",
+            "value": 120,
+            "unit": "L",
+            "basis": "Explicit initial working volume of the actual 200-L culture. The initial timing is preserved; this is not a final broth amount or the CFD 150-L liquid volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+                "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+                "claim": "The target is actually cultivated in a 200-L single-use bioreactor with explicitly initial working volume 120 L and separately reported inoculum 40 mL, added to a final concentration of 5 × 10^4 conidia mL−1. Agitation is 250 rpm for 0–24 h and 390 rpm thereafter; ambient-air flow is 96 L min−1. Pilot operation is at 30°C for 160 h, with feed at 2.5 mL L−1 h−1 from 24 to 144 h and pH 5.0 controlled by 10% aqueous NH4 at 200 L. The initial working volume and inoculum are not summed into another working-volume value.",
+                "locator": "Section 2.3 Fermentation, third and fifth paragraphs (s2-3)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "40",
+            "qualifier": "REPORTED",
+            "value": 40,
+            "unit": "mL",
+            "basis": "Separately reported inoculum added to the pilot culture; not summed with working volume or treated as an additional cultivation scale.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+                "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+                "claim": "The target is actually cultivated in a 200-L single-use bioreactor with explicitly initial working volume 120 L and separately reported inoculum 40 mL, added to a final concentration of 5 × 10^4 conidia mL−1. Agitation is 250 rpm for 0–24 h and 390 rpm thereafter; ambient-air flow is 96 L min−1. Pilot operation is at 30°C for 160 h, with feed at 2.5 mL L−1 h−1 from 24 to 144 h and pH 5.0 controlled by 10% aqueous NH4 at 200 L. The initial working volume and inoculum are not summed into another working-volume value.",
+                "locator": "Section 2.3 Fermentation, third and fifth paragraphs (s2-3)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source pilot basal medium includes 2% glucose, 1.5% yeast extract and salts; pilot feed contains 50% glucose and 1.5% yeast extract. Its composition and feeding regime differ from the smaller cultures.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "The selected scales use different source media and feeds. Flask basal medium is a modified defined glucose/inorganic-nitrogen medium, with feed containing 25% glucose and 4% urea. Laboratory basal medium contains glucose, peptone, yeast extract and meat extract, with feed containing 30% glucose, 0.5% peptone and 0.5% meat extract. Pilot basal medium uses 2% glucose, 1.5% yeast extract and salts, with feed containing 50% glucose and 1.5% yeast extract. Section 2.1 separately gives complete recipes and common additives. These formulations are not combined into one matched medium.",
+            "locator": "Section 2.1 Medium, flask, laboratory, pilot and common-additive paragraphs (s2-1); section 2.3 Fermentation, first, second and fifth paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "The target is actually cultivated in a 200-L single-use bioreactor with explicitly initial working volume 120 L and separately reported inoculum 40 mL, added to a final concentration of 5 × 10^4 conidia mL−1. Agitation is 250 rpm for 0–24 h and 390 rpm thereafter; ambient-air flow is 96 L min−1. Pilot operation is at 30°C for 160 h, with feed at 2.5 mL L−1 h−1 from 24 to 144 h and pH 5.0 controlled by 10% aqueous NH4 at 200 L. The initial working volume and inoculum are not summed into another working-volume value.",
+            "locator": "Section 2.3 Fermentation, third and fifth paragraphs (s2-3)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The target is the XynF1-overexpressing Aspergillus oryzae AGΔ-GAGΔ-ΔrolA production strain. Section 2.2 describes its engineered background and production-strain naming, while Supplementary Table S1 explicitly distinguishes the target from WT, WT-ΔrolA and AGΔ-GAGΔ. A malformed control shorthand in section 2.2 is not silently repaired into a new target identity. No culture-collection accession or independent taxonomy mapping is assigned.",
+          "locator": "Section 2.2 Strains, first through third paragraphs (s2-2); Supplementary Table S1, target row; Figures 1, 2 and 4 legends",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The target is actually cultivated in a 200-L single-use bioreactor with explicitly initial working volume 120 L and separately reported inoculum 40 mL, added to a final concentration of 5 × 10^4 conidia mL−1. Agitation is 250 rpm for 0–24 h and 390 rpm thereafter; ambient-air flow is 96 L min−1. Pilot operation is at 30°C for 160 h, with feed at 2.5 mL L−1 h−1 from 24 to 144 h and pH 5.0 controlled by 10% aqueous NH4 at 200 L. The initial working volume and inoculum are not summed into another working-volume value.",
+          "locator": "Section 2.3 Fermentation, third and fifth paragraphs (s2-3)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The target AGΔ-GAGΔ-ΔrolA 200-L culture reaches source-reported xylanase activity 9,799 U mL−1 at 160 h. The adjacent 8,302 value belongs to AGΔ-GAGΔ. Figure 4B identifies the target 200-L series and the separate 3000-L series. Methods and caption state one independent fermentation experiment per pilot condition and no statistical comparisons. The selected target value carries no numeric uncertainty and its series has no visible error bars.",
+          "locator": "Section 3.3 Improved hydrodynamic properties of the AGΔ-GAGΔ-ΔrolA strain in pilot-scale fermentation, second paragraph (s3-3); actual Figure 4B and caption; section 2.3, fifth paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "For laboratory and pilot samples, section 2.4 describes filtration of aliquots through Miracloth and measurement of XynF1 activity in the filtrate by the cited Ishibashi et al. (2026) method. Figure captions call the endpoint culture supernatant; Figure 1D uses that label for the flask arm, whose fraction-preparation details are not separately restated in this passage. The record retains the source activity per mL, without treating it as protein mass, purified-enzyme recovery, whole-cell activity or a fermentation productivity rate. The current paper does not restate the complete assay unit definition; the cited DOI 10.1016/j.jbiosc.2025.10.011 was not read in full because verified access metadata identifies subscription-required full text.",
+          "locator": "Section 2.4, first paragraph (s2-4); Figure 1D, Figure 2E and Figure 4B captions; reference Ishibashi et al. (2026), B13",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "Figures 1 and 2 define standard error of the mean of three replicates for the retained flask and laboratory activity panels. Figure 2F–H uses separately worded shaded uncertainty, which is not imported into enzyme measurements. Pilot Figure 4 and Methods instead specify single independent fermentations and no statistical comparisons. The plotted between-strain tests at smaller scales do not establish significance between the selected scales.",
+          "locator": "Figure 1 caption; Figure 2 caption, panel-specific error descriptions; Figure 4 caption; section 2.3, fifth paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "Observed pilot initial working volumes are 120 L and 1800 L. Supplementary Table S3 gives different liquid volumes, 150 L and 2000 L, for the CFD models. Main Table 1 and Supplementary Tables S3–S4 are model conditions/results; Table S5 separately identifies limited measured-power validation and missing measurements. CFD liquid volumes, predicted hydrodynamics and model ratios are not substituted for actual culture volumes or activity observations.",
+          "locator": "Sections 2.3 and 2.7; primary Table 1; linked Supplementary Material, printed pages 10–12, Tables S3–S5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "xynf1-flask-72h",
+      "condition_id": "rola-flask-72h",
+      "endpoint": "OTHER",
+      "name": "XynF1 xylanase activity in culture liquid",
+      "quantity": {
+        "reported_value": "916.2 ± 33.6",
+        "qualifier": "REPORTED",
+        "value": 916.2,
+        "unit": "U mL−1",
+        "basis": "Source xylanase activity per mL. Figure 1D calls the material culture supernatant; exact flask fraction preparation and the referenced assay unit definition are not independently available here.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "The target AGΔ-GAGΔ-ΔrolA flask culture has source-reported xylanase activity 916.2 ± 33.6 U mL−1 at 72 h. The adjacent 805.4 ± 38.7 value belongs to AGΔ-GAGΔ. Actual Figure 1D distinguishes those strains and shows capped bars; the caption defines error bars as standard error of the mean of three replicates. The 14% statement is a within-scale strain contrast, not a cross-scale result.",
+            "locator": "Section 3.1 Reduced wall growth and increased enzyme production in RolA-deficient strains, second paragraph (s3-1); actual Figure 1D and caption",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "For laboratory and pilot samples, section 2.4 describes filtration of aliquots through Miracloth and measurement of XynF1 activity in the filtrate by the cited Ishibashi et al. (2026) method. Figure captions call the endpoint culture supernatant; Figure 1D uses that label for the flask arm, whose fraction-preparation details are not separately restated in this passage. The record retains the source activity per mL, without treating it as protein mass, purified-enzyme recovery, whole-cell activity or a fermentation productivity rate. The current paper does not restate the complete assay unit definition; the cited DOI 10.1016/j.jbiosc.2025.10.011 was not read in full because verified access metadata identifies subscription-required full text.",
+            "locator": "Section 2.4, first paragraph (s2-4); Figure 1D, Figure 2E and Figure 4B captions; reference Ishibashi et al. (2026), B13",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "Figures 1 and 2 define standard error of the mean of three replicates for the retained flask and laboratory activity panels. Figure 2F–H uses separately worded shaded uncertainty, which is not imported into enzyme measurements. Pilot Figure 4 and Methods instead specify single independent fermentations and no statistical comparisons. The plotted between-strain tests at smaller scales do not establish significance between the selected scales.",
+            "locator": "Figure 1 caption; Figure 2 caption, panel-specific error descriptions; Figure 4 caption; section 2.3, fifth paragraph",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "72 h; source flask value with its ±33.6 literal. Figure 1D shows capped bars and the caption defines standard error of mean of three replicates. The between-strain test is not a between-scale test."
+    },
+    {
+      "measurement_id": "xynf1-4l-120h",
+      "condition_id": "rola-4l-120h",
+      "endpoint": "OTHER",
+      "name": "XynF1 xylanase activity in culture liquid",
+      "quantity": {
+        "reported_value": "10,111",
+        "qualifier": "REPORTED",
+        "value": 10111,
+        "unit": "U mL−1",
+        "basis": "Source XynF1/xylanase activity per mL of the assayed liquid fraction; Methods uses filtrate after Miracloth filtration and Figure 2E calls it culture supernatant. No total activity or protein mass is inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "The target AGΔ-GAGΔ-ΔrolA laboratory-reactor culture reaches source-reported xylanase activity 10,111 U mL−1 at 120 h. The adjacent 7,090 value belongs to AGΔ-GAGΔ. Actual Figure 2E shows the selected target bar with uncertainty; its caption defines standard error of the mean among three replicates for panels B–E. The prose supplies no numerical uncertainty for 10,111, and no value is extracted from the plotted bar length.",
+            "locator": "Section 3.1, fifth paragraph (s3-1), opening xylanase-activity sentence; actual Figure 2E and caption",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "For laboratory and pilot samples, section 2.4 describes filtration of aliquots through Miracloth and measurement of XynF1 activity in the filtrate by the cited Ishibashi et al. (2026) method. Figure captions call the endpoint culture supernatant; Figure 1D uses that label for the flask arm, whose fraction-preparation details are not separately restated in this passage. The record retains the source activity per mL, without treating it as protein mass, purified-enzyme recovery, whole-cell activity or a fermentation productivity rate. The current paper does not restate the complete assay unit definition; the cited DOI 10.1016/j.jbiosc.2025.10.011 was not read in full because verified access metadata identifies subscription-required full text.",
+            "locator": "Section 2.4, first paragraph (s2-4); Figure 1D, Figure 2E and Figure 4B captions; reference Ishibashi et al. (2026), B13",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "Figures 1 and 2 define standard error of the mean of three replicates for the retained flask and laboratory activity panels. Figure 2F–H uses separately worded shaded uncertainty, which is not imported into enzyme measurements. Pilot Figure 4 and Methods instead specify single independent fermentations and no statistical comparisons. The plotted between-strain tests at smaller scales do not establish significance between the selected scales.",
+            "locator": "Figure 1 caption; Figure 2 caption, panel-specific error descriptions; Figure 4 caption; section 2.3, fifth paragraph",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "120 h; exact source-prose value. Figure 2E shows uncertainty defined as standard error of mean among three replicates, but the prose supplies no numeric uncertainty for this endpoint. No interval is read from the bar."
+    },
+    {
+      "measurement_id": "xynf1-200l-160h",
+      "condition_id": "rola-200l-160h",
+      "endpoint": "OTHER",
+      "name": "XynF1 xylanase activity in culture liquid",
+      "quantity": {
+        "reported_value": "9,799",
+        "qualifier": "REPORTED",
+        "value": 9799,
+        "unit": "U mL−1",
+        "basis": "Source XynF1/xylanase activity per mL of the assayed liquid fraction from the actual 200-L culture. Methods names filtrate and Figure 4B culture supernatant. CFD results and total recovered enzyme are excluded.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "The target AGΔ-GAGΔ-ΔrolA 200-L culture reaches source-reported xylanase activity 9,799 U mL−1 at 160 h. The adjacent 8,302 value belongs to AGΔ-GAGΔ. Figure 4B identifies the target 200-L series and the separate 3000-L series. Methods and caption state one independent fermentation experiment per pilot condition and no statistical comparisons. The selected target value carries no numeric uncertainty and its series has no visible error bars.",
+            "locator": "Section 3.3 Improved hydrodynamic properties of the AGΔ-GAGΔ-ΔrolA strain in pilot-scale fermentation, second paragraph (s3-3); actual Figure 4B and caption; section 2.3, fifth paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "For laboratory and pilot samples, section 2.4 describes filtration of aliquots through Miracloth and measurement of XynF1 activity in the filtrate by the cited Ishibashi et al. (2026) method. Figure captions call the endpoint culture supernatant; Figure 1D uses that label for the flask arm, whose fraction-preparation details are not separately restated in this passage. The record retains the source activity per mL, without treating it as protein mass, purified-enzyme recovery, whole-cell activity or a fermentation productivity rate. The current paper does not restate the complete assay unit definition; the cited DOI 10.1016/j.jbiosc.2025.10.011 was not read in full because verified access metadata identifies subscription-required full text.",
+            "locator": "Section 2.4, first paragraph (s2-4); Figure 1D, Figure 2E and Figure 4B captions; reference Ishibashi et al. (2026), B13",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+            "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+            "claim": "Figures 1 and 2 define standard error of the mean of three replicates for the retained flask and laboratory activity panels. Figure 2F–H uses separately worded shaded uncertainty, which is not imported into enzyme measurements. Pilot Figure 4 and Methods instead specify single independent fermentations and no statistical comparisons. The plotted between-strain tests at smaller scales do not establish significance between the selected scales.",
+            "locator": "Figure 1 caption; Figure 2 caption, panel-specific error descriptions; Figure 4 caption; section 2.3, fifth paragraph",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "160 h; single independent pilot fermentation per Methods and Figure 4. The selected series has no visible error bars and the source gives no numeric uncertainty or pilot statistical comparison."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "xynf1-three-scale-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "rola-flask-72h",
+        "rola-4l-120h",
+        "rola-200l-160h"
+      ],
+      "measurement_ids": [
+        "xynf1-flask-72h",
+        "xynf1-4l-120h",
+        "xynf1-200l-160h"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The same source-defined production strain is cultivated at three scales, but media, feeds, culture duration, mixing/aeration, wall-growth handling and replication change. The assay unit definition is externally referenced and unverified through OA access. Within-scale strain tests do not establish statistical or analytical equivalence between these selected endpoints.",
+      "interpretation": "Retain 916.2 ± 33.6 U mL−1 at 72 h, 10,111 U mL−1 at 120 h and 9,799 U mL−1 at 160 h as scale context. No difference, ratio, concentration conversion, recovered enzyme total, 3000-L digitized outcome or causal scale effect is derived.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The source reports the same target production strain in actual flask, laboratory and pilot cultures. Their selected activity endpoints occur at 72, 120 and 160 h and differ in basal medium, feed formulation and schedule, agitation/aeration, wall-growth handling and replication. No matched cross-scale comparison of these three absolute activities is established. The source relative improvements mainly compare target and parent strains within a scale. This record retains only scale context, not a new transfer ratio, equivalence test or causal scale effect.",
+          "locator": "Sections 2.1, 2.3 and 2.4; section 3.1 second and fifth paragraphs; section 3.3 second paragraph; Figures 1, 2 and 4 captions",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The target AGΔ-GAGΔ-ΔrolA flask culture has source-reported xylanase activity 916.2 ± 33.6 U mL−1 at 72 h. The adjacent 805.4 ± 38.7 value belongs to AGΔ-GAGΔ. Actual Figure 1D distinguishes those strains and shows capped bars; the caption defines error bars as standard error of the mean of three replicates. The 14% statement is a within-scale strain contrast, not a cross-scale result.",
+          "locator": "Section 3.1 Reduced wall growth and increased enzyme production in RolA-deficient strains, second paragraph (s3-1); actual Figure 1D and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The target AGΔ-GAGΔ-ΔrolA laboratory-reactor culture reaches source-reported xylanase activity 10,111 U mL−1 at 120 h. The adjacent 7,090 value belongs to AGΔ-GAGΔ. Actual Figure 2E shows the selected target bar with uncertainty; its caption defines standard error of the mean among three replicates for panels B–E. The prose supplies no numerical uncertainty for 10,111, and no value is extracted from the plotted bar length.",
+          "locator": "Section 3.1, fifth paragraph (s3-1), opening xylanase-activity sentence; actual Figure 2E and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The target AGΔ-GAGΔ-ΔrolA 200-L culture reaches source-reported xylanase activity 9,799 U mL−1 at 160 h. The adjacent 8,302 value belongs to AGΔ-GAGΔ. Figure 4B identifies the target 200-L series and the separate 3000-L series. Methods and caption state one independent fermentation experiment per pilot condition and no statistical comparisons. The selected target value carries no numeric uncertainty and its series has no visible error bars.",
+          "locator": "Section 3.3 Improved hydrodynamic properties of the AGΔ-GAGΔ-ΔrolA strain in pilot-scale fermentation, second paragraph (s3-3); actual Figure 4B and caption; section 2.3, fifth paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "For laboratory and pilot samples, section 2.4 describes filtration of aliquots through Miracloth and measurement of XynF1 activity in the filtrate by the cited Ishibashi et al. (2026) method. Figure captions call the endpoint culture supernatant; Figure 1D uses that label for the flask arm, whose fraction-preparation details are not separately restated in this passage. The record retains the source activity per mL, without treating it as protein mass, purified-enzyme recovery, whole-cell activity or a fermentation productivity rate. The current paper does not restate the complete assay unit definition; the cited DOI 10.1016/j.jbiosc.2025.10.011 was not read in full because verified access metadata identifies subscription-required full text.",
+          "locator": "Section 2.4, first paragraph (s2-4); Figure 1D, Figure 2E and Figure 4B captions; reference Ishibashi et al. (2026), B13",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "Figures 1 and 2 define standard error of the mean of three replicates for the retained flask and laboratory activity panels. Figure 2F–H uses separately worded shaded uncertainty, which is not imported into enzyme measurements. Pilot Figure 4 and Methods instead specify single independent fermentations and no statistical comparisons. The plotted between-strain tests at smaller scales do not establish significance between the selected scales.",
+          "locator": "Figure 1 caption; Figure 2 caption, panel-specific error descriptions; Figure 4 caption; section 2.3, fifth paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The selected scales use different source media and feeds. Flask basal medium is a modified defined glucose/inorganic-nitrogen medium, with feed containing 25% glucose and 4% urea. Laboratory basal medium contains glucose, peptone, yeast extract and meat extract, with feed containing 30% glucose, 0.5% peptone and 0.5% meat extract. Pilot basal medium uses 2% glucose, 1.5% yeast extract and salts, with feed containing 50% glucose and 1.5% yeast extract. Section 2.1 separately gives complete recipes and common additives. These formulations are not combined into one matched medium.",
+          "locator": "Section 2.1 Medium, flask, laboratory, pilot and common-additive paragraphs (s2-1); section 2.3 Fermentation, first, second and fifth paragraphs",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "Observed pilot initial working volumes are 120 L and 1800 L. Supplementary Table S3 gives different liquid volumes, 150 L and 2000 L, for the CFD models. Main Table 1 and Supplementary Tables S3–S4 are model conditions/results; Table S5 separately identifies limited measured-power validation and missing measurements. CFD liquid volumes, predicted hydrodynamics and model ratios are not substituted for actual culture volumes or activity observations.",
+          "locator": "Sections 2.3 and 2.7; primary Table 1; linked Supplementary Material, printed pages 10–12, Tables S3–S5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+          "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+          "claim": "The target is actually cultivated at 3000 L, with source initial working volume 1800 L and separate 84-mL inoculum. Figure 4B shows that culture, and Results describes its activity profile qualitatively as similar to the target at 200 L. The inspected prose and tables do not provide an exact absolute xylanase-activity literal for the 3000-L condition. This actual larger culture is excluded from the selected quantitative comparison; no plotted endpoint is digitized and it is not reclassified as a simulation.",
+          "locator": "Section 2.3, fourth and fifth paragraphs; section 3.3, second paragraph; actual Figure 4B and caption",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The exact target is the XynF1-overexpressing AGΔ-GAGΔ-ΔrolA production strain in Supplementary Table S1. WT and AGΔ-GAGΔ are distinct comparators. A malformed control shorthand in the main Methods is retained as a source-label limitation rather than repaired or used to rename the target.",
+    "The 500-mL, 4-L and 200-L values are vessel-size designations. The 100-mL and 2.1-L quantities are medium charges. The pilot 120 L is explicitly initial working volume, and 40 mL is a separate inoculum. Final recovered culture volumes are distinct source measurements; none is reconstructed from feeds, sampling, percentages or relative recovery statements.",
+    "Activities are selected at 72, 120 and 160 h. Media, feed formulations and rates, agitation, aeration, flask-wall scraping and replication differ. This supports scale context but not a matched scale-only transfer comparison, common-time rate or equivalence test.",
+    "The endpoint is XynF1/xylanase activity in reported U mL−1, not enzyme protein mass, biomass, total recovered units or volumetric fermentation productivity. Laboratory/pilot Methods names filtrate after Miracloth filtration; captions call it culture supernatant. The flask caption supplies that fraction label but exact flask processing is not independently restated.",
+    "The complete activity unit definition and assay conditions are referred to Ishibashi et al., DOI 10.1016/j.jbiosc.2025.10.011. Its public access metadata reports subscription-required/closed full text, which was not fetched. The unit is preserved as reported; no substrate-specific definition, assay equivalence or conversion is invented.",
+    "Flask and laboratory activity figures show capped error bars, defined as standard error of the mean of three replicates. The flask prose preserves ±33.6, whereas the selected laboratory prose prints no numeric uncertainty. Pilot activity comes from a single independent experiment, with no statistical comparison and no visible uncertainty bars. No interval is digitized.",
+    "The source relative improvements and plotted tests mainly compare strains within each scale. They do not establish statistical differences between these selected scale contexts. Source total enzyme activities multiply concentrations by recovered volume and are separate calculations, excluded here.",
+    "The 3000-L target culture is observed, with initial working volume 1800 L and separate 84-mL inoculum. Its activity profile is plotted, but an exact endpoint literal is not supplied in the inspected prose/tables. It is excluded from the quantitative pair/set without digitization or relabelling as simulation.",
+    "CFD liquid volumes 150 L and 2000 L are modeled conditions, distinct from actual initial working volumes 120 L and 1800 L. Main Table 1 and supplementary model outputs are excluded; limited power-consumption validation does not make all predictions observations.",
+    "The laboratory DO prose repeats the target strain label where a comparator appears intended. No corrected strain-specific DO timing or mechanistic cause is inferred. Figure 2 shaded uncertainty applies separately to its process-variable panels and is not reassigned to enzyme activity.",
+    "No source-file snapshot, verified PISCES resource, process/economic equivalence or industrial suitability claim is included. Article-specific CC BY 4.0 and literal source attribution are retained."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "The target is the XynF1-overexpressing Aspergillus oryzae AGΔ-GAGΔ-ΔrolA production strain. Section 2.2 describes its engineered background and production-strain naming, while Supplementary Table S1 explicitly distinguishes the target from WT, WT-ΔrolA and AGΔ-GAGΔ. A malformed control shorthand in section 2.2 is not silently repaired into a new target identity. No culture-collection accession or independent taxonomy mapping is assigned.",
+      "locator": "Section 2.2 Strains, first through third paragraphs (s2-2); Supplementary Table S1, target row; Figures 1, 2 and 4 legends",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13809584.1/DataSheet1.pdf",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "Supplementary Table S1 reports the AGΔ-GAGΔ-ΔrolA production strain genotype as ΔligD::sC, ΔadeA::ptrA, agsA::loxP, agsB::loxP, agsC::loxP, sphZugeZ::loxP, ΔrolA::adeA, PglaA142-xynF1::niaD. This literal source-row identity is not an independently reconstructed genome or a genotype assigned to the parent strain.",
+      "locator": "Supplementary Material, printed page 8, Table S1, AGΔ-GAGΔ-ΔrolA row",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "The source uses 500-mL Sakaguchi flasks containing 100 mL medium, with final inoculum concentration 5 × 10^5 conidia mL−1. Cultures are incubated at 30°C for 72 h, rotational agitation for 0–12 h and reciprocating agitation for 12–72 h, both 125 rpm. At 48 and 72 h, 10 mL is sampled and 10 mL feeding medium is then added; attached biomass is scraped and resuspended after the 48-h sampling. The 100-mL medium charge is not relabelled final working volume or combined with feed to calculate a broth total.",
+      "locator": "Section 2.3 Fermentation, first paragraph (s2-3)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "The laboratory bioreactor is labelled 4 L and contains 2.1 L medium. It operates at 300 rpm for 0–24 h and 786 rpm thereafter, with aeration 1.68 L min−1, 30°C, and pH 5.0 controlled by 10% aqueous NH4. Feed is supplied at 4 mL L−1 h−1 from 24 to 120 h. The 2.1 L is the stated medium charge; final recovered culture volume is a separate measurement and is not inferred.",
+      "locator": "Section 2.3 Fermentation, second paragraph (s2-3); section 2.4 Quantification of mycelial dry weight, enzyme activity, wall growth, and working volume, second paragraph (s2-4)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "The target is actually cultivated in a 200-L single-use bioreactor with explicitly initial working volume 120 L and separately reported inoculum 40 mL, added to a final concentration of 5 × 10^4 conidia mL−1. Agitation is 250 rpm for 0–24 h and 390 rpm thereafter; ambient-air flow is 96 L min−1. Pilot operation is at 30°C for 160 h, with feed at 2.5 mL L−1 h−1 from 24 to 144 h and pH 5.0 controlled by 10% aqueous NH4 at 200 L. The initial working volume and inoculum are not summed into another working-volume value.",
+      "locator": "Section 2.3 Fermentation, third and fifth paragraphs (s2-3)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "The selected scales use different source media and feeds. Flask basal medium is a modified defined glucose/inorganic-nitrogen medium, with feed containing 25% glucose and 4% urea. Laboratory basal medium contains glucose, peptone, yeast extract and meat extract, with feed containing 30% glucose, 0.5% peptone and 0.5% meat extract. Pilot basal medium uses 2% glucose, 1.5% yeast extract and salts, with feed containing 50% glucose and 1.5% yeast extract. Section 2.1 separately gives complete recipes and common additives. These formulations are not combined into one matched medium.",
+      "locator": "Section 2.1 Medium, flask, laboratory, pilot and common-additive paragraphs (s2-1); section 2.3 Fermentation, first, second and fifth paragraphs",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "For laboratory and pilot samples, section 2.4 describes filtration of aliquots through Miracloth and measurement of XynF1 activity in the filtrate by the cited Ishibashi et al. (2026) method. Figure captions call the endpoint culture supernatant; Figure 1D uses that label for the flask arm, whose fraction-preparation details are not separately restated in this passage. The record retains the source activity per mL, without treating it as protein mass, purified-enzyme recovery, whole-cell activity or a fermentation productivity rate. The current paper does not restate the complete assay unit definition; the cited DOI 10.1016/j.jbiosc.2025.10.011 was not read in full because verified access metadata identifies subscription-required full text.",
+      "locator": "Section 2.4, first paragraph (s2-4); Figure 1D, Figure 2E and Figure 4B captions; reference Ishibashi et al. (2026), B13",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "The target AGΔ-GAGΔ-ΔrolA flask culture has source-reported xylanase activity 916.2 ± 33.6 U mL−1 at 72 h. The adjacent 805.4 ± 38.7 value belongs to AGΔ-GAGΔ. Actual Figure 1D distinguishes those strains and shows capped bars; the caption defines error bars as standard error of the mean of three replicates. The 14% statement is a within-scale strain contrast, not a cross-scale result.",
+      "locator": "Section 3.1 Reduced wall growth and increased enzyme production in RolA-deficient strains, second paragraph (s3-1); actual Figure 1D and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "The target AGΔ-GAGΔ-ΔrolA laboratory-reactor culture reaches source-reported xylanase activity 10,111 U mL−1 at 120 h. The adjacent 7,090 value belongs to AGΔ-GAGΔ. Actual Figure 2E shows the selected target bar with uncertainty; its caption defines standard error of the mean among three replicates for panels B–E. The prose supplies no numerical uncertainty for 10,111, and no value is extracted from the plotted bar length.",
+      "locator": "Section 3.1, fifth paragraph (s3-1), opening xylanase-activity sentence; actual Figure 2E and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "The target AGΔ-GAGΔ-ΔrolA 200-L culture reaches source-reported xylanase activity 9,799 U mL−1 at 160 h. The adjacent 8,302 value belongs to AGΔ-GAGΔ. Figure 4B identifies the target 200-L series and the separate 3000-L series. Methods and caption state one independent fermentation experiment per pilot condition and no statistical comparisons. The selected target value carries no numeric uncertainty and its series has no visible error bars.",
+      "locator": "Section 3.3 Improved hydrodynamic properties of the AGΔ-GAGΔ-ΔrolA strain in pilot-scale fermentation, second paragraph (s3-3); actual Figure 4B and caption; section 2.3, fifth paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "Figures 1 and 2 define standard error of the mean of three replicates for the retained flask and laboratory activity panels. Figure 2F–H uses separately worded shaded uncertainty, which is not imported into enzyme measurements. Pilot Figure 4 and Methods instead specify single independent fermentations and no statistical comparisons. The plotted between-strain tests at smaller scales do not establish significance between the selected scales.",
+      "locator": "Figure 1 caption; Figure 2 caption, panel-specific error descriptions; Figure 4 caption; section 2.3, fifth paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "Observed pilot initial working volumes are 120 L and 1800 L. Supplementary Table S3 gives different liquid volumes, 150 L and 2000 L, for the CFD models. Main Table 1 and Supplementary Tables S3–S4 are model conditions/results; Table S5 separately identifies limited measured-power validation and missing measurements. CFD liquid volumes, predicted hydrodynamics and model ratios are not substituted for actual culture volumes or activity observations.",
+      "locator": "Sections 2.3 and 2.7; primary Table 1; linked Supplementary Material, printed pages 10–12, Tables S3–S5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "The target is actually cultivated at 3000 L, with source initial working volume 1800 L and separate 84-mL inoculum. Figure 4B shows that culture, and Results describes its activity profile qualitatively as similar to the target at 200 L. The inspected prose and tables do not provide an exact absolute xylanase-activity literal for the 3000-L condition. This actual larger culture is excluded from the selected quantitative comparison; no plotted endpoint is digitized and it is not reclassified as a simulation.",
+      "locator": "Section 2.3, fourth and fifth paragraphs; section 3.3, second paragraph; actual Figure 4B and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2026.1960867",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "The source reports the same target production strain in actual flask, laboratory and pilot cultures. Their selected activity endpoints occur at 72, 120 and 160 h and differ in basal medium, feed formulation and schedule, agitation/aeration, wall-growth handling and replication. No matched cross-scale comparison of these three absolute activities is established. The source relative improvements mainly compare target and parent strains within a scale. This record retains only scale context, not a new transfer ratio, equivalence test or causal scale effect.",
+      "locator": "Sections 2.1, 2.3 and 2.4; section 3.1 second and fifth paragraphs; section 3.3 second paragraph; Figures 1, 2 and 4 captions",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1960867/full",
+      "title": "Susukida et al. (2026). Improved recombinant protein production and scale-up fermentation of Aspergillus oryzae hyphal-dispersion hydrophobin-deficient strain",
+      "claim": "Primary article permissions attribute Susukida and coauthors, 2026, and explicitly link Creative Commons Attribution 4.0. The attached supplement is identified by the same title and authors; no separate contrary licence notice was found in its 12 text-read pages. No source snapshot or adapted figure is included in this record.",
+      "locator": "Primary article permissions; Supplementary Material title page",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "rola-flask-72h",
+      "reason": "Absolute inoculum and final recovered broth amounts are not established from the source medium charge, feeding programme or relative recovery; no calculations or graph digitization are performed."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "rola-4l-120h",
+      "reason": "Working and final broth quantities are not substituted for the 2.1-L medium charge; absolute inoculum and plotted final recovered amount remain unrepresented."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "rola-200l-160h",
+      "reason": "The 120-L quantity is explicitly initial working volume. Separate initial-medium and final broth amounts are not inferred from it or the 40-mL inoculum."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The externally cited assay unit definition is not available through the verified OA routes checked. Preserve U mL−1, distinct source fraction wording, missing numerical lab/pilot uncertainty and the changed replicate design."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Different basal medium, feed, duration, mixing/aeration and handling accompany the scale progression. The source within-scale strain contrasts do not establish matched statistical or causal comparability of these three endpoints."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES mapping was established for this selected fungal production context."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T11:42:56Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate AG-GAG-rolA xylanase activity scale context",
+      "history_file": "history/records/aspergillus-oryzae-ag-gag-rola-xylanase-scale-context/2026-12-13T114256Z-codex-discover-yeast-fungal-a1f3ba.yaml"
+    }
+  ]
+}

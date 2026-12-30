@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/gluconacetobacter-xylinus-dsm46604-cellulose-scale-context.yaml",
+    "slug": "gluconacetobacter-xylinus-dsm46604-cellulose-scale-context"
+  },
+  "session": {
+    "id": "2026-12-23T193434Z-gpt-rosalind-codex-root-280912",
+    "timestamp": "2026-12-23T19:34:34Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete Adnan2015 DSM46604 cultivation evidence",
+      "details": "Read all six primary text pages and visually inspect Figures1–4 and Table1 of Adnan2015, Gluconacetobacter xylinus DSM46604. Complete independent scientific review 20261223T192913Z-adnan2015-dsm46604-complete-independent passed with explicit source limitations and no confirmed findings after its own complete primary reading. Preserve nine cultivation conditions, sixteen measurements, nineteen volume observations and three explicit context-only reactor substrate comparisons. Retain source-reported organism and DSM46604 / DSM 46604 labels, the existing record and child IDs, stock versus seed stages, all five glycerol flask treatments, both reactor substrates and all fourteen Table1 values. Preserve each literal, unit, basis and timepoint. Keep the Methods 2 L working versus Results 2.5 L glycerol-medium conflict, collective high-glycerol titre, group pH range and Figure4/prose tension unresolved. Distinguish observed dry BC/biomass from source-reported carbon-consumed aggregates, yields and productivities with undefined denominators or intervals. No new arithmetic, digitization, inferred final fill, seed dose, taxonomy mapping, metabolic outcome or unreported fed-batch/continuous cultivation. Source original remains outside Git; existing cached access does not claim fresh transport, sharing or redistribution rights. CREATE records the selected identity’s first native history."
+    }
+  ]
+}

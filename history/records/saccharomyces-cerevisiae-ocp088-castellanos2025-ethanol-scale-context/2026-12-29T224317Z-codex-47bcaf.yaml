@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-ocp088-castellanos2025-ethanol-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-ocp088-castellanos2025-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T224317Z-codex-47bcaf",
+    "timestamp": "2026-12-29T22:43:17Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "Codex",
+        "model": "gpt-rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct OCP-088 source columns, PCA attribution and assay timing",
+      "details": "Address issues #177/#178/#179: distinguish all 42 Table S8 fresh/bottled columns and the descriptor-only footnote; separate laboratory/winery PCA and the Results/Figure 7 aroma-calculation descriptions at four repeated evidence objects; confine the three-week assay clock to 14 Table 3 primary-metabolite observations and leave 108 volatile/OAV assay times unreported. Preserve all 334 reported numeric cores, 30 nonnumeric cell gaps, six cultivation volumes, all fresh sample contexts and prior history. Source review and fresh-process source-sensitive controls retained. Independent resolving review: 20261229T224026Z-ocp088-castellanos2025-issues177-179-successor-independent."
+    }
+  ]
+}

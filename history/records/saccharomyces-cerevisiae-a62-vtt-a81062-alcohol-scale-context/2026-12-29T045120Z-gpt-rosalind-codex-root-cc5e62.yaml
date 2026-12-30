@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-a62-vtt-a81062-alcohol-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-a62-vtt-a81062-alcohol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T045120Z-gpt-rosalind-codex-root-cc5e62",
+    "timestamp": "2026-12-29T04:51:20Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete Nikulin2020 A62 fermentation evidence",
+      "details": "Retain three A62 production conditions, all main-table and supplementary aroma results, sourced qualitative flocculation, range statistics, distinct prose/table timings, source identity and unresolved volume/comparability limits. Resolve issue150 with complete local Results, table-note and sampling-time attribution. Independent review: 20261229T044344Z-a62-nikulin2020-locators-independent."
+    }
+  ]
+}

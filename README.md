@@ -1,6 +1,6 @@
 # ScaleupMech
 
-ScaleupMech curates organism- and strain-level evidence about transferring cultivation between scales: reported titer, rate and yield, oxygen transfer (OTR and kLa), scale-down models and media at scale. The [public project site](https://culturebotai.github.io/ScaleupMech/) links to the schema, review documentation and record directory. This scaffold contains no scientific seed records; reviewed records arrive in a separate PR.
+ScaleupMech curates organism- and strain-level evidence about transferring cultivation between scales: reported titer, rate and yield, oxygen transfer (OTR and kLa), scale-down models and media at scale. The [public project site](https://culturebotai.github.io/ScaleupMech/) links to the schema, review documentation and record directory. Scientific records live in `data/scale_transfers/`; their source limitations and independent structured reviews remain explicit.
 
 Each record preserves named experimental conditions, the source-reported biological identity, measurement units and denominator/basis, and explicit limitations. Nominal vessel volume, working volume, initial medium, inoculum and final broth are distinct observations. Reported measurements are kept separate from model predictions; experimental scale-down systems do not establish an observed manufacturing-scale transfer. Comparisons reference actual condition and measurement identifiers and preserve the source's comparability statement. Missing values, strain information and unsupported comparisons remain explicit gaps.
 
@@ -23,6 +23,8 @@ just check-vendored
 `just check` runs native lint, closed LinkML schema/data/history validation and tests. `just check-vendored` verifies canonical files against the immutable claw pin and requires access to their public upstream source. CI runs both on unconditional pull requests, pushes and merge groups. Its additional event-boundary step verifies immutable reviews against the actual GitHub event base, including earlier review ancestry on first branch pushes.
 
 Records live at `data/scale_transfers/<slug>.yaml`, with schema `src/scaleupmech/schema/scaleupmech.yaml`. Numeric fields must be finite; volumes must be positive. Quantity literals, units and bases are retained as reported, without new unit conversions, ratios or inferred missing results. These structural checks do not establish scientific truth.
+
+Check the draft’s prose for missing spaces before running the history helper. The preview and repository validator flag likely punctuation joins, a limited set of fused words, and joins between numerals and the curator words printed, approximately, chapter, cycle, temperature and roughly. The diagnostic identifies the record, field path and passage. Read that passage against the source before editing. Keep printed labels, values, units and source locations verbatim. The numeral rule excludes names and complete embedded JSON metadata, while still checking surrounding prose; these excluded fields need separate review. Run the preview again after correcting the draft. This limited vocabulary can miss other joins, so review the full prose as well.
 
 Prepare a complete draft outside the record inventory and author its canonical history through:
 

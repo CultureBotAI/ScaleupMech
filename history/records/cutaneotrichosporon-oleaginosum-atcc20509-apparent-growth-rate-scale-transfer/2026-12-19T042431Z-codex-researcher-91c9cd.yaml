@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/cutaneotrichosporon-oleaginosum-atcc20509-apparent-growth-rate-scale-transfer.yaml",
+    "slug": "cutaneotrichosporon-oleaginosum-atcc20509-apparent-growth-rate-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-19T042431Z-codex-researcher-91c9cd",
+    "timestamp": "2026-12-19T04:24:31Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add reviewed ATCC20509 cultivation-scale and composition evidence",
+      "details": "Schulz et al.2026, DOI10.3390/fermentation12030154; full22-page primary and both pages of the official TableS1/S2 supplement read independently. Preserve source Cutaneotrichosporon oleaginosum ATCC20509 and its already assigned stable ID; no inferred taxonomy crosswalk. Ten observed cultivation conditions distinguish four laboratory production runs, the initial transition batch and three sequential repeated batches, and two preparatory cultures. Eighteen volume observations preserve laboratory2.5L nominal versus1.2L working, transition19L nominal versus initial15L working, and250mL preculture vessels/50mL working/1mL second-preculture inoculum. Initial working fill is not assigned to later repeated cycles. All240 printed source result positions plus the explicit missing-protein category are represented. The195 measurements comprise22 source-calculated growth/yield/productivity results,53 assigned figure labels and120 assigned supplementary FAME cells. Fourteen feedstock positions,29 unassigned Adapted feeding analytical positions,2 no-growth entries and1 missing-protein entry remain actual scoped evidence. No ambiguous analytical category is assigned to either adapted run, physically pooled or turned into another culture. Preserve each reported literal, unit, basis and qualifier, source analyte spellings and printed zero. FAME proportions remain separate from cell-dry-biomass percentages; main-figure and supplementary summaries overlap material and are not independent replicates. Source apparent kinetics remain REPORTED_CALCULATION. Retain biological n=1 versus technical triplicate,24h sampling and unspecified calculation windows. No new conversion, ratio, total, graph-digitized value or physiological maximum is inferred. Preserve source conflicts in feeding schedule, plotted/caption durations, productivity prose and lipid ranges. Heuristic V(t) is dimensionless dilution context, not an observed volume or manufacturing-scale culture. Six source-scoped comparisons use actual condition and measurement IDs while retaining feedstock, media, inoculum, carryover, oxygen-control and sampling limitations. No statistical equivalence or isolated-volume causality is asserted. Genuine independent original035209 and successor041910 reviews retain immediate F1 ancestry; the major completeness finding is resolved only on these actual corrected bytes. Original3 measurements,6 volumes and first comparison remain exact. Primary CC-BY4.0 attribution retained; source snapshots remain outside Git and supplementary redistribution rights are not inferred from the primary licence. Official supplement was durably registered locally with Drive publication pending. No PISCES flowsheet or TEA payload. Native CREATE appends the actual AI-curator history to the exact independently accepted private scientific body."
+    }
+  ]
+}

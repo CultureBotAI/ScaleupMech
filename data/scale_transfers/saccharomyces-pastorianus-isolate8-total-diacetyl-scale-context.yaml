@@ -1,0 +1,491 @@
+{
+  "id": "ScaleupMech:saccharomyces-pastorianus-isolate8-total-diacetyl-scale-context",
+  "name": "Saccharomyces pastorianus Isolate 8 total-diacetyl reduction scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Two actual Isolate 8 wort-fermentation contexts retain four reported volume roles and three source-qualified reductions relative to A15 within each scale and time. Parent identity, total-diacetyl assay scope and differing replication remain explicit; no direct cross-scale concentration comparison is inferred.",
+  "organism": {
+    "reported_name": "Saccharomyces pastorianus",
+    "strain_label": "Isolate 8",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+        "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+        "claim": "The paper identifies Isolate 8 as an adapted variant of the lager yeast Saccharomyces pastorianus A15. A15 is the parent VTT A-63015; that collection identifier is not assigned to Isolate 8. The local Isolate 8 label is retained without an external collection accession or taxonomic mapping. Isolate 8 is one of the selected transfer-15 colonies used in the tall-tube screen and is the isolate subsequently tested in pilot G1 fermentations.",
+        "locator": "Title and Abstract; Materials and methods, Yeast and adaptation, pp. 1104–1105; Genome analysis, p. 1106; Results and Figures 2–3, pp. 1107–1108",
+        "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Tall-tube screening and experimental G1 pilot outcomes for the adapted Isolate 8. A15 parental controls define each percentage reference. The source measured and plotted absolute concentrations, whose numerical values are not transcribed here. The diacetyl axes print g l−1 in Figure 2 and mg l−1 in Figure 3; these differing units are retained without conversion, correction or an absolute cross-scale comparison. Other isolates, G0 propagation and genomic mechanisms remain outside this retained cohort.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+        "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+        "claim": "The paper identifies Isolate 8 as an adapted variant of the lager yeast Saccharomyces pastorianus A15. A15 is the parent VTT A-63015; that collection identifier is not assigned to Isolate 8. The local Isolate 8 label is retained without an external collection accession or taxonomic mapping. Isolate 8 is one of the selected transfer-15 colonies used in the tall-tube screen and is the isolate subsequently tested in pilot G1 fermentations.",
+        "locator": "Title and Abstract; Materials and methods, Yeast and adaptation, pp. 1104–1105; Genome analysis, p. 1106; Results and Figures 2–3, pp. 1107–1108",
+        "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+      },
+      {
+        "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+        "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+        "claim": "Experimental pilot G1 fermentations used 30 l of 15°P wort in 50-l-volume cylindroconical vessels. A preceding G0 propagation used the same reported wort and vessel amounts, but its purpose was to supply harvested yeast for G1. Only the G1 culture is retained for the measured pilot outcomes; G0 and upstream propagation flasks are not additional production-scale conditions or quantities.",
+        "locator": "Materials and methods, Fermentations, pilot G0/G1 paragraph, p. 1105; Results pilot paragraph and Figure 3, pp. 1107–1108",
+        "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+      },
+      {
+        "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+        "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+        "claim": "The Results describe pilot performance as consistent with previous screening results and confirm lower VDK production in the selected isolate. The three retained percentages compare Isolate 8 against A15 within their own scale and timepoint: 72 h in the screen, 4 days and 10 days in G1. They are not a matched-time direct comparison of Isolate 8 concentration across scales. SCALE_CONTEXT retains that source interpretation with no cross-scale comparison object, raw concentration inferred from a ratio or new effect-size calculation.",
+        "locator": "Results screening and pilot paragraphs, p. 1107; actual Figures 2–3 and captions, pp. 1107–1108; Abstract",
+        "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "gibson-isolate8-tall-tube-screen",
+      "name": "Isolate 8 tall-tube wort screen",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual Isolate 8 screening fermentation; A15 is the same-scale reference for the retained percentage, not the identity of this condition.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2,
+            "unit": "l",
+            "basis": "Internal volume of the tall-tube vessel, reported as vessel geometry; not an inferred working fill.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+                "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+                "claim": "The tall-tube Methods state that yeast slurry was added to 1.5 l of 15°P all-malt wort in vessels of 2 l internal volume. The Results screening paragraph instead says the strains inoculated 2 l of wort. Both statements remain attributed and unresolved; the Methods medium amount is not silently changed to the Results wording or to a calculated total fill. The vessel capacity and medium amount have distinct roles.",
+                "locator": "Materials and methods, Fermentations, tall-tube paragraph, p. 1105; Results opening paragraph on p. 1107; actual Figure 2 caption",
+                "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "1.5",
+            "qualifier": "REPORTED",
+            "value": 1.5,
+            "unit": "l",
+            "basis": "Methods wort amount to which yeast slurry was added. The Results instead calls the screening wort amount 2 l; this source conflict remains unresolved and no total culture volume is calculated.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+                "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+                "claim": "The tall-tube Methods state that yeast slurry was added to 1.5 l of 15°P all-malt wort in vessels of 2 l internal volume. The Results screening paragraph instead says the strains inoculated 2 l of wort. Both statements remain attributed and unresolved; the Methods medium amount is not silently changed to the Results wording or to a calculated total fill. The vessel capacity and medium amount have distinct roles.",
+                "locator": "Materials and methods, Fermentations, tall-tube paragraph, p. 1105; Results opening paragraph on p. 1107; actual Figure 2 caption",
+                "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "15°P all-malt wort, with source oxygenation, pitching and temperature settings. Upstream YP/maltose propagation is separate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+            "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+            "claim": "The selected tall-tube and G1 cultures used 15°P all-malt wort oxygenated to the stated 10 ppm, a pitching rate of 5 g fresh yeast l−1 and fermentation at 15 °C. The tall-tube screen used propagated yeast, while G1 used yeast harvested from G0 to represent re-pitching. These shared stated conditions do not establish identical inoculum physiology, realized mixing, sampling or a controlled volume-only contrast. Pitching mass and slurry percentage are not converted to an absolute inoculum volume.",
+            "locator": "Materials and methods, Fermentations, p. 1105; Results pilot discussion, p. 1107",
+            "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+          "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+          "claim": "The paper identifies Isolate 8 as an adapted variant of the lager yeast Saccharomyces pastorianus A15. A15 is the parent VTT A-63015; that collection identifier is not assigned to Isolate 8. The local Isolate 8 label is retained without an external collection accession or taxonomic mapping. Isolate 8 is one of the selected transfer-15 colonies used in the tall-tube screen and is the isolate subsequently tested in pilot G1 fermentations.",
+          "locator": "Title and Abstract; Materials and methods, Yeast and adaptation, pp. 1104–1105; Genome analysis, p. 1106; Results and Figures 2–3, pp. 1107–1108",
+          "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+          "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+          "claim": "The tall-tube Methods state that yeast slurry was added to 1.5 l of 15°P all-malt wort in vessels of 2 l internal volume. The Results screening paragraph instead says the strains inoculated 2 l of wort. Both statements remain attributed and unresolved; the Methods medium amount is not silently changed to the Results wording or to a calculated total fill. The vessel capacity and medium amount have distinct roles.",
+          "locator": "Materials and methods, Fermentations, tall-tube paragraph, p. 1105; Results opening paragraph on p. 1107; actual Figure 2 caption",
+          "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+          "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+          "claim": "The selected tall-tube and G1 cultures used 15°P all-malt wort oxygenated to the stated 10 ppm, a pitching rate of 5 g fresh yeast l−1 and fermentation at 15 °C. The tall-tube screen used propagated yeast, while G1 used yeast harvested from G0 to represent re-pitching. These shared stated conditions do not establish identical inoculum physiology, realized mixing, sampling or a controlled volume-only contrast. Pitching mass and slurry percentage are not converted to an absolute inoculum volume.",
+          "locator": "Materials and methods, Fermentations, p. 1105; Results pilot discussion, p. 1107",
+          "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+          "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+          "claim": "Samples were chilled and yeast removed by centrifugation before the selected chemical analysis. The source measures total diacetyl, including free diacetyl and its acetohydroxy-acid precursor form, using heating to 60 °C for 90 min followed by headspace gas chromatography and an internal standard. Heating converts precursor to vicinal diketones. The selected relative reductions therefore concern the source total-diacetyl assay, not free diacetyl alone or the separate 2,3-pentanedione result. The cited Analytica-EBC 9.10 full method was not independently inspected.",
+          "locator": "Materials and methods, Fermentations sampling paragraph and Wort and beer analyses, pp. 1105–1106; actual Figures 2–3 captions and axis labels, pp. 1107–1108",
+          "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+          "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+          "claim": "Figure 2 describes single fermentations and three technical VDK replicates with standard-deviation bars. Figure 3 describes means of two replicates with visible bars showing the range about the mean. The pilot caption does not further establish the biological or sampling hierarchy. Numeric uncertainty for the three reported relative reductions is not supplied; graphical absolute concentrations and intervals are not digitized, pooled or reassigned to percentages.",
+          "locator": "Actual Figure 2 caption, p. 1107; actual Figure 3 caption, p. 1108",
+          "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+        }
+      ]
+    },
+    {
+      "condition_id": "gibson-isolate8-g1-pilot",
+      "name": "Isolate 8 experimental G1 pilot fermentation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual G1 fermentation using re-pitched yeast after G0; its percentages use the G1 A15 parental reference. The G0 propagation is excluded as a retained outcome condition.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "l",
+            "basis": "Reported volume of the cylindroconical vessel used for G1; separate from its wort charge.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+                "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+                "claim": "Experimental pilot G1 fermentations used 30 l of 15°P wort in 50-l-volume cylindroconical vessels. A preceding G0 propagation used the same reported wort and vessel amounts, but its purpose was to supply harvested yeast for G1. Only the G1 culture is retained for the measured pilot outcomes; G0 and upstream propagation flasks are not additional production-scale conditions or quantities.",
+                "locator": "Materials and methods, Fermentations, pilot G0/G1 paragraph, p. 1105; Results pilot paragraph and Figure 3, pp. 1107–1108",
+                "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "30",
+            "qualifier": "REPORTED",
+            "value": 30,
+            "unit": "l",
+            "basis": "Reported G1 wort amount before pitching; not a calculated total liquid fill or terminal broth amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+                "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+                "claim": "Experimental pilot G1 fermentations used 30 l of 15°P wort in 50-l-volume cylindroconical vessels. A preceding G0 propagation used the same reported wort and vessel amounts, but its purpose was to supply harvested yeast for G1. Only the G1 culture is retained for the measured pilot outcomes; G0 and upstream propagation flasks are not additional production-scale conditions or quantities.",
+                "locator": "Materials and methods, Fermentations, pilot G0/G1 paragraph, p. 1105; Results pilot paragraph and Figure 3, pp. 1107–1108",
+                "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "15°P all-malt wort, aerated to the source 10 ppm dissolved oxygen, with source pitching and temperature settings. G0 supplies the re-pitched yeast.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+            "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+            "claim": "Experimental pilot G1 fermentations used 30 l of 15°P wort in 50-l-volume cylindroconical vessels. A preceding G0 propagation used the same reported wort and vessel amounts, but its purpose was to supply harvested yeast for G1. Only the G1 culture is retained for the measured pilot outcomes; G0 and upstream propagation flasks are not additional production-scale conditions or quantities.",
+            "locator": "Materials and methods, Fermentations, pilot G0/G1 paragraph, p. 1105; Results pilot paragraph and Figure 3, pp. 1107–1108",
+            "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+            "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+            "claim": "The selected tall-tube and G1 cultures used 15°P all-malt wort oxygenated to the stated 10 ppm, a pitching rate of 5 g fresh yeast l−1 and fermentation at 15 °C. The tall-tube screen used propagated yeast, while G1 used yeast harvested from G0 to represent re-pitching. These shared stated conditions do not establish identical inoculum physiology, realized mixing, sampling or a controlled volume-only contrast. Pitching mass and slurry percentage are not converted to an absolute inoculum volume.",
+            "locator": "Materials and methods, Fermentations, p. 1105; Results pilot discussion, p. 1107",
+            "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+          "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+          "claim": "The paper identifies Isolate 8 as an adapted variant of the lager yeast Saccharomyces pastorianus A15. A15 is the parent VTT A-63015; that collection identifier is not assigned to Isolate 8. The local Isolate 8 label is retained without an external collection accession or taxonomic mapping. Isolate 8 is one of the selected transfer-15 colonies used in the tall-tube screen and is the isolate subsequently tested in pilot G1 fermentations.",
+          "locator": "Title and Abstract; Materials and methods, Yeast and adaptation, pp. 1104–1105; Genome analysis, p. 1106; Results and Figures 2–3, pp. 1107–1108",
+          "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+          "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+          "claim": "Experimental pilot G1 fermentations used 30 l of 15°P wort in 50-l-volume cylindroconical vessels. A preceding G0 propagation used the same reported wort and vessel amounts, but its purpose was to supply harvested yeast for G1. Only the G1 culture is retained for the measured pilot outcomes; G0 and upstream propagation flasks are not additional production-scale conditions or quantities.",
+          "locator": "Materials and methods, Fermentations, pilot G0/G1 paragraph, p. 1105; Results pilot paragraph and Figure 3, pp. 1107–1108",
+          "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+          "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+          "claim": "The selected tall-tube and G1 cultures used 15°P all-malt wort oxygenated to the stated 10 ppm, a pitching rate of 5 g fresh yeast l−1 and fermentation at 15 °C. The tall-tube screen used propagated yeast, while G1 used yeast harvested from G0 to represent re-pitching. These shared stated conditions do not establish identical inoculum physiology, realized mixing, sampling or a controlled volume-only contrast. Pitching mass and slurry percentage are not converted to an absolute inoculum volume.",
+          "locator": "Materials and methods, Fermentations, p. 1105; Results pilot discussion, p. 1107",
+          "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+          "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+          "claim": "Samples were chilled and yeast removed by centrifugation before the selected chemical analysis. The source measures total diacetyl, including free diacetyl and its acetohydroxy-acid precursor form, using heating to 60 °C for 90 min followed by headspace gas chromatography and an internal standard. Heating converts precursor to vicinal diketones. The selected relative reductions therefore concern the source total-diacetyl assay, not free diacetyl alone or the separate 2,3-pentanedione result. The cited Analytica-EBC 9.10 full method was not independently inspected.",
+          "locator": "Materials and methods, Fermentations sampling paragraph and Wort and beer analyses, pp. 1105–1106; actual Figures 2–3 captions and axis labels, pp. 1107–1108",
+          "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+          "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+          "claim": "Figure 2 describes single fermentations and three technical VDK replicates with standard-deviation bars. Figure 3 describes means of two replicates with visible bars showing the range about the mean. The pilot caption does not further establish the biological or sampling hierarchy. Numeric uncertainty for the three reported relative reductions is not supplied; graphical absolute concentrations and intervals are not digitized, pooled or reassigned to percentages.",
+          "locator": "Actual Figure 2 caption, p. 1107; actual Figure 3 caption, p. 1108",
+          "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "gibson-isolate8-screen-72h-diacetyl-reduction",
+      "condition_id": "gibson-isolate8-tall-tube-screen",
+      "endpoint": "OTHER",
+      "name": "Total diacetyl reduction relative to A15",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "as much as 10%",
+        "qualifier": "AT_MOST",
+        "value": 10,
+        "unit": "%",
+        "basis": "Source-qualified reduction in total diacetyl in Isolate 8 relative to reference A15 at the screening time; A15 at the same scale/time is the reference denominator. Single fermentation with three technical VDK assays; no numeric uncertainty is reported for this percentage.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+            "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+            "claim": "Samples were chilled and yeast removed by centrifugation before the selected chemical analysis. The source measures total diacetyl, including free diacetyl and its acetohydroxy-acid precursor form, using heating to 60 °C for 90 min followed by headspace gas chromatography and an internal standard. Heating converts precursor to vicinal diketones. The selected relative reductions therefore concern the source total-diacetyl assay, not free diacetyl alone or the separate 2,3-pentanedione result. The cited Analytica-EBC 9.10 full method was not independently inspected.",
+            "locator": "Materials and methods, Fermentations sampling paragraph and Wort and beer analyses, pp. 1105–1106; actual Figures 2–3 captions and axis labels, pp. 1107–1108",
+            "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+            "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+            "claim": "For the screen sampled at 72 h, the Results say diacetyl was reduced by as much as 10%, giving Isolate 8 as the example relative to reference A15. This is retained as the source-qualified relative reduction, not a newly calculated percentage from Figure 2 bars or an absolute concentration. The adjacent 17% reduction refers to 2,3-pentanedione and is excluded. Methods describe the sampling time as expected to be close to peak VDK, without establishing a measured maximum.",
+            "locator": "Results, top-right paragraph beginning isolates were generally lower, p. 1107; actual Figure 2 and caption; Materials and methods, Fermentations, p. 1105",
+            "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+            "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+            "claim": "Figure 2 describes single fermentations and three technical VDK replicates with standard-deviation bars. Figure 3 describes means of two replicates with visible bars showing the range about the mean. The pilot caption does not further establish the biological or sampling hierarchy. Numeric uncertainty for the three reported relative reductions is not supplied; graphical absolute concentrations and intervals are not digitized, pooled or reassigned to percentages.",
+            "locator": "Actual Figure 2 caption, p. 1107; actual Figure 3 caption, p. 1108",
+            "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+          }
+        ]
+      },
+      "sampling_context": "72 h. Source relative strain comparison within this culture scale; the reference is A15, not the other scale. Near-peak sampling expectations are not measured-maxima claims."
+    },
+    {
+      "measurement_id": "gibson-isolate8-pilot-day4-diacetyl-reduction",
+      "condition_id": "gibson-isolate8-g1-pilot",
+      "endpoint": "OTHER",
+      "name": "Total diacetyl reduction relative to A15",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "45%",
+        "qualifier": "REPORTED",
+        "value": 45,
+        "unit": "%",
+        "basis": "Source-reported reduction in total diacetyl in Isolate 8 relative to A15 within G1 at 4 days. The A15 result at that same scale/time is the reference denominator. Author-attributed p < 0.01; no numeric uncertainty for the percentage is supplied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+            "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+            "claim": "Samples were chilled and yeast removed by centrifugation before the selected chemical analysis. The source measures total diacetyl, including free diacetyl and its acetohydroxy-acid precursor form, using heating to 60 °C for 90 min followed by headspace gas chromatography and an internal standard. Heating converts precursor to vicinal diketones. The selected relative reductions therefore concern the source total-diacetyl assay, not free diacetyl alone or the separate 2,3-pentanedione result. The cited Analytica-EBC 9.10 full method was not independently inspected.",
+            "locator": "Materials and methods, Fermentations sampling paragraph and Wort and beer analyses, pp. 1105–1106; actual Figures 2–3 captions and axis labels, pp. 1107–1108",
+            "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+            "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+            "claim": "For the 30-l-scale pilot, the Results report a 45% reduction in total diacetyl for Isolate 8 relative to A15 at 4 days. The stated p < 0.01 comes from an unpaired two-tailed Student t test. The selected percentage is the source-reported within-pilot strain contrast at that time; it is not an across-scale ratio, concentration or independently recalculated test.",
+            "locator": "Results, pilot paragraph beginning Performance of the reference strain, p. 1107; actual Figure 3 total-diacetyl panel and caption, p. 1108",
+            "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+            "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+            "claim": "Figure 2 describes single fermentations and three technical VDK replicates with standard-deviation bars. Figure 3 describes means of two replicates with visible bars showing the range about the mean. The pilot caption does not further establish the biological or sampling hierarchy. Numeric uncertainty for the three reported relative reductions is not supplied; graphical absolute concentrations and intervals are not digitized, pooled or reassigned to percentages.",
+            "locator": "Actual Figure 2 caption, p. 1107; actual Figure 3 caption, p. 1108",
+            "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+          }
+        ]
+      },
+      "sampling_context": "4 days. Source relative strain comparison within this culture scale; the reference is A15, not the other scale. Near-peak sampling expectations are not measured-maxima claims."
+    },
+    {
+      "measurement_id": "gibson-isolate8-pilot-day10-diacetyl-reduction",
+      "condition_id": "gibson-isolate8-g1-pilot",
+      "endpoint": "OTHER",
+      "name": "Total diacetyl reduction relative to A15",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "over 60%",
+        "qualifier": "GREATER_THAN",
+        "value": 60,
+        "unit": "%",
+        "basis": "Source-qualified reduction in total diacetyl in Isolate 8 relative to A15 within G1 at the end of primary fermentation. The A15 result at that same scale/time is the reference denominator. Author-attributed p < 0.01; no exact replacement percentage or numeric uncertainty is inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+            "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+            "claim": "Samples were chilled and yeast removed by centrifugation before the selected chemical analysis. The source measures total diacetyl, including free diacetyl and its acetohydroxy-acid precursor form, using heating to 60 °C for 90 min followed by headspace gas chromatography and an internal standard. Heating converts precursor to vicinal diketones. The selected relative reductions therefore concern the source total-diacetyl assay, not free diacetyl alone or the separate 2,3-pentanedione result. The cited Analytica-EBC 9.10 full method was not independently inspected.",
+            "locator": "Materials and methods, Fermentations sampling paragraph and Wort and beer analyses, pp. 1105–1106; actual Figures 2–3 captions and axis labels, pp. 1107–1108",
+            "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+            "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+            "claim": "At the end of pilot primary fermentation, the source reports total diacetyl over 60% lower in Isolate 8 than in A15, again with author-reported p < 0.01 from an unpaired two-tailed Student t test. The same paragraph identifies the terminal comparison as 10 days in its subsequent 2,3-pentanedione description, and Figure 3 ends at 240 h. The source 10-day wording is used directly; the hours are not converted to construct a timepoint. The greater-than qualification is preserved and the separate pentanedione percentages are excluded.",
+            "locator": "Abstract; Results pilot paragraph, p. 1107; actual Figure 3 and caption, p. 1108",
+            "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+            "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+            "claim": "Figure 2 describes single fermentations and three technical VDK replicates with standard-deviation bars. Figure 3 describes means of two replicates with visible bars showing the range about the mean. The pilot caption does not further establish the biological or sampling hierarchy. Numeric uncertainty for the three reported relative reductions is not supplied; graphical absolute concentrations and intervals are not digitized, pooled or reassigned to percentages.",
+            "locator": "Actual Figure 2 caption, p. 1107; actual Figure 3 caption, p. 1108",
+            "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+          }
+        ]
+      },
+      "sampling_context": "10 days, end of primary fermentation. Source relative strain comparison within this culture scale; the reference is A15, not the other scale. Near-peak sampling expectations are not measured-maxima claims."
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "limitations": [
+    "VTT A-63015 identifies parent A15 and is not assigned to Isolate 8. No external collection accession or complete genotype for Isolate 8 is established in this retained record.",
+    "Methods reports 1.5 l tall-tube wort, whereas the screening Results says 2 l wort. The 2 l vessel internal volume is a separate source statement; no correction, working fill or inoculum-volume arithmetic reconciles the conflict.",
+    "The 30 l wort and 50 l vessel quantities recur in G0 and G1. Only G1 is retained for pilot outcomes; upstream propagation or repeated vessel descriptions do not create another measured production condition.",
+    "Total diacetyl includes the precursor converted during analytical heating. The endpoint is not free diacetyl alone, and separate 2,3-pentanedione or other flavour outcomes are excluded.",
+    "The three percentages are author-reported within-scale relative strain contrasts with A15 as reference. Raw concentration values, a cross-scale ratio and an equivalence statement are not reconstructed.",
+    "As much as 10% remains an upper-qualified source statement and over 60% remains greater-than; neither is replaced by a value inferred from figure bar or point positions.",
+    "The tall-tube result is at 72 h, whereas the pilot results are at 4 and 10 days. Expected near-peak sampling does not establish measured peak times or matched endpoints.",
+    "Screening uses one fermentation and three technical VDK assays with SD, while the pilot caption gives two replicates and range about their mean without a complete experimental-unit hierarchy. These intervals are not assigned numerically to the reported percentages.",
+    "The pilot p < 0.01 labels are attributed to the authors unpaired two-tailed tests. Raw test inputs, percentage uncertainty and statistical comparisons across scales were not independently established.",
+    "The selected cultures use different yeast propagation histories and vessel geometries. Shared nominal wort, temperature and pitching targets do not isolate a scale effect.",
+    "The cited full analytical method, complete supplementary data, sequencing/variant analysis, external strain collection mapping and a new graphical digitization were not independently assessed."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+      "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+      "claim": "The paper identifies Isolate 8 as an adapted variant of the lager yeast Saccharomyces pastorianus A15. A15 is the parent VTT A-63015; that collection identifier is not assigned to Isolate 8. The local Isolate 8 label is retained without an external collection accession or taxonomic mapping. Isolate 8 is one of the selected transfer-15 colonies used in the tall-tube screen and is the isolate subsequently tested in pilot G1 fermentations.",
+      "locator": "Title and Abstract; Materials and methods, Yeast and adaptation, pp. 1104–1105; Genome analysis, p. 1106; Results and Figures 2–3, pp. 1107–1108",
+      "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+      "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+      "claim": "The tall-tube Methods state that yeast slurry was added to 1.5 l of 15°P all-malt wort in vessels of 2 l internal volume. The Results screening paragraph instead says the strains inoculated 2 l of wort. Both statements remain attributed and unresolved; the Methods medium amount is not silently changed to the Results wording or to a calculated total fill. The vessel capacity and medium amount have distinct roles.",
+      "locator": "Materials and methods, Fermentations, tall-tube paragraph, p. 1105; Results opening paragraph on p. 1107; actual Figure 2 caption",
+      "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+      "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+      "claim": "Experimental pilot G1 fermentations used 30 l of 15°P wort in 50-l-volume cylindroconical vessels. A preceding G0 propagation used the same reported wort and vessel amounts, but its purpose was to supply harvested yeast for G1. Only the G1 culture is retained for the measured pilot outcomes; G0 and upstream propagation flasks are not additional production-scale conditions or quantities.",
+      "locator": "Materials and methods, Fermentations, pilot G0/G1 paragraph, p. 1105; Results pilot paragraph and Figure 3, pp. 1107–1108",
+      "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+      "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+      "claim": "The selected tall-tube and G1 cultures used 15°P all-malt wort oxygenated to the stated 10 ppm, a pitching rate of 5 g fresh yeast l−1 and fermentation at 15 °C. The tall-tube screen used propagated yeast, while G1 used yeast harvested from G0 to represent re-pitching. These shared stated conditions do not establish identical inoculum physiology, realized mixing, sampling or a controlled volume-only contrast. Pitching mass and slurry percentage are not converted to an absolute inoculum volume.",
+      "locator": "Materials and methods, Fermentations, p. 1105; Results pilot discussion, p. 1107",
+      "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+      "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+      "claim": "Samples were chilled and yeast removed by centrifugation before the selected chemical analysis. The source measures total diacetyl, including free diacetyl and its acetohydroxy-acid precursor form, using heating to 60 °C for 90 min followed by headspace gas chromatography and an internal standard. Heating converts precursor to vicinal diketones. The selected relative reductions therefore concern the source total-diacetyl assay, not free diacetyl alone or the separate 2,3-pentanedione result. The cited Analytica-EBC 9.10 full method was not independently inspected.",
+      "locator": "Materials and methods, Fermentations sampling paragraph and Wort and beer analyses, pp. 1105–1106; actual Figures 2–3 captions and axis labels, pp. 1107–1108",
+      "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+      "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+      "claim": "For the screen sampled at 72 h, the Results say diacetyl was reduced by as much as 10%, giving Isolate 8 as the example relative to reference A15. This is retained as the source-qualified relative reduction, not a newly calculated percentage from Figure 2 bars or an absolute concentration. The adjacent 17% reduction refers to 2,3-pentanedione and is excluded. Methods describe the sampling time as expected to be close to peak VDK, without establishing a measured maximum.",
+      "locator": "Results, top-right paragraph beginning isolates were generally lower, p. 1107; actual Figure 2 and caption; Materials and methods, Fermentations, p. 1105",
+      "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+      "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+      "claim": "For the 30-l-scale pilot, the Results report a 45% reduction in total diacetyl for Isolate 8 relative to A15 at 4 days. The stated p < 0.01 comes from an unpaired two-tailed Student t test. The selected percentage is the source-reported within-pilot strain contrast at that time; it is not an across-scale ratio, concentration or independently recalculated test.",
+      "locator": "Results, pilot paragraph beginning Performance of the reference strain, p. 1107; actual Figure 3 total-diacetyl panel and caption, p. 1108",
+      "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+      "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+      "claim": "At the end of pilot primary fermentation, the source reports total diacetyl over 60% lower in Isolate 8 than in A15, again with author-reported p < 0.01 from an unpaired two-tailed Student t test. The same paragraph identifies the terminal comparison as 10 days in its subsequent 2,3-pentanedione description, and Figure 3 ends at 240 h. The source 10-day wording is used directly; the hours are not converted to construct a timepoint. The greater-than qualification is preserved and the separate pentanedione percentages are excluded.",
+      "locator": "Abstract; Results pilot paragraph, p. 1107; actual Figure 3 and caption, p. 1108",
+      "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+      "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+      "claim": "Figure 2 describes single fermentations and three technical VDK replicates with standard-deviation bars. Figure 3 describes means of two replicates with visible bars showing the range about the mean. The pilot caption does not further establish the biological or sampling hierarchy. Numeric uncertainty for the three reported relative reductions is not supplied; graphical absolute concentrations and intervals are not digitized, pooled or reassigned to percentages.",
+      "locator": "Actual Figure 2 caption, p. 1107; actual Figure 3 caption, p. 1108",
+      "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+      "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+      "claim": "The Results describe pilot performance as consistent with previous screening results and confirm lower VDK production in the selected isolate. The three retained percentages compare Isolate 8 against A15 within their own scale and timepoint: 72 h in the screen, 4 days and 10 days in G1. They are not a matched-time direct comparison of Isolate 8 concentration across scales. SCALE_CONTEXT retains that source interpretation with no cross-scale comparison object, raw concentration inferred from a ratio or new effect-size calculation.",
+      "locator": "Results screening and pilot paragraphs, p. 1107; actual Figures 2–3 and captions, pp. 1107–1108; Abstract",
+      "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s10295-018-2087-4",
+      "title": "Gibson et al. (2018). Diacetyl control during brewery fermentation via adaptive laboratory engineering of the lager yeast Saccharomyces pastorianus",
+      "claim": "The article-specific PMC permissions identify the authors copyright 2018 and Creative Commons Attribution 4.0. This rights statement applies to the selected publication, not automatically to separately cited analytical methods or uninspected supplementary material.",
+      "locator": "PMC article identity and Copyright and License information for PMC6267509; DOI 10.1007/s10295-018-2087-4",
+      "source_license": "CC BY 4.0; article-specific PMC copyright and licence information"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "A15 has a source-reported collection identifier; a distinct external accession for the selected Isolate 8 is not reported in the retained evidence."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "gibson-isolate8-tall-tube-screen",
+      "reason": "Resolve Methods 1.5 l versus Results 2 l wort wording and report actual liquid fill and terminal broth without adding an inferred inoculum volume."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "gibson-isolate8-g1-pilot",
+      "reason": "Absolute inoculum volume, actual liquid trajectory and terminal G1 broth volume remain unspecified."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Underlying matched-scale concentration summaries, uncertainty of relative reductions, complete pilot replicate hierarchy and raw test inputs remain unresolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Unequal times and propagation histories limit across-scale inference; each reported relative outcome uses its own A15 parental reference."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource mapping was established."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T16:51:15Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Curate Isolate 8 total-diacetyl scale context",
+      "history_file": "history/records/saccharomyces-pastorianus-isolate8-total-diacetyl-scale-context/2026-12-13T165115Z-codex-researcher-a1c052.yaml"
+    }
+  ]
+}

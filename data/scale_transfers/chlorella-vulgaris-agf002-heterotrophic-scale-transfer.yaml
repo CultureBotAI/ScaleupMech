@@ -1,0 +1,565 @@
+{
+  "id": "ScaleupMech:chlorella-vulgaris-agf002-heterotrophic-scale-transfer",
+  "name": "Chlorella vulgaris AGF002 heterotrophic biomass production in 200- and 5000-L industrial fermenters",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Barros et al. report observed industrial fed-batch cultivation of Chlorella vulgaris AGF002 at 200- and 5000-L reactor scales. Table 2 mean and maximum biomass productivities and growth rates are retained as distinct source-calculated measurements. The statistical comparison is restricted to the means marked with matching superscripts. The subsequent outdoor autotrophic photobioreactor stage is separate from this heterotrophic scale-transfer comparison.",
+  "organism": {
+    "reported_name": "Chlorella vulgaris",
+    "strain_label": "AGF002",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+        "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+        "claim": "The study names Chlorella vulgaris AGF002. Figure 4A explicitly identifies this strain in both 200- and 5000-L heterotrophic industrial fermenters.",
+        "locator": "Materials and Methods: Microalgal growth; Figure 4A caption",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Observed industrial heterotrophic production of concentrated microalgal inoculum. The source transfers culture from a 200-L fermenter into a 5000-L fermenter, whose cells subsequently seed outdoor photobioreactors. This record covers the two industrial heterotrophic fermenters, without importing the outdoor-stage results or the paper's cost/footprint discussion as equivalent fermentation endpoints.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+        "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+        "claim": "Cultures from the 5-L stage seed the 200-L fermenter, which then seeds the 5000-L fermenter; Figure 4A shows the two industrial heterotrophic scales. Figure 4B describes a later autotrophic stage.",
+        "locator": "Results and Discussion: Two-stage industrial cultivation; Figure 3; Figure 4A-B; Materials and Methods: Cultivation in industrial fermenters",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "heterotrophic-200l",
+      "name": "200-L industrial heterotrophic fermenter",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed industrial fed-batch heterotrophic cultivation. Methods explicitly link both industrial fermenters to the preceding heterotrophic-route conditions: temperature 28 °C, pH 6.5 with ammonia solution (24% w/w), and glucose fed upon depletion. The source describes air inlet adjusted to approximately 1 vvm and agitation to avoid oxygen limitation; it does not provide a separate scale-specific oxygen-transfer coefficient. Figure 4A represents four replicates.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "200",
+            "qualifier": "REPORTED",
+            "value": 200,
+            "unit": "L",
+            "basis": "Source-labelled Reactor volume (L); nominal vessel capacity versus working liquid volume is not explicitly specified.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+                "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+                "claim": "Table 2 labels this condition Reactor volume (L) = 200; Figure 4A identifies C. vulgaris AGF002 at this industrial heterotrophic scale.",
+                "locator": "Table 2, 200 row, Reactor volume (L) column; Figure 4A caption",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Heterotrophic medium (HM), made by adding glucose to Guillard F2 adapted to local water, with nitrate as the stated nitrogen source of the underlying autotrophic medium and source-reported C:N ratio 6.7:1. Glucose is supplied during fed-batch operation; the pH-control ammonia solution is distinct from that initial-medium description. The complete local-water adaptation and C:N denominator convention are unresolved.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Heterotrophic medium is adapted from the local-water Guillard F2 autotrophic medium by adding glucose with a C:N ratio of 6.7:1. Both industrial fermenters are operated in fed-batch under the earlier heterotrophic-route conditions.",
+            "locator": "Materials and Methods: Microalgal growth; Heterotrophic route; Cultivation in industrial fermenters",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+          "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+          "claim": "The study names Chlorella vulgaris AGF002. Figure 4A explicitly identifies this strain in both 200- and 5000-L heterotrophic industrial fermenters.",
+          "locator": "Materials and Methods: Microalgal growth; Figure 4A caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+          "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+          "claim": "Table 2 labels this condition Reactor volume (L) = 200; Figure 4A identifies C. vulgaris AGF002 at this industrial heterotrophic scale.",
+          "locator": "Table 2, 200 row, Reactor volume (L) column; Figure 4A caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+          "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+          "claim": "Heterotrophic medium is adapted from the local-water Guillard F2 autotrophic medium by adding glucose with a C:N ratio of 6.7:1. Both industrial fermenters are operated in fed-batch under the earlier heterotrophic-route conditions.",
+          "locator": "Materials and Methods: Microalgal growth; Heterotrophic route; Cultivation in industrial fermenters",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "heterotrophic-5000l",
+      "name": "5000-L industrial heterotrophic fermenter",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed industrial fed-batch heterotrophic cultivation. Methods explicitly link both industrial fermenters to the preceding heterotrophic-route conditions: temperature 28 °C, pH 6.5 with ammonia solution (24% w/w), and glucose fed upon depletion. The source describes air inlet adjusted to approximately 1 vvm and agitation to avoid oxygen limitation; it does not provide a separate scale-specific oxygen-transfer coefficient. Figure 4A represents four replicates.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "5000",
+            "qualifier": "REPORTED",
+            "value": 5000,
+            "unit": "L",
+            "basis": "Source-labelled Reactor volume (L); nominal vessel capacity versus working liquid volume is not explicitly specified.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+                "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+                "claim": "Table 2 labels this condition Reactor volume (L) = 5000; Figure 4A identifies C. vulgaris AGF002 at this industrial heterotrophic scale.",
+                "locator": "Table 2, 5000 row, Reactor volume (L) column; Figure 4A caption",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Heterotrophic medium (HM), made by adding glucose to Guillard F2 adapted to local water, with nitrate as the stated nitrogen source of the underlying autotrophic medium and source-reported C:N ratio 6.7:1. Glucose is supplied during fed-batch operation; the pH-control ammonia solution is distinct from that initial-medium description. The complete local-water adaptation and C:N denominator convention are unresolved.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Heterotrophic medium is adapted from the local-water Guillard F2 autotrophic medium by adding glucose with a C:N ratio of 6.7:1. Both industrial fermenters are operated in fed-batch under the earlier heterotrophic-route conditions.",
+            "locator": "Materials and Methods: Microalgal growth; Heterotrophic route; Cultivation in industrial fermenters",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+          "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+          "claim": "The study names Chlorella vulgaris AGF002. Figure 4A explicitly identifies this strain in both 200- and 5000-L heterotrophic industrial fermenters.",
+          "locator": "Materials and Methods: Microalgal growth; Figure 4A caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+          "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+          "claim": "Table 2 labels this condition Reactor volume (L) = 5000; Figure 4A identifies C. vulgaris AGF002 at this industrial heterotrophic scale.",
+          "locator": "Table 2, 5000 row, Reactor volume (L) column; Figure 4A caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+          "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+          "claim": "Heterotrophic medium is adapted from the local-water Guillard F2 autotrophic medium by adding glucose with a C:N ratio of 6.7:1. Both industrial fermenters are operated in fed-batch under the earlier heterotrophic-route conditions.",
+          "locator": "Materials and Methods: Microalgal growth; Heterotrophic route; Cultivation in industrial fermenters",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "mean-productivity-200l",
+      "condition_id": "heterotrophic-200l",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Mean biomass productivity",
+      "quantity": {
+        "reported_value": "27.54 ± 5.07",
+        "qualifier": "REPORTED",
+        "value": 27.54,
+        "unit": "g L−1 d−1",
+        "basis": "Biomass dry-weight increase per litre per day, source-calculated by Equation 1. Table 2 reports the mean with its ± term and superscript a.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Table 2 reports 27.54 ± 5.07 g L−1 d−1 in the 200-L Mean productivity entry; this mean carries superscript a.",
+            "locator": "Table 2, 200 row, Mean productivity column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Biomass productivity and heterotrophic growth rate are calculated from dry-weight measurements using Equation 1 and Equation 2.2. Dry weight is measured by washed-sample filtration/drying, or an in-house dry-weight versus optical-density correlation when that procedure cannot be carried out.",
+            "locator": "Materials and Methods: Growth estimation; Equations 1 and 2.2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Aggregate metric of the industrial heterotrophic cultivation summarized in Table 2. Figure 4A reports four replicates for the corresponding dry-weight trajectories. The exact calculation interval and aggregation for this table metric are not independently specified; no timepoint is inferred from the curve."
+    },
+    {
+      "measurement_id": "max-productivity-200l",
+      "condition_id": "heterotrophic-200l",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Maximum biomass productivity",
+      "quantity": {
+        "reported_value": "32.56",
+        "qualifier": "REPORTED",
+        "value": 32.56,
+        "unit": "g L−1 d−1",
+        "basis": "Biomass dry-weight increase per litre per day, source-calculated by Equation 1. Table 2 reports the maximum; no uncertainty or statistical-comparison superscript is supplied for this maximum.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Table 2 reports 32.56 g L−1 d−1 in the 200-L Maximum productivity entry.",
+            "locator": "Table 2, 200 row, Maximum productivity column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Biomass productivity and heterotrophic growth rate are calculated from dry-weight measurements using Equation 1 and Equation 2.2. Dry weight is measured by washed-sample filtration/drying, or an in-house dry-weight versus optical-density correlation when that procedure cannot be carried out.",
+            "locator": "Materials and Methods: Growth estimation; Equations 1 and 2.2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Aggregate metric of the industrial heterotrophic cultivation summarized in Table 2. Figure 4A reports four replicates for the corresponding dry-weight trajectories. The exact calculation interval and aggregation for this table metric are not independently specified; no timepoint is inferred from the curve."
+    },
+    {
+      "measurement_id": "mean-growth-200l",
+      "condition_id": "heterotrophic-200l",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Mean growth rate",
+      "quantity": {
+        "reported_value": "0.92 ± 0.11",
+        "qualifier": "REPORTED",
+        "value": 0.92,
+        "unit": "d−1",
+        "basis": "Source-calculated heterotrophic specific growth rate per day using the logarithmic dry-weight ratio and elapsed time in Equation 2.2. Table 2 reports the mean with its ± term and superscript a.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Table 2 reports 0.92 ± 0.11 d−1 in the 200-L Mean growth rate entry; this mean carries superscript a.",
+            "locator": "Table 2, 200 row, Mean growth rate column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Biomass productivity and heterotrophic growth rate are calculated from dry-weight measurements using Equation 1 and Equation 2.2. Dry weight is measured by washed-sample filtration/drying, or an in-house dry-weight versus optical-density correlation when that procedure cannot be carried out.",
+            "locator": "Materials and Methods: Growth estimation; Equations 1 and 2.2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Aggregate metric of the industrial heterotrophic cultivation summarized in Table 2. Figure 4A reports four replicates for the corresponding dry-weight trajectories. The exact calculation interval and aggregation for this table metric are not independently specified; no timepoint is inferred from the curve."
+    },
+    {
+      "measurement_id": "max-growth-200l",
+      "condition_id": "heterotrophic-200l",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Maximum growth rate",
+      "quantity": {
+        "reported_value": "2.44",
+        "qualifier": "REPORTED",
+        "value": 2.44,
+        "unit": "d−1",
+        "basis": "Source-calculated heterotrophic specific growth rate per day using the logarithmic dry-weight ratio and elapsed time in Equation 2.2. Table 2 reports the maximum; no uncertainty or statistical-comparison superscript is supplied for this maximum.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Table 2 reports 2.44 d−1 in the 200-L Maximum growth rate entry.",
+            "locator": "Table 2, 200 row, Maximum growth rate column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Biomass productivity and heterotrophic growth rate are calculated from dry-weight measurements using Equation 1 and Equation 2.2. Dry weight is measured by washed-sample filtration/drying, or an in-house dry-weight versus optical-density correlation when that procedure cannot be carried out.",
+            "locator": "Materials and Methods: Growth estimation; Equations 1 and 2.2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Aggregate metric of the industrial heterotrophic cultivation summarized in Table 2. Figure 4A reports four replicates for the corresponding dry-weight trajectories. The exact calculation interval and aggregation for this table metric are not independently specified; no timepoint is inferred from the curve."
+    },
+    {
+      "measurement_id": "mean-productivity-5000l",
+      "condition_id": "heterotrophic-5000l",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Mean biomass productivity",
+      "quantity": {
+        "reported_value": "31.86 ± 2.87",
+        "qualifier": "REPORTED",
+        "value": 31.86,
+        "unit": "g L−1 d−1",
+        "basis": "Biomass dry-weight increase per litre per day, source-calculated by Equation 1. Table 2 reports the mean with its ± term and superscript a.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Table 2 reports 31.86 ± 2.87 g L−1 d−1 in the 5000-L Mean productivity entry; this mean carries superscript a.",
+            "locator": "Table 2, 5000 row, Mean productivity column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Biomass productivity and heterotrophic growth rate are calculated from dry-weight measurements using Equation 1 and Equation 2.2. Dry weight is measured by washed-sample filtration/drying, or an in-house dry-weight versus optical-density correlation when that procedure cannot be carried out.",
+            "locator": "Materials and Methods: Growth estimation; Equations 1 and 2.2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Aggregate metric of the industrial heterotrophic cultivation summarized in Table 2. Figure 4A reports four replicates for the corresponding dry-weight trajectories. The exact calculation interval and aggregation for this table metric are not independently specified; no timepoint is inferred from the curve."
+    },
+    {
+      "measurement_id": "max-productivity-5000l",
+      "condition_id": "heterotrophic-5000l",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Maximum biomass productivity",
+      "quantity": {
+        "reported_value": "34.82",
+        "qualifier": "REPORTED",
+        "value": 34.82,
+        "unit": "g L−1 d−1",
+        "basis": "Biomass dry-weight increase per litre per day, source-calculated by Equation 1. Table 2 reports the maximum; no uncertainty or statistical-comparison superscript is supplied for this maximum.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Table 2 reports 34.82 g L−1 d−1 in the 5000-L Maximum productivity entry.",
+            "locator": "Table 2, 5000 row, Maximum productivity column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Biomass productivity and heterotrophic growth rate are calculated from dry-weight measurements using Equation 1 and Equation 2.2. Dry weight is measured by washed-sample filtration/drying, or an in-house dry-weight versus optical-density correlation when that procedure cannot be carried out.",
+            "locator": "Materials and Methods: Growth estimation; Equations 1 and 2.2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Aggregate metric of the industrial heterotrophic cultivation summarized in Table 2. Figure 4A reports four replicates for the corresponding dry-weight trajectories. The exact calculation interval and aggregation for this table metric are not independently specified; no timepoint is inferred from the curve."
+    },
+    {
+      "measurement_id": "mean-growth-5000l",
+      "condition_id": "heterotrophic-5000l",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Mean growth rate",
+      "quantity": {
+        "reported_value": "0.88 ± 0.26",
+        "qualifier": "REPORTED",
+        "value": 0.88,
+        "unit": "d−1",
+        "basis": "Source-calculated heterotrophic specific growth rate per day using the logarithmic dry-weight ratio and elapsed time in Equation 2.2. Table 2 reports the mean with its ± term and superscript a.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Table 2 reports 0.88 ± 0.26 d−1 in the 5000-L Mean growth rate entry; this mean carries superscript a.",
+            "locator": "Table 2, 5000 row, Mean growth rate column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Biomass productivity and heterotrophic growth rate are calculated from dry-weight measurements using Equation 1 and Equation 2.2. Dry weight is measured by washed-sample filtration/drying, or an in-house dry-weight versus optical-density correlation when that procedure cannot be carried out.",
+            "locator": "Materials and Methods: Growth estimation; Equations 1 and 2.2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Aggregate metric of the industrial heterotrophic cultivation summarized in Table 2. Figure 4A reports four replicates for the corresponding dry-weight trajectories. The exact calculation interval and aggregation for this table metric are not independently specified; no timepoint is inferred from the curve."
+    },
+    {
+      "measurement_id": "max-growth-5000l",
+      "condition_id": "heterotrophic-5000l",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Maximum growth rate",
+      "quantity": {
+        "reported_value": "2.32",
+        "qualifier": "REPORTED",
+        "value": 2.32,
+        "unit": "d−1",
+        "basis": "Source-calculated heterotrophic specific growth rate per day using the logarithmic dry-weight ratio and elapsed time in Equation 2.2. Table 2 reports the maximum; no uncertainty or statistical-comparison superscript is supplied for this maximum.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Table 2 reports 2.32 d−1 in the 5000-L Maximum growth rate entry.",
+            "locator": "Table 2, 5000 row, Maximum growth rate column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+            "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+            "claim": "Biomass productivity and heterotrophic growth rate are calculated from dry-weight measurements using Equation 1 and Equation 2.2. Dry weight is measured by washed-sample filtration/drying, or an in-house dry-weight versus optical-density correlation when that procedure cannot be carried out.",
+            "locator": "Materials and Methods: Growth estimation; Equations 1 and 2.2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Aggregate metric of the industrial heterotrophic cultivation summarized in Table 2. Figure 4A reports four replicates for the corresponding dry-weight trajectories. The exact calculation interval and aggregation for this table metric are not independently specified; no timepoint is inferred from the curve."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "mean-productivity-200l-to-5000l",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "heterotrophic-200l",
+        "heterotrophic-5000l"
+      ],
+      "measurement_ids": [
+        "mean-productivity-200l",
+        "mean-productivity-5000l"
+      ],
+      "endpoint": "VOLUMETRIC_RATE",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly compares mean biomass productivity of the same AGF002 strain at the two industrial heterotrophic fed-batch scales, states that both use the earlier heterotrophic-route conditions, and marks the Table 2 means with matching superscript a in the same column (p > 0.05). This source comparison does not establish statistical equivalence, prove identical working volumes or define a test for the maxima.",
+      "interpretation": "The authors report no significant difference in mean biomass productivity between 200- and 5000-L reactor scales. The source mean values and uncertainty literals are retained, while separately reported maxima are not included in this statistical comparison. No difference, ratio or new statistical test is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+          "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+          "claim": "The authors describe similar mean productivities and growth rates at 200 and 5000 L with p > 0.05. Table 2 marks the mean entries with matching superscript a and explains the same-column comparison in its footnote; the maximum entries are not given those superscripts.",
+          "locator": "Results and Discussion: Two-stage industrial cultivation, first paragraph; Table 2, mean columns and footnote",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+          "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+          "claim": "The study names Chlorella vulgaris AGF002. Figure 4A explicitly identifies this strain in both 200- and 5000-L heterotrophic industrial fermenters.",
+          "locator": "Materials and Methods: Microalgal growth; Figure 4A caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+          "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+          "claim": "Heterotrophic medium is adapted from the local-water Guillard F2 autotrophic medium by adding glucose with a C:N ratio of 6.7:1. Both industrial fermenters are operated in fed-batch under the earlier heterotrophic-route conditions.",
+          "locator": "Materials and Methods: Microalgal growth; Heterotrophic route; Cultivation in industrial fermenters",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "mean-growth-200l-to-5000l",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "heterotrophic-200l",
+        "heterotrophic-5000l"
+      ],
+      "measurement_ids": [
+        "mean-growth-200l",
+        "mean-growth-5000l"
+      ],
+      "endpoint": "SPECIFIC_RATE",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly compares mean growth rate of the same AGF002 strain at the two industrial heterotrophic fed-batch scales, states that both use the earlier heterotrophic-route conditions, and marks the Table 2 means with matching superscript a in the same column (p > 0.05). This source comparison does not establish statistical equivalence, prove identical working volumes or define a test for the maxima.",
+      "interpretation": "The authors report no significant difference in mean growth rate between 200- and 5000-L reactor scales. The source mean values and uncertainty literals are retained, while separately reported maxima are not included in this statistical comparison. No difference, ratio or new statistical test is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+          "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+          "claim": "The authors describe similar mean productivities and growth rates at 200 and 5000 L with p > 0.05. Table 2 marks the mean entries with matching superscript a and explains the same-column comparison in its footnote; the maximum entries are not given those superscripts.",
+          "locator": "Results and Discussion: Two-stage industrial cultivation, first paragraph; Table 2, mean columns and footnote",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+          "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+          "claim": "The study names Chlorella vulgaris AGF002. Figure 4A explicitly identifies this strain in both 200- and 5000-L heterotrophic industrial fermenters.",
+          "locator": "Materials and Methods: Microalgal growth; Figure 4A caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+          "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+          "claim": "Heterotrophic medium is adapted from the local-water Guillard F2 autotrophic medium by adding glucose with a C:N ratio of 6.7:1. Both industrial fermenters are operated in fed-batch under the earlier heterotrophic-route conditions.",
+          "locator": "Materials and Methods: Microalgal growth; Heterotrophic route; Cultivation in industrial fermenters",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "Table 2 labels the scales Reactor volume (L), and the text names 200-L and 5000-L fermenters. It does not explicitly distinguish nominal vessel capacity from working liquid volume for these two industrial fermenters; neither category is inferred.",
+    "Biomass productivity and growth rate are source-reported calculations from dry-weight observations, not direct sensor readings or curator-derived quantities. No rate is recalculated.",
+    "The Table 2 means and maxima are different statistics. The reported p > 0.05 comparison applies to means with matching superscripts in the same column and does not establish equivalence or a statistical comparison of the maxima.",
+    "Figure 4A states four replicates and mean dry weight with standard deviation. Table 2 reports mean metrics with ± terms but does not independently identify their uncertainty type or the exact interval/aggregation used for every mean and maximum; those details are not inferred.",
+    "The adapted local-water Guillard F2 formulation and the mass-versus-molar basis of C:N 6.7:1 are not fully specified in the inspected Methods. No new recipe or ratio basis is supplied.",
+    "The 100-m3 outdoor autotrophic photobioreactors in Figure 4B use a different trophic mode and are a later production stage. Their biomass, protein and chlorophyll results do not replace the industrial-fermenter Table 2 endpoints.",
+    "This record does not treat the laboratory 5-L endpoint or the separate 7-L wording in bench-top Methods as an industrial-fermenter volume or paired result.",
+    "No taxonomy mapping, external strain accession, PISCES resource or process/economic equivalence is inferred."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+      "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+      "claim": "The study names Chlorella vulgaris AGF002. Figure 4A explicitly identifies this strain in both 200- and 5000-L heterotrophic industrial fermenters.",
+      "locator": "Materials and Methods: Microalgal growth; Figure 4A caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+      "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+      "claim": "The authors describe similar mean productivities and growth rates at 200 and 5000 L with p > 0.05. Table 2 marks the mean entries with matching superscript a and explains the same-column comparison in its footnote; the maximum entries are not given those superscripts.",
+      "locator": "Results and Discussion: Two-stage industrial cultivation, first paragraph; Table 2, mean columns and footnote",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+      "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+      "claim": "Biomass productivity and heterotrophic growth rate are calculated from dry-weight measurements using Equation 1 and Equation 2.2. Dry weight is measured by washed-sample filtration/drying, or an in-house dry-weight versus optical-density correlation when that procedure cannot be carried out.",
+      "locator": "Materials and Methods: Growth estimation; Equations 1 and 2.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-019-50206-z",
+      "title": "Barros et al. (2019). Heterotrophy as a tool to overcome the long and costly autotrophic scale-up process for large scale production of microalgae",
+      "claim": "The article is licensed under Creative Commons Attribution 4.0 with attribution to The Author(s) 2019.",
+      "locator": "Article copyright and licence statement",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "heterotrophic-200l",
+      "reason": "The 200-L reactor volume is not explicitly classified as total vessel or working liquid volume; initial and final broth volumes are also not established."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "heterotrophic-5000l",
+      "reason": "The 5000-L reactor volume is not explicitly classified as total vessel or working liquid volume; initial and final broth volumes are also not established."
+    },
+    {
+      "scope": "media",
+      "reason": "The local-water adaptation of Guillard F2 and the denominator convention for C:N 6.7:1 are incompletely described."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Table 2 does not separately state the uncertainty definition or exact calculation intervals for the reported mean and maximum metrics; the source formulas and original units are preserved without reconstructing rates."
+    },
+    {
+      "scope": "comparability",
+      "reason": "No-significant-difference statements in Table 2 are limited to matching superscripts in mean columns; they do not prove equivalence or significance for maxima."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified external PISCES resource match was established for this study."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T01:35:31Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate AGF002 industrial heterotrophic scale transfer",
+      "history_file": "history/records/chlorella-vulgaris-agf002-heterotrophic-scale-transfer/2026-12-13T013531Z-codex-discover-yeast-fungal-3dd85e.yaml"
+    }
+  ]
+}

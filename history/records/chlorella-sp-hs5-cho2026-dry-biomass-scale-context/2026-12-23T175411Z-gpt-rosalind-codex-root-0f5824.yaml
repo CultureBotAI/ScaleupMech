@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/chlorella-sp-hs5-cho2026-dry-biomass-scale-context.yaml",
+    "slug": "chlorella-sp-hs5-cho2026-dry-biomass-scale-context"
+  },
+  "session": {
+    "id": "2026-12-23T175411Z-gpt-rosalind-codex-root-0f5824",
+    "timestamp": "2026-12-23T17:54:11Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete Cho2026 Chlorella sp. HS5 cultivation evidence",
+      "details": "Read all nine main-paper pages and four retrieved supplementary pages of Cho2026, doi:10.4014/jmb.2609.09051. Full independent scientific successor 20261223T174447Z-hs5-cho2026-complete-successor-independent resolves both original findings with exact canonical ancestry. Preserve 16 cultivation contexts, 72 measurements, 21 volume observations and two qualified pilot-mode comparisons. The correction retains comparable independent batch time courses, the qualified Strategy 1 response and the proposed Strategy 2 nutrient-growth-carbon sequence, plus the claim-local main p.3 statistics citation. Preserve reported strain identity, literal quantities and uncertainty, measurement bases, distinct clocks, nominal and working volumes, observed versus reported-calculation tiers, and unresolved source/licence and supplement limitations. No new arithmetic, unit conversion, digitized graph values, inferred strain accession, unreported volume or isolated scale effect. The original adverse review and candidate remain immutable. CREATE authors this selected identity’s first native record and history."
+    }
+  ]
+}

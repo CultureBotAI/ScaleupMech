@@ -1,0 +1,988 @@
+{
+  "id": "ScaleupMech:haematococcus-pluvialis-g1002-stirred-photobioreactor-scale-context",
+  "name": "Haematococcus pluvialis G1002 preculture and stirred-photobioreactor harvest context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Source-reported G1002 preculture bottles and a 5 L working-volume ST-PBR form two actual cultivation contexts. Reactor evidence includes all six Table 1 analytical-sample dry-mass timepoints, four directly printed optical-density positions, the separately source-extrapolated final biomass concentration and final HPLC astaxanthin content. Timepoints share one reactor condition; no bottle outcome, matched cross-scale comparison or observed industrial culture is inferred.",
+  "organism": {
+    "reported_name": "Haematococcus pluvialis",
+    "strain_label": "G1002",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/pr14081230",
+        "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+        "claim": "Section 2.1 identifies Haematococcus pluvialis G1002 from the Culture Collection of Algae of Charles University in Prague (CAUP). Pre-cultures (inocula) were maintained in sterile 1 L laboratory bottles containing Bold’s Basal Medium (BBM; Sigma-Aldrich), at 22 ± 1 °C, a 12:12 h light/dark photoperiod and initial pH 7.3. The 1 L label denotes the bottles, not a stated working fill or transferred inoculum amount. No independent collection crosswalk is supplied by this curation.",
+        "locator": "Section 2.1 Haematococcus pluvialis and Cultivation Conditions, p. 4, first paragraph.",
+        "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "The source validates a prototype ST-PBR using a sequential green/stress cultivation. Preculture and reactor volume roles remain distinct. Reactor outcomes retain the reported dry-mass trajectory and optical monitoring separately from source-extrapolated concentration and HPLC composition. Optical density is not converted to calibrated biomass concentration. Conflicting OD timing/range, settling descriptions and incomplete reactor medium/phase timing remain explicit.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/pr14081230",
+        "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+        "claim": "Section 2.1 identifies Haematococcus pluvialis G1002 from the Culture Collection of Algae of Charles University in Prague (CAUP). Pre-cultures (inocula) were maintained in sterile 1 L laboratory bottles containing Bold’s Basal Medium (BBM; Sigma-Aldrich), at 22 ± 1 °C, a 12:12 h light/dark photoperiod and initial pH 7.3. The 1 L label denotes the bottles, not a stated working fill or transferred inoculum amount. No independent collection crosswalk is supplied by this curation.",
+        "locator": "Section 2.1 Haematococcus pluvialis and Cultivation Conditions, p. 4, first paragraph.",
+        "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/pr14081230",
+        "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+        "claim": "Section 2.2 explicitly gives 5 L as the working volume of the ST-PBR. It describes a water-jacketed borosilicate-glass vessel, with a dual marine-type impeller and unbaffled geometry described in the continuation. Reactor nominal capacity, initial-medium charge, inoculum amount and final broth volume are not separately supplied. Hardware reservoirs and analytical extraction volumes are not additional cultivation scales.",
+        "locator": "Section 2.2 Construction and Mixing System, pp. 4–5; Figure 3 and caption, p. 5.",
+        "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/pr14081230",
+        "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+        "claim": "The reactor uses constant 120 RPM agitation and external 630 nm LED panels, with PPFD 60 μmol m−2 s−1 in the green vegetative phase and 300 μmol m−2 s−1 during stress. Section 2.4 reports pH-stat delivery of CO₂-enriched air at total flow 0.1 vvm; Results 3.1 reports maintaining the process temperature at a set point of 22.00 ± 0.02 °C. Section 2.3 separately describes temperature-controller accuracy of ±0.02 °C; this is not an independently reported reactor-temperature mean or run-to-run SD. These are reactor controls. The separate 18.00–32.00 °C controller range and 24.00–30.00 °C heating range describe hardware operation, not a second culture temperature treatment. The reactor-specific medium recipe, nutrient-change protocol and numerical pH setpoint are not separately specified.",
+        "locator": "Section 2.2 continuation and Section 2.3 Lighting and Thermoregulation System, p. 5; Sections 2.3–2.4, p. 6; Section 3.1 Bioreactor Performance Characteristics and Process Stability, pp. 7–8.",
+        "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/pr14081230",
+        "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+        "claim": "For gravimetry, Section 2.6.1 collects 20 mL culture samples in triplicate, centrifuges them at 4000 rpm for 10 min, discards the supernatant, dries the cell pellet under nitrogen to constant dry weight and weighs it on an analytical balance. The 20 mL is an analytical sample denominator, not reactor working volume. OD at 680 and 750 nm is a separate monitoring method; no OD-to-dry-weight calibration or graph digitization is used for the selected weighed result.",
+        "locator": "Section 2.6.1 Biomass Growth Determination, p. 6, both paragraphs; Table 1, p. 9.",
+        "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/pr14081230",
+        "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+        "claim": "Astaxanthin sample preparation uses DMSO and acetone extraction of cell pellets, followed by cholesterol-esterase hydrolysis to release free astaxanthin from esterified forms, petroleum-ether extraction and acetone–methanol dissolution. HPLC identification and quantification use an external standard calibration curve and detection at 474 nm. Figure 5 identifies the free-astaxanthin peak after hydrolysis. The selected percentage is an empirical composition assay, not a calculated culture titer, an extraction recovery or a model output; no unreported calibration coefficients or dry-weight normalization equation are supplied here.",
+        "locator": "Section 2.6.2 Extraction and Enzymatic Hydrolysis of Astaxanthin Esters, pp. 6–7; Section 2.6.3 HPLC Analysis, p. 7; Section 3.3 and Figure 5 with caption, p. 9.",
+        "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/pr14081230",
+        "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+        "claim": "Section 2.6.5 states that 34-day ST-PBR cultivations were performed in independent biological triplicates (n = 3), with all subsequent analyses also performed in three independent replicates. Results are arithmetic mean ± standard deviation. These two reported replication levels are preserved without multiplying them into a new sample count or inferring an unreported aggregation hierarchy for Table 1 or the pigment assay.",
+        "locator": "Section 2.6.5 Statistical Analysis, p. 7; Table 1 and Section 3.3, p. 9.",
+        "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/pr14081230",
+        "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+        "claim": "Table 1 prints 0.0263 ± 0.0011 g in the Day 34 / Final harvest row under Dry Biomass Weight (20 mL Sample). Section 3.3 independently states final dry biomass 0.0263 g in a 20 mL sample at the final harvest on day 34. This selected result is the observed gravimetric sample mass, with the source’s mean ± SD convention; the aliquot denominator is retained explicitly.",
+        "locator": "Section 3.3 Biomass Production Yield and Metabolic Profile, final paragraph on p. 8 continued at the top of p. 9; Table 1, p. 9, Day 34 / Final harvest row and column header; Section 2.6.5, p. 7.",
+        "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/pr14081230",
+        "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+        "claim": "The continuation of Section 3.3 reports that the day-34 sample mass corresponds to a concentration of 1.315 g/L when extrapolated to the reactor’s working volume. This concentration is retained as a separate source-reported calculation; no new conversion, uncertainty propagation or reconstruction is performed. The source does not print an uncertainty on 1.315 g/L.",
+        "locator": "Section 3.3, pp. 8–9, sentence beginning Based on the measurements conducted and its continuation immediately before Table 1.",
+        "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/pr14081230",
+        "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+        "claim": "Section 3.3 reports final astaxanthin content 4.12% ± 0.15% of dry weight (DW), measured by HPLC after enzymatic hydrolysis. The passage calls this final content but does not separately print an astaxanthin sampling day; the explicitly day-34 dry-mass harvest is the immediately preceding account. The dry-weight denominator and source mean ± SD convention are preserved without assigning a culture-volume concentration or an independently explicit pigment day.",
+        "locator": "Section 3.3, p. 9, paragraph after Table 1 and before Figure 5; Section 2.6.5, p. 7; Sections 2.6.2–2.6.3, pp. 6–7.",
+        "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/pr14081230",
+        "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+        "claim": "The source gives differently scoped settling accounts. Its Abstract reports no recorded sedimentation; Section 3.1 and Discussion 4.2 also describe prevention. Results 3.2 instead describes partial sedimentation or localized aggregation during days 28–34 despite continuous agitation, and Figure 4 marks onset of sedimentation and adhesion. Table 1 labels day 21 Stress induction/Onset of adhesion. These statements are retained as an unresolved location/time distinction, not combined into a claim that no settling occurred throughout cultivation.",
+        "locator": "Abstract, p. 1; Section 3.1, p. 7; Section 3.2 Growth Kinetics and Phase Transition, Figure 4 and caption, p. 8; Table 1, p. 9; Section 4.2 Solving the Hydrodynamics Problem in ST-PBRs, p. 11.",
+        "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3390/pr14081230",
+        "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+        "claim": "The paper describes a sequential two-stage batch process and reports quantitative harvest outcomes only for the 5 L working-volume ST-PBR. The 1 L bottles are preculture context without a reported bottle-specific outcome. Discussion 4.2 states that historical baselines were used instead of parallel unoptimized-reactor runs; Conclusion 5 describes future pilot/industrial scaling and a future direct airlift comparison. These are not additional observed cultivation arms or a matched bottle-to-reactor endpoint comparison. The wording continuous operation in Results 3.1 does not supply a dilution rate or establish a separate continuous-fed cultivation.",
+        "locator": "End of Introduction, p. 4; Sections 2.1–2.2, p. 4; Section 2.6.5 and Section 3.1, p. 7; Section 3.3 and Table 1, pp. 8–9; Section 4.2, p. 11; Section 5 Conclusions, item 5, p. 12.",
+        "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "preculture-bottles",
+      "name": "G1002 preculture in laboratory bottles",
+      "kind": "OBSERVED_CULTURE",
+      "description": "G1002 precultures (inocula) were maintained in 1 L laboratory bottles at 22 ± 1 °C, 12:12 h light/dark and initial pH 7.3. The source does not provide their actual fill, culture duration, quantitative harvest outcome or the inoculum amount transferred to the reactor.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "preculture laboratory bottle",
+          "quantity": {
+            "reported_value": "1",
+            "qualifier": "REPORTED",
+            "value": 1,
+            "unit": "L",
+            "basis": "The source designates 1 L laboratory bottles; this is the vessel label, not a stated working culture, inoculum or analytical volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/pr14081230",
+                "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+                "claim": "Section 2.1 identifies Haematococcus pluvialis G1002 from the Culture Collection of Algae of Charles University in Prague (CAUP). Pre-cultures (inocula) were maintained in sterile 1 L laboratory bottles containing Bold’s Basal Medium (BBM; Sigma-Aldrich), at 22 ± 1 °C, a 12:12 h light/dark photoperiod and initial pH 7.3. The 1 L label denotes the bottles, not a stated working fill or transferred inoculum amount. No independent collection crosswalk is supplied by this curation.",
+                "locator": "Section 2.1 Haematococcus pluvialis and Cultivation Conditions, p. 4, first paragraph.",
+                "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Bold’s Basal Medium (BBM; Sigma-Aldrich), with initial pH 7.3. The complete formulation is not printed in this paragraph; external recipes are not imported.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Section 2.1 identifies Haematococcus pluvialis G1002 from the Culture Collection of Algae of Charles University in Prague (CAUP). Pre-cultures (inocula) were maintained in sterile 1 L laboratory bottles containing Bold’s Basal Medium (BBM; Sigma-Aldrich), at 22 ± 1 °C, a 12:12 h light/dark photoperiod and initial pH 7.3. The 1 L label denotes the bottles, not a stated working fill or transferred inoculum amount. No independent collection crosswalk is supplied by this curation.",
+            "locator": "Section 2.1 Haematococcus pluvialis and Cultivation Conditions, p. 4, first paragraph.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "Section 2.1 identifies Haematococcus pluvialis G1002 from the Culture Collection of Algae of Charles University in Prague (CAUP). Pre-cultures (inocula) were maintained in sterile 1 L laboratory bottles containing Bold’s Basal Medium (BBM; Sigma-Aldrich), at 22 ± 1 °C, a 12:12 h light/dark photoperiod and initial pH 7.3. The 1 L label denotes the bottles, not a stated working fill or transferred inoculum amount. No independent collection crosswalk is supplied by this curation.",
+          "locator": "Section 2.1 Haematococcus pluvialis and Cultivation Conditions, p. 4, first paragraph.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "The paper describes a sequential two-stage batch process and reports quantitative harvest outcomes only for the 5 L working-volume ST-PBR. The 1 L bottles are preculture context without a reported bottle-specific outcome. Discussion 4.2 states that historical baselines were used instead of parallel unoptimized-reactor runs; Conclusion 5 describes future pilot/industrial scaling and a future direct airlift comparison. These are not additional observed cultivation arms or a matched bottle-to-reactor endpoint comparison. The wording continuous operation in Results 3.1 does not supply a dilution rate or establish a separate continuous-fed cultivation.",
+          "locator": "End of Introduction, p. 4; Sections 2.1–2.2, p. 4; Section 2.6.5 and Section 3.1, p. 7; Section 3.3 and Table 1, pp. 8–9; Section 4.2, p. 11; Section 5 Conclusions, item 5, p. 12.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        }
+      ]
+    },
+    {
+      "condition_id": "stirred-photobioreactor",
+      "name": "G1002 two-stage cultivation in the stirred photobioreactor",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The ST-PBR has 5 L working volume, dual marine impellers, 120 RPM agitation, 630 nm LEDs with green/stress PPFD 60/300 μmol m−2 s−1, and pH-stat CO₂-enriched air at 0.1 vvm. Results 3.1 reports a maintained temperature set point of 22.00 ± 0.02 °C; Section 2.3 separately states ±0.02 °C controller accuracy, without an independent reactor-temperature mean or run-to-run SD. Cultivations lasted 34 days with three biological replicates; reactor-specific medium recipe, numerical pH setpoint and exact phase-change schedule remain incomplete. The source’s late settling/adhesion observations are not replaced by its abstract no-sedimentation statement.",
+      "volumes": [
+        {
+          "kind": "WORKING_VOLUME",
+          "component": "ST-PBR cultivation vessel",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Section 2.2 explicitly states reactor working volume; no nominal capacity, initial-medium, inoculum or final-broth volume is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/pr14081230",
+                "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+                "claim": "Section 2.2 explicitly gives 5 L as the working volume of the ST-PBR. It describes a water-jacketed borosilicate-glass vessel, with a dual marine-type impeller and unbaffled geometry described in the continuation. Reactor nominal capacity, initial-medium charge, inoculum amount and final broth volume are not separately supplied. Hardware reservoirs and analytical extraction volumes are not additional cultivation scales.",
+                "locator": "Section 2.2 Construction and Mixing System, pp. 4–5; Figure 3 and caption, p. 5.",
+                "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+              }
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "Section 2.1 identifies Haematococcus pluvialis G1002 from the Culture Collection of Algae of Charles University in Prague (CAUP). Pre-cultures (inocula) were maintained in sterile 1 L laboratory bottles containing Bold’s Basal Medium (BBM; Sigma-Aldrich), at 22 ± 1 °C, a 12:12 h light/dark photoperiod and initial pH 7.3. The 1 L label denotes the bottles, not a stated working fill or transferred inoculum amount. No independent collection crosswalk is supplied by this curation.",
+          "locator": "Section 2.1 Haematococcus pluvialis and Cultivation Conditions, p. 4, first paragraph.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "Section 2.2 explicitly gives 5 L as the working volume of the ST-PBR. It describes a water-jacketed borosilicate-glass vessel, with a dual marine-type impeller and unbaffled geometry described in the continuation. Reactor nominal capacity, initial-medium charge, inoculum amount and final broth volume are not separately supplied. Hardware reservoirs and analytical extraction volumes are not additional cultivation scales.",
+          "locator": "Section 2.2 Construction and Mixing System, pp. 4–5; Figure 3 and caption, p. 5.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "The reactor uses constant 120 RPM agitation and external 630 nm LED panels, with PPFD 60 μmol m−2 s−1 in the green vegetative phase and 300 μmol m−2 s−1 during stress. Section 2.4 reports pH-stat delivery of CO₂-enriched air at total flow 0.1 vvm; Results 3.1 reports maintaining the process temperature at a set point of 22.00 ± 0.02 °C. Section 2.3 separately describes temperature-controller accuracy of ±0.02 °C; this is not an independently reported reactor-temperature mean or run-to-run SD. These are reactor controls. The separate 18.00–32.00 °C controller range and 24.00–30.00 °C heating range describe hardware operation, not a second culture temperature treatment. The reactor-specific medium recipe, nutrient-change protocol and numerical pH setpoint are not separately specified.",
+          "locator": "Section 2.2 continuation and Section 2.3 Lighting and Thermoregulation System, p. 5; Sections 2.3–2.4, p. 6; Section 3.1 Bioreactor Performance Characteristics and Process Stability, pp. 7–8.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "For gravimetry, Section 2.6.1 collects 20 mL culture samples in triplicate, centrifuges them at 4000 rpm for 10 min, discards the supernatant, dries the cell pellet under nitrogen to constant dry weight and weighs it on an analytical balance. The 20 mL is an analytical sample denominator, not reactor working volume. OD at 680 and 750 nm is a separate monitoring method; no OD-to-dry-weight calibration or graph digitization is used for the selected weighed result.",
+          "locator": "Section 2.6.1 Biomass Growth Determination, p. 6, both paragraphs; Table 1, p. 9.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "Astaxanthin sample preparation uses DMSO and acetone extraction of cell pellets, followed by cholesterol-esterase hydrolysis to release free astaxanthin from esterified forms, petroleum-ether extraction and acetone–methanol dissolution. HPLC identification and quantification use an external standard calibration curve and detection at 474 nm. Figure 5 identifies the free-astaxanthin peak after hydrolysis. The selected percentage is an empirical composition assay, not a calculated culture titer, an extraction recovery or a model output; no unreported calibration coefficients or dry-weight normalization equation are supplied here.",
+          "locator": "Section 2.6.2 Extraction and Enzymatic Hydrolysis of Astaxanthin Esters, pp. 6–7; Section 2.6.3 HPLC Analysis, p. 7; Section 3.3 and Figure 5 with caption, p. 9.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "Section 2.6.5 states that 34-day ST-PBR cultivations were performed in independent biological triplicates (n = 3), with all subsequent analyses also performed in three independent replicates. Results are arithmetic mean ± standard deviation. These two reported replication levels are preserved without multiplying them into a new sample count or inferring an unreported aggregation hierarchy for Table 1 or the pigment assay.",
+          "locator": "Section 2.6.5 Statistical Analysis, p. 7; Table 1 and Section 3.3, p. 9.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "Table 1 prints 0.0263 ± 0.0011 g in the Day 34 / Final harvest row under Dry Biomass Weight (20 mL Sample). Section 3.3 independently states final dry biomass 0.0263 g in a 20 mL sample at the final harvest on day 34. This selected result is the observed gravimetric sample mass, with the source’s mean ± SD convention; the aliquot denominator is retained explicitly.",
+          "locator": "Section 3.3 Biomass Production Yield and Metabolic Profile, final paragraph on p. 8 continued at the top of p. 9; Table 1, p. 9, Day 34 / Final harvest row and column header; Section 2.6.5, p. 7.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "The continuation of Section 3.3 reports that the day-34 sample mass corresponds to a concentration of 1.315 g/L when extrapolated to the reactor’s working volume. This concentration is retained as a separate source-reported calculation; no new conversion, uncertainty propagation or reconstruction is performed. The source does not print an uncertainty on 1.315 g/L.",
+          "locator": "Section 3.3, pp. 8–9, sentence beginning Based on the measurements conducted and its continuation immediately before Table 1.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "Section 3.3 reports final astaxanthin content 4.12% ± 0.15% of dry weight (DW), measured by HPLC after enzymatic hydrolysis. The passage calls this final content but does not separately print an astaxanthin sampling day; the explicitly day-34 dry-mass harvest is the immediately preceding account. The dry-weight denominator and source mean ± SD convention are preserved without assigning a culture-volume concentration or an independently explicit pigment day.",
+          "locator": "Section 3.3, p. 9, paragraph after Table 1 and before Figure 5; Section 2.6.5, p. 7; Sections 2.6.2–2.6.3, pp. 6–7.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "The source gives differently scoped settling accounts. Its Abstract reports no recorded sedimentation; Section 3.1 and Discussion 4.2 also describe prevention. Results 3.2 instead describes partial sedimentation or localized aggregation during days 28–34 despite continuous agitation, and Figure 4 marks onset of sedimentation and adhesion. Table 1 labels day 21 Stress induction/Onset of adhesion. These statements are retained as an unresolved location/time distinction, not combined into a claim that no settling occurred throughout cultivation.",
+          "locator": "Abstract, p. 1; Section 3.1, p. 7; Section 3.2 Growth Kinetics and Phase Transition, Figure 4 and caption, p. 8; Table 1, p. 9; Section 4.2 Solving the Hydrodynamics Problem in ST-PBRs, p. 11.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "The paper describes a sequential two-stage batch process and reports quantitative harvest outcomes only for the 5 L working-volume ST-PBR. The 1 L bottles are preculture context without a reported bottle-specific outcome. Discussion 4.2 states that historical baselines were used instead of parallel unoptimized-reactor runs; Conclusion 5 describes future pilot/industrial scaling and a future direct airlift comparison. These are not additional observed cultivation arms or a matched bottle-to-reactor endpoint comparison. The wording continuous operation in Results 3.1 does not supply a dilution rate or establish a separate continuous-fed cultivation.",
+          "locator": "End of Introduction, p. 4; Sections 2.1–2.2, p. 4; Section 2.6.5 and Section 3.1, p. 7; Section 3.3 and Table 1, pp. 8–9; Section 4.2, p. 11; Section 5 Conclusions, item 5, p. 12.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "Table 1 reports 0.0029 ± 0.0002 g for Day 1 / Start, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+          "locator": "Table 1, p. 9, Day 1 / Start row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "Table 1 reports 0.0175 ± 0.0011 g for Day 8 / Exponential growth, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+          "locator": "Table 1, p. 9, Day 8 / Exponential growth row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "Table 1 reports 0.0241 ± 0.0010 g for Day 14 / Max. green phase, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+          "locator": "Table 1, p. 9, Day 14 / Max. green phase row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "Table 1 reports 0.0249 ± 0.0013 g for Day 21 / Stress induction/Onset of adhesion, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+          "locator": "Table 1, p. 9, Day 21 / Stress induction/Onset of adhesion row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "Table 1 reports 0.0256 ± 0.0015 g for Day 28 / Red phase, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+          "locator": "Table 1, p. 9, Day 28 / Red phase row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "The prose explicitly reports a maximum OD680 of 0.358 on day 14. These are printed optical monitoring results; no physical unit or numerical SD is printed for these prose positions. The 680 and 750 labels are measurement wavelengths in nm, not OD units. Figure 4 reports mean ± SD (n = 3), but numerical graph points and errors are not digitized or converted to biomass concentration.",
+          "locator": "Section 3.2 Growth Kinetics and Phase Transition, p. 8, paragraph beginning To precisely evaluate; Figure 4 and caption, p. 8; Section 2.6.1, p. 6, optical-density paragraph; Section 2.6.5, p. 7.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "The prose explicitly gives an OD680 plateau range of 0.351–0.355 between days 14 and 28. The range is not uncertainty and is not assigned to two separate sampling days. These are printed optical monitoring results; no physical unit or numerical SD is printed for these prose positions. The 680 and 750 labels are measurement wavelengths in nm, not OD units. Figure 4 reports mean ± SD (n = 3), but numerical graph points and errors are not digitized or converted to biomass concentration.",
+          "locator": "Section 3.2 Growth Kinetics and Phase Transition, p. 8, paragraph beginning To precisely evaluate; Figure 4 and caption, p. 8; Section 2.6.1, p. 6, optical-density paragraph; Section 2.6.5, p. 7.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "The prose reports OD750 rising from 0.196 to 0.348; 0.196 is the starting value, without a separately assigned exact endpoint day. These are printed optical monitoring results; no physical unit or numerical SD is printed for these prose positions. The 680 and 750 labels are measurement wavelengths in nm, not OD units. Figure 4 reports mean ± SD (n = 3), but numerical graph points and errors are not digitized or converted to biomass concentration.",
+          "locator": "Section 3.2 Growth Kinetics and Phase Transition, p. 8, paragraph beginning To precisely evaluate; Figure 4 and caption, p. 8; Section 2.6.1, p. 6, optical-density paragraph; Section 2.6.5, p. 7.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "The prose reports OD750 rising from 0.196 to 0.348; 0.348 is the ending value, without a separately assigned exact endpoint day. These are printed optical monitoring results; no physical unit or numerical SD is printed for these prose positions. The 680 and 750 labels are measurement wavelengths in nm, not OD units. Figure 4 reports mean ± SD (n = 3), but numerical graph points and errors are not digitized or converted to biomass concentration.",
+          "locator": "Section 3.2 Growth Kinetics and Phase Transition, p. 8, paragraph beginning To precisely evaluate; Figure 4 and caption, p. 8; Section 2.6.1, p. 6, optical-density paragraph; Section 2.6.5, p. 7.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3390/pr14081230",
+          "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+          "claim": "Section 3.2 assigns the OD680 maximum 0.358 to day 14 while also describing a 0.351–0.355 plateau between days 14 and 28. These overlapping source statements are retained without numerical repair. The actual Figure 4 placement of the highest blue point does not clearly match the prose day-14 attribution; no alternative day or value is estimated. Table 1 labels day 21 Stress induction/Onset of adhesion, while the phase-transition and late-settling prose has different temporal scope. OD750 is reported as rising from 0.196 to 0.348 without separately exact endpoint days. Timepoints are not distinct cultures.",
+          "locator": "Section 3.2 and actual Figure 4 with caption, p. 8; Table 1, p. 9, Day 14 and Day 21 stage labels.",
+          "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "day34-analytical-sample-dry-mass",
+      "condition_id": "stirred-photobioreactor",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass mass in the analytical sample",
+      "quantity": {
+        "reported_value": "0.0263 ± 0.0011",
+        "qualifier": "REPORTED",
+        "value": 0.0263,
+        "unit": "g",
+        "basis": "Table 1 Day 34 / Final harvest dry biomass weight per 20 mL analytical culture sample. The source reports arithmetic mean ± SD; this is weighed sample mass, not mass in the whole reactor or a concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "For gravimetry, Section 2.6.1 collects 20 mL culture samples in triplicate, centrifuges them at 4000 rpm for 10 min, discards the supernatant, dries the cell pellet under nitrogen to constant dry weight and weighs it on an analytical balance. The 20 mL is an analytical sample denominator, not reactor working volume. OD at 680 and 750 nm is a separate monitoring method; no OD-to-dry-weight calibration or graph digitization is used for the selected weighed result.",
+            "locator": "Section 2.6.1 Biomass Growth Determination, p. 6, both paragraphs; Table 1, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Section 2.6.5 states that 34-day ST-PBR cultivations were performed in independent biological triplicates (n = 3), with all subsequent analyses also performed in three independent replicates. Results are arithmetic mean ± standard deviation. These two reported replication levels are preserved without multiplying them into a new sample count or inferring an unreported aggregation hierarchy for Table 1 or the pigment assay.",
+            "locator": "Section 2.6.5 Statistical Analysis, p. 7; Table 1 and Section 3.3, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Table 1 prints 0.0263 ± 0.0011 g in the Day 34 / Final harvest row under Dry Biomass Weight (20 mL Sample). Section 3.3 independently states final dry biomass 0.0263 g in a 20 mL sample at the final harvest on day 34. This selected result is the observed gravimetric sample mass, with the source’s mean ± SD convention; the aliquot denominator is retained explicitly.",
+            "locator": "Section 3.3 Biomass Production Yield and Metabolic Profile, final paragraph on p. 8 continued at the top of p. 9; Table 1, p. 9, Day 34 / Final harvest row and column header; Section 2.6.5, p. 7.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Final harvest on day 34 of the ST-PBR cultivation. Methods gives independent biological triplicates and triplicate subsequent analyses, including 20 mL gravimetric samples; the aggregation hierarchy is not specified further."
+    },
+    {
+      "measurement_id": "day34-source-extrapolated-biomass-concentration",
+      "condition_id": "stirred-photobioreactor",
+      "endpoint": "BIOMASS",
+      "name": "Source-extrapolated dry biomass concentration",
+      "quantity": {
+        "reported_value": "1.315",
+        "qualifier": "REPORTED",
+        "value": 1.315,
+        "unit": "g/L",
+        "basis": "Section 3.3 separately extrapolates the final day-34 dry mass from its 20 mL sample to a reactor biomass concentration. This exact source-reported concentration is transcribed without recomputation or propagated uncertainty.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "For gravimetry, Section 2.6.1 collects 20 mL culture samples in triplicate, centrifuges them at 4000 rpm for 10 min, discards the supernatant, dries the cell pellet under nitrogen to constant dry weight and weighs it on an analytical balance. The 20 mL is an analytical sample denominator, not reactor working volume. OD at 680 and 750 nm is a separate monitoring method; no OD-to-dry-weight calibration or graph digitization is used for the selected weighed result.",
+            "locator": "Section 2.6.1 Biomass Growth Determination, p. 6, both paragraphs; Table 1, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Table 1 prints 0.0263 ± 0.0011 g in the Day 34 / Final harvest row under Dry Biomass Weight (20 mL Sample). Section 3.3 independently states final dry biomass 0.0263 g in a 20 mL sample at the final harvest on day 34. This selected result is the observed gravimetric sample mass, with the source’s mean ± SD convention; the aliquot denominator is retained explicitly.",
+            "locator": "Section 3.3 Biomass Production Yield and Metabolic Profile, final paragraph on p. 8 continued at the top of p. 9; Table 1, p. 9, Day 34 / Final harvest row and column header; Section 2.6.5, p. 7.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "The continuation of Section 3.3 reports that the day-34 sample mass corresponds to a concentration of 1.315 g/L when extrapolated to the reactor’s working volume. This concentration is retained as a separate source-reported calculation; no new conversion, uncertainty propagation or reconstruction is performed. The source does not print an uncertainty on 1.315 g/L.",
+            "locator": "Section 3.3, pp. 8–9, sentence beginning Based on the measurements conducted and its continuation immediately before Table 1.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "The concentration is reported in the same sentence as the final harvest on day 34. No uncertainty is printed on this extrapolated value; the sample-mass SD is not converted or attached."
+    },
+    {
+      "measurement_id": "final-astaxanthin-dry-weight-content",
+      "condition_id": "stirred-photobioreactor",
+      "endpoint": "OTHER",
+      "name": "Final astaxanthin content",
+      "quantity": {
+        "reported_value": "4.12% ± 0.15%",
+        "qualifier": "REPORTED",
+        "value": 4.12,
+        "unit": "%",
+        "basis": "Of dry weight (DW), as reported after enzymatic hydrolysis and external-standard HPLC analysis. This empirical composition result uses the source mean ± SD convention; it is not a culture-volume titer, product/substrate yield or extraction recovery.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Astaxanthin sample preparation uses DMSO and acetone extraction of cell pellets, followed by cholesterol-esterase hydrolysis to release free astaxanthin from esterified forms, petroleum-ether extraction and acetone–methanol dissolution. HPLC identification and quantification use an external standard calibration curve and detection at 474 nm. Figure 5 identifies the free-astaxanthin peak after hydrolysis. The selected percentage is an empirical composition assay, not a calculated culture titer, an extraction recovery or a model output; no unreported calibration coefficients or dry-weight normalization equation are supplied here.",
+            "locator": "Section 2.6.2 Extraction and Enzymatic Hydrolysis of Astaxanthin Esters, pp. 6–7; Section 2.6.3 HPLC Analysis, p. 7; Section 3.3 and Figure 5 with caption, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Section 2.6.5 states that 34-day ST-PBR cultivations were performed in independent biological triplicates (n = 3), with all subsequent analyses also performed in three independent replicates. Results are arithmetic mean ± standard deviation. These two reported replication levels are preserved without multiplying them into a new sample count or inferring an unreported aggregation hierarchy for Table 1 or the pigment assay.",
+            "locator": "Section 2.6.5 Statistical Analysis, p. 7; Table 1 and Section 3.3, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Section 3.3 reports final astaxanthin content 4.12% ± 0.15% of dry weight (DW), measured by HPLC after enzymatic hydrolysis. The passage calls this final content but does not separately print an astaxanthin sampling day; the explicitly day-34 dry-mass harvest is the immediately preceding account. The dry-weight denominator and source mean ± SD convention are preserved without assigning a culture-volume concentration or an independently explicit pigment day.",
+            "locator": "Section 3.3, p. 9, paragraph after Table 1 and before Figure 5; Section 2.6.5, p. 7; Sections 2.6.2–2.6.3, pp. 6–7.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Section 3.3 calls the astaxanthin result final content after the day-34 biomass account, but does not independently print a pigment sampling day. Biological n = 3 and triplicate subsequent analyses are described in Section 2.6.5; no combined n or additional timepoint is inferred."
+    },
+    {
+      "measurement_id": "day1-analytical-sample-dry-mass",
+      "condition_id": "stirred-photobioreactor",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass mass in the analytical sample",
+      "quantity": {
+        "reported_value": "0.0029 ± 0.0002",
+        "qualifier": "REPORTED",
+        "value": 0.0029,
+        "unit": "g",
+        "basis": "Table 1 Day 1 / Start: dry biomass weight per 20 mL analytical culture sample, arithmetic mean ± SD. Observed sample mass, not whole-reactor mass or a concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "For gravimetry, Section 2.6.1 collects 20 mL culture samples in triplicate, centrifuges them at 4000 rpm for 10 min, discards the supernatant, dries the cell pellet under nitrogen to constant dry weight and weighs it on an analytical balance. The 20 mL is an analytical sample denominator, not reactor working volume. OD at 680 and 750 nm is a separate monitoring method; no OD-to-dry-weight calibration or graph digitization is used for the selected weighed result.",
+            "locator": "Section 2.6.1 Biomass Growth Determination, p. 6, both paragraphs; Table 1, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Section 2.6.5 states that 34-day ST-PBR cultivations were performed in independent biological triplicates (n = 3), with all subsequent analyses also performed in three independent replicates. Results are arithmetic mean ± standard deviation. These two reported replication levels are preserved without multiplying them into a new sample count or inferring an unreported aggregation hierarchy for Table 1 or the pigment assay.",
+            "locator": "Section 2.6.5 Statistical Analysis, p. 7; Table 1 and Section 3.3, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Table 1 reports 0.0029 ± 0.0002 g for Day 1 / Start, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+            "locator": "Table 1, p. 9, Day 1 / Start row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Day 1 of the same 34-day ST-PBR cultivation; Table 1 stage label: Start. Methods reports independent biological triplicates and triplicate subsequent analyses; their aggregation hierarchy is not further specified. The stage label is retained without resolving the differing phase/adhesion chronology in the prose."
+    },
+    {
+      "measurement_id": "day8-analytical-sample-dry-mass",
+      "condition_id": "stirred-photobioreactor",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass mass in the analytical sample",
+      "quantity": {
+        "reported_value": "0.0175 ± 0.0011",
+        "qualifier": "REPORTED",
+        "value": 0.0175,
+        "unit": "g",
+        "basis": "Table 1 Day 8 / Exponential growth: dry biomass weight per 20 mL analytical culture sample, arithmetic mean ± SD. Observed sample mass, not whole-reactor mass or a concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "For gravimetry, Section 2.6.1 collects 20 mL culture samples in triplicate, centrifuges them at 4000 rpm for 10 min, discards the supernatant, dries the cell pellet under nitrogen to constant dry weight and weighs it on an analytical balance. The 20 mL is an analytical sample denominator, not reactor working volume. OD at 680 and 750 nm is a separate monitoring method; no OD-to-dry-weight calibration or graph digitization is used for the selected weighed result.",
+            "locator": "Section 2.6.1 Biomass Growth Determination, p. 6, both paragraphs; Table 1, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Section 2.6.5 states that 34-day ST-PBR cultivations were performed in independent biological triplicates (n = 3), with all subsequent analyses also performed in three independent replicates. Results are arithmetic mean ± standard deviation. These two reported replication levels are preserved without multiplying them into a new sample count or inferring an unreported aggregation hierarchy for Table 1 or the pigment assay.",
+            "locator": "Section 2.6.5 Statistical Analysis, p. 7; Table 1 and Section 3.3, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Table 1 reports 0.0175 ± 0.0011 g for Day 8 / Exponential growth, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+            "locator": "Table 1, p. 9, Day 8 / Exponential growth row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Day 8 of the same 34-day ST-PBR cultivation; Table 1 stage label: Exponential growth. Methods reports independent biological triplicates and triplicate subsequent analyses; their aggregation hierarchy is not further specified. The stage label is retained without resolving the differing phase/adhesion chronology in the prose."
+    },
+    {
+      "measurement_id": "day14-analytical-sample-dry-mass",
+      "condition_id": "stirred-photobioreactor",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass mass in the analytical sample",
+      "quantity": {
+        "reported_value": "0.0241 ± 0.0010",
+        "qualifier": "REPORTED",
+        "value": 0.0241,
+        "unit": "g",
+        "basis": "Table 1 Day 14 / Max. green phase: dry biomass weight per 20 mL analytical culture sample, arithmetic mean ± SD. Observed sample mass, not whole-reactor mass or a concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "For gravimetry, Section 2.6.1 collects 20 mL culture samples in triplicate, centrifuges them at 4000 rpm for 10 min, discards the supernatant, dries the cell pellet under nitrogen to constant dry weight and weighs it on an analytical balance. The 20 mL is an analytical sample denominator, not reactor working volume. OD at 680 and 750 nm is a separate monitoring method; no OD-to-dry-weight calibration or graph digitization is used for the selected weighed result.",
+            "locator": "Section 2.6.1 Biomass Growth Determination, p. 6, both paragraphs; Table 1, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Section 2.6.5 states that 34-day ST-PBR cultivations were performed in independent biological triplicates (n = 3), with all subsequent analyses also performed in three independent replicates. Results are arithmetic mean ± standard deviation. These two reported replication levels are preserved without multiplying them into a new sample count or inferring an unreported aggregation hierarchy for Table 1 or the pigment assay.",
+            "locator": "Section 2.6.5 Statistical Analysis, p. 7; Table 1 and Section 3.3, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Table 1 reports 0.0241 ± 0.0010 g for Day 14 / Max. green phase, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+            "locator": "Table 1, p. 9, Day 14 / Max. green phase row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Day 14 of the same 34-day ST-PBR cultivation; Table 1 stage label: Max. green phase. Methods reports independent biological triplicates and triplicate subsequent analyses; their aggregation hierarchy is not further specified. The stage label is retained without resolving the differing phase/adhesion chronology in the prose."
+    },
+    {
+      "measurement_id": "day21-analytical-sample-dry-mass",
+      "condition_id": "stirred-photobioreactor",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass mass in the analytical sample",
+      "quantity": {
+        "reported_value": "0.0249 ± 0.0013",
+        "qualifier": "REPORTED",
+        "value": 0.0249,
+        "unit": "g",
+        "basis": "Table 1 Day 21 / Stress induction/Onset of adhesion: dry biomass weight per 20 mL analytical culture sample, arithmetic mean ± SD. Observed sample mass, not whole-reactor mass or a concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "For gravimetry, Section 2.6.1 collects 20 mL culture samples in triplicate, centrifuges them at 4000 rpm for 10 min, discards the supernatant, dries the cell pellet under nitrogen to constant dry weight and weighs it on an analytical balance. The 20 mL is an analytical sample denominator, not reactor working volume. OD at 680 and 750 nm is a separate monitoring method; no OD-to-dry-weight calibration or graph digitization is used for the selected weighed result.",
+            "locator": "Section 2.6.1 Biomass Growth Determination, p. 6, both paragraphs; Table 1, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Section 2.6.5 states that 34-day ST-PBR cultivations were performed in independent biological triplicates (n = 3), with all subsequent analyses also performed in three independent replicates. Results are arithmetic mean ± standard deviation. These two reported replication levels are preserved without multiplying them into a new sample count or inferring an unreported aggregation hierarchy for Table 1 or the pigment assay.",
+            "locator": "Section 2.6.5 Statistical Analysis, p. 7; Table 1 and Section 3.3, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Table 1 reports 0.0249 ± 0.0013 g for Day 21 / Stress induction/Onset of adhesion, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+            "locator": "Table 1, p. 9, Day 21 / Stress induction/Onset of adhesion row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Day 21 of the same 34-day ST-PBR cultivation; Table 1 stage label: Stress induction/Onset of adhesion. Methods reports independent biological triplicates and triplicate subsequent analyses; their aggregation hierarchy is not further specified. The stage label is retained without resolving the differing phase/adhesion chronology in the prose."
+    },
+    {
+      "measurement_id": "day28-analytical-sample-dry-mass",
+      "condition_id": "stirred-photobioreactor",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass mass in the analytical sample",
+      "quantity": {
+        "reported_value": "0.0256 ± 0.0015",
+        "qualifier": "REPORTED",
+        "value": 0.0256,
+        "unit": "g",
+        "basis": "Table 1 Day 28 / Red phase: dry biomass weight per 20 mL analytical culture sample, arithmetic mean ± SD. Observed sample mass, not whole-reactor mass or a concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "For gravimetry, Section 2.6.1 collects 20 mL culture samples in triplicate, centrifuges them at 4000 rpm for 10 min, discards the supernatant, dries the cell pellet under nitrogen to constant dry weight and weighs it on an analytical balance. The 20 mL is an analytical sample denominator, not reactor working volume. OD at 680 and 750 nm is a separate monitoring method; no OD-to-dry-weight calibration or graph digitization is used for the selected weighed result.",
+            "locator": "Section 2.6.1 Biomass Growth Determination, p. 6, both paragraphs; Table 1, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Section 2.6.5 states that 34-day ST-PBR cultivations were performed in independent biological triplicates (n = 3), with all subsequent analyses also performed in three independent replicates. Results are arithmetic mean ± standard deviation. These two reported replication levels are preserved without multiplying them into a new sample count or inferring an unreported aggregation hierarchy for Table 1 or the pigment assay.",
+            "locator": "Section 2.6.5 Statistical Analysis, p. 7; Table 1 and Section 3.3, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Table 1 reports 0.0256 ± 0.0015 g for Day 28 / Red phase, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+            "locator": "Table 1, p. 9, Day 28 / Red phase row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Day 28 of the same 34-day ST-PBR cultivation; Table 1 stage label: Red phase. Methods reports independent biological triplicates and triplicate subsequent analyses; their aggregation hierarchy is not further specified. The stage label is retained without resolving the differing phase/adhesion chronology in the prose."
+    },
+    {
+      "measurement_id": "od680-day14-maximum",
+      "condition_id": "stirred-photobioreactor",
+      "endpoint": "OTHER",
+      "name": "Optical density at 680 nm",
+      "quantity": {
+        "reported_value": "0.358",
+        "qualifier": "REPORTED",
+        "value": 0.358,
+        "unit": "not reported",
+        "basis": "Optical density at 680 nm in the reactor culture, transcribed from §3.2. No physical OD unit is printed; the wavelength is not a unit for the result. No numerical SD is reported for this prose position, and no OD-to-dry-weight conversion is performed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Section 2.6.5 states that 34-day ST-PBR cultivations were performed in independent biological triplicates (n = 3), with all subsequent analyses also performed in three independent replicates. Results are arithmetic mean ± standard deviation. These two reported replication levels are preserved without multiplying them into a new sample count or inferring an unreported aggregation hierarchy for Table 1 or the pigment assay.",
+            "locator": "Section 2.6.5 Statistical Analysis, p. 7; Table 1 and Section 3.3, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "The prose explicitly reports a maximum OD680 of 0.358 on day 14. These are printed optical monitoring results; no physical unit or numerical SD is printed for these prose positions. The 680 and 750 labels are measurement wavelengths in nm, not OD units. Figure 4 reports mean ± SD (n = 3), but numerical graph points and errors are not digitized or converted to biomass concentration.",
+            "locator": "Section 3.2 Growth Kinetics and Phase Transition, p. 8, paragraph beginning To precisely evaluate; Figure 4 and caption, p. 8; Section 2.6.1, p. 6, optical-density paragraph; Section 2.6.5, p. 7.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Day 14 maximum, as explicitly assigned by the §3.2 prose. The prose plateau and actual Figure 4 chronology do not resolve to the same maximum timing; no graph point or SD is digitized."
+    },
+    {
+      "measurement_id": "od680-days14-28-plateau",
+      "condition_id": "stirred-photobioreactor",
+      "endpoint": "OTHER",
+      "name": "Optical density at 680 nm",
+      "quantity": {
+        "reported_value": "0.351–0.355",
+        "qualifier": "RANGE",
+        "lower_bound": 0.351,
+        "upper_bound": 0.355,
+        "unit": "not reported",
+        "basis": "Optical density at 680 nm in the reactor culture, transcribed from §3.2. No physical OD unit is printed; the wavelength is not a unit for the result. No numerical SD is reported for this prose position, and no OD-to-dry-weight conversion is performed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Section 2.6.5 states that 34-day ST-PBR cultivations were performed in independent biological triplicates (n = 3), with all subsequent analyses also performed in three independent replicates. Results are arithmetic mean ± standard deviation. These two reported replication levels are preserved without multiplying them into a new sample count or inferring an unreported aggregation hierarchy for Table 1 or the pigment assay.",
+            "locator": "Section 2.6.5 Statistical Analysis, p. 7; Table 1 and Section 3.3, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "The prose explicitly gives an OD680 plateau range of 0.351–0.355 between days 14 and 28. The range is not uncertainty and is not assigned to two separate sampling days. These are printed optical monitoring results; no physical unit or numerical SD is printed for these prose positions. The 680 and 750 labels are measurement wavelengths in nm, not OD units. Figure 4 reports mean ± SD (n = 3), but numerical graph points and errors are not digitized or converted to biomass concentration.",
+            "locator": "Section 3.2 Growth Kinetics and Phase Transition, p. 8, paragraph beginning To precisely evaluate; Figure 4 and caption, p. 8; Section 2.6.1, p. 6, optical-density paragraph; Section 2.6.5, p. 7.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Between days 14 and 28, as explicitly stated in the §3.2 prose. This is the reported plateau range, not an SD, confidence interval or a pair of dated endpoint observations."
+    },
+    {
+      "measurement_id": "od750-rise-start",
+      "condition_id": "stirred-photobioreactor",
+      "endpoint": "OTHER",
+      "name": "Optical density at 750 nm",
+      "quantity": {
+        "reported_value": "0.196",
+        "qualifier": "REPORTED",
+        "value": 0.196,
+        "unit": "not reported",
+        "basis": "Optical density at 750 nm in the reactor culture, transcribed from §3.2. No physical OD unit is printed; the wavelength is not a unit for the result. No numerical SD is reported for this prose position, and no OD-to-dry-weight conversion is performed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Section 2.6.5 states that 34-day ST-PBR cultivations were performed in independent biological triplicates (n = 3), with all subsequent analyses also performed in three independent replicates. Results are arithmetic mean ± standard deviation. These two reported replication levels are preserved without multiplying them into a new sample count or inferring an unreported aggregation hierarchy for Table 1 or the pigment assay.",
+            "locator": "Section 2.6.5 Statistical Analysis, p. 7; Table 1 and Section 3.3, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "The prose reports OD750 rising from 0.196 to 0.348; 0.196 is the starting value, without a separately assigned exact endpoint day. These are printed optical monitoring results; no physical unit or numerical SD is printed for these prose positions. The 680 and 750 labels are measurement wavelengths in nm, not OD units. Figure 4 reports mean ± SD (n = 3), but numerical graph points and errors are not digitized or converted to biomass concentration.",
+            "locator": "Section 3.2 Growth Kinetics and Phase Transition, p. 8, paragraph beginning To precisely evaluate; Figure 4 and caption, p. 8; Section 2.6.1, p. 6, optical-density paragraph; Section 2.6.5, p. 7.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Starting value of the reported OD750 rise in the §3.2 phase-transition narrative. No exact day is separately assigned to this endpoint; no date is inferred from Figure 4."
+    },
+    {
+      "measurement_id": "od750-rise-end",
+      "condition_id": "stirred-photobioreactor",
+      "endpoint": "OTHER",
+      "name": "Optical density at 750 nm",
+      "quantity": {
+        "reported_value": "0.348",
+        "qualifier": "REPORTED",
+        "value": 0.348,
+        "unit": "not reported",
+        "basis": "Optical density at 750 nm in the reactor culture, transcribed from §3.2. No physical OD unit is printed; the wavelength is not a unit for the result. No numerical SD is reported for this prose position, and no OD-to-dry-weight conversion is performed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "Section 2.6.5 states that 34-day ST-PBR cultivations were performed in independent biological triplicates (n = 3), with all subsequent analyses also performed in three independent replicates. Results are arithmetic mean ± standard deviation. These two reported replication levels are preserved without multiplying them into a new sample count or inferring an unreported aggregation hierarchy for Table 1 or the pigment assay.",
+            "locator": "Section 2.6.5 Statistical Analysis, p. 7; Table 1 and Section 3.3, p. 9.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3390/pr14081230",
+            "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+            "claim": "The prose reports OD750 rising from 0.196 to 0.348; 0.348 is the ending value, without a separately assigned exact endpoint day. These are printed optical monitoring results; no physical unit or numerical SD is printed for these prose positions. The 680 and 750 labels are measurement wavelengths in nm, not OD units. Figure 4 reports mean ± SD (n = 3), but numerical graph points and errors are not digitized or converted to biomass concentration.",
+            "locator": "Section 3.2 Growth Kinetics and Phase Transition, p. 8, paragraph beginning To precisely evaluate; Figure 4 and caption, p. 8; Section 2.6.1, p. 6, optical-density paragraph; Section 2.6.5, p. 7.",
+            "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Ending value of the reported OD750 rise in the §3.2 phase-transition narrative. No exact day is separately assigned to this endpoint; no date is inferred from Figure 4."
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "preculture-bottles",
+      "reason": "The 1 L bottle designation supplies no actual working fill, initial-medium amount, transferred inoculum amount or final broth volume."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "preculture-bottles",
+      "reason": "No quantitative preculture-specific endpoint is supplied. Reactor outcomes cannot be assigned to the bottles to create a paired transfer comparison."
+    },
+    {
+      "scope": "media",
+      "condition_id": "preculture-bottles",
+      "reason": "The source names BBM and its supplier but does not print a complete preculture formulation; cited external recipes were not read."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "stirred-photobioreactor",
+      "reason": "Only the 5 L working volume is explicit; nominal capacity, initial-medium amount, inoculum amount and final broth volume are not separately established."
+    },
+    {
+      "scope": "media",
+      "condition_id": "stirred-photobioreactor",
+      "reason": "BBM is explicitly assigned to the precultures. A reactor-specific recipe, exact nutrient treatment across green/stress phases and numerical reactor pH setpoint are not separately supplied; equivalence is not inferred."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "stirred-photobioreactor",
+      "reason": "The study supplies biological and analytical triplicates and mean ± SD, but not their aggregation hierarchy. No uncertainty is printed for the extrapolated concentration. The final pigment sampling day, calibration coefficients, extraction recovery and complete dry-weight normalization equation remain unspecified."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source gives reactor harvest outcomes without matched bottle endpoints. Historical conventional-reactor baselines and future airlift/pilot/industrial comparisons are not observed comparison arms in this study."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No PISCES resource metadata was verified; no flowsheet, unit-operation or techno-economic content is imported."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "stirred-photobioreactor",
+      "reason": "The OD prose does not print a physical unit, numerical SD or separately exact dates for the starting and ending OD750 values. OD680 maximum/range and graph chronology remain inconsistent. No graph digitization, calibrated biomass conversion, significance test or corrected date is inferred."
+    }
+  ],
+  "limitations": [
+    "G1002 and Haematococcus pluvialis are the source-reported strain and organism labels. The source names CAUP as provider; no independent collection accession crosswalk or taxonomic remapping was inspected or inferred.",
+    "The 1 L value denotes the preculture bottle, whereas 5 L is explicitly reactor working volume. The 20 mL sample is an analytical denominator and is not a cultivation-volume observation. Extraction solvents and hardware reservoirs are also excluded from cultivation scales.",
+    "Table 1 day-34 dry mass is observed gravimetry in g per 20 mL sample. The prose 1.315 g/L is a separate source-reported extrapolation, with no printed uncertainty. No conversion, new ratio, uncertainty propagation or unreported yield denominator was calculated.",
+    "Astaxanthin 4.12% ± 0.15% of DW is an empirical HPLC composition assay after enzymatic hydrolysis. Routine calibration/normalization does not by itself create a derived culture endpoint. External cited extraction protocols, calibration coefficients, raw recovery data and a complete DW normalization equation were not inspected or supplied.",
+    "The source explicitly dates the dry-mass final harvest to day 34, but calls the pigment result final without separately printing its sampling day. No distinct explicit day is assigned to that assay. The exact phase-change schedule is also not established consistently by the different stage descriptions.",
+    "The 34-day reactor cultivations have three independent biological replicates; subsequent analyses also have three replicates. Mean ± SD is supplied, but an unreported replicate hierarchy or n = 9 is not constructed. The preculture replicate count and duration are not separately stated.",
+    "Preculture BBM, temperature, photoperiod and initial pH are not silently extended to the reactor. Reactor light, gas and agitation have their own source statements. Results 3.1 describes a maintained 22.00 ± 0.02 °C temperature set point, while Section 2.3 states ±0.02 °C controller accuracy; no independent temperature series or run-to-run temperature SD is supplied. Hardware temperature capability is not a cultivation treatment.",
+    "Settling claims are source-location dependent: the Abstract and Sections 3.1/4.2 describe prevention or no recorded sedimentation, while Section 3.2 and Figure 4 describe late settling/aggregation, and Table 1 labels day 21 as the onset of adhesion. The record preserves this tension without asserting a uniform absence of settling or resolving its onset by graph estimation.",
+    "The source calls the cultivation sequential two-stage batch; continuous operation in the reactor-performance passage does not establish a separate continuous culture with a dilution rate. Reactor validation is actual, but proposed pilot/industrial deployment and future airlift comparison are not additional observed scales.",
+    "No matched preculture endpoint or concurrent conventional-reactor control is retained. Discussion 4.2 explicitly uses historical baselines. Shared strain identity and sequential process context alone do not establish an observed endpoint transfer or a scale-only effect.",
+    "All primary pages and actual Figures 1–6/Table 1 were inspected. Six Table 1 dry-mass timepoints and four explicitly printed OD positions are retained. Remaining graph-only means/errors, hardware diagrams and chromatographic traces are contextual; no graph value was digitized. The downstream equine-adipocyte MTS assay is an extract bioactivity experiment, not an algal cultivation endpoint, and is excluded from typed cultivation measurements. Literature comparators, external cited protocols and raw data are also excluded.",
+    "Article-specific CC BY 4.0 terms were verified from the primary first page and its license annotation. The exact registered local original was reused. The historical import ended with exit 2 and pending publication; no completed sharing is asserted.",
+    "The §3.2 OD680 maximum 0.358 on day 14 overlaps the stated 0.351–0.355 plateau between days 14 and 28. Actual Figure 4 chronology does not clearly match the prose maximum timing. These source conflicts are unresolved; no value, phase boundary or graph date is repaired.",
+    "The four OD positions are optical monitoring observations with no printed physical unit and no numerical prose SD. The 0.351–0.355 interval is a reported range. The 0.196 and 0.348 endpoints of the OD750 rise have no separately explicit days. All chronological positions belong to the same reactor condition and do not establish independent cultivation arms or pairwise statistical significance."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "Section 2.1 identifies Haematococcus pluvialis G1002 from the Culture Collection of Algae of Charles University in Prague (CAUP). Pre-cultures (inocula) were maintained in sterile 1 L laboratory bottles containing Bold’s Basal Medium (BBM; Sigma-Aldrich), at 22 ± 1 °C, a 12:12 h light/dark photoperiod and initial pH 7.3. The 1 L label denotes the bottles, not a stated working fill or transferred inoculum amount. No independent collection crosswalk is supplied by this curation.",
+      "locator": "Section 2.1 Haematococcus pluvialis and Cultivation Conditions, p. 4, first paragraph.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "Section 2.2 explicitly gives 5 L as the working volume of the ST-PBR. It describes a water-jacketed borosilicate-glass vessel, with a dual marine-type impeller and unbaffled geometry described in the continuation. Reactor nominal capacity, initial-medium charge, inoculum amount and final broth volume are not separately supplied. Hardware reservoirs and analytical extraction volumes are not additional cultivation scales.",
+      "locator": "Section 2.2 Construction and Mixing System, pp. 4–5; Figure 3 and caption, p. 5.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "The reactor uses constant 120 RPM agitation and external 630 nm LED panels, with PPFD 60 μmol m−2 s−1 in the green vegetative phase and 300 μmol m−2 s−1 during stress. Section 2.4 reports pH-stat delivery of CO₂-enriched air at total flow 0.1 vvm; Results 3.1 reports maintaining the process temperature at a set point of 22.00 ± 0.02 °C. Section 2.3 separately describes temperature-controller accuracy of ±0.02 °C; this is not an independently reported reactor-temperature mean or run-to-run SD. These are reactor controls. The separate 18.00–32.00 °C controller range and 24.00–30.00 °C heating range describe hardware operation, not a second culture temperature treatment. The reactor-specific medium recipe, nutrient-change protocol and numerical pH setpoint are not separately specified.",
+      "locator": "Section 2.2 continuation and Section 2.3 Lighting and Thermoregulation System, p. 5; Sections 2.3–2.4, p. 6; Section 3.1 Bioreactor Performance Characteristics and Process Stability, pp. 7–8.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "For gravimetry, Section 2.6.1 collects 20 mL culture samples in triplicate, centrifuges them at 4000 rpm for 10 min, discards the supernatant, dries the cell pellet under nitrogen to constant dry weight and weighs it on an analytical balance. The 20 mL is an analytical sample denominator, not reactor working volume. OD at 680 and 750 nm is a separate monitoring method; no OD-to-dry-weight calibration or graph digitization is used for the selected weighed result.",
+      "locator": "Section 2.6.1 Biomass Growth Determination, p. 6, both paragraphs; Table 1, p. 9.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "Astaxanthin sample preparation uses DMSO and acetone extraction of cell pellets, followed by cholesterol-esterase hydrolysis to release free astaxanthin from esterified forms, petroleum-ether extraction and acetone–methanol dissolution. HPLC identification and quantification use an external standard calibration curve and detection at 474 nm. Figure 5 identifies the free-astaxanthin peak after hydrolysis. The selected percentage is an empirical composition assay, not a calculated culture titer, an extraction recovery or a model output; no unreported calibration coefficients or dry-weight normalization equation are supplied here.",
+      "locator": "Section 2.6.2 Extraction and Enzymatic Hydrolysis of Astaxanthin Esters, pp. 6–7; Section 2.6.3 HPLC Analysis, p. 7; Section 3.3 and Figure 5 with caption, p. 9.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "Section 2.6.5 states that 34-day ST-PBR cultivations were performed in independent biological triplicates (n = 3), with all subsequent analyses also performed in three independent replicates. Results are arithmetic mean ± standard deviation. These two reported replication levels are preserved without multiplying them into a new sample count or inferring an unreported aggregation hierarchy for Table 1 or the pigment assay.",
+      "locator": "Section 2.6.5 Statistical Analysis, p. 7; Table 1 and Section 3.3, p. 9.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "Table 1 prints 0.0263 ± 0.0011 g in the Day 34 / Final harvest row under Dry Biomass Weight (20 mL Sample). Section 3.3 independently states final dry biomass 0.0263 g in a 20 mL sample at the final harvest on day 34. This selected result is the observed gravimetric sample mass, with the source’s mean ± SD convention; the aliquot denominator is retained explicitly.",
+      "locator": "Section 3.3 Biomass Production Yield and Metabolic Profile, final paragraph on p. 8 continued at the top of p. 9; Table 1, p. 9, Day 34 / Final harvest row and column header; Section 2.6.5, p. 7.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "The continuation of Section 3.3 reports that the day-34 sample mass corresponds to a concentration of 1.315 g/L when extrapolated to the reactor’s working volume. This concentration is retained as a separate source-reported calculation; no new conversion, uncertainty propagation or reconstruction is performed. The source does not print an uncertainty on 1.315 g/L.",
+      "locator": "Section 3.3, pp. 8–9, sentence beginning Based on the measurements conducted and its continuation immediately before Table 1.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "Section 3.3 reports final astaxanthin content 4.12% ± 0.15% of dry weight (DW), measured by HPLC after enzymatic hydrolysis. The passage calls this final content but does not separately print an astaxanthin sampling day; the explicitly day-34 dry-mass harvest is the immediately preceding account. The dry-weight denominator and source mean ± SD convention are preserved without assigning a culture-volume concentration or an independently explicit pigment day.",
+      "locator": "Section 3.3, p. 9, paragraph after Table 1 and before Figure 5; Section 2.6.5, p. 7; Sections 2.6.2–2.6.3, pp. 6–7.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "The source gives differently scoped settling accounts. Its Abstract reports no recorded sedimentation; Section 3.1 and Discussion 4.2 also describe prevention. Results 3.2 instead describes partial sedimentation or localized aggregation during days 28–34 despite continuous agitation, and Figure 4 marks onset of sedimentation and adhesion. Table 1 labels day 21 Stress induction/Onset of adhesion. These statements are retained as an unresolved location/time distinction, not combined into a claim that no settling occurred throughout cultivation.",
+      "locator": "Abstract, p. 1; Section 3.1, p. 7; Section 3.2 Growth Kinetics and Phase Transition, Figure 4 and caption, p. 8; Table 1, p. 9; Section 4.2 Solving the Hydrodynamics Problem in ST-PBRs, p. 11.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "The paper describes a sequential two-stage batch process and reports quantitative harvest outcomes only for the 5 L working-volume ST-PBR. The 1 L bottles are preculture context without a reported bottle-specific outcome. Discussion 4.2 states that historical baselines were used instead of parallel unoptimized-reactor runs; Conclusion 5 describes future pilot/industrial scaling and a future direct airlift comparison. These are not additional observed cultivation arms or a matched bottle-to-reactor endpoint comparison. The wording continuous operation in Results 3.1 does not supply a dilution rate or establish a separate continuous-fed cultivation.",
+      "locator": "End of Introduction, p. 4; Sections 2.1–2.2, p. 4; Section 2.6.5 and Section 3.1, p. 7; Section 3.3 and Table 1, pp. 8–9; Section 4.2, p. 11; Section 5 Conclusions, item 5, p. 12.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "Table 1 reports 0.0029 ± 0.0002 g for Day 1 / Start, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+      "locator": "Table 1, p. 9, Day 1 / Start row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "Table 1 reports 0.0175 ± 0.0011 g for Day 8 / Exponential growth, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+      "locator": "Table 1, p. 9, Day 8 / Exponential growth row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "Table 1 reports 0.0241 ± 0.0010 g for Day 14 / Max. green phase, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+      "locator": "Table 1, p. 9, Day 14 / Max. green phase row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "Table 1 reports 0.0249 ± 0.0013 g for Day 21 / Stress induction/Onset of adhesion, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+      "locator": "Table 1, p. 9, Day 21 / Stress induction/Onset of adhesion row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "Table 1 reports 0.0256 ± 0.0015 g for Day 28 / Red phase, in its Dry Biomass Weight (20 mL Sample) column. This is observed gravimetric sample mass with the source arithmetic mean ± SD convention; the sample is not the whole reactor. The row is one chronological position in the same reactor cultivation, not an independent treatment arm.",
+      "locator": "Table 1, p. 9, Day 28 / Red phase row and Dry Biomass Weight (20 mL Sample) [g] header; Section 2.6.1, p. 6, gravimetric paragraph; Section 2.6.5, p. 7.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "The prose explicitly reports a maximum OD680 of 0.358 on day 14. These are printed optical monitoring results; no physical unit or numerical SD is printed for these prose positions. The 680 and 750 labels are measurement wavelengths in nm, not OD units. Figure 4 reports mean ± SD (n = 3), but numerical graph points and errors are not digitized or converted to biomass concentration.",
+      "locator": "Section 3.2 Growth Kinetics and Phase Transition, p. 8, paragraph beginning To precisely evaluate; Figure 4 and caption, p. 8; Section 2.6.1, p. 6, optical-density paragraph; Section 2.6.5, p. 7.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "The prose explicitly gives an OD680 plateau range of 0.351–0.355 between days 14 and 28. The range is not uncertainty and is not assigned to two separate sampling days. These are printed optical monitoring results; no physical unit or numerical SD is printed for these prose positions. The 680 and 750 labels are measurement wavelengths in nm, not OD units. Figure 4 reports mean ± SD (n = 3), but numerical graph points and errors are not digitized or converted to biomass concentration.",
+      "locator": "Section 3.2 Growth Kinetics and Phase Transition, p. 8, paragraph beginning To precisely evaluate; Figure 4 and caption, p. 8; Section 2.6.1, p. 6, optical-density paragraph; Section 2.6.5, p. 7.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "The prose reports OD750 rising from 0.196 to 0.348; 0.196 is the starting value, without a separately assigned exact endpoint day. These are printed optical monitoring results; no physical unit or numerical SD is printed for these prose positions. The 680 and 750 labels are measurement wavelengths in nm, not OD units. Figure 4 reports mean ± SD (n = 3), but numerical graph points and errors are not digitized or converted to biomass concentration.",
+      "locator": "Section 3.2 Growth Kinetics and Phase Transition, p. 8, paragraph beginning To precisely evaluate; Figure 4 and caption, p. 8; Section 2.6.1, p. 6, optical-density paragraph; Section 2.6.5, p. 7.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "The prose reports OD750 rising from 0.196 to 0.348; 0.348 is the ending value, without a separately assigned exact endpoint day. These are printed optical monitoring results; no physical unit or numerical SD is printed for these prose positions. The 680 and 750 labels are measurement wavelengths in nm, not OD units. Figure 4 reports mean ± SD (n = 3), but numerical graph points and errors are not digitized or converted to biomass concentration.",
+      "locator": "Section 3.2 Growth Kinetics and Phase Transition, p. 8, paragraph beginning To precisely evaluate; Figure 4 and caption, p. 8; Section 2.6.1, p. 6, optical-density paragraph; Section 2.6.5, p. 7.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3390/pr14081230",
+      "title": "Rudnicki et al. (2026). Development and Validation of an Automated Stirred-Tank Photobioreactor for Astaxanthin Production from Haematococcus pluvialis",
+      "claim": "Section 3.2 assigns the OD680 maximum 0.358 to day 14 while also describing a 0.351–0.355 plateau between days 14 and 28. These overlapping source statements are retained without numerical repair. The actual Figure 4 placement of the highest blue point does not clearly match the prose day-14 attribution; no alternative day or value is estimated. Table 1 labels day 21 Stress induction/Onset of adhesion, while the phase-transition and late-settling prose has different temporal scope. OD750 is reported as rising from 0.196 to 0.348 without separately exact endpoint days. Timepoints are not distinct cultures.",
+      "locator": "Section 3.2 and actual Figure 4 with caption, p. 8; Table 1, p. 9, Day 14 and Day 21 stage labels.",
+      "source_license": "CC BY 4.0; article-specific first-page copyright and Creative Commons Attribution statement, with the PDF annotation linking to https://creativecommons.org/licenses/by/4.0/."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-19T01:37:33Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Add reviewed G1002 cultivation trajectory evidence",
+      "history_file": "history/records/haematococcus-pluvialis-g1002-stirred-photobioreactor-scale-context/2026-12-19T013733Z-codex-researcher-7d283b.yaml"
+    }
+  ]
+}

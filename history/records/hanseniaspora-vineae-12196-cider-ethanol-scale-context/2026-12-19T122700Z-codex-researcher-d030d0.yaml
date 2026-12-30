@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/hanseniaspora-vineae-12196-cider-ethanol-scale-context.yaml",
+    "slug": "hanseniaspora-vineae-12196-cider-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-19T122700Z-codex-researcher-d030d0",
+    "timestamp": "2026-12-19T12:27:00Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Create H. vineae 12_196 cider cultivation-scale record",
+      "details": "Curated Acevedo et al. 2026, DOI 10.3389/fnut.2026.1828580, from the full open-access primary source and its supplementary questionnaire. Preserve the reported Hanseniaspora vineae 12_196 identity, four cultivation and assay contexts, 38 measurements, three volume observations and no inferred cross-scale comparison. Keep the nominal pilot vessel separate from its unreported fill, preserve reported quantity literals and source inconsistencies, and retain the limits of figure-only and sensory evidence. Independent scientific review 20261219T122404Z-acevedo2026-cider-corrected-scientific-fungal resolves the preceding coverage, Table 5 locator and PCA literal/locator findings against this exact target and shared ledger with its correction delta. Admit the accepted scientific content unchanged through the maintained CREATE history transaction."
+    }
+  ]
+}

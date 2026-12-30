@@ -1,0 +1,924 @@
+{
+  "id": "ScaleupMech:saccharomyces-pastorianus-ims0493-wort-maltotriose-scale-context",
+  "name": "Saccharomyces pastorianus IMS0493 wort maltotriose cultivation-scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Actual tall-tube and pilot wort cultures of evolved IMS0493, each with a separately named CBS1483 parental reference. The record preserves source-reported within-scale reductions in residual maltotriose and their different sampling/matrix boundaries; it does not manufacture an absolute or relative cross-scale endpoint comparison.",
+  "organism": {
+    "reported_name": "Saccharomyces pastorianus",
+    "strain_label": "IMS0493",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+        "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+        "claim": "Table 1 identifies Saccharomyces pastorianus IMS0493 as evolved CBS1483 and CBS1483 as the parental Group II brewer's yeast. This record concerns IMS0493, with separate explicitly named CBS1483 reference conditions for the reported relative results. The parental strain is not relabeled IMS0493, and neither a culture-collection identifier nor a genotype/crosswalk is inferred from the labels. Other evolved isolates are excluded.",
+        "locator": "Table 1, p. 3, IMS0493 and CBS1483 rows; Material and Methods, Strains and Maintenance; Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, pp. 6–7.",
+        "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Wort fermentation at two cultivation scales, with parental controls and source-described phenotype transfer. Native outcomes are the two strain-relative reductions, not downstream beer concentration relabeled as broth or a modeled industrial result.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+        "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+        "claim": "Table 1 identifies Saccharomyces pastorianus IMS0493 as evolved CBS1483 and CBS1483 as the parental Group II brewer's yeast. This record concerns IMS0493, with separate explicitly named CBS1483 reference conditions for the reported relative results. The parental strain is not relabeled IMS0493, and neither a culture-collection identifier nor a genotype/crosswalk is inferred from the labels. Other evolved isolates are excluded.",
+        "locator": "Table 1, p. 3, IMS0493 and CBS1483 rows; Material and Methods, Strains and Maintenance; Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, pp. 6–7.",
+        "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+        "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+        "claim": "The pilot inoculation reporting conflicts: Media states 1.0 × 10^7 cells.mL−1, whereas Pilot-Scale Fermentation Experiments prints 1.10^6 cells.mL−1. Both apply to the pilot description; the record does not choose one, reconcile them or infer an inoculum volume. The tall-tube wet-biomass inoculation statement is a different basis.",
+        "locator": "Material and Methods, Media, p. 3, pilot pitching sentence; Pilot-Scale Fermentation Experiments, p. 4, main-fermentation inoculation sentence; Bioreactor and Tall-Tube Batch Cultivation, p. 4, wet-biomass inoculation.",
+        "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+        "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+        "claim": "Sugar concentrations for the tall-tube samples were measured by HPLC with an Aminex HPX-87H column and a differential refractometer. Pilot/bottled-beer fermentable sugars were analyzed by UPLC; Table 3 footnote calls the sugar analysis liquid chromatography. The relative reductions retained here are source-reported calculations from measured sugar outcomes, not direct concentration readings, fitted predictions, transport-assay rates or newly computed ratios. No formula or absolute parental concentration is reconstructed.",
+        "locator": "Material and Methods, Analytical Methods, p. 4, metabolite/HPLC and pilot/bottled-beer passages; Figure 3 caption, p. 8; Figure 7 caption, p. 11; Table 3 footnote, p. 12.",
+        "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+        "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+        "claim": "The source explicitly reports a 3.7-fold decrease of residual maltotriose for IMS0493 relative to S. pastorianus CBS1483 in the tall-tube wort experiments. Figure 3B plots maltotriose, with IMS0493 in green and parental CBS1483 with open symbols. Its caption reports average ± mean deviation of independent duplicate fermentations and an IMS0493-versus-parent Student's t-test p-value of 0.0011. This is a within-scale strain contrast, not a scale ratio; the reported fold result has no separately printed uncertainty or exact summary time.",
+        "locator": "Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, p. 7, passage beginning Of the four single-colony isolates; Figure 3B and caption, p. 8. The separate introductory CBS1483 result in Figure 1 is not used as an absolute denominator.",
+        "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+        "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+        "claim": "The pilot Results report residual maltotriose reduced by 72% for IMS0493 relative to CBS1483 and cite Table 3. The surrounding paragraph discusses green beer and residual fermentation sugar, but Table 3 places its maltotriose row under the standardized-beer analysis. The 72% is therefore retained as the source's within-pilot beer comparison with that unresolved prose/table matrix linkage, not relabeled as an absolute unstandardized broth measurement. Figure 7 separately depicts fermented-wort profiles for CBS1483 (A) and IMS0493 (B), and says sugar concentrations in an independent duplicate differed by less than 2.5%.",
+        "locator": "Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph, sentence beginning This improvement; Figure 7 and caption, p. 11; Table 3, p. 12, STANDARDIZED BEER/SUGARS/maltotriose row and footnote.",
+        "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+        "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+        "claim": "Table 3 reports standardized-beer maltotriose values of 0.69 ± 0.02 %(w/v) for CBS1483 and 0.20 ± 0.00 %(w/v) for IMS0493, with averages ± mean deviation of biological duplicates and a within-scale strain-comparison p-value of 0.04237. These values are retained only to identify the cited sample-matrix boundary, not as native cultivation-broth concentration measurements or reconstructed denominators. The exact 72% narrative is not recomputed from this table. The green-beer total-sugar row is a different endpoint.",
+        "locator": "Table 3, p. 12, STANDARDIZED BEER heading, SUGARS/maltotriose row, statistical footnote; compare Results Technology Transfer, p. 9, first paragraph.",
+        "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+        "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+        "claim": "The authors state that the improved fermentation phenotype persisted in pilot experiments and describe transfer of increased fermentation efficiency. The selected numerical results nevertheless compare IMS0493 with its own same-scale CBS1483 reference: a fold decrease in tall tubes and a percentage decrease linked to pilot beer analysis. The source documents different temperature and oxygenation protocols and distinct inoculation bases. Pilot zinc supplementation and 24 h sampling are reported, while tall-tube zinc supplementation and its sampling schedule are unspecified in the inspected protocol; matching endpoint clocks and the pilot beer-matrix linkage remain unresolved. This SCALE_CONTEXT record represents only the two explicit within-scale strain contrasts and makes no new equivalence or volume-causality claim.",
+        "locator": "Abstract, p. 1; Introduction closing paragraph, p. 3; Results Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, both paragraphs; Material and Methods, Media and Culture Conditions, pp. 3–4; Figures 3/7 and Table 3, pp. 8/11/12.",
+        "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+        "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+        "claim": "The selected work is actual wort batch/pilot cultivation, not the evolutionary chemostat scale series or a physical/computational scale-down model. SM-Mix chemostats, separately stirred synthetic-medium batch arms, isotope transport assays, genomic copy-number predictions and final flavor/standardization productivity calculations are excluded from the native outcome set. Source volume and sampling statements from those experiments are not transferred to the retained wort conditions.",
+        "locator": "Material and Methods, pp. 3–5, separately headed cultivation, uptake and sequencing sections; Results, pp. 5–12, Figures 1–7 and Tables 1–3; Discussion, pp. 9–12.",
+        "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "ims0493-tall-wort",
+      "name": "IMS0493 tall-tube wort fermentation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual evolved IMS0493 culture; CBS1483 has its own separate reference condition. Wort fermentation at 15 °C without mixing.",
+      "strain_context": {
+        "summary": "S. pastorianus IMS0493, the evolved CBS1483 isolate selected in this source.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "Table 1 identifies Saccharomyces pastorianus IMS0493 as evolved CBS1483 and CBS1483 as the parental Group II brewer's yeast. This record concerns IMS0493, with separate explicitly named CBS1483 reference conditions for the reported relative results. The parental strain is not relabeled IMS0493, and neither a culture-collection identifier nor a genotype/crosswalk is inferred from the labels. Other evolved isolates are excluded.",
+            "locator": "Table 1, p. 3, IMS0493 and CBS1483 rows; Material and Methods, Strains and Maintenance; Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, pp. 6–7.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2,
+            "unit": "L",
+            "basis": "Nominal tall-tube capacity for IMS0493; separate from the reported wort amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+                "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+                "claim": "The wort tall-tube protocol uses 2-L cylindro-conical stainless-steel vessels containing 1.9 L of wort before the described main inoculation. Nominal vessel capacity and initial wort amount are retained separately; the source does not label 1.9 L a working or final broth volume. Figure 3 explicitly includes both IMS0493 and parental CBS1483 in this protocol.",
+                "locator": "Material and Methods, Culture Conditions, Bioreactor and Tall-Tube Batch Cultivation, p. 4, paragraph beginning For characterization of evolved isolates in wort; Figure 3 and caption, p. 8.",
+                "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "1.9",
+            "qualifier": "REPORTED",
+            "value": 1.9,
+            "unit": "L",
+            "basis": "Initial wort contained before the described main inoculation for IMS0493; not an inferred working capacity, total initial culture or final broth amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+                "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+                "claim": "The wort tall-tube protocol uses 2-L cylindro-conical stainless-steel vessels containing 1.9 L of wort before the described main inoculation. Nominal vessel capacity and initial wort amount are retained separately; the source does not label 1.9 L a working or final broth volume. Figure 3 explicitly includes both IMS0493 and parental CBS1483 in this protocol.",
+                "locator": "Material and Methods, Culture Conditions, Bioreactor and Tall-Tube Batch Cultivation, p. 4, paragraph beginning For characterization of evolved isolates in wort; Figure 3 and caption, p. 8.",
+                "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "15° Plato barley/wheat industrial wort; main culture at 15 °C, with source-described pre-inoculation oxygenation. Seed/propagation and SM-Mix are separate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "The tall-tube cultures use 15° Plato industrial wort, described under Media as produced from barley and wheat malt. The main fermentation is at 15 °C without mixing; wort is oxygenated to 18 mg L−1 before inoculation. The preceding propagation is performed on wort in the same setup, followed by harvested and washed cells resuspended to 20% (w/v); the main culture is inoculated at 5 gwetbiomass.L−1. These are not the SM-Mix chemostats or the separate synthetic-medium stirred batch experiments. No seed addition volume is inferred from cell loading.",
+            "locator": "Material and Methods, Media, p. 3, passage beginning For propagation and cultivation; Bioreactor and Tall-Tube Batch Cultivation, p. 4, wort paragraph; Figure 3 caption, p. 8, without mixing.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "Table 1 identifies Saccharomyces pastorianus IMS0493 as evolved CBS1483 and CBS1483 as the parental Group II brewer's yeast. This record concerns IMS0493, with separate explicitly named CBS1483 reference conditions for the reported relative results. The parental strain is not relabeled IMS0493, and neither a culture-collection identifier nor a genotype/crosswalk is inferred from the labels. Other evolved isolates are excluded.",
+          "locator": "Table 1, p. 3, IMS0493 and CBS1483 rows; Material and Methods, Strains and Maintenance; Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, pp. 6–7.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The wort tall-tube protocol uses 2-L cylindro-conical stainless-steel vessels containing 1.9 L of wort before the described main inoculation. Nominal vessel capacity and initial wort amount are retained separately; the source does not label 1.9 L a working or final broth volume. Figure 3 explicitly includes both IMS0493 and parental CBS1483 in this protocol.",
+          "locator": "Material and Methods, Culture Conditions, Bioreactor and Tall-Tube Batch Cultivation, p. 4, paragraph beginning For characterization of evolved isolates in wort; Figure 3 and caption, p. 8.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The tall-tube cultures use 15° Plato industrial wort, described under Media as produced from barley and wheat malt. The main fermentation is at 15 °C without mixing; wort is oxygenated to 18 mg L−1 before inoculation. The preceding propagation is performed on wort in the same setup, followed by harvested and washed cells resuspended to 20% (w/v); the main culture is inoculated at 5 gwetbiomass.L−1. These are not the SM-Mix chemostats or the separate synthetic-medium stirred batch experiments. No seed addition volume is inferred from cell loading.",
+          "locator": "Material and Methods, Media, p. 3, passage beginning For propagation and cultivation; Bioreactor and Tall-Tube Batch Cultivation, p. 4, wort paragraph; Figure 3 caption, p. 8, without mixing.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "Sugar concentrations for the tall-tube samples were measured by HPLC with an Aminex HPX-87H column and a differential refractometer. Pilot/bottled-beer fermentable sugars were analyzed by UPLC; Table 3 footnote calls the sugar analysis liquid chromatography. The relative reductions retained here are source-reported calculations from measured sugar outcomes, not direct concentration readings, fitted predictions, transport-assay rates or newly computed ratios. No formula or absolute parental concentration is reconstructed.",
+          "locator": "Material and Methods, Analytical Methods, p. 4, metabolite/HPLC and pilot/bottled-beer passages; Figure 3 caption, p. 8; Figure 7 caption, p. 11; Table 3 footnote, p. 12.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The source explicitly reports a 3.7-fold decrease of residual maltotriose for IMS0493 relative to S. pastorianus CBS1483 in the tall-tube wort experiments. Figure 3B plots maltotriose, with IMS0493 in green and parental CBS1483 with open symbols. Its caption reports average ± mean deviation of independent duplicate fermentations and an IMS0493-versus-parent Student's t-test p-value of 0.0011. This is a within-scale strain contrast, not a scale ratio; the reported fold result has no separately printed uncertainty or exact summary time.",
+          "locator": "Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, p. 7, passage beginning Of the four single-colony isolates; Figure 3B and caption, p. 8. The separate introductory CBS1483 result in Figure 1 is not used as an absolute denominator.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        }
+      ]
+    },
+    {
+      "condition_id": "cbs1483-tall-wort",
+      "name": "CBS1483 tall-tube wort fermentation parental reference",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual CBS1483 parental control, not an IMS0493 culture; retained solely as the same-scale reference for the reported relative outcome. Wort fermentation at 15 °C without mixing.",
+      "strain_context": {
+        "summary": "S. pastorianus CBS1483, the explicitly reported parental reference for IMS0493.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "Table 1 identifies Saccharomyces pastorianus IMS0493 as evolved CBS1483 and CBS1483 as the parental Group II brewer's yeast. This record concerns IMS0493, with separate explicitly named CBS1483 reference conditions for the reported relative results. The parental strain is not relabeled IMS0493, and neither a culture-collection identifier nor a genotype/crosswalk is inferred from the labels. Other evolved isolates are excluded.",
+            "locator": "Table 1, p. 3, IMS0493 and CBS1483 rows; Material and Methods, Strains and Maintenance; Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, pp. 6–7.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2,
+            "unit": "L",
+            "basis": "Nominal tall-tube capacity for CBS1483; separate from the reported wort amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+                "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+                "claim": "The wort tall-tube protocol uses 2-L cylindro-conical stainless-steel vessels containing 1.9 L of wort before the described main inoculation. Nominal vessel capacity and initial wort amount are retained separately; the source does not label 1.9 L a working or final broth volume. Figure 3 explicitly includes both IMS0493 and parental CBS1483 in this protocol.",
+                "locator": "Material and Methods, Culture Conditions, Bioreactor and Tall-Tube Batch Cultivation, p. 4, paragraph beginning For characterization of evolved isolates in wort; Figure 3 and caption, p. 8.",
+                "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "1.9",
+            "qualifier": "REPORTED",
+            "value": 1.9,
+            "unit": "L",
+            "basis": "Initial wort contained before the described main inoculation for CBS1483; not an inferred working capacity, total initial culture or final broth amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+                "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+                "claim": "The wort tall-tube protocol uses 2-L cylindro-conical stainless-steel vessels containing 1.9 L of wort before the described main inoculation. Nominal vessel capacity and initial wort amount are retained separately; the source does not label 1.9 L a working or final broth volume. Figure 3 explicitly includes both IMS0493 and parental CBS1483 in this protocol.",
+                "locator": "Material and Methods, Culture Conditions, Bioreactor and Tall-Tube Batch Cultivation, p. 4, paragraph beginning For characterization of evolved isolates in wort; Figure 3 and caption, p. 8.",
+                "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "15° Plato barley/wheat industrial wort; main culture at 15 °C, with source-described pre-inoculation oxygenation. Seed/propagation and SM-Mix are separate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "The tall-tube cultures use 15° Plato industrial wort, described under Media as produced from barley and wheat malt. The main fermentation is at 15 °C without mixing; wort is oxygenated to 18 mg L−1 before inoculation. The preceding propagation is performed on wort in the same setup, followed by harvested and washed cells resuspended to 20% (w/v); the main culture is inoculated at 5 gwetbiomass.L−1. These are not the SM-Mix chemostats or the separate synthetic-medium stirred batch experiments. No seed addition volume is inferred from cell loading.",
+            "locator": "Material and Methods, Media, p. 3, passage beginning For propagation and cultivation; Bioreactor and Tall-Tube Batch Cultivation, p. 4, wort paragraph; Figure 3 caption, p. 8, without mixing.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "Table 1 identifies Saccharomyces pastorianus IMS0493 as evolved CBS1483 and CBS1483 as the parental Group II brewer's yeast. This record concerns IMS0493, with separate explicitly named CBS1483 reference conditions for the reported relative results. The parental strain is not relabeled IMS0493, and neither a culture-collection identifier nor a genotype/crosswalk is inferred from the labels. Other evolved isolates are excluded.",
+          "locator": "Table 1, p. 3, IMS0493 and CBS1483 rows; Material and Methods, Strains and Maintenance; Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, pp. 6–7.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The wort tall-tube protocol uses 2-L cylindro-conical stainless-steel vessels containing 1.9 L of wort before the described main inoculation. Nominal vessel capacity and initial wort amount are retained separately; the source does not label 1.9 L a working or final broth volume. Figure 3 explicitly includes both IMS0493 and parental CBS1483 in this protocol.",
+          "locator": "Material and Methods, Culture Conditions, Bioreactor and Tall-Tube Batch Cultivation, p. 4, paragraph beginning For characterization of evolved isolates in wort; Figure 3 and caption, p. 8.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The tall-tube cultures use 15° Plato industrial wort, described under Media as produced from barley and wheat malt. The main fermentation is at 15 °C without mixing; wort is oxygenated to 18 mg L−1 before inoculation. The preceding propagation is performed on wort in the same setup, followed by harvested and washed cells resuspended to 20% (w/v); the main culture is inoculated at 5 gwetbiomass.L−1. These are not the SM-Mix chemostats or the separate synthetic-medium stirred batch experiments. No seed addition volume is inferred from cell loading.",
+          "locator": "Material and Methods, Media, p. 3, passage beginning For propagation and cultivation; Bioreactor and Tall-Tube Batch Cultivation, p. 4, wort paragraph; Figure 3 caption, p. 8, without mixing.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "Sugar concentrations for the tall-tube samples were measured by HPLC with an Aminex HPX-87H column and a differential refractometer. Pilot/bottled-beer fermentable sugars were analyzed by UPLC; Table 3 footnote calls the sugar analysis liquid chromatography. The relative reductions retained here are source-reported calculations from measured sugar outcomes, not direct concentration readings, fitted predictions, transport-assay rates or newly computed ratios. No formula or absolute parental concentration is reconstructed.",
+          "locator": "Material and Methods, Analytical Methods, p. 4, metabolite/HPLC and pilot/bottled-beer passages; Figure 3 caption, p. 8; Figure 7 caption, p. 11; Table 3 footnote, p. 12.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The source explicitly reports a 3.7-fold decrease of residual maltotriose for IMS0493 relative to S. pastorianus CBS1483 in the tall-tube wort experiments. Figure 3B plots maltotriose, with IMS0493 in green and parental CBS1483 with open symbols. Its caption reports average ± mean deviation of independent duplicate fermentations and an IMS0493-versus-parent Student's t-test p-value of 0.0011. This is a within-scale strain contrast, not a scale ratio; the reported fold result has no separately printed uncertainty or exact summary time.",
+          "locator": "Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, p. 7, passage beginning Of the four single-colony isolates; Figure 3B and caption, p. 8. The separate introductory CBS1483 result in Figure 1 is not used as an absolute denominator.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        }
+      ]
+    },
+    {
+      "condition_id": "ims0493-pilot-wort",
+      "name": "IMS0493 pilot wort fermentation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual evolved IMS0493 culture; CBS1483 has its own separate reference condition. Non-stirred pilot fermentation with staged temperature and unresolved source pitching-density conflict; later beer analysis is separately scoped.",
+      "strain_context": {
+        "summary": "S. pastorianus IMS0493, the evolved CBS1483 isolate selected in this source.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "Table 1 identifies Saccharomyces pastorianus IMS0493 as evolved CBS1483 and CBS1483 as the parental Group II brewer's yeast. This record concerns IMS0493, with separate explicitly named CBS1483 reference conditions for the reported relative results. The parental strain is not relabeled IMS0493, and neither a culture-collection identifier nor a genotype/crosswalk is inferred from the labels. Other evolved isolates are excluded.",
+            "locator": "Table 1, p. 3, IMS0493 and CBS1483 rows; Material and Methods, Strains and Maintenance; Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, pp. 6–7.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "1,300",
+            "qualifier": "REPORTED",
+            "value": 1300,
+            "unit": "L",
+            "basis": "Nominal pilot tank capacity for IMS0493; separate from the reported wort amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+                "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+                "claim": "The pilot experiments were independent duplicate fermentations for each of IMS0493 and CBS1483 in 1,300 L non-stirred stainless-steel vessels containing 1,000 L of aerated 15.0° Plato wort. The initial wort contains 25 ppm O2 and zinc supplementation to 1.2 mg.L−1. The stated tank size is nominal capacity, and the 1,000 L is the wort fill before inoculation, not a computed working/final broth amount. The separately described propagation volumes do not define an additional selected cultivation stage.",
+                "locator": "Material and Methods, Media, p. 3, pilot tank and propagation passage; Pilot-Scale Fermentation Experiments, p. 4, opening sentences; Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph.",
+                "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "1,000",
+            "qualifier": "REPORTED",
+            "value": 1000,
+            "unit": "L",
+            "basis": "Initial wort contained before the described main inoculation for IMS0493; not an inferred working capacity, total initial culture or final broth amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+                "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+                "claim": "The pilot experiments were independent duplicate fermentations for each of IMS0493 and CBS1483 in 1,300 L non-stirred stainless-steel vessels containing 1,000 L of aerated 15.0° Plato wort. The initial wort contains 25 ppm O2 and zinc supplementation to 1.2 mg.L−1. The stated tank size is nominal capacity, and the 1,000 L is the wort fill before inoculation, not a computed working/final broth amount. The separately described propagation volumes do not define an additional selected cultivation stage.",
+                "locator": "Material and Methods, Media, p. 3, pilot tank and propagation passage; Pilot-Scale Fermentation Experiments, p. 4, opening sentences; Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph.",
+                "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "15.0° Plato industrial wort, source-reported pre-inoculation aeration and zinc addition. No matched replicate-specific composition across scales is inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "The pilot experiments were independent duplicate fermentations for each of IMS0493 and CBS1483 in 1,300 L non-stirred stainless-steel vessels containing 1,000 L of aerated 15.0° Plato wort. The initial wort contains 25 ppm O2 and zinc supplementation to 1.2 mg.L−1. The stated tank size is nominal capacity, and the 1,000 L is the wort fill before inoculation, not a computed working/final broth amount. The separately described propagation volumes do not define an additional selected cultivation stage.",
+            "locator": "Material and Methods, Media, p. 3, pilot tank and propagation passage; Pilot-Scale Fermentation Experiments, p. 4, opening sentences; Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "Pilot cultures start at 8 °C, rise freely to 11 °C, and are raised to 14 °C when gravity reaches 6.5° Plato. The source subsequently describes cooling after the diacetyl criterion, lagering, filtration, bottling and pasteurization, and separately identifies standardized beer in Table 3. Culture samples were taken at 24 h intervals. These operations distinguish fermentation profiles from later beer analyses; they do not establish a common endpoint clock or identical conditions with the 15 °C tall tubes.",
+            "locator": "Material and Methods, Pilot-Scale Fermentation Experiments, p. 4, temperature/control and sampling passage (continues at top of right column); Figure 7, p. 11; Table 3, p. 12, separate GREEN BEER and STANDARDIZED BEER headings.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "The pilot inoculation reporting conflicts: Media states 1.0 × 10^7 cells.mL−1, whereas Pilot-Scale Fermentation Experiments prints 1.10^6 cells.mL−1. Both apply to the pilot description; the record does not choose one, reconcile them or infer an inoculum volume. The tall-tube wet-biomass inoculation statement is a different basis.",
+            "locator": "Material and Methods, Media, p. 3, pilot pitching sentence; Pilot-Scale Fermentation Experiments, p. 4, main-fermentation inoculation sentence; Bioreactor and Tall-Tube Batch Cultivation, p. 4, wet-biomass inoculation.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "Table 1 identifies Saccharomyces pastorianus IMS0493 as evolved CBS1483 and CBS1483 as the parental Group II brewer's yeast. This record concerns IMS0493, with separate explicitly named CBS1483 reference conditions for the reported relative results. The parental strain is not relabeled IMS0493, and neither a culture-collection identifier nor a genotype/crosswalk is inferred from the labels. Other evolved isolates are excluded.",
+          "locator": "Table 1, p. 3, IMS0493 and CBS1483 rows; Material and Methods, Strains and Maintenance; Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, pp. 6–7.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The pilot experiments were independent duplicate fermentations for each of IMS0493 and CBS1483 in 1,300 L non-stirred stainless-steel vessels containing 1,000 L of aerated 15.0° Plato wort. The initial wort contains 25 ppm O2 and zinc supplementation to 1.2 mg.L−1. The stated tank size is nominal capacity, and the 1,000 L is the wort fill before inoculation, not a computed working/final broth amount. The separately described propagation volumes do not define an additional selected cultivation stage.",
+          "locator": "Material and Methods, Media, p. 3, pilot tank and propagation passage; Pilot-Scale Fermentation Experiments, p. 4, opening sentences; Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "Pilot cultures start at 8 °C, rise freely to 11 °C, and are raised to 14 °C when gravity reaches 6.5° Plato. The source subsequently describes cooling after the diacetyl criterion, lagering, filtration, bottling and pasteurization, and separately identifies standardized beer in Table 3. Culture samples were taken at 24 h intervals. These operations distinguish fermentation profiles from later beer analyses; they do not establish a common endpoint clock or identical conditions with the 15 °C tall tubes.",
+          "locator": "Material and Methods, Pilot-Scale Fermentation Experiments, p. 4, temperature/control and sampling passage (continues at top of right column); Figure 7, p. 11; Table 3, p. 12, separate GREEN BEER and STANDARDIZED BEER headings.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The pilot inoculation reporting conflicts: Media states 1.0 × 10^7 cells.mL−1, whereas Pilot-Scale Fermentation Experiments prints 1.10^6 cells.mL−1. Both apply to the pilot description; the record does not choose one, reconcile them or infer an inoculum volume. The tall-tube wet-biomass inoculation statement is a different basis.",
+          "locator": "Material and Methods, Media, p. 3, pilot pitching sentence; Pilot-Scale Fermentation Experiments, p. 4, main-fermentation inoculation sentence; Bioreactor and Tall-Tube Batch Cultivation, p. 4, wet-biomass inoculation.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "Sugar concentrations for the tall-tube samples were measured by HPLC with an Aminex HPX-87H column and a differential refractometer. Pilot/bottled-beer fermentable sugars were analyzed by UPLC; Table 3 footnote calls the sugar analysis liquid chromatography. The relative reductions retained here are source-reported calculations from measured sugar outcomes, not direct concentration readings, fitted predictions, transport-assay rates or newly computed ratios. No formula or absolute parental concentration is reconstructed.",
+          "locator": "Material and Methods, Analytical Methods, p. 4, metabolite/HPLC and pilot/bottled-beer passages; Figure 3 caption, p. 8; Figure 7 caption, p. 11; Table 3 footnote, p. 12.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The pilot Results report residual maltotriose reduced by 72% for IMS0493 relative to CBS1483 and cite Table 3. The surrounding paragraph discusses green beer and residual fermentation sugar, but Table 3 places its maltotriose row under the standardized-beer analysis. The 72% is therefore retained as the source's within-pilot beer comparison with that unresolved prose/table matrix linkage, not relabeled as an absolute unstandardized broth measurement. Figure 7 separately depicts fermented-wort profiles for CBS1483 (A) and IMS0493 (B), and says sugar concentrations in an independent duplicate differed by less than 2.5%.",
+          "locator": "Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph, sentence beginning This improvement; Figure 7 and caption, p. 11; Table 3, p. 12, STANDARDIZED BEER/SUGARS/maltotriose row and footnote.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "Table 3 reports standardized-beer maltotriose values of 0.69 ± 0.02 %(w/v) for CBS1483 and 0.20 ± 0.00 %(w/v) for IMS0493, with averages ± mean deviation of biological duplicates and a within-scale strain-comparison p-value of 0.04237. These values are retained only to identify the cited sample-matrix boundary, not as native cultivation-broth concentration measurements or reconstructed denominators. The exact 72% narrative is not recomputed from this table. The green-beer total-sugar row is a different endpoint.",
+          "locator": "Table 3, p. 12, STANDARDIZED BEER heading, SUGARS/maltotriose row, statistical footnote; compare Results Technology Transfer, p. 9, first paragraph.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        }
+      ]
+    },
+    {
+      "condition_id": "cbs1483-pilot-wort",
+      "name": "CBS1483 pilot wort fermentation parental reference",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual CBS1483 parental control, not an IMS0493 culture; retained solely as the same-scale reference for the reported relative outcome. Non-stirred pilot fermentation with staged temperature and unresolved source pitching-density conflict; later beer analysis is separately scoped.",
+      "strain_context": {
+        "summary": "S. pastorianus CBS1483, the explicitly reported parental reference for IMS0493.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "Table 1 identifies Saccharomyces pastorianus IMS0493 as evolved CBS1483 and CBS1483 as the parental Group II brewer's yeast. This record concerns IMS0493, with separate explicitly named CBS1483 reference conditions for the reported relative results. The parental strain is not relabeled IMS0493, and neither a culture-collection identifier nor a genotype/crosswalk is inferred from the labels. Other evolved isolates are excluded.",
+            "locator": "Table 1, p. 3, IMS0493 and CBS1483 rows; Material and Methods, Strains and Maintenance; Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, pp. 6–7.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "1,300",
+            "qualifier": "REPORTED",
+            "value": 1300,
+            "unit": "L",
+            "basis": "Nominal pilot tank capacity for CBS1483; separate from the reported wort amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+                "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+                "claim": "The pilot experiments were independent duplicate fermentations for each of IMS0493 and CBS1483 in 1,300 L non-stirred stainless-steel vessels containing 1,000 L of aerated 15.0° Plato wort. The initial wort contains 25 ppm O2 and zinc supplementation to 1.2 mg.L−1. The stated tank size is nominal capacity, and the 1,000 L is the wort fill before inoculation, not a computed working/final broth amount. The separately described propagation volumes do not define an additional selected cultivation stage.",
+                "locator": "Material and Methods, Media, p. 3, pilot tank and propagation passage; Pilot-Scale Fermentation Experiments, p. 4, opening sentences; Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph.",
+                "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "1,000",
+            "qualifier": "REPORTED",
+            "value": 1000,
+            "unit": "L",
+            "basis": "Initial wort contained before the described main inoculation for CBS1483; not an inferred working capacity, total initial culture or final broth amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+                "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+                "claim": "The pilot experiments were independent duplicate fermentations for each of IMS0493 and CBS1483 in 1,300 L non-stirred stainless-steel vessels containing 1,000 L of aerated 15.0° Plato wort. The initial wort contains 25 ppm O2 and zinc supplementation to 1.2 mg.L−1. The stated tank size is nominal capacity, and the 1,000 L is the wort fill before inoculation, not a computed working/final broth amount. The separately described propagation volumes do not define an additional selected cultivation stage.",
+                "locator": "Material and Methods, Media, p. 3, pilot tank and propagation passage; Pilot-Scale Fermentation Experiments, p. 4, opening sentences; Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph.",
+                "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "15.0° Plato industrial wort, source-reported pre-inoculation aeration and zinc addition. No matched replicate-specific composition across scales is inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "The pilot experiments were independent duplicate fermentations for each of IMS0493 and CBS1483 in 1,300 L non-stirred stainless-steel vessels containing 1,000 L of aerated 15.0° Plato wort. The initial wort contains 25 ppm O2 and zinc supplementation to 1.2 mg.L−1. The stated tank size is nominal capacity, and the 1,000 L is the wort fill before inoculation, not a computed working/final broth amount. The separately described propagation volumes do not define an additional selected cultivation stage.",
+            "locator": "Material and Methods, Media, p. 3, pilot tank and propagation passage; Pilot-Scale Fermentation Experiments, p. 4, opening sentences; Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "Pilot cultures start at 8 °C, rise freely to 11 °C, and are raised to 14 °C when gravity reaches 6.5° Plato. The source subsequently describes cooling after the diacetyl criterion, lagering, filtration, bottling and pasteurization, and separately identifies standardized beer in Table 3. Culture samples were taken at 24 h intervals. These operations distinguish fermentation profiles from later beer analyses; they do not establish a common endpoint clock or identical conditions with the 15 °C tall tubes.",
+            "locator": "Material and Methods, Pilot-Scale Fermentation Experiments, p. 4, temperature/control and sampling passage (continues at top of right column); Figure 7, p. 11; Table 3, p. 12, separate GREEN BEER and STANDARDIZED BEER headings.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "The pilot inoculation reporting conflicts: Media states 1.0 × 10^7 cells.mL−1, whereas Pilot-Scale Fermentation Experiments prints 1.10^6 cells.mL−1. Both apply to the pilot description; the record does not choose one, reconcile them or infer an inoculum volume. The tall-tube wet-biomass inoculation statement is a different basis.",
+            "locator": "Material and Methods, Media, p. 3, pilot pitching sentence; Pilot-Scale Fermentation Experiments, p. 4, main-fermentation inoculation sentence; Bioreactor and Tall-Tube Batch Cultivation, p. 4, wet-biomass inoculation.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "Table 1 identifies Saccharomyces pastorianus IMS0493 as evolved CBS1483 and CBS1483 as the parental Group II brewer's yeast. This record concerns IMS0493, with separate explicitly named CBS1483 reference conditions for the reported relative results. The parental strain is not relabeled IMS0493, and neither a culture-collection identifier nor a genotype/crosswalk is inferred from the labels. Other evolved isolates are excluded.",
+          "locator": "Table 1, p. 3, IMS0493 and CBS1483 rows; Material and Methods, Strains and Maintenance; Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, pp. 6–7.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The pilot experiments were independent duplicate fermentations for each of IMS0493 and CBS1483 in 1,300 L non-stirred stainless-steel vessels containing 1,000 L of aerated 15.0° Plato wort. The initial wort contains 25 ppm O2 and zinc supplementation to 1.2 mg.L−1. The stated tank size is nominal capacity, and the 1,000 L is the wort fill before inoculation, not a computed working/final broth amount. The separately described propagation volumes do not define an additional selected cultivation stage.",
+          "locator": "Material and Methods, Media, p. 3, pilot tank and propagation passage; Pilot-Scale Fermentation Experiments, p. 4, opening sentences; Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "Pilot cultures start at 8 °C, rise freely to 11 °C, and are raised to 14 °C when gravity reaches 6.5° Plato. The source subsequently describes cooling after the diacetyl criterion, lagering, filtration, bottling and pasteurization, and separately identifies standardized beer in Table 3. Culture samples were taken at 24 h intervals. These operations distinguish fermentation profiles from later beer analyses; they do not establish a common endpoint clock or identical conditions with the 15 °C tall tubes.",
+          "locator": "Material and Methods, Pilot-Scale Fermentation Experiments, p. 4, temperature/control and sampling passage (continues at top of right column); Figure 7, p. 11; Table 3, p. 12, separate GREEN BEER and STANDARDIZED BEER headings.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The pilot inoculation reporting conflicts: Media states 1.0 × 10^7 cells.mL−1, whereas Pilot-Scale Fermentation Experiments prints 1.10^6 cells.mL−1. Both apply to the pilot description; the record does not choose one, reconcile them or infer an inoculum volume. The tall-tube wet-biomass inoculation statement is a different basis.",
+          "locator": "Material and Methods, Media, p. 3, pilot pitching sentence; Pilot-Scale Fermentation Experiments, p. 4, main-fermentation inoculation sentence; Bioreactor and Tall-Tube Batch Cultivation, p. 4, wet-biomass inoculation.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "Sugar concentrations for the tall-tube samples were measured by HPLC with an Aminex HPX-87H column and a differential refractometer. Pilot/bottled-beer fermentable sugars were analyzed by UPLC; Table 3 footnote calls the sugar analysis liquid chromatography. The relative reductions retained here are source-reported calculations from measured sugar outcomes, not direct concentration readings, fitted predictions, transport-assay rates or newly computed ratios. No formula or absolute parental concentration is reconstructed.",
+          "locator": "Material and Methods, Analytical Methods, p. 4, metabolite/HPLC and pilot/bottled-beer passages; Figure 3 caption, p. 8; Figure 7 caption, p. 11; Table 3 footnote, p. 12.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The pilot Results report residual maltotriose reduced by 72% for IMS0493 relative to CBS1483 and cite Table 3. The surrounding paragraph discusses green beer and residual fermentation sugar, but Table 3 places its maltotriose row under the standardized-beer analysis. The 72% is therefore retained as the source's within-pilot beer comparison with that unresolved prose/table matrix linkage, not relabeled as an absolute unstandardized broth measurement. Figure 7 separately depicts fermented-wort profiles for CBS1483 (A) and IMS0493 (B), and says sugar concentrations in an independent duplicate differed by less than 2.5%.",
+          "locator": "Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph, sentence beginning This improvement; Figure 7 and caption, p. 11; Table 3, p. 12, STANDARDIZED BEER/SUGARS/maltotriose row and footnote.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "Table 3 reports standardized-beer maltotriose values of 0.69 ± 0.02 %(w/v) for CBS1483 and 0.20 ± 0.00 %(w/v) for IMS0493, with averages ± mean deviation of biological duplicates and a within-scale strain-comparison p-value of 0.04237. These values are retained only to identify the cited sample-matrix boundary, not as native cultivation-broth concentration measurements or reconstructed denominators. The exact 72% narrative is not recomputed from this table. The green-beer total-sugar row is a different endpoint.",
+          "locator": "Table 3, p. 12, STANDARDIZED BEER heading, SUGARS/maltotriose row, statistical footnote; compare Results Technology Transfer, p. 9, first paragraph.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "ims0493-tall-relative-maltotriose-decrease",
+      "condition_id": "ims0493-tall-wort",
+      "reference_condition_id": "cbs1483-tall-wort",
+      "endpoint": "OTHER",
+      "name": "Residual maltotriose decrease relative to CBS1483",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "3.7-fold decrease",
+        "qualifier": "REPORTED",
+        "value": 3.7,
+        "unit": "fold",
+        "basis": "Source-reported reduction of residual maltotriose for IMS0493 relative to the CBS1483 tall-tube wort reference, not relative to a pilot culture. The source fold calculation is preserved without an inferred reciprocal, absolute denominator or percent conversion.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "The source explicitly reports a 3.7-fold decrease of residual maltotriose for IMS0493 relative to S. pastorianus CBS1483 in the tall-tube wort experiments. Figure 3B plots maltotriose, with IMS0493 in green and parental CBS1483 with open symbols. Its caption reports average ± mean deviation of independent duplicate fermentations and an IMS0493-versus-parent Student's t-test p-value of 0.0011. This is a within-scale strain contrast, not a scale ratio; the reported fold result has no separately printed uncertainty or exact summary time.",
+            "locator": "Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, p. 7, passage beginning Of the four single-colony isolates; Figure 3B and caption, p. 8. The separate introductory CBS1483 result in Figure 1 is not used as an absolute denominator.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "Sugar concentrations for the tall-tube samples were measured by HPLC with an Aminex HPX-87H column and a differential refractometer. Pilot/bottled-beer fermentable sugars were analyzed by UPLC; Table 3 footnote calls the sugar analysis liquid chromatography. The relative reductions retained here are source-reported calculations from measured sugar outcomes, not direct concentration readings, fitted predictions, transport-assay rates or newly computed ratios. No formula or absolute parental concentration is reconstructed.",
+            "locator": "Material and Methods, Analytical Methods, p. 4, metabolite/HPLC and pilot/bottled-beer passages; Figure 3 caption, p. 8; Figure 7 caption, p. 11; Table 3 footnote, p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "The wort tall-tube protocol uses 2-L cylindro-conical stainless-steel vessels containing 1.9 L of wort before the described main inoculation. Nominal vessel capacity and initial wort amount are retained separately; the source does not label 1.9 L a working or final broth volume. Figure 3 explicitly includes both IMS0493 and parental CBS1483 in this protocol.",
+            "locator": "Material and Methods, Culture Conditions, Bioreactor and Tall-Tube Batch Cultivation, p. 4, paragraph beginning For characterization of evolved isolates in wort; Figure 3 and caption, p. 8.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "The tall-tube cultures use 15° Plato industrial wort, described under Media as produced from barley and wheat malt. The main fermentation is at 15 °C without mixing; wort is oxygenated to 18 mg L−1 before inoculation. The preceding propagation is performed on wort in the same setup, followed by harvested and washed cells resuspended to 20% (w/v); the main culture is inoculated at 5 gwetbiomass.L−1. These are not the SM-Mix chemostats or the separate synthetic-medium stirred batch experiments. No seed addition volume is inferred from cell loading.",
+            "locator": "Material and Methods, Media, p. 3, passage beginning For propagation and cultivation; Bioreactor and Tall-Tube Batch Cultivation, p. 4, wort paragraph; Figure 3 caption, p. 8, without mixing.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          }
+        ]
+      },
+      "sampling_context": "Residual-concentration summary from the source Results, with actual Figure 3B and its independent-duplicate/mean-deviation caption. The fold statement itself has no explicit numeric sampling time or separate uncertainty. No final-hour value is digitized from the plot, and the separate introductory 15-day CBS1483 concentration is not assigned as this denominator."
+    },
+    {
+      "measurement_id": "ims0493-pilot-relative-maltotriose-decrease",
+      "condition_id": "ims0493-pilot-wort",
+      "reference_condition_id": "cbs1483-pilot-wort",
+      "endpoint": "OTHER",
+      "name": "Residual maltotriose decrease relative to CBS1483",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "72%",
+        "qualifier": "REPORTED",
+        "value": 72,
+        "unit": "%",
+        "basis": "Source-reported pilot-scale decrease for IMS0493 relative to the CBS1483 pilot reference, not a tall-to-pilot difference. The Results cite Table 3, whose maltotriose row concerns standardized beer, while the surrounding prose discusses green beer. Preserve this matrix linkage as unresolved; do not interpret the percentage as an absolute raw-broth concentration or calculate it anew from Table 3.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "The pilot Results report residual maltotriose reduced by 72% for IMS0493 relative to CBS1483 and cite Table 3. The surrounding paragraph discusses green beer and residual fermentation sugar, but Table 3 places its maltotriose row under the standardized-beer analysis. The 72% is therefore retained as the source's within-pilot beer comparison with that unresolved prose/table matrix linkage, not relabeled as an absolute unstandardized broth measurement. Figure 7 separately depicts fermented-wort profiles for CBS1483 (A) and IMS0493 (B), and says sugar concentrations in an independent duplicate differed by less than 2.5%.",
+            "locator": "Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph, sentence beginning This improvement; Figure 7 and caption, p. 11; Table 3, p. 12, STANDARDIZED BEER/SUGARS/maltotriose row and footnote.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "Table 3 reports standardized-beer maltotriose values of 0.69 ± 0.02 %(w/v) for CBS1483 and 0.20 ± 0.00 %(w/v) for IMS0493, with averages ± mean deviation of biological duplicates and a within-scale strain-comparison p-value of 0.04237. These values are retained only to identify the cited sample-matrix boundary, not as native cultivation-broth concentration measurements or reconstructed denominators. The exact 72% narrative is not recomputed from this table. The green-beer total-sugar row is a different endpoint.",
+            "locator": "Table 3, p. 12, STANDARDIZED BEER heading, SUGARS/maltotriose row, statistical footnote; compare Results Technology Transfer, p. 9, first paragraph.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "Sugar concentrations for the tall-tube samples were measured by HPLC with an Aminex HPX-87H column and a differential refractometer. Pilot/bottled-beer fermentable sugars were analyzed by UPLC; Table 3 footnote calls the sugar analysis liquid chromatography. The relative reductions retained here are source-reported calculations from measured sugar outcomes, not direct concentration readings, fitted predictions, transport-assay rates or newly computed ratios. No formula or absolute parental concentration is reconstructed.",
+            "locator": "Material and Methods, Analytical Methods, p. 4, metabolite/HPLC and pilot/bottled-beer passages; Figure 3 caption, p. 8; Figure 7 caption, p. 11; Table 3 footnote, p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+            "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+            "claim": "The pilot experiments were independent duplicate fermentations for each of IMS0493 and CBS1483 in 1,300 L non-stirred stainless-steel vessels containing 1,000 L of aerated 15.0° Plato wort. The initial wort contains 25 ppm O2 and zinc supplementation to 1.2 mg.L−1. The stated tank size is nominal capacity, and the 1,000 L is the wort fill before inoculation, not a computed working/final broth amount. The separately described propagation volumes do not define an additional selected cultivation stage.",
+            "locator": "Material and Methods, Media, p. 3, pilot tank and propagation passage; Pilot-Scale Fermentation Experiments, p. 4, opening sentences; Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph.",
+            "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+          }
+        ]
+      },
+      "sampling_context": "Source end-of-fermentation/residual beer comparison; no single numeric time is assigned to the 72% statement. Pilot cultures were independently duplicated, and Figure 7 reports separate fermented-wort profiles with less than 2.5% difference in an independent repeat. Table 3 biological-duplicate mean deviation pertains to its absolute standardized-beer entries, not a newly assigned uncertainty on 72%."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "ims0493-versus-cbs1483-tall-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "ims0493-tall-wort",
+        "cbs1483-tall-wort"
+      ],
+      "endpoint": "OTHER",
+      "measurement_ids": [
+        "ims0493-tall-relative-maltotriose-decrease"
+      ],
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Explicit within-tall-tube strain comparison in the source Results and Figure 3; both named cultures follow the same described wort protocol. The reported relative maltotriose reduction does not compare cultivation scales or establish numerical equivalence.",
+      "interpretation": "IMS0493 has a source-reported 3.7-fold decrease in residual maltotriose relative to its parental tall-tube reference; no absolute reference concentration is reconstructed.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The source explicitly reports a 3.7-fold decrease of residual maltotriose for IMS0493 relative to S. pastorianus CBS1483 in the tall-tube wort experiments. Figure 3B plots maltotriose, with IMS0493 in green and parental CBS1483 with open symbols. Its caption reports average ± mean deviation of independent duplicate fermentations and an IMS0493-versus-parent Student's t-test p-value of 0.0011. This is a within-scale strain contrast, not a scale ratio; the reported fold result has no separately printed uncertainty or exact summary time.",
+          "locator": "Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, p. 7, passage beginning Of the four single-colony isolates; Figure 3B and caption, p. 8. The separate introductory CBS1483 result in Figure 1 is not used as an absolute denominator.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The wort tall-tube protocol uses 2-L cylindro-conical stainless-steel vessels containing 1.9 L of wort before the described main inoculation. Nominal vessel capacity and initial wort amount are retained separately; the source does not label 1.9 L a working or final broth volume. Figure 3 explicitly includes both IMS0493 and parental CBS1483 in this protocol.",
+          "locator": "Material and Methods, Culture Conditions, Bioreactor and Tall-Tube Batch Cultivation, p. 4, paragraph beginning For characterization of evolved isolates in wort; Figure 3 and caption, p. 8.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The tall-tube cultures use 15° Plato industrial wort, described under Media as produced from barley and wheat malt. The main fermentation is at 15 °C without mixing; wort is oxygenated to 18 mg L−1 before inoculation. The preceding propagation is performed on wort in the same setup, followed by harvested and washed cells resuspended to 20% (w/v); the main culture is inoculated at 5 gwetbiomass.L−1. These are not the SM-Mix chemostats or the separate synthetic-medium stirred batch experiments. No seed addition volume is inferred from cell loading.",
+          "locator": "Material and Methods, Media, p. 3, passage beginning For propagation and cultivation; Bioreactor and Tall-Tube Batch Cultivation, p. 4, wort paragraph; Figure 3 caption, p. 8, without mixing.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The authors state that the improved fermentation phenotype persisted in pilot experiments and describe transfer of increased fermentation efficiency. The selected numerical results nevertheless compare IMS0493 with its own same-scale CBS1483 reference: a fold decrease in tall tubes and a percentage decrease linked to pilot beer analysis. The source documents different temperature and oxygenation protocols and distinct inoculation bases. Pilot zinc supplementation and 24 h sampling are reported, while tall-tube zinc supplementation and its sampling schedule are unspecified in the inspected protocol; matching endpoint clocks and the pilot beer-matrix linkage remain unresolved. This SCALE_CONTEXT record represents only the two explicit within-scale strain contrasts and makes no new equivalence or volume-causality claim.",
+          "locator": "Abstract, p. 1; Introduction closing paragraph, p. 3; Results Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, both paragraphs; Material and Methods, Media and Culture Conditions, pp. 3–4; Figures 3/7 and Table 3, pp. 8/11/12.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        }
+      ]
+    },
+    {
+      "comparison_id": "ims0493-versus-cbs1483-pilot-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "ims0493-pilot-wort",
+        "cbs1483-pilot-wort"
+      ],
+      "endpoint": "OTHER",
+      "measurement_ids": [
+        "ims0493-pilot-relative-maltotriose-decrease"
+      ],
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Explicit within-pilot strain comparison in the source Results, with separate CBS1483 and IMS0493 cultures. The narrative percentage points to Table 3 standardized beer, and that matrix qualification is retained. It does not compare a pilot culture with a tall tube or establish an isolated volume effect.",
+      "interpretation": "IMS0493 has a source-reported 72% residual-maltotriose reduction relative to its parental pilot reference, under the unresolved prose/table beer-matrix linkage. No cross-scale ratio or table recalculation is introduced.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The pilot Results report residual maltotriose reduced by 72% for IMS0493 relative to CBS1483 and cite Table 3. The surrounding paragraph discusses green beer and residual fermentation sugar, but Table 3 places its maltotriose row under the standardized-beer analysis. The 72% is therefore retained as the source's within-pilot beer comparison with that unresolved prose/table matrix linkage, not relabeled as an absolute unstandardized broth measurement. Figure 7 separately depicts fermented-wort profiles for CBS1483 (A) and IMS0493 (B), and says sugar concentrations in an independent duplicate differed by less than 2.5%.",
+          "locator": "Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph, sentence beginning This improvement; Figure 7 and caption, p. 11; Table 3, p. 12, STANDARDIZED BEER/SUGARS/maltotriose row and footnote.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "Table 3 reports standardized-beer maltotriose values of 0.69 ± 0.02 %(w/v) for CBS1483 and 0.20 ± 0.00 %(w/v) for IMS0493, with averages ± mean deviation of biological duplicates and a within-scale strain-comparison p-value of 0.04237. These values are retained only to identify the cited sample-matrix boundary, not as native cultivation-broth concentration measurements or reconstructed denominators. The exact 72% narrative is not recomputed from this table. The green-beer total-sugar row is a different endpoint.",
+          "locator": "Table 3, p. 12, STANDARDIZED BEER heading, SUGARS/maltotriose row, statistical footnote; compare Results Technology Transfer, p. 9, first paragraph.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The pilot experiments were independent duplicate fermentations for each of IMS0493 and CBS1483 in 1,300 L non-stirred stainless-steel vessels containing 1,000 L of aerated 15.0° Plato wort. The initial wort contains 25 ppm O2 and zinc supplementation to 1.2 mg.L−1. The stated tank size is nominal capacity, and the 1,000 L is the wort fill before inoculation, not a computed working/final broth amount. The separately described propagation volumes do not define an additional selected cultivation stage.",
+          "locator": "Material and Methods, Media, p. 3, pilot tank and propagation passage; Pilot-Scale Fermentation Experiments, p. 4, opening sentences; Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "Pilot cultures start at 8 °C, rise freely to 11 °C, and are raised to 14 °C when gravity reaches 6.5° Plato. The source subsequently describes cooling after the diacetyl criterion, lagering, filtration, bottling and pasteurization, and separately identifies standardized beer in Table 3. Culture samples were taken at 24 h intervals. These operations distinguish fermentation profiles from later beer analyses; they do not establish a common endpoint clock or identical conditions with the 15 °C tall tubes.",
+          "locator": "Material and Methods, Pilot-Scale Fermentation Experiments, p. 4, temperature/control and sampling passage (continues at top of right column); Figure 7, p. 11; Table 3, p. 12, separate GREEN BEER and STANDARDIZED BEER headings.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The pilot inoculation reporting conflicts: Media states 1.0 × 10^7 cells.mL−1, whereas Pilot-Scale Fermentation Experiments prints 1.10^6 cells.mL−1. Both apply to the pilot description; the record does not choose one, reconcile them or infer an inoculum volume. The tall-tube wet-biomass inoculation statement is a different basis.",
+          "locator": "Material and Methods, Media, p. 3, pilot pitching sentence; Pilot-Scale Fermentation Experiments, p. 4, main-fermentation inoculation sentence; Bioreactor and Tall-Tube Batch Cultivation, p. 4, wet-biomass inoculation.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+          "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+          "claim": "The authors state that the improved fermentation phenotype persisted in pilot experiments and describe transfer of increased fermentation efficiency. The selected numerical results nevertheless compare IMS0493 with its own same-scale CBS1483 reference: a fold decrease in tall tubes and a percentage decrease linked to pilot beer analysis. The source documents different temperature and oxygenation protocols and distinct inoculation bases. Pilot zinc supplementation and 24 h sampling are reported, while tall-tube zinc supplementation and its sampling schedule are unspecified in the inspected protocol; matching endpoint clocks and the pilot beer-matrix linkage remain unresolved. This SCALE_CONTEXT record represents only the two explicit within-scale strain contrasts and makes no new equivalence or volume-causality claim.",
+          "locator": "Abstract, p. 1; Introduction closing paragraph, p. 3; Results Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, both paragraphs; Material and Methods, Media and Culture Conditions, pp. 3–4; Figures 3/7 and Table 3, pp. 8/11/12.",
+          "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "IMS0493 is the focal source-reported evolved strain. CBS1483 has two explicitly separate parental reference conditions; it is never silently assigned to IMS0493. No external accession, collection mapping or causal genotype was independently verified.",
+    "The 2 L and 1,300 L values are nominal vessel capacities. The 1.9 L and 1,000 L values are stated wort amounts before inoculation, retained as INITIAL_MEDIUM_VOLUME. Working, inoculum, total initial culture and final broth volumes are not inferred. Propagation stages are excluded.",
+    "Only the exact relative outcomes 3.7-fold decrease and 72% are native measurements. Both are source-reported calculations against their own same-scale CBS1483 reference. No raw concentration, denominator, reciprocal, percentage conversion or new scale ratio is calculated.",
+    "The 72% narrative cites Table 3 amid discussion of green beer, whereas the table maltotriose row belongs to standardized beer. Its matrix linkage remains unresolved. The two standardized-beer absolute concentrations are context evidence only, not native unstandardized cultivation-broth measurements.",
+    "Figure 3 defines independent duplicate fermentations and mean deviation, but the fold summary has no separately reported uncertainty or exact numeric endpoint clock. Figure 7 reports an independent duplicate with sugar concentrations differing by less than 2.5%; this does not supply an error bar for the narrative 72%.",
+    "Table 3 means, mean deviations and significance tests are based on biological duplicates and the indicated beer matrices. They do not constitute cross-scale hypothesis tests; no p-value or uncertainty is transplanted between the selected summaries.",
+    "Pilot inoculation differs within the source: Media gives 1.0 × 10^7 cells.mL−1, and Pilot-Scale Fermentation Experiments prints 1.10^6 cells.mL−1. Neither is selected as the resolved value. Tall-tube inoculation has a different wet-biomass basis.",
+    "Wort gravity alone does not establish matched media or controls. Temperature and oxygenation protocols differ, and inoculation is reported on distinct bases. Zinc supplementation and 24 h sampling are specified for the pilot, while the corresponding tall-tube supplementation and sampling schedule are unreported in the inspected protocol. No common final hour, biological replicate pairing or volume-only causal effect is inferred.",
+    "The source explicitly describes transfer of improved fermentation phenotype, but this narrow SCALE_CONTEXT record uses two within-scale strain contrasts. Its relative units and matrix/time boundaries do not support an absolute cross-scale endpoint comparison.",
+    "The separate CBS1483 introductory 15-day residual concentration, other evolved isolates, synthetic-medium batch cultures, evolutionary chemostats, labeled-sugar transport assays, genome predictions and flavor/productivity calculations are excluded. No supplementary experiment is imported.",
+    "Actual Figures 3 and 7, Table 3 and the retained Table 1 rows were inspected. The complete primary text was read, but separate supplementary files, the cited protocol literature and external collection catalogue were not independently assessed."
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "IMS0493 is the focal source-reported evolved strain. CBS1483 has two explicitly separate parental reference conditions; it is never silently assigned to IMS0493. No external accession, collection mapping or causal genotype was independently verified."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "ims0493-tall-wort",
+      "reason": "Only nominal vessel and initial wort amounts are retained; inoculum addition, actual total initial culture, working capacity and final broth volume are unresolved."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "cbs1483-tall-wort",
+      "reason": "Only nominal vessel and initial wort amounts are retained; inoculum addition, actual total initial culture, working capacity and final broth volume are unresolved."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "ims0493-pilot-wort",
+      "reason": "Only nominal vessel and initial wort amounts are retained; inoculum addition, actual total initial culture, working capacity and final broth volume are unresolved."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "cbs1483-pilot-wort",
+      "reason": "Only nominal vessel and initial wort amounts are retained; inoculum addition, actual total initial culture, working capacity and final broth volume are unresolved."
+    },
+    {
+      "scope": "media",
+      "reason": "Replicate-matched substrate composition and identical control histories across scales were not established; source wort, oxygenation and zinc contexts remain separate."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Relative summaries lack separately reported uncertainty and exact matching endpoint clocks; the pilot percentage has an unresolved green-beer prose versus standardized-beer Table 3 linkage."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Only within-scale parental-strain contrasts are encoded. Source qualitative transfer language does not establish a matched absolute cross-scale endpoint under the retained matrix and clock limits."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource was established."
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+      "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+      "claim": "Table 1 identifies Saccharomyces pastorianus IMS0493 as evolved CBS1483 and CBS1483 as the parental Group II brewer's yeast. This record concerns IMS0493, with separate explicitly named CBS1483 reference conditions for the reported relative results. The parental strain is not relabeled IMS0493, and neither a culture-collection identifier nor a genotype/crosswalk is inferred from the labels. Other evolved isolates are excluded.",
+      "locator": "Table 1, p. 3, IMS0493 and CBS1483 rows; Material and Methods, Strains and Maintenance; Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, pp. 6–7.",
+      "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+      "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+      "claim": "The wort tall-tube protocol uses 2-L cylindro-conical stainless-steel vessels containing 1.9 L of wort before the described main inoculation. Nominal vessel capacity and initial wort amount are retained separately; the source does not label 1.9 L a working or final broth volume. Figure 3 explicitly includes both IMS0493 and parental CBS1483 in this protocol.",
+      "locator": "Material and Methods, Culture Conditions, Bioreactor and Tall-Tube Batch Cultivation, p. 4, paragraph beginning For characterization of evolved isolates in wort; Figure 3 and caption, p. 8.",
+      "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+      "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+      "claim": "The tall-tube cultures use 15° Plato industrial wort, described under Media as produced from barley and wheat malt. The main fermentation is at 15 °C without mixing; wort is oxygenated to 18 mg L−1 before inoculation. The preceding propagation is performed on wort in the same setup, followed by harvested and washed cells resuspended to 20% (w/v); the main culture is inoculated at 5 gwetbiomass.L−1. These are not the SM-Mix chemostats or the separate synthetic-medium stirred batch experiments. No seed addition volume is inferred from cell loading.",
+      "locator": "Material and Methods, Media, p. 3, passage beginning For propagation and cultivation; Bioreactor and Tall-Tube Batch Cultivation, p. 4, wort paragraph; Figure 3 caption, p. 8, without mixing.",
+      "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+      "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+      "claim": "The pilot experiments were independent duplicate fermentations for each of IMS0493 and CBS1483 in 1,300 L non-stirred stainless-steel vessels containing 1,000 L of aerated 15.0° Plato wort. The initial wort contains 25 ppm O2 and zinc supplementation to 1.2 mg.L−1. The stated tank size is nominal capacity, and the 1,000 L is the wort fill before inoculation, not a computed working/final broth amount. The separately described propagation volumes do not define an additional selected cultivation stage.",
+      "locator": "Material and Methods, Media, p. 3, pilot tank and propagation passage; Pilot-Scale Fermentation Experiments, p. 4, opening sentences; Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph.",
+      "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+      "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+      "claim": "Pilot cultures start at 8 °C, rise freely to 11 °C, and are raised to 14 °C when gravity reaches 6.5° Plato. The source subsequently describes cooling after the diacetyl criterion, lagering, filtration, bottling and pasteurization, and separately identifies standardized beer in Table 3. Culture samples were taken at 24 h intervals. These operations distinguish fermentation profiles from later beer analyses; they do not establish a common endpoint clock or identical conditions with the 15 °C tall tubes.",
+      "locator": "Material and Methods, Pilot-Scale Fermentation Experiments, p. 4, temperature/control and sampling passage (continues at top of right column); Figure 7, p. 11; Table 3, p. 12, separate GREEN BEER and STANDARDIZED BEER headings.",
+      "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+      "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+      "claim": "The pilot inoculation reporting conflicts: Media states 1.0 × 10^7 cells.mL−1, whereas Pilot-Scale Fermentation Experiments prints 1.10^6 cells.mL−1. Both apply to the pilot description; the record does not choose one, reconcile them or infer an inoculum volume. The tall-tube wet-biomass inoculation statement is a different basis.",
+      "locator": "Material and Methods, Media, p. 3, pilot pitching sentence; Pilot-Scale Fermentation Experiments, p. 4, main-fermentation inoculation sentence; Bioreactor and Tall-Tube Batch Cultivation, p. 4, wet-biomass inoculation.",
+      "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+      "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+      "claim": "Sugar concentrations for the tall-tube samples were measured by HPLC with an Aminex HPX-87H column and a differential refractometer. Pilot/bottled-beer fermentable sugars were analyzed by UPLC; Table 3 footnote calls the sugar analysis liquid chromatography. The relative reductions retained here are source-reported calculations from measured sugar outcomes, not direct concentration readings, fitted predictions, transport-assay rates or newly computed ratios. No formula or absolute parental concentration is reconstructed.",
+      "locator": "Material and Methods, Analytical Methods, p. 4, metabolite/HPLC and pilot/bottled-beer passages; Figure 3 caption, p. 8; Figure 7 caption, p. 11; Table 3 footnote, p. 12.",
+      "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+      "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+      "claim": "The source explicitly reports a 3.7-fold decrease of residual maltotriose for IMS0493 relative to S. pastorianus CBS1483 in the tall-tube wort experiments. Figure 3B plots maltotriose, with IMS0493 in green and parental CBS1483 with open symbols. Its caption reports average ± mean deviation of independent duplicate fermentations and an IMS0493-versus-parent Student's t-test p-value of 0.0011. This is a within-scale strain contrast, not a scale ratio; the reported fold result has no separately printed uncertainty or exact summary time.",
+      "locator": "Results, Single Colony Isolate IMS0493 Expresses an Improved Phenotype Representative of the Final Evolved Culture, p. 7, passage beginning Of the four single-colony isolates; Figure 3B and caption, p. 8. The separate introductory CBS1483 result in Figure 1 is not used as an absolute denominator.",
+      "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+      "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+      "claim": "The pilot Results report residual maltotriose reduced by 72% for IMS0493 relative to CBS1483 and cite Table 3. The surrounding paragraph discusses green beer and residual fermentation sugar, but Table 3 places its maltotriose row under the standardized-beer analysis. The 72% is therefore retained as the source's within-pilot beer comparison with that unresolved prose/table matrix linkage, not relabeled as an absolute unstandardized broth measurement. Figure 7 separately depicts fermented-wort profiles for CBS1483 (A) and IMS0493 (B), and says sugar concentrations in an independent duplicate differed by less than 2.5%.",
+      "locator": "Results, Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, first paragraph, sentence beginning This improvement; Figure 7 and caption, p. 11; Table 3, p. 12, STANDARDIZED BEER/SUGARS/maltotriose row and footnote.",
+      "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+      "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+      "claim": "Table 3 reports standardized-beer maltotriose values of 0.69 ± 0.02 %(w/v) for CBS1483 and 0.20 ± 0.00 %(w/v) for IMS0493, with averages ± mean deviation of biological duplicates and a within-scale strain-comparison p-value of 0.04237. These values are retained only to identify the cited sample-matrix boundary, not as native cultivation-broth concentration measurements or reconstructed denominators. The exact 72% narrative is not recomputed from this table. The green-beer total-sugar row is a different endpoint.",
+      "locator": "Table 3, p. 12, STANDARDIZED BEER heading, SUGARS/maltotriose row, statistical footnote; compare Results Technology Transfer, p. 9, first paragraph.",
+      "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+      "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+      "claim": "The authors state that the improved fermentation phenotype persisted in pilot experiments and describe transfer of increased fermentation efficiency. The selected numerical results nevertheless compare IMS0493 with its own same-scale CBS1483 reference: a fold decrease in tall tubes and a percentage decrease linked to pilot beer analysis. The source documents different temperature and oxygenation protocols and distinct inoculation bases. Pilot zinc supplementation and 24 h sampling are reported, while tall-tube zinc supplementation and its sampling schedule are unspecified in the inspected protocol; matching endpoint clocks and the pilot beer-matrix linkage remain unresolved. This SCALE_CONTEXT record represents only the two explicit within-scale strain contrasts and makes no new equivalence or volume-causality claim.",
+      "locator": "Abstract, p. 1; Introduction closing paragraph, p. 3; Results Technology Transfer: Fermentation Performance at Pilot Scale, p. 9, both paragraphs; Material and Methods, Media and Culture Conditions, pp. 3–4; Figures 3/7 and Table 3, pp. 8/11/12.",
+      "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+      "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+      "claim": "The selected work is actual wort batch/pilot cultivation, not the evolutionary chemostat scale series or a physical/computational scale-down model. SM-Mix chemostats, separately stirred synthetic-medium batch arms, isotope transport assays, genomic copy-number predictions and final flavor/standardization productivity calculations are excluded from the native outcome set. Source volume and sampling statements from those experiments are not transferred to the retained wort conditions.",
+      "locator": "Material and Methods, pp. 3–5, separately headed cultivation, uptake and sequencing sections; Results, pp. 5–12, Figures 1–7 and Tables 1–3; Discussion, pp. 9–12.",
+      "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2017.01690",
+      "title": "Brickwedde et al. (2017). Evolutionary Engineering in Chemostat Cultures for Improved Maltotriose Fermentation Kinetics in Saccharomyces pastorianus Lager Brewing Yeast",
+      "claim": "The article identifies DOI 10.3389/fmicb.2017.01690 and the stated authors/title. Its copyright notice distributes the article under Creative Commons Attribution, with PDF annotations on pp. 1 and 15 linking the CC BY 4.0 licence. The original PDF is reused from the already registered public PMC deposit; local registration and pending publication are not a claim of completed sharing.",
+      "locator": "Published title page, p. 1; copyright/licence notice and PDF licence hyperlink, p. 15; public original https://pmc-oa-opendata.s3.amazonaws.com/PMC5596070.1/PMC5596070.1.pdf .",
+      "source_license": "CC BY 4.0; article-specific copyright notice on p. 15 and PDF licence annotation linking http://creativecommons.org/licenses/by/4.0/; copyright 2017 Brickwedde and colleagues."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T16:51:16Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Curate IMS0493 maltotriose scale context",
+      "history_file": "history/records/saccharomyces-pastorianus-ims0493-wort-maltotriose-scale-context/2026-12-13T165116Z-codex-discover-bacterial-fe7c11.yaml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/phaeodactylum-tricornutum-unreported-strain-aslanbay2017-fucoxanthin-scale-transfer.yaml",
+    "slug": "phaeodactylum-tricornutum-unreported-strain-aslanbay2017-fucoxanthin-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-27T174712Z-gpt-rosalind-codex-root-44bf5b",
+    "timestamp": "2026-12-27T17:47:12Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete Aslanbay2017 cell-density and fucoxanthin evidence",
+      "details": "Read the complete selected contribution on p.967. Preserve species-level identity with no strain code, source apparatus designations with unresolved fills, bottle-only preparation and medium, cell-density maxima, volumetric fucoxanthin and a separate approximate dry-weight-normalized reported calculation. Omit unverified licence fields under issue99. Independent scientific review: 20261227T174334Z-aslanbay2017-successor-independent."
+    }
+  ]
+}

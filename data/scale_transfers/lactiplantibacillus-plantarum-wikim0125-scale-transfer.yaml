@@ -1,0 +1,734 @@
+{
+  "id": "ScaleupMech:lactiplantibacillus-plantarum-wikim0125-scale-transfer",
+  "name": "Lactiplantibacillus plantarum WiKim0125 viable cells and lactic acid scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Observed WiKim0125 cultivation in source-labelled 5 L and 50 L fermenters, with 3 L and 30 L prepared medium respectively. The explicit Figure 4 comparison retains viable cell and lactic acid concentrations at a common 24 h. Source-reported qualitative similarity is kept separate from earlier kinetic differences, other 5 L optimization arms, unreported replication and unresolved medium/graphic context.",
+  "organism": {
+    "reported_name": "Lactiplantibacillus plantarum",
+    "strain_label": "WiKim0125",
+    "evidence": [
+      {
+        "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+        "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+        "claim": "The study identifies Lactiplantibacillus plantarum WiKim0125, isolated from cabbage kimchi bought at a traditional market in Gwangju. The same source-reported strain is used for the selected fermenter-scale comparison. No accession or external taxonomy mapping is inferred.",
+        "locator": "Article title; Methods (재료 및 방법), Strain used (사용 균주), sole paragraph, pp.19, HTML idm1255965584; Figure 4 caption",
+        "source_license": "CC-BY-NC-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Optimized-medium cultivation and 5 L to 50 L transfer for viable-cell and lactic-acid production. Preceding seed cultures, medium/gas/temperature screening and downstream powder processing remain distinct stages or experiments.",
+    "evidence": [
+      {
+        "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+        "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+        "claim": "The scale-up Results explicitly compares 50 L with 5 L. It describes slower substrate consumption, lactic acid formation and cell growth at 50 L during the time course, but similar cultivation results at 24 h. In larger-then-smaller order it reports viable cell concentrations 6.2 and 6.4×10⁹ CFU/mL and lactic acid concentrations 24.0 and 23.3 g/L. The source claim is qualitative comparability at the selected 24 h, not statistical equivalence or identical kinetics.",
+        "locator": "Results and discussion (결과 및 고찰): Large-scale cultivation using optimized medium and cultivation conditions (최적 배지 및 배양 조건을 이용한 대량 배양), sole paragraph spanning pp.21–22, HTML idm1256042480; Figure 4 caption, p.23",
+        "source_license": "CC-BY-NC-4.0"
+      },
+      {
+        "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+        "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+        "claim": "The scale-up Methods describes WiKim0125 precultured in 300 and 30 mL sterile MRS broth for the 50 and 5 L cultures, respectively. This is preceding-stage culture-medium context, not an unambiguous measurement of the inoculum volume physically transferred. The 5 L optimization protocol separately reports 1% (v/v) inoculation. No absolute transferred dose is calculated or added to the production medium volumes.",
+        "locator": "Methods: 대량 생산을 위한 50 L pilot scale 배양, final sentence, p.20, idm1256082584; 배양 조건 최적화, final sentence, p.20, idm1256085536; 사용 균주, p.19",
+        "source_license": "CC-BY-NC-4.0"
+      },
+      {
+        "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+        "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+        "claim": "The earlier optimized-medium versus MRS comparison in the 5 L fermenter gives different endpoint values and attributes 38.6% and 19.4% improvements to that medium comparison. Those percentages and the Figure 2/3 optimization outcomes are not the Figure 4 between-scale comparison and are excluded from the selected quantitative pairs. Downstream freeze-drying survival is also excluded.",
+        "locator": "Results: 최적 배양 조건 탐색, final paragraph, p.21; abstract; Summary, pp.22–23; Results freeze-dried powder survival subsection and Figure 5",
+        "source_license": "CC-BY-NC-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "fermenter-5l",
+      "name": "WiKim0125 Figure 4 5 L fermenter culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual cultivation in the source 5 L fermenter-scale arm with 3 L prepared optimized medium. The source selected anaerobic cultivation at 30°C and states the pilot uses the same composition and conditions as the smaller comparator. The selected observation is at 24 h; exact physical control trajectories and replication remain unreported.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Reported fermenter-scale designation; the source does not explicitly distinguish nominal vessel capacity from working culture volume.",
+            "evidence": [
+              {
+                "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+                "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+                "claim": "Methods uses a 5 L fermenter and a 50 L pilot fermenter, and Figure 4 assigns panel A to 5 L jar scale and panel B to 50 L pilot scale. These are source vessel-scale labels; the retained text does not explicitly identify them as nominal or working volumes.",
+                "locator": "Methods: Cultivation-condition optimization (배양 조건 최적화) and 50 L pilot scale cultivation for mass production (대량 생산을 위한 50 L pilot scale 배양), p.20; Figure 4 caption, p.23",
+                "source_license": "CC-BY-NC-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "3",
+            "qualifier": "REPORTED",
+            "value": 3,
+            "unit": "L",
+            "basis": "Source amount of optimized medium prepared in this fermenter before the described inoculation; not inferred working or final broth volume.",
+            "evidence": [
+              {
+                "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+                "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+                "claim": "The 5 L cultivation uses 3 L of optimized medium. The 50 L cultivation prepares 30 L of medium of the same composition and uses the 5 L culture as comparator. The 3 L and 30 L quantities are retained as prepared initial medium, not measured final broth or a derived working volume after inoculation.",
+                "locator": "Methods: 배양 조건 최적화, sole paragraph, p.20, idm1256085536; 대량 생산을 위한 50 L pilot scale 배양, sole paragraph, p.20, idm1256082584; Results scale-up paragraph, pp.21–22, idm1256042480",
+                "source_license": "CC-BY-NC-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Selected recipe: glucose 2%, yeast extract 3%, sodium acetate 0.5%, K2HPO4 0.2%, MgSO4 0.01%, MnSO4 0.005%, with unspecified percent convention/hydration. Source states the larger arm uses the same composition; unresolved Figure 4 glucose context is preserved.",
+        "evidence": [
+          {
+            "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "The selected recipe is glucose 2%, yeast extract 3% and basal sodium acetate 0.5%, K2HPO4 0.2%, MgSO4 0.01% and MnSO4 0.005%. The pilot Methods says the same medium composition is used. Percent bases and salt hydration states are not added. The Figure 4 glucose starting positions are retained as a separate unresolved graphical context, not used to replace this recipe.",
+            "locator": "Methods: Medium composition screening (배지 조성 탐색), p.19, idm1255959104; Cultivation-condition optimization (배양 조건 최적화), p.20, idm1256085536; Pilot-scale cultivation, p.20, idm1256082584; Results medium optimization and actual Figure 4",
+            "source_license": "CC-BY-NC-4.0"
+          },
+          {
+            "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "The recipe prose specifies glucose 2% and yeast extract 3%, whereas actual Figure 4 places the zero-time glucose markers at the plotted 30-g/L tick. This unresolved source presentation is not reconciled by a percentage conversion or replacement recipe. No quantitative substrate-consumption result is extracted from the plot.",
+            "locator": "Methods: 배양 조건 최적화, p.20; Results: 배지 조성 최적화, p.21; actual Figure 4 panels A/B, zero-time glucose markers and left-axis tick labels",
+            "source_license": "CC-BY-NC-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The study identifies Lactiplantibacillus plantarum WiKim0125, isolated from cabbage kimchi bought at a traditional market in Gwangju. The same source-reported strain is used for the selected fermenter-scale comparison. No accession or external taxonomy mapping is inferred.",
+          "locator": "Article title; Methods (재료 및 방법), Strain used (사용 균주), sole paragraph, pp.19, HTML idm1255965584; Figure 4 caption",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "Methods uses a 5 L fermenter and a 50 L pilot fermenter, and Figure 4 assigns panel A to 5 L jar scale and panel B to 50 L pilot scale. These are source vessel-scale labels; the retained text does not explicitly identify them as nominal or working volumes.",
+          "locator": "Methods: Cultivation-condition optimization (배양 조건 최적화) and 50 L pilot scale cultivation for mass production (대량 생산을 위한 50 L pilot scale 배양), p.20; Figure 4 caption, p.23",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The 5 L cultivation uses 3 L of optimized medium. The 50 L cultivation prepares 30 L of medium of the same composition and uses the 5 L culture as comparator. The 3 L and 30 L quantities are retained as prepared initial medium, not measured final broth or a derived working volume after inoculation.",
+          "locator": "Methods: 배양 조건 최적화, sole paragraph, p.20, idm1256085536; 대량 생산을 위한 50 L pilot scale 배양, sole paragraph, p.20, idm1256082584; Results scale-up paragraph, pp.21–22, idm1256042480",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The selected production conditions are anaerobic cultivation at 30°C. The source selects the nitrogen-associated anaerobic condition after gas screening and 30°C after temperature screening. Pilot Methods states the same selected conditions are used at the larger scale. No actual agitation, gas-flow, pH, dissolved-oxygen or feeding profile is assigned to the selected arms.",
+          "locator": "Results: Optimal cultivation-condition search (최적 배양 조건 탐색), p.21, paragraphs interpreting gas/temperature screening and final optimized-medium comparison; Figure 2 caption; Methods: 대량 생산을 위한 50 L pilot scale 배양, p.20; Summary, pp.22–23",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The scale-up Methods describes WiKim0125 precultured in 300 and 30 mL sterile MRS broth for the 50 and 5 L cultures, respectively. This is preceding-stage culture-medium context, not an unambiguous measurement of the inoculum volume physically transferred. The 5 L optimization protocol separately reports 1% (v/v) inoculation. No absolute transferred dose is calculated or added to the production medium volumes.",
+          "locator": "Methods: 대량 생산을 위한 50 L pilot scale 배양, final sentence, p.20, idm1256082584; 배양 조건 최적화, final sentence, p.20, idm1256085536; 사용 균주, p.19",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The scale-up Results explicitly compares 50 L with 5 L. It describes slower substrate consumption, lactic acid formation and cell growth at 50 L during the time course, but similar cultivation results at 24 h. In larger-then-smaller order it reports viable cell concentrations 6.2 and 6.4×10⁹ CFU/mL and lactic acid concentrations 24.0 and 23.3 g/L. The source claim is qualitative comparability at the selected 24 h, not statistical equivalence or identical kinetics.",
+          "locator": "Results and discussion (결과 및 고찰): Large-scale cultivation using optimized medium and cultivation conditions (최적 배지 및 배양 조건을 이용한 대량 배양), sole paragraph spanning pp.21–22, HTML idm1256042480; Figure 4 caption, p.23",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/journal/labp/labp-9-1/gif/labp-9-1-18-g4.gif",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "Actual Figure 4 shows the 5 L and 50 L time courses with labels at 0, 3, 6, 9, 12 and 24 h. It has no visible error bars; its caption defines neither uncertainty statistic nor replication. The selected prose supplies no numerical uncertainty or statistical test. No plotted value, uncertainty or curve maximum is digitized.",
+          "locator": "Actual Figure 4 panels A and B, axis labels and markers; publisher caption; adjacent scale-up Results paragraph",
+          "source_license": "CC-BY-NC-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "fermenter-50l",
+      "name": "WiKim0125 Figure 4 50 L fermenter culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual cultivation in the source 50 L fermenter-scale arm with 30 L prepared optimized medium. The source selected anaerobic cultivation at 30°C and states the pilot uses the same composition and conditions as the smaller comparator. The selected observation is at 24 h; exact physical control trajectories and replication remain unreported.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "L",
+            "basis": "Reported fermenter-scale designation; the source does not explicitly distinguish nominal vessel capacity from working culture volume.",
+            "evidence": [
+              {
+                "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+                "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+                "claim": "Methods uses a 5 L fermenter and a 50 L pilot fermenter, and Figure 4 assigns panel A to 5 L jar scale and panel B to 50 L pilot scale. These are source vessel-scale labels; the retained text does not explicitly identify them as nominal or working volumes.",
+                "locator": "Methods: Cultivation-condition optimization (배양 조건 최적화) and 50 L pilot scale cultivation for mass production (대량 생산을 위한 50 L pilot scale 배양), p.20; Figure 4 caption, p.23",
+                "source_license": "CC-BY-NC-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "30",
+            "qualifier": "REPORTED",
+            "value": 30,
+            "unit": "L",
+            "basis": "Source amount of optimized medium prepared in this fermenter before the described inoculation; not inferred working or final broth volume.",
+            "evidence": [
+              {
+                "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+                "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+                "claim": "The 5 L cultivation uses 3 L of optimized medium. The 50 L cultivation prepares 30 L of medium of the same composition and uses the 5 L culture as comparator. The 3 L and 30 L quantities are retained as prepared initial medium, not measured final broth or a derived working volume after inoculation.",
+                "locator": "Methods: 배양 조건 최적화, sole paragraph, p.20, idm1256085536; 대량 생산을 위한 50 L pilot scale 배양, sole paragraph, p.20, idm1256082584; Results scale-up paragraph, pp.21–22, idm1256042480",
+                "source_license": "CC-BY-NC-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Selected recipe: glucose 2%, yeast extract 3%, sodium acetate 0.5%, K2HPO4 0.2%, MgSO4 0.01%, MnSO4 0.005%, with unspecified percent convention/hydration. Source states the larger arm uses the same composition; unresolved Figure 4 glucose context is preserved.",
+        "evidence": [
+          {
+            "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "The selected recipe is glucose 2%, yeast extract 3% and basal sodium acetate 0.5%, K2HPO4 0.2%, MgSO4 0.01% and MnSO4 0.005%. The pilot Methods says the same medium composition is used. Percent bases and salt hydration states are not added. The Figure 4 glucose starting positions are retained as a separate unresolved graphical context, not used to replace this recipe.",
+            "locator": "Methods: Medium composition screening (배지 조성 탐색), p.19, idm1255959104; Cultivation-condition optimization (배양 조건 최적화), p.20, idm1256085536; Pilot-scale cultivation, p.20, idm1256082584; Results medium optimization and actual Figure 4",
+            "source_license": "CC-BY-NC-4.0"
+          },
+          {
+            "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "The recipe prose specifies glucose 2% and yeast extract 3%, whereas actual Figure 4 places the zero-time glucose markers at the plotted 30-g/L tick. This unresolved source presentation is not reconciled by a percentage conversion or replacement recipe. No quantitative substrate-consumption result is extracted from the plot.",
+            "locator": "Methods: 배양 조건 최적화, p.20; Results: 배지 조성 최적화, p.21; actual Figure 4 panels A/B, zero-time glucose markers and left-axis tick labels",
+            "source_license": "CC-BY-NC-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The study identifies Lactiplantibacillus plantarum WiKim0125, isolated from cabbage kimchi bought at a traditional market in Gwangju. The same source-reported strain is used for the selected fermenter-scale comparison. No accession or external taxonomy mapping is inferred.",
+          "locator": "Article title; Methods (재료 및 방법), Strain used (사용 균주), sole paragraph, pp.19, HTML idm1255965584; Figure 4 caption",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "Methods uses a 5 L fermenter and a 50 L pilot fermenter, and Figure 4 assigns panel A to 5 L jar scale and panel B to 50 L pilot scale. These are source vessel-scale labels; the retained text does not explicitly identify them as nominal or working volumes.",
+          "locator": "Methods: Cultivation-condition optimization (배양 조건 최적화) and 50 L pilot scale cultivation for mass production (대량 생산을 위한 50 L pilot scale 배양), p.20; Figure 4 caption, p.23",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The 5 L cultivation uses 3 L of optimized medium. The 50 L cultivation prepares 30 L of medium of the same composition and uses the 5 L culture as comparator. The 3 L and 30 L quantities are retained as prepared initial medium, not measured final broth or a derived working volume after inoculation.",
+          "locator": "Methods: 배양 조건 최적화, sole paragraph, p.20, idm1256085536; 대량 생산을 위한 50 L pilot scale 배양, sole paragraph, p.20, idm1256082584; Results scale-up paragraph, pp.21–22, idm1256042480",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The selected production conditions are anaerobic cultivation at 30°C. The source selects the nitrogen-associated anaerobic condition after gas screening and 30°C after temperature screening. Pilot Methods states the same selected conditions are used at the larger scale. No actual agitation, gas-flow, pH, dissolved-oxygen or feeding profile is assigned to the selected arms.",
+          "locator": "Results: Optimal cultivation-condition search (최적 배양 조건 탐색), p.21, paragraphs interpreting gas/temperature screening and final optimized-medium comparison; Figure 2 caption; Methods: 대량 생산을 위한 50 L pilot scale 배양, p.20; Summary, pp.22–23",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The scale-up Methods describes WiKim0125 precultured in 300 and 30 mL sterile MRS broth for the 50 and 5 L cultures, respectively. This is preceding-stage culture-medium context, not an unambiguous measurement of the inoculum volume physically transferred. The 5 L optimization protocol separately reports 1% (v/v) inoculation. No absolute transferred dose is calculated or added to the production medium volumes.",
+          "locator": "Methods: 대량 생산을 위한 50 L pilot scale 배양, final sentence, p.20, idm1256082584; 배양 조건 최적화, final sentence, p.20, idm1256085536; 사용 균주, p.19",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The scale-up Results explicitly compares 50 L with 5 L. It describes slower substrate consumption, lactic acid formation and cell growth at 50 L during the time course, but similar cultivation results at 24 h. In larger-then-smaller order it reports viable cell concentrations 6.2 and 6.4×10⁹ CFU/mL and lactic acid concentrations 24.0 and 23.3 g/L. The source claim is qualitative comparability at the selected 24 h, not statistical equivalence or identical kinetics.",
+          "locator": "Results and discussion (결과 및 고찰): Large-scale cultivation using optimized medium and cultivation conditions (최적 배지 및 배양 조건을 이용한 대량 배양), sole paragraph spanning pp.21–22, HTML idm1256042480; Figure 4 caption, p.23",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/journal/labp/labp-9-1/gif/labp-9-1-18-g4.gif",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "Actual Figure 4 shows the 5 L and 50 L time courses with labels at 0, 3, 6, 9, 12 and 24 h. It has no visible error bars; its caption defines neither uncertainty statistic nor replication. The selected prose supplies no numerical uncertainty or statistical test. No plotted value, uncertainty or curve maximum is digitized.",
+          "locator": "Actual Figure 4 panels A and B, axis labels and markers; publisher caption; adjacent scale-up Results paragraph",
+          "source_license": "CC-BY-NC-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "viable-24h-5l",
+      "condition_id": "fermenter-5l",
+      "endpoint": "BIOMASS",
+      "name": "Viable cell concentration at 24 h",
+      "quantity": {
+        "reported_value": "6.4×10⁹",
+        "qualifier": "REPORTED",
+        "value": 6400000000,
+        "unit": "CFU/mL",
+        "basis": "Viable culture-cell concentration per mL, enumerated by dilution and MRS agar plating. Source yield wording is not a dry-mass or substrate-normalized yield.",
+        "evidence": [
+          {
+            "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "The scale-up Results assigns 6.4×10⁹ CFU/mL to the 5 L culture at 24 h. The sentence lists 50 L before 5 L; Figure 4 panel A identifies this arm. This is the explicit scale-up experiment, not an earlier medium or gas/temperature optimization result.",
+            "locator": "Results: 최적 배지 및 배양 조건을 이용한 대량 배양, sole paragraph spanning pp.21–22, HTML idm1256042480; actual Figure 4 panel A and caption, p.23",
+            "source_license": "CC-BY-NC-4.0"
+          },
+          {
+            "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "The Methods enumerates viable cells by diluting culture or powder, plating on MRS agar and culturing for 48 h. The selected Figure 4 endpoints concern cultivation broth. CFU/mL is retained as viable cell concentration, not dry biomass, a dimensionless yield or downstream powder survival.",
+            "locator": "Methods: Strain used (사용 균주), final sentence, p.19, idm1255965584; Results scale-up paragraph and Figure 4 caption",
+            "source_license": "CC-BY-NC-4.0"
+          },
+          {
+            "reference": "https://www.elabp.org/journal/labp/labp-9-1/gif/labp-9-1-18-g4.gif",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "Actual Figure 4 shows the 5 L and 50 L time courses with labels at 0, 3, 6, 9, 12 and 24 h. It has no visible error bars; its caption defines neither uncertainty statistic nor replication. The selected prose supplies no numerical uncertainty or statistical test. No plotted value, uncertainty or curve maximum is digitized.",
+            "locator": "Actual Figure 4 panels A and B, axis labels and markers; publisher caption; adjacent scale-up Results paragraph",
+            "source_license": "CC-BY-NC-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "24 h in the Figure 4A scale-up arm. Actual figure time labels include 0, 3, 6, 9, 12 and 24 h. No numerical uncertainty, uncertainty statistic or selected-arm replicate count is supplied; no curve maximum is inferred."
+    },
+    {
+      "measurement_id": "lactic-acid-24h-5l",
+      "condition_id": "fermenter-5l",
+      "endpoint": "TITER",
+      "name": "Lactic acid concentration at 24 h",
+      "quantity": {
+        "reported_value": "23.3",
+        "qualifier": "REPORTED",
+        "value": 23.3,
+        "unit": "g/L",
+        "basis": "Lactic acid concentration in 0.22-μm-filtered cultivation sample by the source organic-acid HPLC assay; no recovered amount, stereoisomer or substrate-yield denominator inferred.",
+        "evidence": [
+          {
+            "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "The scale-up Results assigns 23.3 g/L lactic acid to the 5 L culture at 24 h. The sentence lists 50 L before 5 L; Figure 4 panel A identifies this arm. The exact value comes from prose, not graphical extraction.",
+            "locator": "Results: 최적 배지 및 배양 조건을 이용한 대량 배양, sole paragraph spanning pp.21–22, HTML idm1256042480; actual Figure 4 panel A and caption, p.23",
+            "source_license": "CC-BY-NC-4.0"
+          },
+          {
+            "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "Culture samples are filtered through a 0.22 μm filter before substrate and metabolite analysis. The reported organic-acid assay is HPLC with a UV-vis detector and an Aminex HPX-87H column. The selected g/L quantity is lactic acid concentration in filtered culture, not a mass-on-substrate yield, recovered product amount or specified stereoisomer.",
+            "locator": "Methods: Measurement of cell yield, substrate consumption and metabolite production for culture characterization (배양 특성 분석을 위한 균체 수율, 기질 소비, 대사산물 생산량 측정), sole paragraph, p.19, idm1255964360",
+            "source_license": "CC-BY-NC-4.0"
+          },
+          {
+            "reference": "https://www.elabp.org/journal/labp/labp-9-1/gif/labp-9-1-18-g4.gif",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "Actual Figure 4 shows the 5 L and 50 L time courses with labels at 0, 3, 6, 9, 12 and 24 h. It has no visible error bars; its caption defines neither uncertainty statistic nor replication. The selected prose supplies no numerical uncertainty or statistical test. No plotted value, uncertainty or curve maximum is digitized.",
+            "locator": "Actual Figure 4 panels A and B, axis labels and markers; publisher caption; adjacent scale-up Results paragraph",
+            "source_license": "CC-BY-NC-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "24 h in the Figure 4A scale-up arm. Actual figure time labels include 0, 3, 6, 9, 12 and 24 h. No numerical uncertainty, uncertainty statistic or selected-arm replicate count is supplied; no curve maximum is inferred."
+    },
+    {
+      "measurement_id": "viable-24h-50l",
+      "condition_id": "fermenter-50l",
+      "endpoint": "BIOMASS",
+      "name": "Viable cell concentration at 24 h",
+      "quantity": {
+        "reported_value": "6.2×10⁹",
+        "qualifier": "REPORTED",
+        "value": 6200000000,
+        "unit": "CFU/mL",
+        "basis": "Viable culture-cell concentration per mL, enumerated by dilution and MRS agar plating. Source yield wording is not a dry-mass or substrate-normalized yield.",
+        "evidence": [
+          {
+            "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "The scale-up Results assigns 6.2×10⁹ CFU/mL to the 50 L culture at 24 h. The sentence lists 50 L before 5 L; Figure 4 panel B identifies this arm. This is the explicit scale-up experiment, not an earlier medium or gas/temperature optimization result.",
+            "locator": "Results: 최적 배지 및 배양 조건을 이용한 대량 배양, sole paragraph spanning pp.21–22, HTML idm1256042480; actual Figure 4 panel B and caption, p.23",
+            "source_license": "CC-BY-NC-4.0"
+          },
+          {
+            "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "The Methods enumerates viable cells by diluting culture or powder, plating on MRS agar and culturing for 48 h. The selected Figure 4 endpoints concern cultivation broth. CFU/mL is retained as viable cell concentration, not dry biomass, a dimensionless yield or downstream powder survival.",
+            "locator": "Methods: Strain used (사용 균주), final sentence, p.19, idm1255965584; Results scale-up paragraph and Figure 4 caption",
+            "source_license": "CC-BY-NC-4.0"
+          },
+          {
+            "reference": "https://www.elabp.org/journal/labp/labp-9-1/gif/labp-9-1-18-g4.gif",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "Actual Figure 4 shows the 5 L and 50 L time courses with labels at 0, 3, 6, 9, 12 and 24 h. It has no visible error bars; its caption defines neither uncertainty statistic nor replication. The selected prose supplies no numerical uncertainty or statistical test. No plotted value, uncertainty or curve maximum is digitized.",
+            "locator": "Actual Figure 4 panels A and B, axis labels and markers; publisher caption; adjacent scale-up Results paragraph",
+            "source_license": "CC-BY-NC-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "24 h in the Figure 4B scale-up arm. Actual figure time labels include 0, 3, 6, 9, 12 and 24 h. No numerical uncertainty, uncertainty statistic or selected-arm replicate count is supplied; no curve maximum is inferred."
+    },
+    {
+      "measurement_id": "lactic-acid-24h-50l",
+      "condition_id": "fermenter-50l",
+      "endpoint": "TITER",
+      "name": "Lactic acid concentration at 24 h",
+      "quantity": {
+        "reported_value": "24.0",
+        "qualifier": "REPORTED",
+        "value": 24.0,
+        "unit": "g/L",
+        "basis": "Lactic acid concentration in 0.22-μm-filtered cultivation sample by the source organic-acid HPLC assay; no recovered amount, stereoisomer or substrate-yield denominator inferred.",
+        "evidence": [
+          {
+            "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "The scale-up Results assigns 24.0 g/L lactic acid to the 50 L culture at 24 h. The sentence lists 50 L before 5 L; Figure 4 panel B identifies this arm. The exact value comes from prose, not graphical extraction.",
+            "locator": "Results: 최적 배지 및 배양 조건을 이용한 대량 배양, sole paragraph spanning pp.21–22, HTML idm1256042480; actual Figure 4 panel B and caption, p.23",
+            "source_license": "CC-BY-NC-4.0"
+          },
+          {
+            "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "Culture samples are filtered through a 0.22 μm filter before substrate and metabolite analysis. The reported organic-acid assay is HPLC with a UV-vis detector and an Aminex HPX-87H column. The selected g/L quantity is lactic acid concentration in filtered culture, not a mass-on-substrate yield, recovered product amount or specified stereoisomer.",
+            "locator": "Methods: Measurement of cell yield, substrate consumption and metabolite production for culture characterization (배양 특성 분석을 위한 균체 수율, 기질 소비, 대사산물 생산량 측정), sole paragraph, p.19, idm1255964360",
+            "source_license": "CC-BY-NC-4.0"
+          },
+          {
+            "reference": "https://www.elabp.org/journal/labp/labp-9-1/gif/labp-9-1-18-g4.gif",
+            "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+            "claim": "Actual Figure 4 shows the 5 L and 50 L time courses with labels at 0, 3, 6, 9, 12 and 24 h. It has no visible error bars; its caption defines neither uncertainty statistic nor replication. The selected prose supplies no numerical uncertainty or statistical test. No plotted value, uncertainty or curve maximum is digitized.",
+            "locator": "Actual Figure 4 panels A and B, axis labels and markers; publisher caption; adjacent scale-up Results paragraph",
+            "source_license": "CC-BY-NC-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "24 h in the Figure 4B scale-up arm. Actual figure time labels include 0, 3, 6, 9, 12 and 24 h. No numerical uncertainty, uncertainty statistic or selected-arm replicate count is supplied; no curve maximum is inferred."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "viable-24h-5l-to-50l",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "fermenter-5l",
+        "fermenter-50l"
+      ],
+      "measurement_ids": [
+        "viable-24h-5l",
+        "viable-24h-50l"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly compares the same WiKim0125 strain at 5 L and 50 L, using the reported same optimized medium/selected anaerobic 30°C conditions, a common 24-h time and the same endpoint assay. It calls the 24-h cultivation results similar while describing slower earlier kinetics at 50 L. This is qualitative source comparability; unknown replication, missing physical controls and recipe/graphic glucose context preclude a statistical-equivalence or scale-only causal claim.",
+      "interpretation": "The source reports 6.4×10⁹ CFU/mL for 5 L and 6.2×10⁹ CFU/mL for 50 L at 24 h. Retain the source qualitative similarity without computing a difference, ratio, significance test or equivalence margin. Other 5 L optimization endpoints and abstract percentage improvements are excluded.",
+      "evidence": [
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The study identifies Lactiplantibacillus plantarum WiKim0125, isolated from cabbage kimchi bought at a traditional market in Gwangju. The same source-reported strain is used for the selected fermenter-scale comparison. No accession or external taxonomy mapping is inferred.",
+          "locator": "Article title; Methods (재료 및 방법), Strain used (사용 균주), sole paragraph, pp.19, HTML idm1255965584; Figure 4 caption",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The scale-up Results explicitly compares 50 L with 5 L. It describes slower substrate consumption, lactic acid formation and cell growth at 50 L during the time course, but similar cultivation results at 24 h. In larger-then-smaller order it reports viable cell concentrations 6.2 and 6.4×10⁹ CFU/mL and lactic acid concentrations 24.0 and 23.3 g/L. The source claim is qualitative comparability at the selected 24 h, not statistical equivalence or identical kinetics.",
+          "locator": "Results and discussion (결과 및 고찰): Large-scale cultivation using optimized medium and cultivation conditions (최적 배지 및 배양 조건을 이용한 대량 배양), sole paragraph spanning pp.21–22, HTML idm1256042480; Figure 4 caption, p.23",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The selected recipe is glucose 2%, yeast extract 3% and basal sodium acetate 0.5%, K2HPO4 0.2%, MgSO4 0.01% and MnSO4 0.005%. The pilot Methods says the same medium composition is used. Percent bases and salt hydration states are not added. The Figure 4 glucose starting positions are retained as a separate unresolved graphical context, not used to replace this recipe.",
+          "locator": "Methods: Medium composition screening (배지 조성 탐색), p.19, idm1255959104; Cultivation-condition optimization (배양 조건 최적화), p.20, idm1256085536; Pilot-scale cultivation, p.20, idm1256082584; Results medium optimization and actual Figure 4",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The selected production conditions are anaerobic cultivation at 30°C. The source selects the nitrogen-associated anaerobic condition after gas screening and 30°C after temperature screening. Pilot Methods states the same selected conditions are used at the larger scale. No actual agitation, gas-flow, pH, dissolved-oxygen or feeding profile is assigned to the selected arms.",
+          "locator": "Results: Optimal cultivation-condition search (최적 배양 조건 탐색), p.21, paragraphs interpreting gas/temperature screening and final optimized-medium comparison; Figure 2 caption; Methods: 대량 생산을 위한 50 L pilot scale 배양, p.20; Summary, pp.22–23",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The recipe prose specifies glucose 2% and yeast extract 3%, whereas actual Figure 4 places the zero-time glucose markers at the plotted 30-g/L tick. This unresolved source presentation is not reconciled by a percentage conversion or replacement recipe. No quantitative substrate-consumption result is extracted from the plot.",
+          "locator": "Methods: 배양 조건 최적화, p.20; Results: 배지 조성 최적화, p.21; actual Figure 4 panels A/B, zero-time glucose markers and left-axis tick labels",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The Methods enumerates viable cells by diluting culture or powder, plating on MRS agar and culturing for 48 h. The selected Figure 4 endpoints concern cultivation broth. CFU/mL is retained as viable cell concentration, not dry biomass, a dimensionless yield or downstream powder survival.",
+          "locator": "Methods: Strain used (사용 균주), final sentence, p.19, idm1255965584; Results scale-up paragraph and Figure 4 caption",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/journal/labp/labp-9-1/gif/labp-9-1-18-g4.gif",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "Actual Figure 4 shows the 5 L and 50 L time courses with labels at 0, 3, 6, 9, 12 and 24 h. It has no visible error bars; its caption defines neither uncertainty statistic nor replication. The selected prose supplies no numerical uncertainty or statistical test. No plotted value, uncertainty or curve maximum is digitized.",
+          "locator": "Actual Figure 4 panels A and B, axis labels and markers; publisher caption; adjacent scale-up Results paragraph",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The earlier optimized-medium versus MRS comparison in the 5 L fermenter gives different endpoint values and attributes 38.6% and 19.4% improvements to that medium comparison. Those percentages and the Figure 2/3 optimization outcomes are not the Figure 4 between-scale comparison and are excluded from the selected quantitative pairs. Downstream freeze-drying survival is also excluded.",
+          "locator": "Results: 최적 배양 조건 탐색, final paragraph, p.21; abstract; Summary, pp.22–23; Results freeze-dried powder survival subsection and Figure 5",
+          "source_license": "CC-BY-NC-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "lactic-acid-24h-5l-to-50l",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "fermenter-5l",
+        "fermenter-50l"
+      ],
+      "measurement_ids": [
+        "lactic-acid-24h-5l",
+        "lactic-acid-24h-50l"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly compares the same WiKim0125 strain at 5 L and 50 L, using the reported same optimized medium/selected anaerobic 30°C conditions, a common 24-h time and the same endpoint assay. It calls the 24-h cultivation results similar while describing slower earlier kinetics at 50 L. This is qualitative source comparability; unknown replication, missing physical controls and recipe/graphic glucose context preclude a statistical-equivalence or scale-only causal claim.",
+      "interpretation": "The source reports 23.3 g/L for 5 L and 24.0 g/L for 50 L at 24 h. Retain the source qualitative similarity without computing a difference, ratio, significance test or equivalence margin. Other 5 L optimization endpoints and abstract percentage improvements are excluded.",
+      "evidence": [
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The study identifies Lactiplantibacillus plantarum WiKim0125, isolated from cabbage kimchi bought at a traditional market in Gwangju. The same source-reported strain is used for the selected fermenter-scale comparison. No accession or external taxonomy mapping is inferred.",
+          "locator": "Article title; Methods (재료 및 방법), Strain used (사용 균주), sole paragraph, pp.19, HTML idm1255965584; Figure 4 caption",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The scale-up Results explicitly compares 50 L with 5 L. It describes slower substrate consumption, lactic acid formation and cell growth at 50 L during the time course, but similar cultivation results at 24 h. In larger-then-smaller order it reports viable cell concentrations 6.2 and 6.4×10⁹ CFU/mL and lactic acid concentrations 24.0 and 23.3 g/L. The source claim is qualitative comparability at the selected 24 h, not statistical equivalence or identical kinetics.",
+          "locator": "Results and discussion (결과 및 고찰): Large-scale cultivation using optimized medium and cultivation conditions (최적 배지 및 배양 조건을 이용한 대량 배양), sole paragraph spanning pp.21–22, HTML idm1256042480; Figure 4 caption, p.23",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The selected recipe is glucose 2%, yeast extract 3% and basal sodium acetate 0.5%, K2HPO4 0.2%, MgSO4 0.01% and MnSO4 0.005%. The pilot Methods says the same medium composition is used. Percent bases and salt hydration states are not added. The Figure 4 glucose starting positions are retained as a separate unresolved graphical context, not used to replace this recipe.",
+          "locator": "Methods: Medium composition screening (배지 조성 탐색), p.19, idm1255959104; Cultivation-condition optimization (배양 조건 최적화), p.20, idm1256085536; Pilot-scale cultivation, p.20, idm1256082584; Results medium optimization and actual Figure 4",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The selected production conditions are anaerobic cultivation at 30°C. The source selects the nitrogen-associated anaerobic condition after gas screening and 30°C after temperature screening. Pilot Methods states the same selected conditions are used at the larger scale. No actual agitation, gas-flow, pH, dissolved-oxygen or feeding profile is assigned to the selected arms.",
+          "locator": "Results: Optimal cultivation-condition search (최적 배양 조건 탐색), p.21, paragraphs interpreting gas/temperature screening and final optimized-medium comparison; Figure 2 caption; Methods: 대량 생산을 위한 50 L pilot scale 배양, p.20; Summary, pp.22–23",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The recipe prose specifies glucose 2% and yeast extract 3%, whereas actual Figure 4 places the zero-time glucose markers at the plotted 30-g/L tick. This unresolved source presentation is not reconciled by a percentage conversion or replacement recipe. No quantitative substrate-consumption result is extracted from the plot.",
+          "locator": "Methods: 배양 조건 최적화, p.20; Results: 배지 조성 최적화, p.21; actual Figure 4 panels A/B, zero-time glucose markers and left-axis tick labels",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "Culture samples are filtered through a 0.22 μm filter before substrate and metabolite analysis. The reported organic-acid assay is HPLC with a UV-vis detector and an Aminex HPX-87H column. The selected g/L quantity is lactic acid concentration in filtered culture, not a mass-on-substrate yield, recovered product amount or specified stereoisomer.",
+          "locator": "Methods: Measurement of cell yield, substrate consumption and metabolite production for culture characterization (배양 특성 분석을 위한 균체 수율, 기질 소비, 대사산물 생산량 측정), sole paragraph, p.19, idm1255964360",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/journal/labp/labp-9-1/gif/labp-9-1-18-g4.gif",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "Actual Figure 4 shows the 5 L and 50 L time courses with labels at 0, 3, 6, 9, 12 and 24 h. It has no visible error bars; its caption defines neither uncertainty statistic nor replication. The selected prose supplies no numerical uncertainty or statistical test. No plotted value, uncertainty or curve maximum is digitized.",
+          "locator": "Actual Figure 4 panels A and B, axis labels and markers; publisher caption; adjacent scale-up Results paragraph",
+          "source_license": "CC-BY-NC-4.0"
+        },
+        {
+          "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+          "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+          "claim": "The earlier optimized-medium versus MRS comparison in the 5 L fermenter gives different endpoint values and attributes 38.6% and 19.4% improvements to that medium comparison. Those percentages and the Figure 2/3 optimization outcomes are not the Figure 4 between-scale comparison and are excluded from the selected quantitative pairs. Downstream freeze-drying survival is also excluded.",
+          "locator": "Results: 최적 배양 조건 탐색, final paragraph, p.21; abstract; Summary, pp.22–23; Results freeze-dried powder survival subsection and Figure 5",
+          "source_license": "CC-BY-NC-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The 5 L and 50 L amounts are reported fermenter-scale labels without explicit nominal/working terminology. The 3 L and 30 L quantities are prepared medium; no post-inoculation working, actual-culture or final-broth volume is inferred.",
+    "The 30 mL and 300 mL MRS amounts describe preceding cultures. Exact transferred inoculum volumes are not unambiguously stated, and the 5 L protocol 1% (v/v) is not used to calculate a dose or volume sum.",
+    "The recipe reports glucose 2%, yeast extract 3% and the stated basal percentages without defining their mass/volume convention or salt hydration states. Actual Figure 4 zero-time glucose markers sit at the 30-g/L tick. This source presentation remains unresolved; no percent conversion, replacement recipe or substrate endpoint is inferred.",
+    "The pilot is reported to use the same selected medium and conditions, but gas flow, agitation, pH, dissolved-oxygen and feeding trajectories are not supplied. Anaerobic 30°C cultivation does not establish identical physical conditions at both scales.",
+    "Both selected endpoints are specifically at 24 h, not inferred time-course maxima. The source describes slower earlier kinetics at the larger scale; the qualitative 24-h similarity does not mean identical trajectories.",
+    "The selected prose gives no numerical uncertainty. Actual Figure 4 has no visible error bars and defines no replication count or uncertainty statistic. No biological or technical replicate count, single-run assumption or statistical equivalence is inferred.",
+    "The 5 L Figure 4 values 6.4×10⁹ CFU/mL and 23.3 g/L are distinct from earlier 5 L optimization results such as 6.1×10⁹ CFU/mL and 21.5 g/L. The 38.6% and 19.4% improvements concern optimized versus MRS medium, not a between-scale gain.",
+    "Source cell/lactic-acid yield wording is represented as concentrations in its stated CFU/mL and g/L units. No dry-biomass mass, yield denominator, recovered amount, lactic-acid stereoisomer or new ratio is inferred.",
+    "Current publisher HTML states CC BY-NC 4.0 while the original PDF p.18 links CC BY-NC 3.0. Evidence retains the applicable inspected source-version statement and this discrepancy; neither licence version is silently generalized to the other object.",
+    "Only the selected Figure 4 image was directly viewed for retained scale outcomes. The full main PDF text and relevant HTML were read; other optimization/downstream figures provide no retained numerical scale outcomes. No raw-data analysis or curve digitization.",
+    "No verified PISCES mapping, economic model, general industrial performance guarantee or mechanistic claim that scale alone caused a difference is included."
+  ],
+  "evidence": [
+    {
+      "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+      "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+      "claim": "The study identifies Lactiplantibacillus plantarum WiKim0125, isolated from cabbage kimchi bought at a traditional market in Gwangju. The same source-reported strain is used for the selected fermenter-scale comparison. No accession or external taxonomy mapping is inferred.",
+      "locator": "Article title; Methods (재료 및 방법), Strain used (사용 균주), sole paragraph, pp.19, HTML idm1255965584; Figure 4 caption",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+      "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+      "claim": "Methods uses a 5 L fermenter and a 50 L pilot fermenter, and Figure 4 assigns panel A to 5 L jar scale and panel B to 50 L pilot scale. These are source vessel-scale labels; the retained text does not explicitly identify them as nominal or working volumes.",
+      "locator": "Methods: Cultivation-condition optimization (배양 조건 최적화) and 50 L pilot scale cultivation for mass production (대량 생산을 위한 50 L pilot scale 배양), p.20; Figure 4 caption, p.23",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+      "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+      "claim": "The 5 L cultivation uses 3 L of optimized medium. The 50 L cultivation prepares 30 L of medium of the same composition and uses the 5 L culture as comparator. The 3 L and 30 L quantities are retained as prepared initial medium, not measured final broth or a derived working volume after inoculation.",
+      "locator": "Methods: 배양 조건 최적화, sole paragraph, p.20, idm1256085536; 대량 생산을 위한 50 L pilot scale 배양, sole paragraph, p.20, idm1256082584; Results scale-up paragraph, pp.21–22, idm1256042480",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+      "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+      "claim": "The selected recipe is glucose 2%, yeast extract 3% and basal sodium acetate 0.5%, K2HPO4 0.2%, MgSO4 0.01% and MnSO4 0.005%. The pilot Methods says the same medium composition is used. Percent bases and salt hydration states are not added. The Figure 4 glucose starting positions are retained as a separate unresolved graphical context, not used to replace this recipe.",
+      "locator": "Methods: Medium composition screening (배지 조성 탐색), p.19, idm1255959104; Cultivation-condition optimization (배양 조건 최적화), p.20, idm1256085536; Pilot-scale cultivation, p.20, idm1256082584; Results medium optimization and actual Figure 4",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+      "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+      "claim": "The selected production conditions are anaerobic cultivation at 30°C. The source selects the nitrogen-associated anaerobic condition after gas screening and 30°C after temperature screening. Pilot Methods states the same selected conditions are used at the larger scale. No actual agitation, gas-flow, pH, dissolved-oxygen or feeding profile is assigned to the selected arms.",
+      "locator": "Results: Optimal cultivation-condition search (최적 배양 조건 탐색), p.21, paragraphs interpreting gas/temperature screening and final optimized-medium comparison; Figure 2 caption; Methods: 대량 생산을 위한 50 L pilot scale 배양, p.20; Summary, pp.22–23",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+      "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+      "claim": "The scale-up Methods describes WiKim0125 precultured in 300 and 30 mL sterile MRS broth for the 50 and 5 L cultures, respectively. This is preceding-stage culture-medium context, not an unambiguous measurement of the inoculum volume physically transferred. The 5 L optimization protocol separately reports 1% (v/v) inoculation. No absolute transferred dose is calculated or added to the production medium volumes.",
+      "locator": "Methods: 대량 생산을 위한 50 L pilot scale 배양, final sentence, p.20, idm1256082584; 배양 조건 최적화, final sentence, p.20, idm1256085536; 사용 균주, p.19",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+      "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+      "claim": "The Methods enumerates viable cells by diluting culture or powder, plating on MRS agar and culturing for 48 h. The selected Figure 4 endpoints concern cultivation broth. CFU/mL is retained as viable cell concentration, not dry biomass, a dimensionless yield or downstream powder survival.",
+      "locator": "Methods: Strain used (사용 균주), final sentence, p.19, idm1255965584; Results scale-up paragraph and Figure 4 caption",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+      "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+      "claim": "Culture samples are filtered through a 0.22 μm filter before substrate and metabolite analysis. The reported organic-acid assay is HPLC with a UV-vis detector and an Aminex HPX-87H column. The selected g/L quantity is lactic acid concentration in filtered culture, not a mass-on-substrate yield, recovered product amount or specified stereoisomer.",
+      "locator": "Methods: Measurement of cell yield, substrate consumption and metabolite production for culture characterization (배양 특성 분석을 위한 균체 수율, 기질 소비, 대사산물 생산량 측정), sole paragraph, p.19, idm1255964360",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+      "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+      "claim": "The scale-up Results explicitly compares 50 L with 5 L. It describes slower substrate consumption, lactic acid formation and cell growth at 50 L during the time course, but similar cultivation results at 24 h. In larger-then-smaller order it reports viable cell concentrations 6.2 and 6.4×10⁹ CFU/mL and lactic acid concentrations 24.0 and 23.3 g/L. The source claim is qualitative comparability at the selected 24 h, not statistical equivalence or identical kinetics.",
+      "locator": "Results and discussion (결과 및 고찰): Large-scale cultivation using optimized medium and cultivation conditions (최적 배지 및 배양 조건을 이용한 대량 배양), sole paragraph spanning pp.21–22, HTML idm1256042480; Figure 4 caption, p.23",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://www.elabp.org/journal/labp/labp-9-1/gif/labp-9-1-18-g4.gif",
+      "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+      "claim": "Actual Figure 4 shows the 5 L and 50 L time courses with labels at 0, 3, 6, 9, 12 and 24 h. It has no visible error bars; its caption defines neither uncertainty statistic nor replication. The selected prose supplies no numerical uncertainty or statistical test. No plotted value, uncertainty or curve maximum is digitized.",
+      "locator": "Actual Figure 4 panels A and B, axis labels and markers; publisher caption; adjacent scale-up Results paragraph",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+      "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+      "claim": "The recipe prose specifies glucose 2% and yeast extract 3%, whereas actual Figure 4 places the zero-time glucose markers at the plotted 30-g/L tick. This unresolved source presentation is not reconciled by a percentage conversion or replacement recipe. No quantitative substrate-consumption result is extracted from the plot.",
+      "locator": "Methods: 배양 조건 최적화, p.20; Results: 배지 조성 최적화, p.21; actual Figure 4 panels A/B, zero-time glucose markers and left-axis tick labels",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+      "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+      "claim": "The earlier optimized-medium versus MRS comparison in the 5 L fermenter gives different endpoint values and attributes 38.6% and 19.4% improvements to that medium comparison. Those percentages and the Figure 2/3 optimization outcomes are not the Figure 4 between-scale comparison and are excluded from the selected quantitative pairs. Downstream freeze-drying survival is also excluded.",
+      "locator": "Results: 최적 배양 조건 탐색, final paragraph, p.21; abstract; Summary, pp.22–23; Results freeze-dried powder survival subsection and Figure 5",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://www.elabp.org/archive/view_article?pid=labp-9-1-18",
+      "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+      "claim": "The current article-specific publisher HTML credits the Korean Society for Lactic Acid Bacteria and Probiotics and explicitly links the Creative Commons Attribution Non-Commercial 4.0 licence. This attribution applies to the inspected HTML source version. The original PDF separately prints a 3.0 link, which is retained rather than silently replaced.",
+      "locator": "Article HTML copyright/Open Access block, Creative Commons link",
+      "source_license": "CC-BY-NC-4.0"
+    },
+    {
+      "reference": "https://www.elabp.org/download/download_pdf?pid=labp-9-1-18",
+      "title": "Kim et al. (2023). Optimization of Fermentation and Scale-up Process Development for Lactiplantibacillus plantarum WiKim0125",
+      "claim": "The original seven-page PDF credits the Korean Society for Lactic Acid Bacteria and Probiotics and explicitly links Creative Commons Attribution Non-Commercial 3.0 on p.18. This PDF-specific statement differs from the current article HTML 4.0 link; the record does not choose one universal version or redistribute the source.",
+      "locator": "Original PDF p.18, bottom Open Access/copyright block, directly text-read and visually inspected",
+      "source_license": "CC-BY-NC-3.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "fermenter-5l",
+      "reason": "Source vessel size is not explicitly nominal or working. The 3 L medium amount and preceding 30 mL MRS culture do not establish an actual transferred dose or final/working broth volume."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "fermenter-50l",
+      "reason": "Source vessel size is not explicitly nominal or working. The 30 L medium amount and preceding 300 mL MRS culture do not establish an actual transferred dose or final/working broth volume."
+    },
+    {
+      "scope": "media",
+      "reason": "Percent conventions and salt hydration states are unspecified. Recipe glucose 2% and the Figure 4 zero-time glucose position are not reconciled; the stated same-composition pilot protocol is retained as a source assertion."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Selected-arm replicate counts, numerical uncertainty and statistical testing are not reported. The source assay is retained without inferred stereochemistry, recovery basis or dry-biomass conversion."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source reports qualitative 24-h similarity and earlier kinetic delay; complete physical controls and replication are unavailable. Statistical equivalence, identical trajectories and a scale-only causal effect are not established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only external PISCES resource has been established for this strain and selected cultivation comparison."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T11:42:57Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Curate WiKim0125 pilot cultivation scale transfer",
+      "history_file": "history/records/lactiplantibacillus-plantarum-wikim0125-scale-transfer/2026-12-13T114257Z-codex-discover-bacterial-f90586.yaml"
+    }
+  ]
+}

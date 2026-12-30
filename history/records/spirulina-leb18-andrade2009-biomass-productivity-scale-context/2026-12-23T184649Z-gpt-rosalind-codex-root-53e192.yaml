@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/spirulina-leb18-andrade2009-biomass-productivity-scale-context.yaml",
+    "slug": "spirulina-leb18-andrade2009-biomass-productivity-scale-context"
+  },
+  "session": {
+    "id": "2026-12-23T184649Z-gpt-rosalind-codex-root-53e192",
+    "timestamp": "2026-12-23T18:46:49Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete Andrade2009 Spirulina LEB-18 cultivation evidence",
+      "details": "Read 159 relevant text pages and 41 visual pages of the Andrade2009 FURG thesis, source:furg:1-6065. Complete independent scientific review 20261223T183837Z-andrade2009-leb18-complete-independent passed with explicit limitations and no findings, after its own 159-page text and 33-page visual assessment. Preserve 32 cultivation contexts, 98 measurements, 37 volume observations and two explicitly reported same-series CO2 comparisons. Retain Spirulina LEB-18 without inferred species or accession and preserve the existing record, two condition and three measurement IDs. Separate raceway campaign means from laboratory maxima; live culture from cell-free chemistry, harvested feed and mixed-community digestion. Retain literals, uncertainty, source calculations, nominal and unspecified volume roles, endpoint clocks, qualified negative/inhibited responses, statistical precision and medium/assay ambiguities. No graph digitization, new arithmetic, unit conversion, inferred fill, matched laboratory-to-raceway transfer or demonstrated mixed-biogas purification. Source original remains outside Git; institutional access does not establish public redistribution or fresh shared-library publication. CREATE records this selected identity’s first native history."
+    }
+  ]
+}

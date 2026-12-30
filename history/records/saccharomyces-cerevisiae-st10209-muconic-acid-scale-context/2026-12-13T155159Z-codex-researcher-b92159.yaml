@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-st10209-muconic-acid-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-st10209-muconic-acid-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T155159Z-codex-researcher-b92159",
+    "timestamp": "2026-12-13T15:51:59Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate ST10209 muconic-acid scale context",
+      "details": "Add three actual fed-batch contexts with thirteen reported quantities. Keep working, initial-medium and starting-broth volumes separate, retain conflicting 10 L reports, five precise observation times, three source-annotated within-run highest titers and single-run limitations. No pairwise transfer comparison, inferred final fill or ratio is introduced. Two private source findings were independently resolved before CREATE without canonical ancestry. Scientific input authored by root and independently reviewed by codex-review-yanglinensis."
+    }
+  ]
+}

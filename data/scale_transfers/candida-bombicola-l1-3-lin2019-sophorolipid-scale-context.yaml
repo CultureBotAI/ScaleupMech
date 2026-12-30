@@ -1,0 +1,1315 @@
+{
+  "id": "ScaleupMech:candida-bombicola-l1-3-lin2019-sophorolipid-scale-context",
+  "name": "Candida bombicola L1.3 sophorolipid cultivation from flask screening to 5-L reactor verification",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Complete source-specific cultivation context for the named mutant, its parent comparator and reported strain-specific follow-up. All selected Table 1 literals and percentage claims retain their distinct bases. Graph-only outcomes and unresolved determination/volume/timing details are explicit; no new ratios, unit conversions or taxonomic assignments.",
+  "organism": {
+    "reported_name": "Candida bombicola",
+    "strain_label": "L1.3",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+        "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+        "locator": "PDF p. 2, Microorganism/media/culture conditions; p. 5, selected mutants and validation; p. 8, Table 1",
+        "claim": "Candida bombicola ATCC 22214 is the parent. The source identifies L1.1, L1.3 and L1.5 as distinct selected mutants and reports flask rescreening followed by 5-L verification. No mutant-specific collection accession or taxonomy mapping is supplied.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Source-specific atmospheric and room-temperature plasma (ARTP) mutant selection for sophorolipid (SLs) production and glycerol/glucose co-utilization. Sixteen iterative rounds yielded 150 preliminary candidates from 3000 mutants, seven flask-rescreened mutants and three selected 5-L candidates. The preliminary population is not an endpoint for this individual strain. Mixed 96-well selection, subsequent 48-h 96-well seed and 96-h 24-well production with 6% inoculation precede rescreening; plate culture working volumes are unreported. The 200 µL figure refers to miniaturized analytical reactions, not a cultivation volume. Flask-to-reactor cultivation is observed, but exact matched SL endpoints across scales are not printed, and media and duration differ. This record therefore preserves scale context without inventing a quantitative transfer comparison. The pp. 5–6 exogenous-glycerol discussion reports oil consumptions of 2.88 g/L for L1.3 and 2.51 g/L for wild type. The precise treatment arm and whether this denotes an absolute amount or a between-treatment change are not specified in that sentence; retain the statement without assigning it a new numeric endpoint or evidence tier. L1.3 glycerol-consumption capacity uses residual glycerol/oil consumption as a proxy; 35.69% is not an absolute uptake rate. The authors interpret improved co-utilization as alleviated carbon catabolite repression; no causal genotype, enzyme activity or metabolic flux is established.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+        "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+        "locator": "PDF p. 2, Microorganism/media/culture conditions; p. 5, selected mutants and validation; p. 8, Table 1",
+        "claim": "Candida bombicola ATCC 22214 is the parent. The source identifies L1.1, L1.3 and L1.5 as distinct selected mutants and reports flask rescreening followed by 5-L verification. No mutant-specific collection accession or taxonomy mapping is supplied.",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+        "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+        "locator": "PDF pp. 3–5, screening workflow and Results; Fig. 2",
+        "claim": "Source-specific atmospheric and room-temperature plasma (ARTP) mutant selection for sophorolipid (SLs) production and glycerol/glucose co-utilization. Sixteen iterative rounds yielded 150 preliminary candidates from 3000 mutants, seven flask-rescreened mutants and three selected 5-L candidates. The preliminary population is not an endpoint for this individual strain. Mixed 96-well selection, subsequent 48-h 96-well seed and 96-h 24-well production with 6% inoculation precede rescreening; plate culture working volumes are unreported. The 200 µL figure refers to miniaturized analytical reactions, not a cultivation volume. Flask-to-reactor cultivation is observed, but exact matched SL endpoints across scales are not printed, and media and duration differ. This record therefore preserves scale context without inventing a quantitative transfer comparison.",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+        "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+        "locator": "PDF pp. 5–6, exogenous-glycerol paragraph",
+        "claim": "The pp. 5–6 exogenous-glycerol discussion reports oil consumptions of 2.88 g/L for L1.3 and 2.51 g/L for wild type. The precise treatment arm and whether this denotes an absolute amount or a between-treatment change are not specified in that sentence; retain the statement without assigning it a new numeric endpoint or evidence tier.",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+        "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+        "locator": "PDF pp. 1 and 5, Abstract/validation; p. 8, Discussion and Conclusion",
+        "claim": "L1.3 has 35.69% higher glycerol-consumption capacity than the wild strain in the 5-L bioreactor. The authors characterize capacity with residual glycerol/oil consumption; this is not reported absolute glycerol uptake or a directly measured flux.",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "shared-seed-protocol",
+      "name": "Study seed-culture protocol",
+      "kind": "OBSERVED_CULTURE",
+      "description": "General seed-culture protocol reported for this cultivation study: 200 rpm, 25 °C, 96 h. No strain-specific seed performance is reported. Seed volumes are not transferred to production cultures.",
+      "strain_context": {
+        "summary": "Shared Methods protocol; no separate mutant/parent seed endpoint is attributed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 2, Microorganism/media/culture conditions; p. 5, selected mutants and validation; p. 8, Table 1",
+            "claim": "Candida bombicola ATCC 22214 is the parent. The source identifies L1.1, L1.3 and L1.5 as distinct selected mutants and reports flask rescreening followed by 5-L verification. No mutant-specific collection accession or taxonomy mapping is supplied.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+          "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "medium": {
+        "summary": "Reported seed medium (g/L): glucose 50, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+            "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "1",
+            "qualifier": "REPORTED",
+            "value": 1.0,
+            "unit": "L",
+            "basis": "Nominal baffled seed flask",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+                "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+                "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+                "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "200",
+            "qualifier": "REPORTED",
+            "value": 200.0,
+            "unit": "mL",
+            "basis": "Explicitly reported working volume of seed culture",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+                "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+                "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+                "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "condition_id": "mutant-flask-screen",
+      "name": "Mutant L1.3 flask rescreening",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Production/rescreening flask cultivation at 200 rpm and 25 °C for 96 h. The selected-mutant glycerol-consumption increase is a source-reported threshold; exact SL titer and glycerol-consumption bar heights are not transcribed from Fig. 4c.",
+      "strain_context": {
+        "summary": "L1.3 is the selected mutant. ATCC 22214 belongs to the parent and is not a mutant accession.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 2, Microorganism/media/culture conditions; p. 5, selected mutants and validation; p. 8, Table 1",
+            "claim": "Candida bombicola ATCC 22214 is the parent. The source identifies L1.1, L1.3 and L1.5 as distinct selected mutants and reports flask rescreening followed by 5-L verification. No mutant-specific collection accession or taxonomy mapping is supplied.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF p. 5, High-throughput screening Results; p. 7, Fig. 4b–c",
+          "claim": "After rescreening, L1.1, L1.3 and L1.5 show increased SLs production and more than 20% increased glycerol consumption compared with the parent; these three were selected for 5-L verification. Fig. 4c has no printed exact bar values.",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "medium": {
+        "summary": "Reported fermentation medium for 24-well plates and shake flasks (g/L): glucose 100, glycerol 6, oleic acid 57.4, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10, CaCO3 6.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 5, High-throughput screening Results; p. 7, Fig. 4b–c",
+            "claim": "After rescreening, L1.1, L1.3 and L1.5 show increased SLs production and more than 20% increased glycerol consumption compared with the parent; these three were selected for 5-L verification. Fig. 4c has no printed exact bar values.",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+            "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "500",
+            "qualifier": "REPORTED",
+            "value": 500.0,
+            "unit": "mL",
+            "basis": "Nominal production shake flask in Methods",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+                "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+                "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+                "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50.0,
+            "unit": "mL",
+            "basis": "Explicit production-flask working volume in Methods",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+                "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+                "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+                "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "condition_id": "mutant-reactor",
+      "name": "Mutant L1.3 5-L reactor verification",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual 5-L cultivation with 2.5 L initial fermentation medium. The source does not name this a working or final broth volume. Inoculum quantity is 3%, with no stated denominator; incubation is 25 °C for 168 h in the general protocol. Aeration is 0.5 vvm; DO remains above 25% saturation via stepwise agitation, whose rpm is unreported. pH is controlled at 3.5 with 4 M NaOH. Table 1 reports SLs production 553.2 ± 5.1 g, glucose consumption 660.1 ± 3.1 g and oil consumption 490.5 ± 4.3 g. The source reports these gram totals but does not explicitly specify how concentration measurements were converted to production or consumption totals. They remain exact, sourced text without an invented observed/calculated evidence tier, recovery operation, mass balance or volume conversion. Retain the printed ± literal; Table 1 does not define its uncertainty statistic or replicate denominator. The three parallel broth samples in the oil/DCW analytical method do not establish Table 1 biological replication. Final reactor fermentation performance; the general method states 168 h, but Table 1 supplies no separate row-specific sampling time or averaging interval. No final liquid volume is inferred. The source reports little change in cell growth and no significant difference in glucose consumption between mutants and parent; SLs production and glycerol-consumption capacity increase.",
+      "strain_context": {
+        "summary": "L1.3 is the selected mutant. ATCC 22214 belongs to the parent and is not a mutant accession.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 2, Microorganism/media/culture conditions; p. 5, selected mutants and validation; p. 8, Table 1",
+            "claim": "Candida bombicola ATCC 22214 is the parent. The source identifies L1.1, L1.3 and L1.5 as distinct selected mutants and reports flask rescreening followed by 5-L verification. No mutant-specific collection accession or taxonomy mapping is supplied.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF p. 5, Validation of fermentation performances; p. 7, Fig. 5; p. 8, Table 1",
+          "claim": "The source explicitly compares the three mutants with the wild strain in 5-L verification. It reports little change in cell growth, increased SLs production and glycerol-consumption capacity, and no significant difference in glucose consumption; these are the authors’ stated assessments without invented p-values or curve values.",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+          "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF p. 8, Table 1, L1.3 row, first three numerical columns",
+          "claim": "Table 1 reports SLs production 553.2 ± 5.1 g, glucose consumption 660.1 ± 3.1 g and oil consumption 490.5 ± 4.3 g. The source reports these gram totals but does not explicitly specify how concentration measurements were converted to production or consumption totals. They remain exact, sourced text without an invented observed/calculated evidence tier, recovery operation, mass balance or volume conversion.",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "medium": {
+        "summary": "Listed initial fermentation medium (g/L): glucose 100, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10. Broth glucose and oil are maintained at 30–80 g/L and 2–10 g/kg, respectively. The initial-medium list does not specify initial oil or glycerol; do not carry oleic acid 57.4 g/L, glycerol 6 g/L or CaCO3 6 g/L from the flask formulation. Oil identity, feed amounts and complete timing are not supplied by this list.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 5, Validation of fermentation performances; p. 7, Fig. 5; p. 8, Table 1",
+            "claim": "The source explicitly compares the three mutants with the wild strain in 5-L verification. It reports little change in cell growth, increased SLs production and glycerol-consumption capacity, and no significant difference in glucose consumption; these are the authors’ stated assessments without invented p-values or curve values.",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+            "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5.0,
+            "unit": "L",
+            "basis": "Nominal reactor vessel",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+                "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+                "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+                "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "2.5",
+            "qualifier": "REPORTED",
+            "value": 2.5,
+            "unit": "L",
+            "basis": "Fermentation medium charged to reactor; not explicitly reported working or final volume",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+                "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+                "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+                "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "condition_id": "parent-flask-screen",
+      "name": "Wild-type parent flask rescreening",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Production/rescreening flask cultivation at 200 rpm and 25 °C for 96 h. The selected-mutant glycerol-consumption increase is a source-reported threshold; exact SL titer and glycerol-consumption bar heights are not transcribed from Fig. 4c.",
+      "strain_context": {
+        "summary": "Wild-type Candida bombicola parent, reported as ATCC 22214 in Methods; a distinct biological comparator to L1.3.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 2, Microorganism/media/culture conditions; p. 5, selected mutants and validation; p. 8, Table 1",
+            "claim": "Candida bombicola ATCC 22214 is the parent. The source identifies L1.1, L1.3 and L1.5 as distinct selected mutants and reports flask rescreening followed by 5-L verification. No mutant-specific collection accession or taxonomy mapping is supplied.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF p. 5, High-throughput screening Results; p. 7, Fig. 4b–c",
+          "claim": "After rescreening, L1.1, L1.3 and L1.5 show increased SLs production and more than 20% increased glycerol consumption compared with the parent; these three were selected for 5-L verification. Fig. 4c has no printed exact bar values.",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "medium": {
+        "summary": "Reported fermentation medium for 24-well plates and shake flasks (g/L): glucose 100, glycerol 6, oleic acid 57.4, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10, CaCO3 6.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 5, High-throughput screening Results; p. 7, Fig. 4b–c",
+            "claim": "After rescreening, L1.1, L1.3 and L1.5 show increased SLs production and more than 20% increased glycerol consumption compared with the parent; these three were selected for 5-L verification. Fig. 4c has no printed exact bar values.",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+            "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "500",
+            "qualifier": "REPORTED",
+            "value": 500.0,
+            "unit": "mL",
+            "basis": "Nominal production shake flask in Methods",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+                "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+                "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+                "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50.0,
+            "unit": "mL",
+            "basis": "Explicit production-flask working volume in Methods",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+                "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+                "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+                "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "condition_id": "parent-reactor",
+      "name": "Wild-type parent 5-L reactor verification",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual 5-L cultivation with 2.5 L initial fermentation medium. The source does not name this a working or final broth volume. Inoculum quantity is 3%, with no stated denominator; incubation is 25 °C for 168 h in the general protocol. Aeration is 0.5 vvm; DO remains above 25% saturation via stepwise agitation, whose rpm is unreported. pH is controlled at 3.5 with 4 M NaOH. Table 1 reports SLs production 480.8 ± 6.0 g, glucose consumption 700.1 ± 6.0 g and oil consumption 458.2 ± 4.0 g. The source reports these gram totals but does not explicitly specify how concentration measurements were converted to production or consumption totals. They remain exact, sourced text without an invented observed/calculated evidence tier, recovery operation, mass balance or volume conversion. Retain the printed ± literal; Table 1 does not define its uncertainty statistic or replicate denominator. The three parallel broth samples in the oil/DCW analytical method do not establish Table 1 biological replication. Final reactor fermentation performance; the general method states 168 h, but Table 1 supplies no separate row-specific sampling time or averaging interval. No final liquid volume is inferred. The source reports little change in cell growth and no significant difference in glucose consumption between mutants and parent; SLs production and glycerol-consumption capacity increase.",
+      "strain_context": {
+        "summary": "Wild-type Candida bombicola parent, reported as ATCC 22214 in Methods; a distinct biological comparator to L1.3.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 2, Microorganism/media/culture conditions; p. 5, selected mutants and validation; p. 8, Table 1",
+            "claim": "Candida bombicola ATCC 22214 is the parent. The source identifies L1.1, L1.3 and L1.5 as distinct selected mutants and reports flask rescreening followed by 5-L verification. No mutant-specific collection accession or taxonomy mapping is supplied.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF p. 5, Validation of fermentation performances; p. 7, Fig. 5; p. 8, Table 1",
+          "claim": "The source explicitly compares the three mutants with the wild strain in 5-L verification. It reports little change in cell growth, increased SLs production and glycerol-consumption capacity, and no significant difference in glucose consumption; these are the authors’ stated assessments without invented p-values or curve values.",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+          "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF p. 8, Table 1, Wild row, first three numerical columns",
+          "claim": "Table 1 reports SLs production 480.8 ± 6.0 g, glucose consumption 700.1 ± 6.0 g and oil consumption 458.2 ± 4.0 g. The source reports these gram totals but does not explicitly specify how concentration measurements were converted to production or consumption totals. They remain exact, sourced text without an invented observed/calculated evidence tier, recovery operation, mass balance or volume conversion.",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "medium": {
+        "summary": "Listed initial fermentation medium (g/L): glucose 100, KH2PO4 1, (NH4)2SO4 4, MgSO4·7H2O 0.5, corn steep liquor 10. Broth glucose and oil are maintained at 30–80 g/L and 2–10 g/kg, respectively. The initial-medium list does not specify initial oil or glycerol; do not carry oleic acid 57.4 g/L, glycerol 6 g/L or CaCO3 6 g/L from the flask formulation. Oil identity, feed amounts and complete timing are not supplied by this list.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 5, Validation of fermentation performances; p. 7, Fig. 5; p. 8, Table 1",
+            "claim": "The source explicitly compares the three mutants with the wild strain in 5-L verification. It reports little change in cell growth, increased SLs production and glycerol-consumption capacity, and no significant difference in glucose consumption; these are the authors’ stated assessments without invented p-values or curve values.",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+            "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5.0,
+            "unit": "L",
+            "basis": "Nominal reactor vessel",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+                "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+                "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+                "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "2.5",
+            "qualifier": "REPORTED",
+            "value": 2.5,
+            "unit": "L",
+            "basis": "Fermentation medium charged to reactor; not explicitly reported working or final volume",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+                "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+                "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+                "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "condition_id": "mutant-rapeseed-control",
+      "name": "L1.3 rapeseed-oil flask control",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Reported 96-h shake-flask treatment in the exogenous-glycerol experiment. No treatment-specific vessel or liquid volume is restated. Exact absolute SL titer and residual-glycerol concentration are not supplied as printed numbers; the source reports a difference between the two media.",
+      "strain_context": {
+        "summary": "L1.3 is the selected mutant. ATCC 22214 belongs to the parent and is not a mutant accession.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 2, Microorganism/media/culture conditions; p. 5, selected mutants and validation; p. 8, Table 1",
+            "claim": "Candida bombicola ATCC 22214 is the parent. The source identifies L1.1, L1.3 and L1.5 as distinct selected mutants and reports flask rescreening followed by 5-L verification. No mutant-specific collection accession or taxonomy mapping is supplied.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF pp. 5–6, exogenous-glycerol experiment; p. 8, Fig. 6",
+          "claim": "L1.3 and wild type were cultured in shake flasks for 96 h in control medium containing 60 g/L rapeseed oil, with a separate treatment adding 5 g/L glycerol. SLs titer was similar in normal medium and higher for L1.3 under added glycerol. Residual-glycerol differences between normal and added medium were 2.79 g/L for L1.3 and 5.37 g/L for wild type. Exact plotted titers are not printed.",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "medium": {
+        "summary": "Control fermentation medium containing 60 g/L rapeseed oil. The full treatment formulation is not restated; do not substitute the oleic-acid screening medium or infer all other ingredients unchanged.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF pp. 5–6, exogenous-glycerol experiment; p. 8, Fig. 6",
+            "claim": "L1.3 and wild type were cultured in shake flasks for 96 h in control medium containing 60 g/L rapeseed oil, with a separate treatment adding 5 g/L glycerol. SLs titer was similar in normal medium and higher for L1.3 under added glycerol. Residual-glycerol differences between normal and added medium were 2.79 g/L for L1.3 and 5.37 g/L for wild type. Exact plotted titers are not printed.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      }
+    },
+    {
+      "condition_id": "mutant-rapeseed-added-glycerol",
+      "name": "L1.3 rapeseed-oil flask added-glycerol",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Reported 96-h shake-flask treatment in the exogenous-glycerol experiment. No treatment-specific vessel or liquid volume is restated. Exact absolute SL titer and residual-glycerol concentration are not supplied as printed numbers; the source reports a difference between the two media.",
+      "strain_context": {
+        "summary": "L1.3 is the selected mutant. ATCC 22214 belongs to the parent and is not a mutant accession.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 2, Microorganism/media/culture conditions; p. 5, selected mutants and validation; p. 8, Table 1",
+            "claim": "Candida bombicola ATCC 22214 is the parent. The source identifies L1.1, L1.3 and L1.5 as distinct selected mutants and reports flask rescreening followed by 5-L verification. No mutant-specific collection accession or taxonomy mapping is supplied.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF pp. 5–6, exogenous-glycerol experiment; p. 8, Fig. 6",
+          "claim": "L1.3 and wild type were cultured in shake flasks for 96 h in control medium containing 60 g/L rapeseed oil, with a separate treatment adding 5 g/L glycerol. SLs titer was similar in normal medium and higher for L1.3 under added glycerol. Residual-glycerol differences between normal and added medium were 2.79 g/L for L1.3 and 5.37 g/L for wild type. Exact plotted titers are not printed.",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "medium": {
+        "summary": "Control fermentation medium containing 60 g/L rapeseed oil, with an additional 5 g/L glycerol. The full treatment formulation is not restated; do not substitute the oleic-acid screening medium or infer all other ingredients unchanged.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF pp. 5–6, exogenous-glycerol experiment; p. 8, Fig. 6",
+            "claim": "L1.3 and wild type were cultured in shake flasks for 96 h in control medium containing 60 g/L rapeseed oil, with a separate treatment adding 5 g/L glycerol. SLs titer was similar in normal medium and higher for L1.3 under added glycerol. Residual-glycerol differences between normal and added medium were 2.79 g/L for L1.3 and 5.37 g/L for wild type. Exact plotted titers are not printed.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      }
+    },
+    {
+      "condition_id": "parent-rapeseed-control",
+      "name": "Wild-type parent rapeseed-oil flask control",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Reported 96-h shake-flask treatment in the exogenous-glycerol experiment. No treatment-specific vessel or liquid volume is restated. Exact absolute SL titer and residual-glycerol concentration are not supplied as printed numbers; the source reports a difference between the two media.",
+      "strain_context": {
+        "summary": "Wild-type Candida bombicola parent, reported as ATCC 22214 in Methods; a distinct biological comparator to L1.3.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 2, Microorganism/media/culture conditions; p. 5, selected mutants and validation; p. 8, Table 1",
+            "claim": "Candida bombicola ATCC 22214 is the parent. The source identifies L1.1, L1.3 and L1.5 as distinct selected mutants and reports flask rescreening followed by 5-L verification. No mutant-specific collection accession or taxonomy mapping is supplied.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF pp. 5–6, exogenous-glycerol experiment; p. 8, Fig. 6",
+          "claim": "L1.3 and wild type were cultured in shake flasks for 96 h in control medium containing 60 g/L rapeseed oil, with a separate treatment adding 5 g/L glycerol. SLs titer was similar in normal medium and higher for L1.3 under added glycerol. Residual-glycerol differences between normal and added medium were 2.79 g/L for L1.3 and 5.37 g/L for wild type. Exact plotted titers are not printed.",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "medium": {
+        "summary": "Control fermentation medium containing 60 g/L rapeseed oil. The full treatment formulation is not restated; do not substitute the oleic-acid screening medium or infer all other ingredients unchanged.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF pp. 5–6, exogenous-glycerol experiment; p. 8, Fig. 6",
+            "claim": "L1.3 and wild type were cultured in shake flasks for 96 h in control medium containing 60 g/L rapeseed oil, with a separate treatment adding 5 g/L glycerol. SLs titer was similar in normal medium and higher for L1.3 under added glycerol. Residual-glycerol differences between normal and added medium were 2.79 g/L for L1.3 and 5.37 g/L for wild type. Exact plotted titers are not printed.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      }
+    },
+    {
+      "condition_id": "parent-rapeseed-added-glycerol",
+      "name": "Wild-type parent rapeseed-oil flask added-glycerol",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Reported 96-h shake-flask treatment in the exogenous-glycerol experiment. No treatment-specific vessel or liquid volume is restated. Exact absolute SL titer and residual-glycerol concentration are not supplied as printed numbers; the source reports a difference between the two media.",
+      "strain_context": {
+        "summary": "Wild-type Candida bombicola parent, reported as ATCC 22214 in Methods; a distinct biological comparator to L1.3.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 2, Microorganism/media/culture conditions; p. 5, selected mutants and validation; p. 8, Table 1",
+            "claim": "Candida bombicola ATCC 22214 is the parent. The source identifies L1.1, L1.3 and L1.5 as distinct selected mutants and reports flask rescreening followed by 5-L verification. No mutant-specific collection accession or taxonomy mapping is supplied.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF pp. 5–6, exogenous-glycerol experiment; p. 8, Fig. 6",
+          "claim": "L1.3 and wild type were cultured in shake flasks for 96 h in control medium containing 60 g/L rapeseed oil, with a separate treatment adding 5 g/L glycerol. SLs titer was similar in normal medium and higher for L1.3 under added glycerol. Residual-glycerol differences between normal and added medium were 2.79 g/L for L1.3 and 5.37 g/L for wild type. Exact plotted titers are not printed.",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "medium": {
+        "summary": "Control fermentation medium containing 60 g/L rapeseed oil, with an additional 5 g/L glycerol. The full treatment formulation is not restated; do not substitute the oleic-acid screening medium or infer all other ingredients unchanged.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF pp. 5–6, exogenous-glycerol experiment; p. 8, Fig. 6",
+            "claim": "L1.3 and wild type were cultured in shake flasks for 96 h in control medium containing 60 g/L rapeseed oil, with a separate treatment adding 5 g/L glycerol. SLs titer was similar in normal medium and higher for L1.3 under added glycerol. Residual-glycerol differences between normal and added medium were 2.79 g/L for L1.3 and 5.37 g/L for wild type. Exact plotted titers are not printed.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      }
+    },
+    {
+      "condition_id": "mutant-passage-stability",
+      "name": "L1.3 continuous-passage stability",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Five continuous generations are described; Fig. S4 labels P1–P5 with SLs and glycerol-consumption graphs. No exact graph values, passage-specific culture volumes, incubation schedule or full passage medium are supplied. This is phenotypic stability, not identification of a causal mutation.",
+      "strain_context": {
+        "summary": "L1.3 is the selected mutant. ATCC 22214 belongs to the parent and is not a mutant accession.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 2, Microorganism/media/culture conditions; p. 5, selected mutants and validation; p. 8, Table 1",
+            "claim": "Candida bombicola ATCC 22214 is the parent. The source identifies L1.1, L1.3 and L1.5 as distinct selected mutants and reports flask rescreening followed by 5-L verification. No mutant-specific collection accession or taxonomy mapping is supplied.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs40643-019-0252-x/MediaObjects/40643_2019_252_MOESM1_ESM.docx",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity — Additional file 1",
+          "locator": "Additional file 1, Fig. S4 and Fig. S5 captions and graphics; main PDF pp. 5 and 9",
+          "claim": "L1.3 retains good SLs production and glycerol-consumption performance after five continuous generations; S4 labels P1–P5. S5 compares parent, L1.3 and L1.3.5, the five-generation subculture, in reactor verification. S5A labels DCW g/kg, whereas main Fig. 5a uses g/L. No numerical graph coordinates are digitized."
+        }
+      ]
+    },
+    {
+      "condition_id": "mutant-postfifth-reactor",
+      "name": "L1.3.5 post-fifth-passage reactor verification",
+      "kind": "OBSERVED_CULTURE",
+      "description": "L1.3.5 is L1.3 after five continuous generations, not an independently selected mutant. The source reports good fermentation performance in a 5-L bioreactor and Fig. S5 compares its curves with L1.3 and parent. S5A uses DCW g/kg; main Fig. 5a uses g/L. Retain the axis difference without conversion. No exact endpoint values or subculture-specific initial/working/final volume are given.",
+      "strain_context": {
+        "summary": "L1.3.5 is the five-generation subculture of L1.3 as defined by the supplement caption; no new accession or taxonomy is assigned.",
+        "evidence": [
+          {
+            "reference": "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs40643-019-0252-x/MediaObjects/40643_2019_252_MOESM1_ESM.docx",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity — Additional file 1",
+            "locator": "Additional file 1, Fig. S4 and Fig. S5 captions and graphics; main PDF pp. 5 and 9",
+            "claim": "L1.3 retains good SLs production and glycerol-consumption performance after five continuous generations; S4 labels P1–P5. S5 compares parent, L1.3 and L1.3.5, the five-generation subculture, in reactor verification. S5A labels DCW g/kg, whereas main Fig. 5a uses g/L. No numerical graph coordinates are digitized."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs40643-019-0252-x/MediaObjects/40643_2019_252_MOESM1_ESM.docx",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity — Additional file 1",
+          "locator": "Additional file 1, Fig. S4 and Fig. S5 captions and graphics; main PDF pp. 5 and 9",
+          "claim": "L1.3 retains good SLs production and glycerol-consumption performance after five continuous generations; S4 labels P1–P5. S5 compares parent, L1.3 and L1.3.5, the five-generation subculture, in reactor verification. S5A labels DCW g/kg, whereas main Fig. 5a uses g/L. No numerical graph coordinates are digitized."
+        }
+      ],
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5.0,
+            "unit": "L",
+            "basis": "Reactor size explicitly reported for post-passage verification in main p. 5",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+                "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+                "locator": "PDF p. 5, validation paragraph ending with Figs. S4 and S5",
+                "claim": "After five continuous generations, L1.3 retains good fermentation performance in a 5-L bioreactor.",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "mutant-reactor-yield",
+      "condition_id": "mutant-reactor",
+      "endpoint": "YIELD",
+      "name": "SLs production per total substrate consumption",
+      "quantity": {
+        "reported_value": "0.48 ± 0.0015",
+        "qualifier": "REPORTED",
+        "value": 0.48,
+        "unit": "g/g",
+        "basis": "Table 1 Yp/s; p. 5 defines YSLs/S as SLs production divided by total substrate consumption. The source does not provide a more specific denominator recipe; no ratio is recalculated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 8, Table 1, L1.3 row, Yp/s(g/g); p. 5, validation Results",
+            "claim": "L1.3 has reported Yp/s(g/g) of 0.48 ± 0.0015 g/g. Retain the printed ± literal; Table 1 does not define its uncertainty statistic or replicate denominator. The three parallel broth samples in the oil/DCW analytical method do not establish Table 1 biological replication.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Final reactor fermentation performance; the general method states 168 h, but Table 1 supplies no separate row-specific sampling time or averaging interval. No final liquid volume is inferred. Retain the printed ± literal; Table 1 does not define its uncertainty statistic or replicate denominator. The three parallel broth samples in the oil/DCW analytical method do not establish Table 1 biological replication."
+    },
+    {
+      "measurement_id": "mutant-reactor-productivity",
+      "condition_id": "mutant-reactor",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "SLs productivity",
+      "quantity": {
+        "reported_value": "1.33 ± 0.012",
+        "qualifier": "REPORTED",
+        "value": 1.33,
+        "unit": "g/L/h",
+        "basis": "Reported SLs mass per litre per hour. Averaging interval and final liquid volume are not separately supplied; no productivity is recomputed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 8, Table 1, L1.3 row, SLs productivity (g/L/h); p. 5, validation Results",
+            "claim": "L1.3 has reported SLs productivity (g/L/h) of 1.33 ± 0.012 g/L/h. Retain the printed ± literal; Table 1 does not define its uncertainty statistic or replicate denominator. The three parallel broth samples in the oil/DCW analytical method do not establish Table 1 biological replication.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Final reactor fermentation performance; the general method states 168 h, but Table 1 supplies no separate row-specific sampling time or averaging interval. No final liquid volume is inferred. Retain the printed ± literal; Table 1 does not define its uncertainty statistic or replicate denominator. The three parallel broth samples in the oil/DCW analytical method do not establish Table 1 biological replication."
+    },
+    {
+      "measurement_id": "parent-reactor-yield",
+      "condition_id": "parent-reactor",
+      "endpoint": "YIELD",
+      "name": "SLs production per total substrate consumption",
+      "quantity": {
+        "reported_value": "0.42 ± 0.0033",
+        "qualifier": "REPORTED",
+        "value": 0.42,
+        "unit": "g/g",
+        "basis": "Table 1 Yp/s; p. 5 defines YSLs/S as SLs production divided by total substrate consumption. The source does not provide a more specific denominator recipe; no ratio is recalculated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 8, Table 1, Wild row, Yp/s(g/g); p. 5, validation Results",
+            "claim": "Wild has reported Yp/s(g/g) of 0.42 ± 0.0033 g/g. Retain the printed ± literal; Table 1 does not define its uncertainty statistic or replicate denominator. The three parallel broth samples in the oil/DCW analytical method do not establish Table 1 biological replication.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Final reactor fermentation performance; the general method states 168 h, but Table 1 supplies no separate row-specific sampling time or averaging interval. No final liquid volume is inferred. Retain the printed ± literal; Table 1 does not define its uncertainty statistic or replicate denominator. The three parallel broth samples in the oil/DCW analytical method do not establish Table 1 biological replication."
+    },
+    {
+      "measurement_id": "parent-reactor-productivity",
+      "condition_id": "parent-reactor",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "SLs productivity",
+      "quantity": {
+        "reported_value": "1.24 ± 0.015",
+        "qualifier": "REPORTED",
+        "value": 1.24,
+        "unit": "g/L/h",
+        "basis": "Reported SLs mass per litre per hour. Averaging interval and final liquid volume are not separately supplied; no productivity is recomputed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 8, Table 1, Wild row, SLs productivity (g/L/h); p. 5, validation Results",
+            "claim": "Wild has reported SLs productivity (g/L/h) of 1.24 ± 0.015 g/L/h. Retain the printed ± literal; Table 1 does not define its uncertainty statistic or replicate denominator. The three parallel broth samples in the oil/DCW analytical method do not establish Table 1 biological replication.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Final reactor fermentation performance; the general method states 168 h, but Table 1 supplies no separate row-specific sampling time or averaging interval. No final liquid volume is inferred. Retain the printed ± literal; Table 1 does not define its uncertainty statistic or replicate denominator. The three parallel broth samples in the oil/DCW analytical method do not establish Table 1 biological replication."
+    },
+    {
+      "measurement_id": "mutant-reactor-titer-increase",
+      "condition_id": "mutant-reactor",
+      "endpoint": "OTHER",
+      "name": "Reported final SL titer increase",
+      "quantity": {
+        "reported_value": "15.06",
+        "qualifier": "REPORTED",
+        "value": 15.06,
+        "unit": "%",
+        "basis": "Percentage increase in final SL titer relative to wild-type reactor. This is not the absolute SL mass in Table 1 or a flask-to-reactor increase.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 5, Validation of fermentation performances, strain-ordered percentage sentences",
+            "claim": "L1.3 is reported with 15.06% reported final sl titer increase relative to the wild strain in 5-L verification.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Final reactor fermentation performance; the general method states 168 h, but Table 1 supplies no separate row-specific sampling time or averaging interval. No final liquid volume is inferred.",
+      "reference_condition_id": "parent-reactor"
+    },
+    {
+      "measurement_id": "mutant-reactor-yield-increase",
+      "condition_id": "mutant-reactor",
+      "endpoint": "OTHER",
+      "name": "Reported YSLs/S increase",
+      "quantity": {
+        "reported_value": "15.79",
+        "qualifier": "REPORTED",
+        "value": 15.79,
+        "unit": "%",
+        "basis": "Percentage increase versus wild type in SLs production divided by total substrate consumption. Retain the published percentage independently of rounded Table 1 values.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 5, Validation of fermentation performances, strain-ordered percentage sentences",
+            "claim": "L1.3 is reported with 15.79% reported ysls/s increase relative to the wild strain in 5-L verification.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Final reactor fermentation performance; the general method states 168 h, but Table 1 supplies no separate row-specific sampling time or averaging interval. No final liquid volume is inferred.",
+      "reference_condition_id": "parent-reactor"
+    },
+    {
+      "measurement_id": "mutant-flask-glycerol-increase",
+      "condition_id": "mutant-flask-screen",
+      "endpoint": "OTHER",
+      "name": "Reported glycerol-consumption increase in flask rescreening",
+      "quantity": {
+        "reported_value": "more than 20",
+        "qualifier": "GREATER_THAN",
+        "value": 20,
+        "unit": "%",
+        "basis": "Increase compared with parent for each of the three selected mutants; a strict source-reported threshold, not an exact 20% or absolute consumption.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF p. 5, High-throughput screening Results; p. 7, Fig. 4b–c",
+            "claim": "After rescreening, L1.1, L1.3 and L1.5 show increased SLs production and more than 20% increased glycerol consumption compared with the parent; these three were selected for 5-L verification. Fig. 4c has no printed exact bar values.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "96-h flask rescreening associated with Fig. 4c; no exact graph height is invented.",
+      "reference_condition_id": "parent-flask-screen"
+    },
+    {
+      "measurement_id": "mutant-reactor-glycerol-capacity-increase",
+      "condition_id": "mutant-reactor",
+      "endpoint": "OTHER",
+      "name": "Reported glycerol-consumption-capacity increase",
+      "quantity": {
+        "reported_value": "35.69",
+        "qualifier": "REPORTED",
+        "value": 35.69,
+        "unit": "%",
+        "basis": "Source-reported improvement versus wild type using residual glycerol/oil-consumption context. The precise percentage calculation is not supplied; no absolute glycerol consumption is reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF pp. 1 and 5, Abstract/validation; p. 8, Discussion and Conclusion",
+            "claim": "L1.3 has 35.69% higher glycerol-consumption capacity than the wild strain in the 5-L bioreactor. The authors characterize capacity with residual glycerol/oil consumption; this is not reported absolute glycerol uptake or a directly measured flux.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Final reactor fermentation performance; the general method states 168 h, but Table 1 supplies no separate row-specific sampling time or averaging interval. No final liquid volume is inferred.",
+      "reference_condition_id": "parent-reactor"
+    },
+    {
+      "measurement_id": "mutant-rapeseed-residual-glycerol-difference",
+      "condition_id": "mutant-rapeseed-added-glycerol",
+      "endpoint": "OTHER",
+      "name": "Reported residual-glycerol difference between normal and added medium",
+      "quantity": {
+        "reported_value": "2.79",
+        "qualifier": "REPORTED",
+        "value": 2.79,
+        "unit": "g/L",
+        "basis": "Source-stated difference between residual glycerol in normal medium and medium with added glycerol; subtraction direction is not explicitly defined. Not a final concentration, uptake or conversion yield.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF pp. 5–6, exogenous-glycerol experiment; p. 8, Fig. 6",
+            "claim": "L1.3 and wild type were cultured in shake flasks for 96 h in control medium containing 60 g/L rapeseed oil, with a separate treatment adding 5 g/L glycerol. SLs titer was similar in normal medium and higher for L1.3 under added glycerol. Residual-glycerol differences between normal and added medium were 2.79 g/L for L1.3 and 5.37 g/L for wild type. Exact plotted titers are not printed.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "After 96 h in the paired rapeseed-oil/glycerol-addition flask experiment.",
+      "reference_condition_id": "mutant-rapeseed-control"
+    },
+    {
+      "measurement_id": "parent-rapeseed-residual-glycerol-difference",
+      "condition_id": "parent-rapeseed-added-glycerol",
+      "endpoint": "OTHER",
+      "name": "Reported residual-glycerol difference between normal and added medium",
+      "quantity": {
+        "reported_value": "5.37",
+        "qualifier": "REPORTED",
+        "value": 5.37,
+        "unit": "g/L",
+        "basis": "Source-stated difference between residual glycerol in normal medium and medium with added glycerol; subtraction direction is not explicitly defined. Not a final concentration, uptake or conversion yield.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+            "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+            "locator": "PDF pp. 5–6, exogenous-glycerol experiment; p. 8, Fig. 6",
+            "claim": "L1.3 and wild type were cultured in shake flasks for 96 h in control medium containing 60 g/L rapeseed oil, with a separate treatment adding 5 g/L glycerol. SLs titer was similar in normal medium and higher for L1.3 under added glycerol. Residual-glycerol differences between normal and added medium were 2.79 g/L for L1.3 and 5.37 g/L for wild type. Exact plotted titers are not printed.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "After 96 h in the paired rapeseed-oil/glycerol-addition flask experiment.",
+      "reference_condition_id": "parent-rapeseed-control"
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "reactor-mutant-parent-yield",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "mutant-reactor",
+        "parent-reactor"
+      ],
+      "measurement_ids": [
+        "mutant-reactor-yield",
+        "parent-reactor-yield"
+      ],
+      "endpoint": "YIELD",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "Table 1 directly aligns the selected mutant and wild strain under the reported 5-L verification protocol. Strains differ; final row-specific times, uncertainty statistic and complete feeds are not supplied. This is a same-scale biological comparison.",
+      "interpretation": "Retain the source comparison in its stated biological, medium and sampling scope. No new ratio, difference, scale factor, scale-only effect or invented statistical result is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF p. 5, Validation of fermentation performances; p. 7, Fig. 5; p. 8, Table 1",
+          "claim": "The source explicitly compares the three mutants with the wild strain in 5-L verification. It reports little change in cell growth, increased SLs production and glycerol-consumption capacity, and no significant difference in glucose consumption; these are the authors’ stated assessments without invented p-values or curve values.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "reactor-mutant-parent-productivity",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "mutant-reactor",
+        "parent-reactor"
+      ],
+      "measurement_ids": [
+        "mutant-reactor-productivity",
+        "parent-reactor-productivity"
+      ],
+      "endpoint": "VOLUMETRIC_RATE",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "Table 1 directly aligns the selected mutant and wild strain under the reported 5-L verification protocol. Strains differ; final row-specific times, uncertainty statistic and complete feeds are not supplied. This is a same-scale biological comparison.",
+      "interpretation": "Retain the source comparison in its stated biological, medium and sampling scope. No new ratio, difference, scale factor, scale-only effect or invented statistical result is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF p. 5, Validation of fermentation performances; p. 7, Fig. 5; p. 8, Table 1",
+          "claim": "The source explicitly compares the three mutants with the wild strain in 5-L verification. It reports little change in cell growth, increased SLs production and glycerol-consumption capacity, and no significant difference in glucose consumption; these are the authors’ stated assessments without invented p-values or curve values.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "reactor-mutant-parent-titer-increase",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "mutant-reactor",
+        "parent-reactor"
+      ],
+      "measurement_ids": [
+        "mutant-reactor-titer-increase"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly reports this percentage versus the wild strain in 5-L reactor verification. The stated endpoint/denominator is retained; it is not a flask-to-reactor percentage.",
+      "interpretation": "Retain the source comparison in its stated biological, medium and sampling scope. No new ratio, difference, scale factor, scale-only effect or invented statistical result is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF p. 5, Validation of fermentation performances, strain-ordered percentage sentences",
+          "claim": "L1.3 is reported with 15.06% reported final sl titer increase relative to the wild strain in 5-L verification.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "reactor-mutant-parent-yield-increase",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "mutant-reactor",
+        "parent-reactor"
+      ],
+      "measurement_ids": [
+        "mutant-reactor-yield-increase"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly reports this percentage versus the wild strain in 5-L reactor verification. The stated endpoint/denominator is retained; it is not a flask-to-reactor percentage.",
+      "interpretation": "Retain the source comparison in its stated biological, medium and sampling scope. No new ratio, difference, scale factor, scale-only effect or invented statistical result is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF p. 5, Validation of fermentation performances, strain-ordered percentage sentences",
+          "claim": "L1.3 is reported with 15.79% reported ysls/s increase relative to the wild strain in 5-L verification.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "reactor-mutant-parent-glycerol-capacity-increase",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "mutant-reactor",
+        "parent-reactor"
+      ],
+      "measurement_ids": [
+        "mutant-reactor-glycerol-capacity-increase"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly reports this percentage versus the wild strain in 5-L reactor verification. The stated endpoint/denominator is retained; it is not a flask-to-reactor percentage.",
+      "interpretation": "Retain the source comparison in its stated biological, medium and sampling scope. No new ratio, difference, scale factor, scale-only effect or invented statistical result is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF pp. 1 and 5, Abstract/validation; p. 8, Discussion and Conclusion",
+          "claim": "L1.3 has 35.69% higher glycerol-consumption capacity than the wild strain in the 5-L bioreactor. The authors characterize capacity with residual glycerol/oil consumption; this is not reported absolute glycerol uptake or a directly measured flux.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "flask-mutant-parent-glycerol-increase",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "mutant-flask-screen",
+        "parent-flask-screen"
+      ],
+      "measurement_ids": [
+        "mutant-flask-glycerol-increase"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The p. 5 selection sentence explicitly compares the three named mutants with parent in flask rescreening; Fig. 4c supports the identity/experiment scope. Only the reported greater-than threshold is retained.",
+      "interpretation": "Retain the source comparison in its stated biological, medium and sampling scope. No new ratio, difference, scale factor, scale-only effect or invented statistical result is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF p. 5, High-throughput screening Results; p. 7, Fig. 4b–c",
+          "claim": "After rescreening, L1.1, L1.3 and L1.5 show increased SLs production and more than 20% increased glycerol consumption compared with the parent; these three were selected for 5-L verification. Fig. 4c has no printed exact bar values.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "rapeseed-treatment-residual-glycerol-differences",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "mutant-rapeseed-control",
+        "mutant-rapeseed-added-glycerol",
+        "parent-rapeseed-control",
+        "parent-rapeseed-added-glycerol"
+      ],
+      "measurement_ids": [
+        "mutant-rapeseed-residual-glycerol-difference",
+        "parent-rapeseed-residual-glycerol-difference"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The pp. 5–6 paragraph explicitly compares the residual-glycerol difference between normal and additional-glycerol medium for L1.3 and wild type after 96 h. Different strains and two treatment arms remain explicit; a difference is not substituted for an absolute concentration.",
+      "interpretation": "Retain the source comparison in its stated biological, medium and sampling scope. No new ratio, difference, scale factor, scale-only effect or invented statistical result is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+          "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+          "locator": "PDF pp. 5–6, exogenous-glycerol experiment; p. 8, Fig. 6",
+          "claim": "L1.3 and wild type were cultured in shake flasks for 96 h in control medium containing 60 g/L rapeseed oil, with a separate treatment adding 5 g/L glycerol. SLs titer was similar in normal medium and higher for L1.3 under added glycerol. Residual-glycerol differences between normal and added medium were 2.79 g/L for L1.3 and 5.37 g/L for wild type. Exact plotted titers are not printed.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Source organism and mutant label are retained exactly; no inferred synonym, taxonomy CURIE or mutant accession. Wild ATCC 22214 is a comparator. L1.2, L1.4, L1.6 and L1.7 are flask-only siblings in Fig. 4c and are not assigned reactor results.",
+    "Observed flask and reactor cultivation does not isolate scale causation. SCALE_CONTEXT retains full stage-specific evidence without inventing matched numeric transfer endpoints or claiming an industrial manufacturing run.",
+    "The source reports these gram totals but does not explicitly specify how concentration measurements were converted to production or consumption totals. They remain exact, sourced text without an invented observed/calculated evidence tier, recovery operation, mass balance or volume conversion. Retain the printed ± literal; Table 1 does not define its uncertainty statistic or replicate denominator. The three parallel broth samples in the oil/DCW analytical method do not establish Table 1 biological replication. Final reactor fermentation performance; the general method states 168 h, but Table 1 supplies no separate row-specific sampling time or averaging interval. No final liquid volume is inferred.",
+    "The seed, production-flask and reactor medium volumes have separate roles. Reactor 2.5 L is initial medium; no final or working volume is computed. Analytical sample and assay volumes are not cultivation volumes.",
+    "The source varies 2-deoxy-d-glucose concentrations and stage assignment: solid-medium Methods list 0.04%, mixed-culture Methods 0.05%, Results describe inhibition concentrations 0.05% and 0.04%, and Fig. 3 includes another concentration series. Preserve the inconsistency without assigning a reconciled value to the selected mutant.",
+    "Yield is used loosely in prose/captions. Preserve Table 1 g, g/g and g/L/h dimensions separately from graph g/L titers and source-reported percentage changes. Do not recompute percentages from rounded table cells.",
+    "Analytical methods differ by stage: preliminary I2 and Cu(OH)2 assays, rescreening glycerol kit and DNS SL assay, and verification glucose bioanalyzer, extracted/gravimetric oil/DCW and HPLC SLs. No numerical uncertainty or replicate count is inferred for Table 1 from analytical-method details.",
+    "Supplement Table S1 and S1/S2 are analytical standards/optimization; S3 single-carbon-source growth is contextual without a selected-mutant exact endpoint. S4/S5 concern L1.3 passages. Additional embedded R1 concerns flask evaporation with no strain-specific exact value; R2 is OD/DCW calibration, not a new calculated biomass result.",
+    "The p. 9 data-availability paragraph says data were reviewed from earlier studies although Methods/Results describe the screening experiment. This inconsistent provenance wording is retained; raw-data availability is not inferred.",
+    "Main article is CC-BY-4.0. The public original supplement is retained with provenance; a separate supplement-specific licence was not independently established.",
+    "The pp. 5–6 exogenous-glycerol discussion reports oil consumptions of 2.88 g/L for L1.3 and 2.51 g/L for wild type. The precise treatment arm and whether this denotes an absolute amount or a between-treatment change are not specified in that sentence; retain the statement without assigning it a new numeric endpoint or evidence tier.",
+    "L1.3 glycerol-consumption capacity uses residual glycerol/oil consumption as a proxy; 35.69% is not an absolute uptake rate. The authors interpret improved co-utilization as alleviated carbon catabolite repression; no causal genotype, enzyme activity or metabolic flux is established.",
+    "L1.3.5 is a passage label, not a separate mutant. Supplement S5A DCW g/kg differs from main Fig. 5a g/L; no density conversion or axis correction is inferred."
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "No selected-mutant accession or independently verified taxonomy mapping; parent ATCC 22214 is not assigned to L1.3."
+    },
+    {
+      "scope": "volumes",
+      "reason": "Initial reactor medium is not an explicitly reported working volume. Inoculum percentage denominator, final broth volume and preliminary plate culture volumes are unreported."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Table 1 mass determination/conversion basis, uncertainty statistic and row-specific sampling/averaging intervals are unreported. Exact gram totals remain sourced text; numeric value fields for ratios/rates transcribe only their central values, with the full ± literals preserved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "No exact matched flask/reactor SL endpoint pair or isolated scale effect is established. Flask and reactor formulations, controls and duration differ; comparisons here are biological or treatment context only."
+    },
+    {
+      "scope": "measurements",
+      "reason": "No graph digitization, reconstructed substrate trajectory, absolute final flask SL titer, kLa or OTR is supplied. The preliminary-screening population and analytical assay standards are not individual mutant outcomes."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource identified for this exact cultivation. No process-equivalence claim or flowsheet/TEA content is included."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The pp. 5–6 exogenous-glycerol discussion reports oil consumptions of 2.88 g/L for L1.3 and 2.51 g/L for wild type. The precise treatment arm and whether this denotes an absolute amount or a between-treatment change are not specified in that sentence; retain the statement without assigning it a new numeric endpoint or evidence tier."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "mutant-postfifth-reactor",
+      "reason": "L1.3.5 is a passage label, not a separate mutant. Supplement S5A DCW g/kg differs from main Fig. 5a g/L; no density conversion or axis correction is inferred."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "shared-seed-protocol",
+      "reason": "Protocol or qualitative/graphical performance is retained in sourced condition text; no exact condition-specific quantitative performance endpoint is supplied without graph digitization."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "mutant-rapeseed-control",
+      "reason": "This experiment is described but no condition-specific culture volume is supplied; volumes from a different experimental stage are not imported."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "mutant-rapeseed-added-glycerol",
+      "reason": "This experiment is described but no condition-specific culture volume is supplied; volumes from a different experimental stage are not imported."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "parent-rapeseed-control",
+      "reason": "This experiment is described but no condition-specific culture volume is supplied; volumes from a different experimental stage are not imported."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "parent-rapeseed-added-glycerol",
+      "reason": "This experiment is described but no condition-specific culture volume is supplied; volumes from a different experimental stage are not imported."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "mutant-passage-stability",
+      "reason": "This experiment is described but no condition-specific culture volume is supplied; volumes from a different experimental stage are not imported."
+    },
+    {
+      "scope": "media",
+      "condition_id": "mutant-passage-stability",
+      "reason": "The passage/subculture-specific formulation is not supplied; the general reactor or flask recipe is not silently assigned."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "mutant-passage-stability",
+      "reason": "Protocol or qualitative/graphical performance is retained in sourced condition text; no exact condition-specific quantitative performance endpoint is supplied without graph digitization."
+    },
+    {
+      "scope": "media",
+      "condition_id": "mutant-postfifth-reactor",
+      "reason": "The passage/subculture-specific formulation is not supplied; the general reactor or flask recipe is not silently assigned."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "mutant-postfifth-reactor",
+      "reason": "Protocol or qualitative/graphical performance is retained in sourced condition text; no exact condition-specific quantitative performance endpoint is supplied without graph digitization."
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+      "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+      "locator": "PDF p. 2, Microorganism/media/culture conditions; p. 5, selected mutants and validation; p. 8, Table 1",
+      "claim": "Candida bombicola ATCC 22214 is the parent. The source identifies L1.1, L1.3 and L1.5 as distinct selected mutants and reports flask rescreening followed by 5-L verification. No mutant-specific collection accession or taxonomy mapping is supplied.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+      "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+      "locator": "PDF pp. 2–3, Microorganism, media, and culture conditions",
+      "claim": "Seed culture: 1-L baffled flask, 200 mL working volume, 200 rpm, 25 °C, 96 h. Production/rescreening: 500-mL flask, 50 mL working volume, 200 rpm, 25 °C, 96 h. Reactor: 5-L nominal vessel, 2.5 L fermentation medium, 3% inoculum, 25 °C, 168 h; 0.5 vvm, DO above 25% saturation by stepwise agitation, pH 3.5 with 4 M NaOH; glucose 30–80 g/L, oil 2–10 g/kg.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+      "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+      "locator": "PDF p. 5, High-throughput screening Results; p. 7, Fig. 4b–c",
+      "claim": "After rescreening, L1.1, L1.3 and L1.5 show increased SLs production and more than 20% increased glycerol consumption compared with the parent; these three were selected for 5-L verification. Fig. 4c has no printed exact bar values.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+      "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+      "locator": "PDF p. 5, Validation of fermentation performances; p. 7, Fig. 5; p. 8, Table 1",
+      "claim": "The source explicitly compares the three mutants with the wild strain in 5-L verification. It reports little change in cell growth, increased SLs production and glycerol-consumption capacity, and no significant difference in glucose consumption; these are the authors’ stated assessments without invented p-values or curve values.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+      "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+      "locator": "PDF pp. 3–4, screening and Analytical methods; p. 8, Table 1",
+      "claim": "Analytical methods differ by stage: preliminary I2 and Cu(OH)2 assays, rescreening glycerol kit and DNS SL assay, and verification glucose bioanalyzer, extracted/gravimetric oil/DCW and HPLC SLs. No numerical uncertainty or replicate count is inferred for Table 1 from analytical-method details.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-019-0252-x",
+      "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity",
+      "locator": "PDF p. 9, Availability of data and materials",
+      "claim": "The p. 9 data-availability paragraph says data were reviewed from earlier studies although Methods/Results describe the screening experiment. This inconsistent provenance wording is retained; raw-data availability is not inferred.",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs40643-019-0252-x/MediaObjects/40643_2019_252_MOESM1_ESM.docx",
+      "title": "Rational high-throughput screening system for high sophorolipids production in Candida bombicola by co-utilizing glycerol and glucose capacity — Additional file 1",
+      "locator": "Additional file 1, Table S1 and Figs. S1–S5/R1/R2; main p. 9 supplement listing",
+      "claim": "Supplement Table S1 and S1/S2 are analytical standards/optimization; S3 single-carbon-source growth is contextual without a selected-mutant exact endpoint. S4/S5 concern L1.3 passages. Additional embedded R1 concerns flask evaporation with no strain-specific exact value; R2 is OD/DCW calibration, not a new calculated biomass result."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-21T23:52:51Z",
+      "curator": "GPT-Rosalind/Codex /root",
+      "action": "CREATE",
+      "summary": "Curate Lin2019 L1.3 sophorolipid cultivation-scale context.",
+      "history_file": "history/records/candida-bombicola-l1-3-lin2019-sophorolipid-scale-context/2026-12-21T235251Z-gpt-rosalind-codex-root-4702a7.yaml"
+    }
+  ]
+}

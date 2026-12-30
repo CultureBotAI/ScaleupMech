@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/metschnikowia-pulcherrima-ncyc4331-batch-lipid-scale-transfer.yaml",
+    "slug": "metschnikowia-pulcherrima-ncyc4331-batch-lipid-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T105121Z-codex-researcher-acba4c",
+    "timestamp": "2026-12-13T10:51:21Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct NCYC4331 batch-control source paragraph locators",
+      "details": "Resolve issue 24 by pointing all three batch-control evidence copies to Fermentation paragraph one. Preserve distinct batch-timing evidence, all ten reported quantities and prior history."
+    }
+  ]
+}

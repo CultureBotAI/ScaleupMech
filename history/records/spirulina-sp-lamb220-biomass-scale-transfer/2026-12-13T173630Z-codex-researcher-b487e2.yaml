@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/spirulina-sp-lamb220-biomass-scale-transfer.yaml",
+    "slug": "spirulina-sp-lamb220-biomass-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T173630Z-codex-researcher-b487e2",
+    "timestamp": "2026-12-13T17:36:30Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Clarify actual applied CREATE provenance for issue 51",
+      "details": "This append-only provenance clarification identifies the original CREATE history/records/spirulina-sp-lamb220-biomass-scale-transfer/2026-12-13T172207Z-codex-discover-bacterial-e7e08b.yaml (SHA-256 47187ce9c78c1573f8d9f4ffb6d79557c0644fd80ed613756ec66dc84e10bd39). The native transaction was executed by Codex root with --apply and returned exit 0 at 2026-12-13T17:22:07.644798+00:00; its recorded CREATE timestamp is 2026-12-13T17:22:07Z. The original trailing dry-run execution claim was stale prose copied from the earlier validation command. The actual successful apply, original curator attribution and immutable original event are retained. This EDIT adds a factual clarification and its inline history reference; every scientific field, complete quantity and original history entry remains unchanged. Independent canonical provenance finding 20261213T172955Z-create-history-provenance-initial/F1 and https://github.com/CultureBotAI/ScaleupMech/issues/51 identify the discrepancy. Root's actual execution receipt is lamb220-native-apply-v1-receipt.json; neither this clarification nor schema validation adds an independent scientific verdict."
+    }
+  ]
+}

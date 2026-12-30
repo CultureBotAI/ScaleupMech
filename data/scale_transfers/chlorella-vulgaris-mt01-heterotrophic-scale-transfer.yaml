@@ -1,0 +1,817 @@
+{
+  "id": "ScaleupMech:chlorella-vulgaris-mt01-heterotrophic-scale-transfer",
+  "name": "Chlorella vulgaris MT01 heterotrophic biomass scale transfer in 5-L and 200-L fermenters",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Observed heterotrophic fed-batch cultivation of the source-reported yellow mutant MT01 in 5-L and 200-L fermenters. The 5 L volume reached in the bench culture is distinct from the unclassified 200-L vessel label. Table 3 means and maxima are retained as separate source-calculated metrics; the direct comparison is confined to mean biomass productivity. The 110.85 g L−1 maximum near 60 h and 97.13 g L−1 final result near 75 h remain separate observations, with graphical timing and statistical-footnote conflicts explicit.",
+  "organism": {
+    "reported_name": "Chlorella vulgaris",
+    "strain_label": "MT01",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+        "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+        "claim": "The article identifies the yellow Chlorella vulgaris mutant as MT01 and presents this same mutant in both fermenters in Figure 5 and Table 3. The parent is reported as WT obtained from the Allmicroalgae collection, without a strain accession in this paper. MT02 is a separate white mutant. Neither the unnamed WT nor MT01 is relabeled AGF002.",
+        "locator": "Materials and Methods: Wild Type Inoculum and Growth; Results and Discussion: Development of Mutants, first paragraph; Figure 5 legend and caption; Table 3 MT01 rows",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Actual glucose-fed heterotrophic cultivation of the selected chlorophyll-deficient mutant at two fermenter scales. The paper’s MT01 strain is retained without inferring its genotype or equating the unnamed parent to AGF002. WT, MT02, light/dark flask characterization, biochemical-composition assays and other publications’ scale-up results are outside the selected comparison.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+        "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+        "claim": "The article identifies the yellow Chlorella vulgaris mutant as MT01 and presents this same mutant in both fermenters in Figure 5 and Table 3. The parent is reported as WT obtained from the Allmicroalgae collection, without a strain accession in this paper. MT02 is a separate white mutant. Neither the unnamed WT nor MT01 is relabeled AGF002.",
+        "locator": "Materials and Methods: Wild Type Inoculum and Growth; Results and Discussion: Development of Mutants, first paragraph; Figure 5 legend and caption; Table 3 MT01 rows",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+        "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+        "claim": "Both fermenters are maintained at 30°C and pH 6.5 by ammonia solution addition (24% m m−1). The source uses HM medium and glucose fed-batch addition to maintain 1 to 20 g L−1. Air inlet flow is adjusted to approximately 1 vvm, with agitation from 100 to 1,200 rpm so dissolved oxygen is not limiting; no numerical DO setpoint or per-vessel agitation trajectory is supplied in this passage. HM refers to Barros et al. (2019), rather than a complete recipe reproduced here.",
+        "locator": "Materials and Methods: Growth Comparison of Wild Type vs. Mutant in 5-L and 200-L Fermenters, single paragraph",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+        "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+        "claim": "The authors explicitly report higher average productivity in the 5-L fermenter than in the 200-L fermenter for both tested strains (p < 0.05), attributing it to a shorter lag phase. The selected MT01 Table 3 mean values are 41.03 ± 1.56 and 30.07 ± 1.47 g L−1 d−1. This is a reported comparison of calculated mean rates, not a matched-time concentration comparison, a test of the two batch maxima or proof that vessel size alone caused the difference.",
+        "locator": "Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning Concurrently; Table 3 MT01 rows, Mean productivity column",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "mt01-5l",
+      "name": "MT01 in the source 5-L fermenter",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed heterotrophic fed-batch MT01 cultivation at 30°C and controlled pH 6.5 using ammonia solution (24% m m−1). Glucose is maintained at 1 to 20 g L−1; inlet air is adjusted to approximately 1 vvm and agitation ranges from 100 to 1,200 rpm to avoid oxygen limitation. These are shared Methods settings, not separately resolved trajectories. The nominal/working/initial/final distinctions follow the attached volume observation.",
+      "volumes": [
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Culture volume reached in the bench-top fermenter before it was used to inoculate the larger fermenter. Neither nominal vessel capacity nor initial/final broth role is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+                "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+                "claim": "The seed sequence uses 50- and 250-mL cultures in 250- and 1000-mL flasks to reach a volume of 5 L in a bench-top BioFlo CelliGen 115 fermenter, later used to inoculate an in-house 200-L fermenter. The 5 L reached culture volume is not stated to be nominal capacity, initial charge or final broth. The 200-L fermenter label is not explicitly classified as nominal capacity or working culture volume; no amount is inferred from the inoculation sequence.",
+                "locator": "Materials and Methods: Growth Comparison of Wild Type vs. Mutant in 5-L and 200-L Fermenters, opening sentences; Figure 5 caption; Table 3 strain/fermenter labels",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "HM heterotrophic medium, attributed by the source to Barros et al. (2019), with glucose added in fed batch to maintain 1 to 20 g L−1. A complete formulation and per-run feed quantities are not reprinted in this article; the separately described seed and light/dark-flask media are not substituted.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Both fermenters are maintained at 30°C and pH 6.5 by ammonia solution addition (24% m m−1). The source uses HM medium and glucose fed-batch addition to maintain 1 to 20 g L−1. Air inlet flow is adjusted to approximately 1 vvm, with agitation from 100 to 1,200 rpm so dissolved oxygen is not limiting; no numerical DO setpoint or per-vessel agitation trajectory is supplied in this passage. HM refers to Barros et al. (2019), rather than a complete recipe reproduced here.",
+            "locator": "Materials and Methods: Growth Comparison of Wild Type vs. Mutant in 5-L and 200-L Fermenters, single paragraph",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+          "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+          "claim": "The article identifies the yellow Chlorella vulgaris mutant as MT01 and presents this same mutant in both fermenters in Figure 5 and Table 3. The parent is reported as WT obtained from the Allmicroalgae collection, without a strain accession in this paper. MT02 is a separate white mutant. Neither the unnamed WT nor MT01 is relabeled AGF002.",
+          "locator": "Materials and Methods: Wild Type Inoculum and Growth; Results and Discussion: Development of Mutants, first paragraph; Figure 5 legend and caption; Table 3 MT01 rows",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+          "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+          "claim": "The seed sequence uses 50- and 250-mL cultures in 250- and 1000-mL flasks to reach a volume of 5 L in a bench-top BioFlo CelliGen 115 fermenter, later used to inoculate an in-house 200-L fermenter. The 5 L reached culture volume is not stated to be nominal capacity, initial charge or final broth. The 200-L fermenter label is not explicitly classified as nominal capacity or working culture volume; no amount is inferred from the inoculation sequence.",
+          "locator": "Materials and Methods: Growth Comparison of Wild Type vs. Mutant in 5-L and 200-L Fermenters, opening sentences; Figure 5 caption; Table 3 strain/fermenter labels",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+          "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+          "claim": "Both fermenters are maintained at 30°C and pH 6.5 by ammonia solution addition (24% m m−1). The source uses HM medium and glucose fed-batch addition to maintain 1 to 20 g L−1. Air inlet flow is adjusted to approximately 1 vvm, with agitation from 100 to 1,200 rpm so dissolved oxygen is not limiting; no numerical DO setpoint or per-vessel agitation trajectory is supplied in this passage. HM refers to Barros et al. (2019), rather than a complete recipe reproduced here.",
+          "locator": "Materials and Methods: Growth Comparison of Wild Type vs. Mutant in 5-L and 200-L Fermenters, single paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.frontiersin.org/files/Articles/541876/xml-images/fbioe-08-00469-g0005.webp",
+          "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+          "claim": "Actual Figure 5 distinguishes filled yellow downward triangles for MT01 5-L Fermenter and open yellow downward triangles for MT01 200-L Fermenter, with visible capped error bars. The caption defines means ± SD from three biological replicates. The plotted sampling positions are not an exact twice-daily grid, and endpoint marker positions do not exactly coincide with the prose’s approximate 60- and 75-hour descriptions. No time or uncertainty is digitized from the graphic.",
+          "locator": "Actual Figure 5 legend, MT01 series, time axis and caption",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "mt01-200l",
+      "name": "MT01 in the source 200-L fermenter",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed heterotrophic fed-batch MT01 cultivation at 30°C and controlled pH 6.5 using ammonia solution (24% m m−1). Glucose is maintained at 1 to 20 g L−1; inlet air is adjusted to approximately 1 vvm and agitation ranges from 100 to 1,200 rpm to avoid oxygen limitation. These are shared Methods settings, not separately resolved trajectories. The nominal/working/initial/final distinctions follow the attached volume observation.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "200",
+            "qualifier": "REPORTED",
+            "value": 200,
+            "unit": "L",
+            "basis": "The reported 200-L fermenter scale label; nominal capacity versus working culture volume is not explicitly distinguished.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+                "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+                "claim": "The seed sequence uses 50- and 250-mL cultures in 250- and 1000-mL flasks to reach a volume of 5 L in a bench-top BioFlo CelliGen 115 fermenter, later used to inoculate an in-house 200-L fermenter. The 5 L reached culture volume is not stated to be nominal capacity, initial charge or final broth. The 200-L fermenter label is not explicitly classified as nominal capacity or working culture volume; no amount is inferred from the inoculation sequence.",
+                "locator": "Materials and Methods: Growth Comparison of Wild Type vs. Mutant in 5-L and 200-L Fermenters, opening sentences; Figure 5 caption; Table 3 strain/fermenter labels",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "HM heterotrophic medium, attributed by the source to Barros et al. (2019), with glucose added in fed batch to maintain 1 to 20 g L−1. A complete formulation and per-run feed quantities are not reprinted in this article; the separately described seed and light/dark-flask media are not substituted.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Both fermenters are maintained at 30°C and pH 6.5 by ammonia solution addition (24% m m−1). The source uses HM medium and glucose fed-batch addition to maintain 1 to 20 g L−1. Air inlet flow is adjusted to approximately 1 vvm, with agitation from 100 to 1,200 rpm so dissolved oxygen is not limiting; no numerical DO setpoint or per-vessel agitation trajectory is supplied in this passage. HM refers to Barros et al. (2019), rather than a complete recipe reproduced here.",
+            "locator": "Materials and Methods: Growth Comparison of Wild Type vs. Mutant in 5-L and 200-L Fermenters, single paragraph",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+          "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+          "claim": "The article identifies the yellow Chlorella vulgaris mutant as MT01 and presents this same mutant in both fermenters in Figure 5 and Table 3. The parent is reported as WT obtained from the Allmicroalgae collection, without a strain accession in this paper. MT02 is a separate white mutant. Neither the unnamed WT nor MT01 is relabeled AGF002.",
+          "locator": "Materials and Methods: Wild Type Inoculum and Growth; Results and Discussion: Development of Mutants, first paragraph; Figure 5 legend and caption; Table 3 MT01 rows",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+          "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+          "claim": "The seed sequence uses 50- and 250-mL cultures in 250- and 1000-mL flasks to reach a volume of 5 L in a bench-top BioFlo CelliGen 115 fermenter, later used to inoculate an in-house 200-L fermenter. The 5 L reached culture volume is not stated to be nominal capacity, initial charge or final broth. The 200-L fermenter label is not explicitly classified as nominal capacity or working culture volume; no amount is inferred from the inoculation sequence.",
+          "locator": "Materials and Methods: Growth Comparison of Wild Type vs. Mutant in 5-L and 200-L Fermenters, opening sentences; Figure 5 caption; Table 3 strain/fermenter labels",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+          "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+          "claim": "Both fermenters are maintained at 30°C and pH 6.5 by ammonia solution addition (24% m m−1). The source uses HM medium and glucose fed-batch addition to maintain 1 to 20 g L−1. Air inlet flow is adjusted to approximately 1 vvm, with agitation from 100 to 1,200 rpm so dissolved oxygen is not limiting; no numerical DO setpoint or per-vessel agitation trajectory is supplied in this passage. HM refers to Barros et al. (2019), rather than a complete recipe reproduced here.",
+          "locator": "Materials and Methods: Growth Comparison of Wild Type vs. Mutant in 5-L and 200-L Fermenters, single paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.frontiersin.org/files/Articles/541876/xml-images/fbioe-08-00469-g0005.webp",
+          "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+          "claim": "Actual Figure 5 distinguishes filled yellow downward triangles for MT01 5-L Fermenter and open yellow downward triangles for MT01 200-L Fermenter, with visible capped error bars. The caption defines means ± SD from three biological replicates. The plotted sampling positions are not an exact twice-daily grid, and endpoint marker positions do not exactly coincide with the prose’s approximate 60- and 75-hour descriptions. No time or uncertainty is digitized from the graphic.",
+          "locator": "Actual Figure 5 legend, MT01 series, time axis and caption",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "dw-5l",
+      "condition_id": "mt01-5l",
+      "endpoint": "BIOMASS",
+      "name": "Biomass dry-weight concentration",
+      "quantity": {
+        "reported_value": "110.85",
+        "qualifier": "REPORTED",
+        "value": 110.85,
+        "unit": "g L−1",
+        "basis": "Biomass dry mass per litre of culture, reported for MT01. The assay allows washed-filter drying or an in-house DW/OD fallback without assigning the route for this specific result. Maximum DW concentration approximately 60 h after inoculation, as reported in the prose.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "The scale-up Results reports a maximum dry weight concentration of 110.85 g L−1 for MT01 in the 5-L fermenter approximately 60 h after inoculation, and a final dry weight concentration of 97.13 g L−1 in the 200-L fermenter after approximately 75 h. The neighboring 100.94 and 99.39 values belong to WT. Maximum and final outcomes at unequal approximate times are retained separately; the prose supplies no numerical uncertainty for these two MT01 values.",
+            "locator": "Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning In the 5-L fermenters; Figure 5",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Sampling is described as twice daily for optical density at 600 nm, pH and microscopy. For fermenter dry weight, culture samples are filtered through pre-weighed 0.7 μm GF/C filters, washed with demineralized water and dried at 120°C to constant mass. An in-house DW-versus-optical-density correlation for this strain is used when that procedure cannot be performed. The paper does not identify the analytical route for each selected plotted or prose concentration, and the calibration relation is not printed.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, first and second paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://www.frontiersin.org/files/Articles/541876/xml-images/fbioe-08-00469-g0005.webp",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Actual Figure 5 distinguishes filled yellow downward triangles for MT01 5-L Fermenter and open yellow downward triangles for MT01 200-L Fermenter, with visible capped error bars. The caption defines means ± SD from three biological replicates. The plotted sampling positions are not an exact twice-daily grid, and endpoint marker positions do not exactly coincide with the prose’s approximate 60- and 75-hour descriptions. No time or uncertainty is digitized from the graphic.",
+            "locator": "Actual Figure 5 legend, MT01 series, time axis and caption",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Maximum DW concentration approximately 60 h after inoculation, as reported in the prose. Figure 5 states mean ± SD of three biological replicates and shows capped bars, but the prose supplies no numeric uncertainty for this value. Protocol sampling twice daily and actual plotted spacing are distinguished; no precise time or error value is digitized."
+    },
+    {
+      "measurement_id": "dw-200l",
+      "condition_id": "mt01-200l",
+      "endpoint": "BIOMASS",
+      "name": "Biomass dry-weight concentration",
+      "quantity": {
+        "reported_value": "97.13",
+        "qualifier": "REPORTED",
+        "value": 97.13,
+        "unit": "g L−1",
+        "basis": "Biomass dry mass per litre of culture, reported for MT01. The assay allows washed-filter drying or an in-house DW/OD fallback without assigning the route for this specific result. Final DW concentration after approximately 75 h, as reported in the prose.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "The scale-up Results reports a maximum dry weight concentration of 110.85 g L−1 for MT01 in the 5-L fermenter approximately 60 h after inoculation, and a final dry weight concentration of 97.13 g L−1 in the 200-L fermenter after approximately 75 h. The neighboring 100.94 and 99.39 values belong to WT. Maximum and final outcomes at unequal approximate times are retained separately; the prose supplies no numerical uncertainty for these two MT01 values.",
+            "locator": "Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning In the 5-L fermenters; Figure 5",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Sampling is described as twice daily for optical density at 600 nm, pH and microscopy. For fermenter dry weight, culture samples are filtered through pre-weighed 0.7 μm GF/C filters, washed with demineralized water and dried at 120°C to constant mass. An in-house DW-versus-optical-density correlation for this strain is used when that procedure cannot be performed. The paper does not identify the analytical route for each selected plotted or prose concentration, and the calibration relation is not printed.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, first and second paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://www.frontiersin.org/files/Articles/541876/xml-images/fbioe-08-00469-g0005.webp",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Actual Figure 5 distinguishes filled yellow downward triangles for MT01 5-L Fermenter and open yellow downward triangles for MT01 200-L Fermenter, with visible capped error bars. The caption defines means ± SD from three biological replicates. The plotted sampling positions are not an exact twice-daily grid, and endpoint marker positions do not exactly coincide with the prose’s approximate 60- and 75-hour descriptions. No time or uncertainty is digitized from the graphic.",
+            "locator": "Actual Figure 5 legend, MT01 series, time axis and caption",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Final DW concentration after approximately 75 h, as reported in the prose. Figure 5 states mean ± SD of three biological replicates and shows capped bars, but the prose supplies no numeric uncertainty for this value. Protocol sampling twice daily and actual plotted spacing are distinguished; no precise time or error value is digitized."
+    },
+    {
+      "measurement_id": "mean-productivity-5l",
+      "condition_id": "mt01-5l",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Mean biomass productivity",
+      "quantity": {
+        "reported_value": "41.03 ± 1.56",
+        "qualifier": "REPORTED",
+        "value": 41.03,
+        "unit": "g L−1 d−1",
+        "basis": "Dry-weight increase per litre per day using source Equation 1. Reported mean ± SD from three biological replicates.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 reports 41.03 ± 1.56 g L−1 d−1 for MT01 5-L Ferm in the Mean productivity column. The entry bears superscript a.",
+            "locator": "Table 3, MT01 5-L Ferm row, Mean productivity column and footnotes",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Equation 1 reports biomass productivity as (DWf − DWi)/(tf − ti), and Equation 2 reports specific growth rate as ln(DWf/DWi)/(tf − ti). Table 3 distinguishes mean metrics from batch maxima. Its starred footnote defines batch maxima as the maximum mean productivity or mean specific growth rate obtained among the three replicates, respectively. These are source calculations from actual culture data, not model predictions or new calculations by the curator.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, Equations 1 and 2; Table 3 column labels and starred footnote",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 describes values as means ± standard deviation of three biological replicates (n = 3). Its footnote says same letters denote significant differences with p > 0.05, an internally inconsistent statement relative to conventional significance language and the article’s statistical method. The following Results paragraph explicitly reports higher average productivity at 5 L than at 200 L for both strains with p < 0.05. The literal footnote is preserved as a conflict, without correcting its inequality or using the superscripts to reconstruct tests.",
+            "locator": "Table 3 first footnote; Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning Concurrently; Materials and Methods: Statistical Analysis",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Sampling is described as twice daily for optical density at 600 nm, pH and microscopy. For fermenter dry weight, culture samples are filtered through pre-weighed 0.7 μm GF/C filters, washed with demineralized water and dried at 120°C to constant mass. An in-house DW-versus-optical-density correlation for this strain is used when that procedure cannot be performed. The paper does not identify the analytical route for each selected plotted or prose concentration, and the calibration relation is not printed.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, first and second paragraphs",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 3 cultivation summary for this actual MT01 fermenter arm. Reported mean ± SD from three biological replicates. Exact calculation intervals and aggregation beyond these source definitions are not supplied. The word batch in the column label does not replace the fed-batch Methods; no rate is recalculated."
+    },
+    {
+      "measurement_id": "mean-productivity-200l",
+      "condition_id": "mt01-200l",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Mean biomass productivity",
+      "quantity": {
+        "reported_value": "30.07 ± 1.47",
+        "qualifier": "REPORTED",
+        "value": 30.07,
+        "unit": "g L−1 d−1",
+        "basis": "Dry-weight increase per litre per day using source Equation 1. Reported mean ± SD from three biological replicates.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 reports 30.07 ± 1.47 g L−1 d−1 for MT01 200-L Ferm in the Mean productivity column. The entry bears superscript b.",
+            "locator": "Table 3, MT01 200-L Ferm row, Mean productivity column and footnotes",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Equation 1 reports biomass productivity as (DWf − DWi)/(tf − ti), and Equation 2 reports specific growth rate as ln(DWf/DWi)/(tf − ti). Table 3 distinguishes mean metrics from batch maxima. Its starred footnote defines batch maxima as the maximum mean productivity or mean specific growth rate obtained among the three replicates, respectively. These are source calculations from actual culture data, not model predictions or new calculations by the curator.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, Equations 1 and 2; Table 3 column labels and starred footnote",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 describes values as means ± standard deviation of three biological replicates (n = 3). Its footnote says same letters denote significant differences with p > 0.05, an internally inconsistent statement relative to conventional significance language and the article’s statistical method. The following Results paragraph explicitly reports higher average productivity at 5 L than at 200 L for both strains with p < 0.05. The literal footnote is preserved as a conflict, without correcting its inequality or using the superscripts to reconstruct tests.",
+            "locator": "Table 3 first footnote; Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning Concurrently; Materials and Methods: Statistical Analysis",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Sampling is described as twice daily for optical density at 600 nm, pH and microscopy. For fermenter dry weight, culture samples are filtered through pre-weighed 0.7 μm GF/C filters, washed with demineralized water and dried at 120°C to constant mass. An in-house DW-versus-optical-density correlation for this strain is used when that procedure cannot be performed. The paper does not identify the analytical route for each selected plotted or prose concentration, and the calibration relation is not printed.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, first and second paragraphs",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 3 cultivation summary for this actual MT01 fermenter arm. Reported mean ± SD from three biological replicates. Exact calculation intervals and aggregation beyond these source definitions are not supplied. The word batch in the column label does not replace the fed-batch Methods; no rate is recalculated."
+    },
+    {
+      "measurement_id": "max-productivity-5l",
+      "condition_id": "mt01-5l",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Batch maximum biomass productivity",
+      "quantity": {
+        "reported_value": "42.11",
+        "qualifier": "REPORTED",
+        "value": 42.11,
+        "unit": "g L−1 d−1",
+        "basis": "Dry-weight increase per litre per day using source Equation 1. Maximum mean metric among three replicates, exactly as defined in the starred footnote; not an instantaneous maximum. No numeric uncertainty accompanies this maximum.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 reports 42.11 g L−1 d−1 for MT01 5-L Ferm in the Batch maximum productivity column. The entry has no numeric uncertainty or comparison superscript.",
+            "locator": "Table 3, MT01 5-L Ferm row, Batch maximum productivity column and footnotes",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Equation 1 reports biomass productivity as (DWf − DWi)/(tf − ti), and Equation 2 reports specific growth rate as ln(DWf/DWi)/(tf − ti). Table 3 distinguishes mean metrics from batch maxima. Its starred footnote defines batch maxima as the maximum mean productivity or mean specific growth rate obtained among the three replicates, respectively. These are source calculations from actual culture data, not model predictions or new calculations by the curator.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, Equations 1 and 2; Table 3 column labels and starred footnote",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 describes values as means ± standard deviation of three biological replicates (n = 3). Its footnote says same letters denote significant differences with p > 0.05, an internally inconsistent statement relative to conventional significance language and the article’s statistical method. The following Results paragraph explicitly reports higher average productivity at 5 L than at 200 L for both strains with p < 0.05. The literal footnote is preserved as a conflict, without correcting its inequality or using the superscripts to reconstruct tests.",
+            "locator": "Table 3 first footnote; Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning Concurrently; Materials and Methods: Statistical Analysis",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Sampling is described as twice daily for optical density at 600 nm, pH and microscopy. For fermenter dry weight, culture samples are filtered through pre-weighed 0.7 μm GF/C filters, washed with demineralized water and dried at 120°C to constant mass. An in-house DW-versus-optical-density correlation for this strain is used when that procedure cannot be performed. The paper does not identify the analytical route for each selected plotted or prose concentration, and the calibration relation is not printed.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, first and second paragraphs",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 3 cultivation summary for this actual MT01 fermenter arm. Maximum mean metric among three replicates, exactly as defined in the starred footnote; not an instantaneous maximum. No numeric uncertainty accompanies this maximum. Exact calculation intervals and aggregation beyond these source definitions are not supplied. The word batch in the column label does not replace the fed-batch Methods; no rate is recalculated."
+    },
+    {
+      "measurement_id": "max-productivity-200l",
+      "condition_id": "mt01-200l",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Batch maximum biomass productivity",
+      "quantity": {
+        "reported_value": "31.73",
+        "qualifier": "REPORTED",
+        "value": 31.73,
+        "unit": "g L−1 d−1",
+        "basis": "Dry-weight increase per litre per day using source Equation 1. Maximum mean metric among three replicates, exactly as defined in the starred footnote; not an instantaneous maximum. No numeric uncertainty accompanies this maximum.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 reports 31.73 g L−1 d−1 for MT01 200-L Ferm in the Batch maximum productivity column. The entry has no numeric uncertainty or comparison superscript.",
+            "locator": "Table 3, MT01 200-L Ferm row, Batch maximum productivity column and footnotes",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Equation 1 reports biomass productivity as (DWf − DWi)/(tf − ti), and Equation 2 reports specific growth rate as ln(DWf/DWi)/(tf − ti). Table 3 distinguishes mean metrics from batch maxima. Its starred footnote defines batch maxima as the maximum mean productivity or mean specific growth rate obtained among the three replicates, respectively. These are source calculations from actual culture data, not model predictions or new calculations by the curator.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, Equations 1 and 2; Table 3 column labels and starred footnote",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 describes values as means ± standard deviation of three biological replicates (n = 3). Its footnote says same letters denote significant differences with p > 0.05, an internally inconsistent statement relative to conventional significance language and the article’s statistical method. The following Results paragraph explicitly reports higher average productivity at 5 L than at 200 L for both strains with p < 0.05. The literal footnote is preserved as a conflict, without correcting its inequality or using the superscripts to reconstruct tests.",
+            "locator": "Table 3 first footnote; Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning Concurrently; Materials and Methods: Statistical Analysis",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Sampling is described as twice daily for optical density at 600 nm, pH and microscopy. For fermenter dry weight, culture samples are filtered through pre-weighed 0.7 μm GF/C filters, washed with demineralized water and dried at 120°C to constant mass. An in-house DW-versus-optical-density correlation for this strain is used when that procedure cannot be performed. The paper does not identify the analytical route for each selected plotted or prose concentration, and the calibration relation is not printed.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, first and second paragraphs",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 3 cultivation summary for this actual MT01 fermenter arm. Maximum mean metric among three replicates, exactly as defined in the starred footnote; not an instantaneous maximum. No numeric uncertainty accompanies this maximum. Exact calculation intervals and aggregation beyond these source definitions are not supplied. The word batch in the column label does not replace the fed-batch Methods; no rate is recalculated."
+    },
+    {
+      "measurement_id": "mean-growth-5l",
+      "condition_id": "mt01-5l",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Mean specific growth rate",
+      "quantity": {
+        "reported_value": "2.98 ± 0.04",
+        "qualifier": "REPORTED",
+        "value": 2.98,
+        "unit": "d−1",
+        "basis": "Specific growth rate per day calculated from the logarithmic dry-weight ratio and elapsed time using source Equation 2. Reported mean ± SD from three biological replicates.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 reports 2.98 ± 0.04 d−1 for MT01 5-L Ferm in the Mean specific growth rate column. The entry bears superscript a.",
+            "locator": "Table 3, MT01 5-L Ferm row, Mean specific growth rate column and footnotes",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Equation 1 reports biomass productivity as (DWf − DWi)/(tf − ti), and Equation 2 reports specific growth rate as ln(DWf/DWi)/(tf − ti). Table 3 distinguishes mean metrics from batch maxima. Its starred footnote defines batch maxima as the maximum mean productivity or mean specific growth rate obtained among the three replicates, respectively. These are source calculations from actual culture data, not model predictions or new calculations by the curator.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, Equations 1 and 2; Table 3 column labels and starred footnote",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 describes values as means ± standard deviation of three biological replicates (n = 3). Its footnote says same letters denote significant differences with p > 0.05, an internally inconsistent statement relative to conventional significance language and the article’s statistical method. The following Results paragraph explicitly reports higher average productivity at 5 L than at 200 L for both strains with p < 0.05. The literal footnote is preserved as a conflict, without correcting its inequality or using the superscripts to reconstruct tests.",
+            "locator": "Table 3 first footnote; Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning Concurrently; Materials and Methods: Statistical Analysis",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Sampling is described as twice daily for optical density at 600 nm, pH and microscopy. For fermenter dry weight, culture samples are filtered through pre-weighed 0.7 μm GF/C filters, washed with demineralized water and dried at 120°C to constant mass. An in-house DW-versus-optical-density correlation for this strain is used when that procedure cannot be performed. The paper does not identify the analytical route for each selected plotted or prose concentration, and the calibration relation is not printed.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, first and second paragraphs",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 3 cultivation summary for this actual MT01 fermenter arm. Reported mean ± SD from three biological replicates. Exact calculation intervals and aggregation beyond these source definitions are not supplied. The word batch in the column label does not replace the fed-batch Methods; no rate is recalculated."
+    },
+    {
+      "measurement_id": "mean-growth-200l",
+      "condition_id": "mt01-200l",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Mean specific growth rate",
+      "quantity": {
+        "reported_value": "2.46 ± 0.26",
+        "qualifier": "REPORTED",
+        "value": 2.46,
+        "unit": "d−1",
+        "basis": "Specific growth rate per day calculated from the logarithmic dry-weight ratio and elapsed time using source Equation 2. Reported mean ± SD from three biological replicates.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 reports 2.46 ± 0.26 d−1 for MT01 200-L Ferm in the Mean specific growth rate column. The entry bears superscript ab.",
+            "locator": "Table 3, MT01 200-L Ferm row, Mean specific growth rate column and footnotes",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Equation 1 reports biomass productivity as (DWf − DWi)/(tf − ti), and Equation 2 reports specific growth rate as ln(DWf/DWi)/(tf − ti). Table 3 distinguishes mean metrics from batch maxima. Its starred footnote defines batch maxima as the maximum mean productivity or mean specific growth rate obtained among the three replicates, respectively. These are source calculations from actual culture data, not model predictions or new calculations by the curator.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, Equations 1 and 2; Table 3 column labels and starred footnote",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 describes values as means ± standard deviation of three biological replicates (n = 3). Its footnote says same letters denote significant differences with p > 0.05, an internally inconsistent statement relative to conventional significance language and the article’s statistical method. The following Results paragraph explicitly reports higher average productivity at 5 L than at 200 L for both strains with p < 0.05. The literal footnote is preserved as a conflict, without correcting its inequality or using the superscripts to reconstruct tests.",
+            "locator": "Table 3 first footnote; Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning Concurrently; Materials and Methods: Statistical Analysis",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Sampling is described as twice daily for optical density at 600 nm, pH and microscopy. For fermenter dry weight, culture samples are filtered through pre-weighed 0.7 μm GF/C filters, washed with demineralized water and dried at 120°C to constant mass. An in-house DW-versus-optical-density correlation for this strain is used when that procedure cannot be performed. The paper does not identify the analytical route for each selected plotted or prose concentration, and the calibration relation is not printed.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, first and second paragraphs",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 3 cultivation summary for this actual MT01 fermenter arm. Reported mean ± SD from three biological replicates. Exact calculation intervals and aggregation beyond these source definitions are not supplied. The word batch in the column label does not replace the fed-batch Methods; no rate is recalculated."
+    },
+    {
+      "measurement_id": "max-growth-5l",
+      "condition_id": "mt01-5l",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Batch maximum specific growth rate",
+      "quantity": {
+        "reported_value": "3.01",
+        "qualifier": "REPORTED",
+        "value": 3.01,
+        "unit": "d−1",
+        "basis": "Specific growth rate per day calculated from the logarithmic dry-weight ratio and elapsed time using source Equation 2. Maximum mean metric among three replicates, exactly as defined in the starred footnote; not an instantaneous maximum. No numeric uncertainty accompanies this maximum.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 reports 3.01 d−1 for MT01 5-L Ferm in the Batch maximum specific growth rate column. The entry has no numeric uncertainty or comparison superscript.",
+            "locator": "Table 3, MT01 5-L Ferm row, Batch maximum specific growth rate column and footnotes",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Equation 1 reports biomass productivity as (DWf − DWi)/(tf − ti), and Equation 2 reports specific growth rate as ln(DWf/DWi)/(tf − ti). Table 3 distinguishes mean metrics from batch maxima. Its starred footnote defines batch maxima as the maximum mean productivity or mean specific growth rate obtained among the three replicates, respectively. These are source calculations from actual culture data, not model predictions or new calculations by the curator.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, Equations 1 and 2; Table 3 column labels and starred footnote",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 describes values as means ± standard deviation of three biological replicates (n = 3). Its footnote says same letters denote significant differences with p > 0.05, an internally inconsistent statement relative to conventional significance language and the article’s statistical method. The following Results paragraph explicitly reports higher average productivity at 5 L than at 200 L for both strains with p < 0.05. The literal footnote is preserved as a conflict, without correcting its inequality or using the superscripts to reconstruct tests.",
+            "locator": "Table 3 first footnote; Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning Concurrently; Materials and Methods: Statistical Analysis",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Sampling is described as twice daily for optical density at 600 nm, pH and microscopy. For fermenter dry weight, culture samples are filtered through pre-weighed 0.7 μm GF/C filters, washed with demineralized water and dried at 120°C to constant mass. An in-house DW-versus-optical-density correlation for this strain is used when that procedure cannot be performed. The paper does not identify the analytical route for each selected plotted or prose concentration, and the calibration relation is not printed.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, first and second paragraphs",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 3 cultivation summary for this actual MT01 fermenter arm. Maximum mean metric among three replicates, exactly as defined in the starred footnote; not an instantaneous maximum. No numeric uncertainty accompanies this maximum. Exact calculation intervals and aggregation beyond these source definitions are not supplied. The word batch in the column label does not replace the fed-batch Methods; no rate is recalculated."
+    },
+    {
+      "measurement_id": "max-growth-200l",
+      "condition_id": "mt01-200l",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Batch maximum specific growth rate",
+      "quantity": {
+        "reported_value": "2.64",
+        "qualifier": "REPORTED",
+        "value": 2.64,
+        "unit": "d−1",
+        "basis": "Specific growth rate per day calculated from the logarithmic dry-weight ratio and elapsed time using source Equation 2. Maximum mean metric among three replicates, exactly as defined in the starred footnote; not an instantaneous maximum. No numeric uncertainty accompanies this maximum.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 reports 2.64 d−1 for MT01 200-L Ferm in the Batch maximum specific growth rate column. The entry has no numeric uncertainty or comparison superscript.",
+            "locator": "Table 3, MT01 200-L Ferm row, Batch maximum specific growth rate column and footnotes",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Equation 1 reports biomass productivity as (DWf − DWi)/(tf − ti), and Equation 2 reports specific growth rate as ln(DWf/DWi)/(tf − ti). Table 3 distinguishes mean metrics from batch maxima. Its starred footnote defines batch maxima as the maximum mean productivity or mean specific growth rate obtained among the three replicates, respectively. These are source calculations from actual culture data, not model predictions or new calculations by the curator.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, Equations 1 and 2; Table 3 column labels and starred footnote",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Table 3 describes values as means ± standard deviation of three biological replicates (n = 3). Its footnote says same letters denote significant differences with p > 0.05, an internally inconsistent statement relative to conventional significance language and the article’s statistical method. The following Results paragraph explicitly reports higher average productivity at 5 L than at 200 L for both strains with p < 0.05. The literal footnote is preserved as a conflict, without correcting its inequality or using the superscripts to reconstruct tests.",
+            "locator": "Table 3 first footnote; Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning Concurrently; Materials and Methods: Statistical Analysis",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+            "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+            "claim": "Sampling is described as twice daily for optical density at 600 nm, pH and microscopy. For fermenter dry weight, culture samples are filtered through pre-weighed 0.7 μm GF/C filters, washed with demineralized water and dried at 120°C to constant mass. An in-house DW-versus-optical-density correlation for this strain is used when that procedure cannot be performed. The paper does not identify the analytical route for each selected plotted or prose concentration, and the calibration relation is not printed.",
+            "locator": "Materials and Methods: Sampling and Growth Assessment, first and second paragraphs",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Table 3 cultivation summary for this actual MT01 fermenter arm. Maximum mean metric among three replicates, exactly as defined in the starred footnote; not an instantaneous maximum. No numeric uncertainty accompanies this maximum. Exact calculation intervals and aggregation beyond these source definitions are not supplied. The word batch in the column label does not replace the fed-batch Methods; no rate is recalculated."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "mt01-mean-productivity-5l-to-200l",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "mt01-5l",
+        "mt01-200l"
+      ],
+      "measurement_ids": [
+        "mean-productivity-5l",
+        "mean-productivity-200l"
+      ],
+      "endpoint": "VOLUMETRIC_RATE",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly compares average biomass productivity across 5-L and 200-L fermenters for both strains; the selected Table 3 MT01 entries use the same HM/glucose-fed cultivation scheme and source calculation. The Results reports higher average productivity at 5 L with p < 0.05 and a shorter lag phase. This basis follows that explicit passage while retaining the contradictory Table 3 significance footnote. Exact feed, timing and control trajectories are not established as identical.",
+      "interpretation": "Retain source-calculated mean productivity 41.03 ± 1.56 versus 30.07 ± 1.47 g L−1 d−1 and the attributed Results significance statement. No difference, ratio, new test or equivalence claim is calculated. The separately retained maxima and unequal-time maximum/final biomass concentrations do not participate in this comparison.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+          "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+          "claim": "The article identifies the yellow Chlorella vulgaris mutant as MT01 and presents this same mutant in both fermenters in Figure 5 and Table 3. The parent is reported as WT obtained from the Allmicroalgae collection, without a strain accession in this paper. MT02 is a separate white mutant. Neither the unnamed WT nor MT01 is relabeled AGF002.",
+          "locator": "Materials and Methods: Wild Type Inoculum and Growth; Results and Discussion: Development of Mutants, first paragraph; Figure 5 legend and caption; Table 3 MT01 rows",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+          "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+          "claim": "Both fermenters are maintained at 30°C and pH 6.5 by ammonia solution addition (24% m m−1). The source uses HM medium and glucose fed-batch addition to maintain 1 to 20 g L−1. Air inlet flow is adjusted to approximately 1 vvm, with agitation from 100 to 1,200 rpm so dissolved oxygen is not limiting; no numerical DO setpoint or per-vessel agitation trajectory is supplied in this passage. HM refers to Barros et al. (2019), rather than a complete recipe reproduced here.",
+          "locator": "Materials and Methods: Growth Comparison of Wild Type vs. Mutant in 5-L and 200-L Fermenters, single paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+          "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+          "claim": "Equation 1 reports biomass productivity as (DWf − DWi)/(tf − ti), and Equation 2 reports specific growth rate as ln(DWf/DWi)/(tf − ti). Table 3 distinguishes mean metrics from batch maxima. Its starred footnote defines batch maxima as the maximum mean productivity or mean specific growth rate obtained among the three replicates, respectively. These are source calculations from actual culture data, not model predictions or new calculations by the curator.",
+          "locator": "Materials and Methods: Sampling and Growth Assessment, Equations 1 and 2; Table 3 column labels and starred footnote",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+          "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+          "claim": "The authors explicitly report higher average productivity in the 5-L fermenter than in the 200-L fermenter for both tested strains (p < 0.05), attributing it to a shorter lag phase. The selected MT01 Table 3 mean values are 41.03 ± 1.56 and 30.07 ± 1.47 g L−1 d−1. This is a reported comparison of calculated mean rates, not a matched-time concentration comparison, a test of the two batch maxima or proof that vessel size alone caused the difference.",
+          "locator": "Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning Concurrently; Table 3 MT01 rows, Mean productivity column",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+          "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+          "claim": "Table 3 describes values as means ± standard deviation of three biological replicates (n = 3). Its footnote says same letters denote significant differences with p > 0.05, an internally inconsistent statement relative to conventional significance language and the article’s statistical method. The following Results paragraph explicitly reports higher average productivity at 5 L than at 200 L for both strains with p < 0.05. The literal footnote is preserved as a conflict, without correcting its inequality or using the superscripts to reconstruct tests.",
+          "locator": "Table 3 first footnote; Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning Concurrently; Materials and Methods: Statistical Analysis",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.frontiersin.org/files/Articles/541876/xml-images/fbioe-08-00469-g0005.webp",
+          "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+          "claim": "Actual Figure 5 distinguishes filled yellow downward triangles for MT01 5-L Fermenter and open yellow downward triangles for MT01 200-L Fermenter, with visible capped error bars. The caption defines means ± SD from three biological replicates. The plotted sampling positions are not an exact twice-daily grid, and endpoint marker positions do not exactly coincide with the prose’s approximate 60- and 75-hour descriptions. No time or uncertainty is digitized from the graphic.",
+          "locator": "Actual Figure 5 legend, MT01 series, time axis and caption",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "Methods says a volume of 5 L is reached in the bench-top culture. This is an actual culture volume at the stated stage, not an independently reported nominal, initial or final-broth capacity. The 200-L fermenter label remains REPORTED_VOLUME_UNSPECIFIED because its nominal versus working role is not established.",
+    "The 50- and 250-mL upstream cultures and their 250- and 1000-mL flasks are seed stages; they are not additional outcome arms or added components of a reported working volume.",
+    "The paper’s parent is only called WT. No AGF002 accession, external strain mapping or unreported genotype is assigned to WT or MT01.",
+    "HM is attributed to Barros et al. (2019), without a complete formulation restated here. The present paper explicitly reports glucose feeding and shared control settings, but not per-vessel feed amounts, DO setpoints, agitation trajectories or initial and final broth volumes.",
+    "110.85 g L−1 is described as a maximum near 60 h, whereas 97.13 g L−1 is described as a final value near 75 h. They are not common-time or identically summarized endpoints, and are not used as the structured scale comparison.",
+    "Figure 5 visibly shows error bars and its caption identifies mean ± SD of three biological replicates. The prose concentrations lack numerical uncertainty, and no uncertainty or alternative timepoint is extracted from graphic positions.",
+    "Twice-daily sampling is the stated protocol. Actual Figure 5 has a different plotted spacing, and its terminal MT01 positions do not exactly coincide with the approximate times in the prose. Neither representation is silently corrected.",
+    "The source permits an in-house DW-versus-OD calibration when filtration and drying cannot be performed. Its coefficients and point-by-point use are not established for the retained data; observed concentration status does not imply every value came directly from a gravimetric determination.",
+    "All eight Table 3 rates are source-reported calculations from actual cultivation. Means and the maximum replicate means are different statistics. The four maximum entries carry no numeric uncertainty; no instantaneous maximum or extra rate is calculated.",
+    "Table 3’s first footnote states that same letters denote significant differences with p > 0.05. This wording conflicts with the statistical method and the adjacent Results statement of p < 0.05 for mean productivity across scales. The footnote is not repaired and superscripts do not supply a new significance interpretation.",
+    "The structured comparison follows the explicit Results comparison of mean productivity only. Broader WT-versus-MT01 statements about growth and maximum productivity are not converted into additional scale-equivalence tests. Different lag phases and incomplete operating trajectories limit scale-only causal interpretation.",
+    "The paper calls these fed-batch cultures while Table 3 calls its selected replicate summaries batch maxima; both labels are retained without treating the latter as evidence of an unfed batch.",
+    "The later discussion of other strains and publications does not establish additional observed conditions for this record. No PISCES resource, process equivalence, economic model or downstream food claim is inferred."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+      "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+      "claim": "The article identifies the yellow Chlorella vulgaris mutant as MT01 and presents this same mutant in both fermenters in Figure 5 and Table 3. The parent is reported as WT obtained from the Allmicroalgae collection, without a strain accession in this paper. MT02 is a separate white mutant. Neither the unnamed WT nor MT01 is relabeled AGF002.",
+      "locator": "Materials and Methods: Wild Type Inoculum and Growth; Results and Discussion: Development of Mutants, first paragraph; Figure 5 legend and caption; Table 3 MT01 rows",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+      "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+      "claim": "The seed sequence uses 50- and 250-mL cultures in 250- and 1000-mL flasks to reach a volume of 5 L in a bench-top BioFlo CelliGen 115 fermenter, later used to inoculate an in-house 200-L fermenter. The 5 L reached culture volume is not stated to be nominal capacity, initial charge or final broth. The 200-L fermenter label is not explicitly classified as nominal capacity or working culture volume; no amount is inferred from the inoculation sequence.",
+      "locator": "Materials and Methods: Growth Comparison of Wild Type vs. Mutant in 5-L and 200-L Fermenters, opening sentences; Figure 5 caption; Table 3 strain/fermenter labels",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+      "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+      "claim": "Both fermenters are maintained at 30°C and pH 6.5 by ammonia solution addition (24% m m−1). The source uses HM medium and glucose fed-batch addition to maintain 1 to 20 g L−1. Air inlet flow is adjusted to approximately 1 vvm, with agitation from 100 to 1,200 rpm so dissolved oxygen is not limiting; no numerical DO setpoint or per-vessel agitation trajectory is supplied in this passage. HM refers to Barros et al. (2019), rather than a complete recipe reproduced here.",
+      "locator": "Materials and Methods: Growth Comparison of Wild Type vs. Mutant in 5-L and 200-L Fermenters, single paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+      "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+      "claim": "Sampling is described as twice daily for optical density at 600 nm, pH and microscopy. For fermenter dry weight, culture samples are filtered through pre-weighed 0.7 μm GF/C filters, washed with demineralized water and dried at 120°C to constant mass. An in-house DW-versus-optical-density correlation for this strain is used when that procedure cannot be performed. The paper does not identify the analytical route for each selected plotted or prose concentration, and the calibration relation is not printed.",
+      "locator": "Materials and Methods: Sampling and Growth Assessment, first and second paragraphs",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+      "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+      "claim": "Equation 1 reports biomass productivity as (DWf − DWi)/(tf − ti), and Equation 2 reports specific growth rate as ln(DWf/DWi)/(tf − ti). Table 3 distinguishes mean metrics from batch maxima. Its starred footnote defines batch maxima as the maximum mean productivity or mean specific growth rate obtained among the three replicates, respectively. These are source calculations from actual culture data, not model predictions or new calculations by the curator.",
+      "locator": "Materials and Methods: Sampling and Growth Assessment, Equations 1 and 2; Table 3 column labels and starred footnote",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+      "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+      "claim": "Table 3 describes values as means ± standard deviation of three biological replicates (n = 3). Its footnote says same letters denote significant differences with p > 0.05, an internally inconsistent statement relative to conventional significance language and the article’s statistical method. The following Results paragraph explicitly reports higher average productivity at 5 L than at 200 L for both strains with p < 0.05. The literal footnote is preserved as a conflict, without correcting its inequality or using the superscripts to reconstruct tests.",
+      "locator": "Table 3 first footnote; Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning Concurrently; Materials and Methods: Statistical Analysis",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.frontiersin.org/files/Articles/541876/xml-images/fbioe-08-00469-g0005.webp",
+      "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+      "claim": "Actual Figure 5 distinguishes filled yellow downward triangles for MT01 5-L Fermenter and open yellow downward triangles for MT01 200-L Fermenter, with visible capped error bars. The caption defines means ± SD from three biological replicates. The plotted sampling positions are not an exact twice-daily grid, and endpoint marker positions do not exactly coincide with the prose’s approximate 60- and 75-hour descriptions. No time or uncertainty is digitized from the graphic.",
+      "locator": "Actual Figure 5 legend, MT01 series, time axis and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+      "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+      "claim": "The scale-up Results reports a maximum dry weight concentration of 110.85 g L−1 for MT01 in the 5-L fermenter approximately 60 h after inoculation, and a final dry weight concentration of 97.13 g L−1 in the 200-L fermenter after approximately 75 h. The neighboring 100.94 and 99.39 values belong to WT. Maximum and final outcomes at unequal approximate times are retained separately; the prose supplies no numerical uncertainty for these two MT01 values.",
+      "locator": "Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning In the 5-L fermenters; Figure 5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+      "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+      "claim": "The authors explicitly report higher average productivity in the 5-L fermenter than in the 200-L fermenter for both tested strains (p < 0.05), attributing it to a shorter lag phase. The selected MT01 Table 3 mean values are 41.03 ± 1.56 and 30.07 ± 1.47 g L−1 d−1. This is a reported comparison of calculated mean rates, not a matched-time concentration comparison, a test of the two batch maxima or proof that vessel size alone caused the difference.",
+      "locator": "Results and Discussion: Scale-Up Case Study: MT01 Growth Validation in 5-L and 200-L Fermenters, paragraph beginning Concurrently; Table 3 MT01 rows, Mean productivity column",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2020.00469",
+      "title": "Schüler et al. (2020). Isolation and Characterization of Novel Chlorella Vulgaris Mutants With Low Chlorophyll and Improved Protein Contents for Food Applications",
+      "claim": "The primary identifies Frontiers in Bioengineering and Biotechnology volume 8, article 469, DOI 10.3389/fbioe.2020.00469, published 19 May 2020. Article-specific permissions credit Schüler and coauthors and explicitly link Creative Commons Attribution 4.0.",
+      "locator": "Article bibliographic metadata and permissions block",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "mt01-5l",
+      "reason": "The reached 5 L culture amount is explicit, but separate nominal capacity, initial charge, inoculum amount and final broth volume are not established."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "mt01-200l",
+      "reason": "The 200-L fermenter label does not distinguish nominal capacity from working culture volume; initial, final and inoculum amounts are not supplied."
+    },
+    {
+      "scope": "media",
+      "reason": "The complete HM composition is referenced to an earlier publication, not restated here; exact feed and control trajectories for each retained run are not provided."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Dry-weight calibration coefficients and per-point analytical routes are unspecified. Exact rate calculation intervals are not separately identified for every Table 3 statistic. Prose concentration uncertainties and precise endpoint times are not substituted from Figure 5."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Statistical-footnote wording conflicts with the explicit mean-productivity comparison. Maximum versus final concentrations are observed at unequal approximate times, and no all-else-equal or scale-equivalence claim is supported."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource match was established for this study."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T11:12:49Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Curate MT01 heterotrophic cultivation scale evidence",
+      "history_file": "history/records/chlorella-vulgaris-mt01-heterotrophic-scale-transfer/2026-12-13T111249Z-codex-discover-bacterial-a929bf.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T11:25:33Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Classify MT01 dry biomass endpoints for corpus retrieval",
+      "history_file": "history/records/chlorella-vulgaris-mt01-heterotrophic-scale-transfer/2026-12-13T112533Z-codex-researcher-caaba8.yaml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/phaeodactylum-tricornutum-n017-industrial-biomass-productivity-scale-context.yaml",
+    "slug": "phaeodactylum-tricornutum-n017-industrial-biomass-productivity-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T211843Z-codex-researcher-5f65d5",
+    "timestamp": "2026-12-13T21:18:43Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add cultivation-scale context for source-reported Phaeodactylum tricornutum N017",
+      "details": "Preserve Phaeodactylum tricornutum N017, five propagation/industrial contexts and six quantities. Separate 5 L, 100 L, sequential 800 L stages and per-reactor 15 m³ designations are not summed or converted. The reported industrial mean and standard deviation retain VOLUMETRIC_RATE and REPORTED_CALCULATION, with incomplete normalization and reactor-specific duration accounts. Earlier-stage growth data are not supplied; no quantitative scale comparison or between-species equivalence is inferred. N-01/N-02/N-03 are reactor labels, not additional strains. Scientific source authorship and native execution are attributed to root (codex-researcher). The accepted independent private review is review-n017-pereira2021-endpoint-locators-resolved.json. Native validation and later canonical scientific review remain distinct."
+    }
+  ]
+}

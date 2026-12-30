@@ -1,0 +1,592 @@
+{
+  "id": "ScaleupMech:bacillus-subtilis-cw-s-scale-transfer",
+  "name": "Bacillus subtilis CW-S viable-cell production at laboratory, pilot and industrial scales",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Observed CW-S cultivation validation at the source's 10-, 300- and 3000-L reactor labels. Reported observed concentrations are 9.84 × 10^8, 2.05 × 10^9 and 2.01 × 10^9 CFU/mL, respectively. The laboratory result is described as a maximum experimental value, while pilot and industrial results are averages of three runs. A separate 9.78 × 10^8 CFU/mL CCD prediction is retained as model evidence and excluded from the observed scale comparison.",
+  "organism": {
+    "reported_name": "Bacillus subtilis",
+    "strain_label": "CW-S",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+        "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+        "claim": "The source identifies Bacillus subtilis strain CW-S, isolated from wheat-field rhizospheric soil, and uses CW-S in its laboratory, pilot and industrial production validation.",
+        "locator": "Article title; Results: Morphological, biochemical, and molecular identification of CW-S; Materials and methods: Isolation of Bacillus subtilis (Strain: CW-S); Results: Verification test",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Cultivation-scale production of source-reported B. subtilis CW-S intended for a plant-probiotic product, using a molasses/urea medium and statistical process optimization followed by experimental validation. The separate 30-L seed vessel in Supplementary Figure F9 is not an additional production-validation condition. Downstream formulation, storage survival, crop efficacy and economic claims are outside this record.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+        "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+        "claim": "The source identifies Bacillus subtilis strain CW-S, isolated from wheat-field rhizospheric soil, and uses CW-S in its laboratory, pilot and industrial production validation.",
+        "locator": "Article title; Results: Morphological, biochemical, and molecular identification of CW-S; Materials and methods: Isolation of Bacillus subtilis (Strain: CW-S); Results: Verification test",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+        "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+        "claim": "The Verification test reports a predicted maximum of 9.78 × 10^8 CFU/mL at 35 °C, 32 h, pH 7.5 and 250 rpm; the experimental laboratory result is 9.84 × 10^8 CFU/mL. Under the optimized parameters, three pilot runs yield an average 2.05 × 10^9 CFU/mL and three industrial runs yield an average 2.01 × 10^9 CFU/mL. These observed results are distinct from the CCD prediction.",
+        "locator": "Results: Verification test subsection; Materials and methods: Model validation",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+        "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+        "claim": "BS10 containing molasses and urea was selected for all subsequent studies. The listed basal BS10 recipe uses molasses 20 g/L and urea 2 g/L; BS1–BS10 receive MgSO4·7H2O 0.03 g/L, defatted soybean meal 1.25 g/L, soybean oil 2 mL/L, K2HPO4 0.025 g/L and KH2PO4 0.025 g/L. PBD separately varies carbon/nitrogen percentages, aeration and inoculum size; only temperature, incubation time, pH and agitation proceed to CCD. The Verification test does not independently restate the final fixed values of the other factors.",
+        "locator": "Results: Medium selection for submerged culture in bioreactors; Materials and methods: Culture media for growth in submerged bioreactors; Selection of significant independent factors affecting the cell concentration of B. subtilis CW-S by PBD; Results: Verification test",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://static-content.springer.com/esm/art:10.1038%2Fs41598-022-15366-5/MediaObjects/41598_2022_15366_MOESM1_ESM.pdf",
+        "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation — Supplementary Information",
+        "claim": "The supplementary equipment caption identifies laboratory 10-L, separate seed-culture 30-L, pilot 300-L and industrial 3000-L vessels. The 30-L seed vessel is not one of the three production validation outcomes.",
+        "locator": "Supplementary Figure F9, page 13, equipment labels A–D",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "laboratory-10l-validation",
+      "name": "Laboratory validation, FUS-10 L",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Laboratory validation cultivation under the source-selected optimum: 35 °C, 32-h incubation, pH 7.5 and 250 rpm. The source calls the result a maximum experimental cell concentration and describes a three-replication model-validation experiment. The separately predicted CCD response is retained as a distinct measurement for this context, not as an observed culture result.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "10",
+            "qualifier": "REPORTED",
+            "value": 10,
+            "unit": "L",
+            "basis": "Source equipment/scale label. The inspected text and equipment caption do not explicitly designate nominal capacity versus working liquid volume; no culture-liquid amount is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+                "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+                "claim": "The source labels laboratory bioreactors FUS-10 L, the pilot vessel V1:300 L and the industrial vessel V2:3000 L. The Bioreactors subsection describes automation and integrated temperature, pH and DO sensors, but does not classify these volume labels as working liquid volume or give explicit working-liquid amounts.",
+                "locator": "Materials and methods: Bioreactors; Results: Verification test; Discussion, paragraph beginning Additional parameters such as pH; sentence beginning In this study, the CW-S manufacturing process",
+                "source_license": "CC-BY-4.0"
+              },
+              {
+                "reference": "https://static-content.springer.com/esm/art:10.1038%2Fs41598-022-15366-5/MediaObjects/41598_2022_15366_MOESM1_ESM.pdf",
+                "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation — Supplementary Information",
+                "claim": "The supplementary equipment caption identifies laboratory 10-L, separate seed-culture 30-L, pilot 300-L and industrial 3000-L vessels. The 30-L seed vessel is not one of the three production validation outcomes.",
+                "locator": "Supplementary Figure F9, page 13, equipment labels A–D",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source-selected BS10 molasses/urea medium. Its listed basal recipe is molasses 20 g/L, urea 2 g/L, MgSO4·7H2O 0.03 g/L, defatted soybean meal 1.25 g/L, soybean oil 2 mL/L as antifoam, K2HPO4 0.025 g/L and KH2PO4 0.025 g/L. PBD also varies carbon/nitrogen percentages and other non-CCD factors, whose final fixed values are not independently restated in the Verification test. The basal formulation is therefore retained without asserting that every ingredient level is independently documented for each validation run. LB seed preparation and later formulation additives are separate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+            "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+            "claim": "BS10 containing molasses and urea was selected for all subsequent studies. The listed basal BS10 recipe uses molasses 20 g/L and urea 2 g/L; BS1–BS10 receive MgSO4·7H2O 0.03 g/L, defatted soybean meal 1.25 g/L, soybean oil 2 mL/L, K2HPO4 0.025 g/L and KH2PO4 0.025 g/L. PBD separately varies carbon/nitrogen percentages, aeration and inoculum size; only temperature, incubation time, pH and agitation proceed to CCD. The Verification test does not independently restate the final fixed values of the other factors.",
+            "locator": "Results: Medium selection for submerged culture in bioreactors; Materials and methods: Culture media for growth in submerged bioreactors; Selection of significant independent factors affecting the cell concentration of B. subtilis CW-S by PBD; Results: Verification test",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "The source identifies Bacillus subtilis strain CW-S, isolated from wheat-field rhizospheric soil, and uses CW-S in its laboratory, pilot and industrial production validation.",
+          "locator": "Article title; Results: Morphological, biochemical, and molecular identification of CW-S; Materials and methods: Isolation of Bacillus subtilis (Strain: CW-S); Results: Verification test",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "The Verification test reports a predicted maximum of 9.78 × 10^8 CFU/mL at 35 °C, 32 h, pH 7.5 and 250 rpm; the experimental laboratory result is 9.84 × 10^8 CFU/mL. Under the optimized parameters, three pilot runs yield an average 2.05 × 10^9 CFU/mL and three industrial runs yield an average 2.01 × 10^9 CFU/mL. These observed results are distinct from the CCD prediction.",
+          "locator": "Results: Verification test subsection; Materials and methods: Model validation",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "The source labels laboratory bioreactors FUS-10 L, the pilot vessel V1:300 L and the industrial vessel V2:3000 L. The Bioreactors subsection describes automation and integrated temperature, pH and DO sensors, but does not classify these volume labels as working liquid volume or give explicit working-liquid amounts.",
+          "locator": "Materials and methods: Bioreactors; Results: Verification test; Discussion, paragraph beginning Additional parameters such as pH; sentence beginning In this study, the CW-S manufacturing process",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "Model validation is described as a three-replication experiment. The Verification test explicitly states three operations and average concentrations for each pilot and industrial reactor, while calling the laboratory value a maximum experimental cell concentration. Numerical uncertainties for these validation literals are not stated in that text.",
+          "locator": "Materials and methods: Model validation; Results: Verification test",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "pilot-300l-validation",
+      "name": "Pilot validation, V1:300 L",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed pilot validation: the source states that V1:300 L was operated three times under the optimized parameters and reports the average cell concentration. The referenced optimum is 35 °C, 32 h, pH 7.5 and 250 rpm. Exact aeration, DO target, inoculum amount, vessel geometry and working liquid volume are not independently specified in the selected validation text.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "300",
+            "qualifier": "REPORTED",
+            "value": 300,
+            "unit": "L",
+            "basis": "Source equipment/scale label. The inspected text and equipment caption do not explicitly designate nominal capacity versus working liquid volume; no culture-liquid amount is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+                "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+                "claim": "The source labels laboratory bioreactors FUS-10 L, the pilot vessel V1:300 L and the industrial vessel V2:3000 L. The Bioreactors subsection describes automation and integrated temperature, pH and DO sensors, but does not classify these volume labels as working liquid volume or give explicit working-liquid amounts.",
+                "locator": "Materials and methods: Bioreactors; Results: Verification test; Discussion, paragraph beginning Additional parameters such as pH; sentence beginning In this study, the CW-S manufacturing process",
+                "source_license": "CC-BY-4.0"
+              },
+              {
+                "reference": "https://static-content.springer.com/esm/art:10.1038%2Fs41598-022-15366-5/MediaObjects/41598_2022_15366_MOESM1_ESM.pdf",
+                "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation — Supplementary Information",
+                "claim": "The supplementary equipment caption identifies laboratory 10-L, separate seed-culture 30-L, pilot 300-L and industrial 3000-L vessels. The 30-L seed vessel is not one of the three production validation outcomes.",
+                "locator": "Supplementary Figure F9, page 13, equipment labels A–D",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source-selected BS10 molasses/urea medium. Its listed basal recipe is molasses 20 g/L, urea 2 g/L, MgSO4·7H2O 0.03 g/L, defatted soybean meal 1.25 g/L, soybean oil 2 mL/L as antifoam, K2HPO4 0.025 g/L and KH2PO4 0.025 g/L. PBD also varies carbon/nitrogen percentages and other non-CCD factors, whose final fixed values are not independently restated in the Verification test. The basal formulation is therefore retained without asserting that every ingredient level is independently documented for each validation run. LB seed preparation and later formulation additives are separate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+            "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+            "claim": "BS10 containing molasses and urea was selected for all subsequent studies. The listed basal BS10 recipe uses molasses 20 g/L and urea 2 g/L; BS1–BS10 receive MgSO4·7H2O 0.03 g/L, defatted soybean meal 1.25 g/L, soybean oil 2 mL/L, K2HPO4 0.025 g/L and KH2PO4 0.025 g/L. PBD separately varies carbon/nitrogen percentages, aeration and inoculum size; only temperature, incubation time, pH and agitation proceed to CCD. The Verification test does not independently restate the final fixed values of the other factors.",
+            "locator": "Results: Medium selection for submerged culture in bioreactors; Materials and methods: Culture media for growth in submerged bioreactors; Selection of significant independent factors affecting the cell concentration of B. subtilis CW-S by PBD; Results: Verification test",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "The source identifies Bacillus subtilis strain CW-S, isolated from wheat-field rhizospheric soil, and uses CW-S in its laboratory, pilot and industrial production validation.",
+          "locator": "Article title; Results: Morphological, biochemical, and molecular identification of CW-S; Materials and methods: Isolation of Bacillus subtilis (Strain: CW-S); Results: Verification test",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "The Verification test reports a predicted maximum of 9.78 × 10^8 CFU/mL at 35 °C, 32 h, pH 7.5 and 250 rpm; the experimental laboratory result is 9.84 × 10^8 CFU/mL. Under the optimized parameters, three pilot runs yield an average 2.05 × 10^9 CFU/mL and three industrial runs yield an average 2.01 × 10^9 CFU/mL. These observed results are distinct from the CCD prediction.",
+          "locator": "Results: Verification test subsection; Materials and methods: Model validation",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "The source labels laboratory bioreactors FUS-10 L, the pilot vessel V1:300 L and the industrial vessel V2:3000 L. The Bioreactors subsection describes automation and integrated temperature, pH and DO sensors, but does not classify these volume labels as working liquid volume or give explicit working-liquid amounts.",
+          "locator": "Materials and methods: Bioreactors; Results: Verification test; Discussion, paragraph beginning Additional parameters such as pH; sentence beginning In this study, the CW-S manufacturing process",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "Model validation is described as a three-replication experiment. The Verification test explicitly states three operations and average concentrations for each pilot and industrial reactor, while calling the laboratory value a maximum experimental cell concentration. Numerical uncertainties for these validation literals are not stated in that text.",
+          "locator": "Materials and methods: Model validation; Results: Verification test",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "industrial-3000l-validation",
+      "name": "Industrial validation, V2:3000 L",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed industrial validation: the source states that V2:3000 L was operated three times using the optimized parameters and reports the average cell concentration. The referenced optimum is 35 °C, 32 h, pH 7.5 and 250 rpm. Exact aeration, DO target, inoculum amount, vessel geometry and working liquid volume are not independently specified in the selected validation text.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "3000",
+            "qualifier": "REPORTED",
+            "value": 3000,
+            "unit": "L",
+            "basis": "Source equipment/scale label. The inspected text and equipment caption do not explicitly designate nominal capacity versus working liquid volume; no culture-liquid amount is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+                "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+                "claim": "The source labels laboratory bioreactors FUS-10 L, the pilot vessel V1:300 L and the industrial vessel V2:3000 L. The Bioreactors subsection describes automation and integrated temperature, pH and DO sensors, but does not classify these volume labels as working liquid volume or give explicit working-liquid amounts.",
+                "locator": "Materials and methods: Bioreactors; Results: Verification test; Discussion, paragraph beginning Additional parameters such as pH; sentence beginning In this study, the CW-S manufacturing process",
+                "source_license": "CC-BY-4.0"
+              },
+              {
+                "reference": "https://static-content.springer.com/esm/art:10.1038%2Fs41598-022-15366-5/MediaObjects/41598_2022_15366_MOESM1_ESM.pdf",
+                "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation — Supplementary Information",
+                "claim": "The supplementary equipment caption identifies laboratory 10-L, separate seed-culture 30-L, pilot 300-L and industrial 3000-L vessels. The 30-L seed vessel is not one of the three production validation outcomes.",
+                "locator": "Supplementary Figure F9, page 13, equipment labels A–D",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source-selected BS10 molasses/urea medium. Its listed basal recipe is molasses 20 g/L, urea 2 g/L, MgSO4·7H2O 0.03 g/L, defatted soybean meal 1.25 g/L, soybean oil 2 mL/L as antifoam, K2HPO4 0.025 g/L and KH2PO4 0.025 g/L. PBD also varies carbon/nitrogen percentages and other non-CCD factors, whose final fixed values are not independently restated in the Verification test. The basal formulation is therefore retained without asserting that every ingredient level is independently documented for each validation run. LB seed preparation and later formulation additives are separate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+            "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+            "claim": "BS10 containing molasses and urea was selected for all subsequent studies. The listed basal BS10 recipe uses molasses 20 g/L and urea 2 g/L; BS1–BS10 receive MgSO4·7H2O 0.03 g/L, defatted soybean meal 1.25 g/L, soybean oil 2 mL/L, K2HPO4 0.025 g/L and KH2PO4 0.025 g/L. PBD separately varies carbon/nitrogen percentages, aeration and inoculum size; only temperature, incubation time, pH and agitation proceed to CCD. The Verification test does not independently restate the final fixed values of the other factors.",
+            "locator": "Results: Medium selection for submerged culture in bioreactors; Materials and methods: Culture media for growth in submerged bioreactors; Selection of significant independent factors affecting the cell concentration of B. subtilis CW-S by PBD; Results: Verification test",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "The source identifies Bacillus subtilis strain CW-S, isolated from wheat-field rhizospheric soil, and uses CW-S in its laboratory, pilot and industrial production validation.",
+          "locator": "Article title; Results: Morphological, biochemical, and molecular identification of CW-S; Materials and methods: Isolation of Bacillus subtilis (Strain: CW-S); Results: Verification test",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "The Verification test reports a predicted maximum of 9.78 × 10^8 CFU/mL at 35 °C, 32 h, pH 7.5 and 250 rpm; the experimental laboratory result is 9.84 × 10^8 CFU/mL. Under the optimized parameters, three pilot runs yield an average 2.05 × 10^9 CFU/mL and three industrial runs yield an average 2.01 × 10^9 CFU/mL. These observed results are distinct from the CCD prediction.",
+          "locator": "Results: Verification test subsection; Materials and methods: Model validation",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "The source labels laboratory bioreactors FUS-10 L, the pilot vessel V1:300 L and the industrial vessel V2:3000 L. The Bioreactors subsection describes automation and integrated temperature, pH and DO sensors, but does not classify these volume labels as working liquid volume or give explicit working-liquid amounts.",
+          "locator": "Materials and methods: Bioreactors; Results: Verification test; Discussion, paragraph beginning Additional parameters such as pH; sentence beginning In this study, the CW-S manufacturing process",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "Model validation is described as a three-replication experiment. The Verification test explicitly states three operations and average concentrations for each pilot and industrial reactor, while calling the laboratory value a maximum experimental cell concentration. Numerical uncertainties for these validation literals are not stated in that text.",
+          "locator": "Materials and methods: Model validation; Results: Verification test",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "lab-observed-cell-concentration",
+      "condition_id": "laboratory-10l-validation",
+      "endpoint": "BIOMASS",
+      "name": "Viable cell concentration",
+      "quantity": {
+        "reported_value": "9.84 × 10^8",
+        "qualifier": "REPORTED",
+        "value": 984000000.0,
+        "unit": "CFU/mL",
+        "basis": "Source-reported culturable CW-S cell concentration measured by spread plating; not dry biomass, total microscopic cell number or a specifically heat-selected spore yield. Numeric value transcribes the reported scientific notation without a unit conversion.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+            "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+            "claim": "The Verification test reports a predicted maximum of 9.78 × 10^8 CFU/mL at 35 °C, 32 h, pH 7.5 and 250 rpm; the experimental laboratory result is 9.84 × 10^8 CFU/mL. Under the optimized parameters, three pilot runs yield an average 2.05 × 10^9 CFU/mL and three industrial runs yield an average 2.01 × 10^9 CFU/mL. These observed results are distinct from the CCD prediction.",
+            "locator": "Results: Verification test subsection; Materials and methods: Model validation",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+            "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+            "claim": "Production cell concentrations are determined by serial dilution and spread plating on DM agar, followed by 48-h incubation at 35 °C. The endpoint is CFU/mL; the production enumeration method is not described as a heat-selected spore assay.",
+            "locator": "Materials and methods: Analytical techniques and quality control",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+            "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+            "claim": "Model validation is described as a three-replication experiment. The Verification test explicitly states three operations and average concentrations for each pilot and industrial reactor, while calling the laboratory value a maximum experimental cell concentration. Numerical uncertainties for these validation literals are not stated in that text.",
+            "locator": "Materials and methods: Model validation; Results: Verification test",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Source-designated maximum experimental result in the laboratory model-verification experiment under the optimum including 32-h incubation. The source describes validation in three replications but does not state a numerical SD for this literal. No SD is borrowed from a numerically matching CCD training row."
+    },
+    {
+      "measurement_id": "pilot-observed-cell-concentration",
+      "condition_id": "pilot-300l-validation",
+      "endpoint": "BIOMASS",
+      "name": "Viable cell concentration",
+      "quantity": {
+        "reported_value": "2.05 × 10^9",
+        "qualifier": "REPORTED",
+        "value": 2050000000.0,
+        "unit": "CFU/mL",
+        "basis": "Source-reported culturable CW-S cell concentration measured by spread plating; not dry biomass, total microscopic cell number or a specifically heat-selected spore yield. Numeric value transcribes the reported scientific notation without a unit conversion.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+            "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+            "claim": "The Verification test reports a predicted maximum of 9.78 × 10^8 CFU/mL at 35 °C, 32 h, pH 7.5 and 250 rpm; the experimental laboratory result is 9.84 × 10^8 CFU/mL. Under the optimized parameters, three pilot runs yield an average 2.05 × 10^9 CFU/mL and three industrial runs yield an average 2.01 × 10^9 CFU/mL. These observed results are distinct from the CCD prediction.",
+            "locator": "Results: Verification test subsection; Materials and methods: Model validation",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+            "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+            "claim": "Production cell concentrations are determined by serial dilution and spread plating on DM agar, followed by 48-h incubation at 35 °C. The endpoint is CFU/mL; the production enumeration method is not described as a heat-selected spore assay.",
+            "locator": "Materials and methods: Analytical techniques and quality control",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+            "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+            "claim": "Model validation is described as a three-replication experiment. The Verification test explicitly states three operations and average concentrations for each pilot and industrial reactor, while calling the laboratory value a maximum experimental cell concentration. Numerical uncertainties for these validation literals are not stated in that text.",
+            "locator": "Materials and methods: Model validation; Results: Verification test",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Explicit average from three pilot operations under the optimized parameters, which include 32-h incubation. The selected verification text provides neither individual-run values nor numerical uncertainty or a separate sampling schedule."
+    },
+    {
+      "measurement_id": "industrial-observed-cell-concentration",
+      "condition_id": "industrial-3000l-validation",
+      "endpoint": "BIOMASS",
+      "name": "Viable cell concentration",
+      "quantity": {
+        "reported_value": "2.01 × 10^9",
+        "qualifier": "REPORTED",
+        "value": 2010000000.0,
+        "unit": "CFU/mL",
+        "basis": "Source-reported culturable CW-S cell concentration measured by spread plating; not dry biomass, total microscopic cell number or a specifically heat-selected spore yield. Numeric value transcribes the reported scientific notation without a unit conversion.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+            "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+            "claim": "The Verification test reports a predicted maximum of 9.78 × 10^8 CFU/mL at 35 °C, 32 h, pH 7.5 and 250 rpm; the experimental laboratory result is 9.84 × 10^8 CFU/mL. Under the optimized parameters, three pilot runs yield an average 2.05 × 10^9 CFU/mL and three industrial runs yield an average 2.01 × 10^9 CFU/mL. These observed results are distinct from the CCD prediction.",
+            "locator": "Results: Verification test subsection; Materials and methods: Model validation",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+            "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+            "claim": "Production cell concentrations are determined by serial dilution and spread plating on DM agar, followed by 48-h incubation at 35 °C. The endpoint is CFU/mL; the production enumeration method is not described as a heat-selected spore assay.",
+            "locator": "Materials and methods: Analytical techniques and quality control",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+            "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+            "claim": "Model validation is described as a three-replication experiment. The Verification test explicitly states three operations and average concentrations for each pilot and industrial reactor, while calling the laboratory value a maximum experimental cell concentration. Numerical uncertainties for these validation literals are not stated in that text.",
+            "locator": "Materials and methods: Model validation; Results: Verification test",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Explicit average from three industrial operations under the optimized parameters, which include 32-h incubation. The selected verification text provides neither individual-run values nor numerical uncertainty or a separate sampling schedule. Later storage/formulation values are not assigned to this fermentation outcome."
+    },
+    {
+      "measurement_id": "lab-ccd-predicted-cell-concentration",
+      "condition_id": "laboratory-10l-validation",
+      "endpoint": "BIOMASS",
+      "name": "CCD-predicted maximum cell concentration",
+      "quantity": {
+        "reported_value": "9.78 × 10^8",
+        "qualifier": "REPORTED",
+        "value": 978000000.0,
+        "unit": "CFU/mL",
+        "basis": "Response-surface/CCD point prediction under the source-stated optimum; not an experimentally measured viable-cell concentration. It is retained outside the observed scale comparison.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+            "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+            "claim": "The Verification test reports a predicted maximum of 9.78 × 10^8 CFU/mL at 35 °C, 32 h, pH 7.5 and 250 rpm; the experimental laboratory result is 9.84 × 10^8 CFU/mL. Under the optimized parameters, three pilot runs yield an average 2.05 × 10^9 CFU/mL and three industrial runs yield an average 2.01 × 10^9 CFU/mL. These observed results are distinct from the CCD prediction.",
+            "locator": "Results: Verification test subsection; Materials and methods: Model validation",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://static-content.springer.com/esm/art:10.1038%2Fs41598-022-15366-5/MediaObjects/41598_2022_15366_MOESM1_ESM.pdf",
+            "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation — Supplementary Information",
+            "claim": "Supplementary Table T2 is the CCD training-response table and reports CFU ± SD with n=3. Table T5 lists its actual and predicted values. A training row with actual 9.84 is not an independently identified uncertainty estimate for the separate main-text validation result, and the training observations are not the pilot or industrial run averages.",
+            "locator": "Supplementary Table T2, page IV, heading and rows; Supplementary Table T5, page VI, Actual and Predicted Value of CCD",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "MODEL_PREDICTED",
+      "sampling_context": "Model-predicted response at 35 °C, 32-h incubation, pH 7.5 and 250 rpm. The observed laboratory verification literal is separately reported as 9.84 × 10^8 CFU/mL. The CCD training table and validation result are not merged."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "observed-validation-across-scales",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "laboratory-10l-validation",
+        "pilot-300l-validation",
+        "industrial-3000l-validation"
+      ],
+      "measurement_ids": [
+        "lab-observed-cell-concentration",
+        "pilot-observed-cell-concentration",
+        "industrial-observed-cell-concentration"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The Verification test directly compares the same CW-S strain grown using the source-selected BS10 medium and the stated optimum across laboratory, pilot and industrial reactors. The source reports higher pilot/industrial concentrations than the laboratory value. However, the laboratory literal is called a maximum experimental value while the larger-scale literals are three-run means; exact working volumes and fixed non-CCD settings remain incompletely specified. The source-supported scale-up evaluation is not a matched summary-statistic test or an isolated scale-effect experiment.",
+      "interpretation": "The observed values are 9.84 × 10^8 CFU/mL at the laboratory label, 2.05 × 10^9 CFU/mL for the pilot mean and 2.01 × 10^9 CFU/mL for the industrial mean. These are the source's cultivation results under transferred optimized parameters. The 9.78 × 10^8 CCD prediction is excluded. No new ratio, percentage, significance test or equivalence claim is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "The Verification test reports a predicted maximum of 9.78 × 10^8 CFU/mL at 35 °C, 32 h, pH 7.5 and 250 rpm; the experimental laboratory result is 9.84 × 10^8 CFU/mL. Under the optimized parameters, three pilot runs yield an average 2.05 × 10^9 CFU/mL and three industrial runs yield an average 2.01 × 10^9 CFU/mL. These observed results are distinct from the CCD prediction.",
+          "locator": "Results: Verification test subsection; Materials and methods: Model validation",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "Model validation is described as a three-replication experiment. The Verification test explicitly states three operations and average concentrations for each pilot and industrial reactor, while calling the laboratory value a maximum experimental cell concentration. Numerical uncertainties for these validation literals are not stated in that text.",
+          "locator": "Materials and methods: Model validation; Results: Verification test",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "BS10 containing molasses and urea was selected for all subsequent studies. The listed basal BS10 recipe uses molasses 20 g/L and urea 2 g/L; BS1–BS10 receive MgSO4·7H2O 0.03 g/L, defatted soybean meal 1.25 g/L, soybean oil 2 mL/L, K2HPO4 0.025 g/L and KH2PO4 0.025 g/L. PBD separately varies carbon/nitrogen percentages, aeration and inoculum size; only temperature, incubation time, pH and agitation proceed to CCD. The Verification test does not independently restate the final fixed values of the other factors.",
+          "locator": "Results: Medium selection for submerged culture in bioreactors; Materials and methods: Culture media for growth in submerged bioreactors; Selection of significant independent factors affecting the cell concentration of B. subtilis CW-S by PBD; Results: Verification test",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+          "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+          "claim": "The source labels laboratory bioreactors FUS-10 L, the pilot vessel V1:300 L and the industrial vessel V2:3000 L. The Bioreactors subsection describes automation and integrated temperature, pH and DO sensors, but does not classify these volume labels as working liquid volume or give explicit working-liquid amounts.",
+          "locator": "Materials and methods: Bioreactors; Results: Verification test; Discussion, paragraph beginning Additional parameters such as pH; sentence beginning In this study, the CW-S manufacturing process",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The source uses 10-, 300- and 3000-L equipment/scale labels without explicitly classifying them as nominal capacities or working liquid volumes in the inspected text/captions. The record leaves volume kind unspecified rather than assigning liquid quantities.",
+    "Supplementary Figure F9's 30-L seed vessel and the Methods' flask seed cultures are separate from the three production validation conditions. No seed or inoculum volume is assigned to a production reactor by inference.",
+    "The 9.78 × 10^8 CFU/mL value is a CCD point prediction; 9.84 × 10^8 is the separately reported experimental laboratory verification result. Supplementary CCD training rows and their SDs are not treated as validation replications or pilot/industrial results.",
+    "The laboratory validation literal is described as a maximum experimental concentration, while the pilot and industrial values are explicit averages from three runs. Identical aggregation across scales and numerical uncertainties for the verification literals are not established.",
+    "The source states that optimized parameters were applied to pilot and industrial runs, including 35 °C, 32 h, pH 7.5 and 250 rpm. Detailed run-specific sampling schedules, inoculum, aeration and DO setpoints are not independently supplied in the selected validation text.",
+    "BS10 is selected for subsequent studies and its basal recipe is reported, but PBD varies carbon/nitrogen percentages and other non-CCD factors. The final fixed values of these factors are not independently restated in the Verification test; the basal recipe is not treated as a fully resolved run-specific final formulation.",
+    "The source's scale-up interpretation and higher reported concentrations do not isolate scale as the sole cause or establish statistical equivalence. No new fold change is calculated from the observed values.",
+    "CFU/mL follows the source's spread-plate assay. A spore-forming strain does not make these observations a specifically heat-selected spore concentration or dry biomass yield.",
+    "Downstream storage/formulation concentrations, plant-growth effects, potato outcomes and economic claims are excluded. No PISCES resource or process-equivalence claim is asserted.",
+    "The source organism and CW-S label are preserved without adding a taxon mapping or treating the reported 16S sequence accession as a culture-collection strain identifier."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+      "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+      "claim": "The source identifies Bacillus subtilis strain CW-S, isolated from wheat-field rhizospheric soil, and uses CW-S in its laboratory, pilot and industrial production validation.",
+      "locator": "Article title; Results: Morphological, biochemical, and molecular identification of CW-S; Materials and methods: Isolation of Bacillus subtilis (Strain: CW-S); Results: Verification test",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+      "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+      "claim": "The Verification test reports a predicted maximum of 9.78 × 10^8 CFU/mL at 35 °C, 32 h, pH 7.5 and 250 rpm; the experimental laboratory result is 9.84 × 10^8 CFU/mL. Under the optimized parameters, three pilot runs yield an average 2.05 × 10^9 CFU/mL and three industrial runs yield an average 2.01 × 10^9 CFU/mL. These observed results are distinct from the CCD prediction.",
+      "locator": "Results: Verification test subsection; Materials and methods: Model validation",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+      "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+      "claim": "The source labels laboratory bioreactors FUS-10 L, the pilot vessel V1:300 L and the industrial vessel V2:3000 L. The Bioreactors subsection describes automation and integrated temperature, pH and DO sensors, but does not classify these volume labels as working liquid volume or give explicit working-liquid amounts.",
+      "locator": "Materials and methods: Bioreactors; Results: Verification test; Discussion, paragraph beginning Additional parameters such as pH; sentence beginning In this study, the CW-S manufacturing process",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+      "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+      "claim": "Production cell concentrations are determined by serial dilution and spread plating on DM agar, followed by 48-h incubation at 35 °C. The endpoint is CFU/mL; the production enumeration method is not described as a heat-selected spore assay.",
+      "locator": "Materials and methods: Analytical techniques and quality control",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://static-content.springer.com/esm/art:10.1038%2Fs41598-022-15366-5/MediaObjects/41598_2022_15366_MOESM1_ESM.pdf",
+      "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation — Supplementary Information",
+      "claim": "Supplementary Table T2 is the CCD training-response table and reports CFU ± SD with n=3. Table T5 lists its actual and predicted values. A training row with actual 9.84 is not an independently identified uncertainty estimate for the separate main-text validation result, and the training observations are not the pilot or industrial run averages.",
+      "locator": "Supplementary Table T2, page IV, heading and rows; Supplementary Table T5, page VI, Actual and Predicted Value of CCD",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://static-content.springer.com/esm/art:10.1038%2Fs41598-022-15366-5/MediaObjects/41598_2022_15366_MOESM1_ESM.pdf",
+      "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation — Supplementary Information",
+      "claim": "The supplementary equipment caption identifies laboratory 10-L, separate seed-culture 30-L, pilot 300-L and industrial 3000-L vessels. The 30-L seed vessel is not one of the three production validation outcomes.",
+      "locator": "Supplementary Figure F9, page 13, equipment labels A–D",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-15366-5",
+      "title": "Abuhena et al. (2022). Optimization of industrial (3000 L) production of Bacillus subtilis CW-S and its novel application for minituber and industrial-grade potato cultivation",
+      "claim": "The publisher licences the article under Creative Commons Attribution 4.0 and states that article images and other third-party material are included unless a credit line says otherwise. The linked supplement attributes the same study and authors; no separate exception appears in its inspected Tables T2/T5 or Figure F9 caption.",
+      "locator": "Publisher Rights and permissions; linked Supplementary Information title and inspected table/figure captions",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "laboratory-10l-validation",
+      "reason": "The equipment/scale label is reported, but explicit working, initial-medium, absolute inoculum and final-broth volumes are not established from the inspected source text and caption."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "pilot-300l-validation",
+      "reason": "The equipment/scale label is reported, but explicit working, initial-medium, absolute inoculum and final-broth volumes are not established from the inspected source text and caption."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "industrial-3000l-validation",
+      "reason": "The equipment/scale label is reported, but explicit working, initial-medium, absolute inoculum and final-broth volumes are not established from the inspected source text and caption."
+    },
+    {
+      "scope": "media",
+      "reason": "The source provides the BS10 basal recipe but does not independently restate final fixed non-CCD factor levels for each validation run."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Verification literals lack numerical uncertainty; the laboratory maximum wording differs from the pilot and industrial three-run means. CCD training SDs cannot fill this gap."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source directly evaluates transfer of optimized conditions, but run-specific liquid volumes, non-CCD settings and matched aggregation of reported values are unresolved; an isolated scale effect is not established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified external PISCES resource match was established for this study."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T09:24:57Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Add Bacillus subtilis CW-S cultivation scale transfer",
+      "history_file": "history/records/bacillus-subtilis-cw-s-scale-transfer/2026-12-13T092457Z-codex-discover-bacterial-188800.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T09:34:58Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Correct CW-S primary-source paragraph locators",
+      "history_file": "history/records/bacillus-subtilis-cw-s-scale-transfer/2026-12-13T093458Z-codex-researcher-0b0734.yaml"
+    }
+  ]
+}

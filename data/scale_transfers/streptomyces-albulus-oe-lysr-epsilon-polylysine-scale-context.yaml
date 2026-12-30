@@ -1,0 +1,923 @@
+{
+  "id": "ScaleupMech:streptomyces-albulus-oe-lysr-epsilon-polylysine-scale-context",
+  "name": "Streptomyces albulus OE-LysR ε-poly-L-lysine flask and 5-L cultivation context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Observed cultivation of the source-labelled OE-LysR derivative in batch flasks and a5-L fed-batch bioreactor. Extract-treated flasks and live-cell co-culture are distinct treatments. Source identity and timing discrepancies remain explicit; no observed manufacturing-scale transfer or isolated scale effect is claimed.",
+  "organism": {
+    "reported_name": "Streptomyces albulus",
+    "strain_label": "OE-LysR",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+        "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+        "claim": "Table 1 and the construction Results distinguish OE-LysR, the pIB139-LysR overexpression derivative, from its source-labelled S. albulus IFO14147 parent. Methods call the parent S. albulus IFO 14,147 (CICC 11022). Data availability instead names the referenced genome Streptomyces noursei IFO14147 (NZ_CP104098.1). These labels are preserved as a discrepancy, without a taxon mapping or a culture-collection accession assigned to OE-LysR.",
+        "locator": "Sec3/Table1; Sec8/Fig1; Sec15/Fig4; Data availability; original DOCX gel figures",
+        "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "ε-Poly-L-lysine production by the LysR-overexpressing derivative. Flask extract supplementation and reactor live-cell co-cultivation are separate observed experimental contexts.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+        "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+        "claim": "Table 1 and the construction Results distinguish OE-LysR, the pIB139-LysR overexpression derivative, from its source-labelled S. albulus IFO14147 parent. Methods call the parent S. albulus IFO 14,147 (CICC 11022). Data availability instead names the referenced genome Streptomyces noursei IFO14147 (NZ_CP104098.1). These labels are preserved as a discrepancy, without a taxon mapping or a culture-collection accession assigned to OE-LysR.",
+        "locator": "Sec3/Table1; Sec8/Fig1; Sec15/Fig4; Data availability; original DOCX gel figures",
+        "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+      },
+      {
+        "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+        "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+        "claim": "The source progresses from extract-treated batch flasks to a5-L fed-batch reactor, using live S. gilvosporeus rather than prepared extract for co-culture. Treatment, feeding, pH control and duration differ. The study does not isolate a volume-only effect. Sec11 describes 12-hour mean-rate intervals but Fig 7C/D labels 24-hour intervals; no numerical rate is digitized or recalculated. Abstract 60.9% and 51.1% claims are not assigned inferred denominators or timepoints.",
+        "locator": "Abstract; Sec6; Sec11; Sec17; Sec19; original Fig7; Discussion",
+        "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "oe-lysr-seed",
+      "name": "Common M3G seed preparation for OE-LysR",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Source common S. albulus seed protocol: spores inoculated into M3G,30°C,200rpm,24h. No seed-stage production endpoint is assigned.",
+      "strain_context": {
+        "summary": "OE-LysR derivative; the source common seed preparation applies before its production cultures.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Table 1 and the construction Results distinguish OE-LysR, the pIB139-LysR overexpression derivative, from its source-labelled S. albulus IFO14147 parent. Methods call the parent S. albulus IFO 14,147 (CICC 11022). Data availability instead names the referenced genome Streptomyces noursei IFO14147 (NZ_CP104098.1). These labels are preserved as a discrepancy, without a taxon mapping or a culture-collection accession assigned to OE-LysR.",
+            "locator": "Sec3/Table1; Sec8/Fig1; Sec15/Fig4; Data availability; original DOCX gel figures",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "The common seed method uses a nominal 250mL flask containing 30mL M3G, spores,30°C,200rpm and 24h. This is a seed preparation, not a measured production endpoint.",
+            "locator": "Sec6 first paragraph",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250.0,
+            "unit": "mL",
+            "basis": "Reported seed-flask capacity.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+                "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+                "claim": "The common seed method uses a nominal 250mL flask containing 30mL M3G, spores,30°C,200rpm and 24h. This is a seed preparation, not a measured production endpoint.",
+                "locator": "Sec6 first paragraph",
+                "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "30",
+            "qualifier": "REPORTED",
+            "value": 30.0,
+            "unit": "mL",
+            "basis": "M3G medium placed in the seed flask.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+                "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+                "claim": "The common seed method uses a nominal 250mL flask containing 30mL M3G, spores,30°C,200rpm and 24h. This is a seed preparation, not a measured production endpoint.",
+                "locator": "Sec6 first paragraph",
+                "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "M3G, all g/L: glucose 50; yeast extract 5; (NH4)2SO4 10; MgSO4·7H2O0.5; K2HPO4·3H2O0.8; KH2PO4 1.36; FeSO4·7H2O0.03; ZnSO4·7H2O0.04. Initial pH 6.8.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "M3G is the S. albulus seed and production medium: glucose 50, yeast extract 5, (NH4)2SO4 10, MgSO4·7H2O0.5, K2HPO4·3H2O0.8, KH2PO4 1.36, FeSO4·7H2O0.03 and ZnSO4·7H2O0.04, all g/L; pH 6.8. Glucose is sterilized separately. The partner is cultivated in YPD; the partner and cloning-host media are not substituted for M3G.",
+            "locator": "Sec4 Culture media",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "The common seed method uses a nominal 250mL flask containing 30mL M3G, spores,30°C,200rpm and 24h. This is a seed preparation, not a measured production endpoint.",
+          "locator": "Sec6 first paragraph",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        },
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "Table 1 and the construction Results distinguish OE-LysR, the pIB139-LysR overexpression derivative, from its source-labelled S. albulus IFO14147 parent. Methods call the parent S. albulus IFO 14,147 (CICC 11022). Data availability instead names the referenced genome Streptomyces noursei IFO14147 (NZ_CP104098.1). These labels are preserved as a discrepancy, without a taxon mapping or a culture-collection accession assigned to OE-LysR.",
+          "locator": "Sec3/Table1; Sec8/Fig1; Sec15/Fig4; Data availability; original DOCX gel figures",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        }
+      ]
+    },
+    {
+      "condition_id": "oe-lysr-flask-ck",
+      "name": "OE-LysR production flask CK",
+      "kind": "OBSERVED_CULTURE",
+      "description": "No extract; equal-volume sterile-water control. Two-day batch production at 30°C,200rpm; at 12h sodium citrate buffer final 10g/L,pH 4.0 and extract or matched water are added. Extract dose and total/final broth volume are not specified.",
+      "strain_context": {
+        "summary": "OE-LysR. No extract; equal-volume sterile-water control. The extract-treated culture does not denote live-partner co-culture.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Table 1 and the construction Results distinguish OE-LysR, the pIB139-LysR overexpression derivative, from its source-labelled S. albulus IFO14147 parent. Methods call the parent S. albulus IFO 14,147 (CICC 11022). Data availability instead names the referenced genome Streptomyces noursei IFO14147 (NZ_CP104098.1). These labels are preserved as a discrepancy, without a taxon mapping or a culture-collection accession assigned to OE-LysR.",
+            "locator": "Sec3/Table1; Sec8/Fig1; Sec15/Fig4; Data availability; original DOCX gel figures",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Production flasks have nominal 250mL capacity,30mL M3G medium and a separately reported 2mL seed inoculum. The two-day production phase uses 30°C and 200rpm. At 12h sodium citrate buffer is added at final 10g/L,pH 4.0. EG receives S. gilvosporeus extract and CK receives an equal volume of sterile water. The extract volume itself and the final culture volume are not given.",
+            "locator": "Sec6 first paragraph",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250.0,
+            "unit": "mL",
+            "basis": "Reported production-flask capacity.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+                "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+                "claim": "Production flasks have nominal 250mL capacity,30mL M3G medium and a separately reported 2mL seed inoculum. The two-day production phase uses 30°C and 200rpm. At 12h sodium citrate buffer is added at final 10g/L,pH 4.0. EG receives S. gilvosporeus extract and CK receives an equal volume of sterile water. The extract volume itself and the final culture volume are not given.",
+                "locator": "Sec6 first paragraph",
+                "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "30",
+            "qualifier": "REPORTED",
+            "value": 30.0,
+            "unit": "mL",
+            "basis": "M3G medium before the separately reported seed inoculation.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+                "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+                "claim": "Production flasks have nominal 250mL capacity,30mL M3G medium and a separately reported 2mL seed inoculum. The two-day production phase uses 30°C and 200rpm. At 12h sodium citrate buffer is added at final 10g/L,pH 4.0. EG receives S. gilvosporeus extract and CK receives an equal volume of sterile water. The extract volume itself and the final culture volume are not given.",
+                "locator": "Sec6 first paragraph",
+                "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2.0,
+            "unit": "mL",
+            "basis": "Seed inoculum; not added to medium to infer a working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+                "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+                "claim": "Production flasks have nominal 250mL capacity,30mL M3G medium and a separately reported 2mL seed inoculum. The two-day production phase uses 30°C and 200rpm. At 12h sodium citrate buffer is added at final 10g/L,pH 4.0. EG receives S. gilvosporeus extract and CK receives an equal volume of sterile water. The extract volume itself and the final culture volume are not given.",
+                "locator": "Sec6 first paragraph",
+                "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "M3G, all g/L: glucose 50; yeast extract 5; (NH4)2SO4 10; MgSO4·7H2O0.5; K2HPO4·3H2O0.8; KH2PO4 1.36; FeSO4·7H2O0.03; ZnSO4·7H2O0.04. Initial pH 6.8. At 12h sodium citrate buffer final 10g/L,pH 4.0 is added. No extract; equal-volume sterile-water control.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "M3G is the S. albulus seed and production medium: glucose 50, yeast extract 5, (NH4)2SO4 10, MgSO4·7H2O0.5, K2HPO4·3H2O0.8, KH2PO4 1.36, FeSO4·7H2O0.03 and ZnSO4·7H2O0.04, all g/L; pH 6.8. Glucose is sterilized separately. The partner is cultivated in YPD; the partner and cloning-host media are not substituted for M3G.",
+            "locator": "Sec4 Culture media",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Production flasks have nominal 250mL capacity,30mL M3G medium and a separately reported 2mL seed inoculum. The two-day production phase uses 30°C and 200rpm. At 12h sodium citrate buffer is added at final 10g/L,pH 4.0. EG receives S. gilvosporeus extract and CK receives an equal volume of sterile water. The extract volume itself and the final culture volume are not given.",
+            "locator": "Sec6 first paragraph",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "Production flasks have nominal 250mL capacity,30mL M3G medium and a separately reported 2mL seed inoculum. The two-day production phase uses 30°C and 200rpm. At 12h sodium citrate buffer is added at final 10g/L,pH 4.0. EG receives S. gilvosporeus extract and CK receives an equal volume of sterile water. The extract volume itself and the final culture volume are not given.",
+          "locator": "Sec6 first paragraph",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        },
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "Sec17 reports OE-LysR ε-PL titers of 1.03g/L in CK without extract and 1.45g/L in EG with extract. Fig 6A distinguishes these treatments. The source separately reports wild-type and empty-vector controls; these are not OE-LysR endpoints. Endpoint sampling follows the two-day production method.",
+          "locator": "Sec17 ε-PL production in flasks; Fig6A; Sec6 first paragraph",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        }
+      ]
+    },
+    {
+      "condition_id": "oe-lysr-flask-eg",
+      "name": "OE-LysR production flask EG",
+      "kind": "OBSERVED_CULTURE",
+      "description": "S. gilvosporeus biomass extract. Two-day batch production at 30°C,200rpm; at 12h sodium citrate buffer final 10g/L,pH 4.0 and extract or matched water are added. Extract dose and total/final broth volume are not specified.",
+      "strain_context": {
+        "summary": "OE-LysR. S. gilvosporeus biomass extract. The extract-treated culture does not denote live-partner co-culture.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Table 1 and the construction Results distinguish OE-LysR, the pIB139-LysR overexpression derivative, from its source-labelled S. albulus IFO14147 parent. Methods call the parent S. albulus IFO 14,147 (CICC 11022). Data availability instead names the referenced genome Streptomyces noursei IFO14147 (NZ_CP104098.1). These labels are preserved as a discrepancy, without a taxon mapping or a culture-collection accession assigned to OE-LysR.",
+            "locator": "Sec3/Table1; Sec8/Fig1; Sec15/Fig4; Data availability; original DOCX gel figures",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Production flasks have nominal 250mL capacity,30mL M3G medium and a separately reported 2mL seed inoculum. The two-day production phase uses 30°C and 200rpm. At 12h sodium citrate buffer is added at final 10g/L,pH 4.0. EG receives S. gilvosporeus extract and CK receives an equal volume of sterile water. The extract volume itself and the final culture volume are not given.",
+            "locator": "Sec6 first paragraph",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250.0,
+            "unit": "mL",
+            "basis": "Reported production-flask capacity.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+                "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+                "claim": "Production flasks have nominal 250mL capacity,30mL M3G medium and a separately reported 2mL seed inoculum. The two-day production phase uses 30°C and 200rpm. At 12h sodium citrate buffer is added at final 10g/L,pH 4.0. EG receives S. gilvosporeus extract and CK receives an equal volume of sterile water. The extract volume itself and the final culture volume are not given.",
+                "locator": "Sec6 first paragraph",
+                "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "30",
+            "qualifier": "REPORTED",
+            "value": 30.0,
+            "unit": "mL",
+            "basis": "M3G medium before the separately reported seed inoculation.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+                "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+                "claim": "Production flasks have nominal 250mL capacity,30mL M3G medium and a separately reported 2mL seed inoculum. The two-day production phase uses 30°C and 200rpm. At 12h sodium citrate buffer is added at final 10g/L,pH 4.0. EG receives S. gilvosporeus extract and CK receives an equal volume of sterile water. The extract volume itself and the final culture volume are not given.",
+                "locator": "Sec6 first paragraph",
+                "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2.0,
+            "unit": "mL",
+            "basis": "Seed inoculum; not added to medium to infer a working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+                "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+                "claim": "Production flasks have nominal 250mL capacity,30mL M3G medium and a separately reported 2mL seed inoculum. The two-day production phase uses 30°C and 200rpm. At 12h sodium citrate buffer is added at final 10g/L,pH 4.0. EG receives S. gilvosporeus extract and CK receives an equal volume of sterile water. The extract volume itself and the final culture volume are not given.",
+                "locator": "Sec6 first paragraph",
+                "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "M3G, all g/L: glucose 50; yeast extract 5; (NH4)2SO4 10; MgSO4·7H2O0.5; K2HPO4·3H2O0.8; KH2PO4 1.36; FeSO4·7H2O0.03; ZnSO4·7H2O0.04. Initial pH 6.8. At 12h sodium citrate buffer final 10g/L,pH 4.0 is added. S. gilvosporeus biomass extract.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "M3G is the S. albulus seed and production medium: glucose 50, yeast extract 5, (NH4)2SO4 10, MgSO4·7H2O0.5, K2HPO4·3H2O0.8, KH2PO4 1.36, FeSO4·7H2O0.03 and ZnSO4·7H2O0.04, all g/L; pH 6.8. Glucose is sterilized separately. The partner is cultivated in YPD; the partner and cloning-host media are not substituted for M3G.",
+            "locator": "Sec4 Culture media",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Production flasks have nominal 250mL capacity,30mL M3G medium and a separately reported 2mL seed inoculum. The two-day production phase uses 30°C and 200rpm. At 12h sodium citrate buffer is added at final 10g/L,pH 4.0. EG receives S. gilvosporeus extract and CK receives an equal volume of sterile water. The extract volume itself and the final culture volume are not given.",
+            "locator": "Sec6 first paragraph",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "Production flasks have nominal 250mL capacity,30mL M3G medium and a separately reported 2mL seed inoculum. The two-day production phase uses 30°C and 200rpm. At 12h sodium citrate buffer is added at final 10g/L,pH 4.0. EG receives S. gilvosporeus extract and CK receives an equal volume of sterile water. The extract volume itself and the final culture volume are not given.",
+          "locator": "Sec6 first paragraph",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        },
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "Sec17 reports OE-LysR ε-PL titers of 1.03g/L in CK without extract and 1.45g/L in EG with extract. Fig 6A distinguishes these treatments. The source separately reports wild-type and empty-vector controls; these are not OE-LysR endpoints. Endpoint sampling follows the two-day production method.",
+          "locator": "Sec17 ε-PL production in flasks; Fig6A; Sec6 first paragraph",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        }
+      ]
+    },
+    {
+      "condition_id": "oe-lysr-5l-monoculture",
+      "name": "OE-LysR monoculture in the 5-L fermenter",
+      "kind": "OBSERVED_CULTURE",
+      "description": "OE-LysR monoculture. Common5BG fed-batch protocol:30°C,1vvm,8%(v/v) seed; initially 200rpm, pH 6.8; DO about 30% maintained with 200–800rpm. On pH falling to 4.0,12.5%v/v ammonia stabilizes 4.0. Glucose below 10g/L triggers 70%w/v feed to maintain 5–15g/L;40%w/v ammonium sulfate maintains approximately 0.5g/L ammonium nitrogen. Live-partner dose is not reported for co-culture.",
+      "strain_context": {
+        "summary": "OE-LysR monoculture. The partner is source-labelled Streptomyces gilvosporeus ATCC13,326. Co-culture broth/biomass is not an organism-resolved measurement.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Table 1 and the construction Results distinguish OE-LysR, the pIB139-LysR overexpression derivative, from its source-labelled S. albulus IFO14147 parent. Methods call the parent S. albulus IFO 14,147 (CICC 11022). Data availability instead names the referenced genome Streptomyces noursei IFO14147 (NZ_CP104098.1). These labels are preserved as a discrepancy, without a taxon mapping or a culture-collection accession assigned to OE-LysR.",
+            "locator": "Sec3/Table1; Sec8/Fig1; Sec15/Fig4; Data availability; original DOCX gel figures",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Sec19 reports OE-LysR monoculture peaking at 27g/L by 132h and co-culture reaching 39.6g/L at 168h after live S. gilvosporeus addition at 24h. Fig 7A distinguishes wild type, OE-LysR and OE-LysR with S. gilvosporeus. The monoculture curve appears to plateau later than the prose 132h timing; its points are not numerically labelled. The prose value/time statement is retained with this discrepancy, without graph digitization or a corrected time.",
+            "locator": "Sec19; original Fig7A and legend",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "ε-PL concentration is measured in fermentation supernatant by the methyl-orange assay. DCW is gravimetric. Sec12 states mean±SD from at least three independent replicates globally; exact endpoint SDs and exact per-condition replicate counts are not supplied as numerical values. Co-culture DCW is not partitioned by organism.",
+            "locator": "Sec10 Analytical methods; Sec12 Statistical analysis; Fig6 and Fig7",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5.0,
+            "unit": "L",
+            "basis": "Reported 5BG stirred-tank bioreactor capacity; not working broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+                "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+                "claim": "The 5-L5BG bioreactor is operated at an explicitly initial 3L working volume,30°C,1vvm, initial 200rpm and pH6.8, with 8%(v/v) seed. DO saturation is held about 30% by 200–800rpm. When pH falls to 4.0,12.5%v/v ammonia maintains 4.0. Glucose below 10g/L triggers 70%w/v glucose feed to maintain 5–15g/L. Ammonium sulfate 40%w/v is supplied to maintain approximately 0.5g/L ammonium nitrogen. No final working volume or absolute seed/feed volume is reported.",
+                "locator": "Sec6 second paragraph; Fig7 caption",
+                "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "3",
+            "qualifier": "REPORTED",
+            "value": 3.0,
+            "unit": "L",
+            "basis": "Explicitly INITIAL working volume under the common fermenter method; not final broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+                "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+                "claim": "The 5-L5BG bioreactor is operated at an explicitly initial 3L working volume,30°C,1vvm, initial 200rpm and pH6.8, with 8%(v/v) seed. DO saturation is held about 30% by 200–800rpm. When pH falls to 4.0,12.5%v/v ammonia maintains 4.0. Glucose below 10g/L triggers 70%w/v glucose feed to maintain 5–15g/L. Ammonium sulfate 40%w/v is supplied to maintain approximately 0.5g/L ammonium nitrogen. No final working volume or absolute seed/feed volume is reported.",
+                "locator": "Sec6 second paragraph; Fig7 caption",
+                "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "M3G, all g/L: glucose 50; yeast extract 5; (NH4)2SO4 10; MgSO4·7H2O0.5; K2HPO4·3H2O0.8; KH2PO4 1.36; FeSO4·7H2O0.03; ZnSO4·7H2O0.04. Initial pH 6.8. Glucose 70%w/v and ammonium sulfate 40%w/v feeds;12.5%v/v ammonia for pH control.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "M3G is the S. albulus seed and production medium: glucose 50, yeast extract 5, (NH4)2SO4 10, MgSO4·7H2O0.5, K2HPO4·3H2O0.8, KH2PO4 1.36, FeSO4·7H2O0.03 and ZnSO4·7H2O0.04, all g/L; pH 6.8. Glucose is sterilized separately. The partner is cultivated in YPD; the partner and cloning-host media are not substituted for M3G.",
+            "locator": "Sec4 Culture media",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "The 5-L5BG bioreactor is operated at an explicitly initial 3L working volume,30°C,1vvm, initial 200rpm and pH6.8, with 8%(v/v) seed. DO saturation is held about 30% by 200–800rpm. When pH falls to 4.0,12.5%v/v ammonia maintains 4.0. Glucose below 10g/L triggers 70%w/v glucose feed to maintain 5–15g/L. Ammonium sulfate 40%w/v is supplied to maintain approximately 0.5g/L ammonium nitrogen. No final working volume or absolute seed/feed volume is reported.",
+            "locator": "Sec6 second paragraph; Fig7 caption",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "The 5-L5BG bioreactor is operated at an explicitly initial 3L working volume,30°C,1vvm, initial 200rpm and pH6.8, with 8%(v/v) seed. DO saturation is held about 30% by 200–800rpm. When pH falls to 4.0,12.5%v/v ammonia maintains 4.0. Glucose below 10g/L triggers 70%w/v glucose feed to maintain 5–15g/L. Ammonium sulfate 40%w/v is supplied to maintain approximately 0.5g/L ammonium nitrogen. No final working volume or absolute seed/feed volume is reported.",
+          "locator": "Sec6 second paragraph; Fig7 caption",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        },
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "Sec19 reports OE-LysR monoculture peaking at 27g/L by 132h and co-culture reaching 39.6g/L at 168h after live S. gilvosporeus addition at 24h. Fig 7A distinguishes wild type, OE-LysR and OE-LysR with S. gilvosporeus. The monoculture curve appears to plateau later than the prose 132h timing; its points are not numerically labelled. The prose value/time statement is retained with this discrepancy, without graph digitization or a corrected time.",
+          "locator": "Sec19; original Fig7A and legend",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        }
+      ]
+    },
+    {
+      "condition_id": "oe-lysr-5l-coculture",
+      "name": "OE-LysR with live S. gilvosporeus added at 24h in the 5-L fermenter",
+      "kind": "OBSERVED_CULTURE",
+      "description": "OE-LysR with live S. gilvosporeus added at 24h. Common5BG fed-batch protocol:30°C,1vvm,8%(v/v) seed; initially 200rpm, pH 6.8; DO about 30% maintained with 200–800rpm. On pH falling to 4.0,12.5%v/v ammonia stabilizes 4.0. Glucose below 10g/L triggers 70%w/v feed to maintain 5–15g/L;40%w/v ammonium sulfate maintains approximately 0.5g/L ammonium nitrogen. Live-partner dose is not reported for co-culture.",
+      "strain_context": {
+        "summary": "OE-LysR with live S. gilvosporeus added at 24h. The partner is source-labelled Streptomyces gilvosporeus ATCC13,326. Co-culture broth/biomass is not an organism-resolved measurement.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Table 1 and the construction Results distinguish OE-LysR, the pIB139-LysR overexpression derivative, from its source-labelled S. albulus IFO14147 parent. Methods call the parent S. albulus IFO 14,147 (CICC 11022). Data availability instead names the referenced genome Streptomyces noursei IFO14147 (NZ_CP104098.1). These labels are preserved as a discrepancy, without a taxon mapping or a culture-collection accession assigned to OE-LysR.",
+            "locator": "Sec3/Table1; Sec8/Fig1; Sec15/Fig4; Data availability; original DOCX gel figures",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Sec19 reports OE-LysR monoculture peaking at 27g/L by 132h and co-culture reaching 39.6g/L at 168h after live S. gilvosporeus addition at 24h. Fig 7A distinguishes wild type, OE-LysR and OE-LysR with S. gilvosporeus. The monoculture curve appears to plateau later than the prose 132h timing; its points are not numerically labelled. The prose value/time statement is retained with this discrepancy, without graph digitization or a corrected time.",
+            "locator": "Sec19; original Fig7A and legend",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "ε-PL concentration is measured in fermentation supernatant by the methyl-orange assay. DCW is gravimetric. Sec12 states mean±SD from at least three independent replicates globally; exact endpoint SDs and exact per-condition replicate counts are not supplied as numerical values. Co-culture DCW is not partitioned by organism.",
+            "locator": "Sec10 Analytical methods; Sec12 Statistical analysis; Fig6 and Fig7",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5.0,
+            "unit": "L",
+            "basis": "Reported 5BG stirred-tank bioreactor capacity; not working broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+                "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+                "claim": "The 5-L5BG bioreactor is operated at an explicitly initial 3L working volume,30°C,1vvm, initial 200rpm and pH6.8, with 8%(v/v) seed. DO saturation is held about 30% by 200–800rpm. When pH falls to 4.0,12.5%v/v ammonia maintains 4.0. Glucose below 10g/L triggers 70%w/v glucose feed to maintain 5–15g/L. Ammonium sulfate 40%w/v is supplied to maintain approximately 0.5g/L ammonium nitrogen. No final working volume or absolute seed/feed volume is reported.",
+                "locator": "Sec6 second paragraph; Fig7 caption",
+                "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "3",
+            "qualifier": "REPORTED",
+            "value": 3.0,
+            "unit": "L",
+            "basis": "Explicitly INITIAL working volume under the common fermenter method; not final broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+                "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+                "claim": "The 5-L5BG bioreactor is operated at an explicitly initial 3L working volume,30°C,1vvm, initial 200rpm and pH6.8, with 8%(v/v) seed. DO saturation is held about 30% by 200–800rpm. When pH falls to 4.0,12.5%v/v ammonia maintains 4.0. Glucose below 10g/L triggers 70%w/v glucose feed to maintain 5–15g/L. Ammonium sulfate 40%w/v is supplied to maintain approximately 0.5g/L ammonium nitrogen. No final working volume or absolute seed/feed volume is reported.",
+                "locator": "Sec6 second paragraph; Fig7 caption",
+                "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "M3G, all g/L: glucose 50; yeast extract 5; (NH4)2SO4 10; MgSO4·7H2O0.5; K2HPO4·3H2O0.8; KH2PO4 1.36; FeSO4·7H2O0.03; ZnSO4·7H2O0.04. Initial pH 6.8. Glucose 70%w/v and ammonium sulfate 40%w/v feeds;12.5%v/v ammonia for pH control.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "M3G is the S. albulus seed and production medium: glucose 50, yeast extract 5, (NH4)2SO4 10, MgSO4·7H2O0.5, K2HPO4·3H2O0.8, KH2PO4 1.36, FeSO4·7H2O0.03 and ZnSO4·7H2O0.04, all g/L; pH 6.8. Glucose is sterilized separately. The partner is cultivated in YPD; the partner and cloning-host media are not substituted for M3G.",
+            "locator": "Sec4 Culture media",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "The 5-L5BG bioreactor is operated at an explicitly initial 3L working volume,30°C,1vvm, initial 200rpm and pH6.8, with 8%(v/v) seed. DO saturation is held about 30% by 200–800rpm. When pH falls to 4.0,12.5%v/v ammonia maintains 4.0. Glucose below 10g/L triggers 70%w/v glucose feed to maintain 5–15g/L. Ammonium sulfate 40%w/v is supplied to maintain approximately 0.5g/L ammonium nitrogen. No final working volume or absolute seed/feed volume is reported.",
+            "locator": "Sec6 second paragraph; Fig7 caption",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "The 5-L5BG bioreactor is operated at an explicitly initial 3L working volume,30°C,1vvm, initial 200rpm and pH6.8, with 8%(v/v) seed. DO saturation is held about 30% by 200–800rpm. When pH falls to 4.0,12.5%v/v ammonia maintains 4.0. Glucose below 10g/L triggers 70%w/v glucose feed to maintain 5–15g/L. Ammonium sulfate 40%w/v is supplied to maintain approximately 0.5g/L ammonium nitrogen. No final working volume or absolute seed/feed volume is reported.",
+          "locator": "Sec6 second paragraph; Fig7 caption",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        },
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "Sec19 reports OE-LysR monoculture peaking at 27g/L by 132h and co-culture reaching 39.6g/L at 168h after live S. gilvosporeus addition at 24h. Fig 7A distinguishes wild type, OE-LysR and OE-LysR with S. gilvosporeus. The monoculture curve appears to plateau later than the prose 132h timing; its points are not numerically labelled. The prose value/time statement is retained with this discrepancy, without graph digitization or a corrected time.",
+          "locator": "Sec19; original Fig7A and legend",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "oe-lysr-flask-ck-titer",
+      "condition_id": "oe-lysr-flask-ck",
+      "name": "ε-Poly-L-lysine broth concentration",
+      "endpoint": "TITER",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "1.03",
+        "qualifier": "REPORTED",
+        "value": 1.03,
+        "unit": "g/L",
+        "basis": "Source-reported ε-PL concentration in fermentation broth; no substrate-yield denominator or inferred recovery correction.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Sec17 reports OE-LysR ε-PL titers of 1.03g/L in CK without extract and 1.45g/L in EG with extract. Fig 6A distinguishes these treatments. The source separately reports wild-type and empty-vector controls; these are not OE-LysR endpoints. Endpoint sampling follows the two-day production method.",
+            "locator": "Sec17 ε-PL production in flasks; Fig6A; Sec6 first paragraph",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "ε-PL concentration is measured in fermentation supernatant by the methyl-orange assay. DCW is gravimetric. Sec12 states mean±SD from at least three independent replicates globally; exact endpoint SDs and exact per-condition replicate counts are not supplied as numerical values. Co-culture DCW is not partitioned by organism.",
+            "locator": "Sec10 Analytical methods; Sec12 Statistical analysis; Fig6 and Fig7",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          }
+        ]
+      },
+      "sampling_context": "End of the source two-day production phase; no conversion to hours. Global study statement: mean±SD,n≥3; exact endpoint SD and condition-specific n are not numerically specified."
+    },
+    {
+      "measurement_id": "oe-lysr-flask-eg-titer",
+      "condition_id": "oe-lysr-flask-eg",
+      "name": "ε-Poly-L-lysine broth concentration",
+      "endpoint": "TITER",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "1.45",
+        "qualifier": "REPORTED",
+        "value": 1.45,
+        "unit": "g/L",
+        "basis": "Source-reported ε-PL concentration in fermentation broth; no substrate-yield denominator or inferred recovery correction.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Sec17 reports OE-LysR ε-PL titers of 1.03g/L in CK without extract and 1.45g/L in EG with extract. Fig 6A distinguishes these treatments. The source separately reports wild-type and empty-vector controls; these are not OE-LysR endpoints. Endpoint sampling follows the two-day production method.",
+            "locator": "Sec17 ε-PL production in flasks; Fig6A; Sec6 first paragraph",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "ε-PL concentration is measured in fermentation supernatant by the methyl-orange assay. DCW is gravimetric. Sec12 states mean±SD from at least three independent replicates globally; exact endpoint SDs and exact per-condition replicate counts are not supplied as numerical values. Co-culture DCW is not partitioned by organism.",
+            "locator": "Sec10 Analytical methods; Sec12 Statistical analysis; Fig6 and Fig7",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          }
+        ]
+      },
+      "sampling_context": "End of the source two-day production phase; no conversion to hours. Global study statement: mean±SD,n≥3; exact endpoint SD and condition-specific n are not numerically specified."
+    },
+    {
+      "measurement_id": "oe-lysr-5l-monoculture-titer",
+      "condition_id": "oe-lysr-5l-monoculture",
+      "name": "ε-Poly-L-lysine broth concentration",
+      "endpoint": "TITER",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "27",
+        "qualifier": "REPORTED",
+        "value": 27.0,
+        "unit": "g/L",
+        "basis": "Source-reported ε-PL concentration in fermentation broth; no substrate-yield denominator or inferred recovery correction.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Sec19 reports OE-LysR monoculture peaking at 27g/L by 132h and co-culture reaching 39.6g/L at 168h after live S. gilvosporeus addition at 24h. Fig 7A distinguishes wild type, OE-LysR and OE-LysR with S. gilvosporeus. The monoculture curve appears to plateau later than the prose 132h timing; its points are not numerically labelled. The prose value/time statement is retained with this discrepancy, without graph digitization or a corrected time.",
+            "locator": "Sec19; original Fig7A and legend",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "ε-PL concentration is measured in fermentation supernatant by the methyl-orange assay. DCW is gravimetric. Sec12 states mean±SD from at least three independent replicates globally; exact endpoint SDs and exact per-condition replicate counts are not supplied as numerical values. Co-culture DCW is not partitioned by organism.",
+            "locator": "Sec10 Analytical methods; Sec12 Statistical analysis; Fig6 and Fig7",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          }
+        ]
+      },
+      "sampling_context": "Prose reports a peak by 132h; original Fig 7A appears to plateau later. Timing remains unresolved; no graphical correction is inferred. Global study statement: mean±SD,n≥3; exact endpoint SD and condition-specific n are not numerically specified."
+    },
+    {
+      "measurement_id": "oe-lysr-5l-coculture-titer",
+      "condition_id": "oe-lysr-5l-coculture",
+      "name": "ε-Poly-L-lysine broth concentration",
+      "endpoint": "TITER",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "39.6",
+        "qualifier": "REPORTED",
+        "value": 39.6,
+        "unit": "g/L",
+        "basis": "Source-reported ε-PL concentration in fermentation broth; no substrate-yield denominator or inferred recovery correction.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "Sec19 reports OE-LysR monoculture peaking at 27g/L by 132h and co-culture reaching 39.6g/L at 168h after live S. gilvosporeus addition at 24h. Fig 7A distinguishes wild type, OE-LysR and OE-LysR with S. gilvosporeus. The monoculture curve appears to plateau later than the prose 132h timing; its points are not numerically labelled. The prose value/time statement is retained with this discrepancy, without graph digitization or a corrected time.",
+            "locator": "Sec19; original Fig7A and legend",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          },
+          {
+            "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+            "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+            "claim": "ε-PL concentration is measured in fermentation supernatant by the methyl-orange assay. DCW is gravimetric. Sec12 states mean±SD from at least three independent replicates globally; exact endpoint SDs and exact per-condition replicate counts are not supplied as numerical values. Co-culture DCW is not partitioned by organism.",
+            "locator": "Sec10 Analytical methods; Sec12 Statistical analysis; Fig6 and Fig7",
+            "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+          }
+        ]
+      },
+      "sampling_context": "Reported peak at 168h; live partner introduced at 24h. Global study statement: mean±SD,n≥3; exact endpoint SD and condition-specific n are not numerically specified."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "flask-extract-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "oe-lysr-flask-ck",
+        "oe-lysr-flask-eg"
+      ],
+      "measurement_ids": [
+        "oe-lysr-flask-ck-titer",
+        "oe-lysr-flask-eg-titer"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Sec6 explicitly matches the flask protocol and uses equal-volume sterile water for CK; Sec17/Fig 6A compares OE-LysR with and without extract at the end of the same two-day production phase. Extract treatment differs; its exact added volume is unreported.",
+      "interpretation": "Preserve the source treatment comparison and its limits; no new ratio, time-matched equivalence or scale-only effect is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "Production flasks have nominal 250mL capacity,30mL M3G medium and a separately reported 2mL seed inoculum. The two-day production phase uses 30°C and 200rpm. At 12h sodium citrate buffer is added at final 10g/L,pH 4.0. EG receives S. gilvosporeus extract and CK receives an equal volume of sterile water. The extract volume itself and the final culture volume are not given.",
+          "locator": "Sec6 first paragraph",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        },
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "Sec17 reports OE-LysR ε-PL titers of 1.03g/L in CK without extract and 1.45g/L in EG with extract. Fig 6A distinguishes these treatments. The source separately reports wild-type and empty-vector controls; these are not OE-LysR endpoints. Endpoint sampling follows the two-day production method.",
+          "locator": "Sec17 ε-PL production in flasks; Fig6A; Sec6 first paragraph",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        },
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "The source progresses from extract-treated batch flasks to a5-L fed-batch reactor, using live S. gilvosporeus rather than prepared extract for co-culture. Treatment, feeding, pH control and duration differ. The study does not isolate a volume-only effect. Sec11 describes 12-hour mean-rate intervals but Fig 7C/D labels 24-hour intervals; no numerical rate is digitized or recalculated. Abstract 60.9% and 51.1% claims are not assigned inferred denominators or timepoints.",
+          "locator": "Abstract; Sec6; Sec11; Sec17; Sec19; original Fig7; Discussion",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        }
+      ]
+    },
+    {
+      "comparison_id": "fermenter-coculture-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "oe-lysr-5l-monoculture",
+        "oe-lysr-5l-coculture"
+      ],
+      "measurement_ids": [
+        "oe-lysr-5l-monoculture-titer",
+        "oe-lysr-5l-coculture-titer"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Sec19/Fig 7 compares OE-LysR alone with live-partner co-culture under the common 5-L method. The reported peaks occur by 132h and at 168h respectively; the monoculture prose/plot timing differs. This is an explicit treatment comparison with different endpoint times, not a time-matched titer comparison.",
+      "interpretation": "Preserve the source treatment comparison and its limits; no new ratio, time-matched equivalence or scale-only effect is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "The 5-L5BG bioreactor is operated at an explicitly initial 3L working volume,30°C,1vvm, initial 200rpm and pH6.8, with 8%(v/v) seed. DO saturation is held about 30% by 200–800rpm. When pH falls to 4.0,12.5%v/v ammonia maintains 4.0. Glucose below 10g/L triggers 70%w/v glucose feed to maintain 5–15g/L. Ammonium sulfate 40%w/v is supplied to maintain approximately 0.5g/L ammonium nitrogen. No final working volume or absolute seed/feed volume is reported.",
+          "locator": "Sec6 second paragraph; Fig7 caption",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        },
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "Sec19 reports OE-LysR monoculture peaking at 27g/L by 132h and co-culture reaching 39.6g/L at 168h after live S. gilvosporeus addition at 24h. Fig 7A distinguishes wild type, OE-LysR and OE-LysR with S. gilvosporeus. The monoculture curve appears to plateau later than the prose 132h timing; its points are not numerically labelled. The prose value/time statement is retained with this discrepancy, without graph digitization or a corrected time.",
+          "locator": "Sec19; original Fig7A and legend",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        },
+        {
+          "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+          "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+          "claim": "The source progresses from extract-treated batch flasks to a5-L fed-batch reactor, using live S. gilvosporeus rather than prepared extract for co-culture. Treatment, feeding, pH control and duration differ. The study does not isolate a volume-only effect. Sec11 describes 12-hour mean-rate intervals but Fig 7C/D labels 24-hour intervals; no numerical rate is digitized or recalculated. Abstract 60.9% and 51.1% claims are not assigned inferred denominators or timepoints.",
+          "locator": "Abstract; Sec6; Sec11; Sec17; Sec19; original Fig7; Discussion",
+          "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "Preserve nominal, initial-medium, initial-working and inoculum roles; never add volumes or convert the two-day endpoint to hours.",
+    "Flask extract amount and reactor live-partner inoculum amount are not reported. The 20% extract in Sec9 is for solid BTN plates, not production flasks.",
+    "Sec12 reports mean±SD,n≥3 globally. Exact endpoint SDs are not numerically printed; do not digitize error bars or assign an exact replicate count.",
+    "Fig 7C/D use 24-hour interval labels, whereas Sec11 describes means over 12-hour ranges. No numerical rate values should be inferred or newly calculated.",
+    "DCW in the co-culture is not organism-resolved. No organism-specific biomass or inferred biomass fraction.",
+    "Fig 8 enzyme activities and the transcriptomic/morphology results are mechanistic context; no new direct-binding or causal pathway claim is required for this cultivation record.",
+    "Sec16 calls the morphology strains MerR once although Table 1/Fig 5 name RegX3/LysR/TetR derivatives. Do not rename the selected derivative.",
+    "Source licence is CC-BY-NC-ND-4.0; keep originals unchanged with attribution and do not publish adapted source images or copied full text.",
+    "The parent culture label differs from the genome taxon name in Data availability; OE-LysR receives no inferred taxon or culture-collection identifier.",
+    "The 27g/L-by132h monoculture statement is retained from Sec19 with the original Fig 7A timing discrepancy. The paper does not supply exact numerical graph labels to resolve it.",
+    "No cross-scale comparison is asserted: operation, duration, pH control and extract/live-cell treatment differ.",
+    "No verified PISCES resource is linked."
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "No independent culture-collection identifier or verified taxon mapping for OE-LysR; parent organism label conflicts with the referenced genome taxon."
+    },
+    {
+      "scope": "volumes",
+      "reason": "Flask working/final volume and reactor final volume are unreported; absolute reactor seed/feed/partner amounts are not inferred."
+    },
+    {
+      "scope": "media",
+      "reason": "Production-flask extract dose and reactor live-partner dose are not numerically reported."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "oe-lysr-5l-monoculture",
+      "reason": "Sec19 peak timing by 132h is not concordant with the visual plateau timing in Fig 7A; no exact point table is supplied."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Exact endpoint uncertainty, exact condition-level n and co-culture species-resolved biomass are unavailable; rate interval descriptions differ."
+    },
+    {
+      "scope": "comparability",
+      "reason": "No controlled volume-only comparison links the batch flasks and fed-batch reactor."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No exact external PISCES resource was verified for this cultivation."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "oe-lysr-seed",
+      "reason": "The source describes seed preparation but reports no seed-stage production measurement."
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+      "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+      "claim": "Table 1 and the construction Results distinguish OE-LysR, the pIB139-LysR overexpression derivative, from its source-labelled S. albulus IFO14147 parent. Methods call the parent S. albulus IFO 14,147 (CICC 11022). Data availability instead names the referenced genome Streptomyces noursei IFO14147 (NZ_CP104098.1). These labels are preserved as a discrepancy, without a taxon mapping or a culture-collection accession assigned to OE-LysR.",
+      "locator": "Sec3/Table1; Sec8/Fig1; Sec15/Fig4; Data availability; original DOCX gel figures",
+      "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+    },
+    {
+      "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+      "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+      "claim": "M3G is the S. albulus seed and production medium: glucose 50, yeast extract 5, (NH4)2SO4 10, MgSO4·7H2O0.5, K2HPO4·3H2O0.8, KH2PO4 1.36, FeSO4·7H2O0.03 and ZnSO4·7H2O0.04, all g/L; pH 6.8. Glucose is sterilized separately. The partner is cultivated in YPD; the partner and cloning-host media are not substituted for M3G.",
+      "locator": "Sec4 Culture media",
+      "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+    },
+    {
+      "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+      "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+      "claim": "The common seed method uses a nominal 250mL flask containing 30mL M3G, spores,30°C,200rpm and 24h. This is a seed preparation, not a measured production endpoint.",
+      "locator": "Sec6 first paragraph",
+      "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+    },
+    {
+      "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+      "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+      "claim": "Production flasks have nominal 250mL capacity,30mL M3G medium and a separately reported 2mL seed inoculum. The two-day production phase uses 30°C and 200rpm. At 12h sodium citrate buffer is added at final 10g/L,pH 4.0. EG receives S. gilvosporeus extract and CK receives an equal volume of sterile water. The extract volume itself and the final culture volume are not given.",
+      "locator": "Sec6 first paragraph",
+      "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+    },
+    {
+      "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+      "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+      "claim": "The 5-L5BG bioreactor is operated at an explicitly initial 3L working volume,30°C,1vvm, initial 200rpm and pH6.8, with 8%(v/v) seed. DO saturation is held about 30% by 200–800rpm. When pH falls to 4.0,12.5%v/v ammonia maintains 4.0. Glucose below 10g/L triggers 70%w/v glucose feed to maintain 5–15g/L. Ammonium sulfate 40%w/v is supplied to maintain approximately 0.5g/L ammonium nitrogen. No final working volume or absolute seed/feed volume is reported.",
+      "locator": "Sec6 second paragraph; Fig7 caption",
+      "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+    },
+    {
+      "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+      "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+      "claim": "Sec17 reports OE-LysR ε-PL titers of 1.03g/L in CK without extract and 1.45g/L in EG with extract. Fig 6A distinguishes these treatments. The source separately reports wild-type and empty-vector controls; these are not OE-LysR endpoints. Endpoint sampling follows the two-day production method.",
+      "locator": "Sec17 ε-PL production in flasks; Fig6A; Sec6 first paragraph",
+      "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+    },
+    {
+      "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+      "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+      "claim": "Sec19 reports OE-LysR monoculture peaking at 27g/L by 132h and co-culture reaching 39.6g/L at 168h after live S. gilvosporeus addition at 24h. Fig 7A distinguishes wild type, OE-LysR and OE-LysR with S. gilvosporeus. The monoculture curve appears to plateau later than the prose 132h timing; its points are not numerically labelled. The prose value/time statement is retained with this discrepancy, without graph digitization or a corrected time.",
+      "locator": "Sec19; original Fig7A and legend",
+      "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+    },
+    {
+      "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+      "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+      "claim": "ε-PL concentration is measured in fermentation supernatant by the methyl-orange assay. DCW is gravimetric. Sec12 states mean±SD from at least three independent replicates globally; exact endpoint SDs and exact per-condition replicate counts are not supplied as numerical values. Co-culture DCW is not partitioned by organism.",
+      "locator": "Sec10 Analytical methods; Sec12 Statistical analysis; Fig6 and Fig7",
+      "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+    },
+    {
+      "reference": "https://doi.org/10.1186/s12896-026-01208-z",
+      "title": "Liao et al. (2026). Enhanced production of ε-Poly-L-lysine through overexpression of LysR involved in interspecies interactions. BMC Biotechnology 26:126.",
+      "claim": "The source progresses from extract-treated batch flasks to a5-L fed-batch reactor, using live S. gilvosporeus rather than prepared extract for co-culture. Treatment, feeding, pH control and duration differ. The study does not isolate a volume-only effect. Sec11 describes 12-hour mean-rate intervals but Fig 7C/D labels 24-hour intervals; no numerical rate is digitized or recalculated. Abstract 60.9% and 51.1% claims are not assigned inferred denominators or timepoints.",
+      "locator": "Abstract; Sec6; Sec11; Sec17; Sec19; original Fig7; Discussion",
+      "source_license": "CC-BY-NC-ND-4.0, verified in the original PMC XML. Unmodified original figures and DOCX supplement inspected; provider checksums verified."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-19T17:16:34Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Create source-labelled OE-LysR cultivation-scale context",
+      "history_file": "history/records/streptomyces-albulus-oe-lysr-epsilon-polylysine-scale-context/2026-12-19T171634Z-codex-researcher-0b8962.yaml"
+    },
+    {
+      "timestamp": "2026-12-29T23:51:25Z",
+      "curator": "codex-scaleup-lead",
+      "action": "EDIT",
+      "summary": "Restore word boundaries in curator prose",
+      "history_file": "history/records/streptomyces-albulus-oe-lysr-epsilon-polylysine-scale-context/2026-12-29T235125Z-codex-scaleup-lead-eca8a8.yaml"
+    }
+  ]
+}

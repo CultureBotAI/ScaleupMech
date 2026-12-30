@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/vaccinium-corymbosum-sharp-blue-arencibia2013-tib-context.yaml",
+    "slug": "vaccinium-corymbosum-sharp-blue-arencibia2013-tib-context"
+  },
+  "session": {
+    "id": "2026-12-17T135813Z-codex-researcher-416e06",
+    "timestamp": "2026-12-17T13:58:13Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate SharpBlue blueberry cultivation context",
+      "details": "Primary Arencibia et al. 2013 DOI10.4236/ajps.2013.45126 was read in full, including tables and figures. Retain the source Vaccinium corymbosum L. cultivar SharpBlue, without inferred strain accession or taxonomy. Five contexts, sixteen numerical measurements, twenty quantities, four volume observations and four context-only comparisons preserve cultivar-specific medium settings and source limitations. The 1 L plant-vessel capacity and 250 ml medium remain separate; medium volume role is unspecified. Tray capacity and downstream timings remain distinct. Retain source mean/SE and variance literals, missing sample-size and variance-unit information, pooled statistics, light-description conflict and confounded cultivar settings; no calculated ratios or inferred significance. Exactly 16 local locator annotations were corrected for this record, preserving all other scientific fields. Canonical cohort review 20261217T134152Z-blueberry2013-corrected-cohort-independent resolves all three original findings for all three cultivars. Its historical base is preserved; intervening Mertensia-only commit and every reviewed input were rechecked unchanged at admission. This is SCALE_CONTEXT, not demonstrated manufacturing transfer; no PISCES equivalence. Independent native technical review follows."
+    }
+  ]
+}

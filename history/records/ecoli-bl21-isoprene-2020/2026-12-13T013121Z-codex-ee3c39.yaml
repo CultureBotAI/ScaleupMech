@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/ecoli-bl21-isoprene-2020.yaml",
+    "slug": "ecoli-bl21-isoprene-2020"
+  },
+  "session": {
+    "id": "2026-12-13T013121Z-codex-ee3c39",
+    "timestamp": "2026-12-13T01:31:21Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Preserve the source qualifier for apparent pilot oxygen depletion",
+      "details": "Address independent finding bl21-isoprene-pilot-oxygen-qualifier and issue 13. Retain apparent depletion and data-not-shown limitations, cite the Results paragraph at the 300 L condition, and preserve Table 3 Pmax values."
+    }
+  ]
+}

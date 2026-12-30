@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/kluyveromyces-lactis-gg799-fructosyltransferase-scale-transfer.yaml",
+    "slug": "kluyveromyces-lactis-gg799-fructosyltransferase-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T134919Z-codex-discover-yeast-fungal-9d3b57",
+    "timestamp": "2026-12-13T13:49:19Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate GG799 original-producer fructosyltransferase scale transfer",
+      "details": "Add independently reviewed original-producer batch cultures and the exact source-reported end-fermentation activity pair. Preserve operated and nominal volumes, assay units and denominator, adjusted-time and uncertainty limits, and both directional endpoint wording and the authors activity-similarity conclusion. Later oxygen-enhanced and invertase-deletion arms remain distinct. Prospective science authored by codex-discover-yeast-fungal; root executes the native writer."
+    }
+  ]
+}

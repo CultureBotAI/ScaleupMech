@@ -1,0 +1,1195 @@
+{
+  "id": "ScaleupMech:picea-abies-11-12-04-mamun2015-nutrient-distribution-scale-context",
+  "name": "Norway spruce 11:12:04 PEM nutrient distribution: assay, growth calibration and model context (Mamun2015)",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Chapter 5 experimental sugar assays and source-modeled nutrient distributions for Norway spruce PEM clusters. Six distinct observed/model contexts preserve four observed glucose summaries, one calculated calibration rate, two model predictions and five source-calculated σ deviation metrics; no cultivation volume or scale-transfer experiment is inferred.",
+  "organism": {
+    "reported_name": "Norway spruce (Picea abies)",
+    "strain_label": "11:12:04",
+    "evidence": [
+      {
+        "reference": "https://repository.gatech.edu/handle/1853/54886",
+        "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+        "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+        "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Somatic embryogenic PEM clusters on solidified ½LP: sucrose-grown baseline, glucose transfer, separate growth calibration, and coupled glucose/fructose/sucrose transport models. Chapter 5 is distinct from the dissertation’s Chapter 3 maturation and Chapter 4 auto-dispersion experiments.",
+    "evidence": [
+      {
+        "reference": "https://repository.gatech.edu/handle/1853/54886",
+        "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+        "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+        "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+      },
+      {
+        "reference": "https://repository.gatech.edu/handle/1853/54886",
+        "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+        "claim": "Stock PEMs were maintained in the dark at 23–25°C in 9 cm Petri plates, subcultured every second week on solidified ½LP proliferation medium supplemented with auxin and cytokinin. Table5.2 distinguishes sucrose-grown initial samples from later glucose-transfer samples.",
+        "locator": "§5.1.1, printed91–92; Table5.2, printed94."
+      },
+      {
+        "reference": "https://repository.gatech.edu/handle/1853/54886",
+        "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+        "claim": "Five PEM clusters were sampled at each Table5.2 time: 0 hr on sucrose, then 12 hr, 24 hr, 3 days, 6 days and 10 days on glucose. Each cluster was divided into paired top and bottom portions, the bottom touching the medium; each fresh portion weighed 200–300 mg. These are cluster and paired tissue samples, not ten independent culture vessels.",
+        "locator": "§5.1.2, printed93–94; Table5.2, printed94."
+      },
+      {
+        "reference": "https://repository.gatech.edu/handle/1853/54886",
+        "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+        "claim": "Eight clusters were cultured in ½LP solidified medium for 11 days to obtain growth rates. The source introduces average growth as a model surface velocity of 0.015 cm/day, corresponding to 0.017 g/day using average cluster density 0.9 g/cm3. These are source-reported calibration correspondences, not independently calculated quantities or three separate growth experiments.",
+        "locator": "§5.3 Model Simulation, printed105."
+      },
+      {
+        "reference": "https://repository.gatech.edu/handle/1853/54886",
+        "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+        "claim": "The simulation places a hemispherical PEM cluster of diameter 7 mm on a 4 cm square solid-medium domain of depth 0.5 cm. The model assumes an unchanged α-phase fraction during growth and isotropic effective diffusivity. This is modeled geometry; no experimental vessel capacity or cultivation-medium amount is supplied by it.",
+        "locator": "§5.3 Model Simulation, printed104–105."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "sucrose-stock-baseline",
+      "name": "Initial sucrose-grown PEM assay",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Initial 0 hr samples preceding transfer to glucose medium; top and bottom portions are paired within each of five sampled clusters. Stock room and plate settings are reported as antecedent culture conditions.",
+      "strain_context": {
+        "summary": "Chapter 5 Norway spruce cell line 11:12:04 PEM clusters; no new strain identifier or independent replication of Chapter 3 is asserted.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+            "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+          }
+        ]
+      },
+      "volumes": [],
+      "medium": {
+        "summary": "Sucrose-grown stock on solidified ½LP. Table5.1 first column contains 10 g/L sucrose and a dash for glucose. Full source recipe: Table5.1 reports two columns, ½LP medium and glucose-supplemented ½LP medium, both in g/L. The printed group headings are Macro Elements (1.525 g/L), Micro Elements (0.00391 g/L), and Vitamins. In that column order, the exact cell pairs are: KNO3: 0.95 | 0.95; MgSO4 .7H2O: 0.185 | 0.185; KH2PO4: 0.17 | 0.17; CaCl2. 2 H2O: 0.22 | 0.22; Zn-EDTA: 2.36 × 10-3 | 2.36 × 10-3; KI: 3.75 × 10-4 | 3.75 × 10-4; H3BO3: 3.15 × 10-4 | 3.15 × 10-4; MnSO4 .H2O: 8.45 × 10-4 | 8.45 × 10-4; NaMoO4 .2H2O: 1.25 × 10-5 | 1.25 × 10-5; CuSO4. 5 H2O: 1.25 × 10-6 | 1.25 × 10-6; CoCl2. 6 H2O: 1.25 × 10-6 | 1.25 × 10-6; FeSO4 .7 H2O: 6.95 × 10-3 | 6.95 × 10-3; Na-EDTA: 9.3125 × 10-3 | 9.3125 × 10-3; Pyridoxine (B6): 5 × 10-4 | 5 × 10-4; Nicotinic acid (B9): 1 × 10-3 | 1 × 10-3; Thiamin (B3): 2.5 × 10-3 | 2.5 × 10-3; NH4NO3: 0.3 | 0.3; 2,4-Dichlorophenoxyacetic acid: 2.21 × 10-3 | 2.21 × 10-3; BA (6-Benzylaminopurine): 1 × 10-3 | 1 × 10-3; Sucrose: 10 | -; Glucose: - | 5.243; Myoinositol: 0.225 | 0.225. A dash is retained as printed rather than recoded as a measured zero. Vitamin labels and group totals are source-local transcriptions, not independently corrected chemical assignments or recomputed sums.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Stock PEMs were maintained in the dark at 23–25°C in 9 cm Petri plates, subcultured every second week on solidified ½LP proliferation medium supplemented with auxin and cytokinin. Table5.2 distinguishes sucrose-grown initial samples from later glucose-transfer samples.",
+            "locator": "§5.1.1, printed91–92; Table5.2, printed94."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Table5.1 reports two columns, ½LP medium and glucose-supplemented ½LP medium, both in g/L. The printed group headings are Macro Elements (1.525 g/L), Micro Elements (0.00391 g/L), and Vitamins. In that column order, the exact cell pairs are: KNO3: 0.95 | 0.95; MgSO4 .7H2O: 0.185 | 0.185; KH2PO4: 0.17 | 0.17; CaCl2. 2 H2O: 0.22 | 0.22; Zn-EDTA: 2.36 × 10-3 | 2.36 × 10-3; KI: 3.75 × 10-4 | 3.75 × 10-4; H3BO3: 3.15 × 10-4 | 3.15 × 10-4; MnSO4 .H2O: 8.45 × 10-4 | 8.45 × 10-4; NaMoO4 .2H2O: 1.25 × 10-5 | 1.25 × 10-5; CuSO4. 5 H2O: 1.25 × 10-6 | 1.25 × 10-6; CoCl2. 6 H2O: 1.25 × 10-6 | 1.25 × 10-6; FeSO4 .7 H2O: 6.95 × 10-3 | 6.95 × 10-3; Na-EDTA: 9.3125 × 10-3 | 9.3125 × 10-3; Pyridoxine (B6): 5 × 10-4 | 5 × 10-4; Nicotinic acid (B9): 1 × 10-3 | 1 × 10-3; Thiamin (B3): 2.5 × 10-3 | 2.5 × 10-3; NH4NO3: 0.3 | 0.3; 2,4-Dichlorophenoxyacetic acid: 2.21 × 10-3 | 2.21 × 10-3; BA (6-Benzylaminopurine): 1 × 10-3 | 1 × 10-3; Sucrose: 10 | -; Glucose: - | 5.243; Myoinositol: 0.225 | 0.225. A dash is retained as printed rather than recoded as a measured zero. Vitamin labels and group totals are source-local transcriptions, not independently corrected chemical assignments or recomputed sums.",
+            "locator": "Table5.1, Nutrient concentration in the medium used in the experiment, printed92–93."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+          "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Stock PEMs were maintained in the dark at 23–25°C in 9 cm Petri plates, subcultured every second week on solidified ½LP proliferation medium supplemented with auxin and cytokinin. Table5.2 distinguishes sucrose-grown initial samples from later glucose-transfer samples.",
+          "locator": "§5.1.1, printed91–92; Table5.2, printed94."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Five PEM clusters were sampled at each Table5.2 time: 0 hr on sucrose, then 12 hr, 24 hr, 3 days, 6 days and 10 days on glucose. Each cluster was divided into paired top and bottom portions, the bottom touching the medium; each fresh portion weighed 200–300 mg. These are cluster and paired tissue samples, not ten independent culture vessels.",
+          "locator": "§5.1.2, printed93–94; Table5.2, printed94."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Soluble sugars were extracted and enzymatically assayed. OD340 was converted by a glucose standard curve to µg sugar/mg DW in Methods, whereas the selected Results summaries use μmol/cm3; the intervening conversion is not independently established here. The 2.0 mL Eppendorf and 2 mL Sarstedt tubes and extraction/assay additions are analytical equipment and reagents, not cultivation vessels or fills.",
+          "locator": "§5.1.2, printed93–96; §5.4.2.1, printed109–110."
+        }
+      ]
+    },
+    {
+      "condition_id": "glucose-transfer-assay",
+      "name": "Glucose-transfer PEM assay and model-deviation summaries",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Clusters transferred to glucose-supplemented solidified ½LP. Table5.2 samples at 12 hr, 24 hr, 3 days, 6 days and 10 days; Results deviations separately use day0.5/day7/day10. The day6/day7 discrepancy is unresolved. Five clusters per scheduled time and paired tissue portions do not establish independent vessel n.",
+      "strain_context": {
+        "summary": "Chapter 5 Norway spruce cell line 11:12:04 PEM clusters; no new strain identifier or independent replication of Chapter 3 is asserted.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+            "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+          }
+        ]
+      },
+      "volumes": [],
+      "medium": {
+        "summary": "Table5.1 second column uses 5.243 g/L glucose and a dash for sucrose; §5.4.2.1 gives pH5.8 before autoclaving. Full source recipe: Table5.1 reports two columns, ½LP medium and glucose-supplemented ½LP medium, both in g/L. The printed group headings are Macro Elements (1.525 g/L), Micro Elements (0.00391 g/L), and Vitamins. In that column order, the exact cell pairs are: KNO3: 0.95 | 0.95; MgSO4 .7H2O: 0.185 | 0.185; KH2PO4: 0.17 | 0.17; CaCl2. 2 H2O: 0.22 | 0.22; Zn-EDTA: 2.36 × 10-3 | 2.36 × 10-3; KI: 3.75 × 10-4 | 3.75 × 10-4; H3BO3: 3.15 × 10-4 | 3.15 × 10-4; MnSO4 .H2O: 8.45 × 10-4 | 8.45 × 10-4; NaMoO4 .2H2O: 1.25 × 10-5 | 1.25 × 10-5; CuSO4. 5 H2O: 1.25 × 10-6 | 1.25 × 10-6; CoCl2. 6 H2O: 1.25 × 10-6 | 1.25 × 10-6; FeSO4 .7 H2O: 6.95 × 10-3 | 6.95 × 10-3; Na-EDTA: 9.3125 × 10-3 | 9.3125 × 10-3; Pyridoxine (B6): 5 × 10-4 | 5 × 10-4; Nicotinic acid (B9): 1 × 10-3 | 1 × 10-3; Thiamin (B3): 2.5 × 10-3 | 2.5 × 10-3; NH4NO3: 0.3 | 0.3; 2,4-Dichlorophenoxyacetic acid: 2.21 × 10-3 | 2.21 × 10-3; BA (6-Benzylaminopurine): 1 × 10-3 | 1 × 10-3; Sucrose: 10 | -; Glucose: - | 5.243; Myoinositol: 0.225 | 0.225. A dash is retained as printed rather than recoded as a measured zero. Vitamin labels and group totals are source-local transcriptions, not independently corrected chemical assignments or recomputed sums.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Table5.1 reports two columns, ½LP medium and glucose-supplemented ½LP medium, both in g/L. The printed group headings are Macro Elements (1.525 g/L), Micro Elements (0.00391 g/L), and Vitamins. In that column order, the exact cell pairs are: KNO3: 0.95 | 0.95; MgSO4 .7H2O: 0.185 | 0.185; KH2PO4: 0.17 | 0.17; CaCl2. 2 H2O: 0.22 | 0.22; Zn-EDTA: 2.36 × 10-3 | 2.36 × 10-3; KI: 3.75 × 10-4 | 3.75 × 10-4; H3BO3: 3.15 × 10-4 | 3.15 × 10-4; MnSO4 .H2O: 8.45 × 10-4 | 8.45 × 10-4; NaMoO4 .2H2O: 1.25 × 10-5 | 1.25 × 10-5; CuSO4. 5 H2O: 1.25 × 10-6 | 1.25 × 10-6; CoCl2. 6 H2O: 1.25 × 10-6 | 1.25 × 10-6; FeSO4 .7 H2O: 6.95 × 10-3 | 6.95 × 10-3; Na-EDTA: 9.3125 × 10-3 | 9.3125 × 10-3; Pyridoxine (B6): 5 × 10-4 | 5 × 10-4; Nicotinic acid (B9): 1 × 10-3 | 1 × 10-3; Thiamin (B3): 2.5 × 10-3 | 2.5 × 10-3; NH4NO3: 0.3 | 0.3; 2,4-Dichlorophenoxyacetic acid: 2.21 × 10-3 | 2.21 × 10-3; BA (6-Benzylaminopurine): 1 × 10-3 | 1 × 10-3; Sucrose: 10 | -; Glucose: - | 5.243; Myoinositol: 0.225 | 0.225. A dash is retained as printed rather than recoded as a measured zero. Vitamin labels and group totals are source-local transcriptions, not independently corrected chemical assignments or recomputed sums.",
+            "locator": "Table5.1, Nutrient concentration in the medium used in the experiment, printed92–93."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "The initial pH of glucose-supplemented ½LP medium was set to 5.8 before autoclaving. The surrounding discussion attributes later acidification mechanisms to cited literature; no new measured post-autoclave pH is selected.",
+            "locator": "§5.4.2.1, printed110, paragraph beginning The initial pH."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Five PEM clusters were sampled at each Table5.2 time: 0 hr on sucrose, then 12 hr, 24 hr, 3 days, 6 days and 10 days on glucose. Each cluster was divided into paired top and bottom portions, the bottom touching the medium; each fresh portion weighed 200–300 mg. These are cluster and paired tissue samples, not ten independent culture vessels.",
+            "locator": "§5.1.2, printed93–94; Table5.2, printed94."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Table5.2 lists a 6 days sampling point, whereas Results and Figure5.5 use day7. The record retains the table schedule and the Results deviation timepoints without resolving or silently retiming them.",
+            "locator": "Table5.2, printed94; §§5.4.2.1–5.4.2.3, printed109–112; Figure5.5, printed113."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+          "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Five PEM clusters were sampled at each Table5.2 time: 0 hr on sucrose, then 12 hr, 24 hr, 3 days, 6 days and 10 days on glucose. Each cluster was divided into paired top and bottom portions, the bottom touching the medium; each fresh portion weighed 200–300 mg. These are cluster and paired tissue samples, not ten independent culture vessels.",
+          "locator": "§5.1.2, printed93–94; Table5.2, printed94."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Soluble sugars were extracted and enzymatically assayed. OD340 was converted by a glucose standard curve to µg sugar/mg DW in Methods, whereas the selected Results summaries use μmol/cm3; the intervening conversion is not independently established here. The 2.0 mL Eppendorf and 2 mL Sarstedt tubes and extraction/assay additions are analytical equipment and reagents, not cultivation vessels or fills.",
+          "locator": "§5.1.2, printed93–96; §5.4.2.1, printed109–110."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Table5.2 lists a 6 days sampling point, whereas Results and Figure5.5 use day7. The record retains the table schedule and the Results deviation timepoints without resolving or silently retiming them.",
+          "locator": "Table5.2, printed94; §§5.4.2.1–5.4.2.3, printed109–112; Figure5.5, printed113."
+        }
+      ]
+    },
+    {
+      "condition_id": "growth-calibration",
+      "name": "Eleven-day cluster growth calibration",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Eight clusters cultured for 11 days supplied growth information for the model. The source does not separately state the culture-vessel count, fill, or sugar formulation for this calibration. The average growth rate is reported through its model surface-velocity/density correspondence.",
+      "strain_context": {
+        "summary": "Chapter 5 Norway spruce cell line 11:12:04 PEM clusters; no new strain identifier or independent replication of Chapter 3 is asserted.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+            "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+          }
+        ]
+      },
+      "volumes": [],
+      "medium": {
+        "summary": "½LP solidified medium is explicitly reported for the eight-cluster calibration; no particular Table5.1 sugar column is assigned to it.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Eight clusters were cultured in ½LP solidified medium for 11 days to obtain growth rates. The source introduces average growth as a model surface velocity of 0.015 cm/day, corresponding to 0.017 g/day using average cluster density 0.9 g/cm3. These are source-reported calibration correspondences, not independently calculated quantities or three separate growth experiments.",
+            "locator": "§5.3 Model Simulation, printed105."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+          "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Eight clusters were cultured in ½LP solidified medium for 11 days to obtain growth rates. The source introduces average growth as a model surface velocity of 0.015 cm/day, corresponding to 0.017 g/day using average cluster density 0.9 g/cm3. These are source-reported calibration correspondences, not independently calculated quantities or three separate growth experiments.",
+          "locator": "§5.3 Model Simulation, printed105."
+        }
+      ]
+    },
+    {
+      "condition_id": "modeled-glucose-uptake",
+      "name": "Glucose nutrient-transport reference",
+      "kind": "MODELED_REFERENCE",
+      "description": "A source-modeled nutrient field in a growing hemispherical PEM cluster, not an observed reactor or scale-down culture. Geometry: 7 mm diameter cluster on a 4 cm square solid-medium domain, depth 0.5 cm. Growth inputs are 0.015 cm/day surface velocity and 0.9 g/cm3 density. Exact glucose model-input column: D_AM (medium diffusivity): 3.47 x 10-5 cm2/s; D_Aα,eff (effective cluster diffusivity): 0.579 x 10-5 cm2/s; φ_max: 1.39 x 10-6 μmol/cm2-s; K_m: 0.01 μmol/cm3; r_0: 25 x 10-4 cm; ε_α: 0.9; K (initial cluster): 8.0 μmol/cm3; K_M (initial medium): 29.1 μmol/cm3. No geometry-to-volume calculation is made.",
+      "strain_context": {
+        "summary": "Chapter 5 Norway spruce cell line 11:12:04 PEM clusters; no new strain identifier or independent replication of Chapter 3 is asserted.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+            "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+          }
+        ]
+      },
+      "volumes": [],
+      "medium": {
+        "summary": "Modeled solidified medium corresponds to the glucose-transfer study. Table5.3 initial-medium glucose input is 29.1 μmol/cm3. The full observed recipe remains separately attributed to Table5.1; model inputs are not predicted outputs.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "The simulation places a hemispherical PEM cluster of diameter 7 mm on a 4 cm square solid-medium domain of depth 0.5 cm. The model assumes an unchanged α-phase fraction during growth and isotropic effective diffusivity. This is modeled geometry; no experimental vessel capacity or cultivation-medium amount is supplied by it.",
+            "locator": "§5.3 Model Simulation, printed104–105."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Table5.3 glucose column reports model parameters and initial conditions: D_AM (medium diffusivity): 3.47 x 10-5 cm2/s; D_Aα,eff (effective cluster diffusivity): 0.579 x 10-5 cm2/s; φ_max: 1.39 x 10-6 μmol/cm2-s; K_m: 0.01 μmol/cm3; r_0: 25 x 10-4 cm; ε_α: 0.9; K (initial cluster): 8.0 μmol/cm3; K_M (initial medium): 29.1 μmol/cm3. These are inputs, not predicted endpoint observations.",
+            "locator": "Table5.3 Values of model parameters and initial conditions, printed106; glucose column."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+          "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "The simulation places a hemispherical PEM cluster of diameter 7 mm on a 4 cm square solid-medium domain of depth 0.5 cm. The model assumes an unchanged α-phase fraction during growth and isotropic effective diffusivity. This is modeled geometry; no experimental vessel capacity or cultivation-medium amount is supplied by it.",
+          "locator": "§5.3 Model Simulation, printed104–105."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Table5.3 glucose column reports model parameters and initial conditions: D_AM (medium diffusivity): 3.47 x 10-5 cm2/s; D_Aα,eff (effective cluster diffusivity): 0.579 x 10-5 cm2/s; φ_max: 1.39 x 10-6 μmol/cm2-s; K_m: 0.01 μmol/cm3; r_0: 25 x 10-4 cm; ε_α: 0.9; K (initial cluster): 8.0 μmol/cm3; K_M (initial medium): 29.1 μmol/cm3. These are inputs, not predicted endpoint observations.",
+          "locator": "Table5.3 Values of model parameters and initial conditions, printed106; glucose column."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Eight clusters were cultured in ½LP solidified medium for 11 days to obtain growth rates. The source introduces average growth as a model surface velocity of 0.015 cm/day, corresponding to 0.017 g/day using average cluster density 0.9 g/cm3. These are source-reported calibration correspondences, not independently calculated quantities or three separate growth experiments.",
+          "locator": "§5.3 Model Simulation, printed105."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Table 5.3 lists initial cluster glucose/fructose/sucrose inputs of 8.0/23.0/4.75 μmol/cm3. Figure 6.1 Day 0 panels support that sugar assignment at different precision: the glucose lower extreme is 7.9681 (8 is also a scale tick), fructose upper extreme is 23, and sucrose upper extreme is 4.7497. The caption instead lists 8/4.75/23 in glucose/fructose/sucrose order. The caption conflict remains unresolved; model inputs are retained from Table 5.3.",
+          "locator": "Table5.3, printed106; Figure6.1 panels and caption, printed117."
+        }
+      ]
+    },
+    {
+      "condition_id": "modeled-fructose-uptake",
+      "name": "Fructose nutrient-transport reference",
+      "kind": "MODELED_REFERENCE",
+      "description": "A source-modeled nutrient field in a growing hemispherical PEM cluster, not an observed reactor or scale-down culture. Geometry: 7 mm diameter cluster on a 4 cm square solid-medium domain, depth 0.5 cm. Growth inputs are 0.015 cm/day surface velocity and 0.9 g/cm3 density. Exact fructose model-input column: D_AM (medium diffusivity): 0.231 x 10-5 cm2/s; D_Aα,eff (effective cluster diffusivity): 0.231 x 10-5 cm2/s; φ_max: 0.116 x 10-7 μmol/cm2-s; K_m: 0.01 μmol/cm3; r_0: 25 x 10-4 cm; ε_α: 0.9; K (initial cluster): 23.0 μmol/cm3; K_M (initial medium): 0 μmol/cm3. No geometry-to-volume calculation is made.",
+      "strain_context": {
+        "summary": "Chapter 5 Norway spruce cell line 11:12:04 PEM clusters; no new strain identifier or independent replication of Chapter 3 is asserted.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+            "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+          }
+        ]
+      },
+      "volumes": [],
+      "medium": {
+        "summary": "Modeled solidified medium corresponds to the glucose-transfer study. Table5.3 initial-medium fructose input is 0 μmol/cm3. The full observed recipe remains separately attributed to Table5.1; model inputs are not predicted outputs.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "The simulation places a hemispherical PEM cluster of diameter 7 mm on a 4 cm square solid-medium domain of depth 0.5 cm. The model assumes an unchanged α-phase fraction during growth and isotropic effective diffusivity. This is modeled geometry; no experimental vessel capacity or cultivation-medium amount is supplied by it.",
+            "locator": "§5.3 Model Simulation, printed104–105."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Table5.3 fructose column reports model parameters and initial conditions: D_AM (medium diffusivity): 0.231 x 10-5 cm2/s; D_Aα,eff (effective cluster diffusivity): 0.231 x 10-5 cm2/s; φ_max: 0.116 x 10-7 μmol/cm2-s; K_m: 0.01 μmol/cm3; r_0: 25 x 10-4 cm; ε_α: 0.9; K (initial cluster): 23.0 μmol/cm3; K_M (initial medium): 0 μmol/cm3. These are inputs, not predicted endpoint observations.",
+            "locator": "Table5.3 Values of model parameters and initial conditions, printed106; fructose column."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+          "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "The simulation places a hemispherical PEM cluster of diameter 7 mm on a 4 cm square solid-medium domain of depth 0.5 cm. The model assumes an unchanged α-phase fraction during growth and isotropic effective diffusivity. This is modeled geometry; no experimental vessel capacity or cultivation-medium amount is supplied by it.",
+          "locator": "§5.3 Model Simulation, printed104–105."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Table5.3 fructose column reports model parameters and initial conditions: D_AM (medium diffusivity): 0.231 x 10-5 cm2/s; D_Aα,eff (effective cluster diffusivity): 0.231 x 10-5 cm2/s; φ_max: 0.116 x 10-7 μmol/cm2-s; K_m: 0.01 μmol/cm3; r_0: 25 x 10-4 cm; ε_α: 0.9; K (initial cluster): 23.0 μmol/cm3; K_M (initial medium): 0 μmol/cm3. These are inputs, not predicted endpoint observations.",
+          "locator": "Table5.3 Values of model parameters and initial conditions, printed106; fructose column."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Eight clusters were cultured in ½LP solidified medium for 11 days to obtain growth rates. The source introduces average growth as a model surface velocity of 0.015 cm/day, corresponding to 0.017 g/day using average cluster density 0.9 g/cm3. These are source-reported calibration correspondences, not independently calculated quantities or three separate growth experiments.",
+          "locator": "§5.3 Model Simulation, printed105."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Table 5.3 lists initial cluster glucose/fructose/sucrose inputs of 8.0/23.0/4.75 μmol/cm3. Figure 6.1 Day 0 panels support that sugar assignment at different precision: the glucose lower extreme is 7.9681 (8 is also a scale tick), fructose upper extreme is 23, and sucrose upper extreme is 4.7497. The caption instead lists 8/4.75/23 in glucose/fructose/sucrose order. The caption conflict remains unresolved; model inputs are retained from Table 5.3.",
+          "locator": "Table5.3, printed106; Figure6.1 panels and caption, printed117."
+        }
+      ]
+    },
+    {
+      "condition_id": "modeled-sucrose-uptake",
+      "name": "Sucrose nutrient-transport reference",
+      "kind": "MODELED_REFERENCE",
+      "description": "A source-modeled nutrient field in a growing hemispherical PEM cluster, not an observed reactor or scale-down culture. Geometry: 7 mm diameter cluster on a 4 cm square solid-medium domain, depth 0.5 cm. Growth inputs are 0.015 cm/day surface velocity and 0.9 g/cm3 density. Exact sucrose model-input column: D_AM (medium diffusivity): 1.157 x 10-5 cm2/s; D_Aα,eff (effective cluster diffusivity): 0.174 x 10-5 cm2/s; φ_max: 0.116 x 10-7 μmol/cm2-s; K_m: 0.001 μmol/cm3; r_0: 25 x 10-4 cm; ε_α: 0.9; K (initial cluster): 4.75 μmol/cm3; K_M (initial medium): 0 μmol/cm3. No geometry-to-volume calculation is made.",
+      "strain_context": {
+        "summary": "Chapter 5 Norway spruce cell line 11:12:04 PEM clusters; no new strain identifier or independent replication of Chapter 3 is asserted.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+            "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+          }
+        ]
+      },
+      "volumes": [],
+      "medium": {
+        "summary": "Modeled solidified medium corresponds to the glucose-transfer study. Table5.3 initial-medium sucrose input is 0 μmol/cm3. The full observed recipe remains separately attributed to Table5.1; model inputs are not predicted outputs.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "The simulation places a hemispherical PEM cluster of diameter 7 mm on a 4 cm square solid-medium domain of depth 0.5 cm. The model assumes an unchanged α-phase fraction during growth and isotropic effective diffusivity. This is modeled geometry; no experimental vessel capacity or cultivation-medium amount is supplied by it.",
+            "locator": "§5.3 Model Simulation, printed104–105."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Table5.3 sucrose column reports model parameters and initial conditions: D_AM (medium diffusivity): 1.157 x 10-5 cm2/s; D_Aα,eff (effective cluster diffusivity): 0.174 x 10-5 cm2/s; φ_max: 0.116 x 10-7 μmol/cm2-s; K_m: 0.001 μmol/cm3; r_0: 25 x 10-4 cm; ε_α: 0.9; K (initial cluster): 4.75 μmol/cm3; K_M (initial medium): 0 μmol/cm3. These are inputs, not predicted endpoint observations.",
+            "locator": "Table5.3 Values of model parameters and initial conditions, printed106; sucrose column."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+          "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "The simulation places a hemispherical PEM cluster of diameter 7 mm on a 4 cm square solid-medium domain of depth 0.5 cm. The model assumes an unchanged α-phase fraction during growth and isotropic effective diffusivity. This is modeled geometry; no experimental vessel capacity or cultivation-medium amount is supplied by it.",
+          "locator": "§5.3 Model Simulation, printed104–105."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Table5.3 sucrose column reports model parameters and initial conditions: D_AM (medium diffusivity): 1.157 x 10-5 cm2/s; D_Aα,eff (effective cluster diffusivity): 0.174 x 10-5 cm2/s; φ_max: 0.116 x 10-7 μmol/cm2-s; K_m: 0.001 μmol/cm3; r_0: 25 x 10-4 cm; ε_α: 0.9; K (initial cluster): 4.75 μmol/cm3; K_M (initial medium): 0 μmol/cm3. These are inputs, not predicted endpoint observations.",
+          "locator": "Table5.3 Values of model parameters and initial conditions, printed106; sucrose column."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Eight clusters were cultured in ½LP solidified medium for 11 days to obtain growth rates. The source introduces average growth as a model surface velocity of 0.015 cm/day, corresponding to 0.017 g/day using average cluster density 0.9 g/cm3. These are source-reported calibration correspondences, not independently calculated quantities or three separate growth experiments.",
+          "locator": "§5.3 Model Simulation, printed105."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Table 5.3 lists initial cluster glucose/fructose/sucrose inputs of 8.0/23.0/4.75 μmol/cm3. Figure 6.1 Day 0 panels support that sugar assignment at different precision: the glucose lower extreme is 7.9681 (8 is also a scale tick), fructose upper extreme is 23, and sucrose upper extreme is 4.7497. The caption instead lists 8/4.75/23 in glucose/fructose/sucrose order. The caption conflict remains unresolved; model inputs are retained from Table 5.3.",
+          "locator": "Table5.3, printed106; Figure6.1 panels and caption, printed117."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "glucose-initial-top",
+      "condition_id": "sucrose-stock-baseline",
+      "endpoint": "OTHER",
+      "name": "Experimentally assayed glucose concentration in top PEM portion",
+      "quantity": {
+        "reported_value": "6.23 (SD = 3.92)",
+        "qualifier": "REPORTED",
+        "value": 6.23,
+        "unit": "μmol/cm3",
+        "basis": "Reported mean glucose concentration in the top portion at initial. The numeric value is the mean; the printed SD is retained in the literal. Assay calibration is source-reported; Methods gives µg sugar/mg DW while Results gives μmol/cm3, with no independent conversion established.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Before culture inoculation, mean glucose concentrations were 6.23 (SD = 3.92) and 7.11 (SD = 4.21) μmol/cm3 in top and bottom PEM portions. After 10 days they were 7.55 (SD = 4.37) and 5.14 (SD = 5.43) μmol/cm3, respectively. These are experimental assay summaries; Table5.2 assigns the initial samples to sucrose and later samples to glucose.",
+            "locator": "§5.4.2.1 Glucose concentrations in the medium and PEMs clusters, printed109; Table5.2, printed94."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Five PEM clusters were sampled at each Table5.2 time: 0 hr on sucrose, then 12 hr, 24 hr, 3 days, 6 days and 10 days on glucose. Each cluster was divided into paired top and bottom portions, the bottom touching the medium; each fresh portion weighed 200–300 mg. These are cluster and paired tissue samples, not ten independent culture vessels.",
+            "locator": "§5.1.2, printed93–94; Table5.2, printed94."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Soluble sugars were extracted and enzymatically assayed. OD340 was converted by a glucose standard curve to µg sugar/mg DW in Methods, whereas the selected Results summaries use μmol/cm3; the intervening conversion is not independently established here. The 2.0 mL Eppendorf and 2 mL Sarstedt tubes and extraction/assay additions are analytical equipment and reagents, not cultivation vessels or fills.",
+            "locator": "§5.1.2, printed93–96; §5.4.2.1, printed109–110."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Five PEM clusters per Table5.2 time, each divided into paired top/bottom portions of 200–300 mg FW. Initial samples were sucrose-grown, not already glucose-grown. Neither tissue pieces nor assay wells establish independent culture-vessel n."
+    },
+    {
+      "measurement_id": "glucose-initial-bottom",
+      "condition_id": "sucrose-stock-baseline",
+      "endpoint": "OTHER",
+      "name": "Experimentally assayed glucose concentration in bottom PEM portion",
+      "quantity": {
+        "reported_value": "7.11 (SD = 4.21)",
+        "qualifier": "REPORTED",
+        "value": 7.11,
+        "unit": "μmol/cm3",
+        "basis": "Reported mean glucose concentration in the bottom portion at initial. The numeric value is the mean; the printed SD is retained in the literal. Assay calibration is source-reported; Methods gives µg sugar/mg DW while Results gives μmol/cm3, with no independent conversion established.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Before culture inoculation, mean glucose concentrations were 6.23 (SD = 3.92) and 7.11 (SD = 4.21) μmol/cm3 in top and bottom PEM portions. After 10 days they were 7.55 (SD = 4.37) and 5.14 (SD = 5.43) μmol/cm3, respectively. These are experimental assay summaries; Table5.2 assigns the initial samples to sucrose and later samples to glucose.",
+            "locator": "§5.4.2.1 Glucose concentrations in the medium and PEMs clusters, printed109; Table5.2, printed94."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Five PEM clusters were sampled at each Table5.2 time: 0 hr on sucrose, then 12 hr, 24 hr, 3 days, 6 days and 10 days on glucose. Each cluster was divided into paired top and bottom portions, the bottom touching the medium; each fresh portion weighed 200–300 mg. These are cluster and paired tissue samples, not ten independent culture vessels.",
+            "locator": "§5.1.2, printed93–94; Table5.2, printed94."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Soluble sugars were extracted and enzymatically assayed. OD340 was converted by a glucose standard curve to µg sugar/mg DW in Methods, whereas the selected Results summaries use μmol/cm3; the intervening conversion is not independently established here. The 2.0 mL Eppendorf and 2 mL Sarstedt tubes and extraction/assay additions are analytical equipment and reagents, not cultivation vessels or fills.",
+            "locator": "§5.1.2, printed93–96; §5.4.2.1, printed109–110."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Five PEM clusters per Table5.2 time, each divided into paired top/bottom portions of 200–300 mg FW. Initial samples were sucrose-grown, not already glucose-grown. Neither tissue pieces nor assay wells establish independent culture-vessel n."
+    },
+    {
+      "measurement_id": "glucose-day10-top",
+      "condition_id": "glucose-transfer-assay",
+      "endpoint": "OTHER",
+      "name": "Experimentally assayed glucose concentration in top PEM portion",
+      "quantity": {
+        "reported_value": "7.55 (SD = 4.37)",
+        "qualifier": "REPORTED",
+        "value": 7.55,
+        "unit": "μmol/cm3",
+        "basis": "Reported mean glucose concentration in the top portion at 10 days. The numeric value is the mean; the printed SD is retained in the literal. Assay calibration is source-reported; Methods gives µg sugar/mg DW while Results gives μmol/cm3, with no independent conversion established.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Before culture inoculation, mean glucose concentrations were 6.23 (SD = 3.92) and 7.11 (SD = 4.21) μmol/cm3 in top and bottom PEM portions. After 10 days they were 7.55 (SD = 4.37) and 5.14 (SD = 5.43) μmol/cm3, respectively. These are experimental assay summaries; Table5.2 assigns the initial samples to sucrose and later samples to glucose.",
+            "locator": "§5.4.2.1 Glucose concentrations in the medium and PEMs clusters, printed109; Table5.2, printed94."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Five PEM clusters were sampled at each Table5.2 time: 0 hr on sucrose, then 12 hr, 24 hr, 3 days, 6 days and 10 days on glucose. Each cluster was divided into paired top and bottom portions, the bottom touching the medium; each fresh portion weighed 200–300 mg. These are cluster and paired tissue samples, not ten independent culture vessels.",
+            "locator": "§5.1.2, printed93–94; Table5.2, printed94."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Soluble sugars were extracted and enzymatically assayed. OD340 was converted by a glucose standard curve to µg sugar/mg DW in Methods, whereas the selected Results summaries use μmol/cm3; the intervening conversion is not independently established here. The 2.0 mL Eppendorf and 2 mL Sarstedt tubes and extraction/assay additions are analytical equipment and reagents, not cultivation vessels or fills.",
+            "locator": "§5.1.2, printed93–96; §5.4.2.1, printed109–110."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Five PEM clusters per Table5.2 time, each divided into paired top/bottom portions of 200–300 mg FW. The reported Results mean is after 10 days on proliferation medium following glucose transfer. Neither tissue pieces nor assay wells establish independent culture-vessel n."
+    },
+    {
+      "measurement_id": "glucose-day10-bottom",
+      "condition_id": "glucose-transfer-assay",
+      "endpoint": "OTHER",
+      "name": "Experimentally assayed glucose concentration in bottom PEM portion",
+      "quantity": {
+        "reported_value": "5.14 (SD = 5.43)",
+        "qualifier": "REPORTED",
+        "value": 5.14,
+        "unit": "μmol/cm3",
+        "basis": "Reported mean glucose concentration in the bottom portion at 10 days. The numeric value is the mean; the printed SD is retained in the literal. Assay calibration is source-reported; Methods gives µg sugar/mg DW while Results gives μmol/cm3, with no independent conversion established.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Before culture inoculation, mean glucose concentrations were 6.23 (SD = 3.92) and 7.11 (SD = 4.21) μmol/cm3 in top and bottom PEM portions. After 10 days they were 7.55 (SD = 4.37) and 5.14 (SD = 5.43) μmol/cm3, respectively. These are experimental assay summaries; Table5.2 assigns the initial samples to sucrose and later samples to glucose.",
+            "locator": "§5.4.2.1 Glucose concentrations in the medium and PEMs clusters, printed109; Table5.2, printed94."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Five PEM clusters were sampled at each Table5.2 time: 0 hr on sucrose, then 12 hr, 24 hr, 3 days, 6 days and 10 days on glucose. Each cluster was divided into paired top and bottom portions, the bottom touching the medium; each fresh portion weighed 200–300 mg. These are cluster and paired tissue samples, not ten independent culture vessels.",
+            "locator": "§5.1.2, printed93–94; Table5.2, printed94."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Soluble sugars were extracted and enzymatically assayed. OD340 was converted by a glucose standard curve to µg sugar/mg DW in Methods, whereas the selected Results summaries use μmol/cm3; the intervening conversion is not independently established here. The 2.0 mL Eppendorf and 2 mL Sarstedt tubes and extraction/assay additions are analytical equipment and reagents, not cultivation vessels or fills.",
+            "locator": "§5.1.2, printed93–96; §5.4.2.1, printed109–110."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Five PEM clusters per Table5.2 time, each divided into paired top/bottom portions of 200–300 mg FW. The reported Results mean is after 10 days on proliferation medium following glucose transfer. Neither tissue pieces nor assay wells establish independent culture-vessel n."
+    },
+    {
+      "measurement_id": "growth-calibration-rate",
+      "condition_id": "growth-calibration",
+      "endpoint": "OTHER",
+      "name": "Mean cluster growth rate used for model calibration",
+      "quantity": {
+        "reported_value": "0.017",
+        "qualifier": "REPORTED",
+        "value": 0.017,
+        "unit": "g/day",
+        "basis": "Source-reported corresponding average growth rate from eight clusters cultured 11 days in ½LP solid medium, introduced through 0.015 cm/day surface velocity and 0.9 g/cm3 average density. No new calculation, fresh/dry mass assignment, or per-vessel denominator is supplied.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Eight clusters were cultured in ½LP solidified medium for 11 days to obtain growth rates. The source introduces average growth as a model surface velocity of 0.015 cm/day, corresponding to 0.017 g/day using average cluster density 0.9 g/cm3. These are source-reported calibration correspondences, not independently calculated quantities or three separate growth experiments.",
+            "locator": "§5.3 Model Simulation, printed105."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Eight clusters over an 11-day calibration experiment; independent vessel count, dispersion statistics and specific sugar recipe are not reported here."
+    },
+    {
+      "measurement_id": "modeled-glucose-initial",
+      "condition_id": "modeled-glucose-uptake",
+      "endpoint": "OTHER",
+      "name": "Predicted glucose concentration in PEM cluster",
+      "quantity": {
+        "reported_value": "9.88",
+        "qualifier": "REPORTED",
+        "value": 9.88,
+        "unit": "μmol/cm3",
+        "basis": "Source initial model prediction for cluster glucose. The output sentence supplies no independently stated numerical final clock; no top/bottom-specific assignment is made. Table5.3 initial cluster input 8.0 is distinct from the reported initial prediction 9.88.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "The source reports initial and final model-predicted glucose concentrations of 9.88 and 6.68 μmol/cm3. Table5.3 separately gives initial cluster glucose input 8.0 μmol/cm3; this discrepancy is retained. The output sentence says initial and final without independently assigning a numerical final time.",
+            "locator": "§5.4.2.1, printed109–110; Table5.3, printed106."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Table5.3 glucose column reports model parameters and initial conditions: D_AM (medium diffusivity): 3.47 x 10-5 cm2/s; D_Aα,eff (effective cluster diffusivity): 0.579 x 10-5 cm2/s; φ_max: 1.39 x 10-6 μmol/cm2-s; K_m: 0.01 μmol/cm3; r_0: 25 x 10-4 cm; ε_α: 0.9; K (initial cluster): 8.0 μmol/cm3; K_M (initial medium): 29.1 μmol/cm3. These are inputs, not predicted endpoint observations.",
+            "locator": "Table5.3 Values of model parameters and initial conditions, printed106; glucose column."
+          }
+        ]
+      },
+      "evidence_level": "MODEL_PREDICTED",
+      "sampling_context": "Model output, not an experimentally sampled cluster or independent replicate. Initial/final are retained as the source labels."
+    },
+    {
+      "measurement_id": "modeled-glucose-final",
+      "condition_id": "modeled-glucose-uptake",
+      "endpoint": "OTHER",
+      "name": "Predicted glucose concentration in PEM cluster",
+      "quantity": {
+        "reported_value": "6.68",
+        "qualifier": "REPORTED",
+        "value": 6.68,
+        "unit": "μmol/cm3",
+        "basis": "Source final model prediction for cluster glucose. The output sentence supplies no independently stated numerical final clock; no top/bottom-specific assignment is made. Table5.3 initial cluster input 8.0 is distinct from the reported initial prediction 9.88.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "The source reports initial and final model-predicted glucose concentrations of 9.88 and 6.68 μmol/cm3. Table5.3 separately gives initial cluster glucose input 8.0 μmol/cm3; this discrepancy is retained. The output sentence says initial and final without independently assigning a numerical final time.",
+            "locator": "§5.4.2.1, printed109–110; Table5.3, printed106."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Table5.3 glucose column reports model parameters and initial conditions: D_AM (medium diffusivity): 3.47 x 10-5 cm2/s; D_Aα,eff (effective cluster diffusivity): 0.579 x 10-5 cm2/s; φ_max: 1.39 x 10-6 μmol/cm2-s; K_m: 0.01 μmol/cm3; r_0: 25 x 10-4 cm; ε_α: 0.9; K (initial cluster): 8.0 μmol/cm3; K_M (initial medium): 29.1 μmol/cm3. These are inputs, not predicted endpoint observations.",
+            "locator": "Table5.3 Values of model parameters and initial conditions, printed106; glucose column."
+          }
+        ]
+      },
+      "evidence_level": "MODEL_PREDICTED",
+      "sampling_context": "Model output, not an experimentally sampled cluster or independent replicate. Initial/final are retained as the source labels."
+    },
+    {
+      "measurement_id": "deviation-glucose-day0-5",
+      "condition_id": "glucose-transfer-assay",
+      "reference_condition_id": "modeled-glucose-uptake",
+      "endpoint": "OTHER",
+      "name": "Glucose model deviation relative to experimental SD",
+      "quantity": {
+        "reported_value": "1.25 σ",
+        "qualifier": "REPORTED",
+        "value": 1.25,
+        "unit": "σ",
+        "basis": "Source-reported deviation of the glucose prediction from experimental tissue concentrations at day0.5, expressed relative to source standard deviation σ. Top and bottom are mentioned jointly without assigning the value to one tissue part.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "The predicted glucose concentrations are described as within ±σ of mean observations except on day0.5 and day7, when they deviate from mean concentrations in top and bottom sections by 1.25 σ and 1.56 σ, respectively. The prose does not allocate either metric to one named tissue part or provide a signed difference.",
+            "locator": "§5.4.2.1, printed109, paragraph beginning The nutritional model predicts."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Table5.2 lists a 6 days sampling point, whereas Results and Figure5.5 use day7. The record retains the table schedule and the Results deviation timepoints without resolving or silently retiming them.",
+            "locator": "Table5.2, printed94; §§5.4.2.1–5.4.2.3, printed109–112; Figure5.5, printed113."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Results timepoint day0.5; Table5.2 schedules five paired clusters per time but lists day6 where Results uses day7. No raw difference, SD, signed effect, independent vessel n or tissue-specific magnitude is recomputed."
+    },
+    {
+      "measurement_id": "deviation-glucose-day7",
+      "condition_id": "glucose-transfer-assay",
+      "reference_condition_id": "modeled-glucose-uptake",
+      "endpoint": "OTHER",
+      "name": "Glucose model deviation relative to experimental SD",
+      "quantity": {
+        "reported_value": "1.56 σ",
+        "qualifier": "REPORTED",
+        "value": 1.56,
+        "unit": "σ",
+        "basis": "Source-reported deviation of the glucose prediction from experimental tissue concentrations at day7, expressed relative to source standard deviation σ. Top and bottom are mentioned jointly without assigning the value to one tissue part.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "The predicted glucose concentrations are described as within ±σ of mean observations except on day0.5 and day7, when they deviate from mean concentrations in top and bottom sections by 1.25 σ and 1.56 σ, respectively. The prose does not allocate either metric to one named tissue part or provide a signed difference.",
+            "locator": "§5.4.2.1, printed109, paragraph beginning The nutritional model predicts."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Table5.2 lists a 6 days sampling point, whereas Results and Figure5.5 use day7. The record retains the table schedule and the Results deviation timepoints without resolving or silently retiming them.",
+            "locator": "Table5.2, printed94; §§5.4.2.1–5.4.2.3, printed109–112; Figure5.5, printed113."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Results timepoint day7; Table5.2 schedules five paired clusters per time but lists day6 where Results uses day7. No raw difference, SD, signed effect, independent vessel n or tissue-specific magnitude is recomputed."
+    },
+    {
+      "measurement_id": "deviation-sucrose-day7",
+      "condition_id": "glucose-transfer-assay",
+      "reference_condition_id": "modeled-sucrose-uptake",
+      "endpoint": "OTHER",
+      "name": "Sucrose model deviation relative to experimental SD",
+      "quantity": {
+        "reported_value": "in the range of 1.21 σ",
+        "qualifier": "REPORTED",
+        "value": 1.21,
+        "unit": "σ",
+        "basis": "Source-reported deviation of the sucrose prediction from experimental tissue concentrations at day7, expressed relative to source standard deviation σ. The source describes average top and bottom concentrations together, without a reproducible aggregation formula. The phrase in the range of supplies a single reported magnitude, not two interval bounds.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "The predicted sucrose concentrations are described as within ±σ of average top and bottom concentrations together, except on day7 when the prediction is in the range of 1.21 σ. No interval endpoints or signed difference are given.",
+            "locator": "§5.4.2.2 Sucrose concentrations in the medium and PEMs clusters, printed111, final paragraph."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Table5.2 lists a 6 days sampling point, whereas Results and Figure5.5 use day7. The record retains the table schedule and the Results deviation timepoints without resolving or silently retiming them.",
+            "locator": "Table5.2, printed94; §§5.4.2.1–5.4.2.3, printed109–112; Figure5.5, printed113."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Results timepoint day7; Table5.2 schedules five paired clusters per time but lists day6 where Results uses day7. No raw difference, SD, signed effect, independent vessel n or tissue-specific magnitude is recomputed."
+    },
+    {
+      "measurement_id": "deviation-fructose-day7",
+      "condition_id": "glucose-transfer-assay",
+      "reference_condition_id": "modeled-fructose-uptake",
+      "endpoint": "OTHER",
+      "name": "Fructose model deviation relative to experimental SD",
+      "quantity": {
+        "reported_value": "within 1.77 σ",
+        "qualifier": "AT_MOST",
+        "value": 1.77,
+        "unit": "σ",
+        "basis": "Source-reported deviation of the fructose prediction from experimental tissue concentrations at day7, expressed relative to source standard deviation σ. The source describes average top and bottom concentrations together, without a reproducible aggregation formula. Underestimation is reported qualitatively; the numeric magnitude is not converted into a negative difference.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "The predicted fructose concentrations are described as within ±σ of mean top and bottom concentrations together except on day7 and day10; predictions are described as a little underestimated, within 1.77 σ and 1.13 σ, respectively. Underestimation is the source interpretation, not a newly calculated negative value.",
+            "locator": "§5.4.2.3 Fructose concentrations in the medium and PEMs clusters, printed112, final sentences."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Table5.2 lists a 6 days sampling point, whereas Results and Figure5.5 use day7. The record retains the table schedule and the Results deviation timepoints without resolving or silently retiming them.",
+            "locator": "Table5.2, printed94; §§5.4.2.1–5.4.2.3, printed109–112; Figure5.5, printed113."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Results timepoint day7; Table5.2 schedules five paired clusters per time but lists day6 where Results uses day7. No raw difference, SD, signed effect, independent vessel n or tissue-specific magnitude is recomputed."
+    },
+    {
+      "measurement_id": "deviation-fructose-day10",
+      "condition_id": "glucose-transfer-assay",
+      "reference_condition_id": "modeled-fructose-uptake",
+      "endpoint": "OTHER",
+      "name": "Fructose model deviation relative to experimental SD",
+      "quantity": {
+        "reported_value": "within 1.13 σ",
+        "qualifier": "AT_MOST",
+        "value": 1.13,
+        "unit": "σ",
+        "basis": "Source-reported deviation of the fructose prediction from experimental tissue concentrations at day10, expressed relative to source standard deviation σ. The source describes average top and bottom concentrations together, without a reproducible aggregation formula. Underestimation is reported qualitatively; the numeric magnitude is not converted into a negative difference.",
+        "evidence": [
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "The predicted fructose concentrations are described as within ±σ of mean top and bottom concentrations together except on day7 and day10; predictions are described as a little underestimated, within 1.77 σ and 1.13 σ, respectively. Underestimation is the source interpretation, not a newly calculated negative value.",
+            "locator": "§5.4.2.3 Fructose concentrations in the medium and PEMs clusters, printed112, final sentences."
+          },
+          {
+            "reference": "https://repository.gatech.edu/handle/1853/54886",
+            "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+            "claim": "Table5.2 lists a 6 days sampling point, whereas Results and Figure5.5 use day7. The record retains the table schedule and the Results deviation timepoints without resolving or silently retiming them.",
+            "locator": "Table5.2, printed94; §§5.4.2.1–5.4.2.3, printed109–112; Figure5.5, printed113."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Results timepoint day10; Table5.2 schedules five paired clusters per time but lists day6 where Results uses day7. No raw difference, SD, signed effect, independent vessel n or tissue-specific magnitude is recomputed."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "comparison-deviation-glucose-day0-5",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "glucose-transfer-assay",
+        "modeled-glucose-uptake"
+      ],
+      "measurement_ids": [
+        "deviation-glucose-day0-5"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly compares the glucose model with experimental top/bottom tissue concentrations and reports the selected σ deviation at day0.5. This supports an attributed model/data comparison only; it does not establish agreement, equivalence, independent validation, or cultivation-scale comparability. The day6/day7 and assay-unit conversion limits remain unresolved.",
+      "interpretation": "The source reports this timepoint as an exception to its general within-±σ description. No isolated volume effect, manufacturing transfer, new ratio or significance test is asserted.",
+      "evidence": [
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "The predicted glucose concentrations are described as within ±σ of mean observations except on day0.5 and day7, when they deviate from mean concentrations in top and bottom sections by 1.25 σ and 1.56 σ, respectively. The prose does not allocate either metric to one named tissue part or provide a signed difference.",
+          "locator": "§5.4.2.1, printed109, paragraph beginning The nutritional model predicts."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Table5.2 lists a 6 days sampling point, whereas Results and Figure5.5 use day7. The record retains the table schedule and the Results deviation timepoints without resolving or silently retiming them.",
+          "locator": "Table5.2, printed94; §§5.4.2.1–5.4.2.3, printed109–112; Figure5.5, printed113."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Soluble sugars were extracted and enzymatically assayed. OD340 was converted by a glucose standard curve to µg sugar/mg DW in Methods, whereas the selected Results summaries use μmol/cm3; the intervening conversion is not independently established here. The 2.0 mL Eppendorf and 2 mL Sarstedt tubes and extraction/assay additions are analytical equipment and reagents, not cultivation vessels or fills.",
+          "locator": "§5.1.2, printed93–96; §5.4.2.1, printed109–110."
+        }
+      ]
+    },
+    {
+      "comparison_id": "comparison-deviation-glucose-day7",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "glucose-transfer-assay",
+        "modeled-glucose-uptake"
+      ],
+      "measurement_ids": [
+        "deviation-glucose-day7"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly compares the glucose model with experimental top/bottom tissue concentrations and reports the selected σ deviation at day7. This supports an attributed model/data comparison only; it does not establish agreement, equivalence, independent validation, or cultivation-scale comparability. The day6/day7 and assay-unit conversion limits remain unresolved.",
+      "interpretation": "The source reports this timepoint as an exception to its general within-±σ description. No isolated volume effect, manufacturing transfer, new ratio or significance test is asserted.",
+      "evidence": [
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "The predicted glucose concentrations are described as within ±σ of mean observations except on day0.5 and day7, when they deviate from mean concentrations in top and bottom sections by 1.25 σ and 1.56 σ, respectively. The prose does not allocate either metric to one named tissue part or provide a signed difference.",
+          "locator": "§5.4.2.1, printed109, paragraph beginning The nutritional model predicts."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Table5.2 lists a 6 days sampling point, whereas Results and Figure5.5 use day7. The record retains the table schedule and the Results deviation timepoints without resolving or silently retiming them.",
+          "locator": "Table5.2, printed94; §§5.4.2.1–5.4.2.3, printed109–112; Figure5.5, printed113."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Soluble sugars were extracted and enzymatically assayed. OD340 was converted by a glucose standard curve to µg sugar/mg DW in Methods, whereas the selected Results summaries use μmol/cm3; the intervening conversion is not independently established here. The 2.0 mL Eppendorf and 2 mL Sarstedt tubes and extraction/assay additions are analytical equipment and reagents, not cultivation vessels or fills.",
+          "locator": "§5.1.2, printed93–96; §5.4.2.1, printed109–110."
+        }
+      ]
+    },
+    {
+      "comparison_id": "comparison-deviation-sucrose-day7",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "glucose-transfer-assay",
+        "modeled-sucrose-uptake"
+      ],
+      "measurement_ids": [
+        "deviation-sucrose-day7"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly compares the sucrose model with experimental top/bottom tissue concentrations and reports the selected σ deviation at day7. This supports an attributed model/data comparison only; it does not establish agreement, equivalence, independent validation, or cultivation-scale comparability. The day6/day7 and assay-unit conversion limits remain unresolved.",
+      "interpretation": "The source reports this timepoint as an exception to its general within-±σ description. No isolated volume effect, manufacturing transfer, new ratio or significance test is asserted.",
+      "evidence": [
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "The predicted sucrose concentrations are described as within ±σ of average top and bottom concentrations together, except on day7 when the prediction is in the range of 1.21 σ. No interval endpoints or signed difference are given.",
+          "locator": "§5.4.2.2 Sucrose concentrations in the medium and PEMs clusters, printed111, final paragraph."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Table5.2 lists a 6 days sampling point, whereas Results and Figure5.5 use day7. The record retains the table schedule and the Results deviation timepoints without resolving or silently retiming them.",
+          "locator": "Table5.2, printed94; §§5.4.2.1–5.4.2.3, printed109–112; Figure5.5, printed113."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Soluble sugars were extracted and enzymatically assayed. OD340 was converted by a glucose standard curve to µg sugar/mg DW in Methods, whereas the selected Results summaries use μmol/cm3; the intervening conversion is not independently established here. The 2.0 mL Eppendorf and 2 mL Sarstedt tubes and extraction/assay additions are analytical equipment and reagents, not cultivation vessels or fills.",
+          "locator": "§5.1.2, printed93–96; §5.4.2.1, printed109–110."
+        }
+      ]
+    },
+    {
+      "comparison_id": "comparison-deviation-fructose-day7",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "glucose-transfer-assay",
+        "modeled-fructose-uptake"
+      ],
+      "measurement_ids": [
+        "deviation-fructose-day7"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly compares the fructose model with experimental top/bottom tissue concentrations and reports the selected σ deviation at day7. This supports an attributed model/data comparison only; it does not establish agreement, equivalence, independent validation, or cultivation-scale comparability. The day6/day7 and assay-unit conversion limits remain unresolved.",
+      "interpretation": "The source reports underestimation within the stated σ magnitude. No isolated volume effect, manufacturing transfer, new ratio or significance test is asserted.",
+      "evidence": [
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "The predicted fructose concentrations are described as within ±σ of mean top and bottom concentrations together except on day7 and day10; predictions are described as a little underestimated, within 1.77 σ and 1.13 σ, respectively. Underestimation is the source interpretation, not a newly calculated negative value.",
+          "locator": "§5.4.2.3 Fructose concentrations in the medium and PEMs clusters, printed112, final sentences."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Table5.2 lists a 6 days sampling point, whereas Results and Figure5.5 use day7. The record retains the table schedule and the Results deviation timepoints without resolving or silently retiming them.",
+          "locator": "Table5.2, printed94; §§5.4.2.1–5.4.2.3, printed109–112; Figure5.5, printed113."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Soluble sugars were extracted and enzymatically assayed. OD340 was converted by a glucose standard curve to µg sugar/mg DW in Methods, whereas the selected Results summaries use μmol/cm3; the intervening conversion is not independently established here. The 2.0 mL Eppendorf and 2 mL Sarstedt tubes and extraction/assay additions are analytical equipment and reagents, not cultivation vessels or fills.",
+          "locator": "§5.1.2, printed93–96; §5.4.2.1, printed109–110."
+        }
+      ]
+    },
+    {
+      "comparison_id": "comparison-deviation-fructose-day10",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "glucose-transfer-assay",
+        "modeled-fructose-uptake"
+      ],
+      "measurement_ids": [
+        "deviation-fructose-day10"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly compares the fructose model with experimental top/bottom tissue concentrations and reports the selected σ deviation at day10. This supports an attributed model/data comparison only; it does not establish agreement, equivalence, independent validation, or cultivation-scale comparability. The day6/day7 and assay-unit conversion limits remain unresolved.",
+      "interpretation": "The source reports underestimation within the stated σ magnitude. No isolated volume effect, manufacturing transfer, new ratio or significance test is asserted.",
+      "evidence": [
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "The predicted fructose concentrations are described as within ±σ of mean top and bottom concentrations together except on day7 and day10; predictions are described as a little underestimated, within 1.77 σ and 1.13 σ, respectively. Underestimation is the source interpretation, not a newly calculated negative value.",
+          "locator": "§5.4.2.3 Fructose concentrations in the medium and PEMs clusters, printed112, final sentences."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Table5.2 lists a 6 days sampling point, whereas Results and Figure5.5 use day7. The record retains the table schedule and the Results deviation timepoints without resolving or silently retiming them.",
+          "locator": "Table5.2, printed94; §§5.4.2.1–5.4.2.3, printed109–112; Figure5.5, printed113."
+        },
+        {
+          "reference": "https://repository.gatech.edu/handle/1853/54886",
+          "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+          "claim": "Soluble sugars were extracted and enzymatically assayed. OD340 was converted by a glucose standard curve to µg sugar/mg DW in Methods, whereas the selected Results summaries use μmol/cm3; the intervening conversion is not independently established here. The 2.0 mL Eppendorf and 2 mL Sarstedt tubes and extraction/assay additions are analytical equipment and reagents, not cultivation vessels or fills.",
+          "locator": "§5.1.2, printed93–96; §5.4.2.1, printed109–110."
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "This record concerns the distinct Chapter 5 experiment/model. Repeated cell-line identity does not imply shared observations with Chapter 3 or Chapter 4, and the record does not claim observed scale transfer.",
+    "No cultivation-medium amount or vessel capacity is reported for the selected contexts. Analytical 2.0 mL/2 mL tubes and preparation/assay additions are excluded from cultivation volumes; model dimensions are not converted to volume.",
+    "Four experimental glucose means retain printed SDs and are typed OBSERVED as calibrated assay summaries. This does not make them raw instrument readings or erase the Methods µg/mg DW versus Results μmol/cm3 conversion caveat.",
+    "Table5.2 lists day6, while Results and Figure5.5 use day7. Each source clock is retained without reconciliation. Initial 0 hr samples were sucrose-grown; glucose-transfer timing is not back-propagated to them.",
+    "Five sampled clusters per schedule time produce paired top/bottom pieces; sample pieces, assay wells and cluster counts do not establish independent vessel n.",
+    "The 0.017 g/day rate is a source-calculated growth calibration linked to 0.015 cm/day and 0.9 g/cm3. Its sugar recipe, mass hydration basis and independent-vessel count are not specified.",
+    "Table5.3 initial cluster glucose is 8.0 μmol/cm3, whereas prose gives predicted initial glucose 9.88 μmol/cm3. Both source statements are retained; the input is not reclassified as an extra prediction.",
+    "Figure 6.1 caption lists initial glucose/fructose/sucrose as 8/4.75/23, conflicting with the Table 5.3 inputs 8.0/23.0/4.75. Its Day 0 panels show a glucose lower extreme of 7.9681 (with 8 also a scale tick), a fructose upper extreme of 23, and a sucrose upper extreme of 4.7497; they support the table’s sugar assignment at different precision, not identical numerical labels. Table 5.3 model-input assignments remain explicit.",
+    "Five σ deviation metrics are source-reported calculations relative to observations. Underestimated fructose is not converted into a signed numeric value, and the single sucrose in-the-range-of magnitude is not expanded into an invented interval.",
+    "Table5.1 recipe concentrations, printed vitamin labels and group totals are retained as source context. No chemical identifier, corrected label, sum or new formulation is inferred.",
+    "Unlabelled Figure5.4 sensitivity bars, Figure5.5 assay points/model curves and Figure6.1 model maps are not digitized. The ±10% sensitivity exercise is model context, not an observed treatment series.",
+    "The institutionally accessible dissertation prints copyright Mamun2015; no redistribution licence was verified. Article2018 licensing does not apply automatically to this dissertation."
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "sucrose-stock-baseline",
+      "reason": "No experimental cultivation-medium amount or nominal vessel capacity is reported for this condition. Stock Petri diameter and analytical tubes are not culture-volume observations."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "glucose-transfer-assay",
+      "reason": "No experimental cultivation-medium amount or nominal vessel capacity is reported for this condition. Stock Petri diameter and analytical tubes are not culture-volume observations."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "growth-calibration",
+      "reason": "No experimental cultivation-medium amount or nominal vessel capacity is reported for this condition. Stock Petri diameter and analytical tubes are not culture-volume observations."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "modeled-glucose-uptake",
+      "reason": "Only model geometry is reported. No source-reported model-domain volume or observed culture fill is selected, and no volume is computed from dimensions."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "modeled-fructose-uptake",
+      "reason": "Only model geometry is reported. No source-reported model-domain volume or observed culture fill is selected, and no volume is computed from dimensions."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "modeled-sucrose-uptake",
+      "reason": "Only model geometry is reported. No source-reported model-domain volume or observed culture fill is selected, and no volume is computed from dimensions."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "modeled-fructose-uptake",
+      "reason": "This condition is referenced by reported model/data deviations, but no exact absolute fructose model-output ordinate is printed for selection here. Table5.3 values are inputs; unlabelled curves and map colour fields are not digitized."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "modeled-sucrose-uptake",
+      "reason": "This condition is referenced by reported model/data deviations, but no exact absolute sucrose model-output ordinate is printed for selection here. Table5.3 values are inputs; unlabelled curves and map colour fields are not digitized."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Methods calibrates sugar content to µg/mg DW while Results reports μmol/cm3; the conversion and model/data top/bottom aggregation are not independently established. Reported literals, SDs and relative metrics are retained without recalculation."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The five comparisons retain explicit source model/data deviations. Independent validation, equivalence, culture-volume causality and observed scale transfer are not established; no additional initial-versus-final or top-versus-bottom comparison is encoded."
+    },
+    {
+      "scope": "media",
+      "condition_id": "growth-calibration",
+      "reason": "The growth-calibration sentence names ½LP solidified medium but does not identify its sugar column or independently repeat a complete calibration-specific recipe."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource metadata or process-equivalence link is available for this source-specific tissue-culture/model context."
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "Chapter 5 studies embryogenic cell line 11:12:04 of Norway spruce (Picea abies), as a sugar-uptake experiment coupled to a nutrient-transport model. This is distinct from the earlier maturation and auto-dispersion experiments, despite repeated species or line labels.",
+      "locator": "Chapter5, printed90–92, especially §5.1.1 Plant materials."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "Stock PEMs were maintained in the dark at 23–25°C in 9 cm Petri plates, subcultured every second week on solidified ½LP proliferation medium supplemented with auxin and cytokinin. Table5.2 distinguishes sucrose-grown initial samples from later glucose-transfer samples.",
+      "locator": "§5.1.1, printed91–92; Table5.2, printed94."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "Table5.1 reports two columns, ½LP medium and glucose-supplemented ½LP medium, both in g/L. The printed group headings are Macro Elements (1.525 g/L), Micro Elements (0.00391 g/L), and Vitamins. In that column order, the exact cell pairs are: KNO3: 0.95 | 0.95; MgSO4 .7H2O: 0.185 | 0.185; KH2PO4: 0.17 | 0.17; CaCl2. 2 H2O: 0.22 | 0.22; Zn-EDTA: 2.36 × 10-3 | 2.36 × 10-3; KI: 3.75 × 10-4 | 3.75 × 10-4; H3BO3: 3.15 × 10-4 | 3.15 × 10-4; MnSO4 .H2O: 8.45 × 10-4 | 8.45 × 10-4; NaMoO4 .2H2O: 1.25 × 10-5 | 1.25 × 10-5; CuSO4. 5 H2O: 1.25 × 10-6 | 1.25 × 10-6; CoCl2. 6 H2O: 1.25 × 10-6 | 1.25 × 10-6; FeSO4 .7 H2O: 6.95 × 10-3 | 6.95 × 10-3; Na-EDTA: 9.3125 × 10-3 | 9.3125 × 10-3; Pyridoxine (B6): 5 × 10-4 | 5 × 10-4; Nicotinic acid (B9): 1 × 10-3 | 1 × 10-3; Thiamin (B3): 2.5 × 10-3 | 2.5 × 10-3; NH4NO3: 0.3 | 0.3; 2,4-Dichlorophenoxyacetic acid: 2.21 × 10-3 | 2.21 × 10-3; BA (6-Benzylaminopurine): 1 × 10-3 | 1 × 10-3; Sucrose: 10 | -; Glucose: - | 5.243; Myoinositol: 0.225 | 0.225. A dash is retained as printed rather than recoded as a measured zero. Vitamin labels and group totals are source-local transcriptions, not independently corrected chemical assignments or recomputed sums.",
+      "locator": "Table5.1, Nutrient concentration in the medium used in the experiment, printed92–93."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "The initial pH of glucose-supplemented ½LP medium was set to 5.8 before autoclaving. The surrounding discussion attributes later acidification mechanisms to cited literature; no new measured post-autoclave pH is selected.",
+      "locator": "§5.4.2.1, printed110, paragraph beginning The initial pH."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "Five PEM clusters were sampled at each Table5.2 time: 0 hr on sucrose, then 12 hr, 24 hr, 3 days, 6 days and 10 days on glucose. Each cluster was divided into paired top and bottom portions, the bottom touching the medium; each fresh portion weighed 200–300 mg. These are cluster and paired tissue samples, not ten independent culture vessels.",
+      "locator": "§5.1.2, printed93–94; Table5.2, printed94."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "Soluble sugars were extracted and enzymatically assayed. OD340 was converted by a glucose standard curve to µg sugar/mg DW in Methods, whereas the selected Results summaries use μmol/cm3; the intervening conversion is not independently established here. The 2.0 mL Eppendorf and 2 mL Sarstedt tubes and extraction/assay additions are analytical equipment and reagents, not cultivation vessels or fills.",
+      "locator": "§5.1.2, printed93–96; §5.4.2.1, printed109–110."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "Before culture inoculation, mean glucose concentrations were 6.23 (SD = 3.92) and 7.11 (SD = 4.21) μmol/cm3 in top and bottom PEM portions. After 10 days they were 7.55 (SD = 4.37) and 5.14 (SD = 5.43) μmol/cm3, respectively. These are experimental assay summaries; Table5.2 assigns the initial samples to sucrose and later samples to glucose.",
+      "locator": "§5.4.2.1 Glucose concentrations in the medium and PEMs clusters, printed109; Table5.2, printed94."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "Eight clusters were cultured in ½LP solidified medium for 11 days to obtain growth rates. The source introduces average growth as a model surface velocity of 0.015 cm/day, corresponding to 0.017 g/day using average cluster density 0.9 g/cm3. These are source-reported calibration correspondences, not independently calculated quantities or three separate growth experiments.",
+      "locator": "§5.3 Model Simulation, printed105."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "The simulation places a hemispherical PEM cluster of diameter 7 mm on a 4 cm square solid-medium domain of depth 0.5 cm. The model assumes an unchanged α-phase fraction during growth and isotropic effective diffusivity. This is modeled geometry; no experimental vessel capacity or cultivation-medium amount is supplied by it.",
+      "locator": "§5.3 Model Simulation, printed104–105."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "The source reports initial and final model-predicted glucose concentrations of 9.88 and 6.68 μmol/cm3. Table5.3 separately gives initial cluster glucose input 8.0 μmol/cm3; this discrepancy is retained. The output sentence says initial and final without independently assigning a numerical final time.",
+      "locator": "§5.4.2.1, printed109–110; Table5.3, printed106."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "The predicted glucose concentrations are described as within ±σ of mean observations except on day0.5 and day7, when they deviate from mean concentrations in top and bottom sections by 1.25 σ and 1.56 σ, respectively. The prose does not allocate either metric to one named tissue part or provide a signed difference.",
+      "locator": "§5.4.2.1, printed109, paragraph beginning The nutritional model predicts."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "The predicted sucrose concentrations are described as within ±σ of average top and bottom concentrations together, except on day7 when the prediction is in the range of 1.21 σ. No interval endpoints or signed difference are given.",
+      "locator": "§5.4.2.2 Sucrose concentrations in the medium and PEMs clusters, printed111, final paragraph."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "The predicted fructose concentrations are described as within ±σ of mean top and bottom concentrations together except on day7 and day10; predictions are described as a little underestimated, within 1.77 σ and 1.13 σ, respectively. Underestimation is the source interpretation, not a newly calculated negative value.",
+      "locator": "§5.4.2.3 Fructose concentrations in the medium and PEMs clusters, printed112, final sentences."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "Table5.2 lists a 6 days sampling point, whereas Results and Figure5.5 use day7. The record retains the table schedule and the Results deviation timepoints without resolving or silently retiming them.",
+      "locator": "Table5.2, printed94; §§5.4.2.1–5.4.2.3, printed109–112; Figure5.5, printed113."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "Table 5.3 lists initial cluster glucose/fructose/sucrose inputs of 8.0/23.0/4.75 μmol/cm3. Figure 6.1 Day 0 panels support that sugar assignment at different precision: the glucose lower extreme is 7.9681 (8 is also a scale tick), fructose upper extreme is 23, and sucrose upper extreme is 4.7497. The caption instead lists 8/4.75/23 in glucose/fructose/sucrose order. The caption conflict remains unresolved; model inputs are retained from Table 5.3.",
+      "locator": "Table5.3, printed106; Figure6.1 panels and caption, printed117."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "The source tests ±10% changes in model parameters and combinations. Figure5.4 contains sensitivity bars, Figure5.5 experimental points and model curves, and Figure6.1 model spatial maps. Their unlabelled ordinates and colour fields are not transcribed as new measurements.",
+      "locator": "§5.4.1, printed106–108 and Figure5.4; Figure5.5, printed113; Figure6.1, printed117."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "The dissertation is institutionally accessible and prints copyright Nazmul Huda Al Mamun 2015. No Creative Commons or other redistribution licence was verified for the dissertation. The original is retained externally; access does not establish a redistribution licence.",
+      "locator": "Title/copyright pages, physical1–2; Georgia Tech repository metadata for handle1853/54886."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "Table5.3 glucose column reports model parameters and initial conditions: D_AM (medium diffusivity): 3.47 x 10-5 cm2/s; D_Aα,eff (effective cluster diffusivity): 0.579 x 10-5 cm2/s; φ_max: 1.39 x 10-6 μmol/cm2-s; K_m: 0.01 μmol/cm3; r_0: 25 x 10-4 cm; ε_α: 0.9; K (initial cluster): 8.0 μmol/cm3; K_M (initial medium): 29.1 μmol/cm3. These are inputs, not predicted endpoint observations.",
+      "locator": "Table5.3 Values of model parameters and initial conditions, printed106; glucose column."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "Table5.3 fructose column reports model parameters and initial conditions: D_AM (medium diffusivity): 0.231 x 10-5 cm2/s; D_Aα,eff (effective cluster diffusivity): 0.231 x 10-5 cm2/s; φ_max: 0.116 x 10-7 μmol/cm2-s; K_m: 0.01 μmol/cm3; r_0: 25 x 10-4 cm; ε_α: 0.9; K (initial cluster): 23.0 μmol/cm3; K_M (initial medium): 0 μmol/cm3. These are inputs, not predicted endpoint observations.",
+      "locator": "Table5.3 Values of model parameters and initial conditions, printed106; fructose column."
+    },
+    {
+      "reference": "https://repository.gatech.edu/handle/1853/54886",
+      "title": "Al Mamun, N. H. (2015). The effect of dispersion on plant embryo development. PhD dissertation, Georgia Institute of Technology.",
+      "claim": "Table5.3 sucrose column reports model parameters and initial conditions: D_AM (medium diffusivity): 1.157 x 10-5 cm2/s; D_Aα,eff (effective cluster diffusivity): 0.174 x 10-5 cm2/s; φ_max: 0.116 x 10-7 μmol/cm2-s; K_m: 0.001 μmol/cm3; r_0: 25 x 10-4 cm; ε_α: 0.9; K (initial cluster): 4.75 μmol/cm3; K_M (initial medium): 0 μmol/cm3. These are inputs, not predicted endpoint observations.",
+      "locator": "Table5.3 Values of model parameters and initial conditions, printed106; sucrose column."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-15T20:57:12Z",
+      "curator": "codex-scaleup-oa-researcher",
+      "action": "CREATE",
+      "summary": "Curate Mamun 2015 Norway spruce 11:12:04 nutrient distribution context",
+      "history_file": "history/records/picea-abies-11-12-04-mamun2015-nutrient-distribution-scale-context/2026-12-15T205712Z-codex-scaleup-oa-researcher-85e5f2.yaml"
+    },
+    {
+      "timestamp": "2026-12-30T19:28:49Z",
+      "curator": "codex-scaleup-researcher",
+      "action": "EDIT",
+      "summary": "Restore spaces between curator words and numerals (issue 184).",
+      "history_file": "history/records/picea-abies-11-12-04-mamun2015-nutrient-distribution-scale-context/2026-12-30T192849Z-codex-scaleup-researcher-eed141.yaml"
+    }
+  ]
+}

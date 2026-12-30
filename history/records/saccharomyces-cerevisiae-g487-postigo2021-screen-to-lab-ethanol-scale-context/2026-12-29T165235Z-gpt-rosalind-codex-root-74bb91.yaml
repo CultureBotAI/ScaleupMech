@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-g487-postigo2021-screen-to-lab-ethanol-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-g487-postigo2021-screen-to-lab-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T165235Z-gpt-rosalind-codex-root-74bb91",
+    "timestamp": "2026-12-29T16:52:35Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete G 487 laboratory brewing evidence",
+      "details": "Read Postigo2021 main article and all 37 Table S1 positions for G 487. Preserve 39 numerical outcomes, fifteen supplementary non-detections, four complete cultivation-volume objects and the original ethanol core. Keep VDK upper bound, quantified SO2 and melatonin, rounded aldehyde/cetone total, unresolved volatile aggregation, calibrated Q1/Q2, assay preparation, local statistics and sensory/PCA limitations. Independent scientific review: 20261229T164855Z-g487-postigo2021-complete-independent."
+    }
+  ]
+}

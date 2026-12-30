@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/chlorella-vulgaris-agf002-heterotrophic-scale-transfer.yaml",
+    "slug": "chlorella-vulgaris-agf002-heterotrophic-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T013531Z-codex-discover-yeast-fungal-3dd85e",
+    "timestamp": "2026-12-13T01:35:31Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate AGF002 industrial heterotrophic scale transfer",
+      "details": "Read Barros et al. 2019 primary methods, Figure 4A and Table 2; preserve unclassified reactor-volume labels, eight reported mean/maximum rate quantities, and means-only statistical comparisons. Exclude the later outdoor autotrophic stage."
+    }
+  ]
+}

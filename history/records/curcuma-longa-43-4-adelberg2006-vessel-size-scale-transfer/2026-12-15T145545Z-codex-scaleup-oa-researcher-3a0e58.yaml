@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/curcuma-longa-43-4-adelberg2006-vessel-size-scale-transfer.yaml",
+    "slug": "curcuma-longa-43-4-adelberg2006-vessel-size-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-15T145545Z-codex-scaleup-oa-researcher-3a0e58",
+    "timestamp": "2026-12-15T14:55:45Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-oa-researcher",
+        "model": "gpt-rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Curcuma longa accession 43-4 cultivation-scale evidence",
+      "details": "Preserve 26 source-reported quantities, 20 measurements and ten vessel-size comparisons for accession 43-4. Retain four reported differences, six shared-letter statements without equivalence, medium and material limits, and the pre-target authority clarification. Add only native CREATE history."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/celosia-argentea-ramlall2025-bioreactor-scale-context.yaml",
+    "slug": "celosia-argentea-ramlall2025-bioreactor-scale-context"
+  },
+  "session": {
+    "id": "2026-12-16T053739Z-codex-scaleup-oa-researcher-1c39ca",
+    "timestamp": "2026-12-16T05:37:39Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-oa-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "AUDIT",
+      "outcome": "changed",
+      "summary": "Clarify Ramlall2025 CREATE study-name attribution",
+      "details": "Clarify CREATE event 2026-12-16T051436Z-codex-scaleup-oa-researcher-bee93e, history/records/celosia-argentea-ramlall2025-bioreactor-scale-context/2026-12-16T051436Z-codex-scaleup-oa-researcher-bee93e.yaml /events/0/details. That CREATE added L. after the study name and called it source-reported. Ramlall et al. (2025), DOI10.1002/elsc.70038, reports Celosia argentea in its title/abstract and C. argentea with voucher18283 in p.3 section2.1. Celosia argentea Linn appears in p.16 reference57, the title of a different cited study; it does not establish a source-reported authority for this study material. The native organism.reported_name remains Celosia argentea and strain_label remains not reported. No nomenclatural authority is assigned here. All scientific fields, the original CREATE sidecar and its inline event remain unchanged; this AUDIT clarifies provenance only."
+    }
+  ]
+}

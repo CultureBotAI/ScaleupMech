@@ -1,0 +1,735 @@
+{
+  "id": "ScaleupMech:bacillus-subtilis-bs20-antifungal-scale-transfer",
+  "name": "Bacillus subtilis BS20 antifungal activity across 1-L and 10-L working-volume cultures",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Observed BS20 cultures at 1-L working volume and three 10-L working-volume scale-up criteria yield source-reported antifungal activities of 57, 65, 55 and 47 mm for control, constant Vtip, constant P/V and constant Re, respectively. These are direct reported assay responses. The equation-versus-result unit discrepancy, conflicting biomass summaries and source-computed hydrodynamic inconsistencies remain explicit.",
+  "organism": {
+    "reported_name": "Bacillus subtilis",
+    "strain_label": "BS20",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+        "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+        "claim": "The study uses Bacillus subtilis BS20 obtained from the Discipline of Microbiology, University of KwaZulu-Natal, Durban, South Africa. The same reported strain is used in the 1-L working-volume control and three 10-L scale-up criteria. No independent strain-collection accession or taxonomy mapping is assigned.",
+        "locator": "Materials and methods: Microorganisms and inoculum preparation; Effects of scaling up on process performance; Tables 5 and 6",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Cultivation-scale evaluation of antifungal activity in BS20 fermentation material. The source compares one 1-L working-volume control with three 10-L cultures using named scale-up criteria. Compound identity, concentration and crop efficacy are not established by the inhibition assay. The separate optimization and nanoparticle arms are excluded from the structured comparison.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+        "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+        "claim": "The study uses Bacillus subtilis BS20 obtained from the Discipline of Microbiology, University of KwaZulu-Natal, Durban, South Africa. The same reported strain is used in the 1-L working-volume control and three 10-L scale-up criteria. No independent strain-collection accession or taxonomy mapping is assigned.",
+        "locator": "Materials and methods: Microorganisms and inoculum preparation; Effects of scaling up on process performance; Tables 5 and 6",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+        "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+        "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+        "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+        "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+        "claim": "Table 6 reports antifungal activity in mm: 57 for the 1-L control, 65 for the 10-L constant Vtip condition, 55 for constant P/V and 47 for constant Re. The Results prose directly compares the same four cultures and repeats these activities. Table 6 gives no numerical uncertainty, replicate count or sample-specific timestamp for these four literals.",
+        "locator": "Table 6, Antifungal activity (mm) row; Results: Effects of scaling up on process performance and the three criterion-specific subsections; PDF pp. 1714–1716",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+        "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+        "claim": "Fermentation conditions specifies centrifuged broth supernatant for activity testing; the analytical assay describes cell-free supernatant from each run added to molten PDA at 1:10 v/v, followed by fungal-plug inoculation and 3 days at 30 °C. The target is Rhizoctonia solani. Outcomes are reported as mm zone of inhibition, but Equation 2 defines ZI as a percentage using (GTP − GCP)/GTP × 100, with GCP control-plate growth and GTP test-plate growth in mm. The dimensional/normalization relationship between that equation and the mm results is unresolved. The source also gives different centrifugation settings in the cultivation and analytical descriptions.",
+        "locator": "Materials and methods: Modeling and optimization; Fermentation conditions; Analytical methods: Antifungal activity and Equation 2; PDF pp. 1709–1710",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+        "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+        "claim": "The small-volume optimization and nanoparticle arms are distinct from the selected 1-L/10-L scale-up comparison. Process validation distinguishes predicted 67 mm from experimentally observed 68 mm and a 60-mm control; it also describes an 18-h maximum within the 24-h optimized process. These observations and nanoparticle responses are not assigned to the 1-L control or to the 10-L scale-up cultures.",
+        "locator": "Materials and methods: Modeling and optimization; Nanoparticle supplementation set up; Results: Process validation and Effect of nanoparticle supplementation; Figure 2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "control-1l",
+      "name": "Control: 1-L working volume in 2-L bioreactor",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual batch cultivation at source-reported 41 °C for 24 h with 10% v/v seed culture and anaerobic conditions. Table 5 gives 120 rpm (2 rps) for this condition. The general Fermentation conditions paragraph gives 120 rpm before the criterion-specific Table 5 settings; the latter are preserved in their individual experimental scope. The selected activity is the Table 6 scale-up result, not the separate small-volume optimization or nanoparticle result.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2,
+            "unit": "L",
+            "basis": "Source bioreactor size explicitly distinguished from its working volume in the Fermentation conditions paragraph.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+                "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+                "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+                "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "1",
+            "qualifier": "REPORTED",
+            "value": 1,
+            "unit": "L",
+            "basis": "Explicit source-reported working volume. The source gives 10 L for both vessel label and working volume at the larger scale; no alternative fill fraction, volume correction or inoculum sum is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+                "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+                "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+                "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Luria Bertani medium: 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. The selected scale-up methods do not specify nanoparticle supplementation; the separate nanoparticle-screening outcomes are not attributed to these cultures.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+            "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "The small-volume optimization and nanoparticle arms are distinct from the selected 1-L/10-L scale-up comparison. Process validation distinguishes predicted 67 mm from experimentally observed 68 mm and a 60-mm control; it also describes an 18-h maximum within the 24-h optimized process. These observations and nanoparticle responses are not assigned to the 1-L control or to the 10-L scale-up cultures.",
+            "locator": "Materials and methods: Modeling and optimization; Nanoparticle supplementation set up; Results: Process validation and Effect of nanoparticle supplementation; Figure 2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "The study uses Bacillus subtilis BS20 obtained from the Discipline of Microbiology, University of KwaZulu-Natal, Durban, South Africa. The same reported strain is used in the 1-L working-volume control and three 10-L scale-up criteria. No independent strain-collection accession or taxonomy mapping is assigned.",
+          "locator": "Materials and methods: Microorganisms and inoculum preparation; Effects of scaling up on process performance; Tables 5 and 6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+          "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Table 5 lists the 1-L control and the 10-L constant Vtip, constant P/V and constant Re conditions, in that order: agitation 120/2, 93/1.55, 88/1.47 and 71/1.18 rpm/rps; tip speed 0.34, 0.34, 0.32 and 0.26 m/s; Re 4.5 × 10–4, 5.9 × 10–4, 5.6 × 10–4 and 4.5 × 10–4. The scale-up Methods describes the hydrodynamic quantities as computed from formulas. The criterion labels and unusual reported values are retained without recalculation or independent engineering validation.",
+          "locator": "Materials and methods: Scale up parameter determination; Table 5, column labels and n, tip-speed and Re rows; PDF p. 1714",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Table 6 reports antifungal activity in mm: 57 for the 1-L control, 65 for the 10-L constant Vtip condition, 55 for constant P/V and 47 for constant Re. The Results prose directly compares the same four cultures and repeats these activities. Table 6 gives no numerical uncertainty, replicate count or sample-specific timestamp for these four literals.",
+          "locator": "Table 6, Antifungal activity (mm) row; Results: Effects of scaling up on process performance and the three criterion-specific subsections; PDF pp. 1714–1716",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "vtip-10l",
+      "name": "10-L working-volume culture, source-labelled constant Vtip",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual batch cultivation at source-reported 41 °C for 24 h with 10% v/v seed culture and anaerobic conditions. Table 5 gives 93 rpm (1.55 rps) for this condition. The general Fermentation conditions paragraph gives 120 rpm before the criterion-specific Table 5 settings; the latter are preserved in their individual experimental scope. The selected activity is the Table 6 scale-up result, not the separate small-volume optimization or nanoparticle result.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "10",
+            "qualifier": "REPORTED",
+            "value": 10,
+            "unit": "L",
+            "basis": "Source bioreactor size explicitly distinguished from its working volume in the Fermentation conditions paragraph.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+                "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+                "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+                "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "10",
+            "qualifier": "REPORTED",
+            "value": 10,
+            "unit": "L",
+            "basis": "Explicit source-reported working volume. The source gives 10 L for both vessel label and working volume at the larger scale; no alternative fill fraction, volume correction or inoculum sum is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+                "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+                "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+                "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Luria Bertani medium: 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. The selected scale-up methods do not specify nanoparticle supplementation; the separate nanoparticle-screening outcomes are not attributed to these cultures.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+            "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "The small-volume optimization and nanoparticle arms are distinct from the selected 1-L/10-L scale-up comparison. Process validation distinguishes predicted 67 mm from experimentally observed 68 mm and a 60-mm control; it also describes an 18-h maximum within the 24-h optimized process. These observations and nanoparticle responses are not assigned to the 1-L control or to the 10-L scale-up cultures.",
+            "locator": "Materials and methods: Modeling and optimization; Nanoparticle supplementation set up; Results: Process validation and Effect of nanoparticle supplementation; Figure 2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "The study uses Bacillus subtilis BS20 obtained from the Discipline of Microbiology, University of KwaZulu-Natal, Durban, South Africa. The same reported strain is used in the 1-L working-volume control and three 10-L scale-up criteria. No independent strain-collection accession or taxonomy mapping is assigned.",
+          "locator": "Materials and methods: Microorganisms and inoculum preparation; Effects of scaling up on process performance; Tables 5 and 6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+          "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Table 5 lists the 1-L control and the 10-L constant Vtip, constant P/V and constant Re conditions, in that order: agitation 120/2, 93/1.55, 88/1.47 and 71/1.18 rpm/rps; tip speed 0.34, 0.34, 0.32 and 0.26 m/s; Re 4.5 × 10–4, 5.9 × 10–4, 5.6 × 10–4 and 4.5 × 10–4. The scale-up Methods describes the hydrodynamic quantities as computed from formulas. The criterion labels and unusual reported values are retained without recalculation or independent engineering validation.",
+          "locator": "Materials and methods: Scale up parameter determination; Table 5, column labels and n, tip-speed and Re rows; PDF p. 1714",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Table 6 reports antifungal activity in mm: 57 for the 1-L control, 65 for the 10-L constant Vtip condition, 55 for constant P/V and 47 for constant Re. The Results prose directly compares the same four cultures and repeats these activities. Table 6 gives no numerical uncertainty, replicate count or sample-specific timestamp for these four literals.",
+          "locator": "Table 6, Antifungal activity (mm) row; Results: Effects of scaling up on process performance and the three criterion-specific subsections; PDF pp. 1714–1716",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "pv-10l",
+      "name": "10-L working-volume culture, source-labelled constant P/V",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual batch cultivation at source-reported 41 °C for 24 h with 10% v/v seed culture and anaerobic conditions. Table 5 gives 88 rpm (1.47 rps) for this condition. The general Fermentation conditions paragraph gives 120 rpm before the criterion-specific Table 5 settings; the latter are preserved in their individual experimental scope. The selected activity is the Table 6 scale-up result, not the separate small-volume optimization or nanoparticle result.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "10",
+            "qualifier": "REPORTED",
+            "value": 10,
+            "unit": "L",
+            "basis": "Source bioreactor size explicitly distinguished from its working volume in the Fermentation conditions paragraph.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+                "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+                "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+                "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "10",
+            "qualifier": "REPORTED",
+            "value": 10,
+            "unit": "L",
+            "basis": "Explicit source-reported working volume. The source gives 10 L for both vessel label and working volume at the larger scale; no alternative fill fraction, volume correction or inoculum sum is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+                "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+                "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+                "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Luria Bertani medium: 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. The selected scale-up methods do not specify nanoparticle supplementation; the separate nanoparticle-screening outcomes are not attributed to these cultures.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+            "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "The small-volume optimization and nanoparticle arms are distinct from the selected 1-L/10-L scale-up comparison. Process validation distinguishes predicted 67 mm from experimentally observed 68 mm and a 60-mm control; it also describes an 18-h maximum within the 24-h optimized process. These observations and nanoparticle responses are not assigned to the 1-L control or to the 10-L scale-up cultures.",
+            "locator": "Materials and methods: Modeling and optimization; Nanoparticle supplementation set up; Results: Process validation and Effect of nanoparticle supplementation; Figure 2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "The study uses Bacillus subtilis BS20 obtained from the Discipline of Microbiology, University of KwaZulu-Natal, Durban, South Africa. The same reported strain is used in the 1-L working-volume control and three 10-L scale-up criteria. No independent strain-collection accession or taxonomy mapping is assigned.",
+          "locator": "Materials and methods: Microorganisms and inoculum preparation; Effects of scaling up on process performance; Tables 5 and 6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+          "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Table 5 lists the 1-L control and the 10-L constant Vtip, constant P/V and constant Re conditions, in that order: agitation 120/2, 93/1.55, 88/1.47 and 71/1.18 rpm/rps; tip speed 0.34, 0.34, 0.32 and 0.26 m/s; Re 4.5 × 10–4, 5.9 × 10–4, 5.6 × 10–4 and 4.5 × 10–4. The scale-up Methods describes the hydrodynamic quantities as computed from formulas. The criterion labels and unusual reported values are retained without recalculation or independent engineering validation.",
+          "locator": "Materials and methods: Scale up parameter determination; Table 5, column labels and n, tip-speed and Re rows; PDF p. 1714",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Table 6 reports antifungal activity in mm: 57 for the 1-L control, 65 for the 10-L constant Vtip condition, 55 for constant P/V and 47 for constant Re. The Results prose directly compares the same four cultures and repeats these activities. Table 6 gives no numerical uncertainty, replicate count or sample-specific timestamp for these four literals.",
+          "locator": "Table 6, Antifungal activity (mm) row; Results: Effects of scaling up on process performance and the three criterion-specific subsections; PDF pp. 1714–1716",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "re-10l",
+      "name": "10-L working-volume culture, source-labelled constant Re",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual batch cultivation at source-reported 41 °C for 24 h with 10% v/v seed culture and anaerobic conditions. Table 5 gives 71 rpm (1.18 rps) for this condition. The general Fermentation conditions paragraph gives 120 rpm before the criterion-specific Table 5 settings; the latter are preserved in their individual experimental scope. The selected activity is the Table 6 scale-up result, not the separate small-volume optimization or nanoparticle result.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "10",
+            "qualifier": "REPORTED",
+            "value": 10,
+            "unit": "L",
+            "basis": "Source bioreactor size explicitly distinguished from its working volume in the Fermentation conditions paragraph.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+                "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+                "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+                "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "10",
+            "qualifier": "REPORTED",
+            "value": 10,
+            "unit": "L",
+            "basis": "Explicit source-reported working volume. The source gives 10 L for both vessel label and working volume at the larger scale; no alternative fill fraction, volume correction or inoculum sum is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+                "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+                "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+                "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Luria Bertani medium: 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. The selected scale-up methods do not specify nanoparticle supplementation; the separate nanoparticle-screening outcomes are not attributed to these cultures.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+            "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "The small-volume optimization and nanoparticle arms are distinct from the selected 1-L/10-L scale-up comparison. Process validation distinguishes predicted 67 mm from experimentally observed 68 mm and a 60-mm control; it also describes an 18-h maximum within the 24-h optimized process. These observations and nanoparticle responses are not assigned to the 1-L control or to the 10-L scale-up cultures.",
+            "locator": "Materials and methods: Modeling and optimization; Nanoparticle supplementation set up; Results: Process validation and Effect of nanoparticle supplementation; Figure 2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "The study uses Bacillus subtilis BS20 obtained from the Discipline of Microbiology, University of KwaZulu-Natal, Durban, South Africa. The same reported strain is used in the 1-L working-volume control and three 10-L scale-up criteria. No independent strain-collection accession or taxonomy mapping is assigned.",
+          "locator": "Materials and methods: Microorganisms and inoculum preparation; Effects of scaling up on process performance; Tables 5 and 6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+          "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Table 5 lists the 1-L control and the 10-L constant Vtip, constant P/V and constant Re conditions, in that order: agitation 120/2, 93/1.55, 88/1.47 and 71/1.18 rpm/rps; tip speed 0.34, 0.34, 0.32 and 0.26 m/s; Re 4.5 × 10–4, 5.9 × 10–4, 5.6 × 10–4 and 4.5 × 10–4. The scale-up Methods describes the hydrodynamic quantities as computed from formulas. The criterion labels and unusual reported values are retained without recalculation or independent engineering validation.",
+          "locator": "Materials and methods: Scale up parameter determination; Table 5, column labels and n, tip-speed and Re rows; PDF p. 1714",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Table 6 reports antifungal activity in mm: 57 for the 1-L control, 65 for the 10-L constant Vtip condition, 55 for constant P/V and 47 for constant Re. The Results prose directly compares the same four cultures and repeats these activities. Table 6 gives no numerical uncertainty, replicate count or sample-specific timestamp for these four literals.",
+          "locator": "Table 6, Antifungal activity (mm) row; Results: Effects of scaling up on process performance and the three criterion-specific subsections; PDF pp. 1714–1716",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "control-1l-antifungal-activity",
+      "condition_id": "control-1l",
+      "endpoint": "OTHER",
+      "name": "Source-reported antifungal activity",
+      "quantity": {
+        "reported_value": "57",
+        "qualifier": "REPORTED",
+        "value": 57,
+        "unit": "mm",
+        "basis": "Source-labelled antifungal activity/zone of inhibition against Rhizoctonia solani, from fermentation-supernatant testing in PDA. It is an assay response, not antifungal-compound mass concentration, purity, production rate or a demonstrated crop-protection effect. The source equation defines ZI in percent, whereas Table 6 and the Results use mm; the normalization and geometric interpretation remain unresolved and the reported unit is not converted.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "Table 6 reports antifungal activity in mm: 57 for the 1-L control, 65 for the 10-L constant Vtip condition, 55 for constant P/V and 47 for constant Re. The Results prose directly compares the same four cultures and repeats these activities. Table 6 gives no numerical uncertainty, replicate count or sample-specific timestamp for these four literals.",
+            "locator": "Table 6, Antifungal activity (mm) row; Results: Effects of scaling up on process performance and the three criterion-specific subsections; PDF pp. 1714–1716",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "Fermentation conditions specifies centrifuged broth supernatant for activity testing; the analytical assay describes cell-free supernatant from each run added to molten PDA at 1:10 v/v, followed by fungal-plug inoculation and 3 days at 30 °C. The target is Rhizoctonia solani. Outcomes are reported as mm zone of inhibition, but Equation 2 defines ZI as a percentage using (GTP − GCP)/GTP × 100, with GCP control-plate growth and GTP test-plate growth in mm. The dimensional/normalization relationship between that equation and the mm results is unresolved. The source also gives different centrifugation settings in the cultivation and analytical descriptions.",
+            "locator": "Materials and methods: Modeling and optimization; Fermentation conditions; Analytical methods: Antifungal activity and Equation 2; PDF pp. 1709–1710",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 6 scale-up performance summary for a cultivation described as 24 h. The table does not independently identify the sampling instant or provide numerical uncertainty/replication for this literal. The subsequent fungal assay incubates for 3 days at 30 °C; that assay duration is separate from producer cultivation time. No graphical uncertainty or biological-versus-technical replicate structure is reconstructed."
+    },
+    {
+      "measurement_id": "vtip-10l-antifungal-activity",
+      "condition_id": "vtip-10l",
+      "endpoint": "OTHER",
+      "name": "Source-reported antifungal activity",
+      "quantity": {
+        "reported_value": "65",
+        "qualifier": "REPORTED",
+        "value": 65,
+        "unit": "mm",
+        "basis": "Source-labelled antifungal activity/zone of inhibition against Rhizoctonia solani, from fermentation-supernatant testing in PDA. It is an assay response, not antifungal-compound mass concentration, purity, production rate or a demonstrated crop-protection effect. The source equation defines ZI in percent, whereas Table 6 and the Results use mm; the normalization and geometric interpretation remain unresolved and the reported unit is not converted.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "Table 6 reports antifungal activity in mm: 57 for the 1-L control, 65 for the 10-L constant Vtip condition, 55 for constant P/V and 47 for constant Re. The Results prose directly compares the same four cultures and repeats these activities. Table 6 gives no numerical uncertainty, replicate count or sample-specific timestamp for these four literals.",
+            "locator": "Table 6, Antifungal activity (mm) row; Results: Effects of scaling up on process performance and the three criterion-specific subsections; PDF pp. 1714–1716",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "Fermentation conditions specifies centrifuged broth supernatant for activity testing; the analytical assay describes cell-free supernatant from each run added to molten PDA at 1:10 v/v, followed by fungal-plug inoculation and 3 days at 30 °C. The target is Rhizoctonia solani. Outcomes are reported as mm zone of inhibition, but Equation 2 defines ZI as a percentage using (GTP − GCP)/GTP × 100, with GCP control-plate growth and GTP test-plate growth in mm. The dimensional/normalization relationship between that equation and the mm results is unresolved. The source also gives different centrifugation settings in the cultivation and analytical descriptions.",
+            "locator": "Materials and methods: Modeling and optimization; Fermentation conditions; Analytical methods: Antifungal activity and Equation 2; PDF pp. 1709–1710",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 6 scale-up performance summary for a cultivation described as 24 h. The table does not independently identify the sampling instant or provide numerical uncertainty/replication for this literal. The subsequent fungal assay incubates for 3 days at 30 °C; that assay duration is separate from producer cultivation time. No graphical uncertainty or biological-versus-technical replicate structure is reconstructed."
+    },
+    {
+      "measurement_id": "pv-10l-antifungal-activity",
+      "condition_id": "pv-10l",
+      "endpoint": "OTHER",
+      "name": "Source-reported antifungal activity",
+      "quantity": {
+        "reported_value": "55",
+        "qualifier": "REPORTED",
+        "value": 55,
+        "unit": "mm",
+        "basis": "Source-labelled antifungal activity/zone of inhibition against Rhizoctonia solani, from fermentation-supernatant testing in PDA. It is an assay response, not antifungal-compound mass concentration, purity, production rate or a demonstrated crop-protection effect. The source equation defines ZI in percent, whereas Table 6 and the Results use mm; the normalization and geometric interpretation remain unresolved and the reported unit is not converted.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "Table 6 reports antifungal activity in mm: 57 for the 1-L control, 65 for the 10-L constant Vtip condition, 55 for constant P/V and 47 for constant Re. The Results prose directly compares the same four cultures and repeats these activities. Table 6 gives no numerical uncertainty, replicate count or sample-specific timestamp for these four literals.",
+            "locator": "Table 6, Antifungal activity (mm) row; Results: Effects of scaling up on process performance and the three criterion-specific subsections; PDF pp. 1714–1716",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "Fermentation conditions specifies centrifuged broth supernatant for activity testing; the analytical assay describes cell-free supernatant from each run added to molten PDA at 1:10 v/v, followed by fungal-plug inoculation and 3 days at 30 °C. The target is Rhizoctonia solani. Outcomes are reported as mm zone of inhibition, but Equation 2 defines ZI as a percentage using (GTP − GCP)/GTP × 100, with GCP control-plate growth and GTP test-plate growth in mm. The dimensional/normalization relationship between that equation and the mm results is unresolved. The source also gives different centrifugation settings in the cultivation and analytical descriptions.",
+            "locator": "Materials and methods: Modeling and optimization; Fermentation conditions; Analytical methods: Antifungal activity and Equation 2; PDF pp. 1709–1710",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 6 scale-up performance summary for a cultivation described as 24 h. The table does not independently identify the sampling instant or provide numerical uncertainty/replication for this literal. The subsequent fungal assay incubates for 3 days at 30 °C; that assay duration is separate from producer cultivation time. No graphical uncertainty or biological-versus-technical replicate structure is reconstructed."
+    },
+    {
+      "measurement_id": "re-10l-antifungal-activity",
+      "condition_id": "re-10l",
+      "endpoint": "OTHER",
+      "name": "Source-reported antifungal activity",
+      "quantity": {
+        "reported_value": "47",
+        "qualifier": "REPORTED",
+        "value": 47,
+        "unit": "mm",
+        "basis": "Source-labelled antifungal activity/zone of inhibition against Rhizoctonia solani, from fermentation-supernatant testing in PDA. It is an assay response, not antifungal-compound mass concentration, purity, production rate or a demonstrated crop-protection effect. The source equation defines ZI in percent, whereas Table 6 and the Results use mm; the normalization and geometric interpretation remain unresolved and the reported unit is not converted.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "Table 6 reports antifungal activity in mm: 57 for the 1-L control, 65 for the 10-L constant Vtip condition, 55 for constant P/V and 47 for constant Re. The Results prose directly compares the same four cultures and repeats these activities. Table 6 gives no numerical uncertainty, replicate count or sample-specific timestamp for these four literals.",
+            "locator": "Table 6, Antifungal activity (mm) row; Results: Effects of scaling up on process performance and the three criterion-specific subsections; PDF pp. 1714–1716",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+            "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+            "claim": "Fermentation conditions specifies centrifuged broth supernatant for activity testing; the analytical assay describes cell-free supernatant from each run added to molten PDA at 1:10 v/v, followed by fungal-plug inoculation and 3 days at 30 °C. The target is Rhizoctonia solani. Outcomes are reported as mm zone of inhibition, but Equation 2 defines ZI as a percentage using (GTP − GCP)/GTP × 100, with GCP control-plate growth and GTP test-plate growth in mm. The dimensional/normalization relationship between that equation and the mm results is unresolved. The source also gives different centrifugation settings in the cultivation and analytical descriptions.",
+            "locator": "Materials and methods: Modeling and optimization; Fermentation conditions; Analytical methods: Antifungal activity and Equation 2; PDF pp. 1709–1710",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 6 scale-up performance summary for a cultivation described as 24 h. The table does not independently identify the sampling instant or provide numerical uncertainty/replication for this literal. The subsequent fungal assay incubates for 3 days at 30 °C; that assay duration is separate from producer cultivation time. No graphical uncertainty or biological-versus-technical replicate structure is reconstructed."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "observed-antifungal-scale-criteria",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "control-1l",
+        "vtip-10l",
+        "pv-10l",
+        "re-10l"
+      ],
+      "measurement_ids": [
+        "control-1l-antifungal-activity",
+        "vtip-10l-antifungal-activity",
+        "pv-10l-antifungal-activity",
+        "re-10l-antifungal-activity"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly compares the same reported BS20 strain across the 1-L control and three 10-L scale-up cultures in Table 6 and the adjacent Results, using the common LB/glucose cultivation and supernatant/PDA assay framework. Reactor geometry and criterion-dependent agitation differ; Table 6 does not provide replicate-level results or an exact common sample timestamp. The mm-versus-percent assay definition remains unresolved. This supports the authors reported cultivation-scale comparison, not an independently verified normalized potency, statistical equivalence or isolated scale-only effect.",
+      "interpretation": "The source reports 65 mm for constant Vtip, 57 mm for the 1-L control, 55 mm for constant P/V and 47 mm for constant Re. These absolute reported observations are retained without calculating new ratios or reconciling the paper’s inconsistent fold-change/percentage statements. No biomass concentration, specific antifungal molecule or crop efficacy is inferred from them.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+          "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Table 5 lists the 1-L control and the 10-L constant Vtip, constant P/V and constant Re conditions, in that order: agitation 120/2, 93/1.55, 88/1.47 and 71/1.18 rpm/rps; tip speed 0.34, 0.34, 0.32 and 0.26 m/s; Re 4.5 × 10–4, 5.9 × 10–4, 5.6 × 10–4 and 4.5 × 10–4. The scale-up Methods describes the hydrodynamic quantities as computed from formulas. The criterion labels and unusual reported values are retained without recalculation or independent engineering validation.",
+          "locator": "Materials and methods: Scale up parameter determination; Table 5, column labels and n, tip-speed and Re rows; PDF p. 1714",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Table 6 reports antifungal activity in mm: 57 for the 1-L control, 65 for the 10-L constant Vtip condition, 55 for constant P/V and 47 for constant Re. The Results prose directly compares the same four cultures and repeats these activities. Table 6 gives no numerical uncertainty, replicate count or sample-specific timestamp for these four literals.",
+          "locator": "Table 6, Antifungal activity (mm) row; Results: Effects of scaling up on process performance and the three criterion-specific subsections; PDF pp. 1714–1716",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Fermentation conditions specifies centrifuged broth supernatant for activity testing; the analytical assay describes cell-free supernatant from each run added to molten PDA at 1:10 v/v, followed by fungal-plug inoculation and 3 days at 30 °C. The target is Rhizoctonia solani. Outcomes are reported as mm zone of inhibition, but Equation 2 defines ZI as a percentage using (GTP − GCP)/GTP × 100, with GCP control-plate growth and GTP test-plate growth in mm. The dimensional/normalization relationship between that equation and the mm results is unresolved. The source also gives different centrifugation settings in the cultivation and analytical descriptions.",
+          "locator": "Materials and methods: Modeling and optimization; Fermentation conditions; Analytical methods: Antifungal activity and Equation 2; PDF pp. 1709–1710",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+          "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+          "claim": "Table 5 reports P values 0.0156, 0.32, 0.0156 and 0.32 W; P/VL values 15.62, 160, 7.8 and 160 W/m3; circulation times 4.4, 5.2, 5.5 and 6.9 s; turbulence scale λ values 17.5, 15.6, 16.3 and 19.2 m; and γ values 20, 15.5, 14.7 and 11.8 1/s, in control/Vtip/P/V/Re column order. The prose assigns 11.8 to constant P/V even though the table assigns it to Re. The record does not repair the units, reconcile criterion labels with numerical constancy or recompute these contextual engineering values.",
+          "locator": "Table 5; Results: Scaling up based on constant Vtip and Scaling up based on constant power consumption P/V; PDF pp. 1714–1716",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The source names Bacillus subtilis BS20 without a verified strain-collection accession in the selected study. The reported label is preserved without an inferred taxonomy mapping.",
+    "The source explicitly reports a 2-L vessel with 1-L working volume and a 10-L vessel with 10-L working volume. Both larger-scale entries are retained without correcting the fill volume or computing an absolute inoculum amount from 10% v/v.",
+    "The general fermentation paragraph gives 120 rpm, whereas Table 5 gives criterion-specific larger-scale settings of 93, 88 and 71 rpm. These separate descriptions are preserved rather than claiming a single agitation speed across all cultures.",
+    "Anaerobic conditions are the source description. The selected main Methods do not specify a gas-management protocol, dissolved-oxygen setpoint or OTR/kLa; none is inferred from the strain or reactor equipment.",
+    "The reported antifungal responses use mm, but the stated assay equation defines ZI in percent with (GTP − GCP)/GTP × 100 and names GCP as control growth and GTP as test growth. The geometric response, sign convention and normalization linking that equation to the mm outcomes are not independently resolved or corrected.",
+    "The cultivation paragraph describes broth centrifugation at 5000 rpm for 20 min at 4 °C, while the analytical activity method describes 10000 rpm for 10 min. Both use supernatant, but the exact preparation sequence for each Table 6 value is not independently clarified. The assay uses crude fermentation material in PDA rather than a quantified purified metabolite.",
+    "Table 6 reports no numerical uncertainty, replicate allocation or exact activity sampling instant. The selected cultures are described as 24-h runs; the 3-day fungal plate incubation is a separate assay interval. No uncertainty is borrowed from the optimization-grid Table 2 or from a biomass plot.",
+    "Biomass is excluded from structured transfer outcomes because Table 6 gives control/Vtip/P/V/Re values of 1.5/3.097/4.129/0.477 g/L, whereas the adjacent Results gives 1.48/1.35/1.49/0.65 g/L. Those conflicting reported series are not harmonized, averaged or used to normalize antifungal activity.",
+    "The criterion labels constant Vtip, P/V and Re are the authors experimental labels, not an independently verified conservation claim. Table 5 reports Re values on the order of 10–4 and turbulence scales λ in m, including 17.5/15.6/16.3/19.2 m. These unusual values and units remain source context without correction.",
+    "In Table 5, P/VL is 15.62/160/7.8/160 W/m3 in control/Vtip/P/V/Re order, and γ is 20/15.5/14.7/11.8 1/s. The nearby prose instead attributes 11.8 to constant P/V. The table values, label inconsistency and possible computation issues are not repaired or recast as direct biological measurements.",
+    "The source uses several relative fold-change and percentage formulations for the four activities. No new relative effect is calculated, and those formulations do not establish statistical equivalence or causality attributable solely to vessel scale.",
+    "The 50-mL optimization/validation and nanoparticle experiments are separate arms. Their predicted 67-mm, observed 68-mm and 60-mm control values are not substituted for the 1-L control activity of 57 mm. No nanoparticle-specific culture or compound identity is inferred for the scale-up arms.",
+    "Supplementary geometry Table S1 and nanoparticle Table S2 are not required for the selected main-text volume and activity claims and were not independently read for this draft. Main Tables 5–6 and their PDF presentation were read; no source-derived figure values were digitized.",
+    "The record retains a reported cultivation-scale comparison with material, assay, timing and hydrodynamic limits. It does not assert commercial feasibility, crop efficacy, molecular mechanism, a PISCES mapping or process equivalence."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+      "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+      "claim": "The study uses Bacillus subtilis BS20 obtained from the Discipline of Microbiology, University of KwaZulu-Natal, Durban, South Africa. The same reported strain is used in the 1-L working-volume control and three 10-L scale-up criteria. No independent strain-collection accession or taxonomy mapping is assigned.",
+      "locator": "Materials and methods: Microorganisms and inoculum preparation; Effects of scaling up on process performance; Tables 5 and 6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+      "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+      "claim": "Fermentation conditions describes 2L and 10L bioreactors with working volumes of 1L and 10L, respectively, under source-reported anaerobic conditions. LB contains 10 g/L tryptone, 5 g/L yeast extract and 10 g/L sodium chloride, supplemented with 11.5 g/L glucose. Seed culture is added at 10% v/v and cultivation is described at 41 °C for 24 h. The general paragraph gives 120 rpm, while Table 5 separately specifies the criterion-dependent scale-up speeds.",
+      "locator": "Materials and methods: Fermentation conditions; Table 5, n (rpm/rps) row; PDF pp. 1709–1710 and 1714",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+      "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+      "claim": "Table 5 lists the 1-L control and the 10-L constant Vtip, constant P/V and constant Re conditions, in that order: agitation 120/2, 93/1.55, 88/1.47 and 71/1.18 rpm/rps; tip speed 0.34, 0.34, 0.32 and 0.26 m/s; Re 4.5 × 10–4, 5.9 × 10–4, 5.6 × 10–4 and 4.5 × 10–4. The scale-up Methods describes the hydrodynamic quantities as computed from formulas. The criterion labels and unusual reported values are retained without recalculation or independent engineering validation.",
+      "locator": "Materials and methods: Scale up parameter determination; Table 5, column labels and n, tip-speed and Re rows; PDF p. 1714",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+      "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+      "claim": "Table 5 reports P values 0.0156, 0.32, 0.0156 and 0.32 W; P/VL values 15.62, 160, 7.8 and 160 W/m3; circulation times 4.4, 5.2, 5.5 and 6.9 s; turbulence scale λ values 17.5, 15.6, 16.3 and 19.2 m; and γ values 20, 15.5, 14.7 and 11.8 1/s, in control/Vtip/P/V/Re column order. The prose assigns 11.8 to constant P/V even though the table assigns it to Re. The record does not repair the units, reconcile criterion labels with numerical constancy or recompute these contextual engineering values.",
+      "locator": "Table 5; Results: Scaling up based on constant Vtip and Scaling up based on constant power consumption P/V; PDF pp. 1714–1716",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+      "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+      "claim": "Table 6 reports antifungal activity in mm: 57 for the 1-L control, 65 for the 10-L constant Vtip condition, 55 for constant P/V and 47 for constant Re. The Results prose directly compares the same four cultures and repeats these activities. Table 6 gives no numerical uncertainty, replicate count or sample-specific timestamp for these four literals.",
+      "locator": "Table 6, Antifungal activity (mm) row; Results: Effects of scaling up on process performance and the three criterion-specific subsections; PDF pp. 1714–1716",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+      "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+      "claim": "Fermentation conditions specifies centrifuged broth supernatant for activity testing; the analytical assay describes cell-free supernatant from each run added to molten PDA at 1:10 v/v, followed by fungal-plug inoculation and 3 days at 30 °C. The target is Rhizoctonia solani. Outcomes are reported as mm zone of inhibition, but Equation 2 defines ZI as a percentage using (GTP − GCP)/GTP × 100, with GCP control-plate growth and GTP test-plate growth in mm. The dimensional/normalization relationship between that equation and the mm results is unresolved. The source also gives different centrifugation settings in the cultivation and analytical descriptions.",
+      "locator": "Materials and methods: Modeling and optimization; Fermentation conditions; Analytical methods: Antifungal activity and Equation 2; PDF pp. 1709–1710",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+      "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+      "claim": "Table 6 gives biomass concentrations 1.5, 3.097, 4.129 and 0.477 g/L for control, Vtip, P/V and Re, respectively. The adjacent Results prose instead reports the control at 1.48 g/L and maxima of 1.35 g/L for Vtip, 1.49 g/L for P/V and 0.65 g/L for Re. Figure 3 depicts a separate dry-weight time course. These incompatible biomass summaries are preserved as a reporting limitation and are not substituted for antifungal activity or made into a second quantitative transfer comparison.",
+      "locator": "Table 6, Biomass concentration (g/L) row; Results: Effects of scaling up on process performance, first two paragraphs; Figure 3; PDF pp. 1714–1715",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+      "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+      "claim": "The small-volume optimization and nanoparticle arms are distinct from the selected 1-L/10-L scale-up comparison. Process validation distinguishes predicted 67 mm from experimentally observed 68 mm and a 60-mm control; it also describes an 18-h maximum within the 24-h optimized process. These observations and nanoparticle responses are not assigned to the 1-L control or to the 10-L scale-up cultures.",
+      "locator": "Materials and methods: Modeling and optimization; Nanoparticle supplementation set up; Results: Process validation and Effect of nanoparticle supplementation; Figure 2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00449-025-03205-6",
+      "title": "Nzimande et al. (2025). Process development for antifungal production by Bacillus subtilis BS20: nanoparticle supplementation, process optimization and preliminary scale-up studies",
+      "claim": "The primary article identifies Nzimande et al. (2025), credits © The Author(s) 2025 and is licensed under Creative Commons Attribution 4.0. Images and third-party material are covered unless an individual credit line states otherwise; no separate exception appears in the relied-on main-text Tables 5–6 and Figure 3 caption.",
+      "locator": "Article copyright; Rights and permissions; Tables 5–6 and Figure 3 caption; https://creativecommons.org/licenses/by/4.0/",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "measurement_basis",
+      "reason": "The source reports activity in mm but gives a percent-based assay equation and inconsistent sample-preparation settings; exact result normalization and sample processing remain unresolved."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Table 6 activity uncertainty, replicate structure and sample-specific harvest times are not supplied. The conflicting biomass summaries are not used for activity normalization."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Actual cross-scale observations are directly compared by the source, but reactor geometry and mixing differ and assay normalization remains unclear. A matched scale-only effect and statistical equivalence are not established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified external PISCES resource match was established for the selected source."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T09:42:36Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Add Bacillus subtilis BS20 antifungal activity scale transfer",
+      "history_file": "history/records/bacillus-subtilis-bs20-antifungal-scale-transfer/2026-12-13T094236Z-codex-discover-bacterial-6bf0a2.yaml"
+    }
+  ]
+}

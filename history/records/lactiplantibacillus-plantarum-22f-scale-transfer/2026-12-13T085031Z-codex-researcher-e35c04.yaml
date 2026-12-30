@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/lactiplantibacillus-plantarum-22f-scale-transfer.yaml",
+    "slug": "lactiplantibacillus-plantarum-22f-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T085031Z-codex-researcher-e35c04",
+    "timestamp": "2026-12-13T08:50:31Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Preserve the approximate 50-L inoculum dose",
+      "details": "Resolve issue 16 by preserving Approximately 1% (350 mL), using APPROXIMATE for the dose, and qualifying all corresponding evidence claims; retain the separately reported working volume and prior history."
+    }
+  ]
+}

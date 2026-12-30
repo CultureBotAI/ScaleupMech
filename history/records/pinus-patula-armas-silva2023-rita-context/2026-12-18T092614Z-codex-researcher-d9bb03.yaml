@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/pinus-patula-armas-silva2023-rita-context.yaml",
+    "slug": "pinus-patula-armas-silva2023-rita-context"
+  },
+  "session": {
+    "id": "2026-12-18T092614Z-codex-researcher-d9bb03",
+    "timestamp": "2026-12-18T09:26:14Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Pinus patula RITA cultivation context from Armas Silva 2023",
+      "details": "Read Armas Silva et al. 2023, DOI 10.17221/189/2022-JFS, all three pages, Methods, Table 1 and Figures 1-2. Preserve Pinus patula Schiede ex Schltdl. & Cham. and explicitly missing strain, clone, accession and seed provenance. Four BAP conditions, twelve table mean/SE/letter results and three endpoint-specific context comparisons retain exact source quantities, units and unresolved count denominators. Keep 1 000 mL nominal RITA capacity separate from 250 mL reported contained WPM; the source does not specify an initial, working or final role for that medium amount. Retain the abstract/Methods container ambiguity, six-week Methods timing, donor/treatment/repetition limits and qualitative figure scope. No new conversion, ratio, vessel count or manufacturing-scale transfer is inferred. Independent scientific successor 20261218T092235Z-pinuspatula2023-successor-independent passes with limitations and resolves F1/F2 through the original canonical observation. This CREATE preserves the accepted scientific payload exactly and adds only authored history; actual native/history integration is checked separately."
+    }
+  ]
+}

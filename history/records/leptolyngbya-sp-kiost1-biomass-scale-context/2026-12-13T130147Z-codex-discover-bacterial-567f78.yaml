@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/leptolyngbya-sp-kiost1-biomass-scale-context.yaml",
+    "slug": "leptolyngbya-sp-kiost1-biomass-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T130147Z-codex-discover-bacterial-567f78",
+    "timestamp": "2026-12-13T13:01:47Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate KIOST-1 laboratory and outdoor biomass scale context",
+      "details": "Preserve four actual culture contexts, eight source quantities, separate outdoor trials and unresolved volume roles, timing, calibration and replicate limits. A private exposure-attribution correction and exact paragraph-locator corrections were independently re-reviewed before CREATE; original private artifacts remain retained."
+    }
+  ]
+}

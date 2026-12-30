@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/tetraselmis-striata-batch-biomass-productivity-scale-transfer.yaml",
+    "slug": "tetraselmis-striata-batch-biomass-productivity-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T134917Z-codex-discover-bacterial-5d93e5",
+    "timestamp": "2026-12-13T13:49:17Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate medium-specific Tetraselmis striata productivity scale comparisons",
+      "details": "Preserve twelve quantities across four actual cultures, explicit working and inoculum volumes, source-calculated maximum productivity, distinct medium-specific pairs, two-reactor replication and SD. The F/2 selector was privately corrected and independently re-reviewed while retaining all quantitative objects and nonsignificance versus equivalence limits. Bacterial agent authored the input; root executes the writer."
+    }
+  ]
+}

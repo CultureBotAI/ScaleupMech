@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/musa-inivit-pv2011-basail2013-density-medium-scale-context.yaml",
+    "slug": "musa-inivit-pv2011-basail2013-density-medium-scale-context"
+  },
+  "session": {
+    "id": "2026-12-26T162313Z-gpt-rosalind-codex-root-9abecb",
+    "timestamp": "2026-12-26T16:23:13Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete Basail2013 INIVIT PV-2011 cultivation evidence",
+      "details": "Curate all five Basail2013 experiments as 17 cultivation contexts, 85 measurements, 51 distinct volume observations and 25 source-scoped endpoint comparisons. Retain Musa spp. cultivar INIVITPV-2011 and the reported AAB group, separate nominal vessel components, exact means and group letters, ordinal oxidation grades and experiment-specific clocks. Keep ES/CV labels, missing analytical hierarchy, conflicting prose and later-paper documentary overlap explicit. Full scientific successor 20261226T161753Z-basail2013-apparatus-independent resolves the missing common apparatus context at all 19 evidence lists with exact canonical F1 ancestry. No new ratio, unit conversion, combined working volume, sterility performance, inferred strain or copied article passage is introduced."
+    }
+  ]
+}

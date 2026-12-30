@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/s-yanglinensis-3-10-antifungal-activity-scale-transfer.yaml",
+    "slug": "s-yanglinensis-3-10-antifungal-activity-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T012304Z-codex-9a6b0a",
+    "timestamp": "2026-12-13T01:23:04Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct the scope of the larger-scale sampling schedule",
+      "details": "Address independent finding yanglinensis-3-10-sampling-scope and issue 11: retain the shared 72 h Figure 4 endpoint while restricting the every-24-hour schedule to 15 L and 30 L runs."
+    }
+  ]
+}

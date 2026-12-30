@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/kluyveromyces-marxianus-dsm5422-ssm-growth-rate-scale-transfer.yaml",
+    "slug": "kluyveromyces-marxianus-dsm5422-ssm-growth-rate-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T141949Z-codex-discover-bacterial-70bf12",
+    "timestamp": "2026-12-13T14:19:49Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate DSM5422 lactose growth-rate scale transfer",
+      "details": "Add independently reviewed microtiter and flask cultures at 37 degrees C on SSM with 50 g/L lactose. Preserve five quantities, source-calculated growth rates, working versus initial-medium and vessel volumes, source directional comparison, and unequal replication/regression/control limits. Experimental attribution remains distinct from official catalogue identity. Prospective science authored by codex-discover-bacterial; root executes the native writer."
+    }
+  ]
+}

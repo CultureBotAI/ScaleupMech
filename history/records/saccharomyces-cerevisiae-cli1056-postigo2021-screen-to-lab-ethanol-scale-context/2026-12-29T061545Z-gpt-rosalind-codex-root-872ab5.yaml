@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-cli1056-postigo2021-screen-to-lab-ethanol-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-cli1056-postigo2021-screen-to-lab-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T061545Z-gpt-rosalind-codex-root-872ab5",
+    "timestamp": "2026-12-29T06:15:45Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete Postigo2021 CLI1056 laboratory brewing evidence",
+      "details": "Retain both laboratory culture contexts, four original volume objects, the original ethanol measurement, all 39 main and supplementary numeric outcomes, all 15 nd volatile entries, qualitative H2S and sensory evidence, source statistics and limits. No CLI 1056 brewery-scale arm is inferred. Independent review: 20261229T061148Z-cli1056-postigo2021-context-independent."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-sc-lager2-biomass-scale-transfer.yaml",
+    "slug": "saccharomyces-cerevisiae-sc-lager2-biomass-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T135259Z-codex-researcher-13992a",
+    "timestamp": "2026-12-13T13:52:59Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add independently reviewed SC-Lager2 supplementary source coverage",
+      "details": "Add the subsequently accessible Table S4 72-hour biomass support, Figure S2 sample-label context and unresolved Figure S1 versus Table S5 zinc description. Preserve all nine quantitative cores, volume roles and comparisons; retain main-table precision, accession limits and historical review access scopes. This is new source coverage, not a correction of a false historical access claim. Root authored the update; codex-discover-yeast-fungal independently checked every new claim and original supplement graphic."
+    }
+  ]
+}

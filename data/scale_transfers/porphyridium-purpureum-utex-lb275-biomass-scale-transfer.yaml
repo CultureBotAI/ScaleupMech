@@ -1,0 +1,662 @@
+{
+  "id": "ScaleupMech:porphyridium-purpureum-utex-lb275-biomass-scale-transfer",
+  "name": "Porphyridium purpureum UTEX LB275 day-14 biomass scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Three actual sequential cultivation contexts retain four distinct volume observations and three final biomass concentrations. Two source-reported higher day-14 biomass comparisons preserve the carboy-to-bag and aggregate-system boundaries.",
+  "organism": {
+    "reported_name": "Porphyridium purpureum",
+    "strain_label": "UTEX LB275",
+    "strain_identifier": "UTEX LB275",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/md19060290",
+        "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+        "claim": "Section 3.1 explicitly identifies Porphyridium purpureum UTEX LB275 from the UTEX Culture Collection of Algae. The reported label is preserved; no external catalogue verification, taxonomic crosswalk or equivalence with another Porphyridium strain is asserted.",
+        "locator": "Section 3.1 Microalgal Strain and Culture Conditions, opening sentence, p. 8",
+        "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Observed 16 L medium, 80 L working-volume and 400 L aggregate culture stages in a kLa-guided scaling study. Only final biomass concentration is selected; cell-free transfer characterization and biochemical or downstream outcomes remain separate.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/md19060290",
+        "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+        "claim": "Section 3.1 reports a 20 L polycarbonate carboy containing 16 L of culturing medium. That culture is transferred to inoculate a single hanging bag with 80 L working volume; the bag culture then inoculates five bags to obtain a reported final aggregate culture volume of 400 L. The paper explicitly describes expansion by increasing the number of 80 L units. The 400 L observation is source reported, not a curator sum or the nominal capacity of one reactor. The word final refers to the expanded system scale and does not separately measure end-of-run broth.",
+        "locator": "Section 3.1, first paragraph, p. 8; actual Figure 6 and caption, p. 9",
+        "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+      },
+      {
+        "reference": "https://doi.org/10.3390/md19060290",
+        "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+        "claim": "The study selects kLa as its scaling parameter using cell-free dynamic oxygen absorption and a source calculation for CO2 transfer. Section 2.1 reports 0.0052 s−1 for the 16 L system and 0.0024 s−1 for the highest tested bag airflow, while describing the strategy as maintaining kLa. The 80 L min−1 airflow is stated for the 80 L and five-bag cultures. These distinct coefficients and cell-free tests do not establish identical realized mass transfer during cultivation; no coefficient, airflow sum or model prediction is imported as a selected growth measurement.",
+        "locator": "Section 2.1, pp. 3–4; Section 3.3 Volumetric Mass Transfer Coefficients, pp. 9–10; Abstract and concluding strategy language",
+        "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+      },
+      {
+        "reference": "https://doi.org/10.3390/md19060290",
+        "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+        "claim": "Section 2.2 explicitly states that the final biomass per litre in both the 80 and 400 L cultures is higher than in the 16 L culture. Table 2 and Figure 2 supply the corresponding day-14 concentrations from the same reported strain and cultivation sequence. The source proposes transfer of acclimated inoculum as a possible explanation; geometry, physical exposure and replication also differ. This supports two descriptive observed-transfer comparisons, without an isolated volume effect, new ratio or pair-specific significance claim.",
+        "locator": "Section 2.2 first paragraph and final biomass-per-litre sentence, p. 4; actual Figure 2 and Table 2, pp. 4–5; Section 3.1, p. 8",
+        "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+      },
+      {
+        "reference": "https://doi.org/10.3390/md19060290",
+        "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+        "claim": "Section 2.2 separately reports no significant day-14 biomass difference between the 80 and 400 L cultures and interprets this as maintained production. Section 3.5 describes ANOVA and Tukey comparison at p < 0.05. No exact pair-specific p value, equivalence margin or independently reconstructed test is supplied here. The nonsignificance statement is retained as author-reported context and does not create a third statistical-equivalence comparison.",
+        "locator": "Section 2.2 second paragraph, p. 4, continuing on p. 5; Section 3.5 Statistical Analysis, p. 12",
+        "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "utex-lb275-16l-carboy",
+      "name": "16 L medium carboy culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual culture with its own reported 14-day growth series in the sequential scale-up study. ",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "polycarbonate carboy",
+          "quantity": {
+            "reported_value": "20",
+            "qualifier": "REPORTED",
+            "value": 20,
+            "unit": "L",
+            "basis": "Nominal capacity of the polycarbonate carboy; separate from its stated 16 L culturing-medium amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/md19060290",
+                "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+                "claim": "Section 3.1 reports a 20 L polycarbonate carboy containing 16 L of culturing medium. That culture is transferred to inoculate a single hanging bag with 80 L working volume; the bag culture then inoculates five bags to obtain a reported final aggregate culture volume of 400 L. The paper explicitly describes expansion by increasing the number of 80 L units. The 400 L observation is source reported, not a curator sum or the nominal capacity of one reactor. The word final refers to the expanded system scale and does not separately measure end-of-run broth.",
+                "locator": "Section 3.1, first paragraph, p. 8; actual Figure 6 and caption, p. 9",
+                "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "component": "polycarbonate carboy",
+          "quantity": {
+            "reported_value": "16",
+            "qualifier": "REPORTED",
+            "value": 16,
+            "unit": "L",
+            "basis": "Reported culturing-medium amount in the carboy. No inoculum amount is calculated from the 2:8 ratio and no sum is used to infer a distinct culture fill.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/md19060290",
+                "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+                "claim": "Section 3.1 reports a 20 L polycarbonate carboy containing 16 L of culturing medium. That culture is transferred to inoculate a single hanging bag with 80 L working volume; the bag culture then inoculates five bags to obtain a reported final aggregate culture volume of 400 L. The paper explicitly describes expansion by increasing the number of 80 L units. The 400 L observation is source reported, not a curator sum or the nominal capacity of one reactor. The word final refers to the expanded system scale and does not separately measure end-of-run broth.",
+                "locator": "Section 3.1, first paragraph, p. 8; actual Figure 6 and caption, p. 9",
+                "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modified f/2 medium described in Section 3.1, with the source light and temperature settings. The inoculum-medium ratio does not supply a new absolute volume.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md19060290",
+            "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+            "claim": "The source describes growth at 20 °C under white light of 100 µmol m−2 s−1, an inoculum-medium ratio of 2:8 v/v and a modified f/2 recipe in Section 3.1. Air is filtered and supplied through aerating stones. The ratio is not converted to absolute inoculum or starting-fill quantities. Common stated settings do not establish identical realized light exposure, mixing or physiological state across the carboy and bags. The cited previous optimized culture and external recipe papers were not independently inspected.",
+            "locator": "Section 3.1, pp. 8–9; actual Figure 6, p. 9",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Section 3.1 explicitly identifies Porphyridium purpureum UTEX LB275 from the UTEX Culture Collection of Algae. The reported label is preserved; no external catalogue verification, taxonomic crosswalk or equivalence with another Porphyridium strain is asserted.",
+          "locator": "Section 3.1 Microalgal Strain and Culture Conditions, opening sentence, p. 8",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Section 3.1 reports a 20 L polycarbonate carboy containing 16 L of culturing medium. That culture is transferred to inoculate a single hanging bag with 80 L working volume; the bag culture then inoculates five bags to obtain a reported final aggregate culture volume of 400 L. The paper explicitly describes expansion by increasing the number of 80 L units. The 400 L observation is source reported, not a curator sum or the nominal capacity of one reactor. The word final refers to the expanded system scale and does not separately measure end-of-run broth.",
+          "locator": "Section 3.1, first paragraph, p. 8; actual Figure 6 and caption, p. 9",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "The source describes growth at 20 °C under white light of 100 µmol m−2 s−1, an inoculum-medium ratio of 2:8 v/v and a modified f/2 recipe in Section 3.1. Air is filtered and supplied through aerating stones. The ratio is not converted to absolute inoculum or starting-fill quantities. Common stated settings do not establish identical realized light exposure, mixing or physiological state across the carboy and bags. The cited previous optimized culture and external recipe papers were not independently inspected.",
+          "locator": "Section 3.1, pp. 8–9; actual Figure 6, p. 9",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "The study selects kLa as its scaling parameter using cell-free dynamic oxygen absorption and a source calculation for CO2 transfer. Section 2.1 reports 0.0052 s−1 for the 16 L system and 0.0024 s−1 for the highest tested bag airflow, while describing the strategy as maintaining kLa. The 80 L min−1 airflow is stated for the 80 L and five-bag cultures. These distinct coefficients and cell-free tests do not establish identical realized mass transfer during cultivation; no coefficient, airflow sum or model prediction is imported as a selected growth measurement.",
+          "locator": "Section 2.1, pp. 3–4; Section 3.3 Volumetric Mass Transfer Coefficients, pp. 9–10; Abstract and concluding strategy language",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Figure 2 and Table 2 specify SD with n = 3 for 16 and 80 L and n = 5 for 400 L. Section 3.4.1 calls the first two growth determinations triplicate and the last determinations measurements in five bags; independence and the sample hierarchy of the first two are not established. Section 3.5 instead generically describes all experimental data as triplicate, which does not override the endpoint-specific n = 5. The separate three bags selected for biochemical composition are not the biomass-growth denominator.",
+          "locator": "Actual Figure 2 caption, p. 4; Table 2 footnote and continuation of Section 2.2, p. 5; Sections 3.4.1 and 3.5, pp. 10 and 12",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        }
+      ]
+    },
+    {
+      "condition_id": "utex-lb275-80l-bag",
+      "name": "80 L working-volume bag culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual culture with its own reported 14-day growth series in the sequential scale-up study. ",
+      "volumes": [
+        {
+          "kind": "WORKING_VOLUME",
+          "component": "single hanging bag",
+          "quantity": {
+            "reported_value": "80",
+            "qualifier": "REPORTED",
+            "value": 80,
+            "unit": "L",
+            "basis": "Explicit working volume of the single hanging-bag culture used in the intermediate stage. Nominal bag capacity is not independently stated.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/md19060290",
+                "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+                "claim": "Section 3.1 reports a 20 L polycarbonate carboy containing 16 L of culturing medium. That culture is transferred to inoculate a single hanging bag with 80 L working volume; the bag culture then inoculates five bags to obtain a reported final aggregate culture volume of 400 L. The paper explicitly describes expansion by increasing the number of 80 L units. The 400 L observation is source reported, not a curator sum or the nominal capacity of one reactor. The word final refers to the expanded system scale and does not separately measure end-of-run broth.",
+                "locator": "Section 3.1, first paragraph, p. 8; actual Figure 6 and caption, p. 9",
+                "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modified f/2 medium described in Section 3.1, with the source light and temperature settings. The inoculum-medium ratio does not supply a new absolute volume.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md19060290",
+            "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+            "claim": "The source describes growth at 20 °C under white light of 100 µmol m−2 s−1, an inoculum-medium ratio of 2:8 v/v and a modified f/2 recipe in Section 3.1. Air is filtered and supplied through aerating stones. The ratio is not converted to absolute inoculum or starting-fill quantities. Common stated settings do not establish identical realized light exposure, mixing or physiological state across the carboy and bags. The cited previous optimized culture and external recipe papers were not independently inspected.",
+            "locator": "Section 3.1, pp. 8–9; actual Figure 6, p. 9",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Section 3.1 explicitly identifies Porphyridium purpureum UTEX LB275 from the UTEX Culture Collection of Algae. The reported label is preserved; no external catalogue verification, taxonomic crosswalk or equivalence with another Porphyridium strain is asserted.",
+          "locator": "Section 3.1 Microalgal Strain and Culture Conditions, opening sentence, p. 8",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Section 3.1 reports a 20 L polycarbonate carboy containing 16 L of culturing medium. That culture is transferred to inoculate a single hanging bag with 80 L working volume; the bag culture then inoculates five bags to obtain a reported final aggregate culture volume of 400 L. The paper explicitly describes expansion by increasing the number of 80 L units. The 400 L observation is source reported, not a curator sum or the nominal capacity of one reactor. The word final refers to the expanded system scale and does not separately measure end-of-run broth.",
+          "locator": "Section 3.1, first paragraph, p. 8; actual Figure 6 and caption, p. 9",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "The source describes growth at 20 °C under white light of 100 µmol m−2 s−1, an inoculum-medium ratio of 2:8 v/v and a modified f/2 recipe in Section 3.1. Air is filtered and supplied through aerating stones. The ratio is not converted to absolute inoculum or starting-fill quantities. Common stated settings do not establish identical realized light exposure, mixing or physiological state across the carboy and bags. The cited previous optimized culture and external recipe papers were not independently inspected.",
+          "locator": "Section 3.1, pp. 8–9; actual Figure 6, p. 9",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "The study selects kLa as its scaling parameter using cell-free dynamic oxygen absorption and a source calculation for CO2 transfer. Section 2.1 reports 0.0052 s−1 for the 16 L system and 0.0024 s−1 for the highest tested bag airflow, while describing the strategy as maintaining kLa. The 80 L min−1 airflow is stated for the 80 L and five-bag cultures. These distinct coefficients and cell-free tests do not establish identical realized mass transfer during cultivation; no coefficient, airflow sum or model prediction is imported as a selected growth measurement.",
+          "locator": "Section 2.1, pp. 3–4; Section 3.3 Volumetric Mass Transfer Coefficients, pp. 9–10; Abstract and concluding strategy language",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Figure 2 and Table 2 specify SD with n = 3 for 16 and 80 L and n = 5 for 400 L. Section 3.4.1 calls the first two growth determinations triplicate and the last determinations measurements in five bags; independence and the sample hierarchy of the first two are not established. Section 3.5 instead generically describes all experimental data as triplicate, which does not override the endpoint-specific n = 5. The separate three bags selected for biochemical composition are not the biomass-growth denominator.",
+          "locator": "Actual Figure 2 caption, p. 4; Table 2 footnote and continuation of Section 2.2, p. 5; Sections 3.4.1 and 3.5, pp. 10 and 12",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        }
+      ]
+    },
+    {
+      "condition_id": "utex-lb275-400l-five-bag",
+      "name": "400 L aggregate five-bag culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual culture with its own reported 14-day growth series in the sequential scale-up study. The aggregate stage increases the number of established bag units.",
+      "volumes": [
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "component": "five-bag culture system",
+          "quantity": {
+            "reported_value": "400",
+            "qualifier": "REPORTED",
+            "value": 400,
+            "unit": "L",
+            "basis": "Explicit aggregate culture volume obtained after expansion to five bags. This is the source-reported system scale, not a curator addition, one-vessel capacity or separately measured terminal broth amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/md19060290",
+                "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+                "claim": "Section 3.1 reports a 20 L polycarbonate carboy containing 16 L of culturing medium. That culture is transferred to inoculate a single hanging bag with 80 L working volume; the bag culture then inoculates five bags to obtain a reported final aggregate culture volume of 400 L. The paper explicitly describes expansion by increasing the number of 80 L units. The 400 L observation is source reported, not a curator sum or the nominal capacity of one reactor. The word final refers to the expanded system scale and does not separately measure end-of-run broth.",
+                "locator": "Section 3.1, first paragraph, p. 8; actual Figure 6 and caption, p. 9",
+                "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modified f/2 medium described in Section 3.1, with the source light and temperature settings. The inoculum-medium ratio does not supply a new absolute volume.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md19060290",
+            "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+            "claim": "The source describes growth at 20 °C under white light of 100 µmol m−2 s−1, an inoculum-medium ratio of 2:8 v/v and a modified f/2 recipe in Section 3.1. Air is filtered and supplied through aerating stones. The ratio is not converted to absolute inoculum or starting-fill quantities. Common stated settings do not establish identical realized light exposure, mixing or physiological state across the carboy and bags. The cited previous optimized culture and external recipe papers were not independently inspected.",
+            "locator": "Section 3.1, pp. 8–9; actual Figure 6, p. 9",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Section 3.1 explicitly identifies Porphyridium purpureum UTEX LB275 from the UTEX Culture Collection of Algae. The reported label is preserved; no external catalogue verification, taxonomic crosswalk or equivalence with another Porphyridium strain is asserted.",
+          "locator": "Section 3.1 Microalgal Strain and Culture Conditions, opening sentence, p. 8",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Section 3.1 reports a 20 L polycarbonate carboy containing 16 L of culturing medium. That culture is transferred to inoculate a single hanging bag with 80 L working volume; the bag culture then inoculates five bags to obtain a reported final aggregate culture volume of 400 L. The paper explicitly describes expansion by increasing the number of 80 L units. The 400 L observation is source reported, not a curator sum or the nominal capacity of one reactor. The word final refers to the expanded system scale and does not separately measure end-of-run broth.",
+          "locator": "Section 3.1, first paragraph, p. 8; actual Figure 6 and caption, p. 9",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "The source describes growth at 20 °C under white light of 100 µmol m−2 s−1, an inoculum-medium ratio of 2:8 v/v and a modified f/2 recipe in Section 3.1. Air is filtered and supplied through aerating stones. The ratio is not converted to absolute inoculum or starting-fill quantities. Common stated settings do not establish identical realized light exposure, mixing or physiological state across the carboy and bags. The cited previous optimized culture and external recipe papers were not independently inspected.",
+          "locator": "Section 3.1, pp. 8–9; actual Figure 6, p. 9",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "The study selects kLa as its scaling parameter using cell-free dynamic oxygen absorption and a source calculation for CO2 transfer. Section 2.1 reports 0.0052 s−1 for the 16 L system and 0.0024 s−1 for the highest tested bag airflow, while describing the strategy as maintaining kLa. The 80 L min−1 airflow is stated for the 80 L and five-bag cultures. These distinct coefficients and cell-free tests do not establish identical realized mass transfer during cultivation; no coefficient, airflow sum or model prediction is imported as a selected growth measurement.",
+          "locator": "Section 2.1, pp. 3–4; Section 3.3 Volumetric Mass Transfer Coefficients, pp. 9–10; Abstract and concluding strategy language",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Figure 2 and Table 2 specify SD with n = 3 for 16 and 80 L and n = 5 for 400 L. Section 3.4.1 calls the first two growth determinations triplicate and the last determinations measurements in five bags; independence and the sample hierarchy of the first two are not established. Section 3.5 instead generically describes all experimental data as triplicate, which does not override the endpoint-specific n = 5. The separate three bags selected for biochemical composition are not the biomass-growth denominator.",
+          "locator": "Actual Figure 2 caption, p. 4; Table 2 footnote and continuation of Section 2.2, p. 5; Sections 3.4.1 and 3.5, pp. 10 and 12",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "utex-lb275-16l-carboy-biomass-day14",
+      "condition_id": "utex-lb275-16l-carboy",
+      "endpoint": "BIOMASS",
+      "name": "Final biomass concentration",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "0.95 ± 0.052",
+        "qualifier": "REPORTED",
+        "value": 0.95,
+        "unit": "g L−1",
+        "basis": "Final dry-biomass-equivalent concentration from OD750nm correlated with a dry-weight calibration, Table 2; source mean ± SD, n = 3. Triplicate growth determinations are reported, but independent culture versus analytical/sample hierarchy is unspecified.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md19060290",
+            "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+            "claim": "Section 3.4.1 follows growth for 14 days using OD750nm correlated with a prior dry-weight standard curve. The described calibration preparation centrifuges and washes cells, filters suspensions through pre-weighed glass-fibre filters, and dries at 95 °C to constant weight before reweighing. The selected final concentrations are empirical calibrated biomass measurements. They are separate from the source-calculated net productivity, specific growth rate and doubling-time columns. The calibration equation, its uncertainty and the cited Perez et al. full method were not independently obtained.",
+            "locator": "Section 3.4.1 Cell Growth, p. 10; actual Table 2 final biomass column, p. 5",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md19060290",
+            "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+            "claim": "Table 2 reports final biomass concentration 0.95 ± 0.052 g L−1 for the 16 L culture, with SD and n = 3. Section 2.2 explicitly identifies day 14 and calls this the highest biomass content in that culture. Actual Figure 2 assigns the 16 L curve and its visible error bars to this endpoint. No plotted coordinates or earlier observations are digitized.",
+            "locator": "Actual Table 2, 16 L row, final biomass concentration column and footnote, p. 5; Section 2.2 first paragraph and actual Figure 2, p. 4",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md19060290",
+            "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+            "claim": "Figure 2 and Table 2 specify SD with n = 3 for 16 and 80 L and n = 5 for 400 L. Section 3.4.1 calls the first two growth determinations triplicate and the last determinations measurements in five bags; independence and the sample hierarchy of the first two are not established. Section 3.5 instead generically describes all experimental data as triplicate, which does not override the endpoint-specific n = 5. The separate three bags selected for biochemical composition are not the biomass-growth denominator.",
+            "locator": "Actual Figure 2 caption, p. 4; Table 2 footnote and continuation of Section 2.2, p. 5; Sections 3.4.1 and 3.5, pp. 10 and 12",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+          }
+        ]
+      },
+      "sampling_context": "Day 14 final growth observation. The source also identifies this as the highest biomass content in the 16 L culture. The sampling unit and replication limits are retained; no earlier plotted values are digitized."
+    },
+    {
+      "measurement_id": "utex-lb275-80l-bag-biomass-day14",
+      "condition_id": "utex-lb275-80l-bag",
+      "endpoint": "BIOMASS",
+      "name": "Final biomass concentration",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "1.25 ± 0.081",
+        "qualifier": "REPORTED",
+        "value": 1.25,
+        "unit": "g L−1",
+        "basis": "Final dry-biomass-equivalent concentration from OD750nm correlated with a dry-weight calibration, Table 2; source mean ± SD, n = 3. Triplicate growth determinations are reported, but independent culture versus analytical/sample hierarchy is unspecified.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md19060290",
+            "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+            "claim": "Section 3.4.1 follows growth for 14 days using OD750nm correlated with a prior dry-weight standard curve. The described calibration preparation centrifuges and washes cells, filters suspensions through pre-weighed glass-fibre filters, and dries at 95 °C to constant weight before reweighing. The selected final concentrations are empirical calibrated biomass measurements. They are separate from the source-calculated net productivity, specific growth rate and doubling-time columns. The calibration equation, its uncertainty and the cited Perez et al. full method were not independently obtained.",
+            "locator": "Section 3.4.1 Cell Growth, p. 10; actual Table 2 final biomass column, p. 5",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md19060290",
+            "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+            "claim": "Table 2 reports final biomass concentration 1.25 ± 0.081 g L−1 for the 80 L culture, with SD and n = 3. Section 2.2 and actual Figure 2 place this final growth observation at day 14. It is a culture concentration, not biomass yield, accumulated dry mass or a productivity rate.",
+            "locator": "Actual Table 2, 80 L row, final biomass concentration column and footnote, p. 5; Section 2.2 and actual Figure 2, p. 4",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md19060290",
+            "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+            "claim": "Figure 2 and Table 2 specify SD with n = 3 for 16 and 80 L and n = 5 for 400 L. Section 3.4.1 calls the first two growth determinations triplicate and the last determinations measurements in five bags; independence and the sample hierarchy of the first two are not established. Section 3.5 instead generically describes all experimental data as triplicate, which does not override the endpoint-specific n = 5. The separate three bags selected for biochemical composition are not the biomass-growth denominator.",
+            "locator": "Actual Figure 2 caption, p. 4; Table 2 footnote and continuation of Section 2.2, p. 5; Sections 3.4.1 and 3.5, pp. 10 and 12",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+          }
+        ]
+      },
+      "sampling_context": "Day 14 final growth observation. The sampling unit and replication limits are retained; no earlier plotted values are digitized."
+    },
+    {
+      "measurement_id": "utex-lb275-400l-five-bag-biomass-day14",
+      "condition_id": "utex-lb275-400l-five-bag",
+      "endpoint": "BIOMASS",
+      "name": "Final biomass concentration",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "1.22 ± 0.049",
+        "qualifier": "REPORTED",
+        "value": 1.22,
+        "unit": "g L−1",
+        "basis": "Final dry-biomass-equivalent concentration from OD750nm correlated with a dry-weight calibration, Table 2; source mean ± SD, n = 5. The five samples correspond to constituent bags; independent full-system repeats are not established.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/md19060290",
+            "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+            "claim": "Section 3.4.1 follows growth for 14 days using OD750nm correlated with a prior dry-weight standard curve. The described calibration preparation centrifuges and washes cells, filters suspensions through pre-weighed glass-fibre filters, and dries at 95 °C to constant weight before reweighing. The selected final concentrations are empirical calibrated biomass measurements. They are separate from the source-calculated net productivity, specific growth rate and doubling-time columns. The calibration equation, its uncertainty and the cited Perez et al. full method were not independently obtained.",
+            "locator": "Section 3.4.1 Cell Growth, p. 10; actual Table 2 final biomass column, p. 5",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md19060290",
+            "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+            "claim": "Table 2 reports final biomass concentration 1.22 ± 0.049 g L−1 for the aggregate 400 L culture, with SD and n = 5. Section 2.2 and actual Figure 2 place the final observation at day 14. Section 3.4.1 says growth at this stage was determined in the five constituent bags, which are not five independent repetitions of a full 400 L system.",
+            "locator": "Actual Table 2, 400 L row, final biomass concentration column and footnote, p. 5; actual Figure 2 and Section 2.2, p. 4; Section 3.4.1, p. 10",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+          },
+          {
+            "reference": "https://doi.org/10.3390/md19060290",
+            "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+            "claim": "Figure 2 and Table 2 specify SD with n = 3 for 16 and 80 L and n = 5 for 400 L. Section 3.4.1 calls the first two growth determinations triplicate and the last determinations measurements in five bags; independence and the sample hierarchy of the first two are not established. Section 3.5 instead generically describes all experimental data as triplicate, which does not override the endpoint-specific n = 5. The separate three bags selected for biochemical composition are not the biomass-growth denominator.",
+            "locator": "Actual Figure 2 caption, p. 4; Table 2 footnote and continuation of Section 2.2, p. 5; Sections 3.4.1 and 3.5, pp. 10 and 12",
+            "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+          }
+        ]
+      },
+      "sampling_context": "Day 14 final growth observation. The sampling unit and replication limits are retained; no earlier plotted values are digitized."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "utex-lb275-16l-to-80l-biomass",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "utex-lb275-16l-carboy",
+        "utex-lb275-80l-bag"
+      ],
+      "measurement_ids": [
+        "utex-lb275-16l-carboy-biomass-day14",
+        "utex-lb275-80l-bag-biomass-day14"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Section 2.2 explicitly reports higher final biomass per litre in the 80 L bag culture than in the 16 L culture. The selected Table 2 values refer to day 14, the same reported strain and the study’s cultivation sequence. Physical format, inoculum history and sampling hierarchy differ; the source supplies no exact significance test for this selected pair.",
+      "interpretation": "Retain the author-reported higher endpoint as a descriptive observed transfer. No ratio, unit conversion, independent hypothesis test, causal volume effect or equivalence claim is inferred. The 400 L stage is an expansion using parallel units, not a single 400 L vessel.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Section 3.1 reports a 20 L polycarbonate carboy containing 16 L of culturing medium. That culture is transferred to inoculate a single hanging bag with 80 L working volume; the bag culture then inoculates five bags to obtain a reported final aggregate culture volume of 400 L. The paper explicitly describes expansion by increasing the number of 80 L units. The 400 L observation is source reported, not a curator sum or the nominal capacity of one reactor. The word final refers to the expanded system scale and does not separately measure end-of-run broth.",
+          "locator": "Section 3.1, first paragraph, p. 8; actual Figure 6 and caption, p. 9",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Table 2 reports final biomass concentration 0.95 ± 0.052 g L−1 for the 16 L culture, with SD and n = 3. Section 2.2 explicitly identifies day 14 and calls this the highest biomass content in that culture. Actual Figure 2 assigns the 16 L curve and its visible error bars to this endpoint. No plotted coordinates or earlier observations are digitized.",
+          "locator": "Actual Table 2, 16 L row, final biomass concentration column and footnote, p. 5; Section 2.2 first paragraph and actual Figure 2, p. 4",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Table 2 reports final biomass concentration 1.25 ± 0.081 g L−1 for the 80 L culture, with SD and n = 3. Section 2.2 and actual Figure 2 place this final growth observation at day 14. It is a culture concentration, not biomass yield, accumulated dry mass or a productivity rate.",
+          "locator": "Actual Table 2, 80 L row, final biomass concentration column and footnote, p. 5; Section 2.2 and actual Figure 2, p. 4",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Figure 2 and Table 2 specify SD with n = 3 for 16 and 80 L and n = 5 for 400 L. Section 3.4.1 calls the first two growth determinations triplicate and the last determinations measurements in five bags; independence and the sample hierarchy of the first two are not established. Section 3.5 instead generically describes all experimental data as triplicate, which does not override the endpoint-specific n = 5. The separate three bags selected for biochemical composition are not the biomass-growth denominator.",
+          "locator": "Actual Figure 2 caption, p. 4; Table 2 footnote and continuation of Section 2.2, p. 5; Sections 3.4.1 and 3.5, pp. 10 and 12",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Section 2.2 explicitly states that the final biomass per litre in both the 80 and 400 L cultures is higher than in the 16 L culture. Table 2 and Figure 2 supply the corresponding day-14 concentrations from the same reported strain and cultivation sequence. The source proposes transfer of acclimated inoculum as a possible explanation; geometry, physical exposure and replication also differ. This supports two descriptive observed-transfer comparisons, without an isolated volume effect, new ratio or pair-specific significance claim.",
+          "locator": "Section 2.2 first paragraph and final biomass-per-litre sentence, p. 4; actual Figure 2 and Table 2, pp. 4–5; Section 3.1, p. 8",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Section 2.2 separately reports no significant day-14 biomass difference between the 80 and 400 L cultures and interprets this as maintained production. Section 3.5 describes ANOVA and Tukey comparison at p < 0.05. No exact pair-specific p value, equivalence margin or independently reconstructed test is supplied here. The nonsignificance statement is retained as author-reported context and does not create a third statistical-equivalence comparison.",
+          "locator": "Section 2.2 second paragraph, p. 4, continuing on p. 5; Section 3.5 Statistical Analysis, p. 12",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        }
+      ]
+    },
+    {
+      "comparison_id": "utex-lb275-16l-to-400l-biomass",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "utex-lb275-16l-carboy",
+        "utex-lb275-400l-five-bag"
+      ],
+      "measurement_ids": [
+        "utex-lb275-16l-carboy-biomass-day14",
+        "utex-lb275-400l-five-bag-biomass-day14"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Section 2.2 explicitly reports higher final biomass per litre in the 400 L aggregate five-bag culture than in the 16 L culture. The selected Table 2 values refer to day 14, the same reported strain and the study’s cultivation sequence. Physical format, inoculum history and sampling hierarchy differ; the source supplies no exact significance test for this selected pair.",
+      "interpretation": "Retain the author-reported higher endpoint as a descriptive observed transfer. No ratio, unit conversion, independent hypothesis test, causal volume effect or equivalence claim is inferred. The 400 L stage is an expansion using parallel units, not a single 400 L vessel.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Section 3.1 reports a 20 L polycarbonate carboy containing 16 L of culturing medium. That culture is transferred to inoculate a single hanging bag with 80 L working volume; the bag culture then inoculates five bags to obtain a reported final aggregate culture volume of 400 L. The paper explicitly describes expansion by increasing the number of 80 L units. The 400 L observation is source reported, not a curator sum or the nominal capacity of one reactor. The word final refers to the expanded system scale and does not separately measure end-of-run broth.",
+          "locator": "Section 3.1, first paragraph, p. 8; actual Figure 6 and caption, p. 9",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Table 2 reports final biomass concentration 0.95 ± 0.052 g L−1 for the 16 L culture, with SD and n = 3. Section 2.2 explicitly identifies day 14 and calls this the highest biomass content in that culture. Actual Figure 2 assigns the 16 L curve and its visible error bars to this endpoint. No plotted coordinates or earlier observations are digitized.",
+          "locator": "Actual Table 2, 16 L row, final biomass concentration column and footnote, p. 5; Section 2.2 first paragraph and actual Figure 2, p. 4",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Table 2 reports final biomass concentration 1.22 ± 0.049 g L−1 for the aggregate 400 L culture, with SD and n = 5. Section 2.2 and actual Figure 2 place the final observation at day 14. Section 3.4.1 says growth at this stage was determined in the five constituent bags, which are not five independent repetitions of a full 400 L system.",
+          "locator": "Actual Table 2, 400 L row, final biomass concentration column and footnote, p. 5; actual Figure 2 and Section 2.2, p. 4; Section 3.4.1, p. 10",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Figure 2 and Table 2 specify SD with n = 3 for 16 and 80 L and n = 5 for 400 L. Section 3.4.1 calls the first two growth determinations triplicate and the last determinations measurements in five bags; independence and the sample hierarchy of the first two are not established. Section 3.5 instead generically describes all experimental data as triplicate, which does not override the endpoint-specific n = 5. The separate three bags selected for biochemical composition are not the biomass-growth denominator.",
+          "locator": "Actual Figure 2 caption, p. 4; Table 2 footnote and continuation of Section 2.2, p. 5; Sections 3.4.1 and 3.5, pp. 10 and 12",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Section 2.2 explicitly states that the final biomass per litre in both the 80 and 400 L cultures is higher than in the 16 L culture. Table 2 and Figure 2 supply the corresponding day-14 concentrations from the same reported strain and cultivation sequence. The source proposes transfer of acclimated inoculum as a possible explanation; geometry, physical exposure and replication also differ. This supports two descriptive observed-transfer comparisons, without an isolated volume effect, new ratio or pair-specific significance claim.",
+          "locator": "Section 2.2 first paragraph and final biomass-per-litre sentence, p. 4; actual Figure 2 and Table 2, pp. 4–5; Section 3.1, p. 8",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        },
+        {
+          "reference": "https://doi.org/10.3390/md19060290",
+          "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+          "claim": "Section 2.2 separately reports no significant day-14 biomass difference between the 80 and 400 L cultures and interprets this as maintained production. Section 3.5 describes ANOVA and Tukey comparison at p < 0.05. No exact pair-specific p value, equivalence margin or independently reconstructed test is supplied here. The nonsignificance statement is retained as author-reported context and does not create a third statistical-equivalence comparison.",
+          "locator": "Section 2.2 second paragraph, p. 4, continuing on p. 5; Section 3.5 Statistical Analysis, p. 12",
+          "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The 20 L carboy designation is nominal capacity, 16 L is reported culturing medium, 80 L is working volume and 400 L is aggregate actual culture after expansion. No distinct inoculum amount, nominal bag capacity or end-of-run broth is inferred.",
+    "The 400 L stage uses five established bag units. Its concentration mean is not a mass balance or evidence for a single larger vessel; reported aggregate volume is retained without calculation.",
+    "Triplicate 16 and 80 L determinations do not establish independent cultivation replicates. The 400 L n = 5 corresponds to constituent bags; the generic all-triplicate statement and separate three-bag biochemical sampling remain distinct.",
+    "OD750nm was calibrated to dry weight, but the calibration equation, uncertainty and sample hierarchy are not supplied for these selected endpoints. The cited external assay method was not independently read.",
+    "The source uses constant-kLa strategy language despite reporting different cell-free coefficients for carboy and bag systems. Neither identical cultivation mass transfer nor an isolated volume effect is established.",
+    "Sequential inoculum adaptation, geometry, airflow and realized light or mixing exposure can vary with stage. The authors’ acclimation explanation remains an interpretation.",
+    "No exact pair-specific p value is provided for the two higher endpoint comparisons. The separate 80-versus-400 L nonsignificance statement does not establish equivalence or create a third comparison.",
+    "Calculated growth rates, productivity and doubling time, biochemical composition, pigment recovery and food-grade assertions are outside this retained biomass cohort. No safety or product-quality certification is made.",
+    "No external collection crosswalk, complete source-data reanalysis or cited-method audit was performed. Article Figure 1 has a separately stated BioRender template context and is not used as evidence for the retained observations."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/md19060290",
+      "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+      "claim": "Section 3.1 explicitly identifies Porphyridium purpureum UTEX LB275 from the UTEX Culture Collection of Algae. The reported label is preserved; no external catalogue verification, taxonomic crosswalk or equivalence with another Porphyridium strain is asserted.",
+      "locator": "Section 3.1 Microalgal Strain and Culture Conditions, opening sentence, p. 8",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md19060290",
+      "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+      "claim": "Section 3.1 reports a 20 L polycarbonate carboy containing 16 L of culturing medium. That culture is transferred to inoculate a single hanging bag with 80 L working volume; the bag culture then inoculates five bags to obtain a reported final aggregate culture volume of 400 L. The paper explicitly describes expansion by increasing the number of 80 L units. The 400 L observation is source reported, not a curator sum or the nominal capacity of one reactor. The word final refers to the expanded system scale and does not separately measure end-of-run broth.",
+      "locator": "Section 3.1, first paragraph, p. 8; actual Figure 6 and caption, p. 9",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md19060290",
+      "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+      "claim": "The source describes growth at 20 °C under white light of 100 µmol m−2 s−1, an inoculum-medium ratio of 2:8 v/v and a modified f/2 recipe in Section 3.1. Air is filtered and supplied through aerating stones. The ratio is not converted to absolute inoculum or starting-fill quantities. Common stated settings do not establish identical realized light exposure, mixing or physiological state across the carboy and bags. The cited previous optimized culture and external recipe papers were not independently inspected.",
+      "locator": "Section 3.1, pp. 8–9; actual Figure 6, p. 9",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md19060290",
+      "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+      "claim": "The study selects kLa as its scaling parameter using cell-free dynamic oxygen absorption and a source calculation for CO2 transfer. Section 2.1 reports 0.0052 s−1 for the 16 L system and 0.0024 s−1 for the highest tested bag airflow, while describing the strategy as maintaining kLa. The 80 L min−1 airflow is stated for the 80 L and five-bag cultures. These distinct coefficients and cell-free tests do not establish identical realized mass transfer during cultivation; no coefficient, airflow sum or model prediction is imported as a selected growth measurement.",
+      "locator": "Section 2.1, pp. 3–4; Section 3.3 Volumetric Mass Transfer Coefficients, pp. 9–10; Abstract and concluding strategy language",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md19060290",
+      "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+      "claim": "Section 3.4.1 follows growth for 14 days using OD750nm correlated with a prior dry-weight standard curve. The described calibration preparation centrifuges and washes cells, filters suspensions through pre-weighed glass-fibre filters, and dries at 95 °C to constant weight before reweighing. The selected final concentrations are empirical calibrated biomass measurements. They are separate from the source-calculated net productivity, specific growth rate and doubling-time columns. The calibration equation, its uncertainty and the cited Perez et al. full method were not independently obtained.",
+      "locator": "Section 3.4.1 Cell Growth, p. 10; actual Table 2 final biomass column, p. 5",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md19060290",
+      "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+      "claim": "Table 2 reports final biomass concentration 0.95 ± 0.052 g L−1 for the 16 L culture, with SD and n = 3. Section 2.2 explicitly identifies day 14 and calls this the highest biomass content in that culture. Actual Figure 2 assigns the 16 L curve and its visible error bars to this endpoint. No plotted coordinates or earlier observations are digitized.",
+      "locator": "Actual Table 2, 16 L row, final biomass concentration column and footnote, p. 5; Section 2.2 first paragraph and actual Figure 2, p. 4",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md19060290",
+      "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+      "claim": "Table 2 reports final biomass concentration 1.25 ± 0.081 g L−1 for the 80 L culture, with SD and n = 3. Section 2.2 and actual Figure 2 place this final growth observation at day 14. It is a culture concentration, not biomass yield, accumulated dry mass or a productivity rate.",
+      "locator": "Actual Table 2, 80 L row, final biomass concentration column and footnote, p. 5; Section 2.2 and actual Figure 2, p. 4",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md19060290",
+      "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+      "claim": "Table 2 reports final biomass concentration 1.22 ± 0.049 g L−1 for the aggregate 400 L culture, with SD and n = 5. Section 2.2 and actual Figure 2 place the final observation at day 14. Section 3.4.1 says growth at this stage was determined in the five constituent bags, which are not five independent repetitions of a full 400 L system.",
+      "locator": "Actual Table 2, 400 L row, final biomass concentration column and footnote, p. 5; actual Figure 2 and Section 2.2, p. 4; Section 3.4.1, p. 10",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md19060290",
+      "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+      "claim": "Figure 2 and Table 2 specify SD with n = 3 for 16 and 80 L and n = 5 for 400 L. Section 3.4.1 calls the first two growth determinations triplicate and the last determinations measurements in five bags; independence and the sample hierarchy of the first two are not established. Section 3.5 instead generically describes all experimental data as triplicate, which does not override the endpoint-specific n = 5. The separate three bags selected for biochemical composition are not the biomass-growth denominator.",
+      "locator": "Actual Figure 2 caption, p. 4; Table 2 footnote and continuation of Section 2.2, p. 5; Sections 3.4.1 and 3.5, pp. 10 and 12",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md19060290",
+      "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+      "claim": "Section 2.2 explicitly states that the final biomass per litre in both the 80 and 400 L cultures is higher than in the 16 L culture. Table 2 and Figure 2 supply the corresponding day-14 concentrations from the same reported strain and cultivation sequence. The source proposes transfer of acclimated inoculum as a possible explanation; geometry, physical exposure and replication also differ. This supports two descriptive observed-transfer comparisons, without an isolated volume effect, new ratio or pair-specific significance claim.",
+      "locator": "Section 2.2 first paragraph and final biomass-per-litre sentence, p. 4; actual Figure 2 and Table 2, pp. 4–5; Section 3.1, p. 8",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+    },
+    {
+      "reference": "https://doi.org/10.3390/md19060290",
+      "title": "Rodas-Zuluaga et al. (2021). Implementation of kLa-Based Strategy for Scaling Up Porphyridium purpureum (Red Marine Microalga) to Produce High-Value Phycoerythrin, Fatty Acids, and Proteins",
+      "claim": "Section 2.2 separately reports no significant day-14 biomass difference between the 80 and 400 L cultures and interprets this as maintained production. Section 3.5 describes ANOVA and Tukey comparison at p < 0.05. No exact pair-specific p value, equivalence margin or independently reconstructed test is supplied here. The nonsignificance statement is retained as author-reported context and does not create a third statistical-equivalence comparison.",
+      "locator": "Section 2.2 second paragraph, p. 4, continuing on p. 5; Section 3.5 Statistical Analysis, p. 12",
+      "source_license": "CC BY 4.0; article-specific copyright and licence notice on PDF p. 1"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "reason": "Actual volume trajectories, terminal broth amounts, nominal bag capacities and absolute inoculum delivery remain unestablished without calculation."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Clarify independent culture/sample/analytical hierarchy, calibration uncertainty and the generic triplicate versus stage-specific five-bag descriptions."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Resolve realized light/mixing and mass-transfer exposure, sequential inoculum effects and pair-specific statistical basis without treating nonsignificance as equivalence."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource mapping was established."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T16:18:32Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Curate UTEX LB275 day-14 biomass scale transfer",
+      "history_file": "history/records/porphyridium-purpureum-utex-lb275-biomass-scale-transfer/2026-12-13T161832Z-codex-researcher-72fd50.yaml"
+    }
+  ]
+}

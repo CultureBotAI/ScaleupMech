@@ -1,0 +1,543 @@
+{
+  "id": "ScaleupMech:saccharomyces-cerevisiae-ethanol-red-oilcane-scale-transfer",
+  "name": "Saccharomyces cerevisiae Ethanol Red oilcane-juice ethanol scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "The commercial Ethanol Red® yeast was cultivated in a 250 mL flask with 100 mL initial juice medium and a 3 L fermenter with 1 L stated working volume. The source reports paired 30 h ethanol titers and qualitatively similar production profiles. Changed agitation and pH control, inoculum reporting and source-access limits constrain interpretation.",
+  "organism": {
+    "reported_name": "Saccharomyces cerevisiae",
+    "strain_label": "Ethanol Red®",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+        "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+        "claim": "The article identifies Saccharomyces cerevisiae and Section 2.3 names the commercial Ethanol Red® yeast obtained from Fermentis-Lesaffre Yeast Corporation. This preserves the paper-reported species and commercial strain label; no culture-collection accession, genotype, synonym or external taxonomic mapping is inferred.",
+        "locator": "Abstract, p. 1; Section 2.3 Oilcane juice fermentation, p. 3, strain and seed-culture passage",
+        "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Actual oilcane-juice fermentation for ethanol at two cultivation scales. Preserve observed HPLC titers and the caption-defined mean/SD scope; exclude other organisms, cell-free hydrolysis and whole-process mass balance from this culture comparison.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+        "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+        "claim": "Oilcane 1566 juice is the substrate for the selected Ethanol Red fermentation, distinct from bagasse hydrolysate used for the separate R. toruloides cultures. Section 2.1 describes juice extraction and storage at −10 °C until fermentation. Section 2.3 adds 4 g/L urea to the juice medium and presents the larger culture as scale-up of this fermentation; it does not separately restate a complete larger-run recipe or verify identical initial sugar concentrations in each replicate. The YPD seed medium is not substituted for the production medium.",
+        "locator": "Section 2.1 Feedstock processing and pretreatment, p. 2, juice preparation/storage; Section 2.3, p. 3; contrast Section 2.4 Oilcane hydrolysate cell culture and preparation, p. 3",
+        "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+        "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+        "claim": "Section 2.6 reports ethanol concentration measured by HPLC with a refractive-index detector and an Aminex HPX-87H column. The separately described HPX-87P method measures juice sugars, and the lipid/colorimetric and fatty-acid methods concern other endpoints. The retained ethanol titers are experimental concentration measurements, not source-calculated yields/productivities or graph-derived values. Detailed ethanol sample preparation, calibration and technical-repeat counts are not separately stated in this paragraph.",
+        "locator": "Section 2.6 Biomass, Sugar, and lipid quantification, p. 4, ethanol HPLC-RID paragraph and following juice-sugar paragraph",
+        "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+        "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+        "claim": "At 30 h, Section 3.3 reports ethanol titer of 104.33 ± 0.83 g/L in shake flasks and 106.37 ± 1.09 g/L at the same timepoint in the bioreactor. The Figure 2 caption identifies data points as averages of two independent experiments with standard-deviation error bars. These exact means and uncertainties are transcribed from the prose; neither their numeric values nor cohort assignments are estimated from the graphic. The caption does not further specify technical-repeat or vessel-level sampling hierarchy.",
+        "locator": "Section 3.3 Juice fermentation, p. 5, first paragraph; Figure 2 caption, p. 5 (caption text only; actual graphical series not inspected)",
+        "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+        "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+        "claim": "Section 3.3 explicitly describes similar ethanol-production and sugar-consumption profiles between shake-flask and bioreactor conditions and reports both selected ethanol titers at 30 h. This supports a qualitative source-reported comparison for these observed cultures. No between-scale hypothesis test, equivalence margin or isolated volume effect is reported in the inspected passage. Agitation changes from flask shaking at 160 RPM to a 300 RPM impeller, and initial flask pH adjustment differs from maintained reactor pH; oxygen exposure and initial reactor inoculum are not independently matched.",
+        "locator": "Section 3.3 Juice fermentation, p. 5, opening comparison and 30 h results; Section 2.3, p. 3, flask and scale-up controls",
+        "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+        "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+        "claim": "Section 3.7 separately describes a juice-fermentation mass balance using 103.7 g/L ethanol, distinct from the two explicitly assigned 30 h titers in Section 3.3. That mass-balance passage does not resolve this value to either selected replicate mean. It is retained as an unresolved source-scope difference and is not used to replace a selected titer or construct another cultivation volume. The source-calculated yields, sugar-consumption rates, ethanol productivities, whole-process recovery, cell-free hydrolysis and R. toruloides lipid cultures are outside the selected comparison.",
+        "locator": "Section 3.3 Juice fermentation, p. 5; Section 3.7 Mass balance, p. 7, juice-fermentation paragraph; Sections 2.2 and 2.4–2.5, pp. 3–4, excluded hydrolysis/other-organism operations",
+        "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "ethanol-red-oilcane-flask",
+      "name": "Ethanol Red oilcane juice fermentation in a screw-cap flask",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual 30 h flask fermentation at 30 °C and 160 RPM, with initial medium pH adjustment to 5.6. Nominal vessel, initial medium and the contextually reported seed addition are distinct volume roles.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "mL",
+            "basis": "Nominal screw-cap conical flask capacity; distinct from the 100 mL medium amount and seed addition.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+                "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+                "claim": "The juice-fermentation flask protocol uses 250 mL screw-cap conical flasks containing 100 mL of oilcane juice medium with 4 g/L urea. The medium pH is adjusted to 5.6 with 5 M NaOH and autoclaved at 121 °C for 20 min before fermentation. After inoculation, flasks are incubated at 30 °C and 160 RPM for 30 h. The 250 mL size is nominal vessel capacity and 100 mL is the medium amount; no total initial broth, final broth or inferred 101 mL fill is supplied.",
+                "locator": "Introduction final paragraph, p. 2, 250 mL and 3 L capacity statement; Section 2.3 Oilcane juice fermentation, p. 3, flask protocol",
+                "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "mL",
+            "basis": "Oilcane juice medium contained in the flask before the described inoculation. Not an inferred total initial culture, working or final broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+                "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+                "claim": "The juice-fermentation flask protocol uses 250 mL screw-cap conical flasks containing 100 mL of oilcane juice medium with 4 g/L urea. The medium pH is adjusted to 5.6 with 5 M NaOH and autoclaved at 121 °C for 20 min before fermentation. After inoculation, flasks are incubated at 30 °C and 160 RPM for 30 h. The 250 mL size is nominal vessel capacity and 100 mL is the medium amount; no total initial broth, final broth or inferred 101 mL fill is supplied.",
+                "locator": "Introduction final paragraph, p. 2, 250 mL and 3 L capacity statement; Section 2.3 Oilcane juice fermentation, p. 3, flask protocol",
+                "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "1",
+            "qualifier": "REPORTED",
+            "value": 1,
+            "unit": "mL",
+            "basis": "Seed-culture addition stated for juice fermentation immediately before the flask protocol. This contextual observation is not assigned to the later reactor scale-up or added to the medium to calculate total fill.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+                "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+                "claim": "Section 2.3 prepares YPD seed medium with 10 g/L yeast extract, 20 g/L peptone and 20 g/L glucose, then grows Ethanol Red® at 30 °C and 140 RPM for 18 h. It reports 1 mL of seed culture as the juice-fermentation inoculum, providing initial OD600 0.8, immediately before describing the flask protocol. The 1 mL observation is retained in that protocol context only; the subsequent larger-run paragraph does not separately state its absolute inoculum or initial OD. No proportional inoculum scale-up or seed-vessel volume is inferred.",
+                "locator": "Section 2.3 Oilcane juice fermentation, p. 3, YPD/seed passage immediately preceding the flask protocol and subsequent scale-up passage",
+                "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Oilcane 1566 juice with 4 g/L urea; pH 5.6 in the described juice-fermentation protocol. Larger-run medium is described by scale-up linkage, not a separately repeated full recipe. YPD is seed medium only.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+            "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+            "claim": "Oilcane 1566 juice is the substrate for the selected Ethanol Red fermentation, distinct from bagasse hydrolysate used for the separate R. toruloides cultures. Section 2.1 describes juice extraction and storage at −10 °C until fermentation. Section 2.3 adds 4 g/L urea to the juice medium and presents the larger culture as scale-up of this fermentation; it does not separately restate a complete larger-run recipe or verify identical initial sugar concentrations in each replicate. The YPD seed medium is not substituted for the production medium.",
+            "locator": "Section 2.1 Feedstock processing and pretreatment, p. 2, juice preparation/storage; Section 2.3, p. 3; contrast Section 2.4 Oilcane hydrolysate cell culture and preparation, p. 3",
+            "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+            "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+            "claim": "The juice-fermentation flask protocol uses 250 mL screw-cap conical flasks containing 100 mL of oilcane juice medium with 4 g/L urea. The medium pH is adjusted to 5.6 with 5 M NaOH and autoclaved at 121 °C for 20 min before fermentation. After inoculation, flasks are incubated at 30 °C and 160 RPM for 30 h. The 250 mL size is nominal vessel capacity and 100 mL is the medium amount; no total initial broth, final broth or inferred 101 mL fill is supplied.",
+            "locator": "Introduction final paragraph, p. 2, 250 mL and 3 L capacity statement; Section 2.3 Oilcane juice fermentation, p. 3, flask protocol",
+            "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+            "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+            "claim": "The source explicitly scales up juice fermentation in a 3 L fermenter with 1 L working volume. The culture is maintained at 30 °C and 300 RPM for 30 h, with pH 5.6 maintained using 5 N NaOH and 5 N H2SO4. The reactor passage states anaerobic fermentation without sparging air. Nominal capacity and explicit working volume are separate roles; no larger-run inoculum amount, initial medium amount or final broth amount is inferred.",
+            "locator": "Introduction final paragraph, p. 2; Section 2.3 Oilcane juice fermentation, p. 3, scale-up passage beginning Scale-up of this fermentation",
+            "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "The article identifies Saccharomyces cerevisiae and Section 2.3 names the commercial Ethanol Red® yeast obtained from Fermentis-Lesaffre Yeast Corporation. This preserves the paper-reported species and commercial strain label; no culture-collection accession, genotype, synonym or external taxonomic mapping is inferred.",
+          "locator": "Abstract, p. 1; Section 2.3 Oilcane juice fermentation, p. 3, strain and seed-culture passage",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "The juice-fermentation flask protocol uses 250 mL screw-cap conical flasks containing 100 mL of oilcane juice medium with 4 g/L urea. The medium pH is adjusted to 5.6 with 5 M NaOH and autoclaved at 121 °C for 20 min before fermentation. After inoculation, flasks are incubated at 30 °C and 160 RPM for 30 h. The 250 mL size is nominal vessel capacity and 100 mL is the medium amount; no total initial broth, final broth or inferred 101 mL fill is supplied.",
+          "locator": "Introduction final paragraph, p. 2, 250 mL and 3 L capacity statement; Section 2.3 Oilcane juice fermentation, p. 3, flask protocol",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "Section 2.3 prepares YPD seed medium with 10 g/L yeast extract, 20 g/L peptone and 20 g/L glucose, then grows Ethanol Red® at 30 °C and 140 RPM for 18 h. It reports 1 mL of seed culture as the juice-fermentation inoculum, providing initial OD600 0.8, immediately before describing the flask protocol. The 1 mL observation is retained in that protocol context only; the subsequent larger-run paragraph does not separately state its absolute inoculum or initial OD. No proportional inoculum scale-up or seed-vessel volume is inferred.",
+          "locator": "Section 2.3 Oilcane juice fermentation, p. 3, YPD/seed passage immediately preceding the flask protocol and subsequent scale-up passage",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "Oilcane 1566 juice is the substrate for the selected Ethanol Red fermentation, distinct from bagasse hydrolysate used for the separate R. toruloides cultures. Section 2.1 describes juice extraction and storage at −10 °C until fermentation. Section 2.3 adds 4 g/L urea to the juice medium and presents the larger culture as scale-up of this fermentation; it does not separately restate a complete larger-run recipe or verify identical initial sugar concentrations in each replicate. The YPD seed medium is not substituted for the production medium.",
+          "locator": "Section 2.1 Feedstock processing and pretreatment, p. 2, juice preparation/storage; Section 2.3, p. 3; contrast Section 2.4 Oilcane hydrolysate cell culture and preparation, p. 3",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "At 30 h, Section 3.3 reports ethanol titer of 104.33 ± 0.83 g/L in shake flasks and 106.37 ± 1.09 g/L at the same timepoint in the bioreactor. The Figure 2 caption identifies data points as averages of two independent experiments with standard-deviation error bars. These exact means and uncertainties are transcribed from the prose; neither their numeric values nor cohort assignments are estimated from the graphic. The caption does not further specify technical-repeat or vessel-level sampling hierarchy.",
+          "locator": "Section 3.3 Juice fermentation, p. 5, first paragraph; Figure 2 caption, p. 5 (caption text only; actual graphical series not inspected)",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "Section 3.3 explicitly describes similar ethanol-production and sugar-consumption profiles between shake-flask and bioreactor conditions and reports both selected ethanol titers at 30 h. This supports a qualitative source-reported comparison for these observed cultures. No between-scale hypothesis test, equivalence margin or isolated volume effect is reported in the inspected passage. Agitation changes from flask shaking at 160 RPM to a 300 RPM impeller, and initial flask pH adjustment differs from maintained reactor pH; oxygen exposure and initial reactor inoculum are not independently matched.",
+          "locator": "Section 3.3 Juice fermentation, p. 5, opening comparison and 30 h results; Section 2.3, p. 3, flask and scale-up controls",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ]
+    },
+    {
+      "condition_id": "ethanol-red-oilcane-reactor",
+      "name": "Ethanol Red oilcane juice fermentation in a 3 L fermenter",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual 30 h scale-up culture at 30 °C and 300 RPM with maintained pH 5.6; the reactor passage reports anaerobic operation without air sparging. The stated 1 L working volume does not supply separate inoculum or final broth amounts.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "3",
+            "qualifier": "REPORTED",
+            "value": 3,
+            "unit": "L",
+            "basis": "Nominal fermenter capacity reported for the juice-fermentation scale-up; separate from its stated working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+                "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+                "claim": "The source explicitly scales up juice fermentation in a 3 L fermenter with 1 L working volume. The culture is maintained at 30 °C and 300 RPM for 30 h, with pH 5.6 maintained using 5 N NaOH and 5 N H2SO4. The reactor passage states anaerobic fermentation without sparging air. Nominal capacity and explicit working volume are separate roles; no larger-run inoculum amount, initial medium amount or final broth amount is inferred.",
+                "locator": "Introduction final paragraph, p. 2; Section 2.3 Oilcane juice fermentation, p. 3, scale-up passage beginning Scale-up of this fermentation",
+                "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "1",
+            "qualifier": "REPORTED",
+            "value": 1,
+            "unit": "L",
+            "basis": "Explicit working volume for the 3 L juice fermenter; not a calculated sum or an inferred initial/final broth amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+                "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+                "claim": "The source explicitly scales up juice fermentation in a 3 L fermenter with 1 L working volume. The culture is maintained at 30 °C and 300 RPM for 30 h, with pH 5.6 maintained using 5 N NaOH and 5 N H2SO4. The reactor passage states anaerobic fermentation without sparging air. Nominal capacity and explicit working volume are separate roles; no larger-run inoculum amount, initial medium amount or final broth amount is inferred.",
+                "locator": "Introduction final paragraph, p. 2; Section 2.3 Oilcane juice fermentation, p. 3, scale-up passage beginning Scale-up of this fermentation",
+                "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Oilcane 1566 juice with 4 g/L urea; pH 5.6 in the described juice-fermentation protocol. Larger-run medium is described by scale-up linkage, not a separately repeated full recipe. YPD is seed medium only.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+            "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+            "claim": "Oilcane 1566 juice is the substrate for the selected Ethanol Red fermentation, distinct from bagasse hydrolysate used for the separate R. toruloides cultures. Section 2.1 describes juice extraction and storage at −10 °C until fermentation. Section 2.3 adds 4 g/L urea to the juice medium and presents the larger culture as scale-up of this fermentation; it does not separately restate a complete larger-run recipe or verify identical initial sugar concentrations in each replicate. The YPD seed medium is not substituted for the production medium.",
+            "locator": "Section 2.1 Feedstock processing and pretreatment, p. 2, juice preparation/storage; Section 2.3, p. 3; contrast Section 2.4 Oilcane hydrolysate cell culture and preparation, p. 3",
+            "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+            "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+            "claim": "The juice-fermentation flask protocol uses 250 mL screw-cap conical flasks containing 100 mL of oilcane juice medium with 4 g/L urea. The medium pH is adjusted to 5.6 with 5 M NaOH and autoclaved at 121 °C for 20 min before fermentation. After inoculation, flasks are incubated at 30 °C and 160 RPM for 30 h. The 250 mL size is nominal vessel capacity and 100 mL is the medium amount; no total initial broth, final broth or inferred 101 mL fill is supplied.",
+            "locator": "Introduction final paragraph, p. 2, 250 mL and 3 L capacity statement; Section 2.3 Oilcane juice fermentation, p. 3, flask protocol",
+            "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+            "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+            "claim": "The source explicitly scales up juice fermentation in a 3 L fermenter with 1 L working volume. The culture is maintained at 30 °C and 300 RPM for 30 h, with pH 5.6 maintained using 5 N NaOH and 5 N H2SO4. The reactor passage states anaerobic fermentation without sparging air. Nominal capacity and explicit working volume are separate roles; no larger-run inoculum amount, initial medium amount or final broth amount is inferred.",
+            "locator": "Introduction final paragraph, p. 2; Section 2.3 Oilcane juice fermentation, p. 3, scale-up passage beginning Scale-up of this fermentation",
+            "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "The article identifies Saccharomyces cerevisiae and Section 2.3 names the commercial Ethanol Red® yeast obtained from Fermentis-Lesaffre Yeast Corporation. This preserves the paper-reported species and commercial strain label; no culture-collection accession, genotype, synonym or external taxonomic mapping is inferred.",
+          "locator": "Abstract, p. 1; Section 2.3 Oilcane juice fermentation, p. 3, strain and seed-culture passage",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "The source explicitly scales up juice fermentation in a 3 L fermenter with 1 L working volume. The culture is maintained at 30 °C and 300 RPM for 30 h, with pH 5.6 maintained using 5 N NaOH and 5 N H2SO4. The reactor passage states anaerobic fermentation without sparging air. Nominal capacity and explicit working volume are separate roles; no larger-run inoculum amount, initial medium amount or final broth amount is inferred.",
+          "locator": "Introduction final paragraph, p. 2; Section 2.3 Oilcane juice fermentation, p. 3, scale-up passage beginning Scale-up of this fermentation",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "Oilcane 1566 juice is the substrate for the selected Ethanol Red fermentation, distinct from bagasse hydrolysate used for the separate R. toruloides cultures. Section 2.1 describes juice extraction and storage at −10 °C until fermentation. Section 2.3 adds 4 g/L urea to the juice medium and presents the larger culture as scale-up of this fermentation; it does not separately restate a complete larger-run recipe or verify identical initial sugar concentrations in each replicate. The YPD seed medium is not substituted for the production medium.",
+          "locator": "Section 2.1 Feedstock processing and pretreatment, p. 2, juice preparation/storage; Section 2.3, p. 3; contrast Section 2.4 Oilcane hydrolysate cell culture and preparation, p. 3",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "At 30 h, Section 3.3 reports ethanol titer of 104.33 ± 0.83 g/L in shake flasks and 106.37 ± 1.09 g/L at the same timepoint in the bioreactor. The Figure 2 caption identifies data points as averages of two independent experiments with standard-deviation error bars. These exact means and uncertainties are transcribed from the prose; neither their numeric values nor cohort assignments are estimated from the graphic. The caption does not further specify technical-repeat or vessel-level sampling hierarchy.",
+          "locator": "Section 3.3 Juice fermentation, p. 5, first paragraph; Figure 2 caption, p. 5 (caption text only; actual graphical series not inspected)",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "Section 3.3 explicitly describes similar ethanol-production and sugar-consumption profiles between shake-flask and bioreactor conditions and reports both selected ethanol titers at 30 h. This supports a qualitative source-reported comparison for these observed cultures. No between-scale hypothesis test, equivalence margin or isolated volume effect is reported in the inspected passage. Agitation changes from flask shaking at 160 RPM to a 300 RPM impeller, and initial flask pH adjustment differs from maintained reactor pH; oxygen exposure and initial reactor inoculum are not independently matched.",
+          "locator": "Section 3.3 Juice fermentation, p. 5, opening comparison and 30 h results; Section 2.3, p. 3, flask and scale-up controls",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "ethanol-red-oilcane-flask-ethanol-30h",
+      "condition_id": "ethanol-red-oilcane-flask",
+      "endpoint": "TITER",
+      "name": "Ethanol titer",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "104.33 ± 0.83",
+        "qualifier": "REPORTED",
+        "value": 104.33,
+        "unit": "g/L",
+        "basis": "Reported ethanol mass concentration in the selected juice-fermentation culture at 30 h, measured by HPLC-RID. The literal preserves the mean and reported ± uncertainty; Figure 2 caption defines SD for averages of two independent experiments. No yield, rate, extract concentration or new uncertainty bound is calculated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+            "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+            "claim": "At 30 h, Section 3.3 reports ethanol titer of 104.33 ± 0.83 g/L in shake flasks and 106.37 ± 1.09 g/L at the same timepoint in the bioreactor. The Figure 2 caption identifies data points as averages of two independent experiments with standard-deviation error bars. These exact means and uncertainties are transcribed from the prose; neither their numeric values nor cohort assignments are estimated from the graphic. The caption does not further specify technical-repeat or vessel-level sampling hierarchy.",
+            "locator": "Section 3.3 Juice fermentation, p. 5, first paragraph; Figure 2 caption, p. 5 (caption text only; actual graphical series not inspected)",
+            "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+            "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+            "claim": "Section 2.6 reports ethanol concentration measured by HPLC with a refractive-index detector and an Aminex HPX-87H column. The separately described HPX-87P method measures juice sugars, and the lipid/colorimetric and fatty-acid methods concern other endpoints. The retained ethanol titers are experimental concentration measurements, not source-calculated yields/productivities or graph-derived values. Detailed ethanol sample preparation, calibration and technical-repeat counts are not separately stated in this paragraph.",
+            "locator": "Section 2.6 Biomass, Sugar, and lipid quantification, p. 4, ethanol HPLC-RID paragraph and following juice-sugar paragraph",
+            "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        ]
+      },
+      "sampling_context": "30 h endpoint explicitly assigned by Section 3.3. Figure 2 caption reports averages of two independent experiments and SD; technical-repeat and further culture/sampling hierarchy are not supplied. The actual plot and underlying CSV were not inspected; exact numbers come from prose."
+    },
+    {
+      "measurement_id": "ethanol-red-oilcane-reactor-ethanol-30h",
+      "condition_id": "ethanol-red-oilcane-reactor",
+      "endpoint": "TITER",
+      "name": "Ethanol titer",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "106.37 ± 1.09",
+        "qualifier": "REPORTED",
+        "value": 106.37,
+        "unit": "g/L",
+        "basis": "Reported ethanol mass concentration in the selected juice-fermentation culture at 30 h, measured by HPLC-RID. The literal preserves the mean and reported ± uncertainty; Figure 2 caption defines SD for averages of two independent experiments. No yield, rate, extract concentration or new uncertainty bound is calculated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+            "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+            "claim": "At 30 h, Section 3.3 reports ethanol titer of 104.33 ± 0.83 g/L in shake flasks and 106.37 ± 1.09 g/L at the same timepoint in the bioreactor. The Figure 2 caption identifies data points as averages of two independent experiments with standard-deviation error bars. These exact means and uncertainties are transcribed from the prose; neither their numeric values nor cohort assignments are estimated from the graphic. The caption does not further specify technical-repeat or vessel-level sampling hierarchy.",
+            "locator": "Section 3.3 Juice fermentation, p. 5, first paragraph; Figure 2 caption, p. 5 (caption text only; actual graphical series not inspected)",
+            "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+            "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+            "claim": "Section 2.6 reports ethanol concentration measured by HPLC with a refractive-index detector and an Aminex HPX-87H column. The separately described HPX-87P method measures juice sugars, and the lipid/colorimetric and fatty-acid methods concern other endpoints. The retained ethanol titers are experimental concentration measurements, not source-calculated yields/productivities or graph-derived values. Detailed ethanol sample preparation, calibration and technical-repeat counts are not separately stated in this paragraph.",
+            "locator": "Section 2.6 Biomass, Sugar, and lipid quantification, p. 4, ethanol HPLC-RID paragraph and following juice-sugar paragraph",
+            "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        ]
+      },
+      "sampling_context": "30 h endpoint explicitly assigned by Section 3.3. Figure 2 caption reports averages of two independent experiments and SD; technical-repeat and further culture/sampling hierarchy are not supplied. The actual plot and underlying CSV were not inspected; exact numbers come from prose."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "ethanol-red-oilcane-30h-titer-transfer",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "ethanol-red-oilcane-flask",
+        "ethanol-red-oilcane-reactor"
+      ],
+      "endpoint": "TITER",
+      "measurement_ids": [
+        "ethanol-red-oilcane-flask-ethanol-30h",
+        "ethanol-red-oilcane-reactor-ethanol-30h"
+      ],
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "Section 3.3 explicitly describes similar ethanol-production profiles between the two cultures and assigns the selected ethanol concentrations to the same 30 h endpoint. This is qualitative source comparability, without a reported equivalence or between-scale significance test. Flask shaking and initial pH adjustment differ from reactor impeller operation and maintained pH; reactor inoculum and matched oxygen exposure are not independently established. Actual graphical profiles were not assessed.",
+      "interpretation": "The authors report similar ethanol-production profiles, with paired 30 h titers of 104.33 ± 0.83 g/L in flasks and 106.37 ± 1.09 g/L in the reactor. This source-reported similarity is retained without an equivalence test or a newly calculated difference.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "Section 3.3 explicitly describes similar ethanol-production and sugar-consumption profiles between shake-flask and bioreactor conditions and reports both selected ethanol titers at 30 h. This supports a qualitative source-reported comparison for these observed cultures. No between-scale hypothesis test, equivalence margin or isolated volume effect is reported in the inspected passage. Agitation changes from flask shaking at 160 RPM to a 300 RPM impeller, and initial flask pH adjustment differs from maintained reactor pH; oxygen exposure and initial reactor inoculum are not independently matched.",
+          "locator": "Section 3.3 Juice fermentation, p. 5, opening comparison and 30 h results; Section 2.3, p. 3, flask and scale-up controls",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "At 30 h, Section 3.3 reports ethanol titer of 104.33 ± 0.83 g/L in shake flasks and 106.37 ± 1.09 g/L at the same timepoint in the bioreactor. The Figure 2 caption identifies data points as averages of two independent experiments with standard-deviation error bars. These exact means and uncertainties are transcribed from the prose; neither their numeric values nor cohort assignments are estimated from the graphic. The caption does not further specify technical-repeat or vessel-level sampling hierarchy.",
+          "locator": "Section 3.3 Juice fermentation, p. 5, first paragraph; Figure 2 caption, p. 5 (caption text only; actual graphical series not inspected)",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "The juice-fermentation flask protocol uses 250 mL screw-cap conical flasks containing 100 mL of oilcane juice medium with 4 g/L urea. The medium pH is adjusted to 5.6 with 5 M NaOH and autoclaved at 121 °C for 20 min before fermentation. After inoculation, flasks are incubated at 30 °C and 160 RPM for 30 h. The 250 mL size is nominal vessel capacity and 100 mL is the medium amount; no total initial broth, final broth or inferred 101 mL fill is supplied.",
+          "locator": "Introduction final paragraph, p. 2, 250 mL and 3 L capacity statement; Section 2.3 Oilcane juice fermentation, p. 3, flask protocol",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+          "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+          "claim": "The source explicitly scales up juice fermentation in a 3 L fermenter with 1 L working volume. The culture is maintained at 30 °C and 300 RPM for 30 h, with pH 5.6 maintained using 5 N NaOH and 5 N H2SO4. The reactor passage states anaerobic fermentation without sparging air. Nominal capacity and explicit working volume are separate roles; no larger-run inoculum amount, initial medium amount or final broth amount is inferred.",
+          "locator": "Introduction final paragraph, p. 2; Section 2.3 Oilcane juice fermentation, p. 3, scale-up passage beginning Scale-up of this fermentation",
+          "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "Ethanol Red® is a paper-reported commercial strain label. No independent collection accession, genotype or external taxonomy mapping was verified.",
+    "The 100 mL value is initial medium in a 250 mL flask. The separately reported 1 mL juice-fermentation inoculum appears immediately before that protocol; no 101 mL total or corresponding reactor inoculum is inferred. The 1 L reactor value is explicitly working volume, with separate initial and final fills unreported.",
+    "The larger culture is described as scale-up of the juice fermentation; the complete larger recipe, initial sugar concentrations and inoculum density are not separately restated for each replicate. YPD belongs to seed cultivation, not production.",
+    "The two independent experiments and SD are caption-defined. Exact technical-repeat counts and vessel/sampling hierarchy are unspecified; no additional replication is inferred.",
+    "Source-described similar profiles support qualitative comparability only. Different agitation/geometry and pH control prevent attribution to volume alone; no between-scale test or equivalence margin was identified in the retained passage.",
+    "The selected values come directly from Section 3.3 and the Figure 2 caption. Actual Figure 2 graphics were unavailable for direct inspection in this curation; plot agreement, marker assignments and graphical uncertainty have not been verified, and browser-generated approximate values were excluded.",
+    "Illinois Data Bank version 1, DOI 10.13012/B2IDB-7281780_V1 (https://doi.org/10.13012/B2IDB-7281780_V1), lists Fig2_SugarComsumptionBioethanolProduction.csv. Dataset metadata state CC BY 4.0, separate from the article CC BY-NC-ND 4.0 licence. The lead access record completed at 2026-12-13T15:23:05.960762Z records HTTP 403 for the official file download; this is a dated access result, not a new retrieval claim. CSV contents, columns, replicate values and correspondence to the published means remain unverified, and no actual graphic or CSV inspection is implied. The retained titers come from article prose and its Figure 2 caption.",
+    "Section 3.7 reports a separate 103.7 g/L ethanol mass-balance value without mapping it to either selected 30 h mean. The difference remains unresolved; no reconciliation, new endpoint or process-scale culture is manufactured.",
+    "Source-calculated ethanol yields/productivities and sugar-consumption rates, R. toruloides lipid cultures, enzymatic hydrolysis, extraction and overall recoveries are excluded. No source quantity is recomputed.",
+    "Primary publisher-PDF text was publicly readable through the indexed browser source, but an original PDF binary was not acquired during this curation. Source evidence is version-attributed prose/caption coverage, with no fabricated original-file hash or claim of shared publication."
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "Independent accession/genotype verification for the commercial Ethanol Red® label was not established."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "ethanol-red-oilcane-flask",
+      "reason": "Nominal flask, initial medium and contextual seed addition are reported separately; total instantaneous working, actual initial culture and final broth volumes are not established."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "ethanol-red-oilcane-reactor",
+      "reason": "Nominal capacity and working volume are explicit; absolute reactor inoculum, separately specified initial medium and final broth volumes are not reported in the retained protocol."
+    },
+    {
+      "scope": "media",
+      "reason": "The scale-up linkage supports the juice/urea protocol, but complete larger-run recipe and matched initial substrate concentrations are not separately restated."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Actual Figure 2, underlying unavailable CSV, ethanol sample preparation/calibration and detailed replication hierarchy have not been verified beyond the primary prose and caption; the separate mass-balance titer remains unassigned."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source supplies qualitative similar-profile language, not a between-scale equivalence test, isolated volume effect or independently matched inoculum/oxygen histories."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES mapping was established."
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+      "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+      "claim": "The article identifies Saccharomyces cerevisiae and Section 2.3 names the commercial Ethanol Red® yeast obtained from Fermentis-Lesaffre Yeast Corporation. This preserves the paper-reported species and commercial strain label; no culture-collection accession, genotype, synonym or external taxonomic mapping is inferred.",
+      "locator": "Abstract, p. 1; Section 2.3 Oilcane juice fermentation, p. 3, strain and seed-culture passage",
+      "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+      "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+      "claim": "The juice-fermentation flask protocol uses 250 mL screw-cap conical flasks containing 100 mL of oilcane juice medium with 4 g/L urea. The medium pH is adjusted to 5.6 with 5 M NaOH and autoclaved at 121 °C for 20 min before fermentation. After inoculation, flasks are incubated at 30 °C and 160 RPM for 30 h. The 250 mL size is nominal vessel capacity and 100 mL is the medium amount; no total initial broth, final broth or inferred 101 mL fill is supplied.",
+      "locator": "Introduction final paragraph, p. 2, 250 mL and 3 L capacity statement; Section 2.3 Oilcane juice fermentation, p. 3, flask protocol",
+      "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+      "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+      "claim": "Section 2.3 prepares YPD seed medium with 10 g/L yeast extract, 20 g/L peptone and 20 g/L glucose, then grows Ethanol Red® at 30 °C and 140 RPM for 18 h. It reports 1 mL of seed culture as the juice-fermentation inoculum, providing initial OD600 0.8, immediately before describing the flask protocol. The 1 mL observation is retained in that protocol context only; the subsequent larger-run paragraph does not separately state its absolute inoculum or initial OD. No proportional inoculum scale-up or seed-vessel volume is inferred.",
+      "locator": "Section 2.3 Oilcane juice fermentation, p. 3, YPD/seed passage immediately preceding the flask protocol and subsequent scale-up passage",
+      "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+      "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+      "claim": "The source explicitly scales up juice fermentation in a 3 L fermenter with 1 L working volume. The culture is maintained at 30 °C and 300 RPM for 30 h, with pH 5.6 maintained using 5 N NaOH and 5 N H2SO4. The reactor passage states anaerobic fermentation without sparging air. Nominal capacity and explicit working volume are separate roles; no larger-run inoculum amount, initial medium amount or final broth amount is inferred.",
+      "locator": "Introduction final paragraph, p. 2; Section 2.3 Oilcane juice fermentation, p. 3, scale-up passage beginning Scale-up of this fermentation",
+      "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+      "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+      "claim": "Oilcane 1566 juice is the substrate for the selected Ethanol Red fermentation, distinct from bagasse hydrolysate used for the separate R. toruloides cultures. Section 2.1 describes juice extraction and storage at −10 °C until fermentation. Section 2.3 adds 4 g/L urea to the juice medium and presents the larger culture as scale-up of this fermentation; it does not separately restate a complete larger-run recipe or verify identical initial sugar concentrations in each replicate. The YPD seed medium is not substituted for the production medium.",
+      "locator": "Section 2.1 Feedstock processing and pretreatment, p. 2, juice preparation/storage; Section 2.3, p. 3; contrast Section 2.4 Oilcane hydrolysate cell culture and preparation, p. 3",
+      "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+      "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+      "claim": "Section 2.6 reports ethanol concentration measured by HPLC with a refractive-index detector and an Aminex HPX-87H column. The separately described HPX-87P method measures juice sugars, and the lipid/colorimetric and fatty-acid methods concern other endpoints. The retained ethanol titers are experimental concentration measurements, not source-calculated yields/productivities or graph-derived values. Detailed ethanol sample preparation, calibration and technical-repeat counts are not separately stated in this paragraph.",
+      "locator": "Section 2.6 Biomass, Sugar, and lipid quantification, p. 4, ethanol HPLC-RID paragraph and following juice-sugar paragraph",
+      "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+      "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+      "claim": "At 30 h, Section 3.3 reports ethanol titer of 104.33 ± 0.83 g/L in shake flasks and 106.37 ± 1.09 g/L at the same timepoint in the bioreactor. The Figure 2 caption identifies data points as averages of two independent experiments with standard-deviation error bars. These exact means and uncertainties are transcribed from the prose; neither their numeric values nor cohort assignments are estimated from the graphic. The caption does not further specify technical-repeat or vessel-level sampling hierarchy.",
+      "locator": "Section 3.3 Juice fermentation, p. 5, first paragraph; Figure 2 caption, p. 5 (caption text only; actual graphical series not inspected)",
+      "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+      "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+      "claim": "Section 3.3 explicitly describes similar ethanol-production and sugar-consumption profiles between shake-flask and bioreactor conditions and reports both selected ethanol titers at 30 h. This supports a qualitative source-reported comparison for these observed cultures. No between-scale hypothesis test, equivalence margin or isolated volume effect is reported in the inspected passage. Agitation changes from flask shaking at 160 RPM to a 300 RPM impeller, and initial flask pH adjustment differs from maintained reactor pH; oxygen exposure and initial reactor inoculum are not independently matched.",
+      "locator": "Section 3.3 Juice fermentation, p. 5, opening comparison and 30 h results; Section 2.3, p. 3, flask and scale-up controls",
+      "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+      "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+      "claim": "Section 3.7 separately describes a juice-fermentation mass balance using 103.7 g/L ethanol, distinct from the two explicitly assigned 30 h titers in Section 3.3. That mass-balance passage does not resolve this value to either selected replicate mean. It is retained as an unresolved source-scope difference and is not used to replace a selected titer or construct another cultivation volume. The source-calculated yields, sugar-consumption rates, ethanol productivities, whole-process recovery, cell-free hydrolysis and R. toruloides lipid cultures are outside the selected comparison.",
+      "locator": "Section 3.3 Juice fermentation, p. 5; Section 3.7 Mass balance, p. 7, juice-fermentation paragraph; Sections 2.2 and 2.4–2.5, pp. 3–4, excluded hydrolysis/other-organism operations",
+      "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2024.130594",
+      "title": "Deshavath et al. (2024). Scale-up of microbial lipid and bioethanol production from oilcane",
+      "claim": "The published article first page identifies the title, authors and DOI and explicitly carries the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 notice. This article-specific licence is retained; a separate author-deposited dataset licence is not substituted for it.",
+      "locator": "Published article p. 1, title/DOI and final copyright/licence line; inspected public indexed publisher-PDF text",
+      "source_license": "CC BY-NC-ND 4.0; article-specific published-version first-page notice, http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T16:18:33Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate Ethanol Red oilcane ethanol scale transfer",
+      "history_file": "history/records/saccharomyces-cerevisiae-ethanol-red-oilcane-scale-transfer/2026-12-13T161833Z-codex-discover-yeast-fungal-392ef5.yaml"
+    }
+  ]
+}

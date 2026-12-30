@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/bacillus-subtilis-bs-qr-052-protease-scale-context.yaml",
+    "slug": "bacillus-subtilis-bs-qr-052-protease-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T090227Z-codex-discover-yeast-fungal-a97c43",
+    "timestamp": "2026-12-13T09:02:27Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add BS-QR-052 protease cultivation scale context",
+      "details": "Preserve three experimentally reported protease activities separately from the optimization prediction, with unassigned verification volume and explicit volume, assay-unit, medium, control and timing limits; do not infer a matched scale-effect comparison."
+    }
+  ]
+}

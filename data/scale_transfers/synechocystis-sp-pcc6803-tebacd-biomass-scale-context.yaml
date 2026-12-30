@@ -1,0 +1,579 @@
+{
+  "id": "ScaleupMech:synechocystis-sp-pcc6803-tebacd-biomass-scale-context",
+  "name": "Synechocystis sp. PCC 6803 TeBACD historical laboratory and carboy biomass-productivity context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Historical laboratory and later pilot cultivation of the Olive-derived TeBACD transconjugant. The later source explicitly compares 50 mL laboratory culture with individual 20 L carboys and reports biomass productivities of 173 and 29.9 mg DW L-1 d-1. These author calculations retain different study provenance, conditions and rate-window limits. The pilot protein-content aggregate and downstream extraction outcomes are excluded from the selected pair.",
+  "organism": {
+    "reported_name": "Synechocystis sp. PCC 6803",
+    "strain_label": "TeBACD",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+        "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+        "claim": "The pilot source identifies the Synechocystis sp. PCC 6803 'Olive' mutant (ΔcpcBAC2C1D) transconjugated with pPMQAK1-T carrying the T. elongatus TeBACD operon, and calls the resulting strain TeBACD. CT.353 TeBACD is its expression-vector designation, not a culture accession. The laboratory comparator is explicitly attributed to the earlier study of this transconjugant. No parental WT or TeBA outcome is substituted.",
+        "locator": "Materials and methods: Culture strain (s0015), sole paragraph; Table 1 caption and laboratory column",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.mec.2021.e00175",
+        "title": "Puzorjov et al. (2021). Production of thermostable phycocyanin in a mesophilic cyanobacterium. Metabolic Engineering Communications 13:e00175.",
+        "claim": "The earlier study transconjugates an unmarked Synechocystis 'Olive' mutant (ΔcpcBAC2C1D) with self-replicating pPMQAK1-T vectors and explicitly names the T. elongatus-operon transconjugant TeBACD. TeBACD is a distinct line from TeBA, SynO and WT Synechocystis.",
+        "locator": "Materials and methods: Plasmid construction (§2.1, sec2.1), sole paragraph; Results and discussion: Expression of endogenous or heterologous cpcA and cpcB resulted in PC production in the Synechocystis Olive mutant (§3.2, sec3.2), first paragraph",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Photoautotrophic cultivation of the source Olive-derived transconjugant expressing thermostable phycocyanin. The selected endpoint is biomass productivity from actual cultures. The comparison links earlier primary laboratory results to the later pilot study; it does not represent concurrent matched-scale experiments or modeled reactor capacity.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+        "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+        "claim": "The pilot source identifies the Synechocystis sp. PCC 6803 'Olive' mutant (ΔcpcBAC2C1D) transconjugated with pPMQAK1-T carrying the T. elongatus TeBACD operon, and calls the resulting strain TeBACD. CT.353 TeBACD is its expression-vector designation, not a culture accession. The laboratory comparator is explicitly attributed to the earlier study of this transconjugant. No parental WT or TeBA outcome is substituted.",
+        "locator": "Materials and methods: Culture strain (s0015), sole paragraph; Table 1 caption and laboratory column",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+        "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+        "claim": "Table 1 explicitly compares laboratory results attributed to Puzorjov et al. (2021) with this pilot study. Its laboratory culture-volume cell reports 50 mL and its laboratory cultivation period is 5 days. This historical volume is transcribed from the later comparison table; the inspected earlier main article does not separately state a literal 50-mL volume. The later paper’s new 50-mL seed stage is not treated as the historical production culture.",
+        "locator": "Table 1 caption, Culture volume and Cultivation period rows; Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), seed-stage sentences",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+        "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+        "claim": "The source expressly compares historical laboratory and current pilot production in Table 1. Its selected biomass-productivity row describes the same reported strain, with documented differences in medium strength, light, gas supply, replication and cultivation duration. Historical Methods reports 100 rpm shaking; pilot Methods reports aeration but no agitation value, so the actual mixing difference is unresolved. The historical rate uses an exponential-stage definition; the pilot calculation interval is not explicitly resolved. No between-scale test or equivalence statement for this rate pair is supplied. The source proposes more favourable small-scale conditions, including mixing, to explain lower pooled Te-PC content; that hypothesis does not establish a measured mixing contrast or a volume-only cause for the selected biomass-productivity pair.",
+        "locator": "Table 1 caption and laboratory/scale-up columns; Results and discussions: Biomass and thermotolerant phycocyanin productivity of the Synechocystis strain TeBACD (s0065), fifth paragraph; Materials and methods s0020",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+        "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+        "claim": "Harvesting, high-pressure extraction, purity, recovery and thermal-stability results concern downstream samples rather than cultivation biomass productivity. The cited 1350 L flat-panel example is another study, and 13.9 mg PC L-1 d-1 is explicitly estimated for a hypothetical optimised TeBACD process. Neither is an observed TeBACD condition in this record. The 120 L total describes parallel 20 L carboys and is not added as another scale.",
+        "locator": "Introduction (s0005), fifth paragraph; Results and discussions s0065, fifth paragraph; Culture harvest by chitosan-based flocculation (s0070); Extraction of phycocyanin from Synechocystis cells using high pressure homogenisation (s0075); Table 1 downstream rows",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "tebacd-historical-laboratory",
+      "name": "TeBACD historical laboratory culture attributed to the 2021 study",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The later comparison table reports a 50-mL culture and five-day cultivation for the earlier study. Earlier Methods describes BG11, kanamycin selection, 30°C, 100 rpm and continuous white light at 50 μmol photons m−2 s−1 with water-saturated filtered atmospheric air. The later table summarises temperature as 30 ± 1°C; the earlier Methods gives 30°C without that uncertainty. A nominal flask capacity and absolute inoculum for this historical production arm are not assigned from the later seed protocol.",
+      "strain_context": {
+        "summary": "TeBACD is the Olive (ΔcpcBAC2C1D) transconjugant carrying the heterologous operon. It is not the parental Olive mutant, WT or the separate TeBA line.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.mec.2021.e00175",
+            "title": "Puzorjov et al. (2021). Production of thermostable phycocyanin in a mesophilic cyanobacterium. Metabolic Engineering Communications 13:e00175.",
+            "claim": "The earlier study transconjugates an unmarked Synechocystis 'Olive' mutant (ΔcpcBAC2C1D) with self-replicating pPMQAK1-T vectors and explicitly names the T. elongatus-operon transconjugant TeBACD. TeBACD is a distinct line from TeBA, SynO and WT Synechocystis.",
+            "locator": "Materials and methods: Plasmid construction (§2.1, sec2.1), sole paragraph; Results and discussion: Expression of endogenous or heterologous cpcA and cpcB resulted in PC production in the Synechocystis Olive mutant (§3.2, sec3.2), first paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+            "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+            "claim": "The pilot source identifies the Synechocystis sp. PCC 6803 'Olive' mutant (ΔcpcBAC2C1D) transconjugated with pPMQAK1-T carrying the T. elongatus TeBACD operon, and calls the resulting strain TeBACD. CT.353 TeBACD is its expression-vector designation, not a culture accession. The laboratory comparator is explicitly attributed to the earlier study of this transconjugant. No parental WT or TeBA outcome is substituted.",
+            "locator": "Materials and methods: Culture strain (s0015), sole paragraph; Table 1 caption and laboratory column",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "mL",
+            "basis": "Historical culture amount explicitly reported by the later Table 1; not independently stated as a literal 50 mL in the inspected earlier main article, and not the later pilot seed-culture quantity.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+                "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+                "claim": "Table 1 explicitly compares laboratory results attributed to Puzorjov et al. (2021) with this pilot study. Its laboratory culture-volume cell reports 50 mL and its laboratory cultivation period is 5 days. This historical volume is transcribed from the later comparison table; the inspected earlier main article does not separately state a literal 50-mL volume. The later paper’s new 50-mL seed stage is not treated as the historical production culture.",
+                "locator": "Table 1 caption, Culture volume and Cultivation period rows; Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), seed-stage sentences",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "BG11 supplemented with 50 μg mL−1 kanamycin according to the earlier culture Methods. No full BG11 formulation or sterility claim is reconstructed from a different seed stage.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.mec.2021.e00175",
+            "title": "Puzorjov et al. (2021). Production of thermostable phycocyanin in a mesophilic cyanobacterium. Metabolic Engineering Communications 13:e00175.",
+            "claim": "The historical Synechocystis transconjugant cultures use BG11 with 50 μg mL−1 kanamycin, 30°C, continuous white LED light at 50 μmol photons m−2 s−1, shaking at 100 rpm and filter-sterilised water-saturated atmospheric air. Growth experiments have four biological replicates and Figure 2 follows OD750 for five days with mean ± SE bars. These are the earlier experiments, not new matched laboratory experiments in the pilot paper.",
+            "locator": "Materials and methods: Culture conditions (§2.2, sec2.2), sole paragraph; Results and discussion §3.3, first paragraph; actual Figure 2 and caption",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.mec.2021.e00175",
+          "title": "Puzorjov et al. (2021). Production of thermostable phycocyanin in a mesophilic cyanobacterium. Metabolic Engineering Communications 13:e00175.",
+          "claim": "The earlier study transconjugates an unmarked Synechocystis 'Olive' mutant (ΔcpcBAC2C1D) with self-replicating pPMQAK1-T vectors and explicitly names the T. elongatus-operon transconjugant TeBACD. TeBACD is a distinct line from TeBA, SynO and WT Synechocystis.",
+          "locator": "Materials and methods: Plasmid construction (§2.1, sec2.1), sole paragraph; Results and discussion: Expression of endogenous or heterologous cpcA and cpcB resulted in PC production in the Synechocystis Olive mutant (§3.2, sec3.2), first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+          "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+          "claim": "Table 1 explicitly compares laboratory results attributed to Puzorjov et al. (2021) with this pilot study. Its laboratory culture-volume cell reports 50 mL and its laboratory cultivation period is 5 days. This historical volume is transcribed from the later comparison table; the inspected earlier main article does not separately state a literal 50-mL volume. The later paper’s new 50-mL seed stage is not treated as the historical production culture.",
+          "locator": "Table 1 caption, Culture volume and Cultivation period rows; Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), seed-stage sentences",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.mec.2021.e00175",
+          "title": "Puzorjov et al. (2021). Production of thermostable phycocyanin in a mesophilic cyanobacterium. Metabolic Engineering Communications 13:e00175.",
+          "claim": "The historical Synechocystis transconjugant cultures use BG11 with 50 μg mL−1 kanamycin, 30°C, continuous white LED light at 50 μmol photons m−2 s−1, shaking at 100 rpm and filter-sterilised water-saturated atmospheric air. Growth experiments have four biological replicates and Figure 2 follows OD750 for five days with mean ± SE bars. These are the earlier experiments, not new matched laboratory experiments in the pilot paper.",
+          "locator": "Materials and methods: Culture conditions (§2.2, sec2.2), sole paragraph; Results and discussion §3.3, first paragraph; actual Figure 2 and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.mec.2021.e00175",
+          "title": "Puzorjov et al. (2021). Production of thermostable phycocyanin in a mesophilic cyanobacterium. Metabolic Engineering Communications 13:e00175.",
+          "claim": "The earlier source defines biomass productivity as the difference in biomass concentration between the start and end of the exponential stage divided by the number of days between them. Its Table 1 gives TeBACD biomass productivity 173 and PC productivity 19.4 as separate calculations from culture results. The neighbouring 51.6 L PBR volume is a hypothetical model requirement, not an observed laboratory or pilot culture. Exact exponential-stage boundaries and a complete OD-to-dry-biomass conversion are not supplied by these retained passages.",
+          "locator": "Materials and methods: Biomass and phycocyanin productivities (§2.6, sec2.6), sole paragraph and equation; Results and discussion §3.9, first paragraph; Table 1 TeBACD row and footnotes a–d; Figure 2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "tebacd-pilot-white-2xbg11",
+      "name": "TeBACD individual pilot carboy, white light and 2xBG11",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The selected second-experiment arm cultivates TeBACD for 24 days in individual 20-L carboys using 2xBG11 without kanamycin and continuous white light at 300 μmol photons m−2 s−1. Temperature is maintained at 30 ± 1°C and filtered water-saturated air with 2% CO2 is supplied at 3 L min−1. Each condition has three carboys. Red-light and 18-day antibiotic-comparison arms are separate. The six-carboy 120-L total is not a single vessel.",
+      "strain_context": {
+        "summary": "Same source-reported Olive-derived TeBACD transconjugant. CT.353 denotes the reported expression vector; it is not used as an independent organism accession.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+            "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+            "claim": "The pilot source identifies the Synechocystis sp. PCC 6803 'Olive' mutant (ΔcpcBAC2C1D) transconjugated with pPMQAK1-T carrying the T. elongatus TeBACD operon, and calls the resulting strain TeBACD. CT.353 TeBACD is its expression-vector designation, not a culture accession. The laboratory comparator is explicitly attributed to the earlier study of this transconjugant. No parental WT or TeBA outcome is substituted.",
+            "locator": "Materials and methods: Culture strain (s0015), sole paragraph; Table 1 caption and laboratory column",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "20",
+            "qualifier": "REPORTED",
+            "value": 20,
+            "unit": "L",
+            "basis": "Reported size of an individual carboy, distinct from the separate culture-volume entry.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+                "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+                "claim": "The source transfers an explicitly reported 500 mL seed culture into a 20 L carboy containing 19.5 L of medium. Table 1 separately reports a pilot culture volume of 20 L. Carboy size, initial-medium amount, inoculum and reported culture amount have distinct roles; no summed or measured final working volume is invented. The Introduction explicitly defines 120 L as six separate 20 L carboys, and Figure 2 shows six vessels, not a single 120-L reactor.",
+                "locator": "Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), sole paragraph, seed transfer and carboy sentences; Table 1 Culture volume row; Introduction (s0005), fifth paragraph; actual Figure 2A and caption",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "19.5",
+            "qualifier": "REPORTED",
+            "value": 19.5,
+            "unit": "L",
+            "basis": "Medium present in the carboy before transfer of the separately reported seed culture.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+                "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+                "claim": "The source transfers an explicitly reported 500 mL seed culture into a 20 L carboy containing 19.5 L of medium. Table 1 separately reports a pilot culture volume of 20 L. Carboy size, initial-medium amount, inoculum and reported culture amount have distinct roles; no summed or measured final working volume is invented. The Introduction explicitly defines 120 L as six separate 20 L carboys, and Figure 2 shows six vessels, not a single 120-L reactor.",
+                "locator": "Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), sole paragraph, seed transfer and carboy sentences; Table 1 Culture volume row; Introduction (s0005), fifth paragraph; actual Figure 2A and caption",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "500",
+            "qualifier": "REPORTED",
+            "value": 500,
+            "unit": "mL",
+            "basis": "Reported seed culture transferred into each pilot carboy; no unit conversion or new volume sum is made.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+                "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+                "claim": "The source transfers an explicitly reported 500 mL seed culture into a 20 L carboy containing 19.5 L of medium. Table 1 separately reports a pilot culture volume of 20 L. Carboy size, initial-medium amount, inoculum and reported culture amount have distinct roles; no summed or measured final working volume is invented. The Introduction explicitly defines 120 L as six separate 20 L carboys, and Figure 2 shows six vessels, not a single 120-L reactor.",
+                "locator": "Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), sole paragraph, seed transfer and carboy sentences; Table 1 Culture volume row; Introduction (s0005), fifth paragraph; actual Figure 2A and caption",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "quantity": {
+            "reported_value": "20",
+            "qualifier": "REPORTED",
+            "value": 20,
+            "unit": "L",
+            "basis": "Pilot culture amount reported directly in Table 1; not derived by adding medium and inoculum and not a final-broth measurement.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+                "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+                "claim": "The source transfers an explicitly reported 500 mL seed culture into a 20 L carboy containing 19.5 L of medium. Table 1 separately reports a pilot culture volume of 20 L. Carboy size, initial-medium amount, inoculum and reported culture amount have distinct roles; no summed or measured final working volume is invented. The Introduction explicitly defines 120 L as six separate 20 L carboys, and Figure 2 shows six vessels, not a single 120-L reactor.",
+                "locator": "Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), sole paragraph, seed transfer and carboy sentences; Table 1 Culture volume row; Introduction (s0005), fifth paragraph; actual Figure 2A and caption",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "2xBG11 without kanamycin for the selected white-light arm. Full ingredient-level equivalence with historical BG11 is not inferred. Post-cultivation acidification for flocculation is not part of the growth medium or an asserted culture pH-control programme.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+            "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+            "claim": "The selected second-experiment pilot arm uses 2xBG11 without kanamycin under continuous white LED light at 300 μmol photons m−2 s−1. Each condition has three separate carboys. Cultures are maintained at 30 ± 1°C and aerated with filter-sterilised water-saturated atmospheric air supplemented with 2% CO2 at 3 L min−1. The 24-day white-light arm in Figure 1C is distinct from red light and the earlier 18-day kanamycin comparison. The later flocculation pH treatment is not a cultivation pH-control programme.",
+            "locator": "Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), sole paragraph; Results and discussions: Biomass and thermotolerant phycocyanin productivity of the Synechocystis strain TeBACD (s0065), third paragraph; Figure 1C/D caption; Table 1 scale-up conditions",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+            "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+            "claim": "Harvesting, high-pressure extraction, purity, recovery and thermal-stability results concern downstream samples rather than cultivation biomass productivity. The cited 1350 L flat-panel example is another study, and 13.9 mg PC L-1 d-1 is explicitly estimated for a hypothetical optimised TeBACD process. Neither is an observed TeBACD condition in this record. The 120 L total describes parallel 20 L carboys and is not added as another scale.",
+            "locator": "Introduction (s0005), fifth paragraph; Results and discussions s0065, fifth paragraph; Culture harvest by chitosan-based flocculation (s0070); Extraction of phycocyanin from Synechocystis cells using high pressure homogenisation (s0075); Table 1 downstream rows",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+          "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+          "claim": "The pilot source identifies the Synechocystis sp. PCC 6803 'Olive' mutant (ΔcpcBAC2C1D) transconjugated with pPMQAK1-T carrying the T. elongatus TeBACD operon, and calls the resulting strain TeBACD. CT.353 TeBACD is its expression-vector designation, not a culture accession. The laboratory comparator is explicitly attributed to the earlier study of this transconjugant. No parental WT or TeBA outcome is substituted.",
+          "locator": "Materials and methods: Culture strain (s0015), sole paragraph; Table 1 caption and laboratory column",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+          "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+          "claim": "The source transfers an explicitly reported 500 mL seed culture into a 20 L carboy containing 19.5 L of medium. Table 1 separately reports a pilot culture volume of 20 L. Carboy size, initial-medium amount, inoculum and reported culture amount have distinct roles; no summed or measured final working volume is invented. The Introduction explicitly defines 120 L as six separate 20 L carboys, and Figure 2 shows six vessels, not a single 120-L reactor.",
+          "locator": "Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), sole paragraph, seed transfer and carboy sentences; Table 1 Culture volume row; Introduction (s0005), fifth paragraph; actual Figure 2A and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+          "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+          "claim": "The selected second-experiment pilot arm uses 2xBG11 without kanamycin under continuous white LED light at 300 μmol photons m−2 s−1. Each condition has three separate carboys. Cultures are maintained at 30 ± 1°C and aerated with filter-sterilised water-saturated atmospheric air supplemented with 2% CO2 at 3 L min−1. The 24-day white-light arm in Figure 1C is distinct from red light and the earlier 18-day kanamycin comparison. The later flocculation pH treatment is not a cultivation pH-control programme.",
+          "locator": "Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), sole paragraph; Results and discussions: Biomass and thermotolerant phycocyanin productivity of the Synechocystis strain TeBACD (s0065), third paragraph; Figure 1C/D caption; Table 1 scale-up conditions",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+          "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+          "claim": "The pilot paper reports 29.9 mg DW L-1 d-1 as its highest observed biomass productivity, explicitly assigning it to white light and 2xBG11 and pointing to Figure 1C and Table 1. It is a source-reported productivity calculation from actual cultivation, not an instantaneous concentration or a model prediction. Table 1 gives a 24-day cultivation period, but the precise calculation interval for 29.9 is not explicitly specified and is not assumed to equal either the whole period or the historical exponential-stage window.",
+          "locator": "Results and discussions: Biomass and thermotolerant phycocyanin productivity of the Synechocystis strain TeBACD (s0065), fifth paragraph, highest-biomass-productivity sentence; Table 1 Biomass productivity and Cultivation period rows; actual Figure 1C",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+          "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+          "claim": "Pilot OD750 is measured daily, while 50 mL samples are collected from each carboy every two days for dry biomass quantified by an external cited method. Figure 1 reports mean ± SE for three biological replicates. Table 1 prints no numerical uncertainty alongside either selected biomass-productivity value. No SD, SE or rate interval is digitised from Figure 1 or borrowed from a protein-content statistic.",
+          "locator": "Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), sole paragraph, measurement sentences; Figure 1 caption; Table 1 Biomass productivity row",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "tebacd-laboratory-biomass-productivity",
+      "condition_id": "tebacd-historical-laboratory",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Volumetric biomass productivity",
+      "quantity": {
+        "reported_value": "173",
+        "qualifier": "REPORTED",
+        "value": 173,
+        "unit": "mg DW L-1 d-1",
+        "basis": "Historical author-calculated biomass increase per culture volume per day, using the later Table 1 unit with explicit DW. Earlier primary Table 1 reports the same number under mg L−1 d−1 and defines an exponential-stage calculation. No new calculation or unit conversion.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+            "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+            "claim": "Table 1 reports historical laboratory biomass productivity 173 in mg DW L-1 d-1. The earlier primary Table 1 independently reports 173 in its Biomass productivity column, labelled mg L−1 d−1, for TeBACD. The selected unit follows the later comparison table, including its explicit DW qualifier; no unit conversion or newly calculated value is used.",
+            "locator": "Table 1 caption, Biomass productivity row and Lab scale column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.mec.2021.e00175",
+            "title": "Puzorjov et al. (2021). Production of thermostable phycocyanin in a mesophilic cyanobacterium. Metabolic Engineering Communications 13:e00175.",
+            "claim": "The earlier source defines biomass productivity as the difference in biomass concentration between the start and end of the exponential stage divided by the number of days between them. Its Table 1 gives TeBACD biomass productivity 173 and PC productivity 19.4 as separate calculations from culture results. The neighbouring 51.6 L PBR volume is a hypothetical model requirement, not an observed laboratory or pilot culture. Exact exponential-stage boundaries and a complete OD-to-dry-biomass conversion are not supplied by these retained passages.",
+            "locator": "Materials and methods: Biomass and phycocyanin productivities (§2.6, sec2.6), sole paragraph and equation; Results and discussion §3.9, first paragraph; Table 1 TeBACD row and footnotes a–d; Figure 2",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Earlier five-day growth experiment with four biological replicates. The rate uses start/end of the exponential stage; its exact boundaries are not specified here and a five-day denominator is not assumed. Table 1 supplies no numerical rate uncertainty."
+    },
+    {
+      "measurement_id": "tebacd-pilot-biomass-productivity",
+      "condition_id": "tebacd-pilot-white-2xbg11",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Volumetric biomass productivity",
+      "quantity": {
+        "reported_value": "29.9",
+        "qualifier": "REPORTED",
+        "value": 29.9,
+        "unit": "mg DW L-1 d-1",
+        "basis": "Source-reported biomass productivity assigned to white light and 2xBG11. It is a rate calculated from actual culture results; the precise source calculation window is unresolved. No instantaneous peak or new derivation is inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+            "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+            "claim": "The pilot paper reports 29.9 mg DW L-1 d-1 as its highest observed biomass productivity, explicitly assigning it to white light and 2xBG11 and pointing to Figure 1C and Table 1. It is a source-reported productivity calculation from actual cultivation, not an instantaneous concentration or a model prediction. Table 1 gives a 24-day cultivation period, but the precise calculation interval for 29.9 is not explicitly specified and is not assumed to equal either the whole period or the historical exponential-stage window.",
+            "locator": "Results and discussions: Biomass and thermotolerant phycocyanin productivity of the Synechocystis strain TeBACD (s0065), fifth paragraph, highest-biomass-productivity sentence; Table 1 Biomass productivity and Cultivation period rows; actual Figure 1C",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+            "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+            "claim": "Pilot OD750 is measured daily, while 50 mL samples are collected from each carboy every two days for dry biomass quantified by an external cited method. Figure 1 reports mean ± SE for three biological replicates. Table 1 prints no numerical uncertainty alongside either selected biomass-productivity value. No SD, SE or rate interval is digitised from Figure 1 or borrowed from a protein-content statistic.",
+            "locator": "Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), sole paragraph, measurement sentences; Figure 1 caption; Table 1 Biomass productivity row",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Selected 24-day pilot cultivation, with three biological replicates and Figure 1C mean ± SE growth/biomass curves. The source calls 29.9 its highest observed biomass productivity; Table 1 gives no numeric uncertainty and does not specify the rate calculation interval."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "tebacd-historical-lab-pilot-biomass-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "tebacd-historical-laboratory",
+        "tebacd-pilot-white-2xbg11"
+      ],
+      "measurement_ids": [
+        "tebacd-laboratory-biomass-productivity",
+        "tebacd-pilot-biomass-productivity"
+      ],
+      "endpoint": "VOLUMETRIC_RATE",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The pilot source explicitly places historical laboratory and current pilot biomass productivities side by side in Table 1 for TeBACD. Both are author calculations from actual cultivation, with documented differences in medium strength, light, air/CO2, replication and study timing. Laboratory shaking is reported at 100 rpm, while pilot agitation is unreported; the actual mixing difference is unresolved. The laboratory exponential-stage interval and pilot unresolved calculation window are not demonstrated to match. The source hypothesis about favourable small-scale mixing concerns pooled Te-PC content and does not establish a measured physical difference or cause for this biomass-rate pair.",
+      "interpretation": "Retain the source-reported 173 and 29.9 mg DW L-1 d-1 as historical scale context. No new ratio, significance test, equivalence, matched-time effect or attribution to volume alone is inferred. Pooled Te-PC content and downstream recovery are not measurements in this comparison.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+          "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+          "claim": "The source expressly compares historical laboratory and current pilot production in Table 1. Its selected biomass-productivity row describes the same reported strain, with documented differences in medium strength, light, gas supply, replication and cultivation duration. Historical Methods reports 100 rpm shaking; pilot Methods reports aeration but no agitation value, so the actual mixing difference is unresolved. The historical rate uses an exponential-stage definition; the pilot calculation interval is not explicitly resolved. No between-scale test or equivalence statement for this rate pair is supplied. The source proposes more favourable small-scale conditions, including mixing, to explain lower pooled Te-PC content; that hypothesis does not establish a measured mixing contrast or a volume-only cause for the selected biomass-productivity pair.",
+          "locator": "Table 1 caption and laboratory/scale-up columns; Results and discussions: Biomass and thermotolerant phycocyanin productivity of the Synechocystis strain TeBACD (s0065), fifth paragraph; Materials and methods s0020",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+          "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+          "claim": "Table 1 explicitly compares laboratory results attributed to Puzorjov et al. (2021) with this pilot study. Its laboratory culture-volume cell reports 50 mL and its laboratory cultivation period is 5 days. This historical volume is transcribed from the later comparison table; the inspected earlier main article does not separately state a literal 50-mL volume. The later paper’s new 50-mL seed stage is not treated as the historical production culture.",
+          "locator": "Table 1 caption, Culture volume and Cultivation period rows; Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), seed-stage sentences",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.mec.2021.e00175",
+          "title": "Puzorjov et al. (2021). Production of thermostable phycocyanin in a mesophilic cyanobacterium. Metabolic Engineering Communications 13:e00175.",
+          "claim": "The earlier source defines biomass productivity as the difference in biomass concentration between the start and end of the exponential stage divided by the number of days between them. Its Table 1 gives TeBACD biomass productivity 173 and PC productivity 19.4 as separate calculations from culture results. The neighbouring 51.6 L PBR volume is a hypothetical model requirement, not an observed laboratory or pilot culture. Exact exponential-stage boundaries and a complete OD-to-dry-biomass conversion are not supplied by these retained passages.",
+          "locator": "Materials and methods: Biomass and phycocyanin productivities (§2.6, sec2.6), sole paragraph and equation; Results and discussion §3.9, first paragraph; Table 1 TeBACD row and footnotes a–d; Figure 2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+          "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+          "claim": "The pilot paper reports 29.9 mg DW L-1 d-1 as its highest observed biomass productivity, explicitly assigning it to white light and 2xBG11 and pointing to Figure 1C and Table 1. It is a source-reported productivity calculation from actual cultivation, not an instantaneous concentration or a model prediction. Table 1 gives a 24-day cultivation period, but the precise calculation interval for 29.9 is not explicitly specified and is not assumed to equal either the whole period or the historical exponential-stage window.",
+          "locator": "Results and discussions: Biomass and thermotolerant phycocyanin productivity of the Synechocystis strain TeBACD (s0065), fifth paragraph, highest-biomass-productivity sentence; Table 1 Biomass productivity and Cultivation period rows; actual Figure 1C",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+          "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+          "claim": "The pilot Te-PC content 75.3 ± 1.7 mg g DW−1 is an overall summary across four differently conditioned growth experiments, not a concentration or protein-content measurement specific to the selected white-light 2xBG11 arm. Table 1 juxtaposes that pooled content with the white-light biomass productivity and separately reports Te-PC productivity 2.26 mg L-1 d-1. These protein endpoints are excluded from structured measurements here; no unreported condition-specific content or calculation derivation is inferred.",
+          "locator": "Results and discussions: Biomass and thermotolerant phycocyanin productivity of the Synechocystis strain TeBACD (s0065), fifth paragraph; Figure 1 caption; Table 1 Te-PC content and Te-PC productivity rows",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The source-reported identity is Synechocystis sp. PCC 6803 TeBACD, derived from Olive (ΔcpcBAC2C1D). The expression-vector designation is not a strain accession, and no taxonomy mapping is inferred.",
+    "The laboratory arm is historical data explicitly attributed by the later Table 1 to Puzorjov et al. (2021), not a new laboratory experiment in the pilot study. The 50-mL literal is supported by that later table; it is not independently present in the inspected earlier main text. Later 50-mL/1-L seed stages do not establish the historical vessel capacity.",
+    "One carboy has a 20-L size label, 19.5 L initial medium, 500 mL seed transfer and a separately reported 20-L culture amount. These roles are retained without calculating a sum, a final working volume or an additional 120-L vessel. The source explicitly describes 120 L as six separate 20-L carboys.",
+    "The selected values are source-reported productivity calculations, not directly observed concentrations. The earlier primary defines an exponential-stage biomass difference divided by time; the pilot paper does not explicitly identify the interval for 29.9. The five- and 24-day cultivation periods are not silently used as matching rate denominators.",
+    "Historical Table 1 labels biomass-productivity units mg L−1 d−1; the selected later comparison table labels them mg DW L-1 d-1. Its explicit DW unit is transcribed for both selected values without converting either number.",
+    "The historical main article does not fully specify an OD-to-dry-biomass conversion in the retained productivity passages. Pilot dry-biomass determination cites an external method that is not independently assessed here. No calibration or assay equivalence is invented.",
+    "Four biological replicates support the historical growth experiment and three carboys each pilot condition. Figure uncertainty concerns curves; neither selected table rate carries numerical uncertainty. No rate SD/SE is inferred, and within-study tests do not establish a test of the historical-versus-pilot pair.",
+    "Historical BG11 with antibiotic selection differs from pilot 2xBG11 without antibiotic; light and CO2 supply also differ. Laboratory shaking is reported at 100 rpm, but pilot agitation is unreported, leaving the actual mixing difference unresolved. The source explanation involving favourable small-scale mixing concerns pooled Te-PC content and remains hypothetical. Earlier Methods reports 30°C while the later table summarises 30 ± 1°C. These accounts are preserved without implying an identical controlled design.",
+    "The pilot overall Te-PC content 75.3 ± 1.7 mg g DW−1 pools four different growth conditions. It is not assigned to the selected white-light condition. Table 1 Te-PC productivity 2.26 and the historical protein-content figures are excluded; no new condition-specific protein result or calculation derivation is supplied.",
+    "Source harvesting, extraction, purity, recovery and thermal-stability results concern different downstream materials. They are excluded from cultivation outcomes, as are post-growth flocculation pH adjustments and concentrated biomass/extract volumes.",
+    "The earlier model’s 51.6-L TeBACD PBR requirement and larger modeled scenarios are not actual cultures. The later cited 1350-L flat-panel culture belongs to another study; its estimated TeBACD productivity of 13.9 is not observed production here.",
+    "The source itself offers a qualitative small-scale-versus-pilot explanation involving growth conditions. This record retains descriptive context and does not establish a scale-only causal effect, statistical equivalence, extraction-process equivalence or verified PISCES link."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+      "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+      "claim": "The pilot source identifies the Synechocystis sp. PCC 6803 'Olive' mutant (ΔcpcBAC2C1D) transconjugated with pPMQAK1-T carrying the T. elongatus TeBACD operon, and calls the resulting strain TeBACD. CT.353 TeBACD is its expression-vector designation, not a culture accession. The laboratory comparator is explicitly attributed to the earlier study of this transconjugant. No parental WT or TeBA outcome is substituted.",
+      "locator": "Materials and methods: Culture strain (s0015), sole paragraph; Table 1 caption and laboratory column",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.mec.2021.e00175",
+      "title": "Puzorjov et al. (2021). Production of thermostable phycocyanin in a mesophilic cyanobacterium. Metabolic Engineering Communications 13:e00175.",
+      "claim": "The earlier study transconjugates an unmarked Synechocystis 'Olive' mutant (ΔcpcBAC2C1D) with self-replicating pPMQAK1-T vectors and explicitly names the T. elongatus-operon transconjugant TeBACD. TeBACD is a distinct line from TeBA, SynO and WT Synechocystis.",
+      "locator": "Materials and methods: Plasmid construction (§2.1, sec2.1), sole paragraph; Results and discussion: Expression of endogenous or heterologous cpcA and cpcB resulted in PC production in the Synechocystis Olive mutant (§3.2, sec3.2), first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+      "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+      "claim": "Table 1 explicitly compares laboratory results attributed to Puzorjov et al. (2021) with this pilot study. Its laboratory culture-volume cell reports 50 mL and its laboratory cultivation period is 5 days. This historical volume is transcribed from the later comparison table; the inspected earlier main article does not separately state a literal 50-mL volume. The later paper’s new 50-mL seed stage is not treated as the historical production culture.",
+      "locator": "Table 1 caption, Culture volume and Cultivation period rows; Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), seed-stage sentences",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.mec.2021.e00175",
+      "title": "Puzorjov et al. (2021). Production of thermostable phycocyanin in a mesophilic cyanobacterium. Metabolic Engineering Communications 13:e00175.",
+      "claim": "The historical Synechocystis transconjugant cultures use BG11 with 50 μg mL−1 kanamycin, 30°C, continuous white LED light at 50 μmol photons m−2 s−1, shaking at 100 rpm and filter-sterilised water-saturated atmospheric air. Growth experiments have four biological replicates and Figure 2 follows OD750 for five days with mean ± SE bars. These are the earlier experiments, not new matched laboratory experiments in the pilot paper.",
+      "locator": "Materials and methods: Culture conditions (§2.2, sec2.2), sole paragraph; Results and discussion §3.3, first paragraph; actual Figure 2 and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+      "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+      "claim": "The source transfers an explicitly reported 500 mL seed culture into a 20 L carboy containing 19.5 L of medium. Table 1 separately reports a pilot culture volume of 20 L. Carboy size, initial-medium amount, inoculum and reported culture amount have distinct roles; no summed or measured final working volume is invented. The Introduction explicitly defines 120 L as six separate 20 L carboys, and Figure 2 shows six vessels, not a single 120-L reactor.",
+      "locator": "Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), sole paragraph, seed transfer and carboy sentences; Table 1 Culture volume row; Introduction (s0005), fifth paragraph; actual Figure 2A and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+      "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+      "claim": "The selected second-experiment pilot arm uses 2xBG11 without kanamycin under continuous white LED light at 300 μmol photons m−2 s−1. Each condition has three separate carboys. Cultures are maintained at 30 ± 1°C and aerated with filter-sterilised water-saturated atmospheric air supplemented with 2% CO2 at 3 L min−1. The 24-day white-light arm in Figure 1C is distinct from red light and the earlier 18-day kanamycin comparison. The later flocculation pH treatment is not a cultivation pH-control programme.",
+      "locator": "Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), sole paragraph; Results and discussions: Biomass and thermotolerant phycocyanin productivity of the Synechocystis strain TeBACD (s0065), third paragraph; Figure 1C/D caption; Table 1 scale-up conditions",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+      "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+      "claim": "Table 1 reports historical laboratory biomass productivity 173 in mg DW L-1 d-1. The earlier primary Table 1 independently reports 173 in its Biomass productivity column, labelled mg L−1 d−1, for TeBACD. The selected unit follows the later comparison table, including its explicit DW qualifier; no unit conversion or newly calculated value is used.",
+      "locator": "Table 1 caption, Biomass productivity row and Lab scale column",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.mec.2021.e00175",
+      "title": "Puzorjov et al. (2021). Production of thermostable phycocyanin in a mesophilic cyanobacterium. Metabolic Engineering Communications 13:e00175.",
+      "claim": "The earlier source defines biomass productivity as the difference in biomass concentration between the start and end of the exponential stage divided by the number of days between them. Its Table 1 gives TeBACD biomass productivity 173 and PC productivity 19.4 as separate calculations from culture results. The neighbouring 51.6 L PBR volume is a hypothetical model requirement, not an observed laboratory or pilot culture. Exact exponential-stage boundaries and a complete OD-to-dry-biomass conversion are not supplied by these retained passages.",
+      "locator": "Materials and methods: Biomass and phycocyanin productivities (§2.6, sec2.6), sole paragraph and equation; Results and discussion §3.9, first paragraph; Table 1 TeBACD row and footnotes a–d; Figure 2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+      "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+      "claim": "The pilot paper reports 29.9 mg DW L-1 d-1 as its highest observed biomass productivity, explicitly assigning it to white light and 2xBG11 and pointing to Figure 1C and Table 1. It is a source-reported productivity calculation from actual cultivation, not an instantaneous concentration or a model prediction. Table 1 gives a 24-day cultivation period, but the precise calculation interval for 29.9 is not explicitly specified and is not assumed to equal either the whole period or the historical exponential-stage window.",
+      "locator": "Results and discussions: Biomass and thermotolerant phycocyanin productivity of the Synechocystis strain TeBACD (s0065), fifth paragraph, highest-biomass-productivity sentence; Table 1 Biomass productivity and Cultivation period rows; actual Figure 1C",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+      "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+      "claim": "Pilot OD750 is measured daily, while 50 mL samples are collected from each carboy every two days for dry biomass quantified by an external cited method. Figure 1 reports mean ± SE for three biological replicates. Table 1 prints no numerical uncertainty alongside either selected biomass-productivity value. No SD, SE or rate interval is digitised from Figure 1 or borrowed from a protein-content statistic.",
+      "locator": "Materials and methods: Lab scale growth conditions and pilot scale batch culture (s0020), sole paragraph, measurement sentences; Figure 1 caption; Table 1 Biomass productivity row",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+      "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+      "claim": "The source expressly compares historical laboratory and current pilot production in Table 1. Its selected biomass-productivity row describes the same reported strain, with documented differences in medium strength, light, gas supply, replication and cultivation duration. Historical Methods reports 100 rpm shaking; pilot Methods reports aeration but no agitation value, so the actual mixing difference is unresolved. The historical rate uses an exponential-stage definition; the pilot calculation interval is not explicitly resolved. No between-scale test or equivalence statement for this rate pair is supplied. The source proposes more favourable small-scale conditions, including mixing, to explain lower pooled Te-PC content; that hypothesis does not establish a measured mixing contrast or a volume-only cause for the selected biomass-productivity pair.",
+      "locator": "Table 1 caption and laboratory/scale-up columns; Results and discussions: Biomass and thermotolerant phycocyanin productivity of the Synechocystis strain TeBACD (s0065), fifth paragraph; Materials and methods s0020",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+      "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+      "claim": "The pilot Te-PC content 75.3 ± 1.7 mg g DW−1 is an overall summary across four differently conditioned growth experiments, not a concentration or protein-content measurement specific to the selected white-light 2xBG11 arm. Table 1 juxtaposes that pooled content with the white-light biomass productivity and separately reports Te-PC productivity 2.26 mg L-1 d-1. These protein endpoints are excluded from structured measurements here; no unreported condition-specific content or calculation derivation is inferred.",
+      "locator": "Results and discussions: Biomass and thermotolerant phycocyanin productivity of the Synechocystis strain TeBACD (s0065), fifth paragraph; Figure 1 caption; Table 1 Te-PC content and Te-PC productivity rows",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+      "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+      "claim": "Harvesting, high-pressure extraction, purity, recovery and thermal-stability results concern downstream samples rather than cultivation biomass productivity. The cited 1350 L flat-panel example is another study, and 13.9 mg PC L-1 d-1 is explicitly estimated for a hypothetical optimised TeBACD process. Neither is an observed TeBACD condition in this record. The 120 L total describes parallel 20 L carboys and is not added as another scale.",
+      "locator": "Introduction (s0005), fifth paragraph; Results and discussions s0065, fifth paragraph; Culture harvest by chitosan-based flocculation (s0070); Extraction of phycocyanin from Synechocystis cells using high pressure homogenisation (s0075); Table 1 downstream rows",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.biortech.2021.126459",
+      "title": "Puzorjov et al. (2022). Pilot scale production, extraction and purification of a thermostable phycocyanin from Synechocystis sp. PCC 6803. Bioresource Technology 345:126459.",
+      "claim": "Primary metadata identifies Bioresource Technology 345:126459 (February 2022), DOI 10.1016/j.biortech.2021.126459 and PMCID PMC8811538. Its permissions attribute © 2021 The Author(s) and explicitly link CC BY 4.0. The historical comparator is a distinct article, Metabolic Engineering Communications 13:e00175, DOI 10.1016/j.mec.2021.e00175, with its own CC BY 4.0 permissions.",
+      "locator": "Pilot article front metadata and permissions; historical citation in Table 1 caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.mec.2021.e00175",
+      "title": "Puzorjov et al. (2021). Production of thermostable phycocyanin in a mesophilic cyanobacterium. Metabolic Engineering Communications 13:e00175.",
+      "claim": "Primary metadata identifies Metabolic Engineering Communications 13:e00175, online publication 2 June 2021, DOI 10.1016/j.mec.2021.e00175 and PMCID PMC8209669. Permissions attribute © 2021 The Authors and explicitly link CC BY 4.0.",
+      "locator": "Front article metadata and permissions",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "tebacd-historical-laboratory",
+      "reason": "Historical nominal vessel capacity, initial-medium charge and inoculum are not independently supplied in the inspected earlier main article. Its culture volume is sourced to the later explicit comparison table."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "tebacd-pilot-white-2xbg11",
+      "reason": "The reported culture amount does not establish a measured final broth/working volume after sampling or evaporation; parallel carboys are not one vessel."
+    },
+    {
+      "scope": "media",
+      "reason": "Full referenced BG11 ingredient details and matched medium/illumination/mixing conditions between the two studies are not established."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Exact exponential-stage boundaries, pilot productivity interval, historical dry-biomass conversion and numerical uncertainties for the selected rates are not fully specified in the retained primary evidence."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source supplies a historical comparison, but changed conditions, replication, timing and uncertain rate windows prevent a matched scale-only quantitative interpretation."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource has been established for this study and strain."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T12:36:37Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Curate TeBACD historical biomass-productivity scale context",
+      "history_file": "history/records/synechocystis-sp-pcc6803-tebacd-biomass-scale-context/2026-12-13T123637Z-codex-researcher-392565.yaml"
+    }
+  ]
+}

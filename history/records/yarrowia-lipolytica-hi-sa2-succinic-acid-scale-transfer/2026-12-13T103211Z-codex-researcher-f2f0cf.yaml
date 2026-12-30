@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/yarrowia-lipolytica-hi-sa2-succinic-acid-scale-transfer.yaml",
+    "slug": "yarrowia-lipolytica-hi-sa2-succinic-acid-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T103211Z-codex-researcher-f2f0cf",
+    "timestamp": "2026-12-13T10:32:11Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Hi-SA2 modified-CM1 succinic-acid scale transfer",
+      "details": "Preserve the source strain, nominal and initial-medium volumes, two observed titers and separate 48h/62h endpoints. Retain replication, assay and source-data label limits; exclude YPD, other strains, yield calculations and downstream recovery."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/bacillus-subtilis-bs20-antifungal-scale-transfer.yaml",
+    "slug": "bacillus-subtilis-bs20-antifungal-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T094236Z-codex-discover-bacterial-6bf0a2",
+    "timestamp": "2026-12-13T09:42:36Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add Bacillus subtilis BS20 antifungal activity scale transfer",
+      "details": "Preserve four observed culture activities, explicit nominal and working volumes, source criterion labels and assay-unit, processing, biomass and hydrodynamic inconsistencies from the primary article."
+    }
+  ]
+}

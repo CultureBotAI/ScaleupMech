@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-ethanol-red-oilcane-scale-transfer.yaml",
+    "slug": "saccharomyces-cerevisiae-ethanol-red-oilcane-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T161833Z-codex-discover-yeast-fungal-392ef5",
+    "timestamp": "2026-12-13T16:18:33Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Ethanol Red oilcane ethanol scale transfer",
+      "details": "Add two actual oilcane-juice cultivation contexts with seven exact quantities and one source-described qualitative comparison at 30 hours. Preserve nominal, medium, inoculum and working-volume roles, HPLC ethanol means and source-caption n=2 SD, different controls and the separate mass-balance value. Actual plot, original PDF binary and deposited CSV remain unverified; versioned dataset metadata and dated access failure stay separate from paper evidence. One private attribution finding was independently resolved before CREATE without canonical ancestry. Fungal authored the science, bacterial independently reviewed the retained primary prose/caption, and root executes CREATE."
+    }
+  ]
+}

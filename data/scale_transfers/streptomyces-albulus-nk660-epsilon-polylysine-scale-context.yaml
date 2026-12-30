@@ -1,0 +1,1299 @@
+{
+  "id": "ScaleupMech:streptomyces-albulus-nk660-epsilon-polylysine-scale-context",
+  "name": "Streptomyces albulus NK660 ε-poly-L-lysine cultivation scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Source-reported NK660 cultivation in a nominal 30 l fermenter, with 18 l initial modified M3G medium, 1.8 l seed inoculum and a final ε-PL concentration of 4.2 g l−1. A seven-carbon-source experiment supplies additional concentration, biomass and final-pH observations at an unreported cultivation scale. The source does not establish an observed scale-transfer comparison.",
+  "organism": {
+    "reported_name": "Streptomyces albulus",
+    "strain_label": "NK660",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1111/1751-7915.12108",
+        "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+        "claim": "The authors identify their soil isolate as Streptomyces albulus and name it NK660, based on morphology, carbon utilization and 16S rRNA analysis. The reported JQ014630.1 is a 16S sequence accession, not a strain collection identifier.",
+        "locator": "Abstract; Results and discussion, Isolation and identification of strain NK660; Figures 1–2",
+        "source_license": "CC-BY-3.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "ε-Poly-L-lysine production by the authors’ NK660 isolate. The study combines glycerol-based fed-batch cultivation, carbon-source screening and polymer characterization. Heterologous expression in S. lividans ZX7-pls is a separate biological experiment and is not assigned NK660’s fermentation volumes or results.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1111/1751-7915.12108",
+        "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+        "claim": "The authors identify their soil isolate as Streptomyces albulus and name it NK660, based on morphology, carbon utilization and 16S rRNA analysis. The reported JQ014630.1 is a 16S sequence accession, not a strain collection identifier.",
+        "locator": "Abstract; Results and discussion, Isolation and identification of strain NK660; Figures 1–2",
+        "source_license": "CC-BY-3.0"
+      },
+      {
+        "reference": "https://doi.org/10.1111/1751-7915.12108",
+        "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+        "claim": "NK660 fed-batch cultivation uses glycerol and pH control. The text reports a final ε-PL yield of 4.2 g l−1; Figure 5 labels this series ε-PL concentration. The prose does not give an exact time for the final concentration.",
+        "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL; Figure 5 caption, axes and legend",
+        "source_license": "CC-BY-3.0"
+      },
+      {
+        "reference": "https://doi.org/10.1111/1751-7915.12108",
+        "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+        "claim": "S. lividans ZX7-pls is a recombinant host carrying the NK660 pls gene; the article reports qualitative ε-PL production and describes lower production than NK660 without a numerical amount or cultivation volume.",
+        "locator": "Results and discussion and Materials and methods, Heterologous expression of pls gene in S. lividans; Supporting Information Figures S2 and S4",
+        "source_license": "CC-BY-3.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "glycerol-fed-batch-30l",
+      "name": "NK660 glycerol fed-batch cultivation in the 30 l fermenter",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The fermenter contains 18 l of modified M3G medium before addition of 1.8 l seed culture. Its reported size is 30 l. The source describes 180 r.p.m., aeration from 0.5 to 2.5 vvm, glycerol feeding below 5 g l−1 until 15 g l−1, and ammonia-mediated pH control: pH 7.0 for 48 h, then a natural fall to pH 4.0 reached at 54 h. Production temperature and final broth volume are not explicitly reported. The separate LB seed cultivation is reported at 30°C, 200 r.p.m. for 24 h.",
+      "strain_context": {
+        "summary": "Streptomyces albulus NK660; the soil isolate described in this study.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The authors identify their soil isolate as Streptomyces albulus and name it NK660, based on morphology, carbon utilization and 16S rRNA analysis. The reported JQ014630.1 is a 16S sequence accession, not a strain collection identifier.",
+            "locator": "Abstract; Results and discussion, Isolation and identification of strain NK660; Figures 1–2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "30",
+            "qualifier": "REPORTED",
+            "value": 30.0,
+            "unit": "l",
+            "basis": "Reported size of the fermenter receiving NK660 seed culture; not reported as working broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1111/1751-7915.12108",
+                "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+                "claim": "A 1.8 l seed culture is inoculated into a 30 l fermenter containing 18 l of modified M3G medium. These are inoculum, nominal fermenter and initial medium volumes, respectively; the source does not call 18 l a working volume.",
+                "locator": "Materials and methods, Fed-batch fermentation of strain NK660 for production of ε-PL, first paragraph",
+                "source_license": "CC-BY-3.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "18",
+            "qualifier": "REPORTED",
+            "value": 18.0,
+            "unit": "l",
+            "basis": "Modified M3G medium contained in the fermenter before the reported seed-culture inoculation.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1111/1751-7915.12108",
+                "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+                "claim": "A 1.8 l seed culture is inoculated into a 30 l fermenter containing 18 l of modified M3G medium. These are inoculum, nominal fermenter and initial medium volumes, respectively; the source does not call 18 l a working volume.",
+                "locator": "Materials and methods, Fed-batch fermentation of strain NK660 for production of ε-PL, first paragraph",
+                "source_license": "CC-BY-3.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "1.8",
+            "qualifier": "REPORTED",
+            "value": 1.8,
+            "unit": "l",
+            "basis": "NK660 seed-culture volume inoculated into the fermenter; not added to the initial medium to invent an actual culture volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1111/1751-7915.12108",
+                "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+                "claim": "A 1.8 l seed culture is inoculated into a 30 l fermenter containing 18 l of modified M3G medium. These are inoculum, nominal fermenter and initial medium volumes, respectively; the source does not call 18 l a working volume.",
+                "locator": "Materials and methods, Fed-batch fermentation of strain NK660 for production of ε-PL, first paragraph",
+                "source_license": "CC-BY-3.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modified M3G, per liter: 10 g (NH4)2SO4, 30 g glycerol, 7 g peptone, 1.36 g KH2PO4, 0.8 g K2HPO4·3H2O, 4 g MgSO4·7H2O, 0.04 g ZnSO4·7H2O and 0.03 g FeSO4·7H2O; pH 7.0. Feed: 180 g l−1 glycerol and 9 g l−1 ammonium sulphate. Seed culture uses Luria-Bertani medium.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The modified M3G medium is stated per liter: 10 g (NH4)2SO4, 30 g glycerol, 7 g peptone, 1.36 g KH2PO4, 0.8 g K2HPO4·3H2O, 4 g MgSO4·7H2O, 0.04 g ZnSO4·7H2O and 0.03 g FeSO4·7H2O; pH 7.0. The feed contains 180 g l−1 glycerol and 9 g l−1 ammonium sulphate.",
+            "locator": "Materials and methods, Fed-batch fermentation of strain NK660 for production of ε-PL, first paragraph",
+            "source_license": "CC-BY-3.0"
+          },
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The reported stirring rate is 180 r.p.m. and aeration varies from 0.5 to 2.5 vvm. Glycerol feeding starts below 5 g l−1 and stops at 15 g l−1. Results state pH 7.0 for 48 h, followed by a natural fall to pH 4.0 reached at 54 h, with ammonia used to maintain the specified pH. The 30°C, 200 r.p.m., 24 h conditions belong to LB seed cultivation.",
+            "locator": "Materials and methods, Fed-batch fermentation of strain NK660 for production of ε-PL, first paragraph; Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.12108",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+          "claim": "A 1.8 l seed culture is inoculated into a 30 l fermenter containing 18 l of modified M3G medium. These are inoculum, nominal fermenter and initial medium volumes, respectively; the source does not call 18 l a working volume.",
+          "locator": "Materials and methods, Fed-batch fermentation of strain NK660 for production of ε-PL, first paragraph",
+          "source_license": "CC-BY-3.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.12108",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+          "claim": "NK660 fed-batch cultivation uses glycerol and pH control. The text reports a final ε-PL yield of 4.2 g l−1; Figure 5 labels this series ε-PL concentration. The prose does not give an exact time for the final concentration.",
+          "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL; Figure 5 caption, axes and legend",
+          "source_license": "CC-BY-3.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.12108",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+          "claim": "The reported stirring rate is 180 r.p.m. and aeration varies from 0.5 to 2.5 vvm. Glycerol feeding starts below 5 g l−1 and stops at 15 g l−1. Results state pH 7.0 for 48 h, followed by a natural fall to pH 4.0 reached at 54 h, with ammonia used to maintain the specified pH. The 30°C, 200 r.p.m., 24 h conditions belong to LB seed cultivation.",
+          "locator": "Materials and methods, Fed-batch fermentation of strain NK660 for production of ε-PL, first paragraph; Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL",
+          "source_license": "CC-BY-3.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "carbon-screen-glucose",
+      "name": "NK660 carbon-source screen: glucose",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The glucose condition in Supporting Information Table S2, linked to NK660 by the fed-batch Results section. The screen’s vessel type, volumes, temperature, feeding regime and endpoint time are unreported. No setup from the separate 30 l experiment is assigned to this condition.",
+      "strain_context": {
+        "summary": "NK660, as established by the Results section introducing Table S2; not the S. lividans recombinant.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "volumes": [],
+      "medium": {
+        "summary": "The source identifies glucose as the carbon-source column. Its concentration and the remainder of the screen formulation are not given in Table S2 or explicitly assigned to this screen in the main text.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The glucose column reports final pH 3.15, cell dry weight 3.91 g/L and ε-PL yield 0.56 g/L. Table S2 does not state cultivation volume, sampling time, replicates or uncertainty.",
+            "locator": "Table S2, glucose column; final pH, cell dry weight (g/L), and ε-PL yield (g/L) rows",
+            "source_license": "CC-BY-3.0"
+          },
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+          "claim": "The glucose column reports final pH 3.15, cell dry weight 3.91 g/L and ε-PL yield 0.56 g/L. Table S2 does not state cultivation volume, sampling time, replicates or uncertainty.",
+          "locator": "Table S2, glucose column; final pH, cell dry weight (g/L), and ε-PL yield (g/L) rows",
+          "source_license": "CC-BY-3.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.12108",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+          "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+          "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+          "source_license": "CC-BY-3.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "carbon-screen-glycerol",
+      "name": "NK660 carbon-source screen: glycerol",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The glycerol condition in Supporting Information Table S2, linked to NK660 by the fed-batch Results section. The screen’s vessel type, volumes, temperature, feeding regime and endpoint time are unreported. No setup from the separate 30 l experiment is assigned to this condition.",
+      "strain_context": {
+        "summary": "NK660, as established by the Results section introducing Table S2; not the S. lividans recombinant.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "volumes": [],
+      "medium": {
+        "summary": "The source identifies glycerol as the carbon-source column. Its concentration and the remainder of the screen formulation are not given in Table S2 or explicitly assigned to this screen in the main text.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The glycerol column reports final pH 3.11, cell dry weight 3.61 g/L and ε-PL yield 0.91 g/L. Table S2 does not state cultivation volume, sampling time, replicates or uncertainty.",
+            "locator": "Table S2, glycerol column; final pH, cell dry weight (g/L), and ε-PL yield (g/L) rows",
+            "source_license": "CC-BY-3.0"
+          },
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+          "claim": "The glycerol column reports final pH 3.11, cell dry weight 3.61 g/L and ε-PL yield 0.91 g/L. Table S2 does not state cultivation volume, sampling time, replicates or uncertainty.",
+          "locator": "Table S2, glycerol column; final pH, cell dry weight (g/L), and ε-PL yield (g/L) rows",
+          "source_license": "CC-BY-3.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.12108",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+          "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+          "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+          "source_license": "CC-BY-3.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "carbon-screen-soluble-starch",
+      "name": "NK660 carbon-source screen: soluble starch",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The soluble starch condition in Supporting Information Table S2, linked to NK660 by the fed-batch Results section. The screen’s vessel type, volumes, temperature, feeding regime and endpoint time are unreported. No setup from the separate 30 l experiment is assigned to this condition.",
+      "strain_context": {
+        "summary": "NK660, as established by the Results section introducing Table S2; not the S. lividans recombinant.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "volumes": [],
+      "medium": {
+        "summary": "The source identifies soluble starch as the carbon-source column. Its concentration and the remainder of the screen formulation are not given in Table S2 or explicitly assigned to this screen in the main text.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The soluble starch column reports final pH 3.99, cell dry weight 8.9 g/L and ε-PL yield 0.43 g/L. Table S2 does not state cultivation volume, sampling time, replicates or uncertainty.",
+            "locator": "Table S2, soluble starch column; final pH, cell dry weight (g/L), and ε-PL yield (g/L) rows",
+            "source_license": "CC-BY-3.0"
+          },
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+          "claim": "The soluble starch column reports final pH 3.99, cell dry weight 8.9 g/L and ε-PL yield 0.43 g/L. Table S2 does not state cultivation volume, sampling time, replicates or uncertainty.",
+          "locator": "Table S2, soluble starch column; final pH, cell dry weight (g/L), and ε-PL yield (g/L) rows",
+          "source_license": "CC-BY-3.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.12108",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+          "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+          "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+          "source_license": "CC-BY-3.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "carbon-screen-sucrose",
+      "name": "NK660 carbon-source screen: sucrose",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The sucrose condition in Supporting Information Table S2, linked to NK660 by the fed-batch Results section. The screen’s vessel type, volumes, temperature, feeding regime and endpoint time are unreported. No setup from the separate 30 l experiment is assigned to this condition.",
+      "strain_context": {
+        "summary": "NK660, as established by the Results section introducing Table S2; not the S. lividans recombinant.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "volumes": [],
+      "medium": {
+        "summary": "The source identifies sucrose as the carbon-source column. Its concentration and the remainder of the screen formulation are not given in Table S2 or explicitly assigned to this screen in the main text.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The sucrose column reports final pH 7.47, cell dry weight 3.34 g/L and ε-PL yield 0.039 g/L. Table S2 does not state cultivation volume, sampling time, replicates or uncertainty.",
+            "locator": "Table S2, sucrose column; final pH, cell dry weight (g/L), and ε-PL yield (g/L) rows",
+            "source_license": "CC-BY-3.0"
+          },
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+          "claim": "The sucrose column reports final pH 7.47, cell dry weight 3.34 g/L and ε-PL yield 0.039 g/L. Table S2 does not state cultivation volume, sampling time, replicates or uncertainty.",
+          "locator": "Table S2, sucrose column; final pH, cell dry weight (g/L), and ε-PL yield (g/L) rows",
+          "source_license": "CC-BY-3.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.12108",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+          "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+          "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+          "source_license": "CC-BY-3.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "carbon-screen-maltose",
+      "name": "NK660 carbon-source screen: maltose",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The maltose condition in Supporting Information Table S2, linked to NK660 by the fed-batch Results section. The screen’s vessel type, volumes, temperature, feeding regime and endpoint time are unreported. No setup from the separate 30 l experiment is assigned to this condition.",
+      "strain_context": {
+        "summary": "NK660, as established by the Results section introducing Table S2; not the S. lividans recombinant.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "volumes": [],
+      "medium": {
+        "summary": "The source identifies maltose as the carbon-source column. Its concentration and the remainder of the screen formulation are not given in Table S2 or explicitly assigned to this screen in the main text.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The maltose column reports final pH 3.68, cell dry weight 2.61 g/L and ε-PL yield 0.052 g/L. Table S2 does not state cultivation volume, sampling time, replicates or uncertainty.",
+            "locator": "Table S2, maltose column; final pH, cell dry weight (g/L), and ε-PL yield (g/L) rows",
+            "source_license": "CC-BY-3.0"
+          },
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+          "claim": "The maltose column reports final pH 3.68, cell dry weight 2.61 g/L and ε-PL yield 0.052 g/L. Table S2 does not state cultivation volume, sampling time, replicates or uncertainty.",
+          "locator": "Table S2, maltose column; final pH, cell dry weight (g/L), and ε-PL yield (g/L) rows",
+          "source_license": "CC-BY-3.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.12108",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+          "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+          "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+          "source_license": "CC-BY-3.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "carbon-screen-lactose",
+      "name": "NK660 carbon-source screen: lactose",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The lactose condition in Supporting Information Table S2, linked to NK660 by the fed-batch Results section. The screen’s vessel type, volumes, temperature, feeding regime and endpoint time are unreported. No setup from the separate 30 l experiment is assigned to this condition.",
+      "strain_context": {
+        "summary": "NK660, as established by the Results section introducing Table S2; not the S. lividans recombinant.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "volumes": [],
+      "medium": {
+        "summary": "The source identifies lactose as the carbon-source column. Its concentration and the remainder of the screen formulation are not given in Table S2 or explicitly assigned to this screen in the main text.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The lactose column reports final pH 7.74, cell dry weight 1.98 g/L and ε-PL yield 0.040 g/L. Table S2 does not state cultivation volume, sampling time, replicates or uncertainty.",
+            "locator": "Table S2, lactose column; final pH, cell dry weight (g/L), and ε-PL yield (g/L) rows",
+            "source_license": "CC-BY-3.0"
+          },
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+          "claim": "The lactose column reports final pH 7.74, cell dry weight 1.98 g/L and ε-PL yield 0.040 g/L. Table S2 does not state cultivation volume, sampling time, replicates or uncertainty.",
+          "locator": "Table S2, lactose column; final pH, cell dry weight (g/L), and ε-PL yield (g/L) rows",
+          "source_license": "CC-BY-3.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.12108",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+          "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+          "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+          "source_license": "CC-BY-3.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "carbon-screen-dried-corn-steep-liquor-powder",
+      "name": "NK660 carbon-source screen: dried corn steep liquor powder",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The dried corn steep liquor powder condition in Supporting Information Table S2, linked to NK660 by the fed-batch Results section. The screen’s vessel type, volumes, temperature, feeding regime and endpoint time are unreported. No setup from the separate 30 l experiment is assigned to this condition.",
+      "strain_context": {
+        "summary": "NK660, as established by the Results section introducing Table S2; not the S. lividans recombinant.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "volumes": [],
+      "medium": {
+        "summary": "The source identifies dried corn steep liquor powder as the carbon-source column. Its concentration and the remainder of the screen formulation are not given in Table S2 or explicitly assigned to this screen in the main text.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The dried corn steep liquor powder column reports final pH 4.13, cell dry weight 1.28 g/L and ε-PL yield 0.050 g/L. Table S2 does not state cultivation volume, sampling time, replicates or uncertainty.",
+            "locator": "Table S2, dried corn steep liquor powder column; final pH, cell dry weight (g/L), and ε-PL yield (g/L) rows",
+            "source_license": "CC-BY-3.0"
+          },
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+          "claim": "The dried corn steep liquor powder column reports final pH 4.13, cell dry weight 1.28 g/L and ε-PL yield 0.050 g/L. Table S2 does not state cultivation volume, sampling time, replicates or uncertainty.",
+          "locator": "Table S2, dried corn steep liquor powder column; final pH, cell dry weight (g/L), and ε-PL yield (g/L) rows",
+          "source_license": "CC-BY-3.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.12108",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+          "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+          "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+          "source_license": "CC-BY-3.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "fed-batch-final-epsilon-pl",
+      "condition_id": "glycerol-fed-batch-30l",
+      "endpoint": "TITER",
+      "name": "Final ε-PL concentration, termed final yield by the source",
+      "quantity": {
+        "reported_value": "4.2",
+        "qualifier": "REPORTED",
+        "value": 4.2,
+        "unit": "g l−1",
+        "basis": "Source-reported ε-PL mass concentration in the NK660 fed-batch experiment. The source calls it final yield but gives g l−1, not a substrate-normalized yield; exact volume basis and recovery correction are not separately specified.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.12108",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+            "claim": "NK660 fed-batch cultivation uses glycerol and pH control. The text reports a final ε-PL yield of 4.2 g l−1; Figure 5 labels this series ε-PL concentration. The prose does not give an exact time for the final concentration.",
+            "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL; Figure 5 caption, axes and legend",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Final result in the fed-batch Results prose. The text does not state an exact endpoint time, replicate number or uncertainty. Figure 5 supplies a cultivation time course but has no printed numeric value/time pair for this endpoint; no time or additional concentration was digitized from it. Methods describe resin collection, elution, desalting, freeze-drying and assay according to Itzhaki (1972), without a separately stated recovery correction."
+    },
+    {
+      "measurement_id": "carbon-screen-glucose-final-ph",
+      "condition_id": "carbon-screen-glucose",
+      "endpoint": "OTHER",
+      "name": "Final pH",
+      "quantity": {
+        "reported_value": "3.15",
+        "qualifier": "REPORTED",
+        "value": 3.15,
+        "unit": "not reported",
+        "basis": "Table S2 final pH row; no unit is printed for pH.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The glucose column, Final pH row, reports 3.15 with no printed pH unit.",
+            "locator": "Table S2, glucose column, Final pH row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-glucose-cell-dry-weight",
+      "condition_id": "carbon-screen-glucose",
+      "endpoint": "BIOMASS",
+      "name": "Cell dry weight",
+      "quantity": {
+        "reported_value": "3.91",
+        "qualifier": "REPORTED",
+        "value": 3.91,
+        "unit": "g/L",
+        "basis": "Table S2 cell dry weight (g/L) row; dry biomass mass per reported volume. The specific volume denominator and dry-weight procedure are not further specified for this screen.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The glucose column, Cell dry weight row, reports 3.91 g/L.",
+            "locator": "Table S2, glucose column, Cell dry weight row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-glucose-epsilon-pl",
+      "condition_id": "carbon-screen-glucose",
+      "endpoint": "TITER",
+      "name": "ε-PL concentration, labelled ε-PL yield",
+      "quantity": {
+        "reported_value": "0.56",
+        "qualifier": "REPORTED",
+        "value": 0.56,
+        "unit": "g/L",
+        "basis": "Table S2 ε-PL yield (g/L) row; retained as a mass-concentration endpoint. No substrate-normalized yield denominator, recovery correction or more specific volume basis is supplied.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The glucose column, ε-PL concentration, labelled ε-PL yield row, reports 0.56 g/L.",
+            "locator": "Table S2, glucose column, ε-PL concentration, labelled ε-PL yield row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-glycerol-final-ph",
+      "condition_id": "carbon-screen-glycerol",
+      "endpoint": "OTHER",
+      "name": "Final pH",
+      "quantity": {
+        "reported_value": "3.11",
+        "qualifier": "REPORTED",
+        "value": 3.11,
+        "unit": "not reported",
+        "basis": "Table S2 final pH row; no unit is printed for pH.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The glycerol column, Final pH row, reports 3.11 with no printed pH unit.",
+            "locator": "Table S2, glycerol column, Final pH row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-glycerol-cell-dry-weight",
+      "condition_id": "carbon-screen-glycerol",
+      "endpoint": "BIOMASS",
+      "name": "Cell dry weight",
+      "quantity": {
+        "reported_value": "3.61",
+        "qualifier": "REPORTED",
+        "value": 3.61,
+        "unit": "g/L",
+        "basis": "Table S2 cell dry weight (g/L) row; dry biomass mass per reported volume. The specific volume denominator and dry-weight procedure are not further specified for this screen.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The glycerol column, Cell dry weight row, reports 3.61 g/L.",
+            "locator": "Table S2, glycerol column, Cell dry weight row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-glycerol-epsilon-pl",
+      "condition_id": "carbon-screen-glycerol",
+      "endpoint": "TITER",
+      "name": "ε-PL concentration, labelled ε-PL yield",
+      "quantity": {
+        "reported_value": "0.91",
+        "qualifier": "REPORTED",
+        "value": 0.91,
+        "unit": "g/L",
+        "basis": "Table S2 ε-PL yield (g/L) row; retained as a mass-concentration endpoint. No substrate-normalized yield denominator, recovery correction or more specific volume basis is supplied.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The glycerol column, ε-PL concentration, labelled ε-PL yield row, reports 0.91 g/L.",
+            "locator": "Table S2, glycerol column, ε-PL concentration, labelled ε-PL yield row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-soluble-starch-final-ph",
+      "condition_id": "carbon-screen-soluble-starch",
+      "endpoint": "OTHER",
+      "name": "Final pH",
+      "quantity": {
+        "reported_value": "3.99",
+        "qualifier": "REPORTED",
+        "value": 3.99,
+        "unit": "not reported",
+        "basis": "Table S2 final pH row; no unit is printed for pH.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The soluble starch column, Final pH row, reports 3.99 with no printed pH unit.",
+            "locator": "Table S2, soluble starch column, Final pH row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-soluble-starch-cell-dry-weight",
+      "condition_id": "carbon-screen-soluble-starch",
+      "endpoint": "BIOMASS",
+      "name": "Cell dry weight",
+      "quantity": {
+        "reported_value": "8.9",
+        "qualifier": "REPORTED",
+        "value": 8.9,
+        "unit": "g/L",
+        "basis": "Table S2 cell dry weight (g/L) row; dry biomass mass per reported volume. The specific volume denominator and dry-weight procedure are not further specified for this screen.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The soluble starch column, Cell dry weight row, reports 8.9 g/L.",
+            "locator": "Table S2, soluble starch column, Cell dry weight row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-soluble-starch-epsilon-pl",
+      "condition_id": "carbon-screen-soluble-starch",
+      "endpoint": "TITER",
+      "name": "ε-PL concentration, labelled ε-PL yield",
+      "quantity": {
+        "reported_value": "0.43",
+        "qualifier": "REPORTED",
+        "value": 0.43,
+        "unit": "g/L",
+        "basis": "Table S2 ε-PL yield (g/L) row; retained as a mass-concentration endpoint. No substrate-normalized yield denominator, recovery correction or more specific volume basis is supplied.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The soluble starch column, ε-PL concentration, labelled ε-PL yield row, reports 0.43 g/L.",
+            "locator": "Table S2, soluble starch column, ε-PL concentration, labelled ε-PL yield row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-sucrose-final-ph",
+      "condition_id": "carbon-screen-sucrose",
+      "endpoint": "OTHER",
+      "name": "Final pH",
+      "quantity": {
+        "reported_value": "7.47",
+        "qualifier": "REPORTED",
+        "value": 7.47,
+        "unit": "not reported",
+        "basis": "Table S2 final pH row; no unit is printed for pH.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The sucrose column, Final pH row, reports 7.47 with no printed pH unit.",
+            "locator": "Table S2, sucrose column, Final pH row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-sucrose-cell-dry-weight",
+      "condition_id": "carbon-screen-sucrose",
+      "endpoint": "BIOMASS",
+      "name": "Cell dry weight",
+      "quantity": {
+        "reported_value": "3.34",
+        "qualifier": "REPORTED",
+        "value": 3.34,
+        "unit": "g/L",
+        "basis": "Table S2 cell dry weight (g/L) row; dry biomass mass per reported volume. The specific volume denominator and dry-weight procedure are not further specified for this screen.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The sucrose column, Cell dry weight row, reports 3.34 g/L.",
+            "locator": "Table S2, sucrose column, Cell dry weight row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-sucrose-epsilon-pl",
+      "condition_id": "carbon-screen-sucrose",
+      "endpoint": "TITER",
+      "name": "ε-PL concentration, labelled ε-PL yield",
+      "quantity": {
+        "reported_value": "0.039",
+        "qualifier": "REPORTED",
+        "value": 0.039,
+        "unit": "g/L",
+        "basis": "Table S2 ε-PL yield (g/L) row; retained as a mass-concentration endpoint. No substrate-normalized yield denominator, recovery correction or more specific volume basis is supplied.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The sucrose column, ε-PL concentration, labelled ε-PL yield row, reports 0.039 g/L.",
+            "locator": "Table S2, sucrose column, ε-PL concentration, labelled ε-PL yield row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-maltose-final-ph",
+      "condition_id": "carbon-screen-maltose",
+      "endpoint": "OTHER",
+      "name": "Final pH",
+      "quantity": {
+        "reported_value": "3.68",
+        "qualifier": "REPORTED",
+        "value": 3.68,
+        "unit": "not reported",
+        "basis": "Table S2 final pH row; no unit is printed for pH.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The maltose column, Final pH row, reports 3.68 with no printed pH unit.",
+            "locator": "Table S2, maltose column, Final pH row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-maltose-cell-dry-weight",
+      "condition_id": "carbon-screen-maltose",
+      "endpoint": "BIOMASS",
+      "name": "Cell dry weight",
+      "quantity": {
+        "reported_value": "2.61",
+        "qualifier": "REPORTED",
+        "value": 2.61,
+        "unit": "g/L",
+        "basis": "Table S2 cell dry weight (g/L) row; dry biomass mass per reported volume. The specific volume denominator and dry-weight procedure are not further specified for this screen.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The maltose column, Cell dry weight row, reports 2.61 g/L.",
+            "locator": "Table S2, maltose column, Cell dry weight row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-maltose-epsilon-pl",
+      "condition_id": "carbon-screen-maltose",
+      "endpoint": "TITER",
+      "name": "ε-PL concentration, labelled ε-PL yield",
+      "quantity": {
+        "reported_value": "0.052",
+        "qualifier": "REPORTED",
+        "value": 0.052,
+        "unit": "g/L",
+        "basis": "Table S2 ε-PL yield (g/L) row; retained as a mass-concentration endpoint. No substrate-normalized yield denominator, recovery correction or more specific volume basis is supplied.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The maltose column, ε-PL concentration, labelled ε-PL yield row, reports 0.052 g/L.",
+            "locator": "Table S2, maltose column, ε-PL concentration, labelled ε-PL yield row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-lactose-final-ph",
+      "condition_id": "carbon-screen-lactose",
+      "endpoint": "OTHER",
+      "name": "Final pH",
+      "quantity": {
+        "reported_value": "7.74",
+        "qualifier": "REPORTED",
+        "value": 7.74,
+        "unit": "not reported",
+        "basis": "Table S2 final pH row; no unit is printed for pH.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The lactose column, Final pH row, reports 7.74 with no printed pH unit.",
+            "locator": "Table S2, lactose column, Final pH row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-lactose-cell-dry-weight",
+      "condition_id": "carbon-screen-lactose",
+      "endpoint": "BIOMASS",
+      "name": "Cell dry weight",
+      "quantity": {
+        "reported_value": "1.98",
+        "qualifier": "REPORTED",
+        "value": 1.98,
+        "unit": "g/L",
+        "basis": "Table S2 cell dry weight (g/L) row; dry biomass mass per reported volume. The specific volume denominator and dry-weight procedure are not further specified for this screen.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The lactose column, Cell dry weight row, reports 1.98 g/L.",
+            "locator": "Table S2, lactose column, Cell dry weight row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-lactose-epsilon-pl",
+      "condition_id": "carbon-screen-lactose",
+      "endpoint": "TITER",
+      "name": "ε-PL concentration, labelled ε-PL yield",
+      "quantity": {
+        "reported_value": "0.040",
+        "qualifier": "REPORTED",
+        "value": 0.04,
+        "unit": "g/L",
+        "basis": "Table S2 ε-PL yield (g/L) row; retained as a mass-concentration endpoint. No substrate-normalized yield denominator, recovery correction or more specific volume basis is supplied.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The lactose column, ε-PL concentration, labelled ε-PL yield row, reports 0.040 g/L.",
+            "locator": "Table S2, lactose column, ε-PL concentration, labelled ε-PL yield row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-dried-corn-steep-liquor-powder-final-ph",
+      "condition_id": "carbon-screen-dried-corn-steep-liquor-powder",
+      "endpoint": "OTHER",
+      "name": "Final pH",
+      "quantity": {
+        "reported_value": "4.13",
+        "qualifier": "REPORTED",
+        "value": 4.13,
+        "unit": "not reported",
+        "basis": "Table S2 final pH row; no unit is printed for pH.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The dried corn steep liquor powder column, Final pH row, reports 4.13 with no printed pH unit.",
+            "locator": "Table S2, dried corn steep liquor powder column, Final pH row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-dried-corn-steep-liquor-powder-cell-dry-weight",
+      "condition_id": "carbon-screen-dried-corn-steep-liquor-powder",
+      "endpoint": "BIOMASS",
+      "name": "Cell dry weight",
+      "quantity": {
+        "reported_value": "1.28",
+        "qualifier": "REPORTED",
+        "value": 1.28,
+        "unit": "g/L",
+        "basis": "Table S2 cell dry weight (g/L) row; dry biomass mass per reported volume. The specific volume denominator and dry-weight procedure are not further specified for this screen.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The dried corn steep liquor powder column, Cell dry weight row, reports 1.28 g/L.",
+            "locator": "Table S2, dried corn steep liquor powder column, Cell dry weight row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    },
+    {
+      "measurement_id": "carbon-screen-dried-corn-steep-liquor-powder-epsilon-pl",
+      "condition_id": "carbon-screen-dried-corn-steep-liquor-powder",
+      "endpoint": "TITER",
+      "name": "ε-PL concentration, labelled ε-PL yield",
+      "quantity": {
+        "reported_value": "0.050",
+        "qualifier": "REPORTED",
+        "value": 0.05,
+        "unit": "g/L",
+        "basis": "Table S2 ε-PL yield (g/L) row; retained as a mass-concentration endpoint. No substrate-normalized yield denominator, recovery correction or more specific volume basis is supplied.",
+        "evidence": [
+          {
+            "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+            "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+            "claim": "The dried corn steep liquor powder column, ε-PL concentration, labelled ε-PL yield row, reports 0.050 g/L.",
+            "locator": "Table S2, dried corn steep liquor powder column, ε-PL concentration, labelled ε-PL yield row",
+            "source_license": "CC-BY-3.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Supporting Information Table S2 carbon-source experiment. The pH row is explicitly final; no exact culture age, matching sampling schedule, replication, variability or assay details are stated for these tabulated results. This observation is not assigned to the 30 l fed-batch condition."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "carbon-screen-epsilon-pl-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "carbon-screen-glucose",
+        "carbon-screen-glycerol",
+        "carbon-screen-soluble-starch",
+        "carbon-screen-sucrose",
+        "carbon-screen-maltose",
+        "carbon-screen-lactose",
+        "carbon-screen-dried-corn-steep-liquor-powder"
+      ],
+      "measurement_ids": [
+        "carbon-screen-glucose-epsilon-pl",
+        "carbon-screen-glycerol-epsilon-pl",
+        "carbon-screen-soluble-starch-epsilon-pl",
+        "carbon-screen-sucrose-epsilon-pl",
+        "carbon-screen-maltose-epsilon-pl",
+        "carbon-screen-lactose-epsilon-pl",
+        "carbon-screen-dried-corn-steep-liquor-powder-epsilon-pl"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly compares the Table S2 carbon-source conditions and identifies glycerol as giving the maximum ε-PL result. Carbon source varies; the complete medium, vessel/volume, time, replication and whether all other experimental factors were held constant are not reported. This is the source’s within-screen comparison, not an independently established standardized comparison.",
+      "interpretation": "The reported glycerol-column result is 0.91 g/L; the other six source-reported concentration cells are linked by their measurement IDs. No ratio, new effect estimate, statistical significance or scale-transfer effect is calculated. The separate 4.2 g l−1 fed-batch result is excluded from this comparison.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.12108",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+          "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+          "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+          "source_license": "CC-BY-3.0"
+        },
+        {
+          "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3937719.1/mbt20007-0155-sd1.doc",
+          "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans — Supporting Information",
+          "claim": "Table S2 places the seven carbon-source ε-PL yield observations in one screening table; its design/reporting does not establish a scale-transfer comparison.",
+          "locator": "Table S2, full table and ε-PL yield (g/L) row",
+          "source_license": "CC-BY-3.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "Only the NK660 fermenter experiment has explicit cultivation volumes. The carbon-source screen has unreported scale, so the record is SCALE_CONTEXT and does not demonstrate scale transfer.",
+    "The reported 30 l fermenter size, 18 l initial medium and 1.8 l seed inoculum are distinct. Working, actual-culture and final-broth volumes are not reported; components are not summed.",
+    "The final 4.2 g l−1 result has no explicit endpoint time in the prose. Figure 5 has a time axis extending to 218h, but no exact final value/time pairing is assigned or digitized.",
+    "The source uses yield for g l−1 or g/L ε-PL results. These are retained as concentration endpoints with the original terminology and units, without an invented substrate denominator or unit conversion.",
+    "Carbon-screen recipe, concentration of the screened carbon sources, culture volumes, temperature, agitation, feeding regime, sampling times, replication and uncertainty are not reported. The 30 l M3G setup is not silently transferred to the screen.",
+    "The source gives seed cultivation at 30°C; it does not explicitly assign that temperature to the 30 l production fermentation. Figure 5 provides trajectories rather than additional printed endpoint measurements.",
+    "Taxonomy is the authors’ identification. JQ014630.1 and JN896703 are sequence accessions, not a verified culture-collection strain identifier; no taxon CURIE or strain accession is inferred. Figure 2 uses Streptomyces sp. NK660 and the supplement spells albulus as albulu.",
+    "The printed main Table 1 repeats i-inositol with opposite utilization signs although the Methods list also includes salicin; that identity-context discrepancy is not silently corrected and those growth-sign cells are not curated as scale endpoints.",
+    "S. lividans ZX7-pls, its parent/vector controls, cloning assays and literature-only strains are distinct context. Their qualitative production observations are not assigned NK660 volumes or quantitative results.",
+    "No verified PISCES resource is linked; process similarity alone does not establish a flowsheet match."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.12108",
+      "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+      "claim": "The authors identify their soil isolate as Streptomyces albulus and name it NK660, based on morphology, carbon utilization and 16S rRNA analysis. The reported JQ014630.1 is a 16S sequence accession, not a strain collection identifier.",
+      "locator": "Abstract; Results and discussion, Isolation and identification of strain NK660; Figures 1–2",
+      "source_license": "CC-BY-3.0"
+    },
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.12108",
+      "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+      "claim": "A 1.8 l seed culture is inoculated into a 30 l fermenter containing 18 l of modified M3G medium. These are inoculum, nominal fermenter and initial medium volumes, respectively; the source does not call 18 l a working volume.",
+      "locator": "Materials and methods, Fed-batch fermentation of strain NK660 for production of ε-PL, first paragraph",
+      "source_license": "CC-BY-3.0"
+    },
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.12108",
+      "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+      "claim": "NK660 fed-batch cultivation uses glycerol and pH control. The text reports a final ε-PL yield of 4.2 g l−1; Figure 5 labels this series ε-PL concentration. The prose does not give an exact time for the final concentration.",
+      "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL; Figure 5 caption, axes and legend",
+      "source_license": "CC-BY-3.0"
+    },
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.12108",
+      "title": "Cloning of ε-poly-L-lysine (ε-PL) synthetase gene from a newly isolated ε-PL-producing Streptomyces albulus NK660 and its heterologous expression in Streptomyces lividans",
+      "claim": "The NK660 carbon-source experiment is linked explicitly to Table S2. The text identifies glycerol as giving the maximum ε-PL result in that screen. Table S2 reports seven carbon-source columns, final pH, cell dry weight and ε-PL yield, without cultivation volumes or sampling times.",
+      "locator": "Results and discussion, Fed-batch fermentation of strain NK660 for production of ε-PL, opening sentences; Supporting Information Table S2",
+      "source_license": "CC-BY-3.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "No verified culture-collection identifier or taxon CURIE is supplied for NK660."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "glycerol-fed-batch-30l",
+      "reason": "Working, actual-culture and final-broth volumes are not stated separately."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "glycerol-fed-batch-30l",
+      "reason": "Exact final sampling time, volume denominator, replicate/uncertainty and recovery-correction basis remain unstated."
+    },
+    {
+      "scope": "comparability",
+      "reason": "No observed scale-transfer comparison links the carbon screen to the 30 l experiment; a within-screen carbon-source comparison does not isolate a scale effect."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No exact external PISCES resource has been verified for this cultivation."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "carbon-screen-glucose",
+      "reason": "Cultivation vessel and all volume roles are unreported for this Table S2 condition."
+    },
+    {
+      "scope": "media",
+      "condition_id": "carbon-screen-glucose",
+      "reason": "Carbon-source concentration and complete medium formulation are not given for this screen."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "carbon-screen-glucose",
+      "reason": "Exact culture age, matching sampling schedule, replication and uncertainty are not specified for Table S2."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "carbon-screen-glycerol",
+      "reason": "Cultivation vessel and all volume roles are unreported for this Table S2 condition."
+    },
+    {
+      "scope": "media",
+      "condition_id": "carbon-screen-glycerol",
+      "reason": "Carbon-source concentration and complete medium formulation are not given for this screen."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "carbon-screen-glycerol",
+      "reason": "Exact culture age, matching sampling schedule, replication and uncertainty are not specified for Table S2."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "carbon-screen-soluble-starch",
+      "reason": "Cultivation vessel and all volume roles are unreported for this Table S2 condition."
+    },
+    {
+      "scope": "media",
+      "condition_id": "carbon-screen-soluble-starch",
+      "reason": "Carbon-source concentration and complete medium formulation are not given for this screen."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "carbon-screen-soluble-starch",
+      "reason": "Exact culture age, matching sampling schedule, replication and uncertainty are not specified for Table S2."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "carbon-screen-sucrose",
+      "reason": "Cultivation vessel and all volume roles are unreported for this Table S2 condition."
+    },
+    {
+      "scope": "media",
+      "condition_id": "carbon-screen-sucrose",
+      "reason": "Carbon-source concentration and complete medium formulation are not given for this screen."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "carbon-screen-sucrose",
+      "reason": "Exact culture age, matching sampling schedule, replication and uncertainty are not specified for Table S2."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "carbon-screen-maltose",
+      "reason": "Cultivation vessel and all volume roles are unreported for this Table S2 condition."
+    },
+    {
+      "scope": "media",
+      "condition_id": "carbon-screen-maltose",
+      "reason": "Carbon-source concentration and complete medium formulation are not given for this screen."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "carbon-screen-maltose",
+      "reason": "Exact culture age, matching sampling schedule, replication and uncertainty are not specified for Table S2."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "carbon-screen-lactose",
+      "reason": "Cultivation vessel and all volume roles are unreported for this Table S2 condition."
+    },
+    {
+      "scope": "media",
+      "condition_id": "carbon-screen-lactose",
+      "reason": "Carbon-source concentration and complete medium formulation are not given for this screen."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "carbon-screen-lactose",
+      "reason": "Exact culture age, matching sampling schedule, replication and uncertainty are not specified for Table S2."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "carbon-screen-dried-corn-steep-liquor-powder",
+      "reason": "Cultivation vessel and all volume roles are unreported for this Table S2 condition."
+    },
+    {
+      "scope": "media",
+      "condition_id": "carbon-screen-dried-corn-steep-liquor-powder",
+      "reason": "Carbon-source concentration and complete medium formulation are not given for this screen."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "carbon-screen-dried-corn-steep-liquor-powder",
+      "reason": "Exact culture age, matching sampling schedule, replication and uncertainty are not specified for Table S2."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-19T16:26:47Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Curate Geng2014 NK660 epsilon-polylysine scale context",
+      "history_file": "history/records/streptomyces-albulus-nk660-epsilon-polylysine-scale-context/2026-12-19T162647Z-codex-researcher-30820e.yaml"
+    }
+  ]
+}

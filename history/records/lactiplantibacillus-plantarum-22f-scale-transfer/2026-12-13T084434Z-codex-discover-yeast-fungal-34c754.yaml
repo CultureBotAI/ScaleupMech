@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/lactiplantibacillus-plantarum-22f-scale-transfer.yaml",
+    "slug": "lactiplantibacillus-plantarum-22f-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T084434Z-codex-discover-yeast-fungal-34c754",
+    "timestamp": "2026-12-13T08:44:34Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate L22F viable-cell harvest comparison at 5 L and 50 L",
+      "details": "Read Myo et al. 2025 primary methods, Figure 3, Table 5 and adjacent Results; retain separate nominal, initial-medium, inoculum and explicit working volumes, common 12 h harvest versus later maxima, and unequal experiment counts."
+    }
+  ]
+}

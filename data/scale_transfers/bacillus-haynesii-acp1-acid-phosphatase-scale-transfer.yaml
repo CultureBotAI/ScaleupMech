@@ -1,0 +1,692 @@
+{
+  "id": "ScaleupMech:bacillus-haynesii-acp1-acid-phosphatase-scale-transfer",
+  "name": "Bacillus haynesii ACP1 acid-phosphatase activity from flask to controlled and uncontrolled-pH reactor cultures",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Observed cultivation of the source-reported Bacillus haynesii ACP1 strain in a 250-mL flask with 50 mL initial medium and a 7-L reactor with 4.0 L working volume under two pH strategies. Three Table 5 maximal acid-phosphatase activity values and their reported times are preserved. The transfer is experimentally observed, while assay-unit, duration and operating-condition differences limit a matched scale-only interpretation. No predicted optimum, activity production rate, mass titer or newly calculated yield is substituted for these observed activity maxima.",
+  "organism": {
+    "reported_name": "Bacillus haynesii",
+    "strain_label": "ACP1",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+        "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+        "claim": "The selected ACP-producing isolate from tanning and leather-factory wastewater in Alexandria, Egypt is designated ACP1. The source assigns the proposed name Bacillus haynesii strain ACP1 from morphological and 16S rRNA evidence, including 99.64% sequence identity with 100% query coverage. No strain-collection accession or independent taxonomy reassignment is added here.",
+        "locator": "Results and discussion: Isolation and identification of ACP-producing bacteria, paragraphs Par8–Par9; Materials and methods: Sample collection and isolate sources and Qualitative screening for ACP activity",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "The study follows strain selection and statistical medium optimization with an actual shake-flask batch and two bench-top reactor batches, one allowing pH to vary and one holding pH at 7.5. The selected outcome is maximal ACP activity concentration in cell-free supernatant. Rock-phosphate solubilization, organic-acid production and biomass kinetics provide source context but are not additional selected quantitative transfer endpoints.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+        "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+        "claim": "The selected ACP-producing isolate from tanning and leather-factory wastewater in Alexandria, Egypt is designated ACP1. The source assigns the proposed name Bacillus haynesii strain ACP1 from morphological and 16S rRNA evidence, including 99.64% sequence identity with 100% query coverage. No strain-collection accession or independent taxonomy reassignment is added here.",
+        "locator": "Results and discussion: Isolation and identification of ACP-producing bacteria, paragraphs Par8–Par9; Materials and methods: Sample collection and isolate sources and Qualitative screening for ACP activity",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+        "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+        "claim": "The selected batch experiment inoculates a 250 mL Erlenmeyer containing 50 mL optimized medium with 5% (v/v) activated 10-h LB pre-culture. The method prints incubation at ±50 °C and 200 rpm for 32 h, with samples every two h and triplicate experiments. It explicitly obtains cell-free supernatant for ACP and other analyses. No post-inoculation working volume is given.",
+        "locator": "Materials and methods: Bioprocess strategies for scaling-up production of bacterial ACP, Shake-flask batch cultivation, Par55–Par56",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+        "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+        "claim": "The actual scale-up uses a 7-L Bioflow 310 bench-top bioreactor with 4.0 L working volume, two six-bladed disc-turbine impellers and four baffles. The system initially supplies 0.125 VVM air, defined as air volume per broth volume per minute; temperature and agitation are maintained at 50 °C and 200 rpm. A 4.0% log-phase pre-culture inoculates the optimized medium; that paragraph does not restate a percentage convention.",
+        "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+        "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+        "claim": "The uncontrolled-pH reactor starts with unadjusted medium at pH 7.55 and pH is allowed to change. The controlled-pH batch uses the same reported setup except automatic 2 N NaOH and 2 N HCl addition holds pH at 7.5. Reactor Methods describe a 32-h process with 20 ml culture samples at various intervals, cell-free supernatant for analytical work and pellets for biomass assessment.",
+        "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57–Par58",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+        "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+        "claim": "Table 5 reports Pmax of 111.674, 207.645 and 114.583 U L−1 for shake-flask, uncontrolled-pH batch and controlled-pH batch cultivation, respectively. Its Pmax.time row gives 24, 28 and 26 h. These batch maxima are distinct from response-surface predictions and from the table’s production rates and yield coefficients.",
+        "locator": "Table 5, Production parameters, Pmax and Pmax.time rows; Results: Shake-flask batch cultivation and the uncontrolled/controlled-pH batch cultivation paragraphs Par28–Par31; Figures 6a, 7a and 8a",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "flask-optimized",
+      "name": "Optimized-medium shake-flask batch",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed batch in a 250 mL Erlenmeyer containing 50 mL optimized medium, inoculated with 5% (v/v) activated 10-h LB pre-culture. The specific Methods print ±50 °C, without a tolerance value, and 200 rpm for 32 h; samples are drawn every two h and experiments are triplicate. Medium pH is not adjusted. Table 5 separately lists a 30-h overall duration, which is retained as a source discrepancy.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "mL",
+            "basis": "Explicit Erlenmeyer flask capacity in selected batch Methods.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+                "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+                "claim": "The selected batch experiment inoculates a 250 mL Erlenmeyer containing 50 mL optimized medium with 5% (v/v) activated 10-h LB pre-culture. The method prints incubation at ±50 °C and 200 rpm for 32 h, with samples every two h and triplicate experiments. It explicitly obtains cell-free supernatant for ACP and other analyses. No post-inoculation working volume is given.",
+                "locator": "Materials and methods: Bioprocess strategies for scaling-up production of bacterial ACP, Shake-flask batch cultivation, Par55–Par56",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "mL",
+            "basis": "Optimized medium in the flask before addition of the reported percentage inoculum; no working-volume sum is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+                "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+                "claim": "The selected batch experiment inoculates a 250 mL Erlenmeyer containing 50 mL optimized medium with 5% (v/v) activated 10-h LB pre-culture. The method prints incubation at ±50 °C and 200 rpm for 32 h, with samples every two h and triplicate experiments. It explicitly obtains cell-free supernatant for ACP and other analyses. No post-inoculation working volume is given.",
+                "locator": "Materials and methods: Bioprocess strategies for scaling-up production of bacterial ACP, Shake-flask batch cultivation, Par55–Par56",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Statistically optimized medium reported in the selected flask protocol as w/v%: glucose 2.32, (NH4)2SO4 0.13117, rock phosphate 4.16 and NaCl 0.1343, without pH adjustment. The reactor is explicitly described as using the statistically optimized medium. These literals are not converted to another unit basis.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+            "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+            "claim": "The selected shake-flask batch medium is explicitly reported as w/v%: glucose 2.32, (NH4)2SO4 0.13117, RP 4.16 and NaCl 0.1343, without pH adjustment. The reactor uses the sterile statistically optimized medium, initially unadjusted at pH 7.55. The optimization Results separately give a g L−1 formulation and a predicted ACP maximum of 116.5 U L−1; that prediction is not substituted for the batch observations.",
+            "locator": "Materials and methods: Shake-flask batch cultivation, Par56; Stirred-bioreactor batch cultivation system, Par57; Results: optimization/desirability paragraph Par26",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The selected ACP-producing isolate from tanning and leather-factory wastewater in Alexandria, Egypt is designated ACP1. The source assigns the proposed name Bacillus haynesii strain ACP1 from morphological and 16S rRNA evidence, including 99.64% sequence identity with 100% query coverage. No strain-collection accession or independent taxonomy reassignment is added here.",
+          "locator": "Results and discussion: Isolation and identification of ACP-producing bacteria, paragraphs Par8–Par9; Materials and methods: Sample collection and isolate sources and Qualitative screening for ACP activity",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The selected batch experiment inoculates a 250 mL Erlenmeyer containing 50 mL optimized medium with 5% (v/v) activated 10-h LB pre-culture. The method prints incubation at ±50 °C and 200 rpm for 32 h, with samples every two h and triplicate experiments. It explicitly obtains cell-free supernatant for ACP and other analyses. No post-inoculation working volume is given.",
+          "locator": "Materials and methods: Bioprocess strategies for scaling-up production of bacterial ACP, Shake-flask batch cultivation, Par55–Par56",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The selected shake-flask batch medium is explicitly reported as w/v%: glucose 2.32, (NH4)2SO4 0.13117, RP 4.16 and NaCl 0.1343, without pH adjustment. The reactor uses the sterile statistically optimized medium, initially unadjusted at pH 7.55. The optimization Results separately give a g L−1 formulation and a predicted ACP maximum of 116.5 U L−1; that prediction is not substituted for the batch observations.",
+          "locator": "Materials and methods: Shake-flask batch cultivation, Par56; Stirred-bioreactor batch cultivation system, Par57; Results: optimization/desirability paragraph Par26",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "Methods describe 32-h selected flask and reactor experiments. Table 5 instead lists overall cultivation times of 30, 22 and 32 h for flask, uncontrolled-pH and controlled-pH conditions, respectively. The same table gives the uncontrolled-pH ACP maximum at 28 h, later than its listed 22-h overall time. These conflicting duration statements remain explicit.",
+          "locator": "Materials and methods: Shake-flask batch cultivation, Par56; Stirred-bioreactor batch cultivation system, Par58; Table 5 Pmax.time and Overall cultivation time rows",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "reactor-uncontrolled-ph",
+      "name": "7-L reactor batch with uncontrolled pH",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual batch in a 7-L Bioflow 310 bench-top reactor with 4.0 L working volume, two six-bladed disc-turbine impellers and four baffles, initially supplied with 0.125 VVM air. Temperature and agitation are 50 °C and 200 rpm. The source reports 4.0% log-phase pre-culture inoculation without a separately restated percentage convention in the reactor paragraph. Initial unadjusted medium pH is 7.55 and is allowed to change. Methods describe a 32-h process, while Table 5 lists an incompatible 22-h overall duration despite assigning Pmax to 28 h. Reactor samples of 20 ml are withdrawn at various intervals, and cell-free supernatant is collected for analytical measurements.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "7",
+            "qualifier": "REPORTED",
+            "value": 7,
+            "unit": "L",
+            "basis": "Explicit reactor nominal size in selected batch Methods and figure caption.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+                "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+                "claim": "The actual scale-up uses a 7-L Bioflow 310 bench-top bioreactor with 4.0 L working volume, two six-bladed disc-turbine impellers and four baffles. The system initially supplies 0.125 VVM air, defined as air volume per broth volume per minute; temperature and agitation are maintained at 50 °C and 200 rpm. A 4.0% log-phase pre-culture inoculates the optimized medium; that paragraph does not restate a percentage convention.",
+                "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "4.0",
+            "qualifier": "REPORTED",
+            "value": 4.0,
+            "unit": "L",
+            "basis": "Explicit reactor working volume in selected batch Methods; no initial or final broth volume is derived.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+                "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+                "claim": "The actual scale-up uses a 7-L Bioflow 310 bench-top bioreactor with 4.0 L working volume, two six-bladed disc-turbine impellers and four baffles. The system initially supplies 0.125 VVM air, defined as air volume per broth volume per minute; temperature and agitation are maintained at 50 °C and 200 rpm. A 4.0% log-phase pre-culture inoculates the optimized medium; that paragraph does not restate a percentage convention.",
+                "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Statistically optimized medium reported in the selected flask protocol as w/v%: glucose 2.32, (NH4)2SO4 0.13117, rock phosphate 4.16 and NaCl 0.1343, without pH adjustment. The reactor is explicitly described as using the statistically optimized medium. These literals are not converted to another unit basis.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+            "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+            "claim": "The selected shake-flask batch medium is explicitly reported as w/v%: glucose 2.32, (NH4)2SO4 0.13117, RP 4.16 and NaCl 0.1343, without pH adjustment. The reactor uses the sterile statistically optimized medium, initially unadjusted at pH 7.55. The optimization Results separately give a g L−1 formulation and a predicted ACP maximum of 116.5 U L−1; that prediction is not substituted for the batch observations.",
+            "locator": "Materials and methods: Shake-flask batch cultivation, Par56; Stirred-bioreactor batch cultivation system, Par57; Results: optimization/desirability paragraph Par26",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The selected ACP-producing isolate from tanning and leather-factory wastewater in Alexandria, Egypt is designated ACP1. The source assigns the proposed name Bacillus haynesii strain ACP1 from morphological and 16S rRNA evidence, including 99.64% sequence identity with 100% query coverage. No strain-collection accession or independent taxonomy reassignment is added here.",
+          "locator": "Results and discussion: Isolation and identification of ACP-producing bacteria, paragraphs Par8–Par9; Materials and methods: Sample collection and isolate sources and Qualitative screening for ACP activity",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The actual scale-up uses a 7-L Bioflow 310 bench-top bioreactor with 4.0 L working volume, two six-bladed disc-turbine impellers and four baffles. The system initially supplies 0.125 VVM air, defined as air volume per broth volume per minute; temperature and agitation are maintained at 50 °C and 200 rpm. A 4.0% log-phase pre-culture inoculates the optimized medium; that paragraph does not restate a percentage convention.",
+          "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The uncontrolled-pH reactor starts with unadjusted medium at pH 7.55 and pH is allowed to change. The controlled-pH batch uses the same reported setup except automatic 2 N NaOH and 2 N HCl addition holds pH at 7.5. Reactor Methods describe a 32-h process with 20 ml culture samples at various intervals, cell-free supernatant for analytical work and pellets for biomass assessment.",
+          "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57–Par58",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The selected shake-flask batch medium is explicitly reported as w/v%: glucose 2.32, (NH4)2SO4 0.13117, RP 4.16 and NaCl 0.1343, without pH adjustment. The reactor uses the sterile statistically optimized medium, initially unadjusted at pH 7.55. The optimization Results separately give a g L−1 formulation and a predicted ACP maximum of 116.5 U L−1; that prediction is not substituted for the batch observations.",
+          "locator": "Materials and methods: Shake-flask batch cultivation, Par56; Stirred-bioreactor batch cultivation system, Par57; Results: optimization/desirability paragraph Par26",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "Methods describe 32-h selected flask and reactor experiments. Table 5 instead lists overall cultivation times of 30, 22 and 32 h for flask, uncontrolled-pH and controlled-pH conditions, respectively. The same table gives the uncontrolled-pH ACP maximum at 28 h, later than its listed 22-h overall time. These conflicting duration statements remain explicit.",
+          "locator": "Materials and methods: Shake-flask batch cultivation, Par56; Stirred-bioreactor batch cultivation system, Par58; Table 5 Pmax.time and Overall cultivation time rows",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "reactor-controlled-ph",
+      "name": "7-L reactor batch controlled at pH 7.5",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual batch in a 7-L Bioflow 310 bench-top reactor with 4.0 L working volume, two six-bladed disc-turbine impellers and four baffles, initially supplied with 0.125 VVM air. Temperature and agitation are 50 °C and 200 rpm. The source reports 4.0% log-phase pre-culture inoculation without a separately restated percentage convention in the reactor paragraph. The same reported reactor protocol is used except automatic addition of 2 N NaOH and 2 N HCl maintains pH at 7.5. The reported process duration is 32 h in both Methods and Table 5. Reactor samples of 20 ml are withdrawn at various intervals, and cell-free supernatant is collected for analytical measurements.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "7",
+            "qualifier": "REPORTED",
+            "value": 7,
+            "unit": "L",
+            "basis": "Explicit reactor nominal size in selected batch Methods and figure caption.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+                "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+                "claim": "The actual scale-up uses a 7-L Bioflow 310 bench-top bioreactor with 4.0 L working volume, two six-bladed disc-turbine impellers and four baffles. The system initially supplies 0.125 VVM air, defined as air volume per broth volume per minute; temperature and agitation are maintained at 50 °C and 200 rpm. A 4.0% log-phase pre-culture inoculates the optimized medium; that paragraph does not restate a percentage convention.",
+                "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "4.0",
+            "qualifier": "REPORTED",
+            "value": 4.0,
+            "unit": "L",
+            "basis": "Explicit reactor working volume in selected batch Methods; no initial or final broth volume is derived.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+                "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+                "claim": "The actual scale-up uses a 7-L Bioflow 310 bench-top bioreactor with 4.0 L working volume, two six-bladed disc-turbine impellers and four baffles. The system initially supplies 0.125 VVM air, defined as air volume per broth volume per minute; temperature and agitation are maintained at 50 °C and 200 rpm. A 4.0% log-phase pre-culture inoculates the optimized medium; that paragraph does not restate a percentage convention.",
+                "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Statistically optimized medium reported in the selected flask protocol as w/v%: glucose 2.32, (NH4)2SO4 0.13117, rock phosphate 4.16 and NaCl 0.1343, without pH adjustment. The reactor is explicitly described as using the statistically optimized medium. These literals are not converted to another unit basis.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+            "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+            "claim": "The selected shake-flask batch medium is explicitly reported as w/v%: glucose 2.32, (NH4)2SO4 0.13117, RP 4.16 and NaCl 0.1343, without pH adjustment. The reactor uses the sterile statistically optimized medium, initially unadjusted at pH 7.55. The optimization Results separately give a g L−1 formulation and a predicted ACP maximum of 116.5 U L−1; that prediction is not substituted for the batch observations.",
+            "locator": "Materials and methods: Shake-flask batch cultivation, Par56; Stirred-bioreactor batch cultivation system, Par57; Results: optimization/desirability paragraph Par26",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The selected ACP-producing isolate from tanning and leather-factory wastewater in Alexandria, Egypt is designated ACP1. The source assigns the proposed name Bacillus haynesii strain ACP1 from morphological and 16S rRNA evidence, including 99.64% sequence identity with 100% query coverage. No strain-collection accession or independent taxonomy reassignment is added here.",
+          "locator": "Results and discussion: Isolation and identification of ACP-producing bacteria, paragraphs Par8–Par9; Materials and methods: Sample collection and isolate sources and Qualitative screening for ACP activity",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The actual scale-up uses a 7-L Bioflow 310 bench-top bioreactor with 4.0 L working volume, two six-bladed disc-turbine impellers and four baffles. The system initially supplies 0.125 VVM air, defined as air volume per broth volume per minute; temperature and agitation are maintained at 50 °C and 200 rpm. A 4.0% log-phase pre-culture inoculates the optimized medium; that paragraph does not restate a percentage convention.",
+          "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The uncontrolled-pH reactor starts with unadjusted medium at pH 7.55 and pH is allowed to change. The controlled-pH batch uses the same reported setup except automatic 2 N NaOH and 2 N HCl addition holds pH at 7.5. Reactor Methods describe a 32-h process with 20 ml culture samples at various intervals, cell-free supernatant for analytical work and pellets for biomass assessment.",
+          "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57–Par58",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The selected shake-flask batch medium is explicitly reported as w/v%: glucose 2.32, (NH4)2SO4 0.13117, RP 4.16 and NaCl 0.1343, without pH adjustment. The reactor uses the sterile statistically optimized medium, initially unadjusted at pH 7.55. The optimization Results separately give a g L−1 formulation and a predicted ACP maximum of 116.5 U L−1; that prediction is not substituted for the batch observations.",
+          "locator": "Materials and methods: Shake-flask batch cultivation, Par56; Stirred-bioreactor batch cultivation system, Par57; Results: optimization/desirability paragraph Par26",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "Methods describe 32-h selected flask and reactor experiments. Table 5 instead lists overall cultivation times of 30, 22 and 32 h for flask, uncontrolled-pH and controlled-pH conditions, respectively. The same table gives the uncontrolled-pH ACP maximum at 28 h, later than its listed 22-h overall time. These conflicting duration statements remain explicit.",
+          "locator": "Materials and methods: Shake-flask batch cultivation, Par56; Stirred-bioreactor batch cultivation system, Par58; Table 5 Pmax.time and Overall cultivation time rows",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "acp-activity-flask-optimized",
+      "condition_id": "flask-optimized",
+      "endpoint": "OTHER",
+      "name": "Maximal acid phosphatase activity",
+      "quantity": {
+        "reported_value": "111.674",
+        "qualifier": "REPORTED",
+        "value": 111.674,
+        "unit": "U L−1",
+        "basis": "Table 5 Pmax, maximal ACP assay activity concentration in cell-free supernatant. One U produces 1.0 μmol p-nitrophenol per minute at pH 4.0 and 65 °C. The separate Methods unit U L−1 min−1 is an unresolved source discrepancy, not a new cultivation-rate denominator. This is an observed assay outcome, not enzyme mass titer or a response-surface prediction.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+            "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+            "claim": "Table 5 reports Pmax of 111.674, 207.645 and 114.583 U L−1 for shake-flask, uncontrolled-pH batch and controlled-pH batch cultivation, respectively. Its Pmax.time row gives 24, 28 and 26 h. These batch maxima are distinct from response-surface predictions and from the table’s production rates and yield coefficients.",
+            "locator": "Table 5, Production parameters, Pmax and Pmax.time rows; Results: Shake-flask batch cultivation and the uncontrolled/controlled-pH batch cultivation paragraphs Par28–Par31; Figures 6a, 7a and 8a",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+            "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+            "claim": "ACP is assayed with 1 mM p-nitrophenyl phosphate in 100 mM sodium acetate buffer at pH 4.0 and 65 °C, with p-nitrophenol detected at 405 nm. One U produces 1.0 μmol p-nitrophenol in one minute. The assay paragraph then states activity units as U L−1 min−1, while Table 5 Pmax uses U L−1. The extra time denominator is not reconciled in this record; the selected table unit is preserved.",
+            "locator": "Materials and methods: Quantitative screening for ACP activity, Par48; Table 5 Pmax row; selected-scale sample handling in Par56 and Par58",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 5 Pmax.time assigns this maximum to 24 h. The source’s Methods-versus-table overall-duration discrepancies remain explicit and are not used to change this reported time. The selected table entry has no accompanying numerical uncertainty term; no graphical interval is estimated."
+    },
+    {
+      "measurement_id": "acp-activity-reactor-uncontrolled-ph",
+      "condition_id": "reactor-uncontrolled-ph",
+      "endpoint": "OTHER",
+      "name": "Maximal acid phosphatase activity",
+      "quantity": {
+        "reported_value": "207.645",
+        "qualifier": "REPORTED",
+        "value": 207.645,
+        "unit": "U L−1",
+        "basis": "Table 5 Pmax, maximal ACP assay activity concentration in cell-free supernatant. One U produces 1.0 μmol p-nitrophenol per minute at pH 4.0 and 65 °C. The separate Methods unit U L−1 min−1 is an unresolved source discrepancy, not a new cultivation-rate denominator. This is an observed assay outcome, not enzyme mass titer or a response-surface prediction.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+            "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+            "claim": "Table 5 reports Pmax of 111.674, 207.645 and 114.583 U L−1 for shake-flask, uncontrolled-pH batch and controlled-pH batch cultivation, respectively. Its Pmax.time row gives 24, 28 and 26 h. These batch maxima are distinct from response-surface predictions and from the table’s production rates and yield coefficients.",
+            "locator": "Table 5, Production parameters, Pmax and Pmax.time rows; Results: Shake-flask batch cultivation and the uncontrolled/controlled-pH batch cultivation paragraphs Par28–Par31; Figures 6a, 7a and 8a",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+            "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+            "claim": "ACP is assayed with 1 mM p-nitrophenyl phosphate in 100 mM sodium acetate buffer at pH 4.0 and 65 °C, with p-nitrophenol detected at 405 nm. One U produces 1.0 μmol p-nitrophenol in one minute. The assay paragraph then states activity units as U L−1 min−1, while Table 5 Pmax uses U L−1. The extra time denominator is not reconciled in this record; the selected table unit is preserved.",
+            "locator": "Materials and methods: Quantitative screening for ACP activity, Par48; Table 5 Pmax row; selected-scale sample handling in Par56 and Par58",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 5 Pmax.time assigns this maximum to 28 h. The source’s Methods-versus-table overall-duration discrepancies remain explicit and are not used to change this reported time. The selected table entry has no accompanying numerical uncertainty term; no graphical interval is estimated."
+    },
+    {
+      "measurement_id": "acp-activity-reactor-controlled-ph",
+      "condition_id": "reactor-controlled-ph",
+      "endpoint": "OTHER",
+      "name": "Maximal acid phosphatase activity",
+      "quantity": {
+        "reported_value": "114.583",
+        "qualifier": "REPORTED",
+        "value": 114.583,
+        "unit": "U L−1",
+        "basis": "Table 5 Pmax, maximal ACP assay activity concentration in cell-free supernatant. One U produces 1.0 μmol p-nitrophenol per minute at pH 4.0 and 65 °C. The separate Methods unit U L−1 min−1 is an unresolved source discrepancy, not a new cultivation-rate denominator. This is an observed assay outcome, not enzyme mass titer or a response-surface prediction.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+            "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+            "claim": "Table 5 reports Pmax of 111.674, 207.645 and 114.583 U L−1 for shake-flask, uncontrolled-pH batch and controlled-pH batch cultivation, respectively. Its Pmax.time row gives 24, 28 and 26 h. These batch maxima are distinct from response-surface predictions and from the table’s production rates and yield coefficients.",
+            "locator": "Table 5, Production parameters, Pmax and Pmax.time rows; Results: Shake-flask batch cultivation and the uncontrolled/controlled-pH batch cultivation paragraphs Par28–Par31; Figures 6a, 7a and 8a",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+            "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+            "claim": "ACP is assayed with 1 mM p-nitrophenyl phosphate in 100 mM sodium acetate buffer at pH 4.0 and 65 °C, with p-nitrophenol detected at 405 nm. One U produces 1.0 μmol p-nitrophenol in one minute. The assay paragraph then states activity units as U L−1 min−1, while Table 5 Pmax uses U L−1. The extra time denominator is not reconciled in this record; the selected table unit is preserved.",
+            "locator": "Materials and methods: Quantitative screening for ACP activity, Par48; Table 5 Pmax row; selected-scale sample handling in Par56 and Par58",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 5 Pmax.time assigns this maximum to 26 h. The source’s Methods-versus-table overall-duration discrepancies remain explicit and are not used to change this reported time. The selected table entry has no accompanying numerical uncertainty term; no graphical interval is estimated."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "flask-to-reactor-uncontrolled-ph",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "flask-optimized",
+        "reactor-uncontrolled-ph"
+      ],
+      "measurement_ids": [
+        "acp-activity-flask-optimized",
+        "acp-activity-reactor-uncontrolled-ph"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The source explicitly compares actual cultivation of the same ACP1 strain in the statistically optimized medium across flask and reactor systems and uses the same ACP assay framework. It compares maxima at different times, changes inoculum from 5% (v/v) to 4.0% and introduces reactor aeration. The source’s activity-unit and duration inconsistencies remain unresolved, so a matched scale-only quantitative effect or equivalence is not established.",
+      "interpretation": "These are actual observed Table 5 activity maxima associated with a source-described scale-up, not modeled manufacturing targets. Their source-reported units and maximum times are retained separately. No new ratio, percent change, mass yield or statistical equivalence is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "Table 5 reports Pmax of 111.674, 207.645 and 114.583 U L−1 for shake-flask, uncontrolled-pH batch and controlled-pH batch cultivation, respectively. Its Pmax.time row gives 24, 28 and 26 h. These batch maxima are distinct from response-surface predictions and from the table’s production rates and yield coefficients.",
+          "locator": "Table 5, Production parameters, Pmax and Pmax.time rows; Results: Shake-flask batch cultivation and the uncontrolled/controlled-pH batch cultivation paragraphs Par28–Par31; Figures 6a, 7a and 8a",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The source explicitly compares actual flask cultivation with the two reactor pH strategies, describes greater ACP activity under uncontrolled pH and less biomass than in the flask, and identifies controlled pH as a separate intervention. Its comparison uses maxima at different times. Methods also change the inoculum from flask 5% (v/v) to reactor 4.0%, while the reactor introduces active aeration and, in one arm, pH control.",
+          "locator": "Results: shake-flask, uncontrolled-pH and controlled-pH batch cultivation, Par28–Par31; Table 5; Methods Par56–Par58",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The selected batch experiment inoculates a 250 mL Erlenmeyer containing 50 mL optimized medium with 5% (v/v) activated 10-h LB pre-culture. The method prints incubation at ±50 °C and 200 rpm for 32 h, with samples every two h and triplicate experiments. It explicitly obtains cell-free supernatant for ACP and other analyses. No post-inoculation working volume is given.",
+          "locator": "Materials and methods: Bioprocess strategies for scaling-up production of bacterial ACP, Shake-flask batch cultivation, Par55–Par56",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The actual scale-up uses a 7-L Bioflow 310 bench-top bioreactor with 4.0 L working volume, two six-bladed disc-turbine impellers and four baffles. The system initially supplies 0.125 VVM air, defined as air volume per broth volume per minute; temperature and agitation are maintained at 50 °C and 200 rpm. A 4.0% log-phase pre-culture inoculates the optimized medium; that paragraph does not restate a percentage convention.",
+          "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The uncontrolled-pH reactor starts with unadjusted medium at pH 7.55 and pH is allowed to change. The controlled-pH batch uses the same reported setup except automatic 2 N NaOH and 2 N HCl addition holds pH at 7.5. Reactor Methods describe a 32-h process with 20 ml culture samples at various intervals, cell-free supernatant for analytical work and pellets for biomass assessment.",
+          "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57–Par58",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "ACP is assayed with 1 mM p-nitrophenyl phosphate in 100 mM sodium acetate buffer at pH 4.0 and 65 °C, with p-nitrophenol detected at 405 nm. One U produces 1.0 μmol p-nitrophenol in one minute. The assay paragraph then states activity units as U L−1 min−1, while Table 5 Pmax uses U L−1. The extra time denominator is not reconciled in this record; the selected table unit is preserved.",
+          "locator": "Materials and methods: Quantitative screening for ACP activity, Par48; Table 5 Pmax row; selected-scale sample handling in Par56 and Par58",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "Methods describe 32-h selected flask and reactor experiments. Table 5 instead lists overall cultivation times of 30, 22 and 32 h for flask, uncontrolled-pH and controlled-pH conditions, respectively. The same table gives the uncontrolled-pH ACP maximum at 28 h, later than its listed 22-h overall time. These conflicting duration statements remain explicit.",
+          "locator": "Materials and methods: Shake-flask batch cultivation, Par56; Stirred-bioreactor batch cultivation system, Par58; Table 5 Pmax.time and Overall cultivation time rows",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "flask-to-reactor-controlled-ph",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "flask-optimized",
+        "reactor-controlled-ph"
+      ],
+      "measurement_ids": [
+        "acp-activity-flask-optimized",
+        "acp-activity-reactor-controlled-ph"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The source explicitly compares actual cultivation of the same ACP1 strain in the statistically optimized medium across flask and reactor systems and uses the same ACP assay framework. It compares maxima at different times, changes inoculum from 5% (v/v) to 4.0% and introduces reactor aeration and active pH control. The source’s activity-unit and duration inconsistencies remain unresolved, so a matched scale-only quantitative effect or equivalence is not established.",
+      "interpretation": "These are actual observed Table 5 activity maxima associated with a source-described scale-up, not modeled manufacturing targets. Their source-reported units and maximum times are retained separately. No new ratio, percent change, mass yield or statistical equivalence is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "Table 5 reports Pmax of 111.674, 207.645 and 114.583 U L−1 for shake-flask, uncontrolled-pH batch and controlled-pH batch cultivation, respectively. Its Pmax.time row gives 24, 28 and 26 h. These batch maxima are distinct from response-surface predictions and from the table’s production rates and yield coefficients.",
+          "locator": "Table 5, Production parameters, Pmax and Pmax.time rows; Results: Shake-flask batch cultivation and the uncontrolled/controlled-pH batch cultivation paragraphs Par28–Par31; Figures 6a, 7a and 8a",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The source explicitly compares actual flask cultivation with the two reactor pH strategies, describes greater ACP activity under uncontrolled pH and less biomass than in the flask, and identifies controlled pH as a separate intervention. Its comparison uses maxima at different times. Methods also change the inoculum from flask 5% (v/v) to reactor 4.0%, while the reactor introduces active aeration and, in one arm, pH control.",
+          "locator": "Results: shake-flask, uncontrolled-pH and controlled-pH batch cultivation, Par28–Par31; Table 5; Methods Par56–Par58",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The selected batch experiment inoculates a 250 mL Erlenmeyer containing 50 mL optimized medium with 5% (v/v) activated 10-h LB pre-culture. The method prints incubation at ±50 °C and 200 rpm for 32 h, with samples every two h and triplicate experiments. It explicitly obtains cell-free supernatant for ACP and other analyses. No post-inoculation working volume is given.",
+          "locator": "Materials and methods: Bioprocess strategies for scaling-up production of bacterial ACP, Shake-flask batch cultivation, Par55–Par56",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The actual scale-up uses a 7-L Bioflow 310 bench-top bioreactor with 4.0 L working volume, two six-bladed disc-turbine impellers and four baffles. The system initially supplies 0.125 VVM air, defined as air volume per broth volume per minute; temperature and agitation are maintained at 50 °C and 200 rpm. A 4.0% log-phase pre-culture inoculates the optimized medium; that paragraph does not restate a percentage convention.",
+          "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "The uncontrolled-pH reactor starts with unadjusted medium at pH 7.55 and pH is allowed to change. The controlled-pH batch uses the same reported setup except automatic 2 N NaOH and 2 N HCl addition holds pH at 7.5. Reactor Methods describe a 32-h process with 20 ml culture samples at various intervals, cell-free supernatant for analytical work and pellets for biomass assessment.",
+          "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57–Par58",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "ACP is assayed with 1 mM p-nitrophenyl phosphate in 100 mM sodium acetate buffer at pH 4.0 and 65 °C, with p-nitrophenol detected at 405 nm. One U produces 1.0 μmol p-nitrophenol in one minute. The assay paragraph then states activity units as U L−1 min−1, while Table 5 Pmax uses U L−1. The extra time denominator is not reconciled in this record; the selected table unit is preserved.",
+          "locator": "Materials and methods: Quantitative screening for ACP activity, Par48; Table 5 Pmax row; selected-scale sample handling in Par56 and Par58",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+          "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+          "claim": "Methods describe 32-h selected flask and reactor experiments. Table 5 instead lists overall cultivation times of 30, 22 and 32 h for flask, uncontrolled-pH and controlled-pH conditions, respectively. The same table gives the uncontrolled-pH ACP maximum at 28 h, later than its listed 22-h overall time. These conflicting duration statements remain explicit.",
+          "locator": "Materials and methods: Shake-flask batch cultivation, Par56; Stirred-bioreactor batch cultivation system, Par58; Table 5 Pmax.time and Overall cultivation time rows",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The source-reported organism and strain labels are retained without a strain-collection accession or independent taxonomy mapping. The article describes the species assignment as a proposed name based on its characterization.",
+    "The 50 mL flask quantity is medium present before the separately stated 5% (v/v) inoculation. It is not an asserted working volume, and no inoculum amount, sum, ratio or final broth volume is calculated. The reactor’s 7 L nominal and 4.0 L working volumes remain distinct.",
+    "The selected flask Methods print ±50 °C without a tolerance value; other relevant passages use 50 °C. The unusual literal is preserved without inventing an uncertainty range or silently treating it as a complete tolerance specification.",
+    "Table 5 Pmax uses U L−1 and the assay defines one U as 1.0 μmol p-nitrophenol produced per minute. The assay paragraph separately appends another min−1 to the activity unit. This source normalization discrepancy is not repaired, and assay activity is not retyped as a cultivation-time production rate.",
+    "Table 5 assigns maxima to 24, 28 and 26 h. Methods describe 32-h runs, but the table’s overall-duration row gives 30, 22 and 32 h. In particular, the uncontrolled-pH maximum at 28 h conflicts with its listed 22-h overall time. No duration is silently corrected.",
+    "Maxima occur at different sampling times. The flask uses 5% (v/v) inoculum; the reactor paragraph gives 4.0% without independently restating the percent convention. Geometry, aeration and pH strategy also change. The reported increases do not isolate a scale-only effect.",
+    "The selected batch recipe is retained in w/v% as printed. The optimization Results also print a g L−1 recipe, including NaCl 1.3439, while batch Methods give NaCl 0.1343 w/v%. No conversion, precision harmonization or newly inferred concentration is performed. Initial measured glucose values in Results also differ from the nominal recipe and between systems.",
+    "The maximum-activity Results prose uses 111.6, 207.6 and 114.5 U L−1, while Table 5 provides 111.674, 207.645 and 114.583 U L−1. The table literals are preserved without reconciling display precision or replacing them with source-relative factors.",
+    "No numerical uncertainty accompanies the selected Table 5 Pmax entries. The flask Methods state triplicate experiments, but a unique reactor biological-versus-technical replicate allocation and error statistic for those maxima are not independently supplied. No graphical intervals are digitized.",
+    "The response-surface optimum of 116.5 U L−1 is a prediction from a preceding optimization context, not a retained observed batch maximum. The record does not infer a separate experimental result from the source’s statement of agreement with its model.",
+    "Other Table 5 kinetic quantities remain outside the selected measurements. In particular, the flask specific-growth-rate row is 1.17 h−1, whereas adjacent Results give 0.137 h−1. The source’s rates, yield coefficients and relative percentages are not recalculated or used to repair this discrepancy.",
+    "The quantitative transfer here concerns ACP assay activity. It does not establish equal rock-phosphate solubilization, measured acid-phosphatase protein mass, a proven molecular mechanism, manufacturing-scale cultivation or a PISCES process equivalence."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+      "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+      "claim": "The selected ACP-producing isolate from tanning and leather-factory wastewater in Alexandria, Egypt is designated ACP1. The source assigns the proposed name Bacillus haynesii strain ACP1 from morphological and 16S rRNA evidence, including 99.64% sequence identity with 100% query coverage. No strain-collection accession or independent taxonomy reassignment is added here.",
+      "locator": "Results and discussion: Isolation and identification of ACP-producing bacteria, paragraphs Par8–Par9; Materials and methods: Sample collection and isolate sources and Qualitative screening for ACP activity",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+      "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+      "claim": "The selected batch experiment inoculates a 250 mL Erlenmeyer containing 50 mL optimized medium with 5% (v/v) activated 10-h LB pre-culture. The method prints incubation at ±50 °C and 200 rpm for 32 h, with samples every two h and triplicate experiments. It explicitly obtains cell-free supernatant for ACP and other analyses. No post-inoculation working volume is given.",
+      "locator": "Materials and methods: Bioprocess strategies for scaling-up production of bacterial ACP, Shake-flask batch cultivation, Par55–Par56",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+      "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+      "claim": "The actual scale-up uses a 7-L Bioflow 310 bench-top bioreactor with 4.0 L working volume, two six-bladed disc-turbine impellers and four baffles. The system initially supplies 0.125 VVM air, defined as air volume per broth volume per minute; temperature and agitation are maintained at 50 °C and 200 rpm. A 4.0% log-phase pre-culture inoculates the optimized medium; that paragraph does not restate a percentage convention.",
+      "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+      "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+      "claim": "The uncontrolled-pH reactor starts with unadjusted medium at pH 7.55 and pH is allowed to change. The controlled-pH batch uses the same reported setup except automatic 2 N NaOH and 2 N HCl addition holds pH at 7.5. Reactor Methods describe a 32-h process with 20 ml culture samples at various intervals, cell-free supernatant for analytical work and pellets for biomass assessment.",
+      "locator": "Materials and methods: Stirred-bioreactor batch cultivation system, Par57–Par58",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+      "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+      "claim": "The selected shake-flask batch medium is explicitly reported as w/v%: glucose 2.32, (NH4)2SO4 0.13117, RP 4.16 and NaCl 0.1343, without pH adjustment. The reactor uses the sterile statistically optimized medium, initially unadjusted at pH 7.55. The optimization Results separately give a g L−1 formulation and a predicted ACP maximum of 116.5 U L−1; that prediction is not substituted for the batch observations.",
+      "locator": "Materials and methods: Shake-flask batch cultivation, Par56; Stirred-bioreactor batch cultivation system, Par57; Results: optimization/desirability paragraph Par26",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+      "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+      "claim": "Table 5 reports Pmax of 111.674, 207.645 and 114.583 U L−1 for shake-flask, uncontrolled-pH batch and controlled-pH batch cultivation, respectively. Its Pmax.time row gives 24, 28 and 26 h. These batch maxima are distinct from response-surface predictions and from the table’s production rates and yield coefficients.",
+      "locator": "Table 5, Production parameters, Pmax and Pmax.time rows; Results: Shake-flask batch cultivation and the uncontrolled/controlled-pH batch cultivation paragraphs Par28–Par31; Figures 6a, 7a and 8a",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+      "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+      "claim": "ACP is assayed with 1 mM p-nitrophenyl phosphate in 100 mM sodium acetate buffer at pH 4.0 and 65 °C, with p-nitrophenol detected at 405 nm. One U produces 1.0 μmol p-nitrophenol in one minute. The assay paragraph then states activity units as U L−1 min−1, while Table 5 Pmax uses U L−1. The extra time denominator is not reconciled in this record; the selected table unit is preserved.",
+      "locator": "Materials and methods: Quantitative screening for ACP activity, Par48; Table 5 Pmax row; selected-scale sample handling in Par56 and Par58",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+      "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+      "claim": "Methods describe 32-h selected flask and reactor experiments. Table 5 instead lists overall cultivation times of 30, 22 and 32 h for flask, uncontrolled-pH and controlled-pH conditions, respectively. The same table gives the uncontrolled-pH ACP maximum at 28 h, later than its listed 22-h overall time. These conflicting duration statements remain explicit.",
+      "locator": "Materials and methods: Shake-flask batch cultivation, Par56; Stirred-bioreactor batch cultivation system, Par58; Table 5 Pmax.time and Overall cultivation time rows",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+      "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+      "claim": "The source explicitly compares actual flask cultivation with the two reactor pH strategies, describes greater ACP activity under uncontrolled pH and less biomass than in the flask, and identifies controlled pH as a separate intervention. Its comparison uses maxima at different times. Methods also change the inoculum from flask 5% (v/v) to reactor 4.0%, while the reactor introduces active aeration and, in one arm, pH control.",
+      "locator": "Results: shake-flask, uncontrolled-pH and controlled-pH batch cultivation, Par28–Par31; Table 5; Methods Par56–Par58",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+      "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+      "claim": "Table 5 supplies single numerical entries for the selected Pmax values without an accompanying numerical uncertainty term. The selected flask Methods state triplicate experiments. Figures 6a–8a and their captions present the culture trajectories but do not define an error statistic for the selected Table 5 maxima; no numerical interval is extracted from them.",
+      "locator": "Table 5 Pmax row; Methods Par56; Figures 6, 7 and 8 with captions",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-022-11448-6",
+      "title": "Abdelgalil et al. (2022). A sustainable and effective bioprocessing approach for improvement of acid phosphatase production and rock phosphate solubilization by Bacillus haynesii strain ACP1",
+      "claim": "The article is attributed to The Author(s) 2022 and is licensed under the Creative Commons Attribution 4.0 International License, with the stated third-party-material caveat.",
+      "locator": "Primary XML permissions and publisher Rights and permissions section; linked https://creativecommons.org/licenses/by/4.0/",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "flask-optimized",
+      "reason": "No explicit post-inoculation working or final broth volume is stated for the selected flask batch. The 50 mL initial medium and 5% (v/v) inoculum are not converted into an absolute culture volume."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The assay paragraph’s U L−1 min−1 conflicts with the Table 5 U L−1 maximum-activity basis. Numerical uncertainty for the selected table maxima, reactor replicate allocation and conflicting overall run durations remain unresolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source compares actual cultures but maxima occur at different times and inoculum, vessel operation and pH strategy change. A matched causal scale effect or quantitative equivalence is not established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified external PISCES resource match was established for this study."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T09:42:37Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Add Bacillus haynesii ACP1 acid-phosphatase scale transfer",
+      "history_file": "history/records/bacillus-haynesii-acp1-acid-phosphatase-scale-transfer/2026-12-13T094237Z-codex-discover-yeast-fungal-6c96e1.yaml"
+    }
+  ]
+}

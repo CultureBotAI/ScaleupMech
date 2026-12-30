@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-cli70-postigo2021-screen-to-lab-ethanol-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-cli70-postigo2021-screen-to-lab-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T125220Z-gpt-rosalind-codex-root-51d08b",
+    "timestamp": "2026-12-29T12:52:20Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete CLI 70 laboratory brewing evidence",
+      "details": "Inspect the primary article and all 37 Postigo2021 Table S1 positions. Retain 39 unambiguous numerical outcomes, fourteen supplementary non-detections and one unresolved diethyl succinate literal, four original cultivation volumes and the ethanol numerical core. Address issue162 with the printed diethyl succinate string and group, corrected maltose group, and complete aroma locators. Preserve original adverse review and retain the accepted independent successor review. Independent scientific review: 20261229T124426Z-cli70-postigo2021-resolved-independent."
+    }
+  ]
+}

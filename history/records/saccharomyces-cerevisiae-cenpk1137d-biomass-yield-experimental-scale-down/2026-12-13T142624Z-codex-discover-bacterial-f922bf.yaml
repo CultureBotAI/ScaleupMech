@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-cenpk1137d-biomass-yield-experimental-scale-down.yaml",
+    "slug": "saccharomyces-cerevisiae-cenpk1137d-biomass-yield-experimental-scale-down"
+  },
+  "session": {
+    "id": "2026-12-13T142624Z-codex-discover-bacterial-f922bf",
+    "timestamp": "2026-12-13T14:26:24Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate CEN.PK 113-7D experimental scale-down biomass yield",
+      "details": "Add independently reviewed physical reference and dynamic phases for CEN.PK 113-7D. Preserve eight quantities, separate nominal, working, initial-medium and inoculum volumes, exact source-calculated dry-biomass/glucose yields and the source nonsignificance judgment. Distinguish three biological runs, six pooled glucose observations, analytical replicates and simulated industrial context. Prospective science authored by codex-discover-bacterial; root executes the native writer."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/s-eubayanus-crub1568t-burini2022-apparent-attenuation-scale-context.yaml",
+    "slug": "s-eubayanus-crub1568t-burini2022-apparent-attenuation-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T033322Z-gpt-rosalind-codex-root-f785b1",
+    "timestamp": "2026-12-29T03:33:22Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete Burini2022 CRUB1568T brewing-scale evidence",
+      "details": "Retain the complete Chapter 5 brewing and laboratory oxygen experiments, shared propagation context, source-reported values and uncertainty, distinct density/HPLC/kinetic methods, source conflicts and qualified comparisons. Resolve issues146–149: correct source locators and cross-reference scope, retain HPLC final-sample handling and preserve both semi-pilot sugar assays as not analyzed. Independent review: 20261229T032511Z-burini2022-crub1568t-evidence-independent."
+    }
+  ]
+}

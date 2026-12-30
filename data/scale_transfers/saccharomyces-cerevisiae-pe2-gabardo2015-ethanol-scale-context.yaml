@@ -1,0 +1,1163 @@
+{
+  "id": "ScaleupMech:saccharomyces-cerevisiae-pe2-gabardo2015-ethanol-scale-context",
+  "name": "Saccharomyces cerevisiae PE-2 hydrolyzed-whey flask and immobilized-column ethanol context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Observed PE-2 monoculture experiments from Chapter IV and Appendix D, with separate preparation cultures, exact source-reported volumes and ethanol outcomes. Cross-design comparability is not presumed.",
+  "organism": {
+    "reported_name": "Saccharomyces cerevisiae",
+    "strain_label": "PE-2",
+    "evidence": [
+      {
+        "reference": "https://hdl.handle.net/10183/115569",
+        "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+        "claim": "Saccharomyces cerevisiae PE-2 is the named primary strain, supplied by the Departamento de Genética do Centro de Ciências Biológicas, Universidade Federal de Pernambuco. No external accession or taxonomy crosswalk is established.",
+        "locator": "Chapter IV Methods, PDF94/printed75 §4.2.1; Appendix D, PDF186–187, organism subsection."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Ethanol production from lactose-hydrolyzed whey and whey permeate in free-cell flasks and calcium-alginate fluidized-bed columns. Conditions preserve chapter/appendix-specific media and calculation definitions.",
+    "evidence": [
+      {
+        "reference": "https://hdl.handle.net/10183/115569",
+        "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+        "claim": "Appendix D, PDF 184–190 reports PE-2 free-cell flasks. Chapter IV reports PE-2 immobilized monocultures separately from other yeasts and mixed cultures. These are laboratory cultivation contexts with different media and cell states.",
+        "locator": "Appendix D, PDF184–190; Chapter IV PDF91–109, Tables4.1/4.2 and Methods."
+      },
+      {
+        "reference": "https://hdl.handle.net/10183/115569",
+        "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+        "claim": "Production uses 250 mL nominal flasks, 144 mL medium and 16 mL inoculum; the source explicitly states 160 mL total fermentation volume. Conditions are pH 7,0, 30 °C (±0,2 °C), 150 rpm and 48 h.",
+        "locator": "Appendix D, PDF186–187"
+      },
+      {
+        "reference": "https://hdl.handle.net/10183/115569",
+        "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+        "claim": "Chapter IV monocultures use fluidized-bed columns with 85 mL alginate beads and 250 mL medium separately, at 30 °C with upward medium recirculation of 250 mL min−1. Experiments are in duplicate. No combined working volume or nominal vessel capacity is stated.",
+        "locator": "Chapter IV Methods, PDF95–96."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "pe2-appendix-seed",
+      "name": "Appendix D flask inoculum preparation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Separate YEPD inoculum culture, pH 7,0, 180 rpm, 30 °C (±0,2 °C), 12 h; DO600 standardized to 1. The standardization is not a reported production biomass titer.",
+      "strain_context": {
+        "summary": "Source-labelled S. cerevisiae PE-2.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Saccharomyces cerevisiae PE-2 is the named primary strain, supplied by the Departamento de Genética do Centro de Ciências Biológicas, Universidade Federal de Pernambuco. No external accession or taxonomy crosswalk is established.",
+            "locator": "Chapter IV Methods, PDF94/printed75 §4.2.1; Appendix D, PDF186–187, organism subsection."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Preparation flask",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250.0,
+            "unit": "mL",
+            "basis": "Explicit nominal vessel size.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "The flask-study inoculum is grown in 250 mL nominal flasks containing 50 mL YEPD, pH 7,0, at 180 rpm and 30 °C (±0,2 °C) for 12 h, standardized to DO600=1. No dry-mass equivalence is stated here.",
+                "locator": "Appendix D, PDF186–187"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "component": "YEPD preparation medium",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50.0,
+            "unit": "mL",
+            "basis": "Explicit preparation-medium charge.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "The flask-study inoculum is grown in 250 mL nominal flasks containing 50 mL YEPD, pH 7,0, at 180 rpm and 30 °C (±0,2 °C) for 12 h, standardized to DO600=1. No dry-mass equivalence is stated here.",
+                "locator": "Appendix D, PDF186–187"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "YEPD: yeast extract 10 g L−1, peptone 20 g L−1 and glucose 20 g L−1.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "The flask-study inoculum is grown in 250 mL nominal flasks containing 50 mL YEPD, pH 7,0, at 180 rpm and 30 °C (±0,2 °C) for 12 h, standardized to DO600=1. No dry-mass equivalence is stated here.",
+            "locator": "Appendix D, PDF186–187"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Saccharomyces cerevisiae PE-2 is the named primary strain, supplied by the Departamento de Genética do Centro de Ciências Biológicas, Universidade Federal de Pernambuco. No external accession or taxonomy crosswalk is established.",
+          "locator": "Chapter IV Methods, PDF94/printed75 §4.2.1; Appendix D, PDF186–187, organism subsection."
+        },
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "The flask-study inoculum is grown in 250 mL nominal flasks containing 50 mL YEPD, pH 7,0, at 180 rpm and 30 °C (±0,2 °C) for 12 h, standardized to DO600=1. No dry-mass equivalence is stated here.",
+          "locator": "Appendix D, PDF186–187"
+        }
+      ]
+    },
+    {
+      "condition_id": "pe2-chapter4-immobilization-seed",
+      "name": "Chapter IV immobilization preparation culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Separate YEPD preparation culture, pH 7.0, 30 °C, 180 rpm, 15 h. Cells are subsequently harvested and resuspended in 10 mL water before immobilization at 20 g L−1 biomass loading. 40 g L−1 sodium alginate,0.1 M CaCl2 and 3.8 mm beads describe support preparation, not production biomass or culture volume.",
+      "strain_context": {
+        "summary": "Source-labelled S. cerevisiae PE-2.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Saccharomyces cerevisiae PE-2 is the named primary strain, supplied by the Departamento de Genética do Centro de Ciências Biológicas, Universidade Federal de Pernambuco. No external accession or taxonomy crosswalk is established.",
+            "locator": "Chapter IV Methods, PDF94/printed75 §4.2.1; Appendix D, PDF186–187, organism subsection."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Preparation flask",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2.0,
+            "unit": "L",
+            "basis": "Explicit nominal vessel size.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "Chapter IV grows cells in 2 L nominal flasks with 800 mL YEPD, pH 7.0, at 30 °C and 180 rpm for 15 h. Subsequent cell resuspension uses 10 mL water; 20 g L−1 is the cell loading in alginate. Sodium alginate is 40 g L−1 and the mean bead diameter is 3.8 mm.",
+                "locator": "Chapter IV Methods, PDF95–96."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "component": "YEPD preparation medium",
+          "quantity": {
+            "reported_value": "800",
+            "qualifier": "REPORTED",
+            "value": 800.0,
+            "unit": "mL",
+            "basis": "Explicit preparation-medium charge.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "Chapter IV grows cells in 2 L nominal flasks with 800 mL YEPD, pH 7.0, at 30 °C and 180 rpm for 15 h. Subsequent cell resuspension uses 10 mL water; 20 g L−1 is the cell loading in alginate. Sodium alginate is 40 g L−1 and the mean bead diameter is 3.8 mm.",
+                "locator": "Chapter IV Methods, PDF95–96."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "YEPD: yeast extract 10 g L−1, peptone 20 g L−1 and glucose 20 g L−1.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Chapter IV grows cells in 2 L nominal flasks with 800 mL YEPD, pH 7.0, at 30 °C and 180 rpm for 15 h. Subsequent cell resuspension uses 10 mL water; 20 g L−1 is the cell loading in alginate. Sodium alginate is 40 g L−1 and the mean bead diameter is 3.8 mm.",
+            "locator": "Chapter IV Methods, PDF95–96."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Saccharomyces cerevisiae PE-2 is the named primary strain, supplied by the Departamento de Genética do Centro de Ciências Biológicas, Universidade Federal de Pernambuco. No external accession or taxonomy crosswalk is established.",
+          "locator": "Chapter IV Methods, PDF94/printed75 §4.2.1; Appendix D, PDF186–187, organism subsection."
+        },
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Chapter IV grows cells in 2 L nominal flasks with 800 mL YEPD, pH 7.0, at 30 °C and 180 rpm for 15 h. Subsequent cell resuspension uses 10 mL water; 20 g L−1 is the cell loading in alginate. Sodium alginate is 40 g L−1 and the mean bead diameter is 3.8 mm.",
+          "locator": "Chapter IV Methods, PDF95–96."
+        }
+      ]
+    },
+    {
+      "condition_id": "pe2-appendix-whey-flask",
+      "name": "Appendix D hydrolyzed whey free-cell flask",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed free-cell culture at 30 °C (±0,2 °C),150 rpm, pH 7,0 for 48 h. Production and preparation cultures are distinct. Powder doses are not borrowed from Chapter IV. Appendix D specifies β-galactosidase 0,5 mL L−1 and 3 mL culture samples at 0,6,12,24,48 h; no final broth volume is inferred. Initial glucose/galactose concentration is described as 20 g L−1 in whey and 25 g L−1 in permeate; the exact source wording does not authorize summing sugars into 40/50 g L−1 totals.",
+      "strain_context": {
+        "summary": "S. cerevisiae PE-2 monoculture.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Saccharomyces cerevisiae PE-2 is the named primary strain, supplied by the Departamento de Genética do Centro de Ciências Biológicas, Universidade Federal de Pernambuco. No external accession or taxonomy crosswalk is established.",
+            "locator": "Chapter IV Methods, PDF94/printed75 §4.2.1; Appendix D, PDF186–187, organism subsection."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Production flask",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250.0,
+            "unit": "mL",
+            "basis": "Explicit nominal flask size.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "Production uses 250 mL nominal flasks, 144 mL medium and 16 mL inoculum; the source explicitly states 160 mL total fermentation volume. Conditions are pH 7,0, 30 °C (±0,2 °C), 150 rpm and 48 h.",
+                "locator": "Appendix D, PDF186–187"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "component": "Hydrolyzed whey medium",
+          "quantity": {
+            "reported_value": "144",
+            "qualifier": "REPORTED",
+            "value": 144.0,
+            "unit": "mL",
+            "basis": "Explicit charge before inoculation.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "Production uses 250 mL nominal flasks, 144 mL medium and 16 mL inoculum; the source explicitly states 160 mL total fermentation volume. Conditions are pH 7,0, 30 °C (±0,2 °C), 150 rpm and 48 h.",
+                "locator": "Appendix D, PDF186–187"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "component": "Production inoculum",
+          "quantity": {
+            "reported_value": "16",
+            "qualifier": "REPORTED",
+            "value": 16.0,
+            "unit": "mL",
+            "basis": "Explicit inoculum amount.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "Production uses 250 mL nominal flasks, 144 mL medium and 16 mL inoculum; the source explicitly states 160 mL total fermentation volume. Conditions are pH 7,0, 30 °C (±0,2 °C), 150 rpm and 48 h.",
+                "locator": "Appendix D, PDF186–187"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "component": "Explicit total fermentation medium",
+          "quantity": {
+            "reported_value": "160",
+            "qualifier": "REPORTED",
+            "value": 160.0,
+            "unit": "mL",
+            "basis": "Source-reported total; no curator sum.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "Production uses 250 mL nominal flasks, 144 mL medium and 16 mL inoculum; the source explicitly states 160 mL total fermentation volume. Conditions are pH 7,0, 30 °C (±0,2 °C), 150 rpm and 48 h.",
+                "locator": "Appendix D, PDF186–187"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Lactose-hydrolyzed whey, without supplementation. Whey is additionally protease-treated before sterilization. Powder concentration is unreported in this appendix.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Whey and whey permeate are separate enzymatically lactose-hydrolyzed media without supplementation. β-galactosidase treatment is at room temperature and pH 7,0 for 8 h; whey proteins are additionally treated with protease at 55 °C, pH 8,5 for 3 h. Powder formulation concentrations are not supplied in this appendix.",
+            "locator": "Appendix D, PDF186–187"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Saccharomyces cerevisiae PE-2 is the named primary strain, supplied by the Departamento de Genética do Centro de Ciências Biológicas, Universidade Federal de Pernambuco. No external accession or taxonomy crosswalk is established.",
+          "locator": "Chapter IV Methods, PDF94/printed75 §4.2.1; Appendix D, PDF186–187, organism subsection."
+        },
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Production uses 250 mL nominal flasks, 144 mL medium and 16 mL inoculum; the source explicitly states 160 mL total fermentation volume. Conditions are pH 7,0, 30 °C (±0,2 °C), 150 rpm and 48 h.",
+          "locator": "Appendix D, PDF186–187"
+        },
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Whey and whey permeate are separate enzymatically lactose-hydrolyzed media without supplementation. β-galactosidase treatment is at room temperature and pH 7,0 for 8 h; whey proteins are additionally treated with protease at 55 °C, pH 8,5 for 3 h. Powder formulation concentrations are not supplied in this appendix.",
+          "locator": "Appendix D, PDF186–187"
+        },
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Appendix D specifies β-galactosidase 0,5 mL L−1 and 3 mL culture samples at 0,6,12,24,48 h; no final broth volume is inferred. Initial glucose/galactose concentration is described as 20 g L−1 in whey and 25 g L−1 in permeate; the exact source wording does not authorize summing sugars into 40/50 g L−1 totals.",
+          "locator": "Appendix D methods PDF186–187; initial glucose/galactose prose and Figure1 PDF188/printed169."
+        }
+      ]
+    },
+    {
+      "condition_id": "pe2-appendix-permeate-flask",
+      "name": "Appendix D hydrolyzed permeate free-cell flask",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed free-cell culture at 30 °C (±0,2 °C),150 rpm, pH 7,0 for 48 h. Production and preparation cultures are distinct. Powder doses are not borrowed from Chapter IV. Appendix D specifies β-galactosidase 0,5 mL L−1 and 3 mL culture samples at 0,6,12,24,48 h; no final broth volume is inferred. Initial glucose/galactose concentration is described as 20 g L−1 in whey and 25 g L−1 in permeate; the exact source wording does not authorize summing sugars into 40/50 g L−1 totals.",
+      "strain_context": {
+        "summary": "S. cerevisiae PE-2 monoculture.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Saccharomyces cerevisiae PE-2 is the named primary strain, supplied by the Departamento de Genética do Centro de Ciências Biológicas, Universidade Federal de Pernambuco. No external accession or taxonomy crosswalk is established.",
+            "locator": "Chapter IV Methods, PDF94/printed75 §4.2.1; Appendix D, PDF186–187, organism subsection."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Production flask",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250.0,
+            "unit": "mL",
+            "basis": "Explicit nominal flask size.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "Production uses 250 mL nominal flasks, 144 mL medium and 16 mL inoculum; the source explicitly states 160 mL total fermentation volume. Conditions are pH 7,0, 30 °C (±0,2 °C), 150 rpm and 48 h.",
+                "locator": "Appendix D, PDF186–187"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "component": "Hydrolyzed permeate medium",
+          "quantity": {
+            "reported_value": "144",
+            "qualifier": "REPORTED",
+            "value": 144.0,
+            "unit": "mL",
+            "basis": "Explicit charge before inoculation.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "Production uses 250 mL nominal flasks, 144 mL medium and 16 mL inoculum; the source explicitly states 160 mL total fermentation volume. Conditions are pH 7,0, 30 °C (±0,2 °C), 150 rpm and 48 h.",
+                "locator": "Appendix D, PDF186–187"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "component": "Production inoculum",
+          "quantity": {
+            "reported_value": "16",
+            "qualifier": "REPORTED",
+            "value": 16.0,
+            "unit": "mL",
+            "basis": "Explicit inoculum amount.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "Production uses 250 mL nominal flasks, 144 mL medium and 16 mL inoculum; the source explicitly states 160 mL total fermentation volume. Conditions are pH 7,0, 30 °C (±0,2 °C), 150 rpm and 48 h.",
+                "locator": "Appendix D, PDF186–187"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "component": "Explicit total fermentation medium",
+          "quantity": {
+            "reported_value": "160",
+            "qualifier": "REPORTED",
+            "value": 160.0,
+            "unit": "mL",
+            "basis": "Source-reported total; no curator sum.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "Production uses 250 mL nominal flasks, 144 mL medium and 16 mL inoculum; the source explicitly states 160 mL total fermentation volume. Conditions are pH 7,0, 30 °C (±0,2 °C), 150 rpm and 48 h.",
+                "locator": "Appendix D, PDF186–187"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Lactose-hydrolyzed permeate, without supplementation. Powder concentration is unreported in this appendix.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Whey and whey permeate are separate enzymatically lactose-hydrolyzed media without supplementation. β-galactosidase treatment is at room temperature and pH 7,0 for 8 h; whey proteins are additionally treated with protease at 55 °C, pH 8,5 for 3 h. Powder formulation concentrations are not supplied in this appendix.",
+            "locator": "Appendix D, PDF186–187"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Saccharomyces cerevisiae PE-2 is the named primary strain, supplied by the Departamento de Genética do Centro de Ciências Biológicas, Universidade Federal de Pernambuco. No external accession or taxonomy crosswalk is established.",
+          "locator": "Chapter IV Methods, PDF94/printed75 §4.2.1; Appendix D, PDF186–187, organism subsection."
+        },
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Production uses 250 mL nominal flasks, 144 mL medium and 16 mL inoculum; the source explicitly states 160 mL total fermentation volume. Conditions are pH 7,0, 30 °C (±0,2 °C), 150 rpm and 48 h.",
+          "locator": "Appendix D, PDF186–187"
+        },
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Whey and whey permeate are separate enzymatically lactose-hydrolyzed media without supplementation. β-galactosidase treatment is at room temperature and pH 7,0 for 8 h; whey proteins are additionally treated with protease at 55 °C, pH 8,5 for 3 h. Powder formulation concentrations are not supplied in this appendix.",
+          "locator": "Appendix D, PDF186–187"
+        },
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Appendix D specifies β-galactosidase 0,5 mL L−1 and 3 mL culture samples at 0,6,12,24,48 h; no final broth volume is inferred. Initial glucose/galactose concentration is described as 20 g L−1 in whey and 25 g L−1 in permeate; the exact source wording does not authorize summing sugars into 40/50 g L−1 totals.",
+          "locator": "Appendix D methods PDF186–187; initial glucose/galactose prose and Figure1 PDF188/printed169."
+        }
+      ]
+    },
+    {
+      "condition_id": "pe2-chapter4-lhw-column",
+      "name": "Chapter IV Lactose-hydrolyzed whey immobilized batch column",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed calcium-alginate monoculture at 30 °C, upward recirculation 250 mL min−1; experiments in duplicate. The 85 mL support and 250 mL liquid charges remain separate. Maximum-ethanol clocks are not inferred from titer/productivity ratios.",
+      "strain_context": {
+        "summary": "Only S. cerevisiae PE-2; no co-culture result assigned to this monoculture.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Saccharomyces cerevisiae PE-2 is the named primary strain, supplied by the Departamento de Genética do Centro de Ciências Biológicas, Universidade Federal de Pernambuco. No external accession or taxonomy crosswalk is established.",
+            "locator": "Chapter IV Methods, PDF94/printed75 §4.2.1; Appendix D, PDF186–187, organism subsection."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "component": "Liquid fermentation medium",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250.0,
+            "unit": "mL",
+            "basis": "Explicit liquid-medium charge; separate from support volume.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "Chapter IV monocultures use fluidized-bed columns with 85 mL alginate beads and 250 mL medium separately, at 30 °C with upward medium recirculation of 250 mL min−1. Experiments are in duplicate. No combined working volume or nominal vessel capacity is stated.",
+                "locator": "Chapter IV Methods, PDF95–96."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "Calcium-alginate beads",
+          "quantity": {
+            "reported_value": "85",
+            "qualifier": "REPORTED",
+            "value": 85.0,
+            "unit": "mL",
+            "basis": "Support-bead volume, not a combined working or liquid-culture volume.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "Chapter IV monocultures use fluidized-bed columns with 85 mL alginate beads and 250 mL medium separately, at 30 °C with upward medium recirculation of 250 mL min−1. Experiments are in duplicate. No combined working volume or nominal vessel capacity is stated.",
+                "locator": "Chapter IV Methods, PDF95–96."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Lactose-hydrolyzed whey:70 g L−1 powder. 56 g L−1 lactose,9 g L−1 protein,5 g L−1 minerals. No additional nutrients. ",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Chapter IV Lactose-hydrolyzed whey uses 70 g L−1 powder. 56 g L−1 lactose,9 g L−1 protein,5 g L−1 minerals. Lactose hydrolysis uses β-galactosidase at 25 °C with slow agitation, around 8 h; dose 0.5 mL L−1 for ordinary media. Whey also receives protease treatment at 55 °C,pH 8.5,3 h.",
+            "locator": "Chapter IV Methods, PDF95–96."
+          },
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "General§2.6.3 and Chapter IV give different ordinary-permeate powder doses; no merged recipe is inferred.",
+            "locator": "General§2.6.3; Chapter IV Methods PDF95–96."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Saccharomyces cerevisiae PE-2 is the named primary strain, supplied by the Departamento de Genética do Centro de Ciências Biológicas, Universidade Federal de Pernambuco. No external accession or taxonomy crosswalk is established.",
+          "locator": "Chapter IV Methods, PDF94/printed75 §4.2.1; Appendix D, PDF186–187, organism subsection."
+        },
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Chapter IV monocultures use fluidized-bed columns with 85 mL alginate beads and 250 mL medium separately, at 30 °C with upward medium recirculation of 250 mL min−1. Experiments are in duplicate. No combined working volume or nominal vessel capacity is stated.",
+          "locator": "Chapter IV Methods, PDF95–96."
+        },
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Chapter IV Lactose-hydrolyzed whey uses 70 g L−1 powder. 56 g L−1 lactose,9 g L−1 protein,5 g L−1 minerals. Lactose hydrolysis uses β-galactosidase at 25 °C with slow agitation, around 8 h; dose 0.5 mL L−1 for ordinary media. Whey also receives protease treatment at 55 °C,pH 8.5,3 h.",
+          "locator": "Chapter IV Methods, PDF95–96."
+        },
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Chapter IV explicitly calculates ethanol productivity and yield using the maximum ethanol concentration. It does not supply the initial-versus-consumed substrate denominator or exact productivity interval. Table letters apply to Tukey comparisons, p<0.05; no numerical uncertainty is printed for these rows.",
+          "locator": "Chapter IV Methods PDF96; Tables4.1/4.2 PDF99/104."
+        }
+      ]
+    },
+    {
+      "condition_id": "pe2-chapter4-lhwp-column",
+      "name": "Chapter IV Lactose-hydrolyzed whey permeate immobilized batch column",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed calcium-alginate monoculture at 30 °C, upward recirculation 250 mL min−1; experiments in duplicate. The 85 mL support and 250 mL liquid charges remain separate. Maximum-ethanol clocks are not inferred from titer/productivity ratios.",
+      "strain_context": {
+        "summary": "Only S. cerevisiae PE-2; no co-culture result assigned to this monoculture.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Saccharomyces cerevisiae PE-2 is the named primary strain, supplied by the Departamento de Genética do Centro de Ciências Biológicas, Universidade Federal de Pernambuco. No external accession or taxonomy crosswalk is established.",
+            "locator": "Chapter IV Methods, PDF94/printed75 §4.2.1; Appendix D, PDF186–187, organism subsection."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "component": "Liquid fermentation medium",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250.0,
+            "unit": "mL",
+            "basis": "Explicit liquid-medium charge; separate from support volume.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "Chapter IV monocultures use fluidized-bed columns with 85 mL alginate beads and 250 mL medium separately, at 30 °C with upward medium recirculation of 250 mL min−1. Experiments are in duplicate. No combined working volume or nominal vessel capacity is stated.",
+                "locator": "Chapter IV Methods, PDF95–96."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "Calcium-alginate beads",
+          "quantity": {
+            "reported_value": "85",
+            "qualifier": "REPORTED",
+            "value": 85.0,
+            "unit": "mL",
+            "basis": "Support-bead volume, not a combined working or liquid-culture volume.",
+            "evidence": [
+              {
+                "reference": "https://hdl.handle.net/10183/115569",
+                "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+                "claim": "Chapter IV monocultures use fluidized-bed columns with 85 mL alginate beads and 250 mL medium separately, at 30 °C with upward medium recirculation of 250 mL min−1. Experiments are in duplicate. No combined working volume or nominal vessel capacity is stated.",
+                "locator": "Chapter IV Methods, PDF95–96."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Lactose-hydrolyzed whey permeate:60 g L−1 powder. 56 g L−1 lactose,1 g L−1 protein,3 g L−1 minerals. No additional nutrients. General Methods§2.6.3 instead says 70 g L−1 ordinary permeate; this record retains the Chapter IV60 g L−1 dose for this arm and leaves that section disagreement unresolved.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Chapter IV Lactose-hydrolyzed whey permeate uses 60 g L−1 powder. 56 g L−1 lactose,1 g L−1 protein,3 g L−1 minerals. Lactose hydrolysis uses β-galactosidase at 25 °C with slow agitation, around 8 h; dose 0.5 mL L−1 for ordinary media.",
+            "locator": "Chapter IV Methods, PDF95–96."
+          },
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "General§2.6.3 and Chapter IV give different ordinary-permeate powder doses; no merged recipe is inferred.",
+            "locator": "General§2.6.3; Chapter IV Methods PDF95–96."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Saccharomyces cerevisiae PE-2 is the named primary strain, supplied by the Departamento de Genética do Centro de Ciências Biológicas, Universidade Federal de Pernambuco. No external accession or taxonomy crosswalk is established.",
+          "locator": "Chapter IV Methods, PDF94/printed75 §4.2.1; Appendix D, PDF186–187, organism subsection."
+        },
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Chapter IV monocultures use fluidized-bed columns with 85 mL alginate beads and 250 mL medium separately, at 30 °C with upward medium recirculation of 250 mL min−1. Experiments are in duplicate. No combined working volume or nominal vessel capacity is stated.",
+          "locator": "Chapter IV Methods, PDF95–96."
+        },
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Chapter IV Lactose-hydrolyzed whey permeate uses 60 g L−1 powder. 56 g L−1 lactose,1 g L−1 protein,3 g L−1 minerals. Lactose hydrolysis uses β-galactosidase at 25 °C with slow agitation, around 8 h; dose 0.5 mL L−1 for ordinary media.",
+          "locator": "Chapter IV Methods, PDF95–96."
+        },
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Chapter IV explicitly calculates ethanol productivity and yield using the maximum ethanol concentration. It does not supply the initial-versus-consumed substrate denominator or exact productivity interval. Table letters apply to Tukey comparisons, p<0.05; no numerical uncertainty is printed for these rows.",
+          "locator": "Chapter IV Methods PDF96; Tables4.1/4.2 PDF99/104."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "pe2-appendix-whey-flask-ethanol-yield",
+      "condition_id": "pe2-appendix-whey-flask",
+      "endpoint": "YIELD",
+      "name": "Ethanol yield YP/S",
+      "quantity": {
+        "reported_value": "0,41",
+        "qualifier": "REPORTED",
+        "value": 0.41,
+        "unit": "g g⁻¹",
+        "basis": "Appendix D source-reported ethanol/substrate yield; initial-versus-consumed sugar denominator is unreported.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Appendix D Table 1, PDF 189, soro de queijo row reports Ethanol yield YP/S=0,41 g g⁻¹. Appendix D source-reported ethanol/substrate yield; initial-versus-consumed sugar denominator is unreported.",
+            "locator": "Appendix D Table1, PDF189; soro de queijo row, Ethanol yield YP/S column; Appendix D, PDF186–187 calculation definitions where present."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Appendix D 48 h flask study. No numeric uncertainty or biological n is supplied. The 48 h run duration does not itself define the table calculation interval."
+    },
+    {
+      "measurement_id": "pe2-appendix-whey-flask-ethanol-efficiency",
+      "condition_id": "pe2-appendix-whey-flask",
+      "endpoint": "OTHER",
+      "name": "Ethanol conversion efficiency",
+      "quantity": {
+        "reported_value": "81,1",
+        "qualifier": "REPORTED",
+        "value": 81.1,
+        "unit": "%",
+        "basis": "Appendix D source-reported conversion efficiency; its theoretical denominator/formula is not explicitly supplied.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Appendix D Table 1, PDF 189, soro de queijo row reports Ethanol conversion efficiency=81,1 %. Appendix D source-reported conversion efficiency; its theoretical denominator/formula is not explicitly supplied.",
+            "locator": "Appendix D Table1, PDF189; soro de queijo row, Ethanol conversion efficiency column; Appendix D, PDF186–187 calculation definitions where present."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Appendix D 48 h flask study. No numeric uncertainty or biological n is supplied. The 48 h run duration does not itself define the table calculation interval."
+    },
+    {
+      "measurement_id": "pe2-appendix-whey-flask-ethanol-productivity",
+      "condition_id": "pe2-appendix-whey-flask",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Ethanol productivity QP",
+      "quantity": {
+        "reported_value": "0,34",
+        "qualifier": "REPORTED",
+        "value": 0.34,
+        "unit": "g L⁻¹ h⁻¹",
+        "basis": "Appendix D source-reported volumetric ethanol productivity; the exact averaging interval is unreported.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Appendix D Table 1, PDF 189, soro de queijo row reports Ethanol productivity QP=0,34 g L⁻¹ h⁻¹. Appendix D source-reported volumetric ethanol productivity; the exact averaging interval is unreported.",
+            "locator": "Appendix D Table1, PDF189; soro de queijo row, Ethanol productivity QP column; Appendix D, PDF186–187 calculation definitions where present."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Appendix D 48 h flask study. No numeric uncertainty or biological n is supplied. The 48 h run duration does not itself define the table calculation interval."
+    },
+    {
+      "measurement_id": "pe2-appendix-permeate-flask-ethanol-yield",
+      "condition_id": "pe2-appendix-permeate-flask",
+      "endpoint": "YIELD",
+      "name": "Ethanol yield YP/S",
+      "quantity": {
+        "reported_value": "0,38",
+        "qualifier": "REPORTED",
+        "value": 0.38,
+        "unit": "g g⁻¹",
+        "basis": "Appendix D source-reported ethanol/substrate yield; initial-versus-consumed sugar denominator is unreported.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Appendix D Table 1, PDF 189, permeado de soro de queijo row reports Ethanol yield YP/S=0,38 g g⁻¹. Appendix D source-reported ethanol/substrate yield; initial-versus-consumed sugar denominator is unreported.",
+            "locator": "Appendix D Table1, PDF189; permeado de soro de queijo row, Ethanol yield YP/S column; Appendix D, PDF186–187 calculation definitions where present."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Appendix D 48 h flask study. No numeric uncertainty or biological n is supplied. The 48 h run duration does not itself define the table calculation interval."
+    },
+    {
+      "measurement_id": "pe2-appendix-permeate-flask-ethanol-efficiency",
+      "condition_id": "pe2-appendix-permeate-flask",
+      "endpoint": "OTHER",
+      "name": "Ethanol conversion efficiency",
+      "quantity": {
+        "reported_value": "75,4",
+        "qualifier": "REPORTED",
+        "value": 75.4,
+        "unit": "%",
+        "basis": "Appendix D source-reported conversion efficiency; its theoretical denominator/formula is not explicitly supplied.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Appendix D Table 1, PDF 189, permeado de soro de queijo row reports Ethanol conversion efficiency=75,4 %. Appendix D source-reported conversion efficiency; its theoretical denominator/formula is not explicitly supplied.",
+            "locator": "Appendix D Table1, PDF189; permeado de soro de queijo row, Ethanol conversion efficiency column; Appendix D, PDF186–187 calculation definitions where present."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Appendix D 48 h flask study. No numeric uncertainty or biological n is supplied. The 48 h run duration does not itself define the table calculation interval."
+    },
+    {
+      "measurement_id": "pe2-appendix-permeate-flask-ethanol-productivity",
+      "condition_id": "pe2-appendix-permeate-flask",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Ethanol productivity QP",
+      "quantity": {
+        "reported_value": "0,40",
+        "qualifier": "REPORTED",
+        "value": 0.4,
+        "unit": "g L⁻¹ h⁻¹",
+        "basis": "Appendix D source-reported volumetric ethanol productivity; the exact averaging interval is unreported.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Appendix D Table 1, PDF 189, permeado de soro de queijo row reports Ethanol productivity QP=0,40 g L⁻¹ h⁻¹. Appendix D source-reported volumetric ethanol productivity; the exact averaging interval is unreported.",
+            "locator": "Appendix D Table1, PDF189; permeado de soro de queijo row, Ethanol productivity QP column; Appendix D, PDF186–187 calculation definitions where present."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Appendix D 48 h flask study. No numeric uncertainty or biological n is supplied. The 48 h run duration does not itself define the table calculation interval."
+    },
+    {
+      "measurement_id": "pe2-appendix-permeate-flask-ethanol-at48h",
+      "condition_id": "pe2-appendix-permeate-flask",
+      "endpoint": "TITER",
+      "name": "Ethanol concentration at 48 h",
+      "quantity": {
+        "reported_value": "19",
+        "qualifier": "REPORTED",
+        "value": 19.0,
+        "unit": "g L⁻¹",
+        "basis": "Measured ethanol per liquid culture volume. The abstract uses 19,0 g L⁻¹ for the maximum; its extra zero is retained in evidence, not averaged.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "PE-2 permeate ethanol is 19 g L⁻¹ at 48 h in results prose; the abstract reports maximum 19,0 g L⁻¹. Higher initial glucose/galactose concentrations are explicitly discussed as a confound in the medium comparison.",
+            "locator": "Appendix D abstract PDF184; results PDF187–188."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "48 h in permeate. No numerical whey counterpart is extracted from the plot."
+    },
+    {
+      "measurement_id": "pe2-chapter4-lhw-column-ethanol-yield",
+      "condition_id": "pe2-chapter4-lhw-column",
+      "endpoint": "YIELD",
+      "name": "Ethanol yield YEtOH/S",
+      "quantity": {
+        "reported_value": "0.43",
+        "qualifier": "REPORTED",
+        "value": 0.43,
+        "unit": "g g−1",
+        "basis": "Source-calculated ethanol/substrate mass yield using maximum ethanol concentration; exact initial-versus-consumed substrate denominator is unreported. Printed Tukey group: ab; p<0.05 applies to the source comparison, not an assigned per-cell p value.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Chapter IV Table 4.1, PDF 99/printed 80; PE-2 row, LHW columns reports Ethanol yield YEtOH/S=0.43 g g−1. Source-calculated ethanol/substrate mass yield using maximum ethanol concentration; exact initial-versus-consumed substrate denominator is unreported. Printed Tukey group: ab; p<0.05 applies to the source comparison, not an assigned per-cell p value.",
+            "locator": "Chapter IV Table4.1, PDF99/printed80; PE-2 row, LHW columns, Ethanol yield YEtOH/S column; calculation Methods PDF96."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Duplicate Chapter IV cultures; table endpoint refers to maximum ethanol, but neither a numerical uncertainty nor an exact averaging clock is supplied."
+    },
+    {
+      "measurement_id": "pe2-chapter4-lhw-column-ethanol-efficiency",
+      "condition_id": "pe2-chapter4-lhw-column",
+      "endpoint": "OTHER",
+      "name": "Ethanol conversion efficiency η",
+      "quantity": {
+        "reported_value": "83.6",
+        "qualifier": "REPORTED",
+        "value": 83.6,
+        "unit": "%",
+        "basis": "Source-reported percentage conversion efficiency; no theoretical denominator reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Chapter IV Table 4.1, PDF 99/printed 80; PE-2 row, LHW columns reports Ethanol conversion efficiency η=83.6 %. Source-reported percentage conversion efficiency; no theoretical denominator reconstructed.",
+            "locator": "Chapter IV Table4.1, PDF99/printed80; PE-2 row, LHW columns, Ethanol conversion efficiency η column; calculation Methods PDF96."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Duplicate Chapter IV cultures; table endpoint refers to maximum ethanol, but neither a numerical uncertainty nor an exact averaging clock is supplied."
+    },
+    {
+      "measurement_id": "pe2-chapter4-lhw-column-ethanol-productivity",
+      "condition_id": "pe2-chapter4-lhw-column",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Ethanol productivity QP",
+      "quantity": {
+        "reported_value": "0.78",
+        "qualifier": "REPORTED",
+        "value": 0.78,
+        "unit": "g L−1 h−1",
+        "basis": "Source-calculated volumetric ethanol productivity using maximum ethanol concentration; exact interval and volume normalization are unreported. Printed Tukey group: c; p<0.05 applies to the source comparison, not an assigned per-cell p value.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Chapter IV Table 4.1, PDF 99/printed 80; PE-2 row, LHW columns reports Ethanol productivity QP=0.78 g L−1 h−1. Source-calculated volumetric ethanol productivity using maximum ethanol concentration; exact interval and volume normalization are unreported. Printed Tukey group: c; p<0.05 applies to the source comparison, not an assigned per-cell p value.",
+            "locator": "Chapter IV Table4.1, PDF99/printed80; PE-2 row, LHW columns, Ethanol productivity QP column; calculation Methods PDF96."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Duplicate Chapter IV cultures; table endpoint refers to maximum ethanol, but neither a numerical uncertainty nor an exact averaging clock is supplied."
+    },
+    {
+      "measurement_id": "pe2-chapter4-lhw-column-maximum-ethanol",
+      "condition_id": "pe2-chapter4-lhw-column",
+      "endpoint": "TITER",
+      "name": "Maximum ethanol concentration",
+      "quantity": {
+        "reported_value": "18.8",
+        "qualifier": "REPORTED",
+        "value": 18.8,
+        "unit": "g L−1",
+        "basis": "Source-reported measured ethanol per liquid-culture volume.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Chapter IV reports maximum ethanol 18.8 g L−1 for PE-2 in LHW; prose does not supply the maximum clock.",
+            "locator": "Chapter IV ordinary-media results, PDF98; Figures4.1/4.2 context."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported maximum, exact time unspecified; no graph digitization or titer/rate-derived clock."
+    },
+    {
+      "measurement_id": "pe2-chapter4-lhwp-column-ethanol-yield",
+      "condition_id": "pe2-chapter4-lhwp-column",
+      "endpoint": "YIELD",
+      "name": "Ethanol yield YEtOH/S",
+      "quantity": {
+        "reported_value": "0.36",
+        "qualifier": "REPORTED",
+        "value": 0.36,
+        "unit": "g g−1",
+        "basis": "Source-calculated ethanol/substrate mass yield using maximum ethanol concentration; exact initial-versus-consumed substrate denominator is unreported. Printed Tukey group: c; p<0.05 applies to the source comparison, not an assigned per-cell p value.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Chapter IV Table 4.1, PDF 99/printed 80; PE-2 row, LHWP columns reports Ethanol yield YEtOH/S=0.36 g g−1. Source-calculated ethanol/substrate mass yield using maximum ethanol concentration; exact initial-versus-consumed substrate denominator is unreported. Printed Tukey group: c; p<0.05 applies to the source comparison, not an assigned per-cell p value.",
+            "locator": "Chapter IV Table4.1, PDF99/printed80; PE-2 row, LHWP columns, Ethanol yield YEtOH/S column; calculation Methods PDF96."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Duplicate Chapter IV cultures; table endpoint refers to maximum ethanol, but neither a numerical uncertainty nor an exact averaging clock is supplied."
+    },
+    {
+      "measurement_id": "pe2-chapter4-lhwp-column-ethanol-efficiency",
+      "condition_id": "pe2-chapter4-lhwp-column",
+      "endpoint": "OTHER",
+      "name": "Ethanol conversion efficiency η",
+      "quantity": {
+        "reported_value": "70.4",
+        "qualifier": "REPORTED",
+        "value": 70.4,
+        "unit": "%",
+        "basis": "Source-reported percentage conversion efficiency; no theoretical denominator reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Chapter IV Table 4.1, PDF 99/printed 80; PE-2 row, LHWP columns reports Ethanol conversion efficiency η=70.4 %. Source-reported percentage conversion efficiency; no theoretical denominator reconstructed.",
+            "locator": "Chapter IV Table4.1, PDF99/printed80; PE-2 row, LHWP columns, Ethanol conversion efficiency η column; calculation Methods PDF96."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Duplicate Chapter IV cultures; table endpoint refers to maximum ethanol, but neither a numerical uncertainty nor an exact averaging clock is supplied."
+    },
+    {
+      "measurement_id": "pe2-chapter4-lhwp-column-ethanol-productivity",
+      "condition_id": "pe2-chapter4-lhwp-column",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Ethanol productivity QP",
+      "quantity": {
+        "reported_value": "0.31",
+        "qualifier": "REPORTED",
+        "value": 0.31,
+        "unit": "g L−1 h−1",
+        "basis": "Source-calculated volumetric ethanol productivity using maximum ethanol concentration; exact interval and volume normalization are unreported. Printed Tukey group: d; p<0.05 applies to the source comparison, not an assigned per-cell p value.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Chapter IV Table 4.1, PDF 99/printed 80; PE-2 row, LHWP columns reports Ethanol productivity QP=0.31 g L−1 h−1. Source-calculated volumetric ethanol productivity using maximum ethanol concentration; exact interval and volume normalization are unreported. Printed Tukey group: d; p<0.05 applies to the source comparison, not an assigned per-cell p value.",
+            "locator": "Chapter IV Table4.1, PDF99/printed80; PE-2 row, LHWP columns, Ethanol productivity QP column; calculation Methods PDF96."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Duplicate Chapter IV cultures; table endpoint refers to maximum ethanol, but neither a numerical uncertainty nor an exact averaging clock is supplied."
+    },
+    {
+      "measurement_id": "pe2-chapter4-lhwp-column-maximum-ethanol",
+      "condition_id": "pe2-chapter4-lhwp-column",
+      "endpoint": "TITER",
+      "name": "Maximum ethanol concentration",
+      "quantity": {
+        "reported_value": "15.1",
+        "qualifier": "REPORTED",
+        "value": 15.1,
+        "unit": "g L−1",
+        "basis": "Source-reported measured ethanol per liquid-culture volume.",
+        "evidence": [
+          {
+            "reference": "https://hdl.handle.net/10183/115569",
+            "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+            "claim": "Chapter IV reports maximum ethanol 15.1 g L−1 for PE-2 in LHWP; prose does not supply the maximum clock.",
+            "locator": "Chapter IV ordinary-media results, PDF98; Figures4.1/4.2 context."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Reported maximum, exact time unspecified; no graph digitization or titer/rate-derived clock."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "pe2-appendix-media-yield",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "pe2-appendix-whey-flask",
+        "pe2-appendix-permeate-flask"
+      ],
+      "measurement_ids": [
+        "pe2-appendix-whey-flask-ethanol-yield",
+        "pe2-appendix-permeate-flask-ethanol-yield"
+      ],
+      "endpoint": "YIELD",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "Appendix D explicitly discusses higher conversion in whey and Table 1 reports both medium-specific factors. Starting glucose/galactose concentrations differ, and the exact yield denominator is not defined.",
+      "interpretation": "Retains the reported 0,41 versus 0,38 g g⁻¹ comparison with the source-design limits. No equal-substrate causal contrast, scale effect or recalculated yield is asserted.",
+      "evidence": [
+        {
+          "reference": "https://hdl.handle.net/10183/115569",
+          "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+          "claim": "Appendix D states higher sugar-to-ethanol conversion in whey and reports 0,41 versus 0,38 g g⁻¹, while initial sugars differ between media.",
+          "locator": "Appendix D, PDF187–189"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "Source scope is S. cerevisiae PE-2 monoculture in Chapter IV and Appendix D. Other strains, mixed cultures, literature comparators and prospective industrial conditions are not assigned as primary experiments for this strain.",
+    "These are observed laboratory cultivation contexts, not an observed manufacturing-scale transfer. The two preparation cultures are separate from production endpoints.",
+    "Nominal, initial-medium, inoculum and explicitly reported total volumes are distinct. Support beads are not liquid culture; no bead-plus-medium sum, capacity calculation, withdrawal subtraction or scale ratio is introduced.",
+    "Chapter IV ordinary-permeate dose 60 g L−1 conflicts with general§2.6.3 wording 70 g L−1. Appendix powder doses are unreported; none are borrowed from Chapter IV.",
+    "Source-reported yields, efficiencies and productivities are calculations; measured titers and qualitative depletion clocks retain their own evidence levels. Tables have no numerical uncertainty here. Chapter IV duplicates do not establish appendix biological n.",
+    "Tukey letter groups are retained without inventing uncertainty or pairwise equivalence from overlapping letters. No extra trajectories or endpoints are digitized from figures.",
+    "Lactose/protein hydrolysis conditions describe medium preparation. Genetic and nutrient explanations are cited interpretations, not measured molecular mechanisms in these experiments.",
+    "Institutional open-access thesis; no general redistribution/CC licence is verified. Original full text remains outside Git. Relevant primary chapters and appendices were personally read within 150 specified pages; no full 199-page reading is claimed.",
+    "Appendix D does not explicitly define yield/efficiency formulas or the table productivity interval. Appendix C CAT-1 formulas are not silently transferred.",
+    "Appendix D describes glucose/galactose concentrations as 20 g L−1 in whey versus 25 g L−1 in permeate; these are not combined into new total-sugar concentrations. Initial-substrate differences limit the reported media comparison.",
+    "PE-2 was not tested in the Chapter IV concentrated-permeate table or repeated-batch experiment. Its industrial use in background literature is not an observed industrial-scale whey fermentation here."
+  ],
+  "evidence": [
+    {
+      "reference": "https://hdl.handle.net/10183/115569",
+      "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+      "claim": "Saccharomyces cerevisiae PE-2 is the named primary strain, supplied by the Departamento de Genética do Centro de Ciências Biológicas, Universidade Federal de Pernambuco. No external accession or taxonomy crosswalk is established.",
+      "locator": "Chapter IV Methods, PDF94/printed75 §4.2.1; Appendix D, PDF186–187, organism subsection."
+    },
+    {
+      "reference": "https://hdl.handle.net/10183/115569",
+      "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+      "claim": "Appendix D, PDF 184–190 reports PE-2 free-cell flasks. Chapter IV reports PE-2 immobilized monocultures separately from other yeasts and mixed cultures. These are laboratory cultivation contexts with different media and cell states.",
+      "locator": "Appendix D, PDF184–190; Chapter IV PDF91–109, Tables4.1/4.2 and Methods."
+    },
+    {
+      "reference": "https://hdl.handle.net/10183/115569",
+      "title": "Gabardo, Sabrina (2015). Engenharia de biorreatores contínuos com células imobilizadas para a bioconversão de soro e permeado de soro de queijo à bioetanol. UFRGS doctoral thesis.",
+      "claim": "Chapter IV explicitly calculates ethanol productivity and yield using the maximum ethanol concentration. It does not supply the initial-versus-consumed substrate denominator or exact productivity interval. Table letters apply to Tukey comparisons, p<0.05; no numerical uncertainty is printed for these rows.",
+      "locator": "Chapter IV Methods PDF96; Tables4.1/4.2 PDF99/104."
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "measurements",
+      "condition_id": "pe2-appendix-seed",
+      "reason": "Preparation protocol only; no separate production endpoint is assigned. Cell standardization/loading is not a fermentation titer."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "pe2-chapter4-immobilization-seed",
+      "reason": "Preparation protocol only; no separate production endpoint is assigned. Cell standardization/loading is not a fermentation titer."
+    },
+    {
+      "scope": "media",
+      "condition_id": "pe2-appendix-whey-flask",
+      "reason": "Appendix-specific powder formulation is unreported; no Chapter IV dose is transferred."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "pe2-appendix-whey-flask",
+      "reason": "Exact table productivity interval, numerical uncertainty and biological n remain unspecified. Yield denominator and efficiency formula are not defined here; Appendix C definitions are not imposed."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "pe2-appendix-whey-flask",
+      "reason": "Whey ethanol is described qualitatively as forming faster in the first 24 h, but no exact whey endpoint titer is transcribed from the graph."
+    },
+    {
+      "scope": "media",
+      "condition_id": "pe2-appendix-permeate-flask",
+      "reason": "Appendix-specific powder formulation is unreported; no Chapter IV dose is transferred."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "pe2-appendix-permeate-flask",
+      "reason": "Exact table productivity interval, numerical uncertainty and biological n remain unspecified. Yield denominator and efficiency formula are not defined here; Appendix C definitions are not imposed."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "pe2-chapter4-lhw-column",
+      "reason": "Nominal vessel capacity, combined working volume and final broth volume are unreported. No85+250 mL sum is made."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "pe2-chapter4-lhw-column",
+      "reason": "Yield denominator choice, table productivity interval and volume normalization, maximum clock where unreported, and numerical uncertainty remain unresolved."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "pe2-chapter4-lhwp-column",
+      "reason": "Nominal vessel capacity, combined working volume and final broth volume are unreported. No85+250 mL sum is made."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "pe2-chapter4-lhwp-column",
+      "reason": "Yield denominator choice, table productivity interval and volume normalization, maximum clock where unreported, and numerical uncertainty remain unresolved."
+    },
+    {
+      "scope": "strain",
+      "reason": "Exact source strain label retained; no separately verified catalogue accession or taxonomy mapping."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Appendix flasks and Chapter IV columns differ in study context, preparation, formulation reporting and cell state. No paired volume-only transfer or comparison across their calculation bases is established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified PISCES resource linked."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-20T18:56:18Z",
+      "curator": "GPT-Rosalind/Codex /root",
+      "action": "CREATE",
+      "summary": "Add complete Gabardo2015 pe2 cultivation-scale context",
+      "history_file": "history/records/saccharomyces-cerevisiae-pe2-gabardo2015-ethanol-scale-context/2026-12-20T185618Z-gpt-rosalind-codex-root-748941.yaml"
+    },
+    {
+      "timestamp": "2026-12-29T23:50:55Z",
+      "curator": "codex-scaleup-lead",
+      "action": "EDIT",
+      "summary": "Restore word boundaries in curator prose",
+      "history_file": "history/records/saccharomyces-cerevisiae-pe2-gabardo2015-ethanol-scale-context/2026-12-29T235055Z-codex-scaleup-lead-e1ecbc.yaml"
+    }
+  ]
+}

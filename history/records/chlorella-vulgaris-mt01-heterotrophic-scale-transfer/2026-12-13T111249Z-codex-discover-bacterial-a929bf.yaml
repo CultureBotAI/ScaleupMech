@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/chlorella-vulgaris-mt01-heterotrophic-scale-transfer.yaml",
+    "slug": "chlorella-vulgaris-mt01-heterotrophic-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T111249Z-codex-discover-bacterial-a929bf",
+    "timestamp": "2026-12-13T11:12:49Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate MT01 heterotrophic cultivation scale evidence",
+      "details": "Preserve distinct source volume roles, biomass timepoints, source-calculated means and maxima, and the statistical-footnote conflict; no new calculation."
+    }
+  ]
+}

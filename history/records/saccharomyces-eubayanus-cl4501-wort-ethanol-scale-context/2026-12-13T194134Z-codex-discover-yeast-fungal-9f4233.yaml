@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-eubayanus-cl4501-wort-ethanol-scale-context.yaml",
+    "slug": "saccharomyces-eubayanus-cl4501-wort-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T194134Z-codex-discover-yeast-fungal-9f4233",
+    "timestamp": "2026-12-13T19:41:34Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add cultivation-scale evidence for source-reported Saccharomyces eubayanus CL450.1",
+      "details": "Retain source-reported CL450.1 in two actual wort-cultivation contexts with three volume observations and four ethanol observations. The two small-scale biological replicates remain separate, without a newly calculated mean. Preserve the day-20 worksheet display and final article result with distinct clocks and uncertainty scope, unequal initial-sugar entries and the empirical assay. SCALE_CONTEXT has no inferred within-strain comparison. Scientific authorship is attributed to codex-discover-yeast-fungal; root operates the native writer. The accepted independent private assessment is review-cl4501-mardones-draft-initial.json. Native structural validation and later canonical scientific review remain separate."
+    }
+  ]
+}

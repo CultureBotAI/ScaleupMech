@@ -1,0 +1,541 @@
+{
+  "id": "ScaleupMech:penicillium-chrysogenum-pcmg11552-peafpa-scale-transfer",
+  "name": "Penicillium chrysogenum PCMG11552 PeAfpA scale transfer at initial pH 8 and 20% DO",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Actual production of P. expansum-derived PeAfpA by the engineered P. chrysogenum host PCMG11552 in 0.5-L and 5-L stirred-tank bioreactors. The selected same-initial-pH, agitation and DO pair retains source-reported day-7 concentrations of 61 ± 11 and 19 ± 2 mg/L. Explicit working volumes, different culture replication and unresolved ± statistic remain separate from vessel-size designations. Later oxygen/agitation optimisation and marker-free derivatives are excluded.",
+  "organism": {
+    "reported_name": "Penicillium chrysogenum",
+    "strain_label": "PCMG11552",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1111/1751-7915.70414",
+        "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+        "claim": "The producer used for bioreactor optimisation and scale-up is the engineered Penicillium chrysogenum strain PCMG11552. Penicillium expansum is the source of the PeAfpA protein/gene, not the cultivated producer assigned to these outcomes. The later antibiotic-sensitive PCGR80312, PCSO12111 and PCSO12112 derivatives and the antifungal test strain P. digitatum CECT 20796 are separate identities. No marker-free status or inferred species remapping is assigned to PCMG11552.",
+        "locator": "Strains and Culture Media (mbt270414-sec-0004); Introduction, final paragraph; Results and Discussion opening paragraph; Generation of a Marker-Free P. chrysogenum PeAfpA Overproducing Strain (mbt270414-sec-0015)",
+        "source_license": "CC-BY-NC-ND-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Heterologous fungal protein production by PCMG11552. The source protein donor species and later marker-free production strains are distinct from the organism cultivated in these paired reactor trials.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1111/1751-7915.70414",
+        "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+        "claim": "The producer used for bioreactor optimisation and scale-up is the engineered Penicillium chrysogenum strain PCMG11552. Penicillium expansum is the source of the PeAfpA protein/gene, not the cultivated producer assigned to these outcomes. The later antibiotic-sensitive PCGR80312, PCSO12111 and PCSO12112 derivatives and the antifungal test strain P. digitatum CECT 20796 are separate identities. No marker-free status or inferred species remapping is assigned to PCMG11552.",
+        "locator": "Strains and Culture Media (mbt270414-sec-0004); Introduction, final paragraph; Results and Discussion opening paragraph; Generation of a Marker-Free P. chrysogenum PeAfpA Overproducing Strain (mbt270414-sec-0015)",
+        "source_license": "CC-BY-NC-ND-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1111/1751-7915.70414",
+        "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+        "claim": "The source explicitly applies the optimised smaller-reactor pH 8, 300 rpm and 20% DO conditions to the 5-L bioreactor, reports 19 ± 2 mg/L at day 7, and compares this with the smaller-reactor result of 61 ± 11 mg/L. This supports an observed same-strain scale-transfer comparison with a source-reported difference. Different replication, reactor configuration and incompletely reported scale-up trajectories prevent an independent claim that scale alone caused the change or that an across-scale significance test was performed. No fold change is calculated here.",
+        "locator": "Effect of Initial pH, second paragraph; Scale-Up Production of PeAfpA, first paragraph; PeAfpA Production, second paragraph",
+        "source_license": "CC-BY-NC-ND-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1111/1751-7915.70414",
+        "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+        "claim": "The later 5-L optimisation reports different outcomes at 400 or 500 rpm and at 30% or 40% DO, and identifies pH 8, 300 rpm and 30% DO as its preferred scale-up conditions. These are excluded from the selected 20%-DO pair. The later marker-free derivative comparison is conducted in Erlenmeyer flasks and does not establish that those derivatives produced the selected bioreactor titers. Native-producer P. expansum, historical flask yields, heat-treated supernatants, antifungal tests and economic or regulatory claims are also outside this record.",
+        "locator": "Scale-Up Production of PeAfpA, first and second paragraphs; Generation of a Marker-Free P. chrysogenum PeAfpA Overproducing Strain, final paragraph; Figure 6 caption; Introduction; Antifungal Activity of Cell-Free Culture Supernatants",
+        "source_license": "CC-BY-NC-ND-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "pcmg11552-0p5l-ph8-do20",
+      "name": "PCMG11552 0.5-L reactor at initial pH 8, 300 rpm and 20% DO",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed batch cultivation in an Applikon MiniBio 0.5-L reactor with 250 mL working volume, PcMM initial pH 8, 300 rpm and 20% DO. Small-reactor Methods gives 25°C and an 800-mL/min air cascade when DO falls below the target. The selected protocol uses a 48-h preculture rather than direct conidial inoculation. Initial pH is not represented as continuous pH-8 control; final broth and absolute inoculum volumes are not derived.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "0.5",
+            "qualifier": "REPORTED",
+            "value": 0.5,
+            "unit": "L",
+            "basis": "Source equipment-size designation of the Applikon MiniBio reactor, distinct from its reported working culture volume; no physical capacity measurement is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1111/1751-7915.70414",
+                "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+                "claim": "The optimisation apparatus is an Applikon MiniBio 0.5-L bioreactor. Table 2 separates the bioreactor size from working volume, and its pre-inoculum row uses 250 mL working volume. The pH-8 experiment is linked in Results to the previously optimised conditions; the actual graphical abstract also explicitly labels the pH-8 0.5-L stage with 250 mL. The separately tested 400-mL working-volume arm is not assigned to this selected pH-8 condition.",
+                "locator": "PeAfpA Production, second paragraph (mbt270414-sec-0006); Table 2 pre-inoculum row; Effect of Initial pH on PeAfpA Production, second paragraph (mbt270414-sec-0012); actual graphical abstract, 0.5-L stage",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "mL",
+            "basis": "Explicit working volume of the pre-inoculum configuration in Table 2, also shown for the pH-8 stage in the graphical abstract. The separately tested 400-mL arm is excluded.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1111/1751-7915.70414",
+                "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+                "claim": "The optimisation apparatus is an Applikon MiniBio 0.5-L bioreactor. Table 2 separates the bioreactor size from working volume, and its pre-inoculum row uses 250 mL working volume. The pH-8 experiment is linked in Results to the previously optimised conditions; the actual graphical abstract also explicitly labels the pH-8 0.5-L stage with 250 mL. The separately tested 400-mL working-volume arm is not assigned to this selected pH-8 condition.",
+                "locator": "PeAfpA Production, second paragraph (mbt270414-sec-0006); Table 2 pre-inoculum row; Effect of Initial pH on PeAfpA Production, second paragraph (mbt270414-sec-0012); actual graphical abstract, 0.5-L stage",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source PcMM, initial pH 8; complete formulation remains attributed to the cited earlier recipe. Neither transformation medium nor flask-specific buffering amounts are substituted.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.70414",
+            "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+            "claim": "PeAfpA production uses Penicillium chrysogenum Minimal Medium (PcMM), attributed to Sonderegger et al. (2016). The selected paired bioreactor cultures start at pH 8. The complete PcMM recipe is not restated in the retained paper; flask-specific pH-buffer quantities and transformation media are not silently imported into the reactor formulation.",
+            "locator": "Strains and Culture Media; PeAfpA Production, first and second paragraphs; Effect of Initial pH, first and second paragraphs; Scale-Up Production of PeAfpA, first paragraph",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "The producer used for bioreactor optimisation and scale-up is the engineered Penicillium chrysogenum strain PCMG11552. Penicillium expansum is the source of the PeAfpA protein/gene, not the cultivated producer assigned to these outcomes. The later antibiotic-sensitive PCGR80312, PCSO12111 and PCSO12112 derivatives and the antifungal test strain P. digitatum CECT 20796 are separate identities. No marker-free status or inferred species remapping is assigned to PCMG11552.",
+          "locator": "Strains and Culture Media (mbt270414-sec-0004); Introduction, final paragraph; Results and Discussion opening paragraph; Generation of a Marker-Free P. chrysogenum PeAfpA Overproducing Strain (mbt270414-sec-0015)",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "The optimisation apparatus is an Applikon MiniBio 0.5-L bioreactor. Table 2 separates the bioreactor size from working volume, and its pre-inoculum row uses 250 mL working volume. The pH-8 experiment is linked in Results to the previously optimised conditions; the actual graphical abstract also explicitly labels the pH-8 0.5-L stage with 250 mL. The separately tested 400-mL working-volume arm is not assigned to this selected pH-8 condition.",
+          "locator": "PeAfpA Production, second paragraph (mbt270414-sec-0006); Table 2 pre-inoculum row; Effect of Initial pH on PeAfpA Production, second paragraph (mbt270414-sec-0012); actual graphical abstract, 0.5-L stage",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "The selected small reactor uses PcMM at initial pH 8 and the previously optimised settings of 300 rpm and 20% dissolved oxygen. Small-reactor Methods specifies 25°C and an 800-mL/min air-flow cascade when DO falls below the set point, and tests a 48-h PcMM preculture at 10% v/v. The selected pre-inoculum row and graphical abstract identify that inoculation mode. The initial optimisation batch was operated without pH control; equipment capability for pH control is not evidence of continuously holding the selected pH-8 culture at pH 8.",
+          "locator": "PeAfpA Production, second paragraph; Table 2 pre-inoculum row and starred footnote; Optimisation of Bioreactor Culture Conditions, first and second paragraphs (mbt270414-sec-0011); Effect of Initial pH, second paragraph; graphical abstract",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "At initial pH 8 in the 0.5-L bioreactor, the source reports a maximum PeAfpA concentration of 61 ± 11 mg/L, associated with the increase through day 7. Actual Figure 3b shows the pH-8 blue series with a day-7 maximum and visible capped uncertainty bars. Its caption does not define their statistic. The pH-5.8 comparator and the flask pH-8 value belong to separate conditions and are not substituted for this selected result.",
+          "locator": "Effect of Initial pH on PeAfpA Production, second paragraph (mbt270414-sec-0012); actual Figure 3b and caption",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "PeAfpA is quantified directly in centrifuged culture supernatants by a competitive ELISA against PeAfpA standards, avoiding protein purification. One-mL production samples are centrifuged for 5 min at 11,000×g before supernatant quantification and SDS-PAGE. The calibration uses an immunochemical standard curve; this does not turn the actual culture observations into modeled culture outcomes. The reported mg/L is a protein concentration in the sampled supernatant, not purified recovered mass, total protein, biomass or an antifungal activity unit. No recovery correction or concentration conversion is performed.",
+          "locator": "Competitive ELISA for PeAfpA Detection and Quantification, both paragraphs (mbt270414-sec-0003); PeAfpA Production, second paragraph final sentences; Development of a Competitive ELISA for PeAfpA Quantification, first and third paragraphs (mbt270414-sec-0010)",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "Production Methods reports triplicate cultures for the 0.5-L stage and duplicate cultures for the 5-L stage. The selected prose literals contain ±11 and ±2, but the inspected production Methods, relevant Results and Figure 3 caption do not explicitly define these as SD or SE. The explicit mean-and-SD statement in Figure 1 belongs to immunoassay calibration and is not generalized to production cultures. Figure 4 states two independent replicates for its later, excluded scale-up treatments.",
+          "locator": "PeAfpA Production, second paragraph; Effect of Initial pH, second paragraph; Scale-Up Production of PeAfpA, first paragraph; Figure 1, Figure 3 and Figure 4 captions",
+          "source_license": "CC-BY-NC-ND-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "pcmg11552-5l-ph8-do20",
+      "name": "PCMG11552 5-L reactor at initial pH 8, 300 rpm and 20% DO",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed first scale-up trial in a Sartorius Biostat B 5-L stirred-tank reactor with 2.5 L working volume. The source explicitly applies initial pH 8, 300 rpm and 20% DO and reports the selected day-7 maximum. Subsequent 30%/40%-DO and 400/500-rpm arms are separate. The selected scale-up passage does not independently restate temperature, gas flow, absolute inoculum or a continuous pH-control trajectory.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Source equipment-size designation of the Sartorius stirred-tank bioreactor, distinct from its explicit working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1111/1751-7915.70414",
+                "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+                "claim": "Scale-up uses a Sartorius Biostat B 5-L stirred-tank bioreactor with an explicitly stated 2.5-L working volume. The equipment scale and working culture volume are distinct reported quantities; no separate inoculum, initial-medium or final-broth amount is computed.",
+                "locator": "PeAfpA Production, second paragraph (mbt270414-sec-0006); Scale-Up Production of PeAfpA, first paragraph (mbt270414-sec-0013)",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "2.5",
+            "qualifier": "REPORTED",
+            "value": 2.5,
+            "unit": "L",
+            "basis": "Explicit working volume for the 5-L bioreactor, not a derived inoculum-plus-medium sum or a final-broth amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1111/1751-7915.70414",
+                "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+                "claim": "Scale-up uses a Sartorius Biostat B 5-L stirred-tank bioreactor with an explicitly stated 2.5-L working volume. The equipment scale and working culture volume are distinct reported quantities; no separate inoculum, initial-medium or final-broth amount is computed.",
+                "locator": "PeAfpA Production, second paragraph (mbt270414-sec-0006); Scale-Up Production of PeAfpA, first paragraph (mbt270414-sec-0013)",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source PcMM, initial pH 8, used for the first scale-up comparison. The later preferred 30%-DO operation is not imported into this condition.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.70414",
+            "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+            "claim": "PeAfpA production uses Penicillium chrysogenum Minimal Medium (PcMM), attributed to Sonderegger et al. (2016). The selected paired bioreactor cultures start at pH 8. The complete PcMM recipe is not restated in the retained paper; flask-specific pH-buffer quantities and transformation media are not silently imported into the reactor formulation.",
+            "locator": "Strains and Culture Media; PeAfpA Production, first and second paragraphs; Effect of Initial pH, first and second paragraphs; Scale-Up Production of PeAfpA, first paragraph",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.70414",
+            "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+            "claim": "The first scale-up trial explicitly applies the smaller-reactor conditions of initial pH 8, 300 rpm and 20% dissolved oxygen to the 5-L reactor. Later 400/500-rpm trials and 30/40%-DO trials are distinct arms. The apparatus has automatic temperature, pH and DO capabilities, but the selected scale-up passage does not separately restate a temperature set point, gas flow, absolute inoculum volume or continuous pH-8 control trajectory; those are not inherited as independently verified settings.",
+            "locator": "PeAfpA Production, second paragraph; Scale-Up Production of PeAfpA, first and second paragraphs (mbt270414-sec-0013)",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "The producer used for bioreactor optimisation and scale-up is the engineered Penicillium chrysogenum strain PCMG11552. Penicillium expansum is the source of the PeAfpA protein/gene, not the cultivated producer assigned to these outcomes. The later antibiotic-sensitive PCGR80312, PCSO12111 and PCSO12112 derivatives and the antifungal test strain P. digitatum CECT 20796 are separate identities. No marker-free status or inferred species remapping is assigned to PCMG11552.",
+          "locator": "Strains and Culture Media (mbt270414-sec-0004); Introduction, final paragraph; Results and Discussion opening paragraph; Generation of a Marker-Free P. chrysogenum PeAfpA Overproducing Strain (mbt270414-sec-0015)",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "Scale-up uses a Sartorius Biostat B 5-L stirred-tank bioreactor with an explicitly stated 2.5-L working volume. The equipment scale and working culture volume are distinct reported quantities; no separate inoculum, initial-medium or final-broth amount is computed.",
+          "locator": "PeAfpA Production, second paragraph (mbt270414-sec-0006); Scale-Up Production of PeAfpA, first paragraph (mbt270414-sec-0013)",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "The first scale-up trial explicitly applies the smaller-reactor conditions of initial pH 8, 300 rpm and 20% dissolved oxygen to the 5-L reactor. Later 400/500-rpm trials and 30/40%-DO trials are distinct arms. The apparatus has automatic temperature, pH and DO capabilities, but the selected scale-up passage does not separately restate a temperature set point, gas flow, absolute inoculum volume or continuous pH-8 control trajectory; those are not inherited as independently verified settings.",
+          "locator": "PeAfpA Production, second paragraph; Scale-Up Production of PeAfpA, first and second paragraphs (mbt270414-sec-0013)",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "For the first 5-L trial at initial pH 8, 300 rpm and 20% DO, PeAfpA appears from day 3 and reaches the reported maximum 19 ± 2 mg/L at day 7. The same paragraph explicitly describes this as lower than the 0.5-L result. Actual Figure 4 instead plots the later 30%-DO/300-rpm, 40%-DO/300-rpm and 30%-DO/400-rpm arms, so its individual trajectories are not used as graphical evidence for the selected 20%-DO number.",
+          "locator": "Scale-Up Production of PeAfpA, first paragraph (mbt270414-sec-0013); actual Figure 4 and caption (mbt270414-fig-0004)",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "PeAfpA is quantified directly in centrifuged culture supernatants by a competitive ELISA against PeAfpA standards, avoiding protein purification. One-mL production samples are centrifuged for 5 min at 11,000×g before supernatant quantification and SDS-PAGE. The calibration uses an immunochemical standard curve; this does not turn the actual culture observations into modeled culture outcomes. The reported mg/L is a protein concentration in the sampled supernatant, not purified recovered mass, total protein, biomass or an antifungal activity unit. No recovery correction or concentration conversion is performed.",
+          "locator": "Competitive ELISA for PeAfpA Detection and Quantification, both paragraphs (mbt270414-sec-0003); PeAfpA Production, second paragraph final sentences; Development of a Competitive ELISA for PeAfpA Quantification, first and third paragraphs (mbt270414-sec-0010)",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "Production Methods reports triplicate cultures for the 0.5-L stage and duplicate cultures for the 5-L stage. The selected prose literals contain ±11 and ±2, but the inspected production Methods, relevant Results and Figure 3 caption do not explicitly define these as SD or SE. The explicit mean-and-SD statement in Figure 1 belongs to immunoassay calibration and is not generalized to production cultures. Figure 4 states two independent replicates for its later, excluded scale-up treatments.",
+          "locator": "PeAfpA Production, second paragraph; Effect of Initial pH, second paragraph; Scale-Up Production of PeAfpA, first paragraph; Figure 1, Figure 3 and Figure 4 captions",
+          "source_license": "CC-BY-NC-ND-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "peafpa-0p5l-day7",
+      "condition_id": "pcmg11552-0p5l-ph8-do20",
+      "endpoint": "TITER",
+      "name": "PeAfpA concentration in culture supernatant",
+      "quantity": {
+        "reported_value": "61 ± 11",
+        "qualifier": "REPORTED",
+        "value": 61,
+        "unit": "mg/L",
+        "basis": "Source competitive-ELISA PeAfpA concentration in centrifuged culture supernatant. The source calls this yield but its reported basis is concentration per litre, not mass recovered, substrate yield or bioactivity.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.70414",
+            "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+            "claim": "At initial pH 8 in the 0.5-L bioreactor, the source reports a maximum PeAfpA concentration of 61 ± 11 mg/L, associated with the increase through day 7. Actual Figure 3b shows the pH-8 blue series with a day-7 maximum and visible capped uncertainty bars. Its caption does not define their statistic. The pH-5.8 comparator and the flask pH-8 value belong to separate conditions and are not substituted for this selected result.",
+            "locator": "Effect of Initial pH on PeAfpA Production, second paragraph (mbt270414-sec-0012); actual Figure 3b and caption",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.70414",
+            "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+            "claim": "PeAfpA is quantified directly in centrifuged culture supernatants by a competitive ELISA against PeAfpA standards, avoiding protein purification. One-mL production samples are centrifuged for 5 min at 11,000×g before supernatant quantification and SDS-PAGE. The calibration uses an immunochemical standard curve; this does not turn the actual culture observations into modeled culture outcomes. The reported mg/L is a protein concentration in the sampled supernatant, not purified recovered mass, total protein, biomass or an antifungal activity unit. No recovery correction or concentration conversion is performed.",
+            "locator": "Competitive ELISA for PeAfpA Detection and Quantification, both paragraphs (mbt270414-sec-0003); PeAfpA Production, second paragraph final sentences; Development of a Competitive ELISA for PeAfpA Quantification, first and third paragraphs (mbt270414-sec-0010)",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.70414",
+            "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+            "claim": "Production Methods reports triplicate cultures for the 0.5-L stage and duplicate cultures for the 5-L stage. The selected prose literals contain ±11 and ±2, but the inspected production Methods, relevant Results and Figure 3 caption do not explicitly define these as SD or SE. The explicit mean-and-SD statement in Figure 1 belongs to immunoassay calibration and is not generalized to production cultures. Figure 4 states two independent replicates for its later, excluded scale-up treatments.",
+            "locator": "PeAfpA Production, second paragraph; Effect of Initial pH, second paragraph; Scale-Up Production of PeAfpA, first paragraph; Figure 1, Figure 3 and Figure 4 captions",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Maximum associated with day 7 in the pH-8 small-reactor time course. Production cultures are triplicate. Actual Figure 3b has visible capped bars, but the relevant caption and prose do not define SD versus SE for the ±11 literal. No interval is digitized."
+    },
+    {
+      "measurement_id": "peafpa-5l-day7",
+      "condition_id": "pcmg11552-5l-ph8-do20",
+      "endpoint": "TITER",
+      "name": "PeAfpA concentration in culture supernatant",
+      "quantity": {
+        "reported_value": "19 ± 2",
+        "qualifier": "REPORTED",
+        "value": 19,
+        "unit": "mg/L",
+        "basis": "Source competitive-ELISA PeAfpA concentration in centrifuged culture supernatant from the selected 20%-DO scale-up trial. No purified-protein recovery, total-protein concentration or biological activity is substituted.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.70414",
+            "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+            "claim": "For the first 5-L trial at initial pH 8, 300 rpm and 20% DO, PeAfpA appears from day 3 and reaches the reported maximum 19 ± 2 mg/L at day 7. The same paragraph explicitly describes this as lower than the 0.5-L result. Actual Figure 4 instead plots the later 30%-DO/300-rpm, 40%-DO/300-rpm and 30%-DO/400-rpm arms, so its individual trajectories are not used as graphical evidence for the selected 20%-DO number.",
+            "locator": "Scale-Up Production of PeAfpA, first paragraph (mbt270414-sec-0013); actual Figure 4 and caption (mbt270414-fig-0004)",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.70414",
+            "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+            "claim": "PeAfpA is quantified directly in centrifuged culture supernatants by a competitive ELISA against PeAfpA standards, avoiding protein purification. One-mL production samples are centrifuged for 5 min at 11,000×g before supernatant quantification and SDS-PAGE. The calibration uses an immunochemical standard curve; this does not turn the actual culture observations into modeled culture outcomes. The reported mg/L is a protein concentration in the sampled supernatant, not purified recovered mass, total protein, biomass or an antifungal activity unit. No recovery correction or concentration conversion is performed.",
+            "locator": "Competitive ELISA for PeAfpA Detection and Quantification, both paragraphs (mbt270414-sec-0003); PeAfpA Production, second paragraph final sentences; Development of a Competitive ELISA for PeAfpA Quantification, first and third paragraphs (mbt270414-sec-0010)",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1111/1751-7915.70414",
+            "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+            "claim": "Production Methods reports triplicate cultures for the 0.5-L stage and duplicate cultures for the 5-L stage. The selected prose literals contain ±11 and ±2, but the inspected production Methods, relevant Results and Figure 3 caption do not explicitly define these as SD or SE. The explicit mean-and-SD statement in Figure 1 belongs to immunoassay calibration and is not generalized to production cultures. Figure 4 states two independent replicates for its later, excluded scale-up treatments.",
+            "locator": "PeAfpA Production, second paragraph; Effect of Initial pH, second paragraph; Scale-Up Production of PeAfpA, first paragraph; Figure 1, Figure 3 and Figure 4 captions",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Explicit day-7 maximum in the first 5-L trial at initial pH 8, 300 rpm and 20% DO. Production cultures are duplicate; the ±2 statistic is not defined in the inspected production passages. Figure 4 plots later oxygen/agitation arms and does not provide a graphical interval for this selected result."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "pcmg11552-day7-20do-scale-transfer",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "pcmg11552-0p5l-ph8-do20",
+        "pcmg11552-5l-ph8-do20"
+      ],
+      "measurement_ids": [
+        "peafpa-0p5l-day7",
+        "peafpa-5l-day7"
+      ],
+      "endpoint": "TITER",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The source explicitly applies initial pH 8, 300 rpm and 20% DO from the smaller bioreactor to the first 5-L trial and compares the PeAfpA day-7 concentrations. The producer and supernatant cELISA endpoint are the same. Triplicate versus duplicate cultures, equipment configuration and incompletely specified scale-up controls limit inference; no matched statistical test or isolated scale effect is asserted.",
+      "interpretation": "Retain the source-reported decrease from 61 ± 11 to 19 ± 2 mg/L under the selected settings. No fold change, new significance test, mass total, productivity or corrected uncertainty is calculated. Later 30%/40%-DO and agitation arms remain outside this pair.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "The source explicitly applies the optimised smaller-reactor pH 8, 300 rpm and 20% DO conditions to the 5-L bioreactor, reports 19 ± 2 mg/L at day 7, and compares this with the smaller-reactor result of 61 ± 11 mg/L. This supports an observed same-strain scale-transfer comparison with a source-reported difference. Different replication, reactor configuration and incompletely reported scale-up trajectories prevent an independent claim that scale alone caused the change or that an across-scale significance test was performed. No fold change is calculated here.",
+          "locator": "Effect of Initial pH, second paragraph; Scale-Up Production of PeAfpA, first paragraph; PeAfpA Production, second paragraph",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "At initial pH 8 in the 0.5-L bioreactor, the source reports a maximum PeAfpA concentration of 61 ± 11 mg/L, associated with the increase through day 7. Actual Figure 3b shows the pH-8 blue series with a day-7 maximum and visible capped uncertainty bars. Its caption does not define their statistic. The pH-5.8 comparator and the flask pH-8 value belong to separate conditions and are not substituted for this selected result.",
+          "locator": "Effect of Initial pH on PeAfpA Production, second paragraph (mbt270414-sec-0012); actual Figure 3b and caption",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "For the first 5-L trial at initial pH 8, 300 rpm and 20% DO, PeAfpA appears from day 3 and reaches the reported maximum 19 ± 2 mg/L at day 7. The same paragraph explicitly describes this as lower than the 0.5-L result. Actual Figure 4 instead plots the later 30%-DO/300-rpm, 40%-DO/300-rpm and 30%-DO/400-rpm arms, so its individual trajectories are not used as graphical evidence for the selected 20%-DO number.",
+          "locator": "Scale-Up Production of PeAfpA, first paragraph (mbt270414-sec-0013); actual Figure 4 and caption (mbt270414-fig-0004)",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "PeAfpA is quantified directly in centrifuged culture supernatants by a competitive ELISA against PeAfpA standards, avoiding protein purification. One-mL production samples are centrifuged for 5 min at 11,000×g before supernatant quantification and SDS-PAGE. The calibration uses an immunochemical standard curve; this does not turn the actual culture observations into modeled culture outcomes. The reported mg/L is a protein concentration in the sampled supernatant, not purified recovered mass, total protein, biomass or an antifungal activity unit. No recovery correction or concentration conversion is performed.",
+          "locator": "Competitive ELISA for PeAfpA Detection and Quantification, both paragraphs (mbt270414-sec-0003); PeAfpA Production, second paragraph final sentences; Development of a Competitive ELISA for PeAfpA Quantification, first and third paragraphs (mbt270414-sec-0010)",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "Production Methods reports triplicate cultures for the 0.5-L stage and duplicate cultures for the 5-L stage. The selected prose literals contain ±11 and ±2, but the inspected production Methods, relevant Results and Figure 3 caption do not explicitly define these as SD or SE. The explicit mean-and-SD statement in Figure 1 belongs to immunoassay calibration and is not generalized to production cultures. Figure 4 states two independent replicates for its later, excluded scale-up treatments.",
+          "locator": "PeAfpA Production, second paragraph; Effect of Initial pH, second paragraph; Scale-Up Production of PeAfpA, first paragraph; Figure 1, Figure 3 and Figure 4 captions",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1111/1751-7915.70414",
+          "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+          "claim": "The later 5-L optimisation reports different outcomes at 400 or 500 rpm and at 30% or 40% DO, and identifies pH 8, 300 rpm and 30% DO as its preferred scale-up conditions. These are excluded from the selected 20%-DO pair. The later marker-free derivative comparison is conducted in Erlenmeyer flasks and does not establish that those derivatives produced the selected bioreactor titers. Native-producer P. expansum, historical flask yields, heat-treated supernatants, antifungal tests and economic or regulatory claims are also outside this record.",
+          "locator": "Scale-Up Production of PeAfpA, first and second paragraphs; Generation of a Marker-Free P. chrysogenum PeAfpA Overproducing Strain, final paragraph; Figure 6 caption; Introduction; Antifungal Activity of Cell-Free Culture Supernatants",
+          "source_license": "CC-BY-NC-ND-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The producer is P. chrysogenum PCMG11552; P. expansum is the PeAfpA donor species. Marker-free PCSO12112 and other derivatives are later strains studied separately and are not assigned these reactor results. No external taxonomy remapping or regulatory status is inferred.",
+    "The 0.5-L and 5-L values are equipment-size designations, represented as nominal vessel volumes separately from explicit 250-mL and 2.5-L working volumes. The latter are not converted or summed with inoculum; initial-medium, absolute inoculum and final-broth quantities remain unresolved.",
+    "The smaller pH-8 working-volume assignment is supported jointly by its link to the previously optimised pre-inoculum configuration, Table 2 and the graphical abstract. The independently tested 400-mL working-volume condition is not substituted.",
+    "Initial pH 8 is not a claim of continuously clamped pH 8. Initial optimisation is described as batch without pH control, despite apparatus pH-control capability. The larger selected trial does not separately restate temperature, gas-flow policy, absolute inoculum volume or continuous control trajectories.",
+    "The selected concentrations are immunochemical observations in centrifuged supernatants. They are not purified recoveries, biological activity measurements, total protein, biomass or modeled culture outcomes. Calibration-curve fitting is an analytical step, not a modeled reference fermentation.",
+    "The ±11 and ±2 literals are preserved without assigning SD or SE. Small cultures are triplicate and large cultures duplicate, but the inspected production passages do not specify the statistic or establish an across-scale significance test. The Figure 1 mean/SD definition is specific to immunoassay calibration.",
+    "Actual Figure 3b shows the selected small-reactor pH-8 day-7 maximum with visible uncertainty bars. Actual Figure 4 contains independent trajectories for later oxygen/agitation combinations, not the selected 20%-DO large-reactor value; no selected large-reactor uncertainty is digitized from it.",
+    "The 30%-DO, 40%-DO, 400-rpm and 500-rpm scale-up results are separate arms. The source preferred 5-L condition is 30% DO, so this selected same-settings 20%-DO pair is not presented as the final optimised larger process.",
+    "Historical flask values, current pH-varied flask cultures, other pH-5.8 small-reactor trials, source fold descriptions, heat-treated supernatant results, marker-free derivative experiments, antifungal tests, mechanisms and economic/regulatory claims are excluded.",
+    "The complete PcMM formulation is referenced to prior work and is not reconstructed. No unverified PISCES mapping or process-equivalence claim is supplied. Article-specific CC BY-NC-ND 4.0 attribution is retained."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.70414",
+      "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+      "claim": "The producer used for bioreactor optimisation and scale-up is the engineered Penicillium chrysogenum strain PCMG11552. Penicillium expansum is the source of the PeAfpA protein/gene, not the cultivated producer assigned to these outcomes. The later antibiotic-sensitive PCGR80312, PCSO12111 and PCSO12112 derivatives and the antifungal test strain P. digitatum CECT 20796 are separate identities. No marker-free status or inferred species remapping is assigned to PCMG11552.",
+      "locator": "Strains and Culture Media (mbt270414-sec-0004); Introduction, final paragraph; Results and Discussion opening paragraph; Generation of a Marker-Free P. chrysogenum PeAfpA Overproducing Strain (mbt270414-sec-0015)",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.70414",
+      "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+      "claim": "The optimisation apparatus is an Applikon MiniBio 0.5-L bioreactor. Table 2 separates the bioreactor size from working volume, and its pre-inoculum row uses 250 mL working volume. The pH-8 experiment is linked in Results to the previously optimised conditions; the actual graphical abstract also explicitly labels the pH-8 0.5-L stage with 250 mL. The separately tested 400-mL working-volume arm is not assigned to this selected pH-8 condition.",
+      "locator": "PeAfpA Production, second paragraph (mbt270414-sec-0006); Table 2 pre-inoculum row; Effect of Initial pH on PeAfpA Production, second paragraph (mbt270414-sec-0012); actual graphical abstract, 0.5-L stage",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.70414",
+      "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+      "claim": "Scale-up uses a Sartorius Biostat B 5-L stirred-tank bioreactor with an explicitly stated 2.5-L working volume. The equipment scale and working culture volume are distinct reported quantities; no separate inoculum, initial-medium or final-broth amount is computed.",
+      "locator": "PeAfpA Production, second paragraph (mbt270414-sec-0006); Scale-Up Production of PeAfpA, first paragraph (mbt270414-sec-0013)",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.70414",
+      "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+      "claim": "The selected small reactor uses PcMM at initial pH 8 and the previously optimised settings of 300 rpm and 20% dissolved oxygen. Small-reactor Methods specifies 25°C and an 800-mL/min air-flow cascade when DO falls below the set point, and tests a 48-h PcMM preculture at 10% v/v. The selected pre-inoculum row and graphical abstract identify that inoculation mode. The initial optimisation batch was operated without pH control; equipment capability for pH control is not evidence of continuously holding the selected pH-8 culture at pH 8.",
+      "locator": "PeAfpA Production, second paragraph; Table 2 pre-inoculum row and starred footnote; Optimisation of Bioreactor Culture Conditions, first and second paragraphs (mbt270414-sec-0011); Effect of Initial pH, second paragraph; graphical abstract",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.70414",
+      "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+      "claim": "The first scale-up trial explicitly applies the smaller-reactor conditions of initial pH 8, 300 rpm and 20% dissolved oxygen to the 5-L reactor. Later 400/500-rpm trials and 30/40%-DO trials are distinct arms. The apparatus has automatic temperature, pH and DO capabilities, but the selected scale-up passage does not separately restate a temperature set point, gas flow, absolute inoculum volume or continuous pH-8 control trajectory; those are not inherited as independently verified settings.",
+      "locator": "PeAfpA Production, second paragraph; Scale-Up Production of PeAfpA, first and second paragraphs (mbt270414-sec-0013)",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.70414",
+      "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+      "claim": "PeAfpA production uses Penicillium chrysogenum Minimal Medium (PcMM), attributed to Sonderegger et al. (2016). The selected paired bioreactor cultures start at pH 8. The complete PcMM recipe is not restated in the retained paper; flask-specific pH-buffer quantities and transformation media are not silently imported into the reactor formulation.",
+      "locator": "Strains and Culture Media; PeAfpA Production, first and second paragraphs; Effect of Initial pH, first and second paragraphs; Scale-Up Production of PeAfpA, first paragraph",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.70414",
+      "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+      "claim": "PeAfpA is quantified directly in centrifuged culture supernatants by a competitive ELISA against PeAfpA standards, avoiding protein purification. One-mL production samples are centrifuged for 5 min at 11,000×g before supernatant quantification and SDS-PAGE. The calibration uses an immunochemical standard curve; this does not turn the actual culture observations into modeled culture outcomes. The reported mg/L is a protein concentration in the sampled supernatant, not purified recovered mass, total protein, biomass or an antifungal activity unit. No recovery correction or concentration conversion is performed.",
+      "locator": "Competitive ELISA for PeAfpA Detection and Quantification, both paragraphs (mbt270414-sec-0003); PeAfpA Production, second paragraph final sentences; Development of a Competitive ELISA for PeAfpA Quantification, first and third paragraphs (mbt270414-sec-0010)",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.70414",
+      "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+      "claim": "At initial pH 8 in the 0.5-L bioreactor, the source reports a maximum PeAfpA concentration of 61 ± 11 mg/L, associated with the increase through day 7. Actual Figure 3b shows the pH-8 blue series with a day-7 maximum and visible capped uncertainty bars. Its caption does not define their statistic. The pH-5.8 comparator and the flask pH-8 value belong to separate conditions and are not substituted for this selected result.",
+      "locator": "Effect of Initial pH on PeAfpA Production, second paragraph (mbt270414-sec-0012); actual Figure 3b and caption",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.70414",
+      "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+      "claim": "For the first 5-L trial at initial pH 8, 300 rpm and 20% DO, PeAfpA appears from day 3 and reaches the reported maximum 19 ± 2 mg/L at day 7. The same paragraph explicitly describes this as lower than the 0.5-L result. Actual Figure 4 instead plots the later 30%-DO/300-rpm, 40%-DO/300-rpm and 30%-DO/400-rpm arms, so its individual trajectories are not used as graphical evidence for the selected 20%-DO number.",
+      "locator": "Scale-Up Production of PeAfpA, first paragraph (mbt270414-sec-0013); actual Figure 4 and caption (mbt270414-fig-0004)",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.70414",
+      "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+      "claim": "Production Methods reports triplicate cultures for the 0.5-L stage and duplicate cultures for the 5-L stage. The selected prose literals contain ±11 and ±2, but the inspected production Methods, relevant Results and Figure 3 caption do not explicitly define these as SD or SE. The explicit mean-and-SD statement in Figure 1 belongs to immunoassay calibration and is not generalized to production cultures. Figure 4 states two independent replicates for its later, excluded scale-up treatments.",
+      "locator": "PeAfpA Production, second paragraph; Effect of Initial pH, second paragraph; Scale-Up Production of PeAfpA, first paragraph; Figure 1, Figure 3 and Figure 4 captions",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.70414",
+      "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+      "claim": "The source explicitly applies the optimised smaller-reactor pH 8, 300 rpm and 20% DO conditions to the 5-L bioreactor, reports 19 ± 2 mg/L at day 7, and compares this with the smaller-reactor result of 61 ± 11 mg/L. This supports an observed same-strain scale-transfer comparison with a source-reported difference. Different replication, reactor configuration and incompletely reported scale-up trajectories prevent an independent claim that scale alone caused the change or that an across-scale significance test was performed. No fold change is calculated here.",
+      "locator": "Effect of Initial pH, second paragraph; Scale-Up Production of PeAfpA, first paragraph; PeAfpA Production, second paragraph",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1111/1751-7915.70414",
+      "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+      "claim": "The later 5-L optimisation reports different outcomes at 400 or 500 rpm and at 30% or 40% DO, and identifies pH 8, 300 rpm and 30% DO as its preferred scale-up conditions. These are excluded from the selected 20%-DO pair. The later marker-free derivative comparison is conducted in Erlenmeyer flasks and does not establish that those derivatives produced the selected bioreactor titers. Native-producer P. expansum, historical flask yields, heat-treated supernatants, antifungal tests and economic or regulatory claims are also outside this record.",
+      "locator": "Scale-Up Production of PeAfpA, first and second paragraphs; Generation of a Marker-Free P. chrysogenum PeAfpA Overproducing Strain, final paragraph; Figure 6 caption; Introduction; Antifungal Activity of Cell-Free Culture Supernatants",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13370106/",
+      "title": "de Ovalle et al. (2026). Optimisation and Scale-Up of the Heterologous Production of the Antifungal Protein PeAfpA From Penicillium expansum in Stirred-Tank Bioreactors",
+      "claim": "Article-specific permissions credit The Author(s), 2026, and explicitly link Creative Commons Attribution-NonCommercial-NoDerivatives 4.0. This licence is not CC BY 4.0. The record retains factual quantities, attribution and evidence paraphrases; no source snapshot or adapted figure is included.",
+      "locator": "Article permissions, PMC13370106.1 XML front/article-meta/permissions",
+      "source_license": "CC-BY-NC-ND-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "pcmg11552-0p5l-ph8-do20",
+      "reason": "Separate initial-medium, absolute inoculum and final-broth amounts are not established from the stated working volume and preculture percentage; no conversions or sums are performed."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "pcmg11552-5l-ph8-do20",
+      "reason": "Separate initial-medium, absolute inoculum and final-broth volumes are not supplied for the selected trial; the explicit 2.5-L working volume is retained alone."
+    },
+    {
+      "scope": "media",
+      "reason": "Complete PcMM recipe is attributed to an earlier publication and not restated here. Exact selected scale-up temperature, gas-flow and control trajectories are incompletely specified."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The production ± statistic is undefined in the inspected relevant passages, and Figure 4 does not plot the selected 20%-DO large-reactor trial. No assay recovery or raw-run error calculation is reconstructed."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source explicitly compares the selected settings and day-7 observations, but differing replication and incompletely specified scale-up operation prevent matched statistical or causal scale-only inference."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource was established for this source and selected strain."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T11:12:51Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate PCMG11552 PeAfpA reactor scale transfer",
+      "history_file": "history/records/penicillium-chrysogenum-pcmg11552-peafpa-scale-transfer/2026-12-13T111251Z-codex-discover-yeast-fungal-350d7f.yaml"
+    }
+  ]
+}

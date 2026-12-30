@@ -1,0 +1,669 @@
+{
+  "id": "ScaleupMech:saccharomyces-paradoxus-sp3-vtt-c16968-alcohol-scale-context",
+  "name": "Saccharomyces paradoxus Sp3 (VTT C-16968) alcohol fermentation scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Four observed Sp3 fermentation contexts retain five source-reported volume observations and four measured alcohol-by-volume results: a flask screen, two distinct 2 l conditions and 40 l green beer. Different wort strengths, temperatures, yeast conditioning and sampling clocks remain explicit. No direct cross-scale ABV comparison is asserted.",
+  "organism": {
+    "reported_name": "Saccharomyces paradoxus",
+    "strain_label": "Sp3",
+    "strain_identifier": "VTT C-16968",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+        "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+        "claim": "Table 1 identifies the wild Saccharomyces paradoxus isolate Sp3 as VTT C-16968, isolated on 17.5.2016 at Oittaa, Espoo. The sampling Methods describe oak-bark isolates. This is the source-reported identity, without a fresh collection-record or sequence verification. The S. paradoxus type strain VTT C-09850 and brewing references A15 and A62 are distinct strains and are not assigned to Sp3.",
+        "locator": "Materials and methods, Sampling and actual Table 1, p. 2284; Strains, p. 2285; Results, Isolations, p. 2287",
+        "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Oak-bark isolate Sp3 was screened in wort and selected for successive larger fermentation contexts. Alcohol-by-volume observations are retained separately from aroma compounds, reference strains, the 8 l G0 propagation, later pre-conditioning experiments and diluted bottled product. The source follows a cultivation sequence but does not establish a matched cross-scale ABV contrast.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+        "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+        "claim": "Table 1 identifies the wild Saccharomyces paradoxus isolate Sp3 as VTT C-16968, isolated on 17.5.2016 at Oittaa, Espoo. The sampling Methods describe oak-bark isolates. This is the source-reported identity, without a fresh collection-record or sequence verification. The S. paradoxus type strain VTT C-09850 and brewing references A15 and A62 are distinct strains and are not assigned to Sp3.",
+        "locator": "Materials and methods, Sampling and actual Table 1, p. 2284; Strains, p. 2285; Results, Isolations, p. 2287",
+        "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+      },
+      {
+        "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+        "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+        "claim": "The wort was produced in the VTT pilot brewery from pilsner malt and Magnum hops, with an initial strength of 15 °P and target IBU 50. Dilution with sterile de-aerated water supplied lower-strength wort when needed. Wort was aerated to 10 ppm oxygen before the 2 l and 40 l fermentations; the passage does not assign this oxygenation to the flask cultures. The 2 l arms differ in both wort strength and temperature. A common wort preparation description does not establish a single shared batch or matched realized oxygen transfer.",
+        "locator": "Materials and methods, Wort preparation and Fermentations, p. 2285",
+        "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+      },
+      {
+        "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+        "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+        "claim": "The source follows Sp3 from the flask screen through two 2 l conditions and a selected 40 l trial. The Discussion explicitly addresses a cross-scale decrease in higher alcohols and increase in esters, whose highest levels occurred at the intermediate scale. Those aroma classes are not the retained alcohol-by-volume endpoint. No explicit matched cross-scale ABV test or comparability statement for the four selected ABV observations is established. They remain SCALE_CONTEXT with no cross-scale comparison object, new ratio, significance claim or volume-only effect.",
+        "locator": "Discussion, p. 2295, paragraph beginning Scaling-up fermentation volume; Results and actual Tables 2, 3 and 5, pp. 2288, 2291 and 2293; Materials and methods, Fermentations, p. 2285",
+        "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+      },
+      {
+        "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+        "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+        "claim": "The selected 40 l cultures used 15 °P wort at 15 °C in sterile stainless-steel cylindroconical vessels. This is a reported fermentation-scale designation without a separately specified working fill or nominal vessel capacity. A preceding 8 l generation-0 culture supplied yeast after 7 days for repitching at 1×10^7 viable cells ml−1; that propagation stage is not the retained 40 l product culture. Green beer was subsequently matured, stabilized, filtered and diluted to 4.5% ABV for bottling. The bottled product is a distinct processed sample, not the retained green-beer endpoint.",
+        "locator": "Materials and methods, Fermentations, third and fourth paragraphs, p. 2285; Results, 40 l fermentations, pp. 2289–2291; actual Table 5, p. 2293, and Figure 5, p. 2292",
+        "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "sp3-flask-100ml",
+      "name": "Sp3 flask culture in 100 ml wort",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Small-scale 15 °P wort fermentation at 20 °C; the selected endpoint is Sp3 at 498 h, not the maximum duration of all screened strains.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "ml",
+            "basis": "Capacity of the Erlenmeyer flask; distinct from its wort charge.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+                "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+                "claim": "The small-scale cultures used 100 ml of 15 °P wort in 250-ml Erlenmeyer flasks at 20 °C with airlocks and shaking at 80 rpm. Yeast was first propagated aerobically in YPD for 48 h; the fermentation pitching rate was 1×10^7 viable cells ml−1. The wort amount and nominal vessel capacity have distinct roles. An absolute inoculum volume and total culture fill are not reported and are not derived from cell concentrations. CO2 mass loss was monitored at intervals of 1 to 3 days and the stop time depended on strain.",
+                "locator": "Materials and methods, Fermentations, first paragraph, p. 2285; Results, Small-scale fermentations, p. 2287; actual Figure 1 and caption",
+                "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "ml",
+            "basis": "Reported wort amount for the flask fermentation; total fill after inoculation is not calculated.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+                "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+                "claim": "The small-scale cultures used 100 ml of 15 °P wort in 250-ml Erlenmeyer flasks at 20 °C with airlocks and shaking at 80 rpm. Yeast was first propagated aerobically in YPD for 48 h; the fermentation pitching rate was 1×10^7 viable cells ml−1. The wort amount and nominal vessel capacity have distinct roles. An absolute inoculum volume and total culture fill are not reported and are not derived from cell concentrations. CO2 mass loss was monitored at intervals of 1 to 3 days and the stop time depended on strain.",
+                "locator": "Materials and methods, Fermentations, first paragraph, p. 2285; Results, Small-scale fermentations, p. 2287; actual Figure 1 and caption",
+                "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "15 °P all-malt wort from the stated pilsner-malt/Magnum-hop preparation. Upstream YPD propagation is separate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "The wort was produced in the VTT pilot brewery from pilsner malt and Magnum hops, with an initial strength of 15 °P and target IBU 50. Dilution with sterile de-aerated water supplied lower-strength wort when needed. Wort was aerated to 10 ppm oxygen before the 2 l and 40 l fermentations; the passage does not assign this oxygenation to the flask cultures. The 2 l arms differ in both wort strength and temperature. A common wort preparation description does not establish a single shared batch or matched realized oxygen transfer.",
+            "locator": "Materials and methods, Wort preparation and Fermentations, p. 2285",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "The small-scale cultures used 100 ml of 15 °P wort in 250-ml Erlenmeyer flasks at 20 °C with airlocks and shaking at 80 rpm. Yeast was first propagated aerobically in YPD for 48 h; the fermentation pitching rate was 1×10^7 viable cells ml−1. The wort amount and nominal vessel capacity have distinct roles. An absolute inoculum volume and total culture fill are not reported and are not derived from cell concentrations. CO2 mass loss was monitored at intervals of 1 to 3 days and the stop time depended on strain.",
+            "locator": "Materials and methods, Fermentations, first paragraph, p. 2285; Results, Small-scale fermentations, p. 2287; actual Figure 1 and caption",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "Table 1 identifies the wild Saccharomyces paradoxus isolate Sp3 as VTT C-16968, isolated on 17.5.2016 at Oittaa, Espoo. The sampling Methods describe oak-bark isolates. This is the source-reported identity, without a fresh collection-record or sequence verification. The S. paradoxus type strain VTT C-09850 and brewing references A15 and A62 are distinct strains and are not assigned to Sp3.",
+          "locator": "Materials and methods, Sampling and actual Table 1, p. 2284; Strains, p. 2285; Results, Isolations, p. 2287",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "The small-scale cultures used 100 ml of 15 °P wort in 250-ml Erlenmeyer flasks at 20 °C with airlocks and shaking at 80 rpm. Yeast was first propagated aerobically in YPD for 48 h; the fermentation pitching rate was 1×10^7 viable cells ml−1. The wort amount and nominal vessel capacity have distinct roles. An absolute inoculum volume and total culture fill are not reported and are not derived from cell concentrations. CO2 mass loss was monitored at intervals of 1 to 3 days and the stop time depended on strain.",
+          "locator": "Materials and methods, Fermentations, first paragraph, p. 2285; Results, Small-scale fermentations, p. 2287; actual Figure 1 and caption",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "The wort was produced in the VTT pilot brewery from pilsner malt and Magnum hops, with an initial strength of 15 °P and target IBU 50. Dilution with sterile de-aerated water supplied lower-strength wort when needed. Wort was aerated to 10 ppm oxygen before the 2 l and 40 l fermentations; the passage does not assign this oxygenation to the flask cultures. The 2 l arms differ in both wort strength and temperature. A common wort preparation description does not establish a single shared batch or matched realized oxygen transfer.",
+          "locator": "Materials and methods, Wort preparation and Fermentations, p. 2285",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "Alcohol level (% v/v) was measured in centrifuged and manually degassed wort/fermentation samples using an Anton Paar DMA 5000 M density meter with Alcolyzer Beer ME and pH ME modules. The retained alcohol-by-volume observations are empirical concentration measurements on the source volume-fraction basis, not mass yield, productivity or a newly converted ethanol titer. The separate HPLC sugar assay, aroma HS-GC-FID assay and VDK method do not define these ABV values.",
+          "locator": "Materials and methods, Wort and beer analyses, pp. 2285–2286; actual Tables 2, 3 and 5, pp. 2288, 2291 and 2293",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "In Table 2 the Sp3 column reports alcohol by volume 5.9 ± 0.0% and fermentation time 498 h for the 100-ml, 15 °P, 20 °C trial. The caption defines means of two independent replicates with the range included, not standard deviations. Its superscript letters and ANOVA/Tukey test compare strains within a table row and are not cross-scale tests. Results likewise say Sp3 was stopped at 498 h after no considerable mass loss beyond 420 h; the longer 617 h period belongs to other wild isolates.",
+          "locator": "Actual Table 2, Alcohol by volume (%) and Fermentation time (h) rows, Sp3 column and caption, p. 2288; Results, Small-scale fermentations, p. 2287; actual Figure 1 and caption",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        }
+      ]
+    },
+    {
+      "condition_id": "sp3-2l-15c",
+      "name": "Sp3 2 l fermentation at 15 °C",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed 2 l-scale stainless-steel cylindroconical fermentation in 15 °P wort at 15 °C; endpoint at 645 h.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2,
+            "unit": "l",
+            "basis": "Reported fermentation scale; source does not separately distinguish vessel capacity, working fill or final broth.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+                "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+                "claim": "The two selected observed 2 l cultures used sterile stainless-steel cylindroconical vessels: 15 °P wort at 15 °C and 12 °P wort at 20 °C. The 2 l scale designation does not separately identify nominal capacity, working fill or final broth volume. Yeast from the end of the small-scale fermentations was transferred to YPM and propagated aerobically for 48 h before pitching at 1×10^7 viable cells ml−1. Samples were collected aseptically during fermentation. Propagation shaking does not establish a production-vessel agitation rate.",
+                "locator": "Materials and methods, Fermentations, second paragraph, p. 2285; Results, 2-l-Scale fermentations, p. 2288; actual Figure 3, p. 2290",
+                "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "15 °P all-malt wort, aerated to the stated 10 ppm oxygen before fermentation. Yeast was conditioned through the prior flask fermentation and separate YPM propagation.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "The wort was produced in the VTT pilot brewery from pilsner malt and Magnum hops, with an initial strength of 15 °P and target IBU 50. Dilution with sterile de-aerated water supplied lower-strength wort when needed. Wort was aerated to 10 ppm oxygen before the 2 l and 40 l fermentations; the passage does not assign this oxygenation to the flask cultures. The 2 l arms differ in both wort strength and temperature. A common wort preparation description does not establish a single shared batch or matched realized oxygen transfer.",
+            "locator": "Materials and methods, Wort preparation and Fermentations, p. 2285",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "The two selected observed 2 l cultures used sterile stainless-steel cylindroconical vessels: 15 °P wort at 15 °C and 12 °P wort at 20 °C. The 2 l scale designation does not separately identify nominal capacity, working fill or final broth volume. Yeast from the end of the small-scale fermentations was transferred to YPM and propagated aerobically for 48 h before pitching at 1×10^7 viable cells ml−1. Samples were collected aseptically during fermentation. Propagation shaking does not establish a production-vessel agitation rate.",
+            "locator": "Materials and methods, Fermentations, second paragraph, p. 2285; Results, 2-l-Scale fermentations, p. 2288; actual Figure 3, p. 2290",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "Table 1 identifies the wild Saccharomyces paradoxus isolate Sp3 as VTT C-16968, isolated on 17.5.2016 at Oittaa, Espoo. The sampling Methods describe oak-bark isolates. This is the source-reported identity, without a fresh collection-record or sequence verification. The S. paradoxus type strain VTT C-09850 and brewing references A15 and A62 are distinct strains and are not assigned to Sp3.",
+          "locator": "Materials and methods, Sampling and actual Table 1, p. 2284; Strains, p. 2285; Results, Isolations, p. 2287",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "The two selected observed 2 l cultures used sterile stainless-steel cylindroconical vessels: 15 °P wort at 15 °C and 12 °P wort at 20 °C. The 2 l scale designation does not separately identify nominal capacity, working fill or final broth volume. Yeast from the end of the small-scale fermentations was transferred to YPM and propagated aerobically for 48 h before pitching at 1×10^7 viable cells ml−1. Samples were collected aseptically during fermentation. Propagation shaking does not establish a production-vessel agitation rate.",
+          "locator": "Materials and methods, Fermentations, second paragraph, p. 2285; Results, 2-l-Scale fermentations, p. 2288; actual Figure 3, p. 2290",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "The wort was produced in the VTT pilot brewery from pilsner malt and Magnum hops, with an initial strength of 15 °P and target IBU 50. Dilution with sterile de-aerated water supplied lower-strength wort when needed. Wort was aerated to 10 ppm oxygen before the 2 l and 40 l fermentations; the passage does not assign this oxygenation to the flask cultures. The 2 l arms differ in both wort strength and temperature. A common wort preparation description does not establish a single shared batch or matched realized oxygen transfer.",
+          "locator": "Materials and methods, Wort preparation and Fermentations, p. 2285",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "Alcohol level (% v/v) was measured in centrifuged and manually degassed wort/fermentation samples using an Anton Paar DMA 5000 M density meter with Alcolyzer Beer ME and pH ME modules. The retained alcohol-by-volume observations are empirical concentration measurements on the source volume-fraction basis, not mass yield, productivity or a newly converted ethanol titer. The separate HPLC sugar assay, aroma HS-GC-FID assay and VDK method do not define these ABV values.",
+          "locator": "Materials and methods, Wort and beer analyses, pp. 2285–2286; actual Tables 2, 3 and 5, pp. 2288, 2291 and 2293",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "In the upper portion of Table 3, Sp3 fermented at 2 l scale in 15 °P wort at 15 °C and is assigned alcohol by volume 5.7 ± 0.2% and fermentation time 645 h. The table defines means and ranges from two independent replicate fermentations. Figure 3a shows the corresponding Sp3 trajectory; the longest time for another strain is not assigned to Sp3. Row-wise statistical letters compare strains in the stated condition, not these scale contexts.",
+          "locator": "Actual Table 3, upper 15 °C/15 °P section, Sp3 Alcohol by volume (%) and Fermentation time (h) rows and caption, p. 2291; Results, p. 2288; actual Figure 3a and caption, p. 2290",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        }
+      ]
+    },
+    {
+      "condition_id": "sp3-2l-20c",
+      "name": "Sp3 2 l fermentation at 20 °C",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed 2 l-scale stainless-steel cylindroconical fermentation in 12 °P wort at 20 °C; endpoint at 359 h. The relevant ABV prose/table conflict remains explicit.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2,
+            "unit": "l",
+            "basis": "Reported fermentation scale; source does not separately distinguish vessel capacity, working fill or final broth.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+                "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+                "claim": "The two selected observed 2 l cultures used sterile stainless-steel cylindroconical vessels: 15 °P wort at 15 °C and 12 °P wort at 20 °C. The 2 l scale designation does not separately identify nominal capacity, working fill or final broth volume. Yeast from the end of the small-scale fermentations was transferred to YPM and propagated aerobically for 48 h before pitching at 1×10^7 viable cells ml−1. Samples were collected aseptically during fermentation. Propagation shaking does not establish a production-vessel agitation rate.",
+                "locator": "Materials and methods, Fermentations, second paragraph, p. 2285; Results, 2-l-Scale fermentations, p. 2288; actual Figure 3, p. 2290",
+                "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "12 °P wort diluted from the reported all-malt preparation, aerated to the stated 10 ppm oxygen before fermentation. Separate YPM propagation precedes pitching.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "The wort was produced in the VTT pilot brewery from pilsner malt and Magnum hops, with an initial strength of 15 °P and target IBU 50. Dilution with sterile de-aerated water supplied lower-strength wort when needed. Wort was aerated to 10 ppm oxygen before the 2 l and 40 l fermentations; the passage does not assign this oxygenation to the flask cultures. The 2 l arms differ in both wort strength and temperature. A common wort preparation description does not establish a single shared batch or matched realized oxygen transfer.",
+            "locator": "Materials and methods, Wort preparation and Fermentations, p. 2285",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "The two selected observed 2 l cultures used sterile stainless-steel cylindroconical vessels: 15 °P wort at 15 °C and 12 °P wort at 20 °C. The 2 l scale designation does not separately identify nominal capacity, working fill or final broth volume. Yeast from the end of the small-scale fermentations was transferred to YPM and propagated aerobically for 48 h before pitching at 1×10^7 viable cells ml−1. Samples were collected aseptically during fermentation. Propagation shaking does not establish a production-vessel agitation rate.",
+            "locator": "Materials and methods, Fermentations, second paragraph, p. 2285; Results, 2-l-Scale fermentations, p. 2288; actual Figure 3, p. 2290",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "Table 1 identifies the wild Saccharomyces paradoxus isolate Sp3 as VTT C-16968, isolated on 17.5.2016 at Oittaa, Espoo. The sampling Methods describe oak-bark isolates. This is the source-reported identity, without a fresh collection-record or sequence verification. The S. paradoxus type strain VTT C-09850 and brewing references A15 and A62 are distinct strains and are not assigned to Sp3.",
+          "locator": "Materials and methods, Sampling and actual Table 1, p. 2284; Strains, p. 2285; Results, Isolations, p. 2287",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "The two selected observed 2 l cultures used sterile stainless-steel cylindroconical vessels: 15 °P wort at 15 °C and 12 °P wort at 20 °C. The 2 l scale designation does not separately identify nominal capacity, working fill or final broth volume. Yeast from the end of the small-scale fermentations was transferred to YPM and propagated aerobically for 48 h before pitching at 1×10^7 viable cells ml−1. Samples were collected aseptically during fermentation. Propagation shaking does not establish a production-vessel agitation rate.",
+          "locator": "Materials and methods, Fermentations, second paragraph, p. 2285; Results, 2-l-Scale fermentations, p. 2288; actual Figure 3, p. 2290",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "The wort was produced in the VTT pilot brewery from pilsner malt and Magnum hops, with an initial strength of 15 °P and target IBU 50. Dilution with sterile de-aerated water supplied lower-strength wort when needed. Wort was aerated to 10 ppm oxygen before the 2 l and 40 l fermentations; the passage does not assign this oxygenation to the flask cultures. The 2 l arms differ in both wort strength and temperature. A common wort preparation description does not establish a single shared batch or matched realized oxygen transfer.",
+          "locator": "Materials and methods, Wort preparation and Fermentations, p. 2285",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "Alcohol level (% v/v) was measured in centrifuged and manually degassed wort/fermentation samples using an Anton Paar DMA 5000 M density meter with Alcolyzer Beer ME and pH ME modules. The retained alcohol-by-volume observations are empirical concentration measurements on the source volume-fraction basis, not mass yield, productivity or a newly converted ethanol titer. The separate HPLC sugar assay, aroma HS-GC-FID assay and VDK method do not define these ABV values.",
+          "locator": "Materials and methods, Wort and beer analyses, pp. 2285–2286; actual Tables 2, 3 and 5, pp. 2288, 2291 and 2293",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "In the lower portion of Table 3, Sp3 fermented at 2 l scale in 12 °P wort at 20 °C and is assigned alcohol by volume 4.6 ± 0.0% and fermentation time 359 h. These are means and ranges from two independent replicate fermentations. The final paragraph of the 2-l-Scale fermentations subsection on p. 2288 also explicitly gives Sp3 4.6% at 20 °C. Its first paragraph instead collectively assigns S. paradoxus ABV values of 3.0–3.4% by 359 h, alongside apparent-extract values of 3.0–3.4 °P. That internal prose/table conflict remains unresolved; the retained literal is from Table 3 and no correction or recalculation is made.",
+          "locator": "Actual Table 3, lower 20 °C/12 °P section, Sp3 Alcohol by volume (%) and Fermentation time (h) rows and caption, p. 2291; Results, 2-l-Scale fermentations, first and final paragraphs, p. 2288; actual Figure 3c, p. 2290",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        }
+      ]
+    },
+    {
+      "condition_id": "sp3-40l-green-beer",
+      "name": "Sp3 40 l fermentation, green beer",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed 40 l-scale lager-style fermentation in 15 °P wort at 15 °C, following separate G0 propagation. The retained endpoint is green beer before maturation, filtration and deliberate dilution.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "40",
+            "qualifier": "REPORTED",
+            "value": 40,
+            "unit": "l",
+            "basis": "Reported fermentation scale; a distinct nominal capacity, working fill and final broth volume are not supplied.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+                "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+                "claim": "The selected 40 l cultures used 15 °P wort at 15 °C in sterile stainless-steel cylindroconical vessels. This is a reported fermentation-scale designation without a separately specified working fill or nominal vessel capacity. A preceding 8 l generation-0 culture supplied yeast after 7 days for repitching at 1×10^7 viable cells ml−1; that propagation stage is not the retained 40 l product culture. Green beer was subsequently matured, stabilized, filtered and diluted to 4.5% ABV for bottling. The bottled product is a distinct processed sample, not the retained green-beer endpoint.",
+                "locator": "Materials and methods, Fermentations, third and fourth paragraphs, p. 2285; Results, 40 l fermentations, pp. 2289–2291; actual Table 5, p. 2293, and Figure 5, p. 2292",
+                "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "15 °P all-malt wort, aerated to the stated 10 ppm oxygen before fermentation. The preceding 8 l G0 culture is an inoculum-generation stage.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "The wort was produced in the VTT pilot brewery from pilsner malt and Magnum hops, with an initial strength of 15 °P and target IBU 50. Dilution with sterile de-aerated water supplied lower-strength wort when needed. Wort was aerated to 10 ppm oxygen before the 2 l and 40 l fermentations; the passage does not assign this oxygenation to the flask cultures. The 2 l arms differ in both wort strength and temperature. A common wort preparation description does not establish a single shared batch or matched realized oxygen transfer.",
+            "locator": "Materials and methods, Wort preparation and Fermentations, p. 2285",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "The selected 40 l cultures used 15 °P wort at 15 °C in sterile stainless-steel cylindroconical vessels. This is a reported fermentation-scale designation without a separately specified working fill or nominal vessel capacity. A preceding 8 l generation-0 culture supplied yeast after 7 days for repitching at 1×10^7 viable cells ml−1; that propagation stage is not the retained 40 l product culture. Green beer was subsequently matured, stabilized, filtered and diluted to 4.5% ABV for bottling. The bottled product is a distinct processed sample, not the retained green-beer endpoint.",
+            "locator": "Materials and methods, Fermentations, third and fourth paragraphs, p. 2285; Results, 40 l fermentations, pp. 2289–2291; actual Table 5, p. 2293, and Figure 5, p. 2292",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "Table 1 identifies the wild Saccharomyces paradoxus isolate Sp3 as VTT C-16968, isolated on 17.5.2016 at Oittaa, Espoo. The sampling Methods describe oak-bark isolates. This is the source-reported identity, without a fresh collection-record or sequence verification. The S. paradoxus type strain VTT C-09850 and brewing references A15 and A62 are distinct strains and are not assigned to Sp3.",
+          "locator": "Materials and methods, Sampling and actual Table 1, p. 2284; Strains, p. 2285; Results, Isolations, p. 2287",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "The selected 40 l cultures used 15 °P wort at 15 °C in sterile stainless-steel cylindroconical vessels. This is a reported fermentation-scale designation without a separately specified working fill or nominal vessel capacity. A preceding 8 l generation-0 culture supplied yeast after 7 days for repitching at 1×10^7 viable cells ml−1; that propagation stage is not the retained 40 l product culture. Green beer was subsequently matured, stabilized, filtered and diluted to 4.5% ABV for bottling. The bottled product is a distinct processed sample, not the retained green-beer endpoint.",
+          "locator": "Materials and methods, Fermentations, third and fourth paragraphs, p. 2285; Results, 40 l fermentations, pp. 2289–2291; actual Table 5, p. 2293, and Figure 5, p. 2292",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "The wort was produced in the VTT pilot brewery from pilsner malt and Magnum hops, with an initial strength of 15 °P and target IBU 50. Dilution with sterile de-aerated water supplied lower-strength wort when needed. Wort was aerated to 10 ppm oxygen before the 2 l and 40 l fermentations; the passage does not assign this oxygenation to the flask cultures. The 2 l arms differ in both wort strength and temperature. A common wort preparation description does not establish a single shared batch or matched realized oxygen transfer.",
+          "locator": "Materials and methods, Wort preparation and Fermentations, p. 2285",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "Alcohol level (% v/v) was measured in centrifuged and manually degassed wort/fermentation samples using an Anton Paar DMA 5000 M density meter with Alcolyzer Beer ME and pH ME modules. The retained alcohol-by-volume observations are empirical concentration measurements on the source volume-fraction basis, not mass yield, productivity or a newly converted ethanol titer. The separate HPLC sugar assay, aroma HS-GC-FID assay and VDK method do not define these ABV values.",
+          "locator": "Materials and methods, Wort and beer analyses, pp. 2285–2286; actual Tables 2, 3 and 5, pp. 2288, 2291 and 2293",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+          "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+          "claim": "Table 5 assigns the Sp3 green beer alcohol by volume 6.0%, separate from bottled Sp3 beer at 4.5%. Results state that the Sp3 40 l fermentation ran for 17 days (406 h), and Figure 5a plots the Sp3 trajectory to that endpoint. A15 reached 7.0% after 310 h and is a different strain. Table 5 provides no numeric uncertainty and does not state a count of independent 40 l fermentations; the smaller-scale two-replicate definition is not imported.",
+          "locator": "Results, 40 l fermentations, pp. 2289–2290; actual Table 5, Alcohol by volume (%) and Fermentation time (h) rows, Sp3 Green beer/Bottled beer columns, p. 2293; actual Figure 5a and caption, p. 2292",
+          "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "sp3-flask-abv",
+      "condition_id": "sp3-flask-100ml",
+      "endpoint": "TITER",
+      "name": "Alcohol by volume",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "5.9 ± 0.0",
+        "qualifier": "REPORTED",
+        "value": 5.9,
+        "unit": "%",
+        "basis": "Alcohol volume fraction reported as percent by volume in the fermentation sample; mean of two independent replicates with range included, not SD.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "Alcohol level (% v/v) was measured in centrifuged and manually degassed wort/fermentation samples using an Anton Paar DMA 5000 M density meter with Alcolyzer Beer ME and pH ME modules. The retained alcohol-by-volume observations are empirical concentration measurements on the source volume-fraction basis, not mass yield, productivity or a newly converted ethanol titer. The separate HPLC sugar assay, aroma HS-GC-FID assay and VDK method do not define these ABV values.",
+            "locator": "Materials and methods, Wort and beer analyses, pp. 2285–2286; actual Tables 2, 3 and 5, pp. 2288, 2291 and 2293",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "In Table 2 the Sp3 column reports alcohol by volume 5.9 ± 0.0% and fermentation time 498 h for the 100-ml, 15 °P, 20 °C trial. The caption defines means of two independent replicates with the range included, not standard deviations. Its superscript letters and ANOVA/Tukey test compare strains within a table row and are not cross-scale tests. Results likewise say Sp3 was stopped at 498 h after no considerable mass loss beyond 420 h; the longer 617 h period belongs to other wild isolates.",
+            "locator": "Actual Table 2, Alcohol by volume (%) and Fermentation time (h) rows, Sp3 column and caption, p. 2288; Results, Small-scale fermentations, p. 2287; actual Figure 1 and caption",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          }
+        ]
+      },
+      "sampling_context": "498 h; Table 2 Sp3 fermentation-time row. Other strains continued to 617 h."
+    },
+    {
+      "measurement_id": "sp3-2l-15c-abv",
+      "condition_id": "sp3-2l-15c",
+      "endpoint": "TITER",
+      "name": "Alcohol by volume",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "5.7 ± 0.2",
+        "qualifier": "REPORTED",
+        "value": 5.7,
+        "unit": "%",
+        "basis": "Alcohol volume fraction reported as percent by volume; mean and range from two independent replicate fermentations in the 15 °P, 15 °C arm.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "Alcohol level (% v/v) was measured in centrifuged and manually degassed wort/fermentation samples using an Anton Paar DMA 5000 M density meter with Alcolyzer Beer ME and pH ME modules. The retained alcohol-by-volume observations are empirical concentration measurements on the source volume-fraction basis, not mass yield, productivity or a newly converted ethanol titer. The separate HPLC sugar assay, aroma HS-GC-FID assay and VDK method do not define these ABV values.",
+            "locator": "Materials and methods, Wort and beer analyses, pp. 2285–2286; actual Tables 2, 3 and 5, pp. 2288, 2291 and 2293",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "In the upper portion of Table 3, Sp3 fermented at 2 l scale in 15 °P wort at 15 °C and is assigned alcohol by volume 5.7 ± 0.2% and fermentation time 645 h. The table defines means and ranges from two independent replicate fermentations. Figure 3a shows the corresponding Sp3 trajectory; the longest time for another strain is not assigned to Sp3. Row-wise statistical letters compare strains in the stated condition, not these scale contexts.",
+            "locator": "Actual Table 3, upper 15 °C/15 °P section, Sp3 Alcohol by volume (%) and Fermentation time (h) rows and caption, p. 2291; Results, p. 2288; actual Figure 3a and caption, p. 2290",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          }
+        ]
+      },
+      "sampling_context": "645 h; Table 3 upper-section Sp3 fermentation-time row, not the longest time of another strain."
+    },
+    {
+      "measurement_id": "sp3-2l-20c-abv",
+      "condition_id": "sp3-2l-20c",
+      "endpoint": "TITER",
+      "name": "Alcohol by volume",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "4.6 ± 0.0",
+        "qualifier": "REPORTED",
+        "value": 4.6,
+        "unit": "%",
+        "basis": "Alcohol volume fraction reported as percent by volume; mean and range from two independent replicate fermentations in the 12 °P, 20 °C arm. The conflicting collective 3.0–3.4% prose statement is not reconciled.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "Alcohol level (% v/v) was measured in centrifuged and manually degassed wort/fermentation samples using an Anton Paar DMA 5000 M density meter with Alcolyzer Beer ME and pH ME modules. The retained alcohol-by-volume observations are empirical concentration measurements on the source volume-fraction basis, not mass yield, productivity or a newly converted ethanol titer. The separate HPLC sugar assay, aroma HS-GC-FID assay and VDK method do not define these ABV values.",
+            "locator": "Materials and methods, Wort and beer analyses, pp. 2285–2286; actual Tables 2, 3 and 5, pp. 2288, 2291 and 2293",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "In the lower portion of Table 3, Sp3 fermented at 2 l scale in 12 °P wort at 20 °C and is assigned alcohol by volume 4.6 ± 0.0% and fermentation time 359 h. These are means and ranges from two independent replicate fermentations. The final paragraph of the 2-l-Scale fermentations subsection on p. 2288 also explicitly gives Sp3 4.6% at 20 °C. Its first paragraph instead collectively assigns S. paradoxus ABV values of 3.0–3.4% by 359 h, alongside apparent-extract values of 3.0–3.4 °P. That internal prose/table conflict remains unresolved; the retained literal is from Table 3 and no correction or recalculation is made.",
+            "locator": "Actual Table 3, lower 20 °C/12 °P section, Sp3 Alcohol by volume (%) and Fermentation time (h) rows and caption, p. 2291; Results, 2-l-Scale fermentations, first and final paragraphs, p. 2288; actual Figure 3c, p. 2290",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          }
+        ]
+      },
+      "sampling_context": "359 h; Table 3 lower-section Sp3 fermentation-time row. Selected value follows that table and the final 2-l Results paragraph."
+    },
+    {
+      "measurement_id": "sp3-40l-green-abv",
+      "condition_id": "sp3-40l-green-beer",
+      "endpoint": "TITER",
+      "name": "Alcohol by volume",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "6.0",
+        "qualifier": "REPORTED",
+        "value": 6.0,
+        "unit": "%",
+        "basis": "Alcohol volume fraction reported as percent by volume in Sp3 green beer before downstream processing and deliberate dilution. No numeric uncertainty or independent 40 l replicate count is supplied with this value.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "Alcohol level (% v/v) was measured in centrifuged and manually degassed wort/fermentation samples using an Anton Paar DMA 5000 M density meter with Alcolyzer Beer ME and pH ME modules. The retained alcohol-by-volume observations are empirical concentration measurements on the source volume-fraction basis, not mass yield, productivity or a newly converted ethanol titer. The separate HPLC sugar assay, aroma HS-GC-FID assay and VDK method do not define these ABV values.",
+            "locator": "Materials and methods, Wort and beer analyses, pp. 2285–2286; actual Tables 2, 3 and 5, pp. 2288, 2291 and 2293",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+            "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+            "claim": "Table 5 assigns the Sp3 green beer alcohol by volume 6.0%, separate from bottled Sp3 beer at 4.5%. Results state that the Sp3 40 l fermentation ran for 17 days (406 h), and Figure 5a plots the Sp3 trajectory to that endpoint. A15 reached 7.0% after 310 h and is a different strain. Table 5 provides no numeric uncertainty and does not state a count of independent 40 l fermentations; the smaller-scale two-replicate definition is not imported.",
+            "locator": "Results, 40 l fermentations, pp. 2289–2290; actual Table 5, Alcohol by volume (%) and Fermentation time (h) rows, Sp3 Green beer/Bottled beer columns, p. 2293; actual Figure 5a and caption, p. 2292",
+            "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+          }
+        ]
+      },
+      "sampling_context": "End of Sp3 primary fermentation: Results say 17 days (406 h), supported by Figure 5a. This is not A15 at 310 h or bottled Sp3 beer."
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "limitations": [
+    "SCALE_CONTEXT preserves four observed conditions without a matched cross-scale ABV comparison. The source cross-scale aroma discussion concerns higher alcohols and esters; those endpoints are distinct from ethanol/alcohol by volume.",
+    "The two 2 l arms differ in wort strength and temperature. Flask and larger cultures also differ in inoculum conditioning, vessel description and sampling time. These data do not isolate a causal effect of culture volume.",
+    "The source states 2 l and 40 l fermentation scales without separately resolving nominal vessel capacity, working volume or final broth. The flask has a reported 250 ml vessel and 100 ml wort charge but no independently reported total fill after inoculation. No sums or inferred volumes are introduced.",
+    "Table 2 and Table 3 define means and ranges from two independent replicates, not SDs. Their statistical letters compare strains within rows. Table 5 provides neither a numeric uncertainty nor an explicit independent 40 l fermentation count; smaller-scale replication is not reassigned.",
+    "The initial 2-l Results paragraph on p. 2288 collectively reports S. paradoxus ABV 3.0–3.4% by 359 h, whereas its final paragraph and Table 3 give Sp3 4.6% at 20 °C. The table literal is retained with the internal source conflict unresolved.",
+    "The four retained ABV endpoints have distinct clocks: 498 h, 645 h, 359 h and source-stated 17 days (406 h). They are reported endpoint samples, not newly inferred maxima or equal-duration measurements.",
+    "Sp3 green beer at 6.0% and the later bottled product deliberately adjusted to 4.5% are distinct samples. The 8 l G0 propagation and later small-scale pre-conditioning tests do not become additional retained production contexts.",
+    "The source identifies the analytical instrument and % v/v basis but does not provide an ABV uncertainty budget, recovery study or full calibration information here. No mass concentration, yield, productivity or uncertainty is calculated.",
+    "Sp3 and VTT C-16968 are source-reported labels. No current culture-catalogue identity, taxonomy mapping, synonym resolution or fresh sequence alignment is claimed.",
+    "Supplementary Tables S1–S4 were consulted to distinguish aroma and green/bottled stages; their compound concentrations are excluded from this ABV-only record. No comprehensive sensory-data curation or claim of source-search exhaustion is made."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+      "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+      "claim": "Table 1 identifies the wild Saccharomyces paradoxus isolate Sp3 as VTT C-16968, isolated on 17.5.2016 at Oittaa, Espoo. The sampling Methods describe oak-bark isolates. This is the source-reported identity, without a fresh collection-record or sequence verification. The S. paradoxus type strain VTT C-09850 and brewing references A15 and A62 are distinct strains and are not assigned to Sp3.",
+      "locator": "Materials and methods, Sampling and actual Table 1, p. 2284; Strains, p. 2285; Results, Isolations, p. 2287",
+      "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+      "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+      "claim": "The wort was produced in the VTT pilot brewery from pilsner malt and Magnum hops, with an initial strength of 15 °P and target IBU 50. Dilution with sterile de-aerated water supplied lower-strength wort when needed. Wort was aerated to 10 ppm oxygen before the 2 l and 40 l fermentations; the passage does not assign this oxygenation to the flask cultures. The 2 l arms differ in both wort strength and temperature. A common wort preparation description does not establish a single shared batch or matched realized oxygen transfer.",
+      "locator": "Materials and methods, Wort preparation and Fermentations, p. 2285",
+      "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+      "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+      "claim": "The small-scale cultures used 100 ml of 15 °P wort in 250-ml Erlenmeyer flasks at 20 °C with airlocks and shaking at 80 rpm. Yeast was first propagated aerobically in YPD for 48 h; the fermentation pitching rate was 1×10^7 viable cells ml−1. The wort amount and nominal vessel capacity have distinct roles. An absolute inoculum volume and total culture fill are not reported and are not derived from cell concentrations. CO2 mass loss was monitored at intervals of 1 to 3 days and the stop time depended on strain.",
+      "locator": "Materials and methods, Fermentations, first paragraph, p. 2285; Results, Small-scale fermentations, p. 2287; actual Figure 1 and caption",
+      "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+      "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+      "claim": "The two selected observed 2 l cultures used sterile stainless-steel cylindroconical vessels: 15 °P wort at 15 °C and 12 °P wort at 20 °C. The 2 l scale designation does not separately identify nominal capacity, working fill or final broth volume. Yeast from the end of the small-scale fermentations was transferred to YPM and propagated aerobically for 48 h before pitching at 1×10^7 viable cells ml−1. Samples were collected aseptically during fermentation. Propagation shaking does not establish a production-vessel agitation rate.",
+      "locator": "Materials and methods, Fermentations, second paragraph, p. 2285; Results, 2-l-Scale fermentations, p. 2288; actual Figure 3, p. 2290",
+      "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+      "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+      "claim": "The selected 40 l cultures used 15 °P wort at 15 °C in sterile stainless-steel cylindroconical vessels. This is a reported fermentation-scale designation without a separately specified working fill or nominal vessel capacity. A preceding 8 l generation-0 culture supplied yeast after 7 days for repitching at 1×10^7 viable cells ml−1; that propagation stage is not the retained 40 l product culture. Green beer was subsequently matured, stabilized, filtered and diluted to 4.5% ABV for bottling. The bottled product is a distinct processed sample, not the retained green-beer endpoint.",
+      "locator": "Materials and methods, Fermentations, third and fourth paragraphs, p. 2285; Results, 40 l fermentations, pp. 2289–2291; actual Table 5, p. 2293, and Figure 5, p. 2292",
+      "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+      "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+      "claim": "Alcohol level (% v/v) was measured in centrifuged and manually degassed wort/fermentation samples using an Anton Paar DMA 5000 M density meter with Alcolyzer Beer ME and pH ME modules. The retained alcohol-by-volume observations are empirical concentration measurements on the source volume-fraction basis, not mass yield, productivity or a newly converted ethanol titer. The separate HPLC sugar assay, aroma HS-GC-FID assay and VDK method do not define these ABV values.",
+      "locator": "Materials and methods, Wort and beer analyses, pp. 2285–2286; actual Tables 2, 3 and 5, pp. 2288, 2291 and 2293",
+      "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+      "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+      "claim": "In Table 2 the Sp3 column reports alcohol by volume 5.9 ± 0.0% and fermentation time 498 h for the 100-ml, 15 °P, 20 °C trial. The caption defines means of two independent replicates with the range included, not standard deviations. Its superscript letters and ANOVA/Tukey test compare strains within a table row and are not cross-scale tests. Results likewise say Sp3 was stopped at 498 h after no considerable mass loss beyond 420 h; the longer 617 h period belongs to other wild isolates.",
+      "locator": "Actual Table 2, Alcohol by volume (%) and Fermentation time (h) rows, Sp3 column and caption, p. 2288; Results, Small-scale fermentations, p. 2287; actual Figure 1 and caption",
+      "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+      "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+      "claim": "In the upper portion of Table 3, Sp3 fermented at 2 l scale in 15 °P wort at 15 °C and is assigned alcohol by volume 5.7 ± 0.2% and fermentation time 645 h. The table defines means and ranges from two independent replicate fermentations. Figure 3a shows the corresponding Sp3 trajectory; the longest time for another strain is not assigned to Sp3. Row-wise statistical letters compare strains in the stated condition, not these scale contexts.",
+      "locator": "Actual Table 3, upper 15 °C/15 °P section, Sp3 Alcohol by volume (%) and Fermentation time (h) rows and caption, p. 2291; Results, p. 2288; actual Figure 3a and caption, p. 2290",
+      "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+      "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+      "claim": "In the lower portion of Table 3, Sp3 fermented at 2 l scale in 12 °P wort at 20 °C and is assigned alcohol by volume 4.6 ± 0.0% and fermentation time 359 h. These are means and ranges from two independent replicate fermentations. The final paragraph of the 2-l-Scale fermentations subsection on p. 2288 also explicitly gives Sp3 4.6% at 20 °C. Its first paragraph instead collectively assigns S. paradoxus ABV values of 3.0–3.4% by 359 h, alongside apparent-extract values of 3.0–3.4 °P. That internal prose/table conflict remains unresolved; the retained literal is from Table 3 and no correction or recalculation is made.",
+      "locator": "Actual Table 3, lower 20 °C/12 °P section, Sp3 Alcohol by volume (%) and Fermentation time (h) rows and caption, p. 2291; Results, 2-l-Scale fermentations, first and final paragraphs, p. 2288; actual Figure 3c, p. 2290",
+      "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+      "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+      "claim": "Table 5 assigns the Sp3 green beer alcohol by volume 6.0%, separate from bottled Sp3 beer at 4.5%. Results state that the Sp3 40 l fermentation ran for 17 days (406 h), and Figure 5a plots the Sp3 trajectory to that endpoint. A15 reached 7.0% after 310 h and is a different strain. Table 5 provides no numeric uncertainty and does not state a count of independent 40 l fermentations; the smaller-scale two-replicate definition is not imported.",
+      "locator": "Results, 40 l fermentations, pp. 2289–2290; actual Table 5, Alcohol by volume (%) and Fermentation time (h) rows, Sp3 Green beer/Bottled beer columns, p. 2293; actual Figure 5a and caption, p. 2292",
+      "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00217-020-03572-2",
+      "title": "Nikulin et al. (2020). Brewing potential of the wild yeast species Saccharomyces paradoxus",
+      "claim": "The source follows Sp3 from the flask screen through two 2 l conditions and a selected 40 l trial. The Discussion explicitly addresses a cross-scale decrease in higher alcohols and increase in esters, whose highest levels occurred at the intermediate scale. Those aroma classes are not the retained alcohol-by-volume endpoint. No explicit matched cross-scale ABV test or comparability statement for the four selected ABV observations is established. They remain SCALE_CONTEXT with no cross-scale comparison object, new ratio, significance claim or volume-only effect.",
+      "locator": "Discussion, p. 2295, paragraph beginning Scaling-up fermentation volume; Results and actual Tables 2, 3 and 5, pp. 2288, 2291 and 2293; Materials and methods, Fermentations, p. 2285",
+      "source_license": "CC BY 4.0; article-specific Open Access statement, printed p. 2296"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "sp3-flask-100ml",
+      "reason": "Absolute inoculum volume and actual total culture fill after addition are not separately reported; the 100 ml amount is wort and 250 ml is vessel capacity."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "sp3-2l-15c",
+      "reason": "The 2 l designation does not separately resolve vessel capacity, working fill or final broth for this arm."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "sp3-2l-20c",
+      "reason": "The 2 l designation does not separately resolve vessel capacity, working fill or final broth for this arm."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "sp3-40l-green-beer",
+      "reason": "The 40 l designation does not separately resolve vessel capacity, working fill or final broth; the preceding 8 l G0 stage is distinct."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "sp3-40l-green-beer",
+      "reason": "Table 5 gives no numeric uncertainty or explicit independent 40 l fermentation count for the selected ABV observation."
+    },
+    {
+      "scope": "comparability",
+      "reason": "An explicit matched cross-scale comparability basis for the four retained ABV observations is not established; shared units and a source cultivation sequence alone do not supply it."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No strain-specific PISCES metadata match has been verified for this cultivation sequence. No flowsheet or process-equivalence claim is made."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T19:03:50Z",
+      "curator": "codex-review-yanglinensis",
+      "action": "CREATE",
+      "summary": "Add cultivation-scale evidence for source-reported Saccharomyces paradoxus Sp3",
+      "history_file": "history/records/saccharomyces-paradoxus-sp3-vtt-c16968-alcohol-scale-context/2026-12-13T190350Z-codex-review-yanglinensis-58b9ba.yaml"
+    }
+  ]
+}

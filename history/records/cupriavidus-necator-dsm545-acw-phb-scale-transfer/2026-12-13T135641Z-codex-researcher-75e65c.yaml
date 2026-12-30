@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/cupriavidus-necator-dsm545-acw-phb-scale-transfer.yaml",
+    "slug": "cupriavidus-necator-dsm545-acw-phb-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T135641Z-codex-researcher-75e65c",
+    "timestamp": "2026-12-13T13:56:41Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore spacing in DSM545 curator-authored prose",
+      "details": "Resolve issue 34 by inserting whitespace at exactly 168 independently checked prose leaves. Preserve all source-reported quantity literals, numeric values, units and qualifiers; all IDs, links, workbook labels and non-whitespace content remain unchanged. Bases and evidence gain spaces, so complete quantity objects differ. Preserve authentic CREATE and initial editorial review. Root authored this correction; codex-discover-yeast-fungal independently checked its exact scope."
+    }
+  ]
+}

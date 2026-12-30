@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-rh6829-cholesterol.yaml",
+    "slug": "saccharomyces-cerevisiae-rh6829-cholesterol"
+  },
+  "session": {
+    "id": "2026-12-13T012810Z-codex-f2c5d9",
+    "timestamp": "2026-12-13T01:28:10Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Scope the M11 description to its reported fermentation arm",
+      "details": "Address independent finding rh6829-glucose-only-medium-scope and issue 12. Figure 5C identifies the 5-L glucose-only arm as M10; the M11 5-L Methods paragraph concerns cofeeding. Retain the direct 50-L M11-versus-M10 conflict."
+    }
+  ]
+}

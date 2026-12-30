@@ -1,0 +1,750 @@
+{
+  "id": "ScaleupMech:chromochloris-zofingiensis-atcc30412-biomass-scale-transfer",
+  "name": "Chromochloris zofingiensis ATCC 30412 biomass scale transfer with conflicting bench maxima",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Observed optimized bench-to-pilot fed-batch cultivation. Preserve the authors’ explicit 160 versus 182.3 g L−1 comparison and their separate 221.3 g L−1 bench maximum account, with source clocks and disagreement left unresolved.",
+  "organism": {
+    "reported_name": "Chromochloris zofingiensis",
+    "strain_label": "ATCC 30412",
+    "strain_identifier": "ATCC 30412",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+        "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+        "claim": "The experimental organism is Chromochloris zofingiensis (ATCC 30412), obtained from the American Type Culture Collection. The reported accession and organism label are retained without an independent catalog, sequence or taxonomic equivalence check. The other algal species and cited studies are not these experiments.",
+        "locator": "Original PDF p.2, Materials and Methods, Microalgal Strain and Growth Media.",
+        "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Heterotrophic biomass growth before the separate induction experiments. Seed, optimized bench and pilot contexts remain separate; nominal vessel, initial working and maximum culture-volume roles are retained. The selected comparison is source-specific and does not resolve conflicting bench maxima.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+        "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+        "claim": "A single colony is grown in 250 ml Erlenmeyer flasks containing 100 ml sterilized modified Endo medium for 7 days at 26°C and 180 rpm. Exponential-phase cells are used as a 10% (v/v) inoculum for fermentation experiments. The flask designation and medium charge are separate roles; no absolute transferred inoculum volume or final flask culture volume is derived.",
+        "locator": "PDF p.2, Culture Conditions, first paragraph.",
+        "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+        "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+        "claim": "Bench fermentation uses 7.5 L BIOFLO and CELLIGEN 310 fermenters with an initial working volume of 3 L. The next page states a maximum culture volume of 5L and discharges 500 ml when culture volume almost reaches that maximum. The 5L statement is an operating upper bound, not an observed attained or final volume; 500 ml is a withdrawal amount, not another vessel or fill. Nominal vessel, initial working culture and upper culture-volume limit remain distinct.",
+        "locator": "PDF pp.2–3, Culture Conditions, first paragraph continued onto p.3.",
+        "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+        "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+        "claim": "The study actually scales the optimized heterotrophic fed-batch cultivation from the 7.5 L bench fermenter to a 500 L fermentor. The 500 L value is the vessel designation; an actual initial working fill, inoculum amount and final broth volume for that pilot are not stated in the retained scale-up passage. The source calls the conditions optimal but does not provide a complete scale-specific controls and medium-composition account for the pilot.",
+        "locator": "PDF p.5, Pilot-Scale Heterotrophic Culture of C. zofingiensis Under the Optimal Culture Conditions; actual Figure 3 caption p.6; Conclusion p.12.",
+        "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+        "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+        "claim": "Pilot Results reports a highest biomass concentration of 182.3 g L−1 on Day 9 and calls it 14% higher than the highest cell density of 160 g L−1 achieved in the 7.5 L fermentor. The 160 statement has no explicit day in that paragraph. This is the authors’ particular comparison; the 14% is retained only as a source-reported calculation and is not recomputed. It does not establish matching cultivation clocks, a volume-only causal effect or a documented cross-scale statistical test.",
+        "locator": "PDF p.5, Pilot-Scale Heterotrophic Culture continuation, paragraph below Figure 2.",
+        "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+        "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+        "claim": "The Abstract reports 221.3 g L−1 for optimized 7.5 L cultivation during 12 days and 182.3 g L−1 for 500 L cultivation in 9 days. The Discussion explicitly places those values on Day 12 and Day 9, respectively; pilot Results also explicitly gives Day 9. The 221.3 bench maximum and the pilot-Results designation of 160 as the highest bench density are retained as conflicting source accounts. The actual Figure 3A biomass curve extends to day 12; it is not digitized to replace either literal or assign a day to 160. No correction, averaging, new ratio or alternative improvement claim resolves the discrepancy.",
+        "locator": "PDF p.1 Abstract; p.9 Discussion, opening paragraph; actual Figure 3A p.6; conflicting pilot Results p.5.",
+        "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+      },
+      {
+        "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+        "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+        "claim": "The subsequent two-stage induction experiment is a separate 7.5 L treatment cohort. Its Results reports 160 g L−1 after 10 days, then 235.4 g L−1 on Day 16 after altered C/N, GA3 and NaCl treatment. That day-10 value is not used to date the 160 in the pilot-Results comparison. The 235.4 result, astaxanthin contents/yields, fatty-acid endpoints and other species’ results are excluded from the selected biomass scale comparison.",
+        "locator": "PDF p.9, induction Results immediately before Discussion; p.10 Discussion continuation; Figure 7 caption p.11; Abstract p.1.",
+        "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "atcc30412-seed-flask",
+      "name": "ATCC 30412 seed flask",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Seven-day seed culture at reported 26°C and 180 rpm; exponential cells supply the separately stated 10% (v/v) inoculum. No absolute inoculum amount is derived.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "ml",
+            "basis": "Source Erlenmeyer flask designation; separate from medium charge.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+                "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+                "claim": "A single colony is grown in 250 ml Erlenmeyer flasks containing 100 ml sterilized modified Endo medium for 7 days at 26°C and 180 rpm. Exponential-phase cells are used as a 10% (v/v) inoculum for fermentation experiments. The flask designation and medium charge are separate roles; no absolute transferred inoculum volume or final flask culture volume is derived.",
+                "locator": "PDF p.2, Culture Conditions, first paragraph.",
+                "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "ml",
+            "basis": "Sterilized modified Endo medium placed in the flask; no inferred inoculum or final fill.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+                "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+                "claim": "A single colony is grown in 250 ml Erlenmeyer flasks containing 100 ml sterilized modified Endo medium for 7 days at 26°C and 180 rpm. Exponential-phase cells are used as a 10% (v/v) inoculum for fermentation experiments. The flask designation and medium charge are separate roles; no absolute transferred inoculum volume or final flask culture volume is derived.",
+                "locator": "PDF p.2, Culture Conditions, first paragraph.",
+                "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modified Endo growth medium; the source names 3 g L−1 KNO3, but a complete liquid formulation is not printed. Agar is stated for maintenance plates only.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "Maintenance and seed culture use modified Endo medium; the source names 3 g L−1 KNO3 and adds 15 g L−1 agar for plates. Plate agar is not assigned to liquid fermentations. The bench optimization replaces the initial nitrogen source with NaNO3, urea or NH4Cl, and Results selects NH4Cl for the later optimization experiments. The Methods literally calls 32:1 a molar ratio of nitrogen to carbon; that wording is not silently inverted. The retained text does not print a complete Endo formulation or an unambiguous final NH4Cl concentration for the selected optimized batch.",
+            "locator": "PDF p.2, Microalgal Strain and Growth Media and Culture Conditions, first paragraph; p.3, Culture Conditions, nitrogen-source paragraph; p.4, Optimization of Heterotrophic Culturing Conditions, first paragraph.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "The experimental organism is Chromochloris zofingiensis (ATCC 30412), obtained from the American Type Culture Collection. The reported accession and organism label are retained without an independent catalog, sequence or taxonomic equivalence check. The other algal species and cited studies are not these experiments.",
+          "locator": "Original PDF p.2, Materials and Methods, Microalgal Strain and Growth Media.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "A single colony is grown in 250 ml Erlenmeyer flasks containing 100 ml sterilized modified Endo medium for 7 days at 26°C and 180 rpm. Exponential-phase cells are used as a 10% (v/v) inoculum for fermentation experiments. The flask designation and medium charge are separate roles; no absolute transferred inoculum volume or final flask culture volume is derived.",
+          "locator": "PDF p.2, Culture Conditions, first paragraph.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "Maintenance and seed culture use modified Endo medium; the source names 3 g L−1 KNO3 and adds 15 g L−1 agar for plates. Plate agar is not assigned to liquid fermentations. The bench optimization replaces the initial nitrogen source with NaNO3, urea or NH4Cl, and Results selects NH4Cl for the later optimization experiments. The Methods literally calls 32:1 a molar ratio of nitrogen to carbon; that wording is not silently inverted. The retained text does not print a complete Endo formulation or an unambiguous final NH4Cl concentration for the selected optimized batch.",
+          "locator": "PDF p.2, Microalgal Strain and Growth Media and Culture Conditions, first paragraph; p.3, Culture Conditions, nitrogen-source paragraph; p.4, Optimization of Heterotrophic Culturing Conditions, first paragraph.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        }
+      ]
+    },
+    {
+      "condition_id": "atcc30412-optimized-bench",
+      "name": "Optimized 7.5 L bench fed-batch cultivation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual bench fermentation under the selected optimal growth conditions. Initial working volume and upper culture-volume limit remain distinct from the 7.5 L vessel designation. The source has different bench-maximum accounts: 160 without an explicit clock in pilot Results, and 221.3 explicitly on Day 12 in Discussion, with the Abstract describing 221.3 during 12 days. These are retained separately without reconciling them or substituting the later induction cohort.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "7.5",
+            "qualifier": "REPORTED",
+            "value": 7.5,
+            "unit": "L",
+            "basis": "Bench fermenter vessel designation, not an actual liquid volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+                "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+                "claim": "Bench fermentation uses 7.5 L BIOFLO and CELLIGEN 310 fermenters with an initial working volume of 3 L. The next page states a maximum culture volume of 5L and discharges 500 ml when culture volume almost reaches that maximum. The 5L statement is an operating upper bound, not an observed attained or final volume; 500 ml is a withdrawal amount, not another vessel or fill. Nominal vessel, initial working culture and upper culture-volume limit remain distinct.",
+                "locator": "PDF pp.2–3, Culture Conditions, first paragraph continued onto p.3.",
+                "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "3",
+            "qualifier": "REPORTED",
+            "value": 3,
+            "unit": "L",
+            "basis": "Explicit initial working volume. Initial timing is preserved; no later working or final volume is inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+                "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+                "claim": "Bench fermentation uses 7.5 L BIOFLO and CELLIGEN 310 fermenters with an initial working volume of 3 L. The next page states a maximum culture volume of 5L and discharges 500 ml when culture volume almost reaches that maximum. The 5L statement is an operating upper bound, not an observed attained or final volume; 500 ml is a withdrawal amount, not another vessel or fill. Nominal vessel, initial working culture and upper culture-volume limit remain distinct.",
+                "locator": "PDF pp.2–3, Culture Conditions, first paragraph continued onto p.3.",
+                "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "AT_MOST",
+            "value": 5,
+            "unit": "L",
+            "basis": "Source maximum culture-volume operating limit; culture is discharged when it almost reaches this limit. AT_MOST preserves the ceiling without asserting it was attained or measured at an endpoint.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+                "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+                "claim": "Bench fermentation uses 7.5 L BIOFLO and CELLIGEN 310 fermenters with an initial working volume of 3 L. The next page states a maximum culture volume of 5L and discharges 500 ml when culture volume almost reaches that maximum. The 5L statement is an operating upper bound, not an observed attained or final volume; 500 ml is a withdrawal amount, not another vessel or fill. Nominal vessel, initial working culture and upper culture-volume limit remain distinct.",
+                "locator": "PDF pp.2–3, Culture Conditions, first paragraph continued onto p.3.",
+                "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modified Endo-derived heterotrophic medium, with NH4Cl selected in optimization and glucose feeding. The source’s literal nitrogen-to-carbon 32:1 wording remains uncorrected. Complete nutrient composition and selected final NH4Cl concentration are unresolved; plate agar and unselected nitrogen arms are excluded.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "Maintenance and seed culture use modified Endo medium; the source names 3 g L−1 KNO3 and adds 15 g L−1 agar for plates. Plate agar is not assigned to liquid fermentations. The bench optimization replaces the initial nitrogen source with NaNO3, urea or NH4Cl, and Results selects NH4Cl for the later optimization experiments. The Methods literally calls 32:1 a molar ratio of nitrogen to carbon; that wording is not silently inverted. The retained text does not print a complete Endo formulation or an unambiguous final NH4Cl concentration for the selected optimized batch.",
+            "locator": "PDF p.2, Microalgal Strain and Growth Media and Culture Conditions, first paragraph; p.3, Culture Conditions, nitrogen-source paragraph; p.4, Optimization of Heterotrophic Culturing Conditions, first paragraph.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "The bench protocol states 2.0 L min−1 aeration, dissolved oxygen controlled at about 20% by coupling to stirring speed, and pH 6.5 ± 0.5 maintained by NH3·H2O. Initial glucose is 20 g·L−1; when it falls to 5 g L−1, the source feeds a 25-fold concentrated batch medium containing 750 g·L−1 glucose. Results selects 26°C and pH 6.5 and describes 10 g L−1 as the glucose condition with the highest result in the separate glucose screen. The individual screens are not treated as additional selected scale-transfer endpoints. Pilot-specific airflow, stirring, dissolved-oxygen control and feeding schedules are not supplied by the retained pilot paragraph and are not copied from the bench protocol.",
+            "locator": "PDF p.3, Culture Conditions; p.4, Optimization of Heterotrophic Culturing Conditions; p.5, Pilot-Scale Heterotrophic Culture continuation.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "The experimental organism is Chromochloris zofingiensis (ATCC 30412), obtained from the American Type Culture Collection. The reported accession and organism label are retained without an independent catalog, sequence or taxonomic equivalence check. The other algal species and cited studies are not these experiments.",
+          "locator": "Original PDF p.2, Materials and Methods, Microalgal Strain and Growth Media.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "Bench fermentation uses 7.5 L BIOFLO and CELLIGEN 310 fermenters with an initial working volume of 3 L. The next page states a maximum culture volume of 5L and discharges 500 ml when culture volume almost reaches that maximum. The 5L statement is an operating upper bound, not an observed attained or final volume; 500 ml is a withdrawal amount, not another vessel or fill. Nominal vessel, initial working culture and upper culture-volume limit remain distinct.",
+          "locator": "PDF pp.2–3, Culture Conditions, first paragraph continued onto p.3.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "Maintenance and seed culture use modified Endo medium; the source names 3 g L−1 KNO3 and adds 15 g L−1 agar for plates. Plate agar is not assigned to liquid fermentations. The bench optimization replaces the initial nitrogen source with NaNO3, urea or NH4Cl, and Results selects NH4Cl for the later optimization experiments. The Methods literally calls 32:1 a molar ratio of nitrogen to carbon; that wording is not silently inverted. The retained text does not print a complete Endo formulation or an unambiguous final NH4Cl concentration for the selected optimized batch.",
+          "locator": "PDF p.2, Microalgal Strain and Growth Media and Culture Conditions, first paragraph; p.3, Culture Conditions, nitrogen-source paragraph; p.4, Optimization of Heterotrophic Culturing Conditions, first paragraph.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "The bench protocol states 2.0 L min−1 aeration, dissolved oxygen controlled at about 20% by coupling to stirring speed, and pH 6.5 ± 0.5 maintained by NH3·H2O. Initial glucose is 20 g·L−1; when it falls to 5 g L−1, the source feeds a 25-fold concentrated batch medium containing 750 g·L−1 glucose. Results selects 26°C and pH 6.5 and describes 10 g L−1 as the glucose condition with the highest result in the separate glucose screen. The individual screens are not treated as additional selected scale-transfer endpoints. Pilot-specific airflow, stirring, dissolved-oxygen control and feeding schedules are not supplied by the retained pilot paragraph and are not copied from the bench protocol.",
+          "locator": "PDF p.3, Culture Conditions; p.4, Optimization of Heterotrophic Culturing Conditions; p.5, Pilot-Scale Heterotrophic Culture continuation.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "Pilot Results reports a highest biomass concentration of 182.3 g L−1 on Day 9 and calls it 14% higher than the highest cell density of 160 g L−1 achieved in the 7.5 L fermentor. The 160 statement has no explicit day in that paragraph. This is the authors’ particular comparison; the 14% is retained only as a source-reported calculation and is not recomputed. It does not establish matching cultivation clocks, a volume-only causal effect or a documented cross-scale statistical test.",
+          "locator": "PDF p.5, Pilot-Scale Heterotrophic Culture continuation, paragraph below Figure 2.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "The Abstract reports 221.3 g L−1 for optimized 7.5 L cultivation during 12 days and 182.3 g L−1 for 500 L cultivation in 9 days. The Discussion explicitly places those values on Day 12 and Day 9, respectively; pilot Results also explicitly gives Day 9. The 221.3 bench maximum and the pilot-Results designation of 160 as the highest bench density are retained as conflicting source accounts. The actual Figure 3A biomass curve extends to day 12; it is not digitized to replace either literal or assign a day to 160. No correction, averaging, new ratio or alternative improvement claim resolves the discrepancy.",
+          "locator": "PDF p.1 Abstract; p.9 Discussion, opening paragraph; actual Figure 3A p.6; conflicting pilot Results p.5.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "Biomass dry weight is measured by harvesting samples at each time point, washing twice with 0.5M NH4HCO3, filtering on pre-dried/pre-weighed 1.2 μm GF/C paper, drying overnight at 105°C in a vacuum oven and cooling for 20 min in a desiccator before weighing. The selected g L−1 values are empirical dry-cell biomass concentrations, even where the source calls them biomass yield. No substrate-normalized yield denominator, new conversion or new calculated value is introduced.",
+          "locator": "PDF p.3, Measurement of Biomass dry Weight and Glucose Consumption; selected concentration accounts pp.1,5,9.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "Methods states all experiments were conducted in at least triplicate and describes figure results as mean ± SD. The actual Figure 3 caption specifically calls its data mean values ±SD from triplicate measurements (n = 3). Panel A is 7.5 L and panel B is 500 L; biomass uses the left axis and circular markers, while astaxanthin content uses the separate right axis and bars. Exact SD values are not printed for the three selected prose biomass literals. Independent fermenter-run versus technical-measurement replication is not resolved, and error bars are not digitized. General one-way ANOVA/Dunnett wording supplies no specific cross-scale biomass test here.",
+          "locator": "PDF p.4, Statistical Analysis; actual Figure 3 panels A–B and complete caption p.6.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "The subsequent two-stage induction experiment is a separate 7.5 L treatment cohort. Its Results reports 160 g L−1 after 10 days, then 235.4 g L−1 on Day 16 after altered C/N, GA3 and NaCl treatment. That day-10 value is not used to date the 160 in the pilot-Results comparison. The 235.4 result, astaxanthin contents/yields, fatty-acid endpoints and other species’ results are excluded from the selected biomass scale comparison.",
+          "locator": "PDF p.9, induction Results immediately before Discussion; p.10 Discussion continuation; Figure 7 caption p.11; Abstract p.1.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        }
+      ]
+    },
+    {
+      "condition_id": "atcc30412-optimized-pilot",
+      "name": "Optimized 500 L pilot fed-batch cultivation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual pilot culture described as scale-up under optimal conditions. Retain the Day 9 182.3 g L−1 concentration and source’s comparison to the Results 160 bench account. Specific pilot fill, transfer amount, controls and replicate-run hierarchy remain unresolved; bench airflow and feeding parameters are not assigned to it.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "500",
+            "qualifier": "REPORTED",
+            "value": 500,
+            "unit": "L",
+            "basis": "Reported fermentor designation; actual pilot initial working volume and final broth volume are unreported in the retained passage.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+                "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+                "claim": "The study actually scales the optimized heterotrophic fed-batch cultivation from the 7.5 L bench fermenter to a 500 L fermentor. The 500 L value is the vessel designation; an actual initial working fill, inoculum amount and final broth volume for that pilot are not stated in the retained scale-up passage. The source calls the conditions optimal but does not provide a complete scale-specific controls and medium-composition account for the pilot.",
+                "locator": "PDF p.5, Pilot-Scale Heterotrophic Culture of C. zofingiensis Under the Optimal Culture Conditions; actual Figure 3 caption p.6; Conclusion p.12.",
+                "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "The authors describe applying their optimal heterotrophic cultivation conditions at pilot scale. They do not separately print a full pilot recipe, nutrient charge or feeding schedule; only that source attribution is retained.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "Maintenance and seed culture use modified Endo medium; the source names 3 g L−1 KNO3 and adds 15 g L−1 agar for plates. Plate agar is not assigned to liquid fermentations. The bench optimization replaces the initial nitrogen source with NaNO3, urea or NH4Cl, and Results selects NH4Cl for the later optimization experiments. The Methods literally calls 32:1 a molar ratio of nitrogen to carbon; that wording is not silently inverted. The retained text does not print a complete Endo formulation or an unambiguous final NH4Cl concentration for the selected optimized batch.",
+            "locator": "PDF p.2, Microalgal Strain and Growth Media and Culture Conditions, first paragraph; p.3, Culture Conditions, nitrogen-source paragraph; p.4, Optimization of Heterotrophic Culturing Conditions, first paragraph.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "The bench protocol states 2.0 L min−1 aeration, dissolved oxygen controlled at about 20% by coupling to stirring speed, and pH 6.5 ± 0.5 maintained by NH3·H2O. Initial glucose is 20 g·L−1; when it falls to 5 g L−1, the source feeds a 25-fold concentrated batch medium containing 750 g·L−1 glucose. Results selects 26°C and pH 6.5 and describes 10 g L−1 as the glucose condition with the highest result in the separate glucose screen. The individual screens are not treated as additional selected scale-transfer endpoints. Pilot-specific airflow, stirring, dissolved-oxygen control and feeding schedules are not supplied by the retained pilot paragraph and are not copied from the bench protocol.",
+            "locator": "PDF p.3, Culture Conditions; p.4, Optimization of Heterotrophic Culturing Conditions; p.5, Pilot-Scale Heterotrophic Culture continuation.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "The study actually scales the optimized heterotrophic fed-batch cultivation from the 7.5 L bench fermenter to a 500 L fermentor. The 500 L value is the vessel designation; an actual initial working fill, inoculum amount and final broth volume for that pilot are not stated in the retained scale-up passage. The source calls the conditions optimal but does not provide a complete scale-specific controls and medium-composition account for the pilot.",
+            "locator": "PDF p.5, Pilot-Scale Heterotrophic Culture of C. zofingiensis Under the Optimal Culture Conditions; actual Figure 3 caption p.6; Conclusion p.12.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "The experimental organism is Chromochloris zofingiensis (ATCC 30412), obtained from the American Type Culture Collection. The reported accession and organism label are retained without an independent catalog, sequence or taxonomic equivalence check. The other algal species and cited studies are not these experiments.",
+          "locator": "Original PDF p.2, Materials and Methods, Microalgal Strain and Growth Media.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "The study actually scales the optimized heterotrophic fed-batch cultivation from the 7.5 L bench fermenter to a 500 L fermentor. The 500 L value is the vessel designation; an actual initial working fill, inoculum amount and final broth volume for that pilot are not stated in the retained scale-up passage. The source calls the conditions optimal but does not provide a complete scale-specific controls and medium-composition account for the pilot.",
+          "locator": "PDF p.5, Pilot-Scale Heterotrophic Culture of C. zofingiensis Under the Optimal Culture Conditions; actual Figure 3 caption p.6; Conclusion p.12.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "Pilot Results reports a highest biomass concentration of 182.3 g L−1 on Day 9 and calls it 14% higher than the highest cell density of 160 g L−1 achieved in the 7.5 L fermentor. The 160 statement has no explicit day in that paragraph. This is the authors’ particular comparison; the 14% is retained only as a source-reported calculation and is not recomputed. It does not establish matching cultivation clocks, a volume-only causal effect or a documented cross-scale statistical test.",
+          "locator": "PDF p.5, Pilot-Scale Heterotrophic Culture continuation, paragraph below Figure 2.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "The Abstract reports 221.3 g L−1 for optimized 7.5 L cultivation during 12 days and 182.3 g L−1 for 500 L cultivation in 9 days. The Discussion explicitly places those values on Day 12 and Day 9, respectively; pilot Results also explicitly gives Day 9. The 221.3 bench maximum and the pilot-Results designation of 160 as the highest bench density are retained as conflicting source accounts. The actual Figure 3A biomass curve extends to day 12; it is not digitized to replace either literal or assign a day to 160. No correction, averaging, new ratio or alternative improvement claim resolves the discrepancy.",
+          "locator": "PDF p.1 Abstract; p.9 Discussion, opening paragraph; actual Figure 3A p.6; conflicting pilot Results p.5.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "Biomass dry weight is measured by harvesting samples at each time point, washing twice with 0.5M NH4HCO3, filtering on pre-dried/pre-weighed 1.2 μm GF/C paper, drying overnight at 105°C in a vacuum oven and cooling for 20 min in a desiccator before weighing. The selected g L−1 values are empirical dry-cell biomass concentrations, even where the source calls them biomass yield. No substrate-normalized yield denominator, new conversion or new calculated value is introduced.",
+          "locator": "PDF p.3, Measurement of Biomass dry Weight and Glucose Consumption; selected concentration accounts pp.1,5,9.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "Methods states all experiments were conducted in at least triplicate and describes figure results as mean ± SD. The actual Figure 3 caption specifically calls its data mean values ±SD from triplicate measurements (n = 3). Panel A is 7.5 L and panel B is 500 L; biomass uses the left axis and circular markers, while astaxanthin content uses the separate right axis and bars. Exact SD values are not printed for the three selected prose biomass literals. Independent fermenter-run versus technical-measurement replication is not resolved, and error bars are not digitized. General one-way ANOVA/Dunnett wording supplies no specific cross-scale biomass test here.",
+          "locator": "PDF p.4, Statistical Analysis; actual Figure 3 panels A–B and complete caption p.6.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "atcc30412-bench-results-maximum",
+      "condition_id": "atcc30412-optimized-bench",
+      "endpoint": "BIOMASS",
+      "name": "Dry-cell biomass concentration",
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Pilot Results calls 160 the highest bench cell density but gives no explicit day for it. Do not assign day 9 from graph proximity or day 10 from the separate induction cohort. Its relation to the 221.3 maximum placed on Day 12 in Discussion and summarized as during 12 days in the Abstract is unresolved.",
+      "quantity": {
+        "reported_value": "160",
+        "qualifier": "REPORTED",
+        "value": 160,
+        "unit": "g L−1",
+        "basis": "Empirical dry-cell biomass concentration used as the bench comparator in the source pilot Results. It is not a substrate-normalized biomass yield. Figure 3 caption gives mean ±SD from n=3 measurements, but no numerical SD or independent-run count is supplied for this prose literal.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "Pilot Results reports a highest biomass concentration of 182.3 g L−1 on Day 9 and calls it 14% higher than the highest cell density of 160 g L−1 achieved in the 7.5 L fermentor. The 160 statement has no explicit day in that paragraph. This is the authors’ particular comparison; the 14% is retained only as a source-reported calculation and is not recomputed. It does not establish matching cultivation clocks, a volume-only causal effect or a documented cross-scale statistical test.",
+            "locator": "PDF p.5, Pilot-Scale Heterotrophic Culture continuation, paragraph below Figure 2.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "The Abstract reports 221.3 g L−1 for optimized 7.5 L cultivation during 12 days and 182.3 g L−1 for 500 L cultivation in 9 days. The Discussion explicitly places those values on Day 12 and Day 9, respectively; pilot Results also explicitly gives Day 9. The 221.3 bench maximum and the pilot-Results designation of 160 as the highest bench density are retained as conflicting source accounts. The actual Figure 3A biomass curve extends to day 12; it is not digitized to replace either literal or assign a day to 160. No correction, averaging, new ratio or alternative improvement claim resolves the discrepancy.",
+            "locator": "PDF p.1 Abstract; p.9 Discussion, opening paragraph; actual Figure 3A p.6; conflicting pilot Results p.5.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "Biomass dry weight is measured by harvesting samples at each time point, washing twice with 0.5M NH4HCO3, filtering on pre-dried/pre-weighed 1.2 μm GF/C paper, drying overnight at 105°C in a vacuum oven and cooling for 20 min in a desiccator before weighing. The selected g L−1 values are empirical dry-cell biomass concentrations, even where the source calls them biomass yield. No substrate-normalized yield denominator, new conversion or new calculated value is introduced.",
+            "locator": "PDF p.3, Measurement of Biomass dry Weight and Glucose Consumption; selected concentration accounts pp.1,5,9.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "Methods states all experiments were conducted in at least triplicate and describes figure results as mean ± SD. The actual Figure 3 caption specifically calls its data mean values ±SD from triplicate measurements (n = 3). Panel A is 7.5 L and panel B is 500 L; biomass uses the left axis and circular markers, while astaxanthin content uses the separate right axis and bars. Exact SD values are not printed for the three selected prose biomass literals. Independent fermenter-run versus technical-measurement replication is not resolved, and error bars are not digitized. General one-way ANOVA/Dunnett wording supplies no specific cross-scale biomass test here.",
+            "locator": "PDF p.4, Statistical Analysis; actual Figure 3 panels A–B and complete caption p.6.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "The subsequent two-stage induction experiment is a separate 7.5 L treatment cohort. Its Results reports 160 g L−1 after 10 days, then 235.4 g L−1 on Day 16 after altered C/N, GA3 and NaCl treatment. That day-10 value is not used to date the 160 in the pilot-Results comparison. The 235.4 result, astaxanthin contents/yields, fatty-acid endpoints and other species’ results are excluded from the selected biomass scale comparison.",
+            "locator": "PDF p.9, induction Results immediately before Discussion; p.10 Discussion continuation; Figure 7 caption p.11; Abstract p.1.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      }
+    },
+    {
+      "measurement_id": "atcc30412-bench-abstract-discussion-maximum",
+      "condition_id": "atcc30412-optimized-bench",
+      "endpoint": "BIOMASS",
+      "name": "Dry-cell biomass concentration",
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Discussion explicitly gives Day 12 for optimized 7.5 L cultivation; the Abstract describes the same 221.3 value during 12 days. Retained as a separate source account conflicting with the pilot-Results designation of 160 as highest bench density; not substituted into the reported 14% comparison.",
+      "quantity": {
+        "reported_value": "221.3",
+        "qualifier": "REPORTED",
+        "value": 221.3,
+        "unit": "g L−1",
+        "basis": "Source-reported empirical biomass concentration, called maximum biomass yield in Discussion. No substrate or consumed-glucose denominator is present. The source prose supplies this exact value; Figure 3A is used for the displayed clock/trend only, without digitizing errors.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "The Abstract reports 221.3 g L−1 for optimized 7.5 L cultivation during 12 days and 182.3 g L−1 for 500 L cultivation in 9 days. The Discussion explicitly places those values on Day 12 and Day 9, respectively; pilot Results also explicitly gives Day 9. The 221.3 bench maximum and the pilot-Results designation of 160 as the highest bench density are retained as conflicting source accounts. The actual Figure 3A biomass curve extends to day 12; it is not digitized to replace either literal or assign a day to 160. No correction, averaging, new ratio or alternative improvement claim resolves the discrepancy.",
+            "locator": "PDF p.1 Abstract; p.9 Discussion, opening paragraph; actual Figure 3A p.6; conflicting pilot Results p.5.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "Biomass dry weight is measured by harvesting samples at each time point, washing twice with 0.5M NH4HCO3, filtering on pre-dried/pre-weighed 1.2 μm GF/C paper, drying overnight at 105°C in a vacuum oven and cooling for 20 min in a desiccator before weighing. The selected g L−1 values are empirical dry-cell biomass concentrations, even where the source calls them biomass yield. No substrate-normalized yield denominator, new conversion or new calculated value is introduced.",
+            "locator": "PDF p.3, Measurement of Biomass dry Weight and Glucose Consumption; selected concentration accounts pp.1,5,9.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "Methods states all experiments were conducted in at least triplicate and describes figure results as mean ± SD. The actual Figure 3 caption specifically calls its data mean values ±SD from triplicate measurements (n = 3). Panel A is 7.5 L and panel B is 500 L; biomass uses the left axis and circular markers, while astaxanthin content uses the separate right axis and bars. Exact SD values are not printed for the three selected prose biomass literals. Independent fermenter-run versus technical-measurement replication is not resolved, and error bars are not digitized. General one-way ANOVA/Dunnett wording supplies no specific cross-scale biomass test here.",
+            "locator": "PDF p.4, Statistical Analysis; actual Figure 3 panels A–B and complete caption p.6.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      }
+    },
+    {
+      "measurement_id": "atcc30412-pilot-maximum",
+      "condition_id": "atcc30412-optimized-pilot",
+      "endpoint": "BIOMASS",
+      "name": "Dry-cell biomass concentration",
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Pilot Results and Discussion explicitly give Day 9; the Abstract describes the same 182.3 value in 9 days. Figure 3B contains mean ±SD from triplicate measurements (n=3), but scalar SD and biological-versus-technical hierarchy are unresolved. No matched bench clock is inferred.",
+      "quantity": {
+        "reported_value": "182.3",
+        "qualifier": "REPORTED",
+        "value": 182.3,
+        "unit": "g L−1",
+        "basis": "Empirical dry-cell biomass concentration in the 500 L pilot. Source biomass-yield terminology does not introduce a mass-of-substrate denominator. Exact value is transcribed from prose, not digitized.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "Pilot Results reports a highest biomass concentration of 182.3 g L−1 on Day 9 and calls it 14% higher than the highest cell density of 160 g L−1 achieved in the 7.5 L fermentor. The 160 statement has no explicit day in that paragraph. This is the authors’ particular comparison; the 14% is retained only as a source-reported calculation and is not recomputed. It does not establish matching cultivation clocks, a volume-only causal effect or a documented cross-scale statistical test.",
+            "locator": "PDF p.5, Pilot-Scale Heterotrophic Culture continuation, paragraph below Figure 2.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "The Abstract reports 221.3 g L−1 for optimized 7.5 L cultivation during 12 days and 182.3 g L−1 for 500 L cultivation in 9 days. The Discussion explicitly places those values on Day 12 and Day 9, respectively; pilot Results also explicitly gives Day 9. The 221.3 bench maximum and the pilot-Results designation of 160 as the highest bench density are retained as conflicting source accounts. The actual Figure 3A biomass curve extends to day 12; it is not digitized to replace either literal or assign a day to 160. No correction, averaging, new ratio or alternative improvement claim resolves the discrepancy.",
+            "locator": "PDF p.1 Abstract; p.9 Discussion, opening paragraph; actual Figure 3A p.6; conflicting pilot Results p.5.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "Biomass dry weight is measured by harvesting samples at each time point, washing twice with 0.5M NH4HCO3, filtering on pre-dried/pre-weighed 1.2 μm GF/C paper, drying overnight at 105°C in a vacuum oven and cooling for 20 min in a desiccator before weighing. The selected g L−1 values are empirical dry-cell biomass concentrations, even where the source calls them biomass yield. No substrate-normalized yield denominator, new conversion or new calculated value is introduced.",
+            "locator": "PDF p.3, Measurement of Biomass dry Weight and Glucose Consumption; selected concentration accounts pp.1,5,9.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          },
+          {
+            "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+            "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+            "claim": "Methods states all experiments were conducted in at least triplicate and describes figure results as mean ± SD. The actual Figure 3 caption specifically calls its data mean values ±SD from triplicate measurements (n = 3). Panel A is 7.5 L and panel B is 500 L; biomass uses the left axis and circular markers, while astaxanthin content uses the separate right axis and bars. Exact SD values are not printed for the three selected prose biomass literals. Independent fermenter-run versus technical-measurement replication is not resolved, and error bars are not digitized. General one-way ANOVA/Dunnett wording supplies no specific cross-scale biomass test here.",
+            "locator": "PDF p.4, Statistical Analysis; actual Figure 3 panels A–B and complete caption p.6.",
+            "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+          }
+        ]
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "atcc30412-pilot-results-biomass-comparison",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "atcc30412-optimized-bench",
+        "atcc30412-optimized-pilot"
+      ],
+      "measurement_ids": [
+        "atcc30412-bench-results-maximum",
+        "atcc30412-pilot-maximum"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The pilot Results explicitly compares the same reported strain grown under optimal conditions in 7.5 L and 500 L fermentors, using 160 g L−1 bench and 182.3 g L−1 pilot. This is the authors’ selected comparison. The pilot is explicitly Day 9, the 160 bench clock is unreported there, controls and run replication are incomplete, and Discussion instead gives 221.3 explicitly on bench Day 12, while the Abstract describes 221.3 during 12 days. A matched-time or scale-only causal comparison is not established.",
+      "interpretation": "Authors call the pilot result 14% higher than their 160 bench comparator. Retain this source-reported percentage without recomputation or using 221.3 as its denominator. Their word significant is not promoted to a verified cross-scale statistical test. The conflicting highest-bench accounts remain unresolved.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "The experimental organism is Chromochloris zofingiensis (ATCC 30412), obtained from the American Type Culture Collection. The reported accession and organism label are retained without an independent catalog, sequence or taxonomic equivalence check. The other algal species and cited studies are not these experiments.",
+          "locator": "Original PDF p.2, Materials and Methods, Microalgal Strain and Growth Media.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "The study actually scales the optimized heterotrophic fed-batch cultivation from the 7.5 L bench fermenter to a 500 L fermentor. The 500 L value is the vessel designation; an actual initial working fill, inoculum amount and final broth volume for that pilot are not stated in the retained scale-up passage. The source calls the conditions optimal but does not provide a complete scale-specific controls and medium-composition account for the pilot.",
+          "locator": "PDF p.5, Pilot-Scale Heterotrophic Culture of C. zofingiensis Under the Optimal Culture Conditions; actual Figure 3 caption p.6; Conclusion p.12.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "Pilot Results reports a highest biomass concentration of 182.3 g L−1 on Day 9 and calls it 14% higher than the highest cell density of 160 g L−1 achieved in the 7.5 L fermentor. The 160 statement has no explicit day in that paragraph. This is the authors’ particular comparison; the 14% is retained only as a source-reported calculation and is not recomputed. It does not establish matching cultivation clocks, a volume-only causal effect or a documented cross-scale statistical test.",
+          "locator": "PDF p.5, Pilot-Scale Heterotrophic Culture continuation, paragraph below Figure 2.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "The Abstract reports 221.3 g L−1 for optimized 7.5 L cultivation during 12 days and 182.3 g L−1 for 500 L cultivation in 9 days. The Discussion explicitly places those values on Day 12 and Day 9, respectively; pilot Results also explicitly gives Day 9. The 221.3 bench maximum and the pilot-Results designation of 160 as the highest bench density are retained as conflicting source accounts. The actual Figure 3A biomass curve extends to day 12; it is not digitized to replace either literal or assign a day to 160. No correction, averaging, new ratio or alternative improvement claim resolves the discrepancy.",
+          "locator": "PDF p.1 Abstract; p.9 Discussion, opening paragraph; actual Figure 3A p.6; conflicting pilot Results p.5.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "Biomass dry weight is measured by harvesting samples at each time point, washing twice with 0.5M NH4HCO3, filtering on pre-dried/pre-weighed 1.2 μm GF/C paper, drying overnight at 105°C in a vacuum oven and cooling for 20 min in a desiccator before weighing. The selected g L−1 values are empirical dry-cell biomass concentrations, even where the source calls them biomass yield. No substrate-normalized yield denominator, new conversion or new calculated value is introduced.",
+          "locator": "PDF p.3, Measurement of Biomass dry Weight and Glucose Consumption; selected concentration accounts pp.1,5,9.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "Methods states all experiments were conducted in at least triplicate and describes figure results as mean ± SD. The actual Figure 3 caption specifically calls its data mean values ±SD from triplicate measurements (n = 3). Panel A is 7.5 L and panel B is 500 L; biomass uses the left axis and circular markers, while astaxanthin content uses the separate right axis and bars. Exact SD values are not printed for the three selected prose biomass literals. Independent fermenter-run versus technical-measurement replication is not resolved, and error bars are not digitized. General one-way ANOVA/Dunnett wording supplies no specific cross-scale biomass test here.",
+          "locator": "PDF p.4, Statistical Analysis; actual Figure 3 panels A–B and complete caption p.6.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        },
+        {
+          "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+          "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+          "claim": "The subsequent two-stage induction experiment is a separate 7.5 L treatment cohort. Its Results reports 160 g L−1 after 10 days, then 235.4 g L−1 on Day 16 after altered C/N, GA3 and NaCl treatment. That day-10 value is not used to date the 160 in the pilot-Results comparison. The 235.4 result, astaxanthin contents/yields, fatty-acid endpoints and other species’ results are excluded from the selected biomass scale comparison.",
+          "locator": "PDF p.9, induction Results immediately before Discussion; p.10 Discussion continuation; Figure 7 caption p.11; Abstract p.1.",
+          "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "The article explicitly supplies ATCC 30412, but no independent collection/sequence/taxonomy crosswalk was queried."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "atcc30412-seed-flask",
+      "reason": "The retained seed passage supplies cultivation conditions but no quantitative biomass endpoint for this flask stage."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "atcc30412-seed-flask",
+      "reason": "Absolute transferred inoculum and final seed culture volume are not established by the 10% (v/v) statement."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "atcc30412-optimized-bench",
+      "reason": "The 3 L initial working volume and 5L maximum operating ceiling do not establish actual culture volume at any selected endpoint, final broth or absolute inoculum amount."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "atcc30412-optimized-pilot",
+      "reason": "500 L is the fermentor designation; pilot working/initial-medium/inoculum/final-broth volumes are not stated in the retained pilot passage."
+    },
+    {
+      "scope": "media",
+      "reason": "The complete modified Endo recipe and pilot-specific nutrient/feeding account are not printed in the retained passages. Literal nitrogen-to-carbon ratio wording is not corrected or inverted."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "atcc30412-optimized-bench",
+      "reason": "The 160 highest-density account has no explicit clock and conflicts with the 221.3 Day 12 maximum. The separate induction day-10 160 is not used to repair it."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Figure 3 gives mean ±SD from triplicate measurements, while Methods says at least triplicate experiments. Independent fermenter-run versus technical measurement hierarchy and scalar SD values are unresolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The authors explicitly compare their selected Results accounts, but bench clock, controls, endpoint inconsistency and a specific cross-scale statistical test are unresolved."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No PISCES resource metadata or process-equivalence link was verified; no flowsheet content is imported."
+    }
+  ],
+  "limitations": [
+    "Only the source-reported ATCC 30412 identity is retained. No equivalence with SAG 211–14 or any other strain is inferred.",
+    "Nominal 7.5 L and 500 L vessels are not their working fills. Bench initial working 3 L is distinct from the 5L culture-volume upper limit. Withdrawn 500 ml and 10% inoculum are not new vessels or summed into a culture volume.",
+    "The source calls 160 the highest bench density in pilot Results but Discussion separately gives 221.3 explicitly on Day 12, while the Abstract describes 221.3 during 12 days. Both accounts remain explicit; neither is averaged, corrected or relabelled as another experiment without source support.",
+    "The source-reported 14% comparison is tied only to its 160 and 182.3 accounts. No alternative ratio, numerical difference or cross-scale significance is calculated.",
+    "Figure 3A and B have different displayed cultivation clocks and separate biomass and astaxanthin axes. Prose supplies exact biomass values; no point, error bar or time for 160 is digitized.",
+    "Triplicate measurements and the broader Methods statement do not resolve independent fermenter replication. Numerical SDs for the three selected prose endpoints are not supplied.",
+    "Medium information is partial. Agar is for plates; optimization nitrogen arms remain separate; the literal nitrogen-to-carbon 32:1 wording is not silently inverted. Bench operating settings are not automatically assigned to the pilot.",
+    "The separate induction cohort and its Day 16 235.4 biomass, astaxanthin and lipid outcomes are excluded. Its Day 10 160 result does not timestamp the pilot-Results comparator.",
+    "Source dry-weight concentrations are OBSERVED empirical assay results. Source biomass-yield terminology does not establish a substrate-normalized yield denominator.",
+    "The exact registered primary PDF is reused. No supplement, external assay protocol, raw data or ATCC catalogue entry was acquired; original publication receipt was pending and no completed sharing is claimed."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+      "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+      "claim": "The experimental organism is Chromochloris zofingiensis (ATCC 30412), obtained from the American Type Culture Collection. The reported accession and organism label are retained without an independent catalog, sequence or taxonomic equivalence check. The other algal species and cited studies are not these experiments.",
+      "locator": "Original PDF p.2, Materials and Methods, Microalgal Strain and Growth Media.",
+      "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+      "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+      "claim": "A single colony is grown in 250 ml Erlenmeyer flasks containing 100 ml sterilized modified Endo medium for 7 days at 26°C and 180 rpm. Exponential-phase cells are used as a 10% (v/v) inoculum for fermentation experiments. The flask designation and medium charge are separate roles; no absolute transferred inoculum volume or final flask culture volume is derived.",
+      "locator": "PDF p.2, Culture Conditions, first paragraph.",
+      "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+      "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+      "claim": "Bench fermentation uses 7.5 L BIOFLO and CELLIGEN 310 fermenters with an initial working volume of 3 L. The next page states a maximum culture volume of 5L and discharges 500 ml when culture volume almost reaches that maximum. The 5L statement is an operating upper bound, not an observed attained or final volume; 500 ml is a withdrawal amount, not another vessel or fill. Nominal vessel, initial working culture and upper culture-volume limit remain distinct.",
+      "locator": "PDF pp.2–3, Culture Conditions, first paragraph continued onto p.3.",
+      "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+      "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+      "claim": "Maintenance and seed culture use modified Endo medium; the source names 3 g L−1 KNO3 and adds 15 g L−1 agar for plates. Plate agar is not assigned to liquid fermentations. The bench optimization replaces the initial nitrogen source with NaNO3, urea or NH4Cl, and Results selects NH4Cl for the later optimization experiments. The Methods literally calls 32:1 a molar ratio of nitrogen to carbon; that wording is not silently inverted. The retained text does not print a complete Endo formulation or an unambiguous final NH4Cl concentration for the selected optimized batch.",
+      "locator": "PDF p.2, Microalgal Strain and Growth Media and Culture Conditions, first paragraph; p.3, Culture Conditions, nitrogen-source paragraph; p.4, Optimization of Heterotrophic Culturing Conditions, first paragraph.",
+      "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+      "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+      "claim": "The bench protocol states 2.0 L min−1 aeration, dissolved oxygen controlled at about 20% by coupling to stirring speed, and pH 6.5 ± 0.5 maintained by NH3·H2O. Initial glucose is 20 g·L−1; when it falls to 5 g L−1, the source feeds a 25-fold concentrated batch medium containing 750 g·L−1 glucose. Results selects 26°C and pH 6.5 and describes 10 g L−1 as the glucose condition with the highest result in the separate glucose screen. The individual screens are not treated as additional selected scale-transfer endpoints. Pilot-specific airflow, stirring, dissolved-oxygen control and feeding schedules are not supplied by the retained pilot paragraph and are not copied from the bench protocol.",
+      "locator": "PDF p.3, Culture Conditions; p.4, Optimization of Heterotrophic Culturing Conditions; p.5, Pilot-Scale Heterotrophic Culture continuation.",
+      "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+      "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+      "claim": "The study actually scales the optimized heterotrophic fed-batch cultivation from the 7.5 L bench fermenter to a 500 L fermentor. The 500 L value is the vessel designation; an actual initial working fill, inoculum amount and final broth volume for that pilot are not stated in the retained scale-up passage. The source calls the conditions optimal but does not provide a complete scale-specific controls and medium-composition account for the pilot.",
+      "locator": "PDF p.5, Pilot-Scale Heterotrophic Culture of C. zofingiensis Under the Optimal Culture Conditions; actual Figure 3 caption p.6; Conclusion p.12.",
+      "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+      "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+      "claim": "Pilot Results reports a highest biomass concentration of 182.3 g L−1 on Day 9 and calls it 14% higher than the highest cell density of 160 g L−1 achieved in the 7.5 L fermentor. The 160 statement has no explicit day in that paragraph. This is the authors’ particular comparison; the 14% is retained only as a source-reported calculation and is not recomputed. It does not establish matching cultivation clocks, a volume-only causal effect or a documented cross-scale statistical test.",
+      "locator": "PDF p.5, Pilot-Scale Heterotrophic Culture continuation, paragraph below Figure 2.",
+      "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+      "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+      "claim": "The Abstract reports 221.3 g L−1 for optimized 7.5 L cultivation during 12 days and 182.3 g L−1 for 500 L cultivation in 9 days. The Discussion explicitly places those values on Day 12 and Day 9, respectively; pilot Results also explicitly gives Day 9. The 221.3 bench maximum and the pilot-Results designation of 160 as the highest bench density are retained as conflicting source accounts. The actual Figure 3A biomass curve extends to day 12; it is not digitized to replace either literal or assign a day to 160. No correction, averaging, new ratio or alternative improvement claim resolves the discrepancy.",
+      "locator": "PDF p.1 Abstract; p.9 Discussion, opening paragraph; actual Figure 3A p.6; conflicting pilot Results p.5.",
+      "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+      "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+      "claim": "Biomass dry weight is measured by harvesting samples at each time point, washing twice with 0.5M NH4HCO3, filtering on pre-dried/pre-weighed 1.2 μm GF/C paper, drying overnight at 105°C in a vacuum oven and cooling for 20 min in a desiccator before weighing. The selected g L−1 values are empirical dry-cell biomass concentrations, even where the source calls them biomass yield. No substrate-normalized yield denominator, new conversion or new calculated value is introduced.",
+      "locator": "PDF p.3, Measurement of Biomass dry Weight and Glucose Consumption; selected concentration accounts pp.1,5,9.",
+      "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+      "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+      "claim": "Methods states all experiments were conducted in at least triplicate and describes figure results as mean ± SD. The actual Figure 3 caption specifically calls its data mean values ±SD from triplicate measurements (n = 3). Panel A is 7.5 L and panel B is 500 L; biomass uses the left axis and circular markers, while astaxanthin content uses the separate right axis and bars. Exact SD values are not printed for the three selected prose biomass literals. Independent fermenter-run versus technical-measurement replication is not resolved, and error bars are not digitized. General one-way ANOVA/Dunnett wording supplies no specific cross-scale biomass test here.",
+      "locator": "PDF p.4, Statistical Analysis; actual Figure 3 panels A–B and complete caption p.6.",
+      "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+    },
+    {
+      "reference": "https://doi.org/10.3389/fbioe.2022.834230",
+      "title": "Chen et al. (2022). Effective Two-Stage Heterotrophic Cultivation of the Unicellular Green Microalga Chromochloris zofingiensis Enabled Ultrahigh Biomass and Astaxanthin Production",
+      "claim": "The subsequent two-stage induction experiment is a separate 7.5 L treatment cohort. Its Results reports 160 g L−1 after 10 days, then 235.4 g L−1 on Day 16 after altered C/N, GA3 and NaCl treatment. That day-10 value is not used to date the 160 in the pilot-Results comparison. The 235.4 result, astaxanthin contents/yields, fatty-acid endpoints and other species’ results are excluded from the selected biomass scale comparison.",
+      "locator": "PDF p.9, induction Results immediately before Discussion; p.10 Discussion continuation; Figure 7 caption p.11; Abstract p.1.",
+      "source_license": "CC BY 4.0: original PDF p.13 states CC BY; the article-specific publisher copyright link resolves to https://creativecommons.org/licenses/by/4.0/."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-18T23:27:50Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Add reviewed ATCC30412 biomass scale-transfer evidence",
+      "history_file": "history/records/chromochloris-zofingiensis-atcc30412-biomass-scale-transfer/2026-12-18T232750Z-codex-researcher-fd4e63.yaml"
+    }
+  ]
+}

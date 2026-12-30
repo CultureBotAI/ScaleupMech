@@ -1,0 +1,760 @@
+{
+  "id": "ScaleupMech:trichoderma-sp-kmf006-cellulase-scale-context",
+  "name": "Trichoderma sp. KMF006 flask and bioreactor cellulase activity contexts",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Actual KMF006 cultivation in the Baf-1% BC flask turbulence cohort and the A3-180_Imp reactor condition. The record retains three flask maximum activities and three reactor day-12 activities as separate observed contexts, with distinct vessel/working volumes, sampling and replication scopes. No matched pairwise scale comparison or volume-only effect is asserted.",
+  "organism": {
+    "reported_name": "Trichoderma sp.",
+    "strain_label": "KMF006",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/ijms26083731",
+        "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+        "claim": "The study identifies its cellulase-producing organism as Trichoderma sp. KMF006, previously isolated in cited work. Both retained cultivation contexts use this source-reported strain. No species name, external accession, taxonomic synonym or complete genotype is inferred.",
+        "locator": "Section 3.1, Microorganism and Pre-Culture Conditions, first paragraph; article title. Verified 20-page publisher PDF: p. 14; title p. 1.",
+        "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Two actual submerged-cultivation contexts from one strain-specific optimization study. EG, BGL and CBH volumetric activities remain separate assays. Earlier flask screens, other reactor arms, protein-normalized activities, concentrated-supernatant FPU and seed cultures are excluded.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/ijms26083731",
+        "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+        "claim": "The source experimentally tests optimal flask conditions and then sequentially applies carbon ratio, agitation and turbulence choices in the reactor. Its selected flask values are maxima from the turbulence cohort; Section 2.4 describes flask enzyme production for up to 18 days, whereas the selected reactor values are final day-12 activities. The study does not establish a matched between-scale hypothesis test or isolated volume effect for this selected pair. Figure 3 presents within-flask specific activities and fold improvements, while Figure 4a presents reactor volumetric activities; neither supplies a new cross-scale ratio for this record.",
+        "locator": "Sections 2.3, 2.4 and 4; Table 1 turbulence block; Table 2; actual Figures 3 and 4 with captions. Verified 20-page publisher PDF: pp. 9–13 and 16–17; Tables 1/2 pp. 3/6; Figures 3/4 pp. 8/12.",
+        "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "reference": "https://doi.org/10.3390/ijms26083731",
+        "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+        "claim": "The 250 mL baffled flask containing 100 mL PDB in Section 3.1 is a separate 5-day preculture at 26 °C and 150 rpm. It provides inoculum and is not the selected production-flask context, despite sharing the same numerical vessel and medium amounts. Source inoculation percentages are not converted into absolute volumes or added to working volumes.",
+        "locator": "Section 3.1, second paragraph; Sections 3.2 and 3.5, 5% (v/v) preculture statements; Section 3.4 production-flask description. Verified 20-page publisher PDF: pp. 14–15.",
+        "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "reference": "https://doi.org/10.3390/ijms26083731",
+        "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+        "claim": "For flask experiments, Section 3.6.4 states three independent cultures with duplicate technical measurements and reports n = 6; Table 1 defines its displayed uncertainty as SD. For each reactor condition, Section 3.5 explicitly says a single run, with three biological samples collected at 3-day intervals and each measured in duplicate. Figure 4 instead calls its six measurements three biological replicates measured in duplicate. These statements are preserved without claiming three independent reactor runs or matched replication across scales. The reported ANOVA/Tukey tests and letter groups concern treatments within their experimental cohorts, not a tested Baf-1% BC versus A3-180_Imp pair.",
+        "locator": "Section 3.6.4; Section 3.5, final sentences; Table 1 footnote; Figure 4 caption. Verified 20-page publisher PDF: pp. 15–16; Table 1 p. 3; Figure 4 caption p. 12.",
+        "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "reference": "https://doi.org/10.3390/ijms26083731",
+        "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+        "claim": "Flask sampling in Section 3.2 uses a 1 mL aliquot followed by centrifugation for supernatant assays, and Section 3.4 refers back to the sampling procedure. Reactor monitoring is described at 3-day intervals but its aliquot-specific preparation is not separately specified. The explicit postcultivation reactor centrifugation, filtration and concentration to 1/60 of the initial volume precede FPU testing. Those concentration operations are not assigned to the selected culture-monitoring EG/BGL/CBH values.",
+        "locator": "Sections 3.2 and 3.4, sampling passages; Section 3.5, final two paragraphs; Section 3.6.3, FPU Analysis. Verified 20-page publisher PDF: pp. 14–16.",
+        "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "reference": "https://www.mdpi.com/article/10.3390/ijms26083731/s1",
+        "title": "Myeong, Lee and Yun (2025). Supplementary Materials to the KMF006 cellulase study",
+        "claim": "Actual Figure S3 shows the separate four flask turbulence trajectories with EG, BGL, CBH and protein panels, including the Baf-1% BC series and SD bars from six measurements. Figure S4 shows the four reactor trajectories through day 12, identifies A3-180_Imp and explicitly describes the reactor cultures as using 1% biochar without restating the percentage basis. Its caption repeats three biological replicates measured in duplicate, which is retained alongside the main Methods single-run statement. The S4 excluded-control caption prints Avicel:Cellulose = 4:1, whereas the main Table 2 and Section 3.5 give 4:0; the selected A3C1 condition is consistently 3:1. No plotted point or uncertainty interval is digitized.",
+        "locator": "Associated four-page ijms-3568452-supplementary.pdf, Figure S3 and caption p. 3; Figure S4 and caption p. 4. Public NLM attachment: https://pmc-oa-opendata.s3.amazonaws.com/PMC12027645.1/ijms-26-03731-s001.zip .",
+        "source_license": "Associated article is CC BY 4.0; public NLM OA metadata lists CC BY and this supplement as article media. The supplement itself has no separate printed licence notice."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "kmf006-flask-baf-1pct-bc",
+      "name": "Baf-1% BC production-flask turbulence cohort",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Baffled-bottom flask at 180 rpm with A3C1 and 1% (w/v) biochar. Section 3.4 directly states the vessel/working volumes and treatment; it refers back for the remaining medium, culture and sampling conditions using a printed Section 2.2 cross-reference. This cohort is separate from the earlier 150 mL flask screens and the PDB seed.",
+      "strain_context": {
+        "summary": "Source-reported Trichoderma sp. KMF006.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "The study identifies its cellulase-producing organism as Trichoderma sp. KMF006, previously isolated in cited work. Both retained cultivation contexts use this source-reported strain. No species name, external accession, taxonomic synonym or complete genotype is inferred.",
+            "locator": "Section 3.1, Microorganism and Pre-Culture Conditions, first paragraph; article title. Verified 20-page publisher PDF: p. 14; title p. 1.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Baffled-bottom production flask",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "mL",
+            "basis": "Stated production-flask vessel size in the turbulence experiment; separate from the preculture flask with the same nominal size.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/ijms26083731",
+                "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+                "claim": "The selected turbulence experiment Baf-1% BC used a 250 mL baffled-bottom production flask with an explicitly stated 100 mL working volume, Avicel:cellulose = 3:1 (w/v), 180 rpm and 1% (w/v) biochar. Section 3.4 distinguishes it from round-bottom and biochar-free treatments. These are not the earlier carbon-composition or agitation-only cohorts.",
+                "locator": "Section 3.4, both paragraphs; Table 2, Flask / Turbulence efficiency / Baf-1% BC row. Verified 20-page publisher PDF: pp. 14–15; Table 2 p. 6.",
+                "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "reference": "https://doi.org/10.3390/ijms26083731",
+                "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+                "claim": "The 250 mL baffled flask containing 100 mL PDB in Section 3.1 is a separate 5-day preculture at 26 °C and 150 rpm. It provides inoculum and is not the selected production-flask context, despite sharing the same numerical vessel and medium amounts. Source inoculation percentages are not converted into absolute volumes or added to working volumes.",
+                "locator": "Section 3.1, second paragraph; Sections 3.2 and 3.5, 5% (v/v) preculture statements; Section 3.4 production-flask description. Verified 20-page publisher PDF: pp. 14–15.",
+                "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "component": "Baffled-bottom production flask",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "mL",
+            "basis": "Explicit working volume in each turbulence-experiment flask. No inoculum addition, final fill or sample-volume correction is calculated.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/ijms26083731",
+                "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+                "claim": "The selected turbulence experiment Baf-1% BC used a 250 mL baffled-bottom production flask with an explicitly stated 100 mL working volume, Avicel:cellulose = 3:1 (w/v), 180 rpm and 1% (w/v) biochar. Section 3.4 distinguishes it from round-bottom and biochar-free treatments. These are not the earlier carbon-composition or agitation-only cohorts.",
+                "locator": "Section 3.4, both paragraphs; Table 2, Flask / Turbulence efficiency / Baf-1% BC row. Verified 20-page publisher PDF: pp. 14–15; Table 2 p. 6.",
+                "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "A3C1 Avicel:cellulose = 3:1 (w/v) with 1% (w/v) biochar. Section 3.4 refers back for basal medium/culture conditions; Section 3.2 prints a K2HPO4-containing formula and initial pH 5.03. The source cross-reference and chemical expressions remain unresolved rather than normalized.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "The selected turbulence experiment Baf-1% BC used a 250 mL baffled-bottom production flask with an explicitly stated 100 mL working volume, Avicel:cellulose = 3:1 (w/v), 180 rpm and 1% (w/v) biochar. Section 3.4 distinguishes it from round-bottom and biochar-free treatments. These are not the earlier carbon-composition or agitation-only cohorts.",
+            "locator": "Section 3.4, both paragraphs; Table 2, Flask / Turbulence efficiency / Baf-1% BC row. Verified 20-page publisher PDF: pp. 14–15; Table 2 p. 6.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "For the earlier flask basal-medium description, Section 3.2 prints yeast extract 10 g·L−1, H2PO4 5 g·L−1, K2HPO4 5 g·L−1 and MgSO4·7H2O 3 g·L−1, initial pH 5.03 and 31.3 °C. Section 3.4 carries forward medium, culture and sampling conditions but its cross-reference says Section 2.2, a Results subsection. The selected Baf-1% BC ratio, shaking speed, biochar and working volume are stated directly in Section 3.4/Table 2. The printed cross-reference and formulas are not silently repaired or used to claim complete medium equivalence with the reactor.",
+            "locator": "Section 3.2, basal-medium and sampling paragraphs; Section 3.4, final paragraph; Table 2, Baf-1% BC row and footnote (3). Verified 20-page publisher PDF: pp. 14–15; Table 2 p. 6.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/ijms26083731",
+          "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+          "claim": "The selected turbulence experiment Baf-1% BC used a 250 mL baffled-bottom production flask with an explicitly stated 100 mL working volume, Avicel:cellulose = 3:1 (w/v), 180 rpm and 1% (w/v) biochar. Section 3.4 distinguishes it from round-bottom and biochar-free treatments. These are not the earlier carbon-composition or agitation-only cohorts.",
+          "locator": "Section 3.4, both paragraphs; Table 2, Flask / Turbulence efficiency / Baf-1% BC row. Verified 20-page publisher PDF: pp. 14–15; Table 2 p. 6.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms26083731",
+          "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+          "claim": "For the earlier flask basal-medium description, Section 3.2 prints yeast extract 10 g·L−1, H2PO4 5 g·L−1, K2HPO4 5 g·L−1 and MgSO4·7H2O 3 g·L−1, initial pH 5.03 and 31.3 °C. Section 3.4 carries forward medium, culture and sampling conditions but its cross-reference says Section 2.2, a Results subsection. The selected Baf-1% BC ratio, shaking speed, biochar and working volume are stated directly in Section 3.4/Table 2. The printed cross-reference and formulas are not silently repaired or used to claim complete medium equivalence with the reactor.",
+          "locator": "Section 3.2, basal-medium and sampling paragraphs; Section 3.4, final paragraph; Table 2, Baf-1% BC row and footnote (3). Verified 20-page publisher PDF: pp. 14–15; Table 2 p. 6.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms26083731",
+          "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+          "claim": "For flask experiments, Section 3.6.4 states three independent cultures with duplicate technical measurements and reports n = 6; Table 1 defines its displayed uncertainty as SD. For each reactor condition, Section 3.5 explicitly says a single run, with three biological samples collected at 3-day intervals and each measured in duplicate. Figure 4 instead calls its six measurements three biological replicates measured in duplicate. These statements are preserved without claiming three independent reactor runs or matched replication across scales. The reported ANOVA/Tukey tests and letter groups concern treatments within their experimental cohorts, not a tested Baf-1% BC versus A3-180_Imp pair.",
+          "locator": "Section 3.6.4; Section 3.5, final sentences; Table 1 footnote; Figure 4 caption. Verified 20-page publisher PDF: pp. 15–16; Table 1 p. 3; Figure 4 caption p. 12.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    {
+      "condition_id": "kmf006-reactor-a3-180-imp",
+      "name": "A3-180_Imp submerged-fermentation reactor",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual reactor culture at 31.3 °C and initial pH 5.03, with 2 L/min aeration, 5% (v/v) preculture, A3C1, 180 rpm and an impeller added for turbulence. The selected monitoring endpoint is day 12. One run per condition is stated; it is not three independent reactors.",
+      "strain_context": {
+        "summary": "Source-reported Trichoderma sp. KMF006.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "The study identifies its cellulase-producing organism as Trichoderma sp. KMF006, previously isolated in cited work. Both retained cultivation contexts use this source-reported strain. No species name, external accession, taxonomic synonym or complete genotype is inferred.",
+            "locator": "Section 3.1, Microorganism and Pre-Culture Conditions, first paragraph; article title. Verified 20-page publisher PDF: p. 14; title p. 1.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "SmF bioreactor",
+          "quantity": {
+            "reported_value": "10",
+            "qualifier": "REPORTED",
+            "value": 10,
+            "unit": "L",
+            "basis": "Reported bioreactor vessel size; distinct from its explicit working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/ijms26083731",
+                "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+                "claim": "The selected A3-180_Imp experiment used the 10 L submerged-fermentation bioreactor with an explicit 6 L working volume. Section 3.5 reports 31.3 °C, initial pH 5.03, 5% (v/v) preculture and 2 L/min aeration. A3-180_Imp combines the A3C1 Avicel:cellulose 3:1 ratio and 180 rpm with impeller-induced turbulence. No final broth or absolute inoculum volume is calculated.",
+                "locator": "Section 3.5, first three paragraphs; Table 2, Reactor / A3-180_Imp row. Verified 20-page publisher PDF: p. 15; Table 2 p. 6.",
+                "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "component": "SmF bioreactor",
+          "quantity": {
+            "reported_value": "6",
+            "qualifier": "REPORTED",
+            "value": 6,
+            "unit": "L",
+            "basis": "Explicit working volume of the bioreactor. No absolute inoculum, final broth or derived scale ratio is supplied.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/ijms26083731",
+                "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+                "claim": "The selected A3-180_Imp experiment used the 10 L submerged-fermentation bioreactor with an explicit 6 L working volume. Section 3.5 reports 31.3 °C, initial pH 5.03, 5% (v/v) preculture and 2 L/min aeration. A3-180_Imp combines the A3C1 Avicel:cellulose 3:1 ratio and 180 rpm with impeller-induced turbulence. No final broth or absolute inoculum volume is calculated.",
+                "locator": "Section 3.5, first three paragraphs; Table 2, Reactor / A3-180_Imp row. Verified 20-page publisher PDF: p. 15; Table 2 p. 6.",
+                "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "A3C1 Avicel:cellulose = 3:1 (w/v). The separately printed reactor basal recipe uses H2PO4 and KH2PO4, unlike the flask K2HPO4 expression. The Figure S4 caption explicitly adds 1% biochar for the reactor cultures without restating its percentage basis; no mass amount or complete medium equivalence is inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "The selected A3-180_Imp experiment used the 10 L submerged-fermentation bioreactor with an explicit 6 L working volume. Section 3.5 reports 31.3 °C, initial pH 5.03, 5% (v/v) preculture and 2 L/min aeration. A3-180_Imp combines the A3C1 Avicel:cellulose 3:1 ratio and 180 rpm with impeller-induced turbulence. No final broth or absolute inoculum volume is calculated.",
+            "locator": "Section 3.5, first three paragraphs; Table 2, Reactor / A3-180_Imp row. Verified 20-page publisher PDF: p. 15; Table 2 p. 6.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "The bioreactor basal medium is printed as yeast extract 10 g·L−1, H2PO4 5 g·L−1, KH2PO4 5 g·L−1 and MgSO4·7H2O 3 g·L−1. This differs from the flask Section 3.2 K2HPO4 expression. A3-180_Imp uses the A3C1 carbon ratio. The main reactor description and Table 2 do not separately restate biochar, but the associated Figure S4 caption explicitly describes reactor cultures with 1% biochar. Its percentage basis is not restated there. The source formulas are not normalized and complete between-context medium equivalence is not asserted.",
+            "locator": "Sections 3.2 and 3.5, respective basal-medium paragraphs; Section 3.5 operational groups; Table 2 reactor rows; associated Supplementary Figure S4 caption, supplement p. 4. Verified 20-page publisher PDF: pp. 14–15; Table 2 p. 6.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://www.mdpi.com/article/10.3390/ijms26083731/s1",
+            "title": "Myeong, Lee and Yun (2025). Supplementary Materials to the KMF006 cellulase study",
+            "claim": "Actual Figure S3 shows the separate four flask turbulence trajectories with EG, BGL, CBH and protein panels, including the Baf-1% BC series and SD bars from six measurements. Figure S4 shows the four reactor trajectories through day 12, identifies A3-180_Imp and explicitly describes the reactor cultures as using 1% biochar without restating the percentage basis. Its caption repeats three biological replicates measured in duplicate, which is retained alongside the main Methods single-run statement. The S4 excluded-control caption prints Avicel:Cellulose = 4:1, whereas the main Table 2 and Section 3.5 give 4:0; the selected A3C1 condition is consistently 3:1. No plotted point or uncertainty interval is digitized.",
+            "locator": "Associated four-page ijms-3568452-supplementary.pdf, Figure S3 and caption p. 3; Figure S4 and caption p. 4. Public NLM attachment: https://pmc-oa-opendata.s3.amazonaws.com/PMC12027645.1/ijms-26-03731-s001.zip .",
+            "source_license": "Associated article is CC BY 4.0; public NLM OA metadata lists CC BY and this supplement as article media. The supplement itself has no separate printed licence notice."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/ijms26083731",
+          "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+          "claim": "The selected A3-180_Imp experiment used the 10 L submerged-fermentation bioreactor with an explicit 6 L working volume. Section 3.5 reports 31.3 °C, initial pH 5.03, 5% (v/v) preculture and 2 L/min aeration. A3-180_Imp combines the A3C1 Avicel:cellulose 3:1 ratio and 180 rpm with impeller-induced turbulence. No final broth or absolute inoculum volume is calculated.",
+          "locator": "Section 3.5, first three paragraphs; Table 2, Reactor / A3-180_Imp row. Verified 20-page publisher PDF: p. 15; Table 2 p. 6.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms26083731",
+          "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+          "claim": "The bioreactor basal medium is printed as yeast extract 10 g·L−1, H2PO4 5 g·L−1, KH2PO4 5 g·L−1 and MgSO4·7H2O 3 g·L−1. This differs from the flask Section 3.2 K2HPO4 expression. A3-180_Imp uses the A3C1 carbon ratio. The main reactor description and Table 2 do not separately restate biochar, but the associated Figure S4 caption explicitly describes reactor cultures with 1% biochar. Its percentage basis is not restated there. The source formulas are not normalized and complete between-context medium equivalence is not asserted.",
+          "locator": "Sections 3.2 and 3.5, respective basal-medium paragraphs; Section 3.5 operational groups; Table 2 reactor rows; associated Supplementary Figure S4 caption, supplement p. 4. Verified 20-page publisher PDF: pp. 14–15; Table 2 p. 6.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "reference": "https://doi.org/10.3390/ijms26083731",
+          "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+          "claim": "For flask experiments, Section 3.6.4 states three independent cultures with duplicate technical measurements and reports n = 6; Table 1 defines its displayed uncertainty as SD. For each reactor condition, Section 3.5 explicitly says a single run, with three biological samples collected at 3-day intervals and each measured in duplicate. Figure 4 instead calls its six measurements three biological replicates measured in duplicate. These statements are preserved without claiming three independent reactor runs or matched replication across scales. The reported ANOVA/Tukey tests and letter groups concern treatments within their experimental cohorts, not a tested Baf-1% BC versus A3-180_Imp pair.",
+          "locator": "Section 3.6.4; Section 3.5, final sentences; Table 1 footnote; Figure 4 caption. Verified 20-page publisher PDF: pp. 15–16; Table 1 p. 3; Figure 4 caption p. 12.",
+          "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "reference": "https://www.mdpi.com/article/10.3390/ijms26083731/s1",
+          "title": "Myeong, Lee and Yun (2025). Supplementary Materials to the KMF006 cellulase study",
+          "claim": "Actual Figure S3 shows the separate four flask turbulence trajectories with EG, BGL, CBH and protein panels, including the Baf-1% BC series and SD bars from six measurements. Figure S4 shows the four reactor trajectories through day 12, identifies A3-180_Imp and explicitly describes the reactor cultures as using 1% biochar without restating the percentage basis. Its caption repeats three biological replicates measured in duplicate, which is retained alongside the main Methods single-run statement. The S4 excluded-control caption prints Avicel:Cellulose = 4:1, whereas the main Table 2 and Section 3.5 give 4:0; the selected A3C1 condition is consistently 3:1. No plotted point or uncertainty interval is digitized.",
+          "locator": "Associated four-page ijms-3568452-supplementary.pdf, Figure S3 and caption p. 3; Figure S4 and caption p. 4. Public NLM attachment: https://pmc-oa-opendata.s3.amazonaws.com/PMC12027645.1/ijms-26-03731-s001.zip .",
+          "source_license": "Associated article is CC BY 4.0; public NLM OA metadata lists CC BY and this supplement as article media. The supplement itself has no separate printed licence notice."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "kmf006-flask-eg-activity",
+      "condition_id": "kmf006-flask-baf-1pct-bc",
+      "endpoint": "OTHER",
+      "name": "EG enzymatic activity",
+      "quantity": {
+        "reported_value": "34.41 ± 3.02",
+        "qualifier": "REPORTED",
+        "value": 34.41,
+        "unit": "U/mL",
+        "basis": "Table 1 Turbulence efficiency / Baf-1% BC row: reported maximum EG volumetric activity, mean ± SD. Three independent flask cultures were measured in duplicate (n = 6). One U releases 1 μmol glucose per minute under the endpoint-specific assay conditions. No protein normalization, postcultivation concentration factor or new activity calculation is applied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Table 1, Turbulence efficiency block, Baf-1% BC row, reports maximum EG 34.41 ± 3.02 U/mL, BGL 1.46 ± 0.15 U/mL and CBH 0.33 ± 0.02 U/mL. Its footnote defines mean ± SD from six measurements. The values are maxima for that cohort; they are not substituted from the separate agitation-speed block and are not assigned a common harvest day. Section 2.3 repeats the three means.",
+            "locator": "Table 1, Turbulence effi. (3), Baf-1% BC row and final footnote; Section 2.3, first paragraph. Verified 20-page publisher PDF: Table 1 p. 3; Section 2.3 p. 9.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Section 3.6.1 defines EG activity using the Somogyi–Nelson reducing-sugar assay with CMC substrate. The enzyme sample is incubated at 60 °C for 30 min, and one U is the amount of enzyme releasing 1 μmol glucose per minute under those assay conditions. The selected results retain the reported U/mL volumetric activity, not protein-normalized U/mg, a culture growth rate or an activity newly calculated by the curator.",
+            "locator": "Section 3.6.1, first paragraph; Table 1 EG (U/mL) header; Figure 4a left-axis EG activity (U/mL). Verified 20-page publisher PDF: pp. 15–16; Table 1 p. 3; Figure 4 p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "For flask experiments, Section 3.6.4 states three independent cultures with duplicate technical measurements and reports n = 6; Table 1 defines its displayed uncertainty as SD. For each reactor condition, Section 3.5 explicitly says a single run, with three biological samples collected at 3-day intervals and each measured in duplicate. Figure 4 instead calls its six measurements three biological replicates measured in duplicate. These statements are preserved without claiming three independent reactor runs or matched replication across scales. The reported ANOVA/Tukey tests and letter groups concern treatments within their experimental cohorts, not a tested Baf-1% BC versus A3-180_Imp pair.",
+            "locator": "Section 3.6.4; Section 3.5, final sentences; Table 1 footnote; Figure 4 caption. Verified 20-page publisher PDF: pp. 15–16; Table 1 p. 3; Figure 4 caption p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Flask sampling in Section 3.2 uses a 1 mL aliquot followed by centrifugation for supernatant assays, and Section 3.4 refers back to the sampling procedure. Reactor monitoring is described at 3-day intervals but its aliquot-specific preparation is not separately specified. The explicit postcultivation reactor centrifugation, filtration and concentration to 1/60 of the initial volume precede FPU testing. Those concentration operations are not assigned to the selected culture-monitoring EG/BGL/CBH values.",
+            "locator": "Sections 3.2 and 3.4, sampling passages; Section 3.5, final two paragraphs; Section 3.6.3, FPU Analysis. Verified 20-page publisher PDF: pp. 14–16.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://www.mdpi.com/article/10.3390/ijms26083731/s1",
+            "title": "Myeong, Lee and Yun (2025). Supplementary Materials to the KMF006 cellulase study",
+            "claim": "Actual Figure S3 shows the separate four flask turbulence trajectories with EG, BGL, CBH and protein panels, including the Baf-1% BC series and SD bars from six measurements. Figure S4 shows the four reactor trajectories through day 12, identifies A3-180_Imp and explicitly describes the reactor cultures as using 1% biochar without restating the percentage basis. Its caption repeats three biological replicates measured in duplicate, which is retained alongside the main Methods single-run statement. The S4 excluded-control caption prints Avicel:Cellulose = 4:1, whereas the main Table 2 and Section 3.5 give 4:0; the selected A3C1 condition is consistently 3:1. No plotted point or uncertainty interval is digitized.",
+            "locator": "Associated four-page ijms-3568452-supplementary.pdf, Figure S3 and caption p. 3; Figure S4 and caption p. 4. Public NLM attachment: https://pmc-oa-opendata.s3.amazonaws.com/PMC12027645.1/ijms-26-03731-s001.zip .",
+            "source_license": "Associated article is CC BY 4.0; public NLM OA metadata lists CC BY and this supplement as article media. The supplement itself has no separate printed licence notice."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 1 maximum for the selected turbulence-flask condition, monitored at 3-day intervals. Section 2.4 describes flask enzyme production for up to 18 days; Figure S3 supplies the separate trajectories. No per-cell peak day is reconstructed from the graph or equated to reactor day 12."
+    },
+    {
+      "measurement_id": "kmf006-flask-bgl-activity",
+      "condition_id": "kmf006-flask-baf-1pct-bc",
+      "endpoint": "OTHER",
+      "name": "BGL enzymatic activity",
+      "quantity": {
+        "reported_value": "1.46 ± 0.15",
+        "qualifier": "REPORTED",
+        "value": 1.46,
+        "unit": "U/mL",
+        "basis": "Table 1 Turbulence efficiency / Baf-1% BC row: reported maximum BGL volumetric activity, mean ± SD. Three independent flask cultures were measured in duplicate (n = 6). One U releases 1 μmol 4-nitrophenol per minute under the endpoint-specific assay conditions. No protein normalization, postcultivation concentration factor or new activity calculation is applied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Table 1, Turbulence efficiency block, Baf-1% BC row, reports maximum EG 34.41 ± 3.02 U/mL, BGL 1.46 ± 0.15 U/mL and CBH 0.33 ± 0.02 U/mL. Its footnote defines mean ± SD from six measurements. The values are maxima for that cohort; they are not substituted from the separate agitation-speed block and are not assigned a common harvest day. Section 2.3 repeats the three means.",
+            "locator": "Table 1, Turbulence effi. (3), Baf-1% BC row and final footnote; Section 2.3, first paragraph. Verified 20-page publisher PDF: Table 1 p. 3; Section 2.3 p. 9.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Section 3.6.1 assigns pNPG substrate to BGL and pNPC to CBH, with enzyme-sample reactions at 65 °C for 15 min. One U is the enzyme amount releasing 1 μmol 4-nitrophenol per minute under the assay conditions. The retained U/mL activities are separate endpoint assays; their units are not substituted for EG glucose-release units, protein-normalized specific activities or the FPU assay.",
+            "locator": "Section 3.6.1, second and third paragraphs; Table 1 BGL and CBH (U/mL) headers; Figure 4a right-axis BGL & CBH activity (U/mL). Verified 20-page publisher PDF: p. 16; Table 1 p. 3; Figure 4 p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "For flask experiments, Section 3.6.4 states three independent cultures with duplicate technical measurements and reports n = 6; Table 1 defines its displayed uncertainty as SD. For each reactor condition, Section 3.5 explicitly says a single run, with three biological samples collected at 3-day intervals and each measured in duplicate. Figure 4 instead calls its six measurements three biological replicates measured in duplicate. These statements are preserved without claiming three independent reactor runs or matched replication across scales. The reported ANOVA/Tukey tests and letter groups concern treatments within their experimental cohorts, not a tested Baf-1% BC versus A3-180_Imp pair.",
+            "locator": "Section 3.6.4; Section 3.5, final sentences; Table 1 footnote; Figure 4 caption. Verified 20-page publisher PDF: pp. 15–16; Table 1 p. 3; Figure 4 caption p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Flask sampling in Section 3.2 uses a 1 mL aliquot followed by centrifugation for supernatant assays, and Section 3.4 refers back to the sampling procedure. Reactor monitoring is described at 3-day intervals but its aliquot-specific preparation is not separately specified. The explicit postcultivation reactor centrifugation, filtration and concentration to 1/60 of the initial volume precede FPU testing. Those concentration operations are not assigned to the selected culture-monitoring EG/BGL/CBH values.",
+            "locator": "Sections 3.2 and 3.4, sampling passages; Section 3.5, final two paragraphs; Section 3.6.3, FPU Analysis. Verified 20-page publisher PDF: pp. 14–16.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://www.mdpi.com/article/10.3390/ijms26083731/s1",
+            "title": "Myeong, Lee and Yun (2025). Supplementary Materials to the KMF006 cellulase study",
+            "claim": "Actual Figure S3 shows the separate four flask turbulence trajectories with EG, BGL, CBH and protein panels, including the Baf-1% BC series and SD bars from six measurements. Figure S4 shows the four reactor trajectories through day 12, identifies A3-180_Imp and explicitly describes the reactor cultures as using 1% biochar without restating the percentage basis. Its caption repeats three biological replicates measured in duplicate, which is retained alongside the main Methods single-run statement. The S4 excluded-control caption prints Avicel:Cellulose = 4:1, whereas the main Table 2 and Section 3.5 give 4:0; the selected A3C1 condition is consistently 3:1. No plotted point or uncertainty interval is digitized.",
+            "locator": "Associated four-page ijms-3568452-supplementary.pdf, Figure S3 and caption p. 3; Figure S4 and caption p. 4. Public NLM attachment: https://pmc-oa-opendata.s3.amazonaws.com/PMC12027645.1/ijms-26-03731-s001.zip .",
+            "source_license": "Associated article is CC BY 4.0; public NLM OA metadata lists CC BY and this supplement as article media. The supplement itself has no separate printed licence notice."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 1 maximum for the selected turbulence-flask condition, monitored at 3-day intervals. Section 2.4 describes flask enzyme production for up to 18 days; Figure S3 supplies the separate trajectories. No per-cell peak day is reconstructed from the graph or equated to reactor day 12."
+    },
+    {
+      "measurement_id": "kmf006-flask-cbh-activity",
+      "condition_id": "kmf006-flask-baf-1pct-bc",
+      "endpoint": "OTHER",
+      "name": "CBH enzymatic activity",
+      "quantity": {
+        "reported_value": "0.33 ± 0.02",
+        "qualifier": "REPORTED",
+        "value": 0.33,
+        "unit": "U/mL",
+        "basis": "Table 1 Turbulence efficiency / Baf-1% BC row: reported maximum CBH volumetric activity, mean ± SD. Three independent flask cultures were measured in duplicate (n = 6). One U releases 1 μmol 4-nitrophenol per minute under the endpoint-specific assay conditions. No protein normalization, postcultivation concentration factor or new activity calculation is applied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Table 1, Turbulence efficiency block, Baf-1% BC row, reports maximum EG 34.41 ± 3.02 U/mL, BGL 1.46 ± 0.15 U/mL and CBH 0.33 ± 0.02 U/mL. Its footnote defines mean ± SD from six measurements. The values are maxima for that cohort; they are not substituted from the separate agitation-speed block and are not assigned a common harvest day. Section 2.3 repeats the three means.",
+            "locator": "Table 1, Turbulence effi. (3), Baf-1% BC row and final footnote; Section 2.3, first paragraph. Verified 20-page publisher PDF: Table 1 p. 3; Section 2.3 p. 9.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Section 3.6.1 assigns pNPG substrate to BGL and pNPC to CBH, with enzyme-sample reactions at 65 °C for 15 min. One U is the enzyme amount releasing 1 μmol 4-nitrophenol per minute under the assay conditions. The retained U/mL activities are separate endpoint assays; their units are not substituted for EG glucose-release units, protein-normalized specific activities or the FPU assay.",
+            "locator": "Section 3.6.1, second and third paragraphs; Table 1 BGL and CBH (U/mL) headers; Figure 4a right-axis BGL & CBH activity (U/mL). Verified 20-page publisher PDF: p. 16; Table 1 p. 3; Figure 4 p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "For flask experiments, Section 3.6.4 states three independent cultures with duplicate technical measurements and reports n = 6; Table 1 defines its displayed uncertainty as SD. For each reactor condition, Section 3.5 explicitly says a single run, with three biological samples collected at 3-day intervals and each measured in duplicate. Figure 4 instead calls its six measurements three biological replicates measured in duplicate. These statements are preserved without claiming three independent reactor runs or matched replication across scales. The reported ANOVA/Tukey tests and letter groups concern treatments within their experimental cohorts, not a tested Baf-1% BC versus A3-180_Imp pair.",
+            "locator": "Section 3.6.4; Section 3.5, final sentences; Table 1 footnote; Figure 4 caption. Verified 20-page publisher PDF: pp. 15–16; Table 1 p. 3; Figure 4 caption p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Flask sampling in Section 3.2 uses a 1 mL aliquot followed by centrifugation for supernatant assays, and Section 3.4 refers back to the sampling procedure. Reactor monitoring is described at 3-day intervals but its aliquot-specific preparation is not separately specified. The explicit postcultivation reactor centrifugation, filtration and concentration to 1/60 of the initial volume precede FPU testing. Those concentration operations are not assigned to the selected culture-monitoring EG/BGL/CBH values.",
+            "locator": "Sections 3.2 and 3.4, sampling passages; Section 3.5, final two paragraphs; Section 3.6.3, FPU Analysis. Verified 20-page publisher PDF: pp. 14–16.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://www.mdpi.com/article/10.3390/ijms26083731/s1",
+            "title": "Myeong, Lee and Yun (2025). Supplementary Materials to the KMF006 cellulase study",
+            "claim": "Actual Figure S3 shows the separate four flask turbulence trajectories with EG, BGL, CBH and protein panels, including the Baf-1% BC series and SD bars from six measurements. Figure S4 shows the four reactor trajectories through day 12, identifies A3-180_Imp and explicitly describes the reactor cultures as using 1% biochar without restating the percentage basis. Its caption repeats three biological replicates measured in duplicate, which is retained alongside the main Methods single-run statement. The S4 excluded-control caption prints Avicel:Cellulose = 4:1, whereas the main Table 2 and Section 3.5 give 4:0; the selected A3C1 condition is consistently 3:1. No plotted point or uncertainty interval is digitized.",
+            "locator": "Associated four-page ijms-3568452-supplementary.pdf, Figure S3 and caption p. 3; Figure S4 and caption p. 4. Public NLM attachment: https://pmc-oa-opendata.s3.amazonaws.com/PMC12027645.1/ijms-26-03731-s001.zip .",
+            "source_license": "Associated article is CC BY 4.0; public NLM OA metadata lists CC BY and this supplement as article media. The supplement itself has no separate printed licence notice."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Table 1 maximum for the selected turbulence-flask condition, monitored at 3-day intervals. Section 2.4 describes flask enzyme production for up to 18 days; Figure S3 supplies the separate trajectories. No per-cell peak day is reconstructed from the graph or equated to reactor day 12."
+    },
+    {
+      "measurement_id": "kmf006-reactor-eg-activity",
+      "condition_id": "kmf006-reactor-a3-180-imp",
+      "endpoint": "OTHER",
+      "name": "EG enzymatic activity",
+      "quantity": {
+        "reported_value": "33.60",
+        "qualifier": "REPORTED",
+        "value": 33.6,
+        "unit": "U/mL",
+        "basis": "Section 2.4 A3-180_Imp final-time-point EG volumetric activity at day 12. The prose prints the mean; Figure 4a has visible SD bars without a printed numeric interval. Methods explicitly states one reactor run per condition. One U releases 1 μmol glucose per minute under the endpoint-specific assay conditions. No protein normalization, postcultivation concentration factor or new activity calculation is applied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Section 2.4 assigns final maximum EG 33.60 U/mL, BGL 3.46 U/mL and CBH 0.63 U/mL to A3-180_Imp. It states that reactor monitoring continued through day 12 and identifies these as final-time-point activities. Actual Figure 4a shows the A3-180_Imp activity bars and visible error bars, with its caption identifying SD. No numerical dispersion is printed alongside these prose means or extracted from the bars.",
+            "locator": "Section 2.4, paragraph beginning Figure S4 and the paragraph beginning The maximum enzymatic activities, continued across pp. 11–12 and including the Further enhancement sentence; Figure 4a and caption. Verified 20-page publisher PDF: pp. 11–12; actual Figure 4 p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Section 3.6.1 defines EG activity using the Somogyi–Nelson reducing-sugar assay with CMC substrate. The enzyme sample is incubated at 60 °C for 30 min, and one U is the amount of enzyme releasing 1 μmol glucose per minute under those assay conditions. The selected results retain the reported U/mL volumetric activity, not protein-normalized U/mg, a culture growth rate or an activity newly calculated by the curator.",
+            "locator": "Section 3.6.1, first paragraph; Table 1 EG (U/mL) header; Figure 4a left-axis EG activity (U/mL). Verified 20-page publisher PDF: pp. 15–16; Table 1 p. 3; Figure 4 p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "For flask experiments, Section 3.6.4 states three independent cultures with duplicate technical measurements and reports n = 6; Table 1 defines its displayed uncertainty as SD. For each reactor condition, Section 3.5 explicitly says a single run, with three biological samples collected at 3-day intervals and each measured in duplicate. Figure 4 instead calls its six measurements three biological replicates measured in duplicate. These statements are preserved without claiming three independent reactor runs or matched replication across scales. The reported ANOVA/Tukey tests and letter groups concern treatments within their experimental cohorts, not a tested Baf-1% BC versus A3-180_Imp pair.",
+            "locator": "Section 3.6.4; Section 3.5, final sentences; Table 1 footnote; Figure 4 caption. Verified 20-page publisher PDF: pp. 15–16; Table 1 p. 3; Figure 4 caption p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Flask sampling in Section 3.2 uses a 1 mL aliquot followed by centrifugation for supernatant assays, and Section 3.4 refers back to the sampling procedure. Reactor monitoring is described at 3-day intervals but its aliquot-specific preparation is not separately specified. The explicit postcultivation reactor centrifugation, filtration and concentration to 1/60 of the initial volume precede FPU testing. Those concentration operations are not assigned to the selected culture-monitoring EG/BGL/CBH values.",
+            "locator": "Sections 3.2 and 3.4, sampling passages; Section 3.5, final two paragraphs; Section 3.6.3, FPU Analysis. Verified 20-page publisher PDF: pp. 14–16.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://www.mdpi.com/article/10.3390/ijms26083731/s1",
+            "title": "Myeong, Lee and Yun (2025). Supplementary Materials to the KMF006 cellulase study",
+            "claim": "Actual Figure S3 shows the separate four flask turbulence trajectories with EG, BGL, CBH and protein panels, including the Baf-1% BC series and SD bars from six measurements. Figure S4 shows the four reactor trajectories through day 12, identifies A3-180_Imp and explicitly describes the reactor cultures as using 1% biochar without restating the percentage basis. Its caption repeats three biological replicates measured in duplicate, which is retained alongside the main Methods single-run statement. The S4 excluded-control caption prints Avicel:Cellulose = 4:1, whereas the main Table 2 and Section 3.5 give 4:0; the selected A3C1 condition is consistently 3:1. No plotted point or uncertainty interval is digitized.",
+            "locator": "Associated four-page ijms-3568452-supplementary.pdf, Figure S3 and caption p. 3; Figure S4 and caption p. 4. Public NLM attachment: https://pmc-oa-opendata.s3.amazonaws.com/PMC12027645.1/ijms-26-03731-s001.zip .",
+            "source_license": "Associated article is CC BY 4.0; public NLM OA metadata lists CC BY and this supplement as article media. The supplement itself has no separate printed licence notice."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Final day-12 monitoring result in Section 2.4 and Figure 4a. Three-day sampling and duplicate sample analysis are reported, but the exact biological-sample aggregation does not establish independent reactor replication."
+    },
+    {
+      "measurement_id": "kmf006-reactor-bgl-activity",
+      "condition_id": "kmf006-reactor-a3-180-imp",
+      "endpoint": "OTHER",
+      "name": "BGL enzymatic activity",
+      "quantity": {
+        "reported_value": "3.46",
+        "qualifier": "REPORTED",
+        "value": 3.46,
+        "unit": "U/mL",
+        "basis": "Section 2.4 A3-180_Imp final-time-point BGL volumetric activity at day 12. The prose prints the mean; Figure 4a has visible SD bars without a printed numeric interval. Methods explicitly states one reactor run per condition. One U releases 1 μmol 4-nitrophenol per minute under the endpoint-specific assay conditions. No protein normalization, postcultivation concentration factor or new activity calculation is applied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Section 2.4 assigns final maximum EG 33.60 U/mL, BGL 3.46 U/mL and CBH 0.63 U/mL to A3-180_Imp. It states that reactor monitoring continued through day 12 and identifies these as final-time-point activities. Actual Figure 4a shows the A3-180_Imp activity bars and visible error bars, with its caption identifying SD. No numerical dispersion is printed alongside these prose means or extracted from the bars.",
+            "locator": "Section 2.4, paragraph beginning Figure S4 and the paragraph beginning The maximum enzymatic activities, continued across pp. 11–12 and including the Further enhancement sentence; Figure 4a and caption. Verified 20-page publisher PDF: pp. 11–12; actual Figure 4 p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Section 3.6.1 assigns pNPG substrate to BGL and pNPC to CBH, with enzyme-sample reactions at 65 °C for 15 min. One U is the enzyme amount releasing 1 μmol 4-nitrophenol per minute under the assay conditions. The retained U/mL activities are separate endpoint assays; their units are not substituted for EG glucose-release units, protein-normalized specific activities or the FPU assay.",
+            "locator": "Section 3.6.1, second and third paragraphs; Table 1 BGL and CBH (U/mL) headers; Figure 4a right-axis BGL & CBH activity (U/mL). Verified 20-page publisher PDF: p. 16; Table 1 p. 3; Figure 4 p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "For flask experiments, Section 3.6.4 states three independent cultures with duplicate technical measurements and reports n = 6; Table 1 defines its displayed uncertainty as SD. For each reactor condition, Section 3.5 explicitly says a single run, with three biological samples collected at 3-day intervals and each measured in duplicate. Figure 4 instead calls its six measurements three biological replicates measured in duplicate. These statements are preserved without claiming three independent reactor runs or matched replication across scales. The reported ANOVA/Tukey tests and letter groups concern treatments within their experimental cohorts, not a tested Baf-1% BC versus A3-180_Imp pair.",
+            "locator": "Section 3.6.4; Section 3.5, final sentences; Table 1 footnote; Figure 4 caption. Verified 20-page publisher PDF: pp. 15–16; Table 1 p. 3; Figure 4 caption p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Flask sampling in Section 3.2 uses a 1 mL aliquot followed by centrifugation for supernatant assays, and Section 3.4 refers back to the sampling procedure. Reactor monitoring is described at 3-day intervals but its aliquot-specific preparation is not separately specified. The explicit postcultivation reactor centrifugation, filtration and concentration to 1/60 of the initial volume precede FPU testing. Those concentration operations are not assigned to the selected culture-monitoring EG/BGL/CBH values.",
+            "locator": "Sections 3.2 and 3.4, sampling passages; Section 3.5, final two paragraphs; Section 3.6.3, FPU Analysis. Verified 20-page publisher PDF: pp. 14–16.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://www.mdpi.com/article/10.3390/ijms26083731/s1",
+            "title": "Myeong, Lee and Yun (2025). Supplementary Materials to the KMF006 cellulase study",
+            "claim": "Actual Figure S3 shows the separate four flask turbulence trajectories with EG, BGL, CBH and protein panels, including the Baf-1% BC series and SD bars from six measurements. Figure S4 shows the four reactor trajectories through day 12, identifies A3-180_Imp and explicitly describes the reactor cultures as using 1% biochar without restating the percentage basis. Its caption repeats three biological replicates measured in duplicate, which is retained alongside the main Methods single-run statement. The S4 excluded-control caption prints Avicel:Cellulose = 4:1, whereas the main Table 2 and Section 3.5 give 4:0; the selected A3C1 condition is consistently 3:1. No plotted point or uncertainty interval is digitized.",
+            "locator": "Associated four-page ijms-3568452-supplementary.pdf, Figure S3 and caption p. 3; Figure S4 and caption p. 4. Public NLM attachment: https://pmc-oa-opendata.s3.amazonaws.com/PMC12027645.1/ijms-26-03731-s001.zip .",
+            "source_license": "Associated article is CC BY 4.0; public NLM OA metadata lists CC BY and this supplement as article media. The supplement itself has no separate printed licence notice."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Final day-12 monitoring result in Section 2.4 and Figure 4a. Three-day sampling and duplicate sample analysis are reported, but the exact biological-sample aggregation does not establish independent reactor replication."
+    },
+    {
+      "measurement_id": "kmf006-reactor-cbh-activity",
+      "condition_id": "kmf006-reactor-a3-180-imp",
+      "endpoint": "OTHER",
+      "name": "CBH enzymatic activity",
+      "quantity": {
+        "reported_value": "0.63",
+        "qualifier": "REPORTED",
+        "value": 0.63,
+        "unit": "U/mL",
+        "basis": "Section 2.4 A3-180_Imp final-time-point CBH volumetric activity at day 12. The prose prints the mean; Figure 4a has visible SD bars without a printed numeric interval. Methods explicitly states one reactor run per condition. One U releases 1 μmol 4-nitrophenol per minute under the endpoint-specific assay conditions. No protein normalization, postcultivation concentration factor or new activity calculation is applied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Section 2.4 assigns final maximum EG 33.60 U/mL, BGL 3.46 U/mL and CBH 0.63 U/mL to A3-180_Imp. It states that reactor monitoring continued through day 12 and identifies these as final-time-point activities. Actual Figure 4a shows the A3-180_Imp activity bars and visible error bars, with its caption identifying SD. No numerical dispersion is printed alongside these prose means or extracted from the bars.",
+            "locator": "Section 2.4, paragraph beginning Figure S4 and the paragraph beginning The maximum enzymatic activities, continued across pp. 11–12 and including the Further enhancement sentence; Figure 4a and caption. Verified 20-page publisher PDF: pp. 11–12; actual Figure 4 p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Section 3.6.1 assigns pNPG substrate to BGL and pNPC to CBH, with enzyme-sample reactions at 65 °C for 15 min. One U is the enzyme amount releasing 1 μmol 4-nitrophenol per minute under the assay conditions. The retained U/mL activities are separate endpoint assays; their units are not substituted for EG glucose-release units, protein-normalized specific activities or the FPU assay.",
+            "locator": "Section 3.6.1, second and third paragraphs; Table 1 BGL and CBH (U/mL) headers; Figure 4a right-axis BGL & CBH activity (U/mL). Verified 20-page publisher PDF: p. 16; Table 1 p. 3; Figure 4 p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "For flask experiments, Section 3.6.4 states three independent cultures with duplicate technical measurements and reports n = 6; Table 1 defines its displayed uncertainty as SD. For each reactor condition, Section 3.5 explicitly says a single run, with three biological samples collected at 3-day intervals and each measured in duplicate. Figure 4 instead calls its six measurements three biological replicates measured in duplicate. These statements are preserved without claiming three independent reactor runs or matched replication across scales. The reported ANOVA/Tukey tests and letter groups concern treatments within their experimental cohorts, not a tested Baf-1% BC versus A3-180_Imp pair.",
+            "locator": "Section 3.6.4; Section 3.5, final sentences; Table 1 footnote; Figure 4 caption. Verified 20-page publisher PDF: pp. 15–16; Table 1 p. 3; Figure 4 caption p. 12.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://doi.org/10.3390/ijms26083731",
+            "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+            "claim": "Flask sampling in Section 3.2 uses a 1 mL aliquot followed by centrifugation for supernatant assays, and Section 3.4 refers back to the sampling procedure. Reactor monitoring is described at 3-day intervals but its aliquot-specific preparation is not separately specified. The explicit postcultivation reactor centrifugation, filtration and concentration to 1/60 of the initial volume precede FPU testing. Those concentration operations are not assigned to the selected culture-monitoring EG/BGL/CBH values.",
+            "locator": "Sections 3.2 and 3.4, sampling passages; Section 3.5, final two paragraphs; Section 3.6.3, FPU Analysis. Verified 20-page publisher PDF: pp. 14–16.",
+            "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "reference": "https://www.mdpi.com/article/10.3390/ijms26083731/s1",
+            "title": "Myeong, Lee and Yun (2025). Supplementary Materials to the KMF006 cellulase study",
+            "claim": "Actual Figure S3 shows the separate four flask turbulence trajectories with EG, BGL, CBH and protein panels, including the Baf-1% BC series and SD bars from six measurements. Figure S4 shows the four reactor trajectories through day 12, identifies A3-180_Imp and explicitly describes the reactor cultures as using 1% biochar without restating the percentage basis. Its caption repeats three biological replicates measured in duplicate, which is retained alongside the main Methods single-run statement. The S4 excluded-control caption prints Avicel:Cellulose = 4:1, whereas the main Table 2 and Section 3.5 give 4:0; the selected A3C1 condition is consistently 3:1. No plotted point or uncertainty interval is digitized.",
+            "locator": "Associated four-page ijms-3568452-supplementary.pdf, Figure S3 and caption p. 3; Figure S4 and caption p. 4. Public NLM attachment: https://pmc-oa-opendata.s3.amazonaws.com/PMC12027645.1/ijms-26-03731-s001.zip .",
+            "source_license": "Associated article is CC BY 4.0; public NLM OA metadata lists CC BY and this supplement as article media. The supplement itself has no separate printed licence notice."
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Final day-12 monitoring result in Section 2.4 and Figure 4a. Three-day sampling and duplicate sample analysis are reported, but the exact biological-sample aggregation does not establish independent reactor replication."
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "Identity is source-reported Trichoderma sp. KMF006. Species-level taxonomy, external strain accession and complete genotype were not independently established."
+    },
+    {
+      "scope": "media",
+      "condition_id": "kmf006-flask-baf-1pct-bc",
+      "reason": "Section 3.4 carries forward medium/culture conditions through a printed Section 2.2 cross-reference. The earlier flask basal formulation is preserved as attributed context; no corrected chemistry or independently restated production recipe is invented."
+    },
+    {
+      "scope": "media",
+      "condition_id": "kmf006-reactor-a3-180-imp",
+      "reason": "The reactor prints KH2PO4 where the earlier flask description prints K2HPO4, with H2PO4 in both. Figure S4 reports reactor biochar as 1% without restating its basis. These source descriptions do not establish complete medium equivalence or authorize formula correction."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Table 1 provides flask mean ± SD maxima, while the reactor prose provides day-12 means and Figure 4 visible SD bars without printed numeric intervals. The single reactor run and caption replicate wording differ; exact flask maximum times and reactor sample aggregation remain bounded by the source."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "kmf006-reactor-a3-180-imp",
+      "reason": "The reactor monitoring aliquot preparation and any assay dilution corrections are not separately detailed. Postcultivation concentration to 1/60 is explicitly associated with FPU testing and is not imported into EG/BGL/CBH monitoring."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The source describes sequential transfer of optimized operating choices, not a matched pairwise test of the selected flask maxima against reactor day-12 activities. Geometry, aeration, timing, medium reporting and run replication differ or remain unresolved. No typed comparison or new ratio is added."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No PISCES resource was verified for these source-specific cultures; no process-equivalence or flowsheet claim is made."
+    }
+  ],
+  "limitations": [
+    "The organism remains Trichoderma sp. KMF006. No species, external deposit or synonym is inferred from a familiar genus or a cited earlier isolation paper.",
+    "Only Baf-1% BC from the turbulence experiment and A3-180_Imp from the reactor experiment are retained. Earlier carbon-source and agitation-only flasks, other turbulence groups and other reactor conditions are distinct cohorts, not replicates or pooled endpoints.",
+    "The 250 mL/100 mL production-flask vessel/working roles and 10 L/6 L reactor roles are explicit. The separate 250 mL/100 mL PDB seed is excluded. Inoculum percentages and analytical aliquots are not converted or summed to manufacture cultivation volumes.",
+    "Section 3.4 uses a Section 2.2 cross-reference when carrying forward medium, culture and sampling conditions. The fixed A3C1 ratio, 180 rpm, biochar and working volume are direct statements; the printed reference is not silently corrected.",
+    "The earlier flask basal-medium paragraph prints H2PO4 and K2HPO4; the reactor paragraph prints H2PO4 and KH2PO4. These formulas are preserved, without assuming the missing counterion or reconciling the phosphate difference.",
+    "Biochar 1% (w/v) is explicit for the selected flask. The Figure S4 caption explicitly describes reactor cultures with 1% biochar, although its basis is not restated. This supplementary statement is retained separately from the main treatment description; no absolute amount or complete medium identity is inferred.",
+    "Flask entries are Table 1 maxima and are not assigned a common exact sampling day. Reactor entries are the reported final day-12 means. The two temporal summaries are not a matched-time comparison.",
+    "Flask mean ± SD and n = 6 represent three independent cultures measured in duplicate. Reactor Methods states one run per condition and three biological samples measured in duplicate; Figure 4 calls them biological replicates. The report does not equate those samples with three independent reactor runs.",
+    "Visible Figure 4 SD bars are acknowledged, but no numeric uncertainty is digitized. Table 1 letters and Figure 4 ANOVA/Tukey comparisons concern their own experimental treatments, not a tested cross-scale pair.",
+    "EG uses glucose-release units; BGL and CBH use 4-nitrophenol-release units under their respective assays. U/mL activity is not U/mg protein-normalized specific activity, FPU/mL, product concentration or a new rate calculation.",
+    "Flask sample preparation is explicit; reactor monitoring preparation is less specific. The separate postcultivation reactor concentration procedure is used for FPU analysis and is not attached to the selected monitoring activities.",
+    "No ratio, uncertainty reconstruction, statistical equivalence, matched oxygen transfer or isolated volume effect is inferred. Source mechanisms involving oxygen transfer, shear and induction remain hypotheses or contextual interpretations.",
+    "The Figure S4 caption gives Avicel:cellulose = 4:1 for the excluded control, while main Table 2/Section 3.5 give 4:0. The selected A3-180_Imp ratio is consistently 3:1. The control conflict is not corrected, pooled with the selected condition or used in a derived fold comparison.",
+    "Protein concentration, specific enzyme activities, source fold changes, concentrated-enzyme FPU, downstream saccharification and cited earlier studies are excluded. Article-specific CC BY 4.0 rights and the associated supplement scope are retained; no new source-sharing completion is asserted."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/ijms26083731",
+      "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+      "claim": "The study identifies its cellulase-producing organism as Trichoderma sp. KMF006, previously isolated in cited work. Both retained cultivation contexts use this source-reported strain. No species name, external accession, taxonomic synonym or complete genotype is inferred.",
+      "locator": "Section 3.1, Microorganism and Pre-Culture Conditions, first paragraph; article title. Verified 20-page publisher PDF: p. 14; title p. 1.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms26083731",
+      "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+      "claim": "The 250 mL baffled flask containing 100 mL PDB in Section 3.1 is a separate 5-day preculture at 26 °C and 150 rpm. It provides inoculum and is not the selected production-flask context, despite sharing the same numerical vessel and medium amounts. Source inoculation percentages are not converted into absolute volumes or added to working volumes.",
+      "locator": "Section 3.1, second paragraph; Sections 3.2 and 3.5, 5% (v/v) preculture statements; Section 3.4 production-flask description. Verified 20-page publisher PDF: pp. 14–15.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms26083731",
+      "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+      "claim": "The selected turbulence experiment Baf-1% BC used a 250 mL baffled-bottom production flask with an explicitly stated 100 mL working volume, Avicel:cellulose = 3:1 (w/v), 180 rpm and 1% (w/v) biochar. Section 3.4 distinguishes it from round-bottom and biochar-free treatments. These are not the earlier carbon-composition or agitation-only cohorts.",
+      "locator": "Section 3.4, both paragraphs; Table 2, Flask / Turbulence efficiency / Baf-1% BC row. Verified 20-page publisher PDF: pp. 14–15; Table 2 p. 6.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms26083731",
+      "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+      "claim": "For the earlier flask basal-medium description, Section 3.2 prints yeast extract 10 g·L−1, H2PO4 5 g·L−1, K2HPO4 5 g·L−1 and MgSO4·7H2O 3 g·L−1, initial pH 5.03 and 31.3 °C. Section 3.4 carries forward medium, culture and sampling conditions but its cross-reference says Section 2.2, a Results subsection. The selected Baf-1% BC ratio, shaking speed, biochar and working volume are stated directly in Section 3.4/Table 2. The printed cross-reference and formulas are not silently repaired or used to claim complete medium equivalence with the reactor.",
+      "locator": "Section 3.2, basal-medium and sampling paragraphs; Section 3.4, final paragraph; Table 2, Baf-1% BC row and footnote (3). Verified 20-page publisher PDF: pp. 14–15; Table 2 p. 6.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms26083731",
+      "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+      "claim": "The selected A3-180_Imp experiment used the 10 L submerged-fermentation bioreactor with an explicit 6 L working volume. Section 3.5 reports 31.3 °C, initial pH 5.03, 5% (v/v) preculture and 2 L/min aeration. A3-180_Imp combines the A3C1 Avicel:cellulose 3:1 ratio and 180 rpm with impeller-induced turbulence. No final broth or absolute inoculum volume is calculated.",
+      "locator": "Section 3.5, first three paragraphs; Table 2, Reactor / A3-180_Imp row. Verified 20-page publisher PDF: p. 15; Table 2 p. 6.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms26083731",
+      "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+      "claim": "The bioreactor basal medium is printed as yeast extract 10 g·L−1, H2PO4 5 g·L−1, KH2PO4 5 g·L−1 and MgSO4·7H2O 3 g·L−1. This differs from the flask Section 3.2 K2HPO4 expression. A3-180_Imp uses the A3C1 carbon ratio. The main reactor description and Table 2 do not separately restate biochar, but the associated Figure S4 caption explicitly describes reactor cultures with 1% biochar. Its percentage basis is not restated there. The source formulas are not normalized and complete between-context medium equivalence is not asserted.",
+      "locator": "Sections 3.2 and 3.5, respective basal-medium paragraphs; Section 3.5 operational groups; Table 2 reactor rows; associated Supplementary Figure S4 caption, supplement p. 4. Verified 20-page publisher PDF: pp. 14–15; Table 2 p. 6.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms26083731",
+      "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+      "claim": "Table 1, Turbulence efficiency block, Baf-1% BC row, reports maximum EG 34.41 ± 3.02 U/mL, BGL 1.46 ± 0.15 U/mL and CBH 0.33 ± 0.02 U/mL. Its footnote defines mean ± SD from six measurements. The values are maxima for that cohort; they are not substituted from the separate agitation-speed block and are not assigned a common harvest day. Section 2.3 repeats the three means.",
+      "locator": "Table 1, Turbulence effi. (3), Baf-1% BC row and final footnote; Section 2.3, first paragraph. Verified 20-page publisher PDF: Table 1 p. 3; Section 2.3 p. 9.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms26083731",
+      "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+      "claim": "Section 2.4 assigns final maximum EG 33.60 U/mL, BGL 3.46 U/mL and CBH 0.63 U/mL to A3-180_Imp. It states that reactor monitoring continued through day 12 and identifies these as final-time-point activities. Actual Figure 4a shows the A3-180_Imp activity bars and visible error bars, with its caption identifying SD. No numerical dispersion is printed alongside these prose means or extracted from the bars.",
+      "locator": "Section 2.4, paragraph beginning Figure S4 and the paragraph beginning The maximum enzymatic activities, continued across pp. 11–12 and including the Further enhancement sentence; Figure 4a and caption. Verified 20-page publisher PDF: pp. 11–12; actual Figure 4 p. 12.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms26083731",
+      "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+      "claim": "Section 3.6.1 defines EG activity using the Somogyi–Nelson reducing-sugar assay with CMC substrate. The enzyme sample is incubated at 60 °C for 30 min, and one U is the amount of enzyme releasing 1 μmol glucose per minute under those assay conditions. The selected results retain the reported U/mL volumetric activity, not protein-normalized U/mg, a culture growth rate or an activity newly calculated by the curator.",
+      "locator": "Section 3.6.1, first paragraph; Table 1 EG (U/mL) header; Figure 4a left-axis EG activity (U/mL). Verified 20-page publisher PDF: pp. 15–16; Table 1 p. 3; Figure 4 p. 12.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms26083731",
+      "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+      "claim": "Section 3.6.1 assigns pNPG substrate to BGL and pNPC to CBH, with enzyme-sample reactions at 65 °C for 15 min. One U is the enzyme amount releasing 1 μmol 4-nitrophenol per minute under the assay conditions. The retained U/mL activities are separate endpoint assays; their units are not substituted for EG glucose-release units, protein-normalized specific activities or the FPU assay.",
+      "locator": "Section 3.6.1, second and third paragraphs; Table 1 BGL and CBH (U/mL) headers; Figure 4a right-axis BGL & CBH activity (U/mL). Verified 20-page publisher PDF: p. 16; Table 1 p. 3; Figure 4 p. 12.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms26083731",
+      "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+      "claim": "For flask experiments, Section 3.6.4 states three independent cultures with duplicate technical measurements and reports n = 6; Table 1 defines its displayed uncertainty as SD. For each reactor condition, Section 3.5 explicitly says a single run, with three biological samples collected at 3-day intervals and each measured in duplicate. Figure 4 instead calls its six measurements three biological replicates measured in duplicate. These statements are preserved without claiming three independent reactor runs or matched replication across scales. The reported ANOVA/Tukey tests and letter groups concern treatments within their experimental cohorts, not a tested Baf-1% BC versus A3-180_Imp pair.",
+      "locator": "Section 3.6.4; Section 3.5, final sentences; Table 1 footnote; Figure 4 caption. Verified 20-page publisher PDF: pp. 15–16; Table 1 p. 3; Figure 4 caption p. 12.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms26083731",
+      "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+      "claim": "Flask sampling in Section 3.2 uses a 1 mL aliquot followed by centrifugation for supernatant assays, and Section 3.4 refers back to the sampling procedure. Reactor monitoring is described at 3-day intervals but its aliquot-specific preparation is not separately specified. The explicit postcultivation reactor centrifugation, filtration and concentration to 1/60 of the initial volume precede FPU testing. Those concentration operations are not assigned to the selected culture-monitoring EG/BGL/CBH values.",
+      "locator": "Sections 3.2 and 3.4, sampling passages; Section 3.5, final two paragraphs; Section 3.6.3, FPU Analysis. Verified 20-page publisher PDF: pp. 14–16.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://doi.org/10.3390/ijms26083731",
+      "title": "Myeong, Lee and Yun (2025). Optimization and Bioreactor Scale-Up of Cellulase Production in Trichoderma sp. KMF006 for Higher Yield and Performance",
+      "claim": "The source experimentally tests optimal flask conditions and then sequentially applies carbon ratio, agitation and turbulence choices in the reactor. Its selected flask values are maxima from the turbulence cohort; Section 2.4 describes flask enzyme production for up to 18 days, whereas the selected reactor values are final day-12 activities. The study does not establish a matched between-scale hypothesis test or isolated volume effect for this selected pair. Figure 3 presents within-flask specific activities and fold improvements, while Figure 4a presents reactor volumetric activities; neither supplies a new cross-scale ratio for this record.",
+      "locator": "Sections 2.3, 2.4 and 4; Table 1 turbulence block; Table 2; actual Figures 3 and 4 with captions. Verified 20-page publisher PDF: pp. 9–13 and 16–17; Tables 1/2 pp. 3/6; Figures 3/4 pp. 8/12.",
+      "source_license": "CC BY 4.0; article-specific copyright and licence statement, https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "reference": "https://www.mdpi.com/article/10.3390/ijms26083731/s1",
+      "title": "Myeong, Lee and Yun (2025). Supplementary Materials to the KMF006 cellulase study",
+      "claim": "Actual Figure S3 shows the separate four flask turbulence trajectories with EG, BGL, CBH and protein panels, including the Baf-1% BC series and SD bars from six measurements. Figure S4 shows the four reactor trajectories through day 12, identifies A3-180_Imp and explicitly describes the reactor cultures as using 1% biochar without restating the percentage basis. Its caption repeats three biological replicates measured in duplicate, which is retained alongside the main Methods single-run statement. The S4 excluded-control caption prints Avicel:Cellulose = 4:1, whereas the main Table 2 and Section 3.5 give 4:0; the selected A3C1 condition is consistently 3:1. No plotted point or uncertainty interval is digitized.",
+      "locator": "Associated four-page ijms-3568452-supplementary.pdf, Figure S3 and caption p. 3; Figure S4 and caption p. 4. Public NLM attachment: https://pmc-oa-opendata.s3.amazonaws.com/PMC12027645.1/ijms-26-03731-s001.zip .",
+      "source_license": "Associated article is CC BY 4.0; public NLM OA metadata lists CC BY and this supplement as article media. The supplement itself has no separate printed licence notice."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T15:51:58Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate KMF006 cellulase scale context",
+      "history_file": "history/records/trichoderma-sp-kmf006-cellulase-scale-context/2026-12-13T155158Z-codex-discover-yeast-fungal-7dd80f.yaml"
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "id": "ScaleupMech:h-erinaceus-m9514-airlift-glucan-scale-context",
+  "name": "H. erinaceus M9514 flask biomass and batch airlift glucan context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Three observed cultivation contexts preserve starting-flask volume designations, a separate YSMG flask biomass result and CSL batch airlift glucan content. Apparatus maximum working volume remains distinct from an unreported strain-specific operating fill. Different endpoints, media and clocks prevent an inferred scale-effect comparison.",
+  "organism": {
+    "reported_name": "H. erinaceus",
+    "strain_label": "M9514",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+        "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+        "claim": "The study lists H. erinaceus (M9514) among four strains purchased from Mycelia, Deinze, Belgium. The abbreviated organism label and strain are preserved without an inferred taxonomic expansion, catalogue accession or independent supplier crosswalk.",
+        "locator": "Materials and methods, Culture conditions, media and flask experiments, physical pp.2–3; actual p.3 text.",
+        "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Submerged fungal starter and experimental flask cultivation followed by a separately reported batch airlift experiment. Retain empirical biomass and glucan-content observations with no matching endpoint comparison.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+        "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+        "claim": "Starting cultures for the listed strains receive five mycelium-covered agar plugs in a source-labelled 100-mL flask with a stainless-steel spring. The medium contains yeast extract 3 g/L, soy peptone 5 g/L, malt extract 3 g/L and glucose 10 g/L (YSMG). The source separately says each flask final volume is 100 mL and describes autoclaving before inoculation. This second value is retained as the pre-inoculation medium amount, with the source final-volume wording explicit. After at least five days, the starter is used for experimental cultures. No starter biomass endpoint or absolute transferred inoculum is stated.",
+        "locator": "Methods, Culture conditions, media and flask experiments, p.3, starting-culture paragraph; actual p.3.",
+        "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+      },
+      {
+        "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+        "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+        "claim": "Homogenised seed cultures including H. erinaceus are transferred to fresh YSMG with a reported 5% v/v inoculum for the selected Figure 2A experimental flask arm. Methods specifies 25°C and 150 RPM for experimental flasks. The selected experiment’s vessel capacity and medium amount are not separately quantified; the earlier starting-flask designations are not silently reassigned. The CSL arm and media-reduction experiments are separate.",
+        "locator": "Methods p.3; Results, Media optimisation for the growth of mycelia pellets in flasks, p.4; actual Figure 2A and caption p.5.",
+        "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+      },
+      {
+        "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+        "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+        "claim": "Results explicitly includes H. erinaceus among the four strains cultivated in batch airlift reactors; A. bisporus is excluded from that stage. The baseline batch medium is glucose 10 g/L, yeast extract 3 g/L and CSL 15 mL/L. Methods gives 25°C and minimum 1 vvm, and says each batch fermentation was performed in triplicate. Figure 5 B1–B3 identifies H. erinaceus pellets, seed flask and batch airlift photographs, without supplying an exact liquid fill or sampling clock.",
+        "locator": "Methods pp.3–4; Results, Airlift bioreactor fungal growth operated in batch mode, pp.5–7; actual Figure 5 and caption p.8.",
+        "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+      },
+      {
+        "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+        "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+        "claim": "The selected flask result is biomass concentration in YSMG at 10 days, while the selected airlift result is total-glucan content per CDW in CSL medium at batch end. These measure different biological quantities with different denominators and clocks. No cross-scale comparison is created. Only M9911 proceeds to semicontinuous cultures; those reactor results, models and supplements are excluded from this M9514 projection.",
+        "locator": "Results pp.4–8; transition to semicontinuous experiments p.7; Discussion pp.12–13.",
+        "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "m9514-ysmg-starter",
+      "name": "M9514 starting YSMG culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Source starting-culture protocol, grown for at least five days before experimental inoculation. The two 100 mL statements describe vessel designation and pre-inoculation medium; they do not establish final culture volume after inoculation.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "mL",
+            "basis": "Source 100-mL starting-flask designation, distinct from its separately stated medium amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+                "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+                "claim": "Starting cultures for the listed strains receive five mycelium-covered agar plugs in a source-labelled 100-mL flask with a stainless-steel spring. The medium contains yeast extract 3 g/L, soy peptone 5 g/L, malt extract 3 g/L and glucose 10 g/L (YSMG). The source separately says each flask final volume is 100 mL and describes autoclaving before inoculation. This second value is retained as the pre-inoculation medium amount, with the source final-volume wording explicit. After at least five days, the starter is used for experimental cultures. No starter biomass endpoint or absolute transferred inoculum is stated.",
+                "locator": "Methods, Culture conditions, media and flask experiments, p.3, starting-culture paragraph; actual p.3.",
+                "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "mL",
+            "basis": "Source calls this each flask final volume but places it before autoclaving and inoculation. Retained as pre-inoculation medium, not final broth.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+                "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+                "claim": "Starting cultures for the listed strains receive five mycelium-covered agar plugs in a source-labelled 100-mL flask with a stainless-steel spring. The medium contains yeast extract 3 g/L, soy peptone 5 g/L, malt extract 3 g/L and glucose 10 g/L (YSMG). The source separately says each flask final volume is 100 mL and describes autoclaving before inoculation. This second value is retained as the pre-inoculation medium amount, with the source final-volume wording explicit. After at least five days, the starter is used for experimental cultures. No starter biomass endpoint or absolute transferred inoculum is stated.",
+                "locator": "Methods, Culture conditions, media and flask experiments, p.3, starting-culture paragraph; actual p.3.",
+                "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "YSMG: yeast extract 3 g/L, soy peptone 5 g/L, malt extract 3 g/L and glucose 10 g/L.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+            "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+            "claim": "Starting cultures for the listed strains receive five mycelium-covered agar plugs in a source-labelled 100-mL flask with a stainless-steel spring. The medium contains yeast extract 3 g/L, soy peptone 5 g/L, malt extract 3 g/L and glucose 10 g/L (YSMG). The source separately says each flask final volume is 100 mL and describes autoclaving before inoculation. This second value is retained as the pre-inoculation medium amount, with the source final-volume wording explicit. After at least five days, the starter is used for experimental cultures. No starter biomass endpoint or absolute transferred inoculum is stated.",
+            "locator": "Methods, Culture conditions, media and flask experiments, p.3, starting-culture paragraph; actual p.3.",
+            "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+          "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+          "claim": "The study lists H. erinaceus (M9514) among four strains purchased from Mycelia, Deinze, Belgium. The abbreviated organism label and strain are preserved without an inferred taxonomic expansion, catalogue accession or independent supplier crosswalk.",
+          "locator": "Materials and methods, Culture conditions, media and flask experiments, physical pp.2–3; actual p.3 text.",
+          "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+          "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+          "claim": "Starting cultures for the listed strains receive five mycelium-covered agar plugs in a source-labelled 100-mL flask with a stainless-steel spring. The medium contains yeast extract 3 g/L, soy peptone 5 g/L, malt extract 3 g/L and glucose 10 g/L (YSMG). The source separately says each flask final volume is 100 mL and describes autoclaving before inoculation. This second value is retained as the pre-inoculation medium amount, with the source final-volume wording explicit. After at least five days, the starter is used for experimental cultures. No starter biomass endpoint or absolute transferred inoculum is stated.",
+          "locator": "Methods, Culture conditions, media and flask experiments, p.3, starting-culture paragraph; actual p.3.",
+          "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+        }
+      ]
+    },
+    {
+      "condition_id": "m9514-ysmg-experimental-flask",
+      "name": "M9514 YSMG experimental flask culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Selected Figure 2A experiment at 25°C and 150 RPM, inoculated with 5% v/v seed. Exact vessel/fill and absolute inoculum are not assigned from the starter description.",
+      "volumes": [],
+      "medium": {
+        "summary": "Fresh YSMG as described for the seed and selected same-medium experimental arm; CSL and media-reduction arms excluded.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+            "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+            "claim": "Starting cultures for the listed strains receive five mycelium-covered agar plugs in a source-labelled 100-mL flask with a stainless-steel spring. The medium contains yeast extract 3 g/L, soy peptone 5 g/L, malt extract 3 g/L and glucose 10 g/L (YSMG). The source separately says each flask final volume is 100 mL and describes autoclaving before inoculation. This second value is retained as the pre-inoculation medium amount, with the source final-volume wording explicit. After at least five days, the starter is used for experimental cultures. No starter biomass endpoint or absolute transferred inoculum is stated.",
+            "locator": "Methods, Culture conditions, media and flask experiments, p.3, starting-culture paragraph; actual p.3.",
+            "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+            "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+            "claim": "Homogenised seed cultures including H. erinaceus are transferred to fresh YSMG with a reported 5% v/v inoculum for the selected Figure 2A experimental flask arm. Methods specifies 25°C and 150 RPM for experimental flasks. The selected experiment’s vessel capacity and medium amount are not separately quantified; the earlier starting-flask designations are not silently reassigned. The CSL arm and media-reduction experiments are separate.",
+            "locator": "Methods p.3; Results, Media optimisation for the growth of mycelia pellets in flasks, p.4; actual Figure 2A and caption p.5.",
+            "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+          "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+          "claim": "The study lists H. erinaceus (M9514) among four strains purchased from Mycelia, Deinze, Belgium. The abbreviated organism label and strain are preserved without an inferred taxonomic expansion, catalogue accession or independent supplier crosswalk.",
+          "locator": "Materials and methods, Culture conditions, media and flask experiments, physical pp.2–3; actual p.3 text.",
+          "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+          "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+          "claim": "Homogenised seed cultures including H. erinaceus are transferred to fresh YSMG with a reported 5% v/v inoculum for the selected Figure 2A experimental flask arm. Methods specifies 25°C and 150 RPM for experimental flasks. The selected experiment’s vessel capacity and medium amount are not separately quantified; the earlier starting-flask designations are not silently reassigned. The CSL arm and media-reduction experiments are separate.",
+          "locator": "Methods p.3; Results, Media optimisation for the growth of mycelia pellets in flasks, p.4; actual Figure 2A and caption p.5.",
+          "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+          "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+          "claim": "Results reports that H. erinaceus reaches its highest biomass value of 8 g/L after 10 days in the YSMG flask experiment. Figure 2A identifies the strain’s curve and the caption says each set of cultures was grown in triplicate experiments. The numerical value and time are transcribed from prose. No graph point, uncertainty interval or new average is digitized; the article does not explicitly define the selected number as a particular aggregation statistic.",
+          "locator": "Results, Media optimisation, p.4, YSMG paragraph; actual Figure 2A and caption p.5.",
+          "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+          "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+          "claim": "The Figure 2 caption reports triplicate flask experiments, and Methods reports triplicate batch airlift fermentations. These statements do not establish an exact statistical definition for the selected 8 g/L result, Table 1 ±2.3, or visible Figure 2 error bars. The twin-reactor platform is equipment count, not an additional replicate count; starter replication is not supplied. No between-scale test for the selected biomass and glucan-content results is stated.",
+          "locator": "Methods pp.3–4; actual Figure 2 p.5 and Table 1 p.8, captions and footnote.",
+          "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+        }
+      ]
+    },
+    {
+      "condition_id": "m9514-csl-batch-airlift",
+      "name": "M9514 CSL batch airlift culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual batch airlift experiment with 25°C and source minimum 1 vvm. The apparatus maximum 5 L is an upper limit, and neither its Figure 1 drawn 4lt level nor the later M9911-specific 4 L protocol supplies an exact M9514 operating fill. Selected glucan content is sampled at this strain’s batch end without an assigned hour.",
+      "volumes": [
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "max 5",
+            "qualifier": "AT_MOST",
+            "value": 5,
+            "unit": "L",
+            "basis": "Maximum working volume described for the apparatus; not a measured fill of the M9514 batch. The exact operating amount remains unreported.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+                "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+                "claim": "General apparatus Methods describes a maximum working volume of 5 L, while the actual Figure 1 schematic labels a Working Volume (4lt) level. The maximum is retained as the apparatus working-volume upper limit, not an observed M9514 batch fill. The schematic level does not independently establish that strain’s operating fill. The explicit 4-L airlift and shake flask of 800 mL in the later semicontinuous subsection belong to T. versicolor M9911 and are not transferred to M9514.",
+                "locator": "Methods, Airlift bioreactor experiments, p.3 and actual Figure 1; M9911-only D 0.02 subsection p.9.",
+                "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Baseline airlift medium: glucose 10 g/L, yeast extract 3 g/L and corn steep liquor 15 mL/L. This differs from the selected experimental flask YSMG.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+            "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+            "claim": "Results explicitly includes H. erinaceus among the four strains cultivated in batch airlift reactors; A. bisporus is excluded from that stage. The baseline batch medium is glucose 10 g/L, yeast extract 3 g/L and CSL 15 mL/L. Methods gives 25°C and minimum 1 vvm, and says each batch fermentation was performed in triplicate. Figure 5 B1–B3 identifies H. erinaceus pellets, seed flask and batch airlift photographs, without supplying an exact liquid fill or sampling clock.",
+            "locator": "Methods pp.3–4; Results, Airlift bioreactor fungal growth operated in batch mode, pp.5–7; actual Figure 5 and caption p.8.",
+            "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+          "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+          "claim": "The study lists H. erinaceus (M9514) among four strains purchased from Mycelia, Deinze, Belgium. The abbreviated organism label and strain are preserved without an inferred taxonomic expansion, catalogue accession or independent supplier crosswalk.",
+          "locator": "Materials and methods, Culture conditions, media and flask experiments, physical pp.2–3; actual p.3 text.",
+          "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+          "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+          "claim": "General apparatus Methods describes a maximum working volume of 5 L, while the actual Figure 1 schematic labels a Working Volume (4lt) level. The maximum is retained as the apparatus working-volume upper limit, not an observed M9514 batch fill. The schematic level does not independently establish that strain’s operating fill. The explicit 4-L airlift and shake flask of 800 mL in the later semicontinuous subsection belong to T. versicolor M9911 and are not transferred to M9514.",
+          "locator": "Methods, Airlift bioreactor experiments, p.3 and actual Figure 1; M9911-only D 0.02 subsection p.9.",
+          "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+          "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+          "claim": "Results explicitly includes H. erinaceus among the four strains cultivated in batch airlift reactors; A. bisporus is excluded from that stage. The baseline batch medium is glucose 10 g/L, yeast extract 3 g/L and CSL 15 mL/L. Methods gives 25°C and minimum 1 vvm, and says each batch fermentation was performed in triplicate. Figure 5 B1–B3 identifies H. erinaceus pellets, seed flask and batch airlift photographs, without supplying an exact liquid fill or sampling clock.",
+          "locator": "Methods pp.3–4; Results, Airlift bioreactor fungal growth operated in batch mode, pp.5–7; actual Figure 5 and caption p.8.",
+          "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+          "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+          "claim": "Table 1 reports H. erinaceus total glucans 19.6±2.3 as percentage of cell dry weight at the end of its respective batch phase. Its α- and β-glucan entries are not added to reconstruct total glucans. The table does not assign an exact M9514 sampling hour, and the separate glucose-consumption interval is not substituted. The literal uncertainty is retained without assigning SD or SE.",
+          "locator": "Actual Table 1, H. erinaceus column, Total glucans row, full caption and footnote, p.8; Results p.7 paragraph introducing Table 1.",
+          "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+        },
+        {
+          "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+          "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+          "claim": "The Figure 2 caption reports triplicate flask experiments, and Methods reports triplicate batch airlift fermentations. These statements do not establish an exact statistical definition for the selected 8 g/L result, Table 1 ±2.3, or visible Figure 2 error bars. The twin-reactor platform is equipment count, not an additional replicate count; starter replication is not supplied. No between-scale test for the selected biomass and glucan-content results is stated.",
+          "locator": "Methods pp.3–4; actual Figure 2 p.5 and Table 1 p.8, captions and footnote.",
+          "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "m9514-ysmg-biomass-day10",
+      "condition_id": "m9514-ysmg-experimental-flask",
+      "endpoint": "BIOMASS",
+      "name": "Cell dry weight concentration",
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Prose highest biomass value after 10 days in YSMG. Figure 2A caption reports triplicate experiments, but the selected numeric uncertainty and aggregation statistic are not defined. No graph digitization.",
+      "quantity": {
+        "reported_value": "8",
+        "qualifier": "REPORTED",
+        "value": 8,
+        "unit": "g/L",
+        "basis": "Source-reported experimental biomass as cell dry weight per culture volume. Detailed sampling/drying procedure and numeric uncertainty are not supplied in inspected Methods.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+            "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+            "claim": "Results reports that H. erinaceus reaches its highest biomass value of 8 g/L after 10 days in the YSMG flask experiment. Figure 2A identifies the strain’s curve and the caption says each set of cultures was grown in triplicate experiments. The numerical value and time are transcribed from prose. No graph point, uncertainty interval or new average is digitized; the article does not explicitly define the selected number as a particular aggregation statistic.",
+            "locator": "Results, Media optimisation, p.4, YSMG paragraph; actual Figure 2A and caption p.5.",
+            "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+            "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+            "claim": "Analytical procedures describe an enzymatic colorimetric Megazyme yeast/fungi glucan detection kit with its supplier protocol, while Table 1 states a cell-dry-weight percentage basis for total glucans. This is retained as an empirical composition assay, not a g/L glucan titer, biomass yield or newly calculated fraction. The external kit protocol and raw data were not read. The inspected Methods does not provide a detailed CDW sampling/drying procedure or the complete total-glucan calculation and recovery accounting.",
+            "locator": "Analytical procedures p.4; actual Table 1 and footnote p.8; Data availability p.13.",
+            "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+            "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+            "claim": "The Figure 2 caption reports triplicate flask experiments, and Methods reports triplicate batch airlift fermentations. These statements do not establish an exact statistical definition for the selected 8 g/L result, Table 1 ±2.3, or visible Figure 2 error bars. The twin-reactor platform is equipment count, not an additional replicate count; starter replication is not supplied. No between-scale test for the selected biomass and glucan-content results is stated.",
+            "locator": "Methods pp.3–4; actual Figure 2 p.5 and Table 1 p.8, captions and footnote.",
+            "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+          }
+        ]
+      }
+    },
+    {
+      "measurement_id": "m9514-airlift-total-glucan-content",
+      "condition_id": "m9514-csl-batch-airlift",
+      "endpoint": "OTHER",
+      "name": "Total glucan content of cell dry weight",
+      "evidence_level": "OBSERVED",
+      "sampling_context": "End of M9514 batch phase, as Table 1 caption states. Exact hour is not assigned. Triplicate batch experiments are reported, but the printed ±2.3 is not identified as SD/SE.",
+      "quantity": {
+        "reported_value": "19.6 ± 2.3",
+        "qualifier": "REPORTED",
+        "value": 19.6,
+        "unit": "% of CDW",
+        "basis": "Total glucans as percentage of cell dry weight, exactly the Table 1 denominator; not a concentration per broth volume, biomass yield or newly computed sum.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+            "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+            "claim": "Table 1 reports H. erinaceus total glucans 19.6±2.3 as percentage of cell dry weight at the end of its respective batch phase. Its α- and β-glucan entries are not added to reconstruct total glucans. The table does not assign an exact M9514 sampling hour, and the separate glucose-consumption interval is not substituted. The literal uncertainty is retained without assigning SD or SE.",
+            "locator": "Actual Table 1, H. erinaceus column, Total glucans row, full caption and footnote, p.8; Results p.7 paragraph introducing Table 1.",
+            "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+            "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+            "claim": "Analytical procedures describe an enzymatic colorimetric Megazyme yeast/fungi glucan detection kit with its supplier protocol, while Table 1 states a cell-dry-weight percentage basis for total glucans. This is retained as an empirical composition assay, not a g/L glucan titer, biomass yield or newly calculated fraction. The external kit protocol and raw data were not read. The inspected Methods does not provide a detailed CDW sampling/drying procedure or the complete total-glucan calculation and recovery accounting.",
+            "locator": "Analytical procedures p.4; actual Table 1 and footnote p.8; Data availability p.13.",
+            "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+          },
+          {
+            "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+            "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+            "claim": "The Figure 2 caption reports triplicate flask experiments, and Methods reports triplicate batch airlift fermentations. These statements do not establish an exact statistical definition for the selected 8 g/L result, Table 1 ±2.3, or visible Figure 2 error bars. The twin-reactor platform is equipment count, not an additional replicate count; starter replication is not supplied. No between-scale test for the selected biomass and glucan-content results is stated.",
+            "locator": "Methods pp.3–4; actual Figure 2 p.5 and Table 1 p.8, captions and footnote.",
+            "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+          }
+        ]
+      }
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+      "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+      "claim": "The study lists H. erinaceus (M9514) among four strains purchased from Mycelia, Deinze, Belgium. The abbreviated organism label and strain are preserved without an inferred taxonomic expansion, catalogue accession or independent supplier crosswalk.",
+      "locator": "Materials and methods, Culture conditions, media and flask experiments, physical pp.2–3; actual p.3 text.",
+      "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+      "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+      "claim": "Starting cultures for the listed strains receive five mycelium-covered agar plugs in a source-labelled 100-mL flask with a stainless-steel spring. The medium contains yeast extract 3 g/L, soy peptone 5 g/L, malt extract 3 g/L and glucose 10 g/L (YSMG). The source separately says each flask final volume is 100 mL and describes autoclaving before inoculation. This second value is retained as the pre-inoculation medium amount, with the source final-volume wording explicit. After at least five days, the starter is used for experimental cultures. No starter biomass endpoint or absolute transferred inoculum is stated.",
+      "locator": "Methods, Culture conditions, media and flask experiments, p.3, starting-culture paragraph; actual p.3.",
+      "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+      "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+      "claim": "Homogenised seed cultures including H. erinaceus are transferred to fresh YSMG with a reported 5% v/v inoculum for the selected Figure 2A experimental flask arm. Methods specifies 25°C and 150 RPM for experimental flasks. The selected experiment’s vessel capacity and medium amount are not separately quantified; the earlier starting-flask designations are not silently reassigned. The CSL arm and media-reduction experiments are separate.",
+      "locator": "Methods p.3; Results, Media optimisation for the growth of mycelia pellets in flasks, p.4; actual Figure 2A and caption p.5.",
+      "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+      "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+      "claim": "General apparatus Methods describes a maximum working volume of 5 L, while the actual Figure 1 schematic labels a Working Volume (4lt) level. The maximum is retained as the apparatus working-volume upper limit, not an observed M9514 batch fill. The schematic level does not independently establish that strain’s operating fill. The explicit 4-L airlift and shake flask of 800 mL in the later semicontinuous subsection belong to T. versicolor M9911 and are not transferred to M9514.",
+      "locator": "Methods, Airlift bioreactor experiments, p.3 and actual Figure 1; M9911-only D 0.02 subsection p.9.",
+      "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+      "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+      "claim": "Results explicitly includes H. erinaceus among the four strains cultivated in batch airlift reactors; A. bisporus is excluded from that stage. The baseline batch medium is glucose 10 g/L, yeast extract 3 g/L and CSL 15 mL/L. Methods gives 25°C and minimum 1 vvm, and says each batch fermentation was performed in triplicate. Figure 5 B1–B3 identifies H. erinaceus pellets, seed flask and batch airlift photographs, without supplying an exact liquid fill or sampling clock.",
+      "locator": "Methods pp.3–4; Results, Airlift bioreactor fungal growth operated in batch mode, pp.5–7; actual Figure 5 and caption p.8.",
+      "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+      "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+      "claim": "Results reports that H. erinaceus reaches its highest biomass value of 8 g/L after 10 days in the YSMG flask experiment. Figure 2A identifies the strain’s curve and the caption says each set of cultures was grown in triplicate experiments. The numerical value and time are transcribed from prose. No graph point, uncertainty interval or new average is digitized; the article does not explicitly define the selected number as a particular aggregation statistic.",
+      "locator": "Results, Media optimisation, p.4, YSMG paragraph; actual Figure 2A and caption p.5.",
+      "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+      "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+      "claim": "Table 1 reports H. erinaceus total glucans 19.6±2.3 as percentage of cell dry weight at the end of its respective batch phase. Its α- and β-glucan entries are not added to reconstruct total glucans. The table does not assign an exact M9514 sampling hour, and the separate glucose-consumption interval is not substituted. The literal uncertainty is retained without assigning SD or SE.",
+      "locator": "Actual Table 1, H. erinaceus column, Total glucans row, full caption and footnote, p.8; Results p.7 paragraph introducing Table 1.",
+      "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+      "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+      "claim": "Analytical procedures describe an enzymatic colorimetric Megazyme yeast/fungi glucan detection kit with its supplier protocol, while Table 1 states a cell-dry-weight percentage basis for total glucans. This is retained as an empirical composition assay, not a g/L glucan titer, biomass yield or newly calculated fraction. The external kit protocol and raw data were not read. The inspected Methods does not provide a detailed CDW sampling/drying procedure or the complete total-glucan calculation and recovery accounting.",
+      "locator": "Analytical procedures p.4; actual Table 1 and footnote p.8; Data availability p.13.",
+      "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+      "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+      "claim": "The Figure 2 caption reports triplicate flask experiments, and Methods reports triplicate batch airlift fermentations. These statements do not establish an exact statistical definition for the selected 8 g/L result, Table 1 ±2.3, or visible Figure 2 error bars. The twin-reactor platform is equipment count, not an additional replicate count; starter replication is not supplied. No between-scale test for the selected biomass and glucan-content results is stated.",
+      "locator": "Methods pp.3–4; actual Figure 2 p.5 and Table 1 p.8, captions and footnote.",
+      "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00253-024-13220-4",
+      "title": "Cerrone et al. (2024). Airlift bioreactor–based strategies for prolonged semi-continuous cultivation of edible Agaricomycetes",
+      "claim": "The selected flask result is biomass concentration in YSMG at 10 days, while the selected airlift result is total-glucan content per CDW in CSL medium at batch end. These measure different biological quantities with different denominators and clocks. No cross-scale comparison is created. Only M9911 proceeds to semicontinuous cultures; those reactor results, models and supplements are excluded from this M9514 projection.",
+      "locator": "Results pp.4–8; transition to semicontinuous experiments p.7; Discussion pp.12–13.",
+      "source_license": "CC BY 4.0; article-specific Open Access notice on physical p.13. Separately credited third-party material retains its stated exceptions."
+    }
+  ],
+  "limitations": [
+    "The source label is H. erinaceus M9514. No expanded taxonomy or independent supplier identity is inferred.",
+    "The pre-inoculation 100 mL statement uses the source words final volume. The separate 100-mL starting-flask designation is preserved; an apparent full-flask fill is not repaired. Experimental-flask capacity/fill is not independently supplied.",
+    "The general maximum 5 L working volume is an apparatus upper limit. Figure 1 draws a 4lt level, while an explicit 4 L protocol and 800 mL flask occur only in the M9911 semicontinuous arm. Actual M9514 batch fill remains unknown; no volume ratio or sum is calculated.",
+    "Initial starter biomass and inoculum amount are missing. Figure 5 seed photographs do not establish an exact match to a specific starter time point or medium; they are qualitative cultivation evidence.",
+    "The 8 g/L flask observation and 19.6±2.3 percent CDW tank observation use different endpoints, denominators, media and clocks. They cannot support a direct scale-effect comparison.",
+    "Triplicate experiments are reported for selected flask and batch regimes. The meaning of selected ± and visible error bars is undefined; no uncertainty is digitized or assigned from another arm.",
+    "Table 1 batch-end sampling has no explicit M9514 hour. The glucose-consumption interval is a different observation and is not used as a glucan sampling clock.",
+    "Glucan composition is an empirical kit assay with CDW denominator. External assay protocol, raw data, precise CDW preparation and complete normalization/recovery accounting were not independently read.",
+    "Only the source-reported total glucan entry is retained; α/β fractions, glucose/oxygen consumption and rates, media reductions and other strains’ outcomes are excluded. M9514 did not enter the M9911-only semicontinuous study.",
+    "Article-specific CC BY 4.0 was read on p.13. Source originals remain external. Existing library pending-publication receipts and failed selected cache-get are historical operational facts, not evidence of completed sharing."
+  ],
+  "research_gaps": [
+    {
+      "scope": "measurements",
+      "condition_id": "m9514-ysmg-starter",
+      "reason": "The starter protocol supplies cultivation and volumes but no selected absolute biomass or glucan endpoint."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "m9514-ysmg-experimental-flask",
+      "reason": "The selected experimental flask capacity, initial medium, actual culture and final broth volumes are not independently stated; do not import the starting-flask amounts."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "m9514-csl-batch-airlift",
+      "reason": "Maximum apparatus working volume and schematic liquid level do not establish the exact M9514 batch working fill, initial medium or absolute inoculum."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Selected uncertainty statistics, detailed CDW preparation and glucan recovery/normalization are not fully supplied in the inspected source."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Flask biomass and airlift glucan content are different endpoints under different media and times; no matching cross-scale comparison is established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No strain-specific PISCES metadata match was verified; no process-equivalence link is assigned."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T21:18:42Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Add cultivation-scale context for source-reported H. erinaceus M9514",
+      "history_file": "history/records/h-erinaceus-m9514-airlift-glucan-scale-context/2026-12-13T211842Z-codex-researcher-c737f6.yaml"
+    }
+  ]
+}

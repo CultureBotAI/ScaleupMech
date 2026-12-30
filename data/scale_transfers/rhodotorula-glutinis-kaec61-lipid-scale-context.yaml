@@ -1,0 +1,618 @@
+{
+  "id": "ScaleupMech:rhodotorula-glutinis-kaec61-lipid-scale-context",
+  "name": "Rhodotorula glutinis KAEC-61 baseline flask and optimized batch lipid scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Actual source-labelled KAEC-61 cultivation is reported for a baseline glucose flask at 72 h and an optimized xylose batch reactor after 96 h. The selected biomass and lipid observations are retained as process-development context with explicit changes in substrate, medium, temperature, timing and replication. Source uncertainty, control-trajectory and validation-attribution conflicts remain unresolved.",
+  "organism": {
+    "reported_name": "Rhodotorula glutinis",
+    "strain_label": "KAEC-61",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+        "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+        "claim": "The reported producer is Rhodotorula glutinis KAEC-61, selected from isolates associated with Red Sea mangrove sediment and soil. Screening paragraph Par66 first uses KH-61, then identifies the selected isolate as KAEC-61 from partial 26S LSU sequencing. The source sequence accession PV626841 is not assigned as a culture-collection accession or independently remapped taxonomy.",
+        "locator": "Title; Abstract; Results, Screening and identification of oleaginous yeasts, Par66",
+        "source_license": "CC-BY-NC-ND-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Observed baseline and optimized batch cultures within a broader single-cell-oil development study. Model predictions, ambiguous validation observations, other OVAT arms and fed-batch/PDW cultures are outside this selected context.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+        "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+        "claim": "The source explicitly describes a development sequence from non-optimized flask screening through optimization to actual 7-L bioreactor cultivation. The selected baseline glucose flask and optimized xylose batch reactor differ in substrate, formulation, temperature, sampling time and replication. This supports scale context, but does not establish a matched scale-only comparison, common-time experiment, analytical equivalence or between-scale statistical equivalence. Source improvement ratios include optimization effects and are not imported as new relative measurements.",
+        "locator": "Abstract; Materials and methods, Par30 and Par52–Par54; Results, Par70 and Par97; Figure 2 caption and Figure 5 caption; Discussion, Par119 and Par125",
+        "source_license": "CC-BY-NC-ND-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+        "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+        "claim": "Table 6 separates predicted biomass 13.4 g/L from actual 17.44 g/L; validation prose gives 17.44 ± 1.0 g/L. The RSM Methods explicitly says the constrained optimum was validated in the 7-L bioreactor. The pH comparison also reports 17.44 ± 1.0 g/L for the uncontrolled reactor. Their precise relation is unresolved, so none is treated as the selected baseline flask result or an extra matched validation condition. OVAT arms and all fed-batch/PDW outcomes are also excluded from this narrow context.",
+        "locator": "Materials and methods, Optimization of lipid production using response surface methodology, Par48; Results, Model validation, Par95 and Table 6; Impact of pH control, Par100; Flask-Level optimization, Par70–Par80; Fed-Batch fermentation, Par106 onward",
+        "source_license": "CC-BY-NC-ND-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "baseline-glucose-flask",
+      "name": "Non-optimized glucose flask baseline",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Production protocol uses a 250-mL Erlenmeyer flask with 50 mL prepared medium before inoculation, initial pH 5.5, 30°C and 180 rpm. Selected observations are explicitly at 72 h. The source does not supply an absolute preculture inoculum amount; seed preparation is not an additional production-scale condition. Later optimization arms are not combined with this baseline.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "mL",
+            "basis": "Erlenmeyer flask capacity in the production protocol.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+                "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+                "claim": "The baseline cultivation protocol inoculates 250 mL Erlenmeyer flasks containing 50 mL prepared nitrogen-limited medium with yeast preculture. The medium includes glucose at 40.0 g/L; initial pH is 5.5, and cultures are incubated at 30°C and 180 rpm for 72 h. The preculture amount and final broth volume are not stated here. Prepared medium and added inoculum are not combined into an inferred working volume.",
+                "locator": "Materials and methods, Cultivation of yeast strains for lipid production, Par30",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "mL",
+            "basis": "Prepared medium before yeast-preculture addition. No post-inoculation working total is calculated.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+                "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+                "claim": "The baseline cultivation protocol inoculates 250 mL Erlenmeyer flasks containing 50 mL prepared nitrogen-limited medium with yeast preculture. The medium includes glucose at 40.0 g/L; initial pH is 5.5, and cultures are incubated at 30°C and 180 rpm for 72 h. The preculture amount and final broth volume are not stated here. Prepared medium and added inoculum are not combined into an inferred working volume.",
+                "locator": "Materials and methods, Cultivation of yeast strains for lipid production, Par30",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Source nitrogen-limited basal production formulation in Par30, using glucose 40.0 g/L. The initial formulation is distinct from optimized xylose reactor medium; no combination of OVAT optima is constructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+            "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+            "claim": "The baseline cultivation protocol inoculates 250 mL Erlenmeyer flasks containing 50 mL prepared nitrogen-limited medium with yeast preculture. The medium includes glucose at 40.0 g/L; initial pH is 5.5, and cultures are incubated at 30°C and 180 rpm for 72 h. The preculture amount and final broth volume are not stated here. Prepared medium and added inoculum are not combined into an inferred working volume.",
+            "locator": "Materials and methods, Cultivation of yeast strains for lipid production, Par30",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+            "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+            "claim": "The source explicitly describes a development sequence from non-optimized flask screening through optimization to actual 7-L bioreactor cultivation. The selected baseline glucose flask and optimized xylose batch reactor differ in substrate, formulation, temperature, sampling time and replication. This supports scale context, but does not establish a matched scale-only comparison, common-time experiment, analytical equivalence or between-scale statistical equivalence. Source improvement ratios include optimization effects and are not imported as new relative measurements.",
+            "locator": "Abstract; Materials and methods, Par30 and Par52–Par54; Results, Par70 and Par97; Figure 2 caption and Figure 5 caption; Discussion, Par119 and Par125",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "The baseline cultivation protocol inoculates 250 mL Erlenmeyer flasks containing 50 mL prepared nitrogen-limited medium with yeast preculture. The medium includes glucose at 40.0 g/L; initial pH is 5.5, and cultures are incubated at 30°C and 180 rpm for 72 h. The preculture amount and final broth volume are not stated here. Prepared medium and added inoculum are not combined into an inferred working volume.",
+          "locator": "Materials and methods, Cultivation of yeast strains for lipid production, Par30",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "The abstract labels the initial flask screening as non-optimized. The time-course Results reports 1.9 ± 0.10 g/L biomass and 0.56 ± 0.06 g/L lipid at 72 h. Figure 2 caption defines mean ± standard deviation from three independent experiments; selected Figure 2A bars display error bars. The prose calls 72 h the maximum, although later plotted biomass bars are visually taller. The selected quantities remain the reported 72-h baseline observations, not an independently established unique maximum.",
+          "locator": "Abstract; Results, Flask-Level optimization of culture conditions, Par70; Figure 2A and caption Par79",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "Lipid extraction uses freeze-dried biomass and a Bligh–Dyer procedure, with crude extract collected for gravimetric analysis. A separate general lipid-quantification paragraph describes olive-oil-calibrated spectrophotometry. The bioreactor analysis paragraph explicitly discards supernatant and uses the cell pellet for gravimetric lipid quantification. The selected lipid titers are source-reported cell-associated lipid concentrations, not extracellular lipid or a purified compound. Exact flask assay linkage, biomass drying details and analytical recovery remain incompletely specified.",
+          "locator": "Materials and methods, Lipid extraction procedures, Par24; Lipid quantification, Par25; Cultivation of yeast strains for lipid production, Par30; Biomass and lipid analysis, Par56",
+          "source_license": "CC-BY-NC-ND-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "optimized-xylose-batch-reactor",
+      "name": "Optimized xylose batch in source pH-controlled reactor",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual 7-L bench-top reactor with 5 L working volume at 35°C. Methods and Results report pH control at 5.5 with automatic acid/base addition; actual Figure 5B has a conflicting plotted pH trajectory. The selected Results sentence assigns biomass and lipid concentrations after 96 h. Fed-batch-specific DO, aeration and agitation settings are not assigned to this batch culture, and no verified DO-recovery trajectory is claimed.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "7",
+            "qualifier": "REPORTED",
+            "value": 7,
+            "unit": "L",
+            "basis": "Source bench-top bioreactor capacity.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+                "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+                "claim": "The scale-up protocol explicitly uses a 7-L bench-top bioreactor with 5 L working volume of optimized nitrogen-limited medium. It reports 35°C and pH control at 5.5 by automatic 1 M HCl or 2 M NaOH addition. The 20% DO target, 150–400 rpm cascade and 1.0 vvm sentence is expressly scoped to fed-batch cultures and is not assigned to the selected batch condition. Separate absolute inoculum, initial-medium and final-broth amounts are not established.",
+                "locator": "Materials and methods, Bioreactor setup and operation, Par52–Par53; Evaluation of pH control, Par54",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Explicitly stated working volume; separate initial-medium, absolute inoculum and final-broth volumes are not inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+                "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+                "claim": "The scale-up protocol explicitly uses a 7-L bench-top bioreactor with 5 L working volume of optimized nitrogen-limited medium. It reports 35°C and pH control at 5.5 by automatic 1 M HCl or 2 M NaOH addition. The 20% DO target, 150–400 rpm cascade and 1.0 vvm sentence is expressly scoped to fed-batch cultures and is not assigned to the selected batch condition. Separate absolute inoculum, initial-medium and final-broth amounts are not established.",
+                "locator": "Materials and methods, Bioreactor setup and operation, Par52–Par53; Evaluation of pH control, Par54",
+                "source_license": "CC-BY-NC-ND-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Optimized nitrogen-limited batch medium with xylose as sole carbon source. Table 6 settings are xylose 53.7, yeast extract 5.5, CaCl2·2H2O 5 and Na2HPO4 1.5 g/L; the complete remaining reactor formulation is not constructed from screening levels or basal constituents.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+            "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+            "claim": "The batch Results identifies xylose as the sole carbon source and states use of optimized medium. The optimizer settings are xylose 53.7, yeast extract 5.5, CaCl2·2H2O 5 and Na2HPO4 1.5 g/L. The remaining complete batch formulation is not unambiguously enumerated in that passage, so baseline constituents and screening-factor levels are not silently merged into a full reactor recipe.",
+            "locator": "Results, Model validation, Par95 and Table 6; Bioreactor performance under batch and Fed-Batch conditions, Par97",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+            "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+            "claim": "The scale-up protocol explicitly uses a 7-L bench-top bioreactor with 5 L working volume of optimized nitrogen-limited medium. It reports 35°C and pH control at 5.5 by automatic 1 M HCl or 2 M NaOH addition. The 20% DO target, 150–400 rpm cascade and 1.0 vvm sentence is expressly scoped to fed-batch cultures and is not assigned to the selected batch condition. Separate absolute inoculum, initial-medium and final-broth amounts are not established.",
+            "locator": "Materials and methods, Bioreactor setup and operation, Par52–Par53; Evaluation of pH control, Par54",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "The scale-up protocol explicitly uses a 7-L bench-top bioreactor with 5 L working volume of optimized nitrogen-limited medium. It reports 35°C and pH control at 5.5 by automatic 1 M HCl or 2 M NaOH addition. The 20% DO target, 150–400 rpm cascade and 1.0 vvm sentence is expressly scoped to fed-batch cultures and is not assigned to the selected batch condition. Separate absolute inoculum, initial-medium and final-broth amounts are not established.",
+          "locator": "Materials and methods, Bioreactor setup and operation, Par52–Par53; Evaluation of pH control, Par54",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "The explicit batch Results sentence reports 20.95 ± 1.20 g/L biomass and 9.35 ± 0.35 g/L lipid after 96 h in the pH-controlled xylose bioreactor. Figure 5 caption defines mean ± SD from two independent bioreactor experiments, and the selected trajectories visibly display error bars. Discussion Par125 instead prints lipid 9.35 ± 1.35 g/L; this conflicting uncertainty is retained rather than silently corrected. Par100 associates xylose depletion with 72 h and repeats the same concentrations, without overriding the explicit 96-h assignment in Par97.",
+          "locator": "Results, Bioreactor performance under batch and Fed-Batch conditions, Par97; Figure 5A and caption Par98; Impact of pH control on bioreactor fermentation dynamics, Par100; Discussion, Par125",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "The source calls the selected reactor pH-controlled at 5.5, but the closed cyan trajectory in actual Figure 5B lies higher than that declared setting on its printed pH axis. The plotted DO traces reach the baseline and remain there, whereas Par101 describes recovery after 72 h. Figure 5 caption states two independent experiments, while Table 7 describes its related calculated metrics as means of three independent experiments. These source conflicts are preserved qualitatively; no replacement pH, DO trajectory or uncertainty is digitized, and Table 7 metrics are excluded.",
+          "locator": "Materials and methods, Par53–Par54; actual Figure 5B and caption Par98; Results, Par101; Table 7 footnote",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "Lipid extraction uses freeze-dried biomass and a Bligh–Dyer procedure, with crude extract collected for gravimetric analysis. A separate general lipid-quantification paragraph describes olive-oil-calibrated spectrophotometry. The bioreactor analysis paragraph explicitly discards supernatant and uses the cell pellet for gravimetric lipid quantification. The selected lipid titers are source-reported cell-associated lipid concentrations, not extracellular lipid or a purified compound. Exact flask assay linkage, biomass drying details and analytical recovery remain incompletely specified.",
+          "locator": "Materials and methods, Lipid extraction procedures, Par24; Lipid quantification, Par25; Cultivation of yeast strains for lipid production, Par30; Biomass and lipid analysis, Par56",
+          "source_license": "CC-BY-NC-ND-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "baseline-glucose-flask-biomass",
+      "condition_id": "baseline-glucose-flask",
+      "endpoint": "BIOMASS",
+      "name": "Biomass concentration",
+      "quantity": {
+        "reported_value": "1.9 ± 0.10",
+        "qualifier": "REPORTED",
+        "value": 1.9,
+        "unit": "g/L",
+        "basis": "Source-reported biomass concentration per litre for the baseline flask time course; full biomass-drying details are not restated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+            "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+            "claim": "The abstract labels the initial flask screening as non-optimized. The time-course Results reports 1.9 ± 0.10 g/L biomass and 0.56 ± 0.06 g/L lipid at 72 h. Figure 2 caption defines mean ± standard deviation from three independent experiments; selected Figure 2A bars display error bars. The prose calls 72 h the maximum, although later plotted biomass bars are visually taller. The selected quantities remain the reported 72-h baseline observations, not an independently established unique maximum.",
+            "locator": "Abstract; Results, Flask-Level optimization of culture conditions, Par70; Figure 2A and caption Par79",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+            "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+            "claim": "Lipid extraction uses freeze-dried biomass and a Bligh–Dyer procedure, with crude extract collected for gravimetric analysis. A separate general lipid-quantification paragraph describes olive-oil-calibrated spectrophotometry. The bioreactor analysis paragraph explicitly discards supernatant and uses the cell pellet for gravimetric lipid quantification. The selected lipid titers are source-reported cell-associated lipid concentrations, not extracellular lipid or a purified compound. Exact flask assay linkage, biomass drying details and analytical recovery remain incompletely specified.",
+            "locator": "Materials and methods, Lipid extraction procedures, Par24; Lipid quantification, Par25; Cultivation of yeast strains for lipid production, Par30; Biomass and lipid analysis, Par56",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "72 h, source prose observation. Mean ± SD from three independent experiments per Figure 2 caption. Later plotted biomass bars exceed the selected bar visually, so no unique-maximum claim is made."
+    },
+    {
+      "measurement_id": "baseline-glucose-flask-lipid",
+      "condition_id": "baseline-glucose-flask",
+      "endpoint": "TITER",
+      "name": "Cell-associated lipid concentration",
+      "quantity": {
+        "reported_value": "0.56 ± 0.06",
+        "qualifier": "REPORTED",
+        "value": 0.56,
+        "unit": "g/L",
+        "basis": "Source-reported lipid titer per litre from the baseline culture. General Methods describes cell-biomass extraction and both gravimetric and spectrophotometric quantification; the exact selected flask assay linkage and recovery remain unresolved.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+            "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+            "claim": "The abstract labels the initial flask screening as non-optimized. The time-course Results reports 1.9 ± 0.10 g/L biomass and 0.56 ± 0.06 g/L lipid at 72 h. Figure 2 caption defines mean ± standard deviation from three independent experiments; selected Figure 2A bars display error bars. The prose calls 72 h the maximum, although later plotted biomass bars are visually taller. The selected quantities remain the reported 72-h baseline observations, not an independently established unique maximum.",
+            "locator": "Abstract; Results, Flask-Level optimization of culture conditions, Par70; Figure 2A and caption Par79",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+            "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+            "claim": "Lipid extraction uses freeze-dried biomass and a Bligh–Dyer procedure, with crude extract collected for gravimetric analysis. A separate general lipid-quantification paragraph describes olive-oil-calibrated spectrophotometry. The bioreactor analysis paragraph explicitly discards supernatant and uses the cell pellet for gravimetric lipid quantification. The selected lipid titers are source-reported cell-associated lipid concentrations, not extracellular lipid or a purified compound. Exact flask assay linkage, biomass drying details and analytical recovery remain incompletely specified.",
+            "locator": "Materials and methods, Lipid extraction procedures, Par24; Lipid quantification, Par25; Cultivation of yeast strains for lipid production, Par30; Biomass and lipid analysis, Par56",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "72 h, source prose observation. Mean ± SD from three independent experiments per Figure 2 caption; the selected bar has visible uncertainty and no graphical interval is digitized."
+    },
+    {
+      "measurement_id": "optimized-xylose-batch-reactor-biomass",
+      "condition_id": "optimized-xylose-batch-reactor",
+      "endpoint": "BIOMASS",
+      "name": "Biomass concentration",
+      "quantity": {
+        "reported_value": "20.95 ± 1.20",
+        "qualifier": "REPORTED",
+        "value": 20.95,
+        "unit": "g/L",
+        "basis": "Source-reported reactor biomass concentration per litre; Figure 5 labels the series cell dry weight (CDW). No dry-mass result is reconstructed from other metrics.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+            "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+            "claim": "The explicit batch Results sentence reports 20.95 ± 1.20 g/L biomass and 9.35 ± 0.35 g/L lipid after 96 h in the pH-controlled xylose bioreactor. Figure 5 caption defines mean ± SD from two independent bioreactor experiments, and the selected trajectories visibly display error bars. Discussion Par125 instead prints lipid 9.35 ± 1.35 g/L; this conflicting uncertainty is retained rather than silently corrected. Par100 associates xylose depletion with 72 h and repeats the same concentrations, without overriding the explicit 96-h assignment in Par97.",
+            "locator": "Results, Bioreactor performance under batch and Fed-Batch conditions, Par97; Figure 5A and caption Par98; Impact of pH control on bioreactor fermentation dynamics, Par100; Discussion, Par125",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+            "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+            "claim": "Lipid extraction uses freeze-dried biomass and a Bligh–Dyer procedure, with crude extract collected for gravimetric analysis. A separate general lipid-quantification paragraph describes olive-oil-calibrated spectrophotometry. The bioreactor analysis paragraph explicitly discards supernatant and uses the cell pellet for gravimetric lipid quantification. The selected lipid titers are source-reported cell-associated lipid concentrations, not extracellular lipid or a purified compound. Exact flask assay linkage, biomass drying details and analytical recovery remain incompletely specified.",
+            "locator": "Materials and methods, Lipid extraction procedures, Par24; Lipid quantification, Par25; Cultivation of yeast strains for lipid production, Par30; Biomass and lipid analysis, Par56",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+            "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+            "claim": "The source calls the selected reactor pH-controlled at 5.5, but the closed cyan trajectory in actual Figure 5B lies higher than that declared setting on its printed pH axis. The plotted DO traces reach the baseline and remain there, whereas Par101 describes recovery after 72 h. Figure 5 caption states two independent experiments, while Table 7 describes its related calculated metrics as means of three independent experiments. These source conflicts are preserved qualitatively; no replacement pH, DO trajectory or uncertainty is digitized, and Table 7 metrics are excluded.",
+            "locator": "Materials and methods, Par53–Par54; actual Figure 5B and caption Par98; Results, Par101; Table 7 footnote",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "After 96 h in Par97. Figure 5 defines mean ± SD from two biological reactor replicates; related Table 7 instead states three experiments. Par100 associates sugar depletion with 72 h without replacing this explicit observation time."
+    },
+    {
+      "measurement_id": "optimized-xylose-batch-reactor-lipid",
+      "condition_id": "optimized-xylose-batch-reactor",
+      "endpoint": "TITER",
+      "name": "Cell-associated lipid concentration",
+      "quantity": {
+        "reported_value": "9.35 ± 0.35",
+        "qualifier": "REPORTED",
+        "value": 9.35,
+        "unit": "g/L",
+        "basis": "Source-reported lipid titer per litre for the batch culture; reactor Methods explicitly uses harvested cell pellet for gravimetric lipid quantification. This is not extracellular lipid or a purified compound.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+            "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+            "claim": "The explicit batch Results sentence reports 20.95 ± 1.20 g/L biomass and 9.35 ± 0.35 g/L lipid after 96 h in the pH-controlled xylose bioreactor. Figure 5 caption defines mean ± SD from two independent bioreactor experiments, and the selected trajectories visibly display error bars. Discussion Par125 instead prints lipid 9.35 ± 1.35 g/L; this conflicting uncertainty is retained rather than silently corrected. Par100 associates xylose depletion with 72 h and repeats the same concentrations, without overriding the explicit 96-h assignment in Par97.",
+            "locator": "Results, Bioreactor performance under batch and Fed-Batch conditions, Par97; Figure 5A and caption Par98; Impact of pH control on bioreactor fermentation dynamics, Par100; Discussion, Par125",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+            "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+            "claim": "Lipid extraction uses freeze-dried biomass and a Bligh–Dyer procedure, with crude extract collected for gravimetric analysis. A separate general lipid-quantification paragraph describes olive-oil-calibrated spectrophotometry. The bioreactor analysis paragraph explicitly discards supernatant and uses the cell pellet for gravimetric lipid quantification. The selected lipid titers are source-reported cell-associated lipid concentrations, not extracellular lipid or a purified compound. Exact flask assay linkage, biomass drying details and analytical recovery remain incompletely specified.",
+            "locator": "Materials and methods, Lipid extraction procedures, Par24; Lipid quantification, Par25; Cultivation of yeast strains for lipid production, Par30; Biomass and lipid analysis, Par56",
+            "source_license": "CC-BY-NC-ND-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+            "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+            "claim": "The source calls the selected reactor pH-controlled at 5.5, but the closed cyan trajectory in actual Figure 5B lies higher than that declared setting on its printed pH axis. The plotted DO traces reach the baseline and remain there, whereas Par101 describes recovery after 72 h. Figure 5 caption states two independent experiments, while Table 7 describes its related calculated metrics as means of three independent experiments. These source conflicts are preserved qualitatively; no replacement pH, DO trajectory or uncertainty is digitized, and Table 7 metrics are excluded.",
+            "locator": "Materials and methods, Par53–Par54; actual Figure 5B and caption Par98; Results, Par101; Table 7 footnote",
+            "source_license": "CC-BY-NC-ND-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "After 96 h in Par97; mean ± SD per Figure 5 biological duplicates, with the related Table 7 replication discrepancy retained. Discussion gives conflicting ±1.35 rather than Results ±0.35. Neither the uncertainty nor sample time is silently replaced."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "baseline-to-optimized-biomass-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "baseline-glucose-flask",
+        "optimized-xylose-batch-reactor"
+      ],
+      "measurement_ids": [
+        "baseline-glucose-flask-biomass",
+        "optimized-xylose-batch-reactor-biomass"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The source describes actual same-strain process development, but selected baseline glucose flask and optimized xylose batch cultures differ in medium, temperature, sampling time, controls and replication. Other optimization arms and the ambiguously related validation result are excluded. Shared units do not establish matched analytical or scale-only comparability.",
+      "interpretation": "Retain the reported 72-h baseline and 96-h optimized reactor observations as scale context. No new ratio, common-time contrast, statistical equivalence or isolated scale effect is calculated. The explicit source conflicts remain unresolved.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "The source explicitly describes a development sequence from non-optimized flask screening through optimization to actual 7-L bioreactor cultivation. The selected baseline glucose flask and optimized xylose batch reactor differ in substrate, formulation, temperature, sampling time and replication. This supports scale context, but does not establish a matched scale-only comparison, common-time experiment, analytical equivalence or between-scale statistical equivalence. Source improvement ratios include optimization effects and are not imported as new relative measurements.",
+          "locator": "Abstract; Materials and methods, Par30 and Par52–Par54; Results, Par70 and Par97; Figure 2 caption and Figure 5 caption; Discussion, Par119 and Par125",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "The abstract labels the initial flask screening as non-optimized. The time-course Results reports 1.9 ± 0.10 g/L biomass and 0.56 ± 0.06 g/L lipid at 72 h. Figure 2 caption defines mean ± standard deviation from three independent experiments; selected Figure 2A bars display error bars. The prose calls 72 h the maximum, although later plotted biomass bars are visually taller. The selected quantities remain the reported 72-h baseline observations, not an independently established unique maximum.",
+          "locator": "Abstract; Results, Flask-Level optimization of culture conditions, Par70; Figure 2A and caption Par79",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "The explicit batch Results sentence reports 20.95 ± 1.20 g/L biomass and 9.35 ± 0.35 g/L lipid after 96 h in the pH-controlled xylose bioreactor. Figure 5 caption defines mean ± SD from two independent bioreactor experiments, and the selected trajectories visibly display error bars. Discussion Par125 instead prints lipid 9.35 ± 1.35 g/L; this conflicting uncertainty is retained rather than silently corrected. Par100 associates xylose depletion with 72 h and repeats the same concentrations, without overriding the explicit 96-h assignment in Par97.",
+          "locator": "Results, Bioreactor performance under batch and Fed-Batch conditions, Par97; Figure 5A and caption Par98; Impact of pH control on bioreactor fermentation dynamics, Par100; Discussion, Par125",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "Lipid extraction uses freeze-dried biomass and a Bligh–Dyer procedure, with crude extract collected for gravimetric analysis. A separate general lipid-quantification paragraph describes olive-oil-calibrated spectrophotometry. The bioreactor analysis paragraph explicitly discards supernatant and uses the cell pellet for gravimetric lipid quantification. The selected lipid titers are source-reported cell-associated lipid concentrations, not extracellular lipid or a purified compound. Exact flask assay linkage, biomass drying details and analytical recovery remain incompletely specified.",
+          "locator": "Materials and methods, Lipid extraction procedures, Par24; Lipid quantification, Par25; Cultivation of yeast strains for lipid production, Par30; Biomass and lipid analysis, Par56",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "The source calls the selected reactor pH-controlled at 5.5, but the closed cyan trajectory in actual Figure 5B lies higher than that declared setting on its printed pH axis. The plotted DO traces reach the baseline and remain there, whereas Par101 describes recovery after 72 h. Figure 5 caption states two independent experiments, while Table 7 describes its related calculated metrics as means of three independent experiments. These source conflicts are preserved qualitatively; no replacement pH, DO trajectory or uncertainty is digitized, and Table 7 metrics are excluded.",
+          "locator": "Materials and methods, Par53–Par54; actual Figure 5B and caption Par98; Results, Par101; Table 7 footnote",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "Table 6 separates predicted biomass 13.4 g/L from actual 17.44 g/L; validation prose gives 17.44 ± 1.0 g/L. The RSM Methods explicitly says the constrained optimum was validated in the 7-L bioreactor. The pH comparison also reports 17.44 ± 1.0 g/L for the uncontrolled reactor. Their precise relation is unresolved, so none is treated as the selected baseline flask result or an extra matched validation condition. OVAT arms and all fed-batch/PDW outcomes are also excluded from this narrow context.",
+          "locator": "Materials and methods, Optimization of lipid production using response surface methodology, Par48; Results, Model validation, Par95 and Table 6; Impact of pH control, Par100; Flask-Level optimization, Par70–Par80; Fed-Batch fermentation, Par106 onward",
+          "source_license": "CC-BY-NC-ND-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "baseline-to-optimized-lipid-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "baseline-glucose-flask",
+        "optimized-xylose-batch-reactor"
+      ],
+      "measurement_ids": [
+        "baseline-glucose-flask-lipid",
+        "optimized-xylose-batch-reactor-lipid"
+      ],
+      "endpoint": "TITER",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The source describes actual same-strain process development, but selected baseline glucose flask and optimized xylose batch cultures differ in medium, temperature, sampling time, controls and replication. Other optimization arms and the ambiguously related validation result are excluded. Shared units do not establish matched analytical or scale-only comparability.",
+      "interpretation": "Retain the reported 72-h baseline and 96-h optimized reactor observations as scale context. No new ratio, common-time contrast, statistical equivalence or isolated scale effect is calculated. The explicit source conflicts remain unresolved.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "The source explicitly describes a development sequence from non-optimized flask screening through optimization to actual 7-L bioreactor cultivation. The selected baseline glucose flask and optimized xylose batch reactor differ in substrate, formulation, temperature, sampling time and replication. This supports scale context, but does not establish a matched scale-only comparison, common-time experiment, analytical equivalence or between-scale statistical equivalence. Source improvement ratios include optimization effects and are not imported as new relative measurements.",
+          "locator": "Abstract; Materials and methods, Par30 and Par52–Par54; Results, Par70 and Par97; Figure 2 caption and Figure 5 caption; Discussion, Par119 and Par125",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "The abstract labels the initial flask screening as non-optimized. The time-course Results reports 1.9 ± 0.10 g/L biomass and 0.56 ± 0.06 g/L lipid at 72 h. Figure 2 caption defines mean ± standard deviation from three independent experiments; selected Figure 2A bars display error bars. The prose calls 72 h the maximum, although later plotted biomass bars are visually taller. The selected quantities remain the reported 72-h baseline observations, not an independently established unique maximum.",
+          "locator": "Abstract; Results, Flask-Level optimization of culture conditions, Par70; Figure 2A and caption Par79",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "The explicit batch Results sentence reports 20.95 ± 1.20 g/L biomass and 9.35 ± 0.35 g/L lipid after 96 h in the pH-controlled xylose bioreactor. Figure 5 caption defines mean ± SD from two independent bioreactor experiments, and the selected trajectories visibly display error bars. Discussion Par125 instead prints lipid 9.35 ± 1.35 g/L; this conflicting uncertainty is retained rather than silently corrected. Par100 associates xylose depletion with 72 h and repeats the same concentrations, without overriding the explicit 96-h assignment in Par97.",
+          "locator": "Results, Bioreactor performance under batch and Fed-Batch conditions, Par97; Figure 5A and caption Par98; Impact of pH control on bioreactor fermentation dynamics, Par100; Discussion, Par125",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "Lipid extraction uses freeze-dried biomass and a Bligh–Dyer procedure, with crude extract collected for gravimetric analysis. A separate general lipid-quantification paragraph describes olive-oil-calibrated spectrophotometry. The bioreactor analysis paragraph explicitly discards supernatant and uses the cell pellet for gravimetric lipid quantification. The selected lipid titers are source-reported cell-associated lipid concentrations, not extracellular lipid or a purified compound. Exact flask assay linkage, biomass drying details and analytical recovery remain incompletely specified.",
+          "locator": "Materials and methods, Lipid extraction procedures, Par24; Lipid quantification, Par25; Cultivation of yeast strains for lipid production, Par30; Biomass and lipid analysis, Par56",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "The source calls the selected reactor pH-controlled at 5.5, but the closed cyan trajectory in actual Figure 5B lies higher than that declared setting on its printed pH axis. The plotted DO traces reach the baseline and remain there, whereas Par101 describes recovery after 72 h. Figure 5 caption states two independent experiments, while Table 7 describes its related calculated metrics as means of three independent experiments. These source conflicts are preserved qualitatively; no replacement pH, DO trajectory or uncertainty is digitized, and Table 7 metrics are excluded.",
+          "locator": "Materials and methods, Par53–Par54; actual Figure 5B and caption Par98; Results, Par101; Table 7 footnote",
+          "source_license": "CC-BY-NC-ND-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+          "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+          "claim": "Table 6 separates predicted biomass 13.4 g/L from actual 17.44 g/L; validation prose gives 17.44 ± 1.0 g/L. The RSM Methods explicitly says the constrained optimum was validated in the 7-L bioreactor. The pH comparison also reports 17.44 ± 1.0 g/L for the uncontrolled reactor. Their precise relation is unresolved, so none is treated as the selected baseline flask result or an extra matched validation condition. OVAT arms and all fed-batch/PDW outcomes are also excluded from this narrow context.",
+          "locator": "Materials and methods, Optimization of lipid production using response surface methodology, Par48; Results, Model validation, Par95 and Table 6; Impact of pH control, Par100; Flask-Level optimization, Par70–Par80; Fed-Batch fermentation, Par106 onward",
+          "source_license": "CC-BY-NC-ND-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The source generally labels the producer KAEC-61, but Screening paragraph Par66 first uses KH-61. This discrepancy is not silently resolved or converted into a separate strain identity; PV626841 is a reported sequence accession, not a culture-collection deposit.",
+    "The 50-mL flask quantity is prepared initial medium before preculture inoculation. Inoculum, post-inoculation working and final broth volumes are not calculated. The reactor 5 L is explicitly working volume, not an inferred initial or final volume.",
+    "Only the baseline 72-h glucose flask and source 96-h optimized xylose batch reactor are retained. Different substrate, medium, temperature, sample time and replication prevent a matched causal scale comparison.",
+    "The source prose calls 72 h the baseline maximum, but actual Figure 2A later biomass bars are visually taller. The selected 72-h prose values remain observations at that time; no unique maximum or replacement plotted value is inferred.",
+    "Selected reactor Results gives lipid 9.35 ± 0.35 g/L, while Discussion Par125 gives 9.35 ± 1.35 g/L. Both are source-specific literals; this record uses the explicit batch Results value and does not claim to correct the source.",
+    "Par97 states the selected reactor concentrations after 96 h. Par100 reports xylose depletion within 72 h and repeats peak concentrations without a distinct peak-sampling assignment. The explicit 96-h observation is retained without inferring a new maximum time.",
+    "Figure 2 defines mean ± SD from three independent experiments. Figure 5 defines mean ± SD from two independent reactor experiments, while related Table 7 calculated metrics state three experiments. Selected outcomes follow their figure-caption scope and retain this replication discrepancy; Table 7 values are excluded.",
+    "Source text/caption identifies pH control at 5.5, while the actual closed cyan Figure 5B trajectory lies higher on its printed pH axis. Plotted DO remains at the baseline after depletion, conflicting with prose recovery after 72 h. No numeric pH/DO replacement or uncertainty interval is digitized, and no favorable-oxygen or causal control claim is inferred.",
+    "The specified 20% DO target, 150–400 rpm cascade and 1.0 vvm belong to fed-batch Methods. The selected batch agitation, air rate and DO-control policy remain unresolved.",
+    "Methods explicitly places constrained-optimum validation in a 7-L bioreactor. Table 6 predicted 13.4 g/L and actual 17.44 g/L, validation prose 17.44 ± 1.0 g/L, and the same uncontrolled-reactor number are not assumed to be a flask/reactor matched pair or distinct raw runs. These entries are excluded.",
+    "The source describes gravimetric crude lipid extraction and separate spectrophotometric quantification. Reactor pellet gravimetry is explicit; exact flask assay linkage, biomass drying details and recovery remain incompletely specified. No extracellular lipid, pure molecule, normalized recovery or compositional measurement is substituted for the selected titers.",
+    "Complete residual optimized medium composition is not reconstructed. Other OVAT optima, conflicting C/N/agitation levels, fed-batch/PDW cultures, calculated yields and productivities, source improvement ratios, chemical composition and commercial/nutritional claims are excluded.",
+    "No verified PISCES resource, process equivalence, or economic assessment is included. Article-specific CC BY-NC-ND 4.0 attribution is preserved."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+      "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+      "claim": "The reported producer is Rhodotorula glutinis KAEC-61, selected from isolates associated with Red Sea mangrove sediment and soil. Screening paragraph Par66 first uses KH-61, then identifies the selected isolate as KAEC-61 from partial 26S LSU sequencing. The source sequence accession PV626841 is not assigned as a culture-collection accession or independently remapped taxonomy.",
+      "locator": "Title; Abstract; Results, Screening and identification of oleaginous yeasts, Par66",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+      "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+      "claim": "The baseline cultivation protocol inoculates 250 mL Erlenmeyer flasks containing 50 mL prepared nitrogen-limited medium with yeast preculture. The medium includes glucose at 40.0 g/L; initial pH is 5.5, and cultures are incubated at 30°C and 180 rpm for 72 h. The preculture amount and final broth volume are not stated here. Prepared medium and added inoculum are not combined into an inferred working volume.",
+      "locator": "Materials and methods, Cultivation of yeast strains for lipid production, Par30",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+      "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+      "claim": "The abstract labels the initial flask screening as non-optimized. The time-course Results reports 1.9 ± 0.10 g/L biomass and 0.56 ± 0.06 g/L lipid at 72 h. Figure 2 caption defines mean ± standard deviation from three independent experiments; selected Figure 2A bars display error bars. The prose calls 72 h the maximum, although later plotted biomass bars are visually taller. The selected quantities remain the reported 72-h baseline observations, not an independently established unique maximum.",
+      "locator": "Abstract; Results, Flask-Level optimization of culture conditions, Par70; Figure 2A and caption Par79",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+      "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+      "claim": "The scale-up protocol explicitly uses a 7-L bench-top bioreactor with 5 L working volume of optimized nitrogen-limited medium. It reports 35°C and pH control at 5.5 by automatic 1 M HCl or 2 M NaOH addition. The 20% DO target, 150–400 rpm cascade and 1.0 vvm sentence is expressly scoped to fed-batch cultures and is not assigned to the selected batch condition. Separate absolute inoculum, initial-medium and final-broth amounts are not established.",
+      "locator": "Materials and methods, Bioreactor setup and operation, Par52–Par53; Evaluation of pH control, Par54",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+      "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+      "claim": "The batch Results identifies xylose as the sole carbon source and states use of optimized medium. The optimizer settings are xylose 53.7, yeast extract 5.5, CaCl2·2H2O 5 and Na2HPO4 1.5 g/L. The remaining complete batch formulation is not unambiguously enumerated in that passage, so baseline constituents and screening-factor levels are not silently merged into a full reactor recipe.",
+      "locator": "Results, Model validation, Par95 and Table 6; Bioreactor performance under batch and Fed-Batch conditions, Par97",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+      "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+      "claim": "The explicit batch Results sentence reports 20.95 ± 1.20 g/L biomass and 9.35 ± 0.35 g/L lipid after 96 h in the pH-controlled xylose bioreactor. Figure 5 caption defines mean ± SD from two independent bioreactor experiments, and the selected trajectories visibly display error bars. Discussion Par125 instead prints lipid 9.35 ± 1.35 g/L; this conflicting uncertainty is retained rather than silently corrected. Par100 associates xylose depletion with 72 h and repeats the same concentrations, without overriding the explicit 96-h assignment in Par97.",
+      "locator": "Results, Bioreactor performance under batch and Fed-Batch conditions, Par97; Figure 5A and caption Par98; Impact of pH control on bioreactor fermentation dynamics, Par100; Discussion, Par125",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+      "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+      "claim": "Lipid extraction uses freeze-dried biomass and a Bligh–Dyer procedure, with crude extract collected for gravimetric analysis. A separate general lipid-quantification paragraph describes olive-oil-calibrated spectrophotometry. The bioreactor analysis paragraph explicitly discards supernatant and uses the cell pellet for gravimetric lipid quantification. The selected lipid titers are source-reported cell-associated lipid concentrations, not extracellular lipid or a purified compound. Exact flask assay linkage, biomass drying details and analytical recovery remain incompletely specified.",
+      "locator": "Materials and methods, Lipid extraction procedures, Par24; Lipid quantification, Par25; Cultivation of yeast strains for lipid production, Par30; Biomass and lipid analysis, Par56",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+      "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+      "claim": "The source calls the selected reactor pH-controlled at 5.5, but the closed cyan trajectory in actual Figure 5B lies higher than that declared setting on its printed pH axis. The plotted DO traces reach the baseline and remain there, whereas Par101 describes recovery after 72 h. Figure 5 caption states two independent experiments, while Table 7 describes its related calculated metrics as means of three independent experiments. These source conflicts are preserved qualitatively; no replacement pH, DO trajectory or uncertainty is digitized, and Table 7 metrics are excluded.",
+      "locator": "Materials and methods, Par53–Par54; actual Figure 5B and caption Par98; Results, Par101; Table 7 footnote",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+      "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+      "claim": "Table 6 separates predicted biomass 13.4 g/L from actual 17.44 g/L; validation prose gives 17.44 ± 1.0 g/L. The RSM Methods explicitly says the constrained optimum was validated in the 7-L bioreactor. The pH comparison also reports 17.44 ± 1.0 g/L for the uncontrolled reactor. Their precise relation is unresolved, so none is treated as the selected baseline flask result or an extra matched validation condition. OVAT arms and all fed-batch/PDW outcomes are also excluded from this narrow context.",
+      "locator": "Materials and methods, Optimization of lipid production using response surface methodology, Par48; Results, Model validation, Par95 and Table 6; Impact of pH control, Par100; Flask-Level optimization, Par70–Par80; Fed-Batch fermentation, Par106 onward",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41598-025-22643-6",
+      "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+      "claim": "The source explicitly describes a development sequence from non-optimized flask screening through optimization to actual 7-L bioreactor cultivation. The selected baseline glucose flask and optimized xylose batch reactor differ in substrate, formulation, temperature, sampling time and replication. This supports scale context, but does not establish a matched scale-only comparison, common-time experiment, analytical equivalence or between-scale statistical equivalence. Source improvement ratios include optimization effects and are not imported as new relative measurements.",
+      "locator": "Abstract; Materials and methods, Par30 and Par52–Par54; Results, Par70 and Par97; Figure 2 caption and Figure 5 caption; Discussion, Par119 and Par125",
+      "source_license": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "reference": "https://www.nature.com/articles/s41598-025-22643-6#rightslink",
+      "title": "Elazzazy et al. (2025). Statistical optimization and scaled-up bioreactor fermentation for enhanced edible oil production from palm date waste by Rhodotorula glutinis KAEC-61",
+      "claim": "Article-specific permissions attribute The Author(s) 2025 and explicitly license the article under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0, with the stated third-party material caveat. This is not CC BY 4.0. The record retains factual paraphrases and citation metadata without reproducing the article or adapting a figure.",
+      "locator": "Article permissions and copyright statement",
+      "source_license": "CC-BY-NC-ND-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "baseline-glucose-flask",
+      "reason": "Absolute inoculum, post-inoculation working and final-broth volumes are not established; no sums are calculated."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "optimized-xylose-batch-reactor",
+      "reason": "Separate initial-medium, absolute inoculum and final-broth volumes are not established beyond the stated nominal and working volumes."
+    },
+    {
+      "scope": "media",
+      "condition_id": "optimized-xylose-batch-reactor",
+      "reason": "The complete remaining optimized batch formulation and batch-specific agitation/air/DO settings are not resolved; fed-batch controls and screening-factor levels are not imported."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Retain conflicting reactor lipid uncertainty, Figure5/Table7 replication counts, text/plot control trajectories, baseline maximum wording and incomplete analytical-method details. Exact raw-run relationships for the excluded model validation remain unresolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "This is a development sequence with changed substrate, formulation, temperature, time and replication. Matched scale-only, common-time, analytical and statistical equivalence are not established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource mapping was established for this selected source."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T10:32:13Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate KAEC-61 flask and reactor lipid scale context",
+      "history_file": "history/records/rhodotorula-glutinis-kaec61-lipid-scale-context/2026-12-13T103213Z-codex-discover-yeast-fungal-91d752.yaml"
+    }
+  ]
+}

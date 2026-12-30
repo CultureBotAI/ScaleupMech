@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-cli1056-postigo2021-screen-to-lab-ethanol-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-cli1056-postigo2021-screen-to-lab-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T110534Z-gpt-rosalind-codex-root-f57a58",
+    "timestamp": "2026-12-29T11:05:34Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Complete CLI1056 CDR method and result citations",
+      "details": "Address issue #161 at all six shared CDR locators: retain Methods §2.3 p.3 and cite Table 2 CLI 1056 VDKs and SO2 columns and footnote p.7. Preserve all reported values, qualifiers, grouping letters, conditions, volumes, claims, prior history and earlier reviews. Independent source review and focused mutation checks retained."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/bacillus-aryabhattai-kiit-be-1-amylase-scale-context.yaml",
+    "slug": "bacillus-aryabhattai-kiit-be-1-amylase-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T101516Z-codex-researcher-6e6874",
+    "timestamp": "2026-12-13T10:15:16Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Qualify KIIT baseline sampling and uncertainty from the publisher image",
+      "details": "Resolve issue 20 using the separately published baseline time-course graphic: preserve visible capped error bars, early 2-hour and 4-hour points alongside the Methods cadence, and the series-specific OD600 label. Preserve all eight quantities and the original supplied-version review."
+    }
+  ]
+}

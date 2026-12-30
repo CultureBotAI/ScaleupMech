@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/eucalyptus-gu177-mcalister2003-multiplication-scale-context.yaml",
+    "slug": "eucalyptus-gu177-mcalister2003-multiplication-scale-context"
+  },
+  "session": {
+    "id": "2026-12-25T153727Z-gpt-rosalind-codex-root-cd172e",
+    "timestamp": "2026-12-25T15:37:27Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate GU177 Eucalyptus multiplication, nutrient and greenhouse evidence from the 2003 thesis",
+      "details": "Curate source-scoped Eucalyptus grandis x urophylla clone GU177 evidence from the 2003 McAlister thesis: 13 conditions, 25 measurements and eight volume observations, preserving the original two conditions and measurements. Retain all source quantities, units, qualifiers and bases without conversion, inferred fill, calculated ratios or typed comparisons. Independent successor 20261225T152726Z-eucalyptus2003-gu177-corrected-independent resolves F1/F2 from 20261225T150952Z-eucalyptus2003-gu177-complete-independent: remove unsupported initial-time wording for potassium and add qualified local greenhouse protocol, endpoint wording and cohort descriptions. Keep unknown volume roles, sampling days, denominators and independent n explicit. Cohort descriptions do not establish clone-specific effects, formal equivalence or measured physiological mechanisms. Preserve source conflicts and all original quantitative objects. Review covers the complete current record against bounded own-study primary-source reading, not all 175 thesis pages."
+    }
+  ]
+}

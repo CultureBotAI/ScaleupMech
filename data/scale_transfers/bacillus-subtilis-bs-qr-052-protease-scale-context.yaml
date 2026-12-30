@@ -1,0 +1,562 @@
+{
+  "id": "ScaleupMech:bacillus-subtilis-bs-qr-052-protease-scale-context",
+  "name": "Bacillus subtilis BS-QR-052 alkaline protease optimization and cultivation-scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Observed alkaline-protease activity in the source-labelled 50-L basal fermentation, an optimized confirmatory culture of unassigned vessel volume, and a reported 500-L fermentation system. Medium, operating conditions and sampling context change across these observations. The measured verification value is kept separate from the response-surface prediction, and the assay normalization discrepancy remains explicit; a matched scale-transfer result is not asserted.",
+  "organism": {
+    "reported_name": "Bacillus subtilis",
+    "strain_label": "BS-QR-052",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+        "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+        "claim": "The study names Bacillus subtilis BS-QR-052, isolated from environmental samples. Section 2.1 describes genus-level identification by 16S rDNA phylogenetic analysis and CVTree3; no external strain accession is assigned here.",
+        "locator": "Section 2.1 Microbial strain and culture medium; article title",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Cultivation and process optimization for alkaline protease activity; the assayed fraction is explicitly identified as supernatant for basal and single-variable experiments only. The study combines single-variable experiments, statistical optimization, experimental verification and a 500-L run. Section 2.4 assigns a 10-L glass vessel and 70% liquid volume to single-variable experiments; that percentage is not converted to litres and those specifications are not assigned to the verification culture without an explicit source link.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+        "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+        "claim": "The study names Bacillus subtilis BS-QR-052, isolated from environmental samples. Section 2.1 describes genus-level identification by 16S rDNA phylogenetic analysis and CVTree3; no external strain accession is assigned here.",
+        "locator": "Section 2.1 Microbial strain and culture medium; article title",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+        "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+        "claim": "Section 2.4 identifies a 10-L glass fermenter with 70% liquid volume for the single-variable fermentation experiments. Section 3.4 does not independently assign this vessel or fill fraction to its optimized confirmatory trial.",
+        "locator": "Section 2.4, paragraph identifying JD-GAFM-10L; Section 3.4 final paragraph",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+        "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+        "claim": "The confirmatory trial adopts 1.03% corn syrup powder, 0.05% MgSO4, 8.02% inoculation volume and airflow 1:1.22 vvm, with 0.5% corn starch, 0.05% MnSO4, 36 °C, 180 rpm and initial pH 8.0. It reports measured activity 1780.03 U/mL separately from predicted 1787.91 U/mL. This paragraph does not state the confirmation vessel volume.",
+        "locator": "Section 3.4 Response surface methodology and experimental verification, final paragraph",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+        "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+        "claim": "Sections 2.6 and 3.5 describe optimized medium and conditions in a 500-L fermentation system, with 96-h cultivation and samples every 2 h. Section 2.6 uses the wording 500 L fermentation broth, while Section 3.5 says 500 L fermentation system. Activity reaches 1798.33 U/mL at 94 h.",
+        "locator": "Section 2.6 The scale-up test of alkaline protease fermentation; Section 3.5 The 500 L scale-up fermentation of Bacillus subtilis for producing alkaline protease; Figure 5",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "basal-50l",
+      "name": "Basal culture in source-labelled 50-L laboratory fermenter",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed basal fermentation at 40 °C, initial pH 7.0, 5% secondary-seed inoculation, 150 rpm and source-reported airflow 1:1.2 vvm for 120 h, with sampling every 2 h. Figure 1 identifies a 50-L laboratory fermenter; the Methods wording 50 L fermentation broth is preserved as a volume ambiguity.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "L",
+            "basis": "Figure 1 laboratory-scale fermenter label. Section 2.3 also uses broth-volume wording, so an independent working volume is not inferred.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+                "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+                "claim": "Figure 1 identifies the basal culture as a 50-L laboratory-scale fermenter, while Section 2.3 calls it 50 L fermentation broth. The experiment uses basal medium, initial pH 7.0, 5% secondary-seed inoculation, 40 °C, airflow 1:1.2 vvm and 150 rpm for 120 h, with 2-h sampling.",
+                "locator": "Section 2.3 first paragraph; Figure 1 caption",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Basal fermentation formulation in Section 2.1, reported in g/100 mL: glucose 0.5, peptone 1.0 and NaCl 0.05; the general recipe lists pH 10.0. The specific basal experiment in Section 2.3 adjusts initial pH to 7.0. Liquid seed medium is a distinct beef-paste/glucose/NaCl formulation.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+            "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+            "claim": "Section 2.1 gives the basal formulation in g/100 mL and its general pH, while Section 2.3 specifies pH 7.0 for the basal fermentation experiment.",
+            "locator": "Sections 2.1 and 2.3",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "The study names Bacillus subtilis BS-QR-052, isolated from environmental samples. Section 2.1 describes genus-level identification by 16S rDNA phylogenetic analysis and CVTree3; no external strain accession is assigned here.",
+          "locator": "Section 2.1 Microbial strain and culture medium; article title",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "Figure 1 identifies the basal culture as a 50-L laboratory-scale fermenter, while Section 2.3 calls it 50 L fermentation broth. The experiment uses basal medium, initial pH 7.0, 5% secondary-seed inoculation, 40 °C, airflow 1:1.2 vvm and 150 rpm for 120 h, with 2-h sampling.",
+          "locator": "Section 2.3 first paragraph; Figure 1 caption",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "optimized-verification",
+      "name": "Optimized experimental verification, vessel volume unassigned",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed confirmatory fermentation using 8.02% inoculation volume, source-reported airflow 1:1.22 vvm, 36 °C, 180 rpm and initial pH 8.0. The abstract names 96 h as optimized incubation time, but the verification paragraph does not separately give a sampling timestamp or vessel volume. The 10-L single-variable vessel is not assigned to this condition.",
+      "volumes": [],
+      "medium": {
+        "summary": "The optimized verification uses source-reported 1.03% corn syrup powder, 0.05% MgSO4, 0.5% corn starch and 0.05% MnSO4. Percentages are retained without conversion or an inferred mass/volume convention. The 500-L process is described as using the optimized fermentation medium; the source does not separately enumerate a different complete 500-L recipe.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+            "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+            "claim": "The confirmatory trial adopts 1.03% corn syrup powder, 0.05% MgSO4, 8.02% inoculation volume and airflow 1:1.22 vvm, with 0.5% corn starch, 0.05% MnSO4, 36 °C, 180 rpm and initial pH 8.0. It reports measured activity 1780.03 U/mL separately from predicted 1787.91 U/mL. This paragraph does not state the confirmation vessel volume.",
+            "locator": "Section 3.4 Response surface methodology and experimental verification, final paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+            "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+            "claim": "Sections 2.6 and 3.5 describe optimized medium and conditions in a 500-L fermentation system, with 96-h cultivation and samples every 2 h. Section 2.6 uses the wording 500 L fermentation broth, while Section 3.5 says 500 L fermentation system. Activity reaches 1798.33 U/mL at 94 h.",
+            "locator": "Section 2.6 The scale-up test of alkaline protease fermentation; Section 3.5 The 500 L scale-up fermentation of Bacillus subtilis for producing alkaline protease; Figure 5",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "The study names Bacillus subtilis BS-QR-052, isolated from environmental samples. Section 2.1 describes genus-level identification by 16S rDNA phylogenetic analysis and CVTree3; no external strain accession is assigned here.",
+          "locator": "Section 2.1 Microbial strain and culture medium; article title",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "The confirmatory trial adopts 1.03% corn syrup powder, 0.05% MgSO4, 8.02% inoculation volume and airflow 1:1.22 vvm, with 0.5% corn starch, 0.05% MnSO4, 36 °C, 180 rpm and initial pH 8.0. It reports measured activity 1780.03 U/mL separately from predicted 1787.91 U/mL. This paragraph does not state the confirmation vessel volume.",
+          "locator": "Section 3.4 Response surface methodology and experimental verification, final paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "Section 2.4 identifies a 10-L glass fermenter with 70% liquid volume for the single-variable fermentation experiments. Section 3.4 does not independently assign this vessel or fill fraction to its optimized confirmatory trial.",
+          "locator": "Section 2.4, paragraph identifying JD-GAFM-10L; Section 3.4 final paragraph",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "optimized-500l",
+      "name": "Optimized reported 500-L fermentation system",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed run in the source-described 500-L fermentation system using optimized medium and conditions, cultivated for 96 h and sampled every 2 h. These link to the optimized controls reported in Section 3.4: 36 °C, initial pH 8.0, 180 rpm, 8.02% inoculation volume and airflow 1:1.22 vvm. The source uses both system and broth wording for 500 L, so nominal-versus-working interpretation remains unresolved.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "500",
+            "qualifier": "REPORTED",
+            "value": 500,
+            "unit": "L",
+            "basis": "Section 2.6 says 500 L fermentation broth; Section 3.5 says 500 L fermentation system. No independent nominal-versus-working volume distinction is established.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+                "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+                "claim": "Sections 2.6 and 3.5 describe optimized medium and conditions in a 500-L fermentation system, with 96-h cultivation and samples every 2 h. Section 2.6 uses the wording 500 L fermentation broth, while Section 3.5 says 500 L fermentation system. Activity reaches 1798.33 U/mL at 94 h.",
+                "locator": "Section 2.6 The scale-up test of alkaline protease fermentation; Section 3.5 The 500 L scale-up fermentation of Bacillus subtilis for producing alkaline protease; Figure 5",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "The optimized verification uses source-reported 1.03% corn syrup powder, 0.05% MgSO4, 0.5% corn starch and 0.05% MnSO4. Percentages are retained without conversion or an inferred mass/volume convention. The 500-L process is described as using the optimized fermentation medium; the source does not separately enumerate a different complete 500-L recipe.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+            "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+            "claim": "The confirmatory trial adopts 1.03% corn syrup powder, 0.05% MgSO4, 8.02% inoculation volume and airflow 1:1.22 vvm, with 0.5% corn starch, 0.05% MnSO4, 36 °C, 180 rpm and initial pH 8.0. It reports measured activity 1780.03 U/mL separately from predicted 1787.91 U/mL. This paragraph does not state the confirmation vessel volume.",
+            "locator": "Section 3.4 Response surface methodology and experimental verification, final paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+            "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+            "claim": "Sections 2.6 and 3.5 describe optimized medium and conditions in a 500-L fermentation system, with 96-h cultivation and samples every 2 h. Section 2.6 uses the wording 500 L fermentation broth, while Section 3.5 says 500 L fermentation system. Activity reaches 1798.33 U/mL at 94 h.",
+            "locator": "Section 2.6 The scale-up test of alkaline protease fermentation; Section 3.5 The 500 L scale-up fermentation of Bacillus subtilis for producing alkaline protease; Figure 5",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "The study names Bacillus subtilis BS-QR-052, isolated from environmental samples. Section 2.1 describes genus-level identification by 16S rDNA phylogenetic analysis and CVTree3; no external strain accession is assigned here.",
+          "locator": "Section 2.1 Microbial strain and culture medium; article title",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "Sections 2.6 and 3.5 describe optimized medium and conditions in a 500-L fermentation system, with 96-h cultivation and samples every 2 h. Section 2.6 uses the wording 500 L fermentation broth, while Section 3.5 says 500 L fermentation system. Activity reaches 1798.33 U/mL at 94 h.",
+          "locator": "Section 2.6 The scale-up test of alkaline protease fermentation; Section 3.5 The 500 L scale-up fermentation of Bacillus subtilis for producing alkaline protease; Figure 5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "The confirmatory trial adopts 1.03% corn syrup powder, 0.05% MgSO4, 8.02% inoculation volume and airflow 1:1.22 vvm, with 0.5% corn starch, 0.05% MnSO4, 36 °C, 180 rpm and initial pH 8.0. It reports measured activity 1780.03 U/mL separately from predicted 1787.91 U/mL. This paragraph does not state the confirmation vessel volume.",
+          "locator": "Section 3.4 Response surface methodology and experimental verification, final paragraph",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "protease-activity-basal-50l",
+      "condition_id": "basal-50l",
+      "endpoint": "OTHER",
+      "name": "Alkaline protease activity",
+      "quantity": {
+        "reported_value": "598",
+        "qualifier": "REPORTED",
+        "value": 598,
+        "unit": "U/mL",
+        "basis": "Experimentally assayed alkaline-protease activity in fermentation supernatant, reported as U per mL. A unit releases 1 μg tyrosine from casein per minute at 45 °C and pH 10.0. The stated calculation equation instead defines output in u/g, so the normalization discrepancy is unresolved. This is activity, not protein mass titer or an enzyme-production rate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+            "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+            "claim": "The source reports measured alkaline-protease activity of 598 U/mL for this condition.",
+            "locator": "Section 3.1, second paragraph; Figure 1",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+            "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+            "claim": "Sections 2.3–2.4 explicitly describe collecting supernatant for basal and single-variable experiments. Section 2.6 describes sampling fermentation broth, and the verification and scale-up results do not identify their individual processed assay fractions. The described activity assay uses casein and a tyrosine/Folin colorimetric readout; one unit releases 1 μg tyrosine per minute at 45 °C and pH 10.0. Its formula defines X as u/g and includes sample mass m in g, whereas fermentation outcomes use U/mL; those normalization bases remain unreconciled.",
+            "locator": "Sections 2.3–2.4, documented supernatant collection and assay definition/formula; Section 2.6, broth sampling; Sections 3.4–3.5, verification and scale-up outcomes",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+            "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+            "claim": "Section 2.1 says each research step included three biological replicates. Figure 1 describes means of three replicas but labels the error as standard error or standard deviation, without choosing one. The selected prose activity values have no numerical uncertainty term.",
+            "locator": "Section 2.1 final sentence of medium paragraph; Figure 1 caption; Sections 3.1, 3.4 and 3.5",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Maximum reported activity at 96 h during a basal run described as lasting 120 h. Section 2.1 specifies three biological replicates per step; no numerical uncertainty accompanies this prose literal."
+    },
+    {
+      "measurement_id": "protease-activity-optimized-verification",
+      "condition_id": "optimized-verification",
+      "endpoint": "OTHER",
+      "name": "Alkaline protease activity",
+      "quantity": {
+        "reported_value": "1780.03",
+        "qualifier": "REPORTED",
+        "value": 1780.03,
+        "unit": "U/mL",
+        "basis": "Experimentally assayed alkaline-protease activity reported as U per mL. The processed assay fraction is not specified for this individual run; supernatant collection is explicitly documented for the separate basal and single-variable procedures. A unit releases 1 μg tyrosine from casein per minute at 45 °C and pH 10.0. The stated calculation equation instead defines output in u/g, so the normalization discrepancy is unresolved. This is activity, not protein mass titer or an enzyme-production rate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+            "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+            "claim": "The source reports measured alkaline-protease activity of 1780.03 U/mL for this condition.",
+            "locator": "Section 3.4 final paragraph; Abstract",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+            "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+            "claim": "Sections 2.3–2.4 explicitly describe collecting supernatant for basal and single-variable experiments. Section 2.6 describes sampling fermentation broth, and the verification and scale-up results do not identify their individual processed assay fractions. The described activity assay uses casein and a tyrosine/Folin colorimetric readout; one unit releases 1 μg tyrosine per minute at 45 °C and pH 10.0. Its formula defines X as u/g and includes sample mass m in g, whereas fermentation outcomes use U/mL; those normalization bases remain unreconciled.",
+            "locator": "Sections 2.3–2.4, documented supernatant collection and assay definition/formula; Section 2.6, broth sampling; Sections 3.4–3.5, verification and scale-up outcomes",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+            "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+            "claim": "Section 2.1 says each research step included three biological replicates. Figure 1 describes means of three replicas but labels the error as standard error or standard deviation, without choosing one. The selected prose activity values have no numerical uncertainty term.",
+            "locator": "Section 2.1 final sentence of medium paragraph; Figure 1 caption; Sections 3.1, 3.4 and 3.5",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Experimentally measured verification activity. The abstract lists 96-h optimized incubation; the verification paragraph does not separately state this measurement's sampling instant. The 1787.91-U/mL prediction is distinct. Section 2.1 specifies three biological replicates per step; no numerical uncertainty accompanies this prose literal."
+    },
+    {
+      "measurement_id": "protease-activity-optimized-500l",
+      "condition_id": "optimized-500l",
+      "endpoint": "OTHER",
+      "name": "Alkaline protease activity",
+      "quantity": {
+        "reported_value": "1798.33",
+        "qualifier": "REPORTED",
+        "value": 1798.33,
+        "unit": "U/mL",
+        "basis": "Experimentally assayed alkaline-protease activity reported as U per mL. The processed assay fraction is not specified for this individual run; supernatant collection is explicitly documented for the separate basal and single-variable procedures. A unit releases 1 μg tyrosine from casein per minute at 45 °C and pH 10.0. The stated calculation equation instead defines output in u/g, so the normalization discrepancy is unresolved. This is activity, not protein mass titer or an enzyme-production rate.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+            "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+            "claim": "The source reports measured alkaline-protease activity of 1798.33 U/mL for this condition.",
+            "locator": "Section 3.5, paragraph beginning By the 94 h mark; Figure 5",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+            "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+            "claim": "Sections 2.3–2.4 explicitly describe collecting supernatant for basal and single-variable experiments. Section 2.6 describes sampling fermentation broth, and the verification and scale-up results do not identify their individual processed assay fractions. The described activity assay uses casein and a tyrosine/Folin colorimetric readout; one unit releases 1 μg tyrosine per minute at 45 °C and pH 10.0. Its formula defines X as u/g and includes sample mass m in g, whereas fermentation outcomes use U/mL; those normalization bases remain unreconciled.",
+            "locator": "Sections 2.3–2.4, documented supernatant collection and assay definition/formula; Section 2.6, broth sampling; Sections 3.4–3.5, verification and scale-up outcomes",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+            "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+            "claim": "Section 2.1 says each research step included three biological replicates. Figure 1 describes means of three replicas but labels the error as standard error or standard deviation, without choosing one. The selected prose activity values have no numerical uncertainty term.",
+            "locator": "Section 2.1 final sentence of medium paragraph; Figure 1 caption; Sections 3.1, 3.4 and 3.5",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Explicitly at 94 h in the optimized 500-L run described in Methods as a 96-h cultivation. Section 2.1 specifies three biological replicates per step; no numerical uncertainty accompanies this prose literal."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "basal-to-optimized-500l",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "basal-50l",
+        "optimized-500l"
+      ],
+      "measurement_ids": [
+        "protease-activity-basal-50l",
+        "protease-activity-optimized-500l"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The source compares optimized 500-L activity with a pre-optimized level, but the baseline and 500-L cultures differ in medium, temperature, initial pH, inoculation, agitation/aeration and sampling time. Shared strain and assay labels do not establish matched scale comparability; the assay normalization discrepancy remains unresolved.",
+      "interpretation": "Retain the source observations 598 U/mL at 96 h and 1798.33 U/mL at 94 h as process-development context. The source-reported 300.72% statement includes optimization effects and is not a scale-only relative endpoint. No new ratio, difference or significance test is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "Figure 1 identifies the basal culture as a 50-L laboratory-scale fermenter, while Section 2.3 calls it 50 L fermentation broth. The experiment uses basal medium, initial pH 7.0, 5% secondary-seed inoculation, 40 °C, airflow 1:1.2 vvm and 150 rpm for 120 h, with 2-h sampling.",
+          "locator": "Section 2.3 first paragraph; Figure 1 caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "The confirmatory trial adopts 1.03% corn syrup powder, 0.05% MgSO4, 8.02% inoculation volume and airflow 1:1.22 vvm, with 0.5% corn starch, 0.05% MnSO4, 36 °C, 180 rpm and initial pH 8.0. It reports measured activity 1780.03 U/mL separately from predicted 1787.91 U/mL. This paragraph does not state the confirmation vessel volume.",
+          "locator": "Section 3.4 Response surface methodology and experimental verification, final paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "Sections 2.6 and 3.5 describe optimized medium and conditions in a 500-L fermentation system, with 96-h cultivation and samples every 2 h. Section 2.6 uses the wording 500 L fermentation broth, while Section 3.5 says 500 L fermentation system. Activity reaches 1798.33 U/mL at 94 h.",
+          "locator": "Section 2.6 The scale-up test of alkaline protease fermentation; Section 3.5 The 500 L scale-up fermentation of Bacillus subtilis for producing alkaline protease; Figure 5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "Sections 2.3–2.4 explicitly describe collecting supernatant for basal and single-variable experiments. Section 2.6 describes sampling fermentation broth, and the verification and scale-up results do not identify their individual processed assay fractions. The described activity assay uses casein and a tyrosine/Folin colorimetric readout; one unit releases 1 μg tyrosine per minute at 45 °C and pH 10.0. Its formula defines X as u/g and includes sample mass m in g, whereas fermentation outcomes use U/mL; those normalization bases remain unreconciled.",
+          "locator": "Sections 2.3–2.4, documented supernatant collection and assay definition/formula; Section 2.6, broth sampling; Sections 3.4–3.5, verification and scale-up outcomes",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "verification-to-optimized-500l",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "optimized-verification",
+        "optimized-500l"
+      ],
+      "measurement_ids": [
+        "protease-activity-optimized-verification",
+        "protease-activity-optimized-500l"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "Section 3.5 describes the 500-L run as based on the preceding optimization and reports repeatability, but the verification culture's volume is unassigned and its exact sampling time is not separately stated. The link supports process context rather than a confirmed 10-to-500-L matched pair; the assay normalization discrepancy remains unresolved.",
+      "interpretation": "Retain 1780.03 U/mL as the experimental verification result and 1798.33 U/mL at 94 h as the 500-L result. The 1787.91-U/mL model prediction is not used as an observed comparison measurement. No new ratio, difference or significance test is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "Figure 1 identifies the basal culture as a 50-L laboratory-scale fermenter, while Section 2.3 calls it 50 L fermentation broth. The experiment uses basal medium, initial pH 7.0, 5% secondary-seed inoculation, 40 °C, airflow 1:1.2 vvm and 150 rpm for 120 h, with 2-h sampling.",
+          "locator": "Section 2.3 first paragraph; Figure 1 caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "The confirmatory trial adopts 1.03% corn syrup powder, 0.05% MgSO4, 8.02% inoculation volume and airflow 1:1.22 vvm, with 0.5% corn starch, 0.05% MnSO4, 36 °C, 180 rpm and initial pH 8.0. It reports measured activity 1780.03 U/mL separately from predicted 1787.91 U/mL. This paragraph does not state the confirmation vessel volume.",
+          "locator": "Section 3.4 Response surface methodology and experimental verification, final paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "Sections 2.6 and 3.5 describe optimized medium and conditions in a 500-L fermentation system, with 96-h cultivation and samples every 2 h. Section 2.6 uses the wording 500 L fermentation broth, while Section 3.5 says 500 L fermentation system. Activity reaches 1798.33 U/mL at 94 h.",
+          "locator": "Section 2.6 The scale-up test of alkaline protease fermentation; Section 3.5 The 500 L scale-up fermentation of Bacillus subtilis for producing alkaline protease; Figure 5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+          "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+          "claim": "Sections 2.3–2.4 explicitly describe collecting supernatant for basal and single-variable experiments. Section 2.6 describes sampling fermentation broth, and the verification and scale-up results do not identify their individual processed assay fractions. The described activity assay uses casein and a tyrosine/Folin colorimetric readout; one unit releases 1 μg tyrosine per minute at 45 °C and pH 10.0. Its formula defines X as u/g and includes sample mass m in g, whereas fermentation outcomes use U/mL; those normalization bases remain unreconciled.",
+          "locator": "Sections 2.3–2.4, documented supernatant collection and assay definition/formula; Section 2.6, broth sampling; Sections 3.4–3.5, verification and scale-up outcomes",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The study reports the species/strain label Bacillus subtilis BS-QR-052, but Section 2.1 describes genus-level identification. The source label is preserved without an external strain accession, taxonomy mapping or independent species-identification claim.",
+    "The 50-L baseline is identified as a laboratory fermenter in Figure 1, supporting a nominal vessel label, while Section 2.3 calls it 50 L fermentation broth. An independent working-volume measurement is not established. The 500-L wording similarly alternates between broth and fermentation system, so its reported volume remains unspecified as to nominal versus working.",
+    "The 10-L glass vessel with 70% liquid volume belongs to the single-variable experiments in Section 2.4. No absolute working volume is calculated, and those specifications are not silently assigned to the optimized verification in Section 3.4.",
+    "The optimized verification reports measured activity 1780.03 U/mL. The 1787.91-U/mL value is a response-surface prediction, not an observed fermentation result, and is excluded from the observed measurements.",
+    "The basal 598-U/mL maximum is reported at 96 h in a 120-h experiment. The 500-L 1798.33-U/mL observation is at 94 h in a 96-h experiment. The abstract lists a 96-h optimized incubation, but Section 3.4 does not separately state the exact sampling instant of the verification literal.",
+    "The source reports activity in U/mL, but its assay equation defines sample activity X in u/g using sample mass. The conversion or normalization connecting the equation to the fermentation result units is not supplied. Original result units and the unit-activity definition are retained without reconciliation or a protein-mass conversion.",
+    "The baseline and optimized runs use different medium compositions, temperature, initial pH, inoculation and agitation/aeration. Neither the source-reported 300.72% of pre-optimized activity nor the Discussion comparison of 598 and 1780.03 U/mL is a scale-only effect. These relative claims are not recalculated or made into matched scale-transfer quantities.",
+    "Optimized ingredient concentrations are given as percentages without an explicitly restated mass/volume convention. The source calls the optimized organic nitrogen component corn syrup powder, while the Section 2.4 candidate list includes corn steep powder; their identity is not silently harmonized.",
+    "Section 2.1 states three biological replicates for each step. Figure 1 uses the ambiguous error description standard error or standard deviation. No uncertainty value or uniquely defined error type is invented for the three reported activity literals.",
+    "Figure 5 calls its count series viable B. subtilis spores, while Section 3.5 describes viable bacteria around 490–500 × 10^8 CFU/mL at about 70 h. That ambiguous cell/spore endpoint is not merged into the protease-activity measurements.",
+    "No external PISCES resource, process equivalence, fed-batch implementation or independently validated statistical equivalence is inferred.",
+    "The basal and single-variable procedures explicitly collect supernatant. The verification and 500-L outcomes do not state their individual processed assay fractions; a common assay calculation does not establish that each run used the same processed fraction."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+      "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+      "claim": "The study names Bacillus subtilis BS-QR-052, isolated from environmental samples. Section 2.1 describes genus-level identification by 16S rDNA phylogenetic analysis and CVTree3; no external strain accession is assigned here.",
+      "locator": "Section 2.1 Microbial strain and culture medium; article title",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+      "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+      "claim": "Figure 1 identifies the basal culture as a 50-L laboratory-scale fermenter, while Section 2.3 calls it 50 L fermentation broth. The experiment uses basal medium, initial pH 7.0, 5% secondary-seed inoculation, 40 °C, airflow 1:1.2 vvm and 150 rpm for 120 h, with 2-h sampling.",
+      "locator": "Section 2.3 first paragraph; Figure 1 caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+      "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+      "claim": "The confirmatory trial adopts 1.03% corn syrup powder, 0.05% MgSO4, 8.02% inoculation volume and airflow 1:1.22 vvm, with 0.5% corn starch, 0.05% MnSO4, 36 °C, 180 rpm and initial pH 8.0. It reports measured activity 1780.03 U/mL separately from predicted 1787.91 U/mL. This paragraph does not state the confirmation vessel volume.",
+      "locator": "Section 3.4 Response surface methodology and experimental verification, final paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+      "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+      "claim": "Sections 2.6 and 3.5 describe optimized medium and conditions in a 500-L fermentation system, with 96-h cultivation and samples every 2 h. Section 2.6 uses the wording 500 L fermentation broth, while Section 3.5 says 500 L fermentation system. Activity reaches 1798.33 U/mL at 94 h.",
+      "locator": "Section 2.6 The scale-up test of alkaline protease fermentation; Section 3.5 The 500 L scale-up fermentation of Bacillus subtilis for producing alkaline protease; Figure 5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+      "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+      "claim": "Sections 2.3–2.4 explicitly describe collecting supernatant for basal and single-variable experiments. Section 2.6 describes sampling fermentation broth, and the verification and scale-up results do not identify their individual processed assay fractions. The described activity assay uses casein and a tyrosine/Folin colorimetric readout; one unit releases 1 μg tyrosine per minute at 45 °C and pH 10.0. Its formula defines X as u/g and includes sample mass m in g, whereas fermentation outcomes use U/mL; those normalization bases remain unreconciled.",
+      "locator": "Sections 2.3–2.4, documented supernatant collection and assay definition/formula; Section 2.6, broth sampling; Sections 3.4–3.5, verification and scale-up outcomes",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+      "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+      "claim": "Section 2.1 says each research step included three biological replicates. Figure 1 describes means of three replicas but labels the error as standard error or standard deviation, without choosing one. The selected prose activity values have no numerical uncertainty term.",
+      "locator": "Section 2.1 final sentence of medium paragraph; Figure 1 caption; Sections 3.1, 3.4 and 3.5",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2023.1301065",
+      "title": "Sun et al. (2023). The fermentation optimization for alkaline protease production by Bacillus subtilis BS-QR-052",
+      "claim": "The publisher copyright statement attributes the article to Sun et al. 2023 and links its Creative Commons Attribution licence to version 4.0.",
+      "locator": "Article Copyright section; linked https://creativecommons.org/licenses/by/4.0/",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "basal-50l",
+      "reason": "Figure 1 supports the nominal 50-L vessel label, but the Methods broth wording does not independently establish its working, initial-medium or final volume."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "optimized-verification",
+      "reason": "Section 3.4 does not explicitly assign a vessel or liquid volume to verification; the Section 2.4 10-L/70% single-variable specification is not inherited."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "optimized-500l",
+      "reason": "The source alternates 500 L fermentation broth and 500 L fermentation system without independently distinguishing nominal and working volume."
+    },
+    {
+      "scope": "media",
+      "reason": "Percent concentration conventions for optimized ingredients and the corn-syrup versus corn-steep label relationship are not independently resolved."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The u/g assay equation is not reconciled with U/mL fermentation outcomes. Numerical uncertainty, a unique Figure 1 error definition and the exact verification sampling instant are not supplied."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The observed stages differ in medium, control settings and timing, and the verification scale is unassigned. Only contextual comparisons are supported here."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified external PISCES resource match was established for this study."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "optimized-verification",
+      "reason": "The source reports the enzyme activity but does not identify the processed assay fraction for this individual run. Supernatant collection in Sections 2.3–2.4 is scoped to basal and single-variable experiments, while Section 2.6 describes sampling fermentation broth."
+    },
+    {
+      "scope": "measurement_basis",
+      "condition_id": "optimized-500l",
+      "reason": "The source reports the enzyme activity but does not identify the processed assay fraction for this individual run. Supernatant collection in Sections 2.3–2.4 is scoped to basal and single-variable experiments, while Section 2.6 describes sampling fermentation broth."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T09:02:27Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Add BS-QR-052 protease cultivation scale context",
+      "history_file": "history/records/bacillus-subtilis-bs-qr-052-protease-scale-context/2026-12-13T090227Z-codex-discover-yeast-fungal-a97c43.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T09:15:36Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Scope BS-QR-052 assay fractions to their documented procedures",
+      "history_file": "history/records/bacillus-subtilis-bs-qr-052-protease-scale-context/2026-12-13T091536Z-codex-researcher-048774.yaml"
+    }
+  ]
+}

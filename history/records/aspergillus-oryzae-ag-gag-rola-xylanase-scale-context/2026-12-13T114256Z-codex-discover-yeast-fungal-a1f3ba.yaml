@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/aspergillus-oryzae-ag-gag-rola-xylanase-scale-context.yaml",
+    "slug": "aspergillus-oryzae-ag-gag-rola-xylanase-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T114256Z-codex-discover-yeast-fungal-a1f3ba",
+    "timestamp": "2026-12-13T11:42:56Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate AG-GAG-rolA xylanase activity scale context",
+      "details": "Preserve exact source strain, separate volume roles and three activity timepoints, unequal media and replication, and the externally cited assay-definition gap. Keep CFD volumes and the unquantified 3000-L outcome separate."
+    }
+  ]
+}

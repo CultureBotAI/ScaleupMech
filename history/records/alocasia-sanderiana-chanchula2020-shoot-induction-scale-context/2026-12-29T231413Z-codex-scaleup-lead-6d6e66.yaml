@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/alocasia-sanderiana-chanchula2020-shoot-induction-scale-context.yaml",
+    "slug": "alocasia-sanderiana-chanchula2020-shoot-induction-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T231413Z-codex-scaleup-lead-6d6e66",
+    "timestamp": "2026-12-29T23:14:13Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Separate source access notes from verified licences",
+      "details": "Address issue #92 by omitting 104 unverified source_license entries. Preserve source references, attribution, locators, measured values and prior history. Keep access restrictions and provenance in the limitations."
+    }
+  ]
+}

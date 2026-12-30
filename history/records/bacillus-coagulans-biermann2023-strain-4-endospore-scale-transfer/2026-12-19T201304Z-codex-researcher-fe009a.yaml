@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/bacillus-coagulans-biermann2023-strain-4-endospore-scale-transfer.yaml",
+    "slug": "bacillus-coagulans-biermann2023-strain-4-endospore-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-19T201304Z-codex-researcher-fe009a",
+    "timestamp": "2026-12-19T20:13:04Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Create source-labelled B. coagulans strain no. 4 endospore scale transfer",
+      "details": "Read the complete Biermann2023 OA article XML, four original figures, both tables and complete DOCX supplement. Preserve source-specific identity, separate nominal and working volumes, all reported medium and OFAT contexts, source-calculated quantities, observed 1 L to 10 L transfer and distinct modeled robustness response. Retain unresolved formulation, percentage, sampling-clock and accession limits without graph digitization or new ratios."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/nannochloropsis-salina-sag4085-day21-epa-scale-transfer.yaml",
+    "slug": "nannochloropsis-salina-sag4085-day21-epa-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T151446Z-codex-discover-yeast-fungal-1a7a6b",
+    "timestamp": "2026-12-13T15:14:46Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate SAG 40.85 day-21 EPA composition scale transfer",
+      "details": "Add three observed composition contexts and six exact quantities, with one source-described mixed-medium transfer. Preserve table versus prose medium attribution, unspecified large-system volume allocation, undefined dispersion, temperature and pH conflicts, day-14 harvest transition and separate catalogue rights. Source analysis authored by codex-discover-yeast-fungal, independently reviewed by codex-discover-bacterial; root executes the native writer."
+    }
+  ]
+}

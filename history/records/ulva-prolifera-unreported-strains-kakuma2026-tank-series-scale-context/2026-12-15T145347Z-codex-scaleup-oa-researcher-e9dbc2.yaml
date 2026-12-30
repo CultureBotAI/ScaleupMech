@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/ulva-prolifera-unreported-strains-kakuma2026-tank-series-scale-context.yaml",
+    "slug": "ulva-prolifera-unreported-strains-kakuma2026-tank-series-scale-context"
+  },
+  "session": {
+    "id": "2026-12-15T145347Z-codex-scaleup-oa-researcher-e9dbc2",
+    "timestamp": "2026-12-15T14:53:47Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-oa-researcher",
+        "model": "gpt-rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Ulva prolifera tank-series scale context",
+      "details": "Preserve 701 reported quantities across 94 cultivation contexts, nominal-only tank volumes, source-specific strain labels, workbook precision and statistical limits. All eight independent original findings were corrected and re-reviewed; no isolated scale effect is inferred."
+    }
+  ]
+}

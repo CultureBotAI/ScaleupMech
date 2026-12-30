@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/bacillus-subtilis-cw-s-scale-transfer.yaml",
+    "slug": "bacillus-subtilis-cw-s-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T093458Z-codex-researcher-0b0734",
+    "timestamp": "2026-12-13T09:34:58Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct CW-S primary-source paragraph locators",
+      "details": "Address issue 19 by correcting ten Verification test locators and eight Discussion paragraph anchors; retain all quantities, conditions, comparison classifications and prior history unchanged."
+    }
+  ]
+}

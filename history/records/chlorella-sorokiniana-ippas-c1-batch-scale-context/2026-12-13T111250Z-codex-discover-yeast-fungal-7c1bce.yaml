@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/chlorella-sorokiniana-ippas-c1-batch-scale-context.yaml",
+    "slug": "chlorella-sorokiniana-ippas-c1-batch-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T111250Z-codex-discover-yeast-fungal-7c1bce",
+    "timestamp": "2026-12-13T11:12:50Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate IPPAS C-1 batch cultivation scale context",
+      "details": "Preserve nominal and working volume roles, source-calculated biomass and main-versus-supplement discrepancies, without inferring an inoculum transfer between the selected runs."
+    }
+  ]
+}

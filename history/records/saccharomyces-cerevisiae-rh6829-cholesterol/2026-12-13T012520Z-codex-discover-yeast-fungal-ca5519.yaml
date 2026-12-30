@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-rh6829-cholesterol.yaml",
+    "slug": "saccharomyces-cerevisiae-rh6829-cholesterol"
+  },
+  "session": {
+    "id": "2026-12-13T012520Z-codex-discover-yeast-fungal-ca5519",
+    "timestamp": "2026-12-13T01:25:20Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate RH6829 glucose-fed cholesterol scale transfer",
+      "details": "Read Wang et al. 2022 primary full text, reactor methods, Table 1 and Figure 5C-E; preserve source-reported titers and relative change, nominal volumes, and explicit medium and assay-basis limitations. Independent medium-scope finding is retained for correction before publication."
+    }
+  ]
+}

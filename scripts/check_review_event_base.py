@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import json
 import os
 import re
@@ -19,6 +20,55 @@ def git(root: Path, *args: str) -> str:
     if result.returncode:
         raise ValueError(f"git {' '.join(args)} failed: {result.stderr.strip()}")
     return result.stdout.strip()
+
+
+
+def git_bytes(root: Path, *args: str) -> bytes:
+    result = subprocess.run(["git", "-C", str(root), *args], capture_output=True,
+                            timeout=60,
+                            env={**os.environ, "GIT_NO_LAZY_FETCH": "1",
+                                 "GIT_TERMINAL_PROMPT": "0"})
+    if result.returncode:
+        raise ValueError(f"git {' '.join(args)} failed: {result.stderr.decode().strip()}")
+    return result.stdout
+
+
+def check_retained_history(root: Path, bases: list[str], checker: Path) -> int:
+    """Check every historical entry, comparing each distinct path/blob only once."""
+    spec = importlib.util.spec_from_file_location("canonical_review_history", checker)
+    reviews = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(reviews)
+    seen = set()
+    for base in bases:
+        entries = git_bytes(root, "ls-tree", "-r", "-z", "-l", base,
+                            "--", reviews.REPORT_ROOT)
+        for entry in entries.split(b"\0"):
+            if not entry:
+                continue
+            metadata, encoded_path = entry.split(b"\t", 1)
+            mode, kind, object_id, size = metadata.split()
+            relative = encoded_path.decode("utf-8")
+            reviews.relative_path(relative)
+            if mode not in {b"100644", b"100755"} or kind != b"blob":
+                raise ValueError(f"review baseline contains a nonregular entry: {relative}")
+            if int(size) > 32 * 1024 * 1024:
+                raise ValueError(f"review baseline exceeds the byte limit: {relative}")
+            # Validate each entry before deduplicating. The same blob can occur at
+            # another path or with an unsafe mode in an intermediate commit.
+            key = (relative, object_id)
+            if key in seen:
+                continue
+            original = git_bytes(root, "cat-file", "blob", object_id.decode())
+            try:
+                current = reviews.read_bytes(root, relative)
+            except OSError as exc:
+                raise ValueError(
+                    f"structured reviews are append-only; missing or unsafe: {relative}"
+                ) from exc
+            if current != original:
+                raise ValueError(f"structured reviews are append-only; changed: {relative}")
+            seen.add(key)
+    return len(seen)
 
 
 def verify_commit(root: Path, revision: str, *, fetch: bool) -> None:
@@ -87,16 +137,21 @@ def check_event(root: Path, event_name: str, payload: dict, env_file: Path,
     checker = Path(__file__).resolve().with_name("record_review.py")
     for base in bases:
         verify_commit(root, base, fetch=False)
-        result = subprocess.run([sys.executable, str(checker), "--repo-root", str(root),
-                                 "check", "--base", base], capture_output=True,
-                                text=True, timeout=120)
-        if result.returncode:
-            raise ValueError(f"canonical review check failed at {base}: {result.stderr.strip()}")
+    # Registry/schema/provenance/render checks are independent of the history
+    # boundary. Run the unchanged canonical command once, then retain the full
+    # append-only comparison over all reachable review-changing commits.
+    result = subprocess.run([sys.executable, str(checker), "--repo-root", str(root),
+                             "check", "--base", revision], capture_output=True,
+                            text=True, timeout=120)
+    if result.returncode:
+        raise ValueError(f"canonical review check failed at {revision}: {result.stderr.strip()}")
+    review_versions = check_retained_history(root, bases, checker)
     # Publish the boundary only after all checks succeed. The later canonical pytest
     # contract consumes this exact verified value rather than its HEAD default.
     with env_file.open("a", encoding="utf-8") as stream:
         stream.write(f"RECORD_REVIEW_BASE={revision}\n")
-    return {"base": revision, "checked_bases": bases, "initial_branch_push": initial_push}
+    return {"base": revision, "checked_bases": bases, "initial_branch_push": initial_push,
+            "checked_review_versions": review_versions}
 
 
 def main(argv=None) -> int:

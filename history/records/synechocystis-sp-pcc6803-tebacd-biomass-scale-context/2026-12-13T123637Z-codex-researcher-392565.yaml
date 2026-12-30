@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/synechocystis-sp-pcc6803-tebacd-biomass-scale-context.yaml",
+    "slug": "synechocystis-sp-pcc6803-tebacd-biomass-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T123637Z-codex-researcher-392565",
+    "timestamp": "2026-12-13T12:36:37Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate TeBACD historical biomass-productivity scale context",
+      "details": "Retain seven exact quantities from historical laboratory and individual pilot carboy cultures. The bacterial-authored draft received a root five-field mixing-attribution correction and independent private re-review before CREATE. Preserve different rate windows, one-sided agitation reporting and pooled-protein exclusions without new calculations."
+    }
+  ]
+}

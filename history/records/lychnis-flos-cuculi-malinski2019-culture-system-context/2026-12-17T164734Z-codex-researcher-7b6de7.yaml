@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/lychnis-flos-cuculi-malinski2019-culture-system-context.yaml",
+    "slug": "lychnis-flos-cuculi-malinski2019-culture-system-context"
+  },
+  "session": {
+    "id": "2026-12-17T164734Z-codex-researcher-7b6de7",
+    "timestamp": "2026-12-17T16:47:34Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Maliński 2019 Lychnis cultivation-system context",
+      "details": "Primary Maliński et al. 2019 DOI 10.1007/s11240-019-01660-0 was read in full, including six tables and six figures. Preserve Lychnis flos-cuculi L. and the source herbarium voucher CP-Lfc-2016-0601 without inventing a strain, cultivar, clone, accession or taxonomy mapping. The record distinguishes 23 growth arms, two protocol contexts, two ex vitro follow-ups and 20 analytical reporting contexts. Retain 84 Table 2–6 positions plus nine non-independent prose measurements, with the nonnumeric positions represented as reported; the structured record contains 87 measurements and 130 quantities. Preserve exact units, SD/SE, source calculations, missing analytical sample links, conflicting PGR and timing reports, and nominal versus unspecified medium-volume roles. F1 removes four inapplicable DNA-medium conflict clauses while retaining the two genuine conflicts. F2 qualifies the physical state of eleven Table 2 growth media while retaining common sucrose, conditional agar and every recipe. Independent canonical review 20261217T163427Z-lychnis2019-phase-corrected-scientific-fungal resolves both findings through immediate 161519 ancestry, retaining the original 160241 review. This is cultivation-system context, not an observed manufacturing-scale transfer or an isolated volume effect. No derived ratios, converted units, inferred yield denominators or PISCES equivalence. Native technical review follows separately."
+    }
+  ]
+}

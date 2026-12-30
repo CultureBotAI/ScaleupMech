@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/starmerella-riodocensis-gt-sl1r-sophorolipid-scale-transfer.yaml",
+    "slug": "starmerella-riodocensis-gt-sl1r-sophorolipid-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T103207Z-codex-discover-yeast-fungal-6853f8",
+    "timestamp": "2026-12-13T10:32:07Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate GT-SL1R crude sophorolipid cultivation scale transfer",
+      "details": "Preserve observed culture roles, day-7 source-calculated crude-extract concentrations, mean/SD literals and source figure/provenance limits. Apply the pre-insertion independent correction restricting reactor OD600nm 1.0 to starter yeast."
+    }
+  ]
+}

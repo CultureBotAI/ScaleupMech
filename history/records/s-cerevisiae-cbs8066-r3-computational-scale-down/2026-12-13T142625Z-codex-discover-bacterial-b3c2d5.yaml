@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/s-cerevisiae-cbs8066-r3-computational-scale-down.yaml",
+    "slug": "s-cerevisiae-cbs8066-r3-computational-scale-down"
+  },
+  "session": {
+    "id": "2026-12-13T142625Z-codex-discover-bacterial-b3c2d5",
+    "timestamp": "2026-12-13T14:26:25Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate CBS8066 computational scale-down regime comparison",
+      "details": "Add independently reviewed computational reference and proposed S2 scale-down conditions for source-labelled S. cerevisiae CBS8066. Preserve three quantities, the unspecified 22 cubic metre volume role, missing S2 absolute volume, model-predicted R3 temporal fractions and qualified distribution comparison. Keep Eulerian spatial disagreement, figure-reference conflicts, numerical sampling and historical experimental attribution separate. Prospective science authored by codex-discover-bacterial; root executes the native writer."
+    }
+  ]
+}

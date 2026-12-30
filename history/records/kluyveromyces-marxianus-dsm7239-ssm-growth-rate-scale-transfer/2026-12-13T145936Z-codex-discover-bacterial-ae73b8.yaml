@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/kluyveromyces-marxianus-dsm7239-ssm-growth-rate-scale-transfer.yaml",
+    "slug": "kluyveromyces-marxianus-dsm7239-ssm-growth-rate-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T145936Z-codex-discover-bacterial-ae73b8",
+    "timestamp": "2026-12-13T14:59:36Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate DSM7239 lactose growth-rate scale transfer",
+      "details": "Add the independently reviewed strain-specific microtiter and flask growth-rate observations. Preserve five exact quantities, separate working, nominal and initial-medium volumes, table-specific replication and RSD, Figure 3E membership and source-label conflicts. Prospective source analysis authored by codex-discover-bacterial, independently reviewed by codex-discover-yeast-fungal; root executes the native writer."
+    }
+  ]
+}

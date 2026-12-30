@@ -1,0 +1,531 @@
+{
+  "id": "ScaleupMech:yarrowia-lipolytica-hi-sa2-succinic-acid-scale-transfer",
+  "name": "Yarrowia lipolytica Hi-SA2 modified-CM1 succinic-acid scale transfer",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Actual Hi-SA2 fed-batch cultivation in 5-L and 50-L bioreactors using modified CM1, with source-reported succinic-acid titers 80.2 and 111.9 g/L at different 48-h and 62-h endpoints. Nominal vessels and the 34 L initial medium remain separate. The 5-L YPD arm, flask experiments, calculated yields/productivity and downstream recovery are excluded from this narrow titer comparison.",
+  "organism": {
+    "reported_name": "Yarrowia lipolytica",
+    "strain_label": "Hi-SA2",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+        "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+        "claim": "The source identifies the engineered yeast as Yarrowia lipolytica Hi-SA2 and uses that strain in the selected modified-CM1 5-L and 50-L cultures. The parent strains, Hi-SA1 and the further Hi-SA2 derivative are distinct. No strain-collection accession or taxonomy mapping is inferred.",
+        "locator": "Results, Hi-SA2 construction and large-scale fermentation paragraphs; Methods, Fed-batch fermentation in bioreactors",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44245-4/MediaObjects/41467_2023_44245_MOESM5_ESM.xlsx",
+        "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+        "claim": "Supplementary Data 2 Sheet1 row51 names Hi-SA2 and attributes it to this study. Its B51 description names mYlPyc and EcFum in Hi-SA0, whereas the main Results describes YlPyc and YlFum localized in Hi-SA2. The source strain label is retained without resolving this genotype-description inconsistency. Supplementary Information Table2 is enzyme-candidate screening; the strain list is the separately supplied Data2 workbook.",
+        "locator": "Supplementary Data 2, Sheet1 A51:C51; main Results, Hi-SA2 construction paragraph; Description of Additional Files and Supplementary Information Table2",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Cultivation-scale evidence for succinic acid produced by the source-engineered Hi-SA2 strain. The selected two modified-CM1 production arms are actual cultures; metabolic-flux models, other genotypes and downstream operations are not cultivation-scale endpoints in this record.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+        "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+        "claim": "The source identifies the engineered yeast as Yarrowia lipolytica Hi-SA2 and uses that strain in the selected modified-CM1 5-L and 50-L cultures. The parent strains, Hi-SA1 and the further Hi-SA2 derivative are distinct. No strain-collection accession or taxonomy mapping is inferred.",
+        "locator": "Results, Hi-SA2 construction and large-scale fermentation paragraphs; Methods, Fed-batch fermentation in bioreactors",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+        "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+        "claim": "The selected 5-L modified-CM1 culture has a reported succinic-acid titer of 80.2 g/L, while the 50-L modified-CM1 culture reaches a reported maximum 111.9 g/L at 62 h. The source explicitly describes scaling Hi-SA2 from the 5-L operation to 50 L. The separate 5-L YPD result is 80.9 g/L and is not substituted for the modified-CM1 comparator. Flask results and different strains are also excluded.",
+        "locator": "Results, consecutive 5-L YPD/modified-CM1 and 50-L fermentation paragraphs, associated with Supplementary Figs.11–13 and Fig.6a",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+        "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+        "claim": "Methods defines CM1 in g/L: Na2HPO4·12H2O 0.8, KH2PO4 3.6, MgSO4·7H2O 1.2, (NH4)2SO4 2.8, corn steep powder/yeast extract 6.0, and glucose 40–80. The selected reactor Results explicitly uses modified CM1 with corn steep powder instead of YPD. Reactor-specific Methods gives 60–80 g/L initial glucose for the 5-L protocol and 60 g/L glucose plus 6 g/L corn steep powder for the 50-L culture. These general and condition-specific statements are retained without inventing a unique 5-L starting concentration.",
+        "locator": "Methods, Strains, reagents, and medium, second paragraph (medium formulations); Fed-batch fermentation in bioreactors; Results, 5-L modified-CM1 and 50-L fermentation paragraphs",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "cm1-5l",
+      "name": "Hi-SA2 modified-CM1 fed-batch in the 5-L bioreactor",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual cultivation at 30 °C without alkali addition for pH control. The 5-L protocol uses 400 rpm, 1 vvm and glucose feeding below 10 g/L from a 500 g/L stock; initial glucose is stated as 60–80 g/L. Seed-flask amounts are not production-liquid volumes. The selected plotted profile ends at 48 h. Replication is reported as biological samples in the figure caption, without independently establishing whole-reactor replicate runs.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Source nominal production-bioreactor size; not a liquid working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+                "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+                "claim": "The 5-L fed-batch protocol transfers a second seed culture at 5%, with its percentage convention not explicitly restated, into a BXBio bioreactor. Selected operation is 30 °C, 400 rpm and 1 vvm, without addition of alkali for pH control. The Methods protocol specifies glucose and other fermentation measurements every 6 h; a 500 g/L glucose stock is supplemented when glucose falls below 10 g/L. The main paragraph supplies no absolute initial-medium, working or final-broth volume for the 5-L production culture. Its 10/200 mL and 50 mL/1 L flask statements belong to seed preparation.",
+                "locator": "Methods, Fed-batch fermentation in bioreactors, first paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Selected modified CM1 with corn steep powder: Na2HPO4·12H2O 0.8, KH2PO4 3.6, MgSO4·7H2O 1.2, (NH4)2SO4 2.8 and corn steep powder 6.0 g/L. The general recipe offers corn steep powder/yeast extract; the selected reactor Results specifies corn steep powder. Initial glucose is 60–80 g/L in the 5-L protocol, without a unique value for this run. Seed media and the separate YPD production arm remain distinct.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+            "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+            "claim": "Methods defines CM1 in g/L: Na2HPO4·12H2O 0.8, KH2PO4 3.6, MgSO4·7H2O 1.2, (NH4)2SO4 2.8, corn steep powder/yeast extract 6.0, and glucose 40–80. The selected reactor Results explicitly uses modified CM1 with corn steep powder instead of YPD. Reactor-specific Methods gives 60–80 g/L initial glucose for the 5-L protocol and 60 g/L glucose plus 6 g/L corn steep powder for the 50-L culture. These general and condition-specific statements are retained without inventing a unique 5-L starting concentration.",
+            "locator": "Methods, Strains, reagents, and medium, second paragraph (medium formulations); Fed-batch fermentation in bioreactors; Results, 5-L modified-CM1 and 50-L fermentation paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+            "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+            "claim": "The 5-L fed-batch protocol transfers a second seed culture at 5%, with its percentage convention not explicitly restated, into a BXBio bioreactor. Selected operation is 30 °C, 400 rpm and 1 vvm, without addition of alkali for pH control. The Methods protocol specifies glucose and other fermentation measurements every 6 h; a 500 g/L glucose stock is supplemented when glucose falls below 10 g/L. The main paragraph supplies no absolute initial-medium, working or final-broth volume for the 5-L production culture. Its 10/200 mL and 50 mL/1 L flask statements belong to seed preparation.",
+            "locator": "Methods, Fed-batch fermentation in bioreactors, first paragraph",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "The source identifies the engineered yeast as Yarrowia lipolytica Hi-SA2 and uses that strain in the selected modified-CM1 5-L and 50-L cultures. The parent strains, Hi-SA1 and the further Hi-SA2 derivative are distinct. No strain-collection accession or taxonomy mapping is inferred.",
+          "locator": "Results, Hi-SA2 construction and large-scale fermentation paragraphs; Methods, Fed-batch fermentation in bioreactors",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "The 5-L fed-batch protocol transfers a second seed culture at 5%, with its percentage convention not explicitly restated, into a BXBio bioreactor. Selected operation is 30 °C, 400 rpm and 1 vvm, without addition of alkali for pH control. The Methods protocol specifies glucose and other fermentation measurements every 6 h; a 500 g/L glucose stock is supplemented when glucose falls below 10 g/L. The main paragraph supplies no absolute initial-medium, working or final-broth volume for the 5-L production culture. Its 10/200 mL and 50 mL/1 L flask statements belong to seed preparation.",
+          "locator": "Methods, Fed-batch fermentation in bioreactors, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "The selected 5-L modified-CM1 culture has a reported succinic-acid titer of 80.2 g/L, while the 50-L modified-CM1 culture reaches a reported maximum 111.9 g/L at 62 h. The source explicitly describes scaling Hi-SA2 from the 5-L operation to 50 L. The separate 5-L YPD result is 80.9 g/L and is not substituted for the modified-CM1 comparator. Flask results and different strains are also excluded.",
+          "locator": "Results, consecutive 5-L YPD/modified-CM1 and 50-L fermentation paragraphs, associated with Supplementary Figs.11–13 and Fig.6a",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44245-4/MediaObjects/41467_2023_44245_MOESM1_ESM.pdf",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "Supplementary Fig.13 identifies fed-batch Hi-SA2 in a 5-L bioreactor with modified CM1 and displays its final timepoint at 48 h. The caption defines mean ± s.e.m., n = 2 biologically independent samples. The graphic shows uncertainty bars but supplies no numerical uncertainty beside the selected 80.2 g/L prose result. These samples do not independently establish two complete reactor runs.",
+          "locator": "Supplementary Information PDF p.14, Supplementary Fig.13, actual plot and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44245-4/MediaObjects/41467_2023_44245_MOESM9_ESM.xlsx",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "The Source Data sheet Supplementary Fig. 13 lists A2:A13 time labels 0, 5, 18, 22, 24, 24, 29, 29, 39, 39, 42 and 48 h, with SA in B/C. This observed nonuniform sequence differs from the Methods six-hour protocol; the repeated time labels are unexplained. Its final time cell A13 remains 48. Sheet Fig. 6a has final time A13 = 62 and SA in B/C/D. No mean or uncertainty is recomputed from those cells. In sheet Supplementary Fig. 13, the D/E glucose headers and F/G OD600 headers conflict with their corresponding plotted trajectory assignments. Those raw columns are not silently relabelled or used to derive a yield denominator, biomass endpoint or glucose-accounting result. The selected SA columns remain separate.",
+          "locator": "Source Data workbook, sheets Supplementary Fig. 13 and Fig. 6a, headers and final row13; compare actual Supplementary Fig.13",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "cm1-50l",
+      "name": "Hi-SA2 modified-CM1 fed-batch in the 50-L bioreactor",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual cultivation at 30 °C without alkali addition for pH control. The 50-L protocol uses 300 rpm, 0.5 vvm and feeding from a 500 g/L glucose stock to maintain 30 g/L, followed by a no-feed late stage. Its 34 L initial CM1 medium precedes the 5% seed addition; no working volume is manufactured. The reported titer maximum is at 62 h, with final pH 2.49. Replication is reported as biological samples in the figure caption, without independently establishing whole-reactor replicate runs.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "L",
+            "basis": "Source nominal production-bioreactor size; not a liquid working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+                "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+                "claim": "For the 50-L culture, seed is grown first in YPDG and then in modified CM1 with 40 g/L glucose. Seed culture at 5% is added into the reactor containing 34 L of CM1 medium with 60 g/L glucose and 6 g/L corn steep powder. The 34 L is medium present before seed addition, not an asserted working volume. Operation is 30 °C, 300 rpm and 0.5 vvm, with antifoam if necessary and no alkali addition for pH control. Glucose stock at 500 g/L is fed to maintain 30 g/L glucose, with feeding stopped later. The final medium pH is reported as 2.49 at the 62-h result.",
+                "locator": "Methods, Fed-batch fermentation in bioreactors, second paragraph; Results, 50-L fermentation paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "34",
+            "qualifier": "REPORTED",
+            "value": 34,
+            "unit": "L",
+            "basis": "CM1 medium present in the 50-L vessel before the separately stated 5% seed addition. No inoculum amount or working/final volume is calculated.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+                "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+                "claim": "For the 50-L culture, seed is grown first in YPDG and then in modified CM1 with 40 g/L glucose. Seed culture at 5% is added into the reactor containing 34 L of CM1 medium with 60 g/L glucose and 6 g/L corn steep powder. The 34 L is medium present before seed addition, not an asserted working volume. Operation is 30 °C, 300 rpm and 0.5 vvm, with antifoam if necessary and no alkali addition for pH control. Glucose stock at 500 g/L is fed to maintain 30 g/L glucose, with feeding stopped later. The final medium pH is reported as 2.49 at the 62-h result.",
+                "locator": "Methods, Fed-batch fermentation in bioreactors, second paragraph; Results, 50-L fermentation paragraph",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Selected modified CM1 with corn steep powder: Na2HPO4·12H2O 0.8, KH2PO4 3.6, MgSO4·7H2O 1.2, (NH4)2SO4 2.8 and corn steep powder 6.0 g/L. The general recipe offers corn steep powder/yeast extract; the selected reactor Results specifies corn steep powder. Initial glucose is 60 g/L for the 50-L culture. Seed media and the separate YPD production arm remain distinct.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+            "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+            "claim": "Methods defines CM1 in g/L: Na2HPO4·12H2O 0.8, KH2PO4 3.6, MgSO4·7H2O 1.2, (NH4)2SO4 2.8, corn steep powder/yeast extract 6.0, and glucose 40–80. The selected reactor Results explicitly uses modified CM1 with corn steep powder instead of YPD. Reactor-specific Methods gives 60–80 g/L initial glucose for the 5-L protocol and 60 g/L glucose plus 6 g/L corn steep powder for the 50-L culture. These general and condition-specific statements are retained without inventing a unique 5-L starting concentration.",
+            "locator": "Methods, Strains, reagents, and medium, second paragraph (medium formulations); Fed-batch fermentation in bioreactors; Results, 5-L modified-CM1 and 50-L fermentation paragraphs",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+            "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+            "claim": "For the 50-L culture, seed is grown first in YPDG and then in modified CM1 with 40 g/L glucose. Seed culture at 5% is added into the reactor containing 34 L of CM1 medium with 60 g/L glucose and 6 g/L corn steep powder. The 34 L is medium present before seed addition, not an asserted working volume. Operation is 30 °C, 300 rpm and 0.5 vvm, with antifoam if necessary and no alkali addition for pH control. Glucose stock at 500 g/L is fed to maintain 30 g/L glucose, with feeding stopped later. The final medium pH is reported as 2.49 at the 62-h result.",
+            "locator": "Methods, Fed-batch fermentation in bioreactors, second paragraph; Results, 50-L fermentation paragraph",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "The source identifies the engineered yeast as Yarrowia lipolytica Hi-SA2 and uses that strain in the selected modified-CM1 5-L and 50-L cultures. The parent strains, Hi-SA1 and the further Hi-SA2 derivative are distinct. No strain-collection accession or taxonomy mapping is inferred.",
+          "locator": "Results, Hi-SA2 construction and large-scale fermentation paragraphs; Methods, Fed-batch fermentation in bioreactors",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "For the 50-L culture, seed is grown first in YPDG and then in modified CM1 with 40 g/L glucose. Seed culture at 5% is added into the reactor containing 34 L of CM1 medium with 60 g/L glucose and 6 g/L corn steep powder. The 34 L is medium present before seed addition, not an asserted working volume. Operation is 30 °C, 300 rpm and 0.5 vvm, with antifoam if necessary and no alkali addition for pH control. Glucose stock at 500 g/L is fed to maintain 30 g/L glucose, with feeding stopped later. The final medium pH is reported as 2.49 at the 62-h result.",
+          "locator": "Methods, Fed-batch fermentation in bioreactors, second paragraph; Results, 50-L fermentation paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "The selected 5-L modified-CM1 culture has a reported succinic-acid titer of 80.2 g/L, while the 50-L modified-CM1 culture reaches a reported maximum 111.9 g/L at 62 h. The source explicitly describes scaling Hi-SA2 from the 5-L operation to 50 L. The separate 5-L YPD result is 80.9 g/L and is not substituted for the modified-CM1 comparator. Flask results and different strains are also excluded.",
+          "locator": "Results, consecutive 5-L YPD/modified-CM1 and 50-L fermentation paragraphs, associated with Supplementary Figs.11–13 and Fig.6a",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "Figure6a identifies the Hi-SA2 50-L fermentation profile. Its caption defines mean ± s.e.m., n = 3 biologically independent samples, and the actual plot includes uncertainty bars. The main prose specifies the 111.9 g/L maximum at 62 h. No numerical error interval is supplied beside that prose literal, and three samples are not assumed to mean three complete reactor runs. Figure6b concerns downstream recovery and is excluded.",
+          "locator": "Main Figure6a, actual plot and caption; Results, corresponding 50-L fermentation paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44245-4/MediaObjects/41467_2023_44245_MOESM9_ESM.xlsx",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "The Source Data sheet Supplementary Fig. 13 lists A2:A13 time labels 0, 5, 18, 22, 24, 24, 29, 29, 39, 39, 42 and 48 h, with SA in B/C. This observed nonuniform sequence differs from the Methods six-hour protocol; the repeated time labels are unexplained. Its final time cell A13 remains 48. Sheet Fig. 6a has final time A13 = 62 and SA in B/C/D. No mean or uncertainty is recomputed from those cells. In sheet Supplementary Fig. 13, the D/E glucose headers and F/G OD600 headers conflict with their corresponding plotted trajectory assignments. Those raw columns are not silently relabelled or used to derive a yield denominator, biomass endpoint or glucose-accounting result. The selected SA columns remain separate.",
+          "locator": "Source Data workbook, sheets Supplementary Fig. 13 and Fig. 6a, headers and final row13; compare actual Supplementary Fig.13",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "cm1-5l-succinic-acid",
+      "condition_id": "cm1-5l",
+      "endpoint": "TITER",
+      "name": "Succinic acid titer in the modified-CM1 culture",
+      "quantity": {
+        "reported_value": "80.2",
+        "qualifier": "REPORTED",
+        "value": 80.2,
+        "unit": "g/L",
+        "basis": "Source-reported succinic-acid mass concentration in the fermentation-broth context, measured by HPLC. Filtered extract is specified; a distinct supernatant fraction and detailed extraction-normalization account are not inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+            "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+            "claim": "The selected 5-L modified-CM1 culture has a reported succinic-acid titer of 80.2 g/L, while the 50-L modified-CM1 culture reaches a reported maximum 111.9 g/L at 62 h. The source explicitly describes scaling Hi-SA2 from the 5-L operation to 50 L. The separate 5-L YPD result is 80.9 g/L and is not substituted for the modified-CM1 comparator. Flask results and different strains are also excluded.",
+            "locator": "Results, consecutive 5-L YPD/modified-CM1 and 50-L fermentation paragraphs, associated with Supplementary Figs.11–13 and Fig.6a",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+            "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+            "claim": "Methods measures glucose, glycerol and organic acids in fermentation broth by HPLC with an Aminex HPX-87H column and refractive-index detector. The extract solution is filtered through 0.22 μm before analysis. The method does not independently state a supernatant fraction or a complete extraction-to-broth normalization account here. Separate mitochondrial-reaction and product-recovery sample preparations are not applied to the fermentation titer.",
+            "locator": "Methods, Metabolite extraction and quantification, first paragraph (fermentation-broth metabolites); later mitochondrial assay paragraphs in that same subsection and the separate product-recovery subsection are distinct",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44245-4/MediaObjects/41467_2023_44245_MOESM1_ESM.pdf",
+            "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+            "claim": "Supplementary Fig.13 identifies fed-batch Hi-SA2 in a 5-L bioreactor with modified CM1 and displays its final timepoint at 48 h. The caption defines mean ± s.e.m., n = 2 biologically independent samples. The graphic shows uncertainty bars but supplies no numerical uncertainty beside the selected 80.2 g/L prose result. These samples do not independently establish two complete reactor runs.",
+            "locator": "Supplementary Information PDF p.14, Supplementary Fig.13, actual plot and caption",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44245-4/MediaObjects/41467_2023_44245_MOESM9_ESM.xlsx",
+            "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+            "claim": "The Source Data sheet Supplementary Fig. 13 lists A2:A13 time labels 0, 5, 18, 22, 24, 24, 29, 29, 39, 39, 42 and 48 h, with SA in B/C. This observed nonuniform sequence differs from the Methods six-hour protocol; the repeated time labels are unexplained. Its final time cell A13 remains 48. Sheet Fig. 6a has final time A13 = 62 and SA in B/C/D. No mean or uncertainty is recomputed from those cells. In sheet Supplementary Fig. 13, the D/E glucose headers and F/G OD600 headers conflict with their corresponding plotted trajectory assignments. Those raw columns are not silently relabelled or used to derive a yield denominator, biomass endpoint or glucose-accounting result. The selected SA columns remain separate.",
+            "locator": "Source Data workbook, sheets Supplementary Fig. 13 and Fig. 6a, headers and final row13; compare actual Supplementary Fig.13",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "The 80.2 g/L value is explicit in Results; the selected modified-CM1 trajectory and Source Data final row establish 48 h. Mean ± s.e.m., n = 2 biologically independent samples, is the caption definition. Plotted bars are visible; no numerical uncertainty is supplied with this prose literal, estimated from the graphic or calculated from raw samples. Complete reactor-run replication is not established. Methods specifies a six-hour protocol, while Source Data sheet Supplementary Fig. 13, A2:A13, has nonuniform times and repeated 24, 29 and 39 h labels without explanation. These do not change the final 48 h endpoint or establish replicate-run assignment."
+    },
+    {
+      "measurement_id": "cm1-50l-succinic-acid",
+      "condition_id": "cm1-50l",
+      "endpoint": "TITER",
+      "name": "Succinic acid titer in the modified-CM1 culture",
+      "quantity": {
+        "reported_value": "111.9",
+        "qualifier": "REPORTED",
+        "value": 111.9,
+        "unit": "g/L",
+        "basis": "Source-reported succinic-acid mass concentration in the fermentation-broth context, measured by HPLC. Filtered extract is specified; a distinct supernatant fraction and detailed extraction-normalization account are not inferred.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+            "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+            "claim": "The selected 5-L modified-CM1 culture has a reported succinic-acid titer of 80.2 g/L, while the 50-L modified-CM1 culture reaches a reported maximum 111.9 g/L at 62 h. The source explicitly describes scaling Hi-SA2 from the 5-L operation to 50 L. The separate 5-L YPD result is 80.9 g/L and is not substituted for the modified-CM1 comparator. Flask results and different strains are also excluded.",
+            "locator": "Results, consecutive 5-L YPD/modified-CM1 and 50-L fermentation paragraphs, associated with Supplementary Figs.11–13 and Fig.6a",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+            "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+            "claim": "Methods measures glucose, glycerol and organic acids in fermentation broth by HPLC with an Aminex HPX-87H column and refractive-index detector. The extract solution is filtered through 0.22 μm before analysis. The method does not independently state a supernatant fraction or a complete extraction-to-broth normalization account here. Separate mitochondrial-reaction and product-recovery sample preparations are not applied to the fermentation titer.",
+            "locator": "Methods, Metabolite extraction and quantification, first paragraph (fermentation-broth metabolites); later mitochondrial assay paragraphs in that same subsection and the separate product-recovery subsection are distinct",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+            "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+            "claim": "Figure6a identifies the Hi-SA2 50-L fermentation profile. Its caption defines mean ± s.e.m., n = 3 biologically independent samples, and the actual plot includes uncertainty bars. The main prose specifies the 111.9 g/L maximum at 62 h. No numerical error interval is supplied beside that prose literal, and three samples are not assumed to mean three complete reactor runs. Figure6b concerns downstream recovery and is excluded.",
+            "locator": "Main Figure6a, actual plot and caption; Results, corresponding 50-L fermentation paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44245-4/MediaObjects/41467_2023_44245_MOESM9_ESM.xlsx",
+            "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+            "claim": "The Source Data sheet Supplementary Fig. 13 lists A2:A13 time labels 0, 5, 18, 22, 24, 24, 29, 29, 39, 39, 42 and 48 h, with SA in B/C. This observed nonuniform sequence differs from the Methods six-hour protocol; the repeated time labels are unexplained. Its final time cell A13 remains 48. Sheet Fig. 6a has final time A13 = 62 and SA in B/C/D. No mean or uncertainty is recomputed from those cells. In sheet Supplementary Fig. 13, the D/E glucose headers and F/G OD600 headers conflict with their corresponding plotted trajectory assignments. Those raw columns are not silently relabelled or used to derive a yield denominator, biomass endpoint or glucose-accounting result. The selected SA columns remain separate.",
+            "locator": "Source Data workbook, sheets Supplementary Fig. 13 and Fig. 6a, headers and final row13; compare actual Supplementary Fig.13",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "The 111.9 g/L maximum at 62 h is explicit in Results and supported by the selected profile/Source Data time label. Mean ± s.e.m., n = 3 biologically independent samples, is the caption definition. Plotted bars are visible; no numerical uncertainty is supplied with this prose literal, estimated from the graphic or calculated from raw samples. Complete reactor-run replication is not established."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "cm1-observed-titer-transfer",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "cm1-5l",
+        "cm1-50l"
+      ],
+      "measurement_ids": [
+        "cm1-5l-succinic-acid",
+        "cm1-50l-succinic-acid"
+      ],
+      "endpoint": "TITER",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "Consecutive Results paragraphs explicitly describe scaling the same Hi-SA2 strain in modified CM1 from 5 L to 50 L and report both titers. This binds actual source conditions and endpoints. Different seed histories, initial glucose specification, feeding targets, agitation, aeration, endpoint times and sample counts prevent an established matched quantitative scale-only comparison or statistical equivalence claim.",
+      "interpretation": "The source reports 80.2 g/L in the selected 5-L modified-CM1 culture and 111.9 g/L at 50 L, at 48 h and 62 h respectively. No new ratio, unit conversion or causal scale-effect estimate is calculated. The separate 80.9 g/L YPD result is not the comparator.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "The selected 5-L modified-CM1 culture has a reported succinic-acid titer of 80.2 g/L, while the 50-L modified-CM1 culture reaches a reported maximum 111.9 g/L at 62 h. The source explicitly describes scaling Hi-SA2 from the 5-L operation to 50 L. The separate 5-L YPD result is 80.9 g/L and is not substituted for the modified-CM1 comparator. Flask results and different strains are also excluded.",
+          "locator": "Results, consecutive 5-L YPD/modified-CM1 and 50-L fermentation paragraphs, associated with Supplementary Figs.11–13 and Fig.6a",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "The 5-L fed-batch protocol transfers a second seed culture at 5%, with its percentage convention not explicitly restated, into a BXBio bioreactor. Selected operation is 30 °C, 400 rpm and 1 vvm, without addition of alkali for pH control. The Methods protocol specifies glucose and other fermentation measurements every 6 h; a 500 g/L glucose stock is supplemented when glucose falls below 10 g/L. The main paragraph supplies no absolute initial-medium, working or final-broth volume for the 5-L production culture. Its 10/200 mL and 50 mL/1 L flask statements belong to seed preparation.",
+          "locator": "Methods, Fed-batch fermentation in bioreactors, first paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "For the 50-L culture, seed is grown first in YPDG and then in modified CM1 with 40 g/L glucose. Seed culture at 5% is added into the reactor containing 34 L of CM1 medium with 60 g/L glucose and 6 g/L corn steep powder. The 34 L is medium present before seed addition, not an asserted working volume. Operation is 30 °C, 300 rpm and 0.5 vvm, with antifoam if necessary and no alkali addition for pH control. Glucose stock at 500 g/L is fed to maintain 30 g/L glucose, with feeding stopped later. The final medium pH is reported as 2.49 at the 62-h result.",
+          "locator": "Methods, Fed-batch fermentation in bioreactors, second paragraph; Results, 50-L fermentation paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "Methods defines CM1 in g/L: Na2HPO4·12H2O 0.8, KH2PO4 3.6, MgSO4·7H2O 1.2, (NH4)2SO4 2.8, corn steep powder/yeast extract 6.0, and glucose 40–80. The selected reactor Results explicitly uses modified CM1 with corn steep powder instead of YPD. Reactor-specific Methods gives 60–80 g/L initial glucose for the 5-L protocol and 60 g/L glucose plus 6 g/L corn steep powder for the 50-L culture. These general and condition-specific statements are retained without inventing a unique 5-L starting concentration.",
+          "locator": "Methods, Strains, reagents, and medium, second paragraph (medium formulations); Fed-batch fermentation in bioreactors; Results, 5-L modified-CM1 and 50-L fermentation paragraphs",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44245-4/MediaObjects/41467_2023_44245_MOESM1_ESM.pdf",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "Supplementary Fig.13 identifies fed-batch Hi-SA2 in a 5-L bioreactor with modified CM1 and displays its final timepoint at 48 h. The caption defines mean ± s.e.m., n = 2 biologically independent samples. The graphic shows uncertainty bars but supplies no numerical uncertainty beside the selected 80.2 g/L prose result. These samples do not independently establish two complete reactor runs.",
+          "locator": "Supplementary Information PDF p.14, Supplementary Fig.13, actual plot and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "Figure6a identifies the Hi-SA2 50-L fermentation profile. Its caption defines mean ± s.e.m., n = 3 biologically independent samples, and the actual plot includes uncertainty bars. The main prose specifies the 111.9 g/L maximum at 62 h. No numerical error interval is supplied beside that prose literal, and three samples are not assumed to mean three complete reactor runs. Figure6b concerns downstream recovery and is excluded.",
+          "locator": "Main Figure6a, actual plot and caption; Results, corresponding 50-L fermentation paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44245-4/MediaObjects/41467_2023_44245_MOESM9_ESM.xlsx",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "The Source Data sheet Supplementary Fig. 13 lists A2:A13 time labels 0, 5, 18, 22, 24, 24, 29, 29, 39, 39, 42 and 48 h, with SA in B/C. This observed nonuniform sequence differs from the Methods six-hour protocol; the repeated time labels are unexplained. Its final time cell A13 remains 48. Sheet Fig. 6a has final time A13 = 62 and SA in B/C/D. No mean or uncertainty is recomputed from those cells. In sheet Supplementary Fig. 13, the D/E glucose headers and F/G OD600 headers conflict with their corresponding plotted trajectory assignments. Those raw columns are not silently relabelled or used to derive a yield denominator, biomass endpoint or glucose-accounting result. The selected SA columns remain separate.",
+          "locator": "Source Data workbook, sheets Supplementary Fig. 13 and Fig. 6a, headers and final row13; compare actual Supplementary Fig.13",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+          "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+          "claim": "Methods measures glucose, glycerol and organic acids in fermentation broth by HPLC with an Aminex HPX-87H column and refractive-index detector. The extract solution is filtered through 0.22 μm before analysis. The method does not independently state a supernatant fraction or a complete extraction-to-broth normalization account here. Separate mitochondrial-reaction and product-recovery sample preparations are not applied to the fermentation titer.",
+          "locator": "Methods, Metabolite extraction and quantification, first paragraph (fermentation-broth metabolites); later mitochondrial assay paragraphs in that same subsection and the separate product-recovery subsection are distinct",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The exact Hi-SA2 source label is retained. Main Results and the strain-list workbook differ in their fumarase description; no resolved genotype, external accession or taxonomy mapping is inferred.",
+    "5-L and 50-L are vessel sizes. The 34 L is initial medium before seed addition; the 5% seed proportion is not converted into an absolute amount. Missing working and final-broth volumes, and 5-L initial-medium volume, remain unassigned.",
+    "The selected modified-CM1 pair excludes the 5-L YPD titer 80.9 g/L and separate flask/other-strain results. Seed histories, starting glucose, feed control, airflow, agitation and timing differ.",
+    "48 h at 5 L and 62 h at 50 L are different endpoints. Figure captions define mean ± s.e.m. for n = 2 and n = 3 biologically independent samples; this does not independently establish two or three complete reactor runs. Numerical uncertainties are not calculated or digitized.",
+    "The Source Data sheet Supplementary Fig. 13 glucose/OD600 column labels and corresponding plotted trajectories conflict. Those columns are not silently reassigned; selected SA data and time labels remain separate. Its A2:A13 time labels are 0, 5, 18, 22, 24, 24, 29, 29, 39, 39, 42 and 48 h, differing from the Methods six-hour protocol. The repeated labels are unexplained; no run assignment is inferred.",
+    "The fermentation assay describes a filtered extract but does not fully specify its processed fraction or extraction-to-broth normalization. Supernatant handling from mitochondrial assays or product recovery is not borrowed.",
+    "Source-reported yields and overall productivity are outside this narrow titer record. Complete glucose-consumed versus glucose-supplied accounting is not reconstructed from feed or concentration data.",
+    "No causal metabolic or scale-only conclusion, industrial equivalence, downstream flowsheet, economic result or PISCES mapping is asserted."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+      "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+      "claim": "The source identifies the engineered yeast as Yarrowia lipolytica Hi-SA2 and uses that strain in the selected modified-CM1 5-L and 50-L cultures. The parent strains, Hi-SA1 and the further Hi-SA2 derivative are distinct. No strain-collection accession or taxonomy mapping is inferred.",
+      "locator": "Results, Hi-SA2 construction and large-scale fermentation paragraphs; Methods, Fed-batch fermentation in bioreactors",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44245-4/MediaObjects/41467_2023_44245_MOESM5_ESM.xlsx",
+      "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+      "claim": "Supplementary Data 2 Sheet1 row51 names Hi-SA2 and attributes it to this study. Its B51 description names mYlPyc and EcFum in Hi-SA0, whereas the main Results describes YlPyc and YlFum localized in Hi-SA2. The source strain label is retained without resolving this genotype-description inconsistency. Supplementary Information Table2 is enzyme-candidate screening; the strain list is the separately supplied Data2 workbook.",
+      "locator": "Supplementary Data 2, Sheet1 A51:C51; main Results, Hi-SA2 construction paragraph; Description of Additional Files and Supplementary Information Table2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+      "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+      "claim": "Methods defines CM1 in g/L: Na2HPO4·12H2O 0.8, KH2PO4 3.6, MgSO4·7H2O 1.2, (NH4)2SO4 2.8, corn steep powder/yeast extract 6.0, and glucose 40–80. The selected reactor Results explicitly uses modified CM1 with corn steep powder instead of YPD. Reactor-specific Methods gives 60–80 g/L initial glucose for the 5-L protocol and 60 g/L glucose plus 6 g/L corn steep powder for the 50-L culture. These general and condition-specific statements are retained without inventing a unique 5-L starting concentration.",
+      "locator": "Methods, Strains, reagents, and medium, second paragraph (medium formulations); Fed-batch fermentation in bioreactors; Results, 5-L modified-CM1 and 50-L fermentation paragraphs",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+      "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+      "claim": "The 5-L fed-batch protocol transfers a second seed culture at 5%, with its percentage convention not explicitly restated, into a BXBio bioreactor. Selected operation is 30 °C, 400 rpm and 1 vvm, without addition of alkali for pH control. The Methods protocol specifies glucose and other fermentation measurements every 6 h; a 500 g/L glucose stock is supplemented when glucose falls below 10 g/L. The main paragraph supplies no absolute initial-medium, working or final-broth volume for the 5-L production culture. Its 10/200 mL and 50 mL/1 L flask statements belong to seed preparation.",
+      "locator": "Methods, Fed-batch fermentation in bioreactors, first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+      "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+      "claim": "For the 50-L culture, seed is grown first in YPDG and then in modified CM1 with 40 g/L glucose. Seed culture at 5% is added into the reactor containing 34 L of CM1 medium with 60 g/L glucose and 6 g/L corn steep powder. The 34 L is medium present before seed addition, not an asserted working volume. Operation is 30 °C, 300 rpm and 0.5 vvm, with antifoam if necessary and no alkali addition for pH control. Glucose stock at 500 g/L is fed to maintain 30 g/L glucose, with feeding stopped later. The final medium pH is reported as 2.49 at the 62-h result.",
+      "locator": "Methods, Fed-batch fermentation in bioreactors, second paragraph; Results, 50-L fermentation paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+      "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+      "claim": "The selected 5-L modified-CM1 culture has a reported succinic-acid titer of 80.2 g/L, while the 50-L modified-CM1 culture reaches a reported maximum 111.9 g/L at 62 h. The source explicitly describes scaling Hi-SA2 from the 5-L operation to 50 L. The separate 5-L YPD result is 80.9 g/L and is not substituted for the modified-CM1 comparator. Flask results and different strains are also excluded.",
+      "locator": "Results, consecutive 5-L YPD/modified-CM1 and 50-L fermentation paragraphs, associated with Supplementary Figs.11–13 and Fig.6a",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44245-4/MediaObjects/41467_2023_44245_MOESM1_ESM.pdf",
+      "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+      "claim": "Supplementary Fig.13 identifies fed-batch Hi-SA2 in a 5-L bioreactor with modified CM1 and displays its final timepoint at 48 h. The caption defines mean ± s.e.m., n = 2 biologically independent samples. The graphic shows uncertainty bars but supplies no numerical uncertainty beside the selected 80.2 g/L prose result. These samples do not independently establish two complete reactor runs.",
+      "locator": "Supplementary Information PDF p.14, Supplementary Fig.13, actual plot and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+      "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+      "claim": "Figure6a identifies the Hi-SA2 50-L fermentation profile. Its caption defines mean ± s.e.m., n = 3 biologically independent samples, and the actual plot includes uncertainty bars. The main prose specifies the 111.9 g/L maximum at 62 h. No numerical error interval is supplied beside that prose literal, and three samples are not assumed to mean three complete reactor runs. Figure6b concerns downstream recovery and is excluded.",
+      "locator": "Main Figure6a, actual plot and caption; Results, corresponding 50-L fermentation paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44245-4/MediaObjects/41467_2023_44245_MOESM9_ESM.xlsx",
+      "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+      "claim": "The Source Data sheet Supplementary Fig. 13 lists A2:A13 time labels 0, 5, 18, 22, 24, 24, 29, 29, 39, 39, 42 and 48 h, with SA in B/C. This observed nonuniform sequence differs from the Methods six-hour protocol; the repeated time labels are unexplained. Its final time cell A13 remains 48. Sheet Fig. 6a has final time A13 = 62 and SA in B/C/D. No mean or uncertainty is recomputed from those cells. In sheet Supplementary Fig. 13, the D/E glucose headers and F/G OD600 headers conflict with their corresponding plotted trajectory assignments. Those raw columns are not silently relabelled or used to derive a yield denominator, biomass endpoint or glucose-accounting result. The selected SA columns remain separate.",
+      "locator": "Source Data workbook, sheets Supplementary Fig. 13 and Fig. 6a, headers and final row13; compare actual Supplementary Fig.13",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1038/s41467-023-44245-4",
+      "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+      "claim": "Methods measures glucose, glycerol and organic acids in fermentation broth by HPLC with an Aminex HPX-87H column and refractive-index detector. The extract solution is filtered through 0.22 μm before analysis. The method does not independently state a supernatant fraction or a complete extraction-to-broth normalization account here. Separate mitochondrial-reaction and product-recovery sample preparations are not applied to the fermentation titer.",
+      "locator": "Methods, Metabolite extraction and quantification, first paragraph (fermentation-broth metabolites); later mitochondrial assay paragraphs in that same subsection and the separate product-recovery subsection are distinct",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.nature.com/articles/s41467-023-44245-4",
+      "title": "Cui et al. (2023). Reconfiguration of the reductive TCA cycle enables high-level succinic acid production by Yarrowia lipolytica",
+      "claim": "The primary article credits The Author(s) 2023 and explicitly identifies CC BY 4.0, with the standard exception for separately credited third-party material. The selected supplementary files are linked as article attachments; no different credit is identified on the selected figure or data entries.",
+      "locator": "Publisher Rights and permissions and Supplementary information / Source data links",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "reason": "Working and final-broth volumes, absolute seed amounts and the 5-L initial-medium amount are not established in the selected cultivation methods; 34 L remains initial medium only."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Complete reactor-run replication, numerical uncertainty beside prose titers and the detailed processed assay fraction/normalization are not established. The glucose/OD600 source-data header mismatch is unresolved. The nonuniform observations and repeated time labels in Source Data sheet Supplementary Fig. 13 are not explained by the Methods six-hour protocol; their replicate/run assignment remains unresolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Different media preparation/seed history, glucose specification and feeding, agitation, aeration and endpoints prevent matched quantitative scale-only comparability; no statistical equivalence test is established."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified external PISCES resource match was established for this study."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T10:32:11Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Curate Hi-SA2 modified-CM1 succinic-acid scale transfer",
+      "history_file": "history/records/yarrowia-lipolytica-hi-sa2-succinic-acid-scale-transfer/2026-12-13T103211Z-codex-researcher-f2f0cf.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T10:51:19Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Distinguish Hi-SA2 observed sampling and exact primary locators",
+      "history_file": "history/records/yarrowia-lipolytica-hi-sa2-succinic-acid-scale-transfer/2026-12-13T105119Z-codex-researcher-51781e.yaml"
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "id": "ScaleupMech:bacillus-aryabhattai-kiit-be-1-amylase-scale-context",
+  "name": "Bacillus aryabhattai KIIT BE-1 amylase optimization and scale-up context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Actual flask cultivation, optimized shake-flask confirmation and a Methods-described 7.5-l fermenter with 3.0-l working volume. Observed flask activities remain separate from the model prediction. In the inspected scale-up prose, bioreactor outcomes are reported as relative increases whose precise numerical reference is not established here; no absolute bioreactor activity or biomass unit is calculated. Conflicting volume, agitation and medium-concentration descriptions remain explicit. Evidence coverage includes the public XML prose, the complete five-page PMC7388185.1 article-in-press PDF, and the separately published Enzyme Activity / Biomass (OD600) baseline time-course image. The supplied PDF lacks the figure and table objects cited in its text; the separate publisher image adds baseline graphical uncertainty, early sampling points and a series-specific biomass label. Other graphical and table-derived details remain unreviewed; no complete-publication graphical coverage is claimed.",
+  "organism": {
+    "reported_name": "Bacillus aryabhattai",
+    "strain_label": "KIIT BE-1",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+        "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+        "claim": "The article identifies the selected biodigester-digestate isolate as Bacillus aryabhattai KIIT BE-1. Results also use KIIT-BE1. Its molecular analysis reports equal 99.64% pairwise similarity to B. aryabhattai B8W22(T) and B. megaterium IAM 13418(T), and separately acknowledges limitations of its phylogenetic analysis. The source organism label is retained without an independent taxonomic resolution.",
+        "locator": "Article title; Results and discussion: Microbiological and basic biochemical analyses and Molecular phylogeny analyses, paragraphs par0055–par0070; Materials and methods: Microbial isolation and identification; independently checked in supplied PMC7388185.1 PDF: PDF p. 1 title; p. 2 sections 2.1–2.2, lines 69–97; p. 3 section 3.1, lines 235–252",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Development of extracellular amylase activity from a biodigester-digestate isolate through physical/media optimization, response-surface modeling, experimental confirmation and an actual controlled-bioreactor cultivation. The source reports 1.21-fold activity and 1.14-fold biomass increases at scale; these are attributed contextual claims, not reconstructed absolute results or a numerically bound matched comparison.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+        "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+        "claim": "The article identifies the selected biodigester-digestate isolate as Bacillus aryabhattai KIIT BE-1. Results also use KIIT-BE1. Its molecular analysis reports equal 99.64% pairwise similarity to B. aryabhattai B8W22(T) and B. megaterium IAM 13418(T), and separately acknowledges limitations of its phylogenetic analysis. The source organism label is retained without an independent taxonomic resolution.",
+        "locator": "Article title; Results and discussion: Microbiological and basic biochemical analyses and Molecular phylogeny analyses, paragraphs par0055–par0070; Materials and methods: Microbial isolation and identification; independently checked in supplied PMC7388185.1 PDF: PDF p. 1 title; p. 2 sections 2.1–2.2, lines 69–97; p. 3 section 3.1, lines 235–252",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+        "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+        "claim": "The validation paragraph distinguishes predicted activity 4.16 U/ml from realized activity 4.08 U/ml, and predicted biomass 0.82 from realized biomass 0.73. Confirmatory experiments were performed in triplicate. It lists the optimized composition as 10.25% starch, 5.0% peptone and 5.18% yeast extract at pH 7.3; the percentage convention is not specified. Its preceding paragraph gives starch and yeast-extract ranges in g/l. The abstract describes the 4.16 value as enhanced activity without this predicted-versus-realized distinction.",
+        "locator": "Results and discussion: Validation of the experimental data, par0115–par0120; Abstract; Materials and methods: Data validation, par0200; independently checked in supplied PMC7388185.1 PDF: PDF p. 3 section 2.7, lines 187–210; p. 4 section 3.10, lines 375–381; p. 1 abstract",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+        "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+        "claim": "The scale-up Methods identify a 7.5 l BioFlo/Celligen 115 bench-top fermenter with 3.0 l working volume, 100 rpm, 37 °C and 1.0 vvm. The medium is described as optimized basal medium with 10.25% starch, 5.0% peptone, 5.18% yeast extract and pH 7.3. The abstract instead calls the operation 5 l. These vessel descriptions are retained as a source discrepancy.",
+        "locator": "Materials and methods: Scaled-up study, par0205; Abstract final sentence; independently checked in supplied PMC7388185.1 PDF: PDF p. 4 section 3.11, lines 383–395; p. 1 abstract final cultivation sentence",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+        "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+        "claim": "Following standardization in shake flasks, the Results describe the actual controlled-bioreactor experiment, pH between 6.8 and 7.7, an initial DO reduction and reported maintenance at 80%, with biomass increased 1.14-fold and activity 1.21-fold. The Methods explicitly compare the activity increase with laboratory-shaker culture. These paragraphs do not provide absolute bioreactor activity or identify the exact observed or predicted flask literals used as the denominators.",
+        "locator": "Results and discussion: Scaled-up study, par0125; Materials and methods: Scaled-up study, par0205; Conclusion, par0210; independently checked in supplied PMC7388185.1 PDF: PDF p. 3 section 2.8, lines 212–232; p. 4 section 3.11, lines 383–395; p. 5 Conclusion, lines 397–415",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "baseline-flask",
+      "name": "Unoptimized production-medium flask time course",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual production culture in a 250 ml Erlenmeyer using 50 ml medium and a separately added 0.5 ml overnight culture, at 37 °C and 150 rpm. Methods describe a 144-h culture and 6-h sampling for incubation-time optimization; the Results reports the activity maximum at 36 h. The separate inoculum-preparation paragraph describing about 60 ml is not assigned as production volume. The separately published baseline time-course image also shows 2- and 4-h points before the six-hour spacing; the graphical schedule is retained alongside the Methods description.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "250",
+            "qualifier": "REPORTED",
+            "value": 250,
+            "unit": "ml",
+            "basis": "Capacity of the Erlenmeyer flask in the production protocol.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+                "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+                "claim": "The production method uses 50 ml medium in a 250 ml capacity Erlenmeyer, then adds 0.5 ml overnight culture. It describes 37 °C, 150 rpm and 144 h incubation with triplicate sample harvesting. The Results time-course maximum is 3.2 U/ml at 36 h; physical-parameter sampling is every 6 h.",
+                "locator": "Materials and methods: Enzyme production, par0160; Effect of critical physical parameters on enzyme production, par0165; Results: Enzyme production vis-à-vis physical parameters, par0075; independently checked in supplied PMC7388185.1 PDF: PDF p. 2 section 2.3, lines 99–104; p. 4 sections 3.5–3.6, lines 292–305",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "ml",
+            "basis": "Culture medium placed in the flask before the separately described overnight-culture addition; no post-inoculation working volume is calculated.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+                "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+                "claim": "The production method uses 50 ml medium in a 250 ml capacity Erlenmeyer, then adds 0.5 ml overnight culture. It describes 37 °C, 150 rpm and 144 h incubation with triplicate sample harvesting. The Results time-course maximum is 3.2 U/ml at 36 h; physical-parameter sampling is every 6 h.",
+                "locator": "Materials and methods: Enzyme production, par0160; Effect of critical physical parameters on enzyme production, par0165; Results: Enzyme production vis-à-vis physical parameters, par0075; independently checked in supplied PMC7388185.1 PDF: PDF p. 2 section 2.3, lines 99–104; p. 4 sections 3.5–3.6, lines 292–305",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "0.5",
+            "qualifier": "REPORTED",
+            "value": 0.5,
+            "unit": "ml",
+            "basis": "Overnight culture added to the production medium; separate from the generic inoculum-preparation procedure.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+                "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+                "claim": "The production method uses 50 ml medium in a 250 ml capacity Erlenmeyer, then adds 0.5 ml overnight culture. It describes 37 °C, 150 rpm and 144 h incubation with triplicate sample harvesting. The Results time-course maximum is 3.2 U/ml at 36 h; physical-parameter sampling is every 6 h.",
+                "locator": "Materials and methods: Enzyme production, par0160; Effect of critical physical parameters on enzyme production, par0165; Results: Enzyme production vis-à-vis physical parameters, par0075; independently checked in supplied PMC7388185.1 PDF: PDF p. 2 section 2.3, lines 99–104; p. 4 sections 3.5–3.6, lines 292–305",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modified nutrient broth, with all values in g/l: soluble starch 10.0, peptone 10.0, NaCl 0.5, MgSO4.7H2O 0.5, CaCl2 0.2 and yeast extract 4.0; pH 7.0. The screening agar and inoculum preparation are separate contexts.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+            "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+            "claim": "The modified nutrient broth is reported in g/l: soluble starch 10.0, peptone 10.0, NaCl 0.5, MgSO4.7H2O 0.5, CaCl2 0.2 and yeast extract 4.0, at pH 7.0. These production-medium values are separate from the plate-screening and inoculum procedures.",
+            "locator": "Materials and methods: Enzyme production, par0160; Microbial isolation and identification, par0135; Inoculum preparation, par0150; independently checked in supplied PMC7388185.1 PDF: PDF p. 4 section 3.5, lines 292–301; p. 3 sections 3.1 and 3.3, lines 244–252 and 278–282",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "The article identifies the selected biodigester-digestate isolate as Bacillus aryabhattai KIIT BE-1. Results also use KIIT-BE1. Its molecular analysis reports equal 99.64% pairwise similarity to B. aryabhattai B8W22(T) and B. megaterium IAM 13418(T), and separately acknowledges limitations of its phylogenetic analysis. The source organism label is retained without an independent taxonomic resolution.",
+          "locator": "Article title; Results and discussion: Microbiological and basic biochemical analyses and Molecular phylogeny analyses, paragraphs par0055–par0070; Materials and methods: Microbial isolation and identification; independently checked in supplied PMC7388185.1 PDF: PDF p. 1 title; p. 2 sections 2.1–2.2, lines 69–97; p. 3 section 3.1, lines 235–252",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "The production method uses 50 ml medium in a 250 ml capacity Erlenmeyer, then adds 0.5 ml overnight culture. It describes 37 °C, 150 rpm and 144 h incubation with triplicate sample harvesting. The Results time-course maximum is 3.2 U/ml at 36 h; physical-parameter sampling is every 6 h.",
+          "locator": "Materials and methods: Enzyme production, par0160; Effect of critical physical parameters on enzyme production, par0165; Results: Enzyme production vis-à-vis physical parameters, par0075; independently checked in supplied PMC7388185.1 PDF: PDF p. 2 section 2.3, lines 99–104; p. 4 sections 3.5–3.6, lines 292–305",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "The modified nutrient broth is reported in g/l: soluble starch 10.0, peptone 10.0, NaCl 0.5, MgSO4.7H2O 0.5, CaCl2 0.2 and yeast extract 4.0, at pH 7.0. These production-medium values are separate from the plate-screening and inoculum procedures.",
+          "locator": "Materials and methods: Enzyme production, par0160; Microbial isolation and identification, par0135; Inoculum preparation, par0150; independently checked in supplied PMC7388185.1 PDF: PDF p. 4 section 3.5, lines 292–301; p. 3 sections 3.1 and 3.3, lines 244–252 and 278–282",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://ars.els-cdn.com/content/image/1-s2.0-S2215017X20304082-gr3_lrg.jpg",
+          "title": "Ojha et al. (2020), publisher baseline time-course image: Enzyme Activity / Biomass (OD600)",
+          "claim": "The separately supplied publisher time-course image shows capped error bars on the enzyme-activity series, including the 36-h point. The graphic does not define the error-bar statistic or provide a numerical interval for the 3.2 U/ml prose result. Its time axis includes 2- and 4-h points before the six-hour spacing, whereas the Methods describe six-hour sampling. The right-hand axis and open-circle series are labelled Biomass (OD600); that label applies to this plotted baseline series and does not assign a wavelength or unit to the separate 0.82/0.73 confirmation prose values. No plotted concentration, biomass value or uncertainty magnitude is digitized.",
+          "locator": "Publisher JPEG under article PII S2215017X20304082, filename gr3_lrg; enzyme-activity filled-square series at 36 h, early time-axis ticks, and Biomass (OD600) open-circle legend/right axis. Identified by format and descriptive series labels because figure numbering differs from the supplied article-in-press proof.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "optimized-flask-confirmation",
+      "name": "Optimized shake-flask confirmation, exact volumes unassigned",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual triplicate confirmation following response-surface optimization; realized activity 4.08 U/ml is distinct from predicted 4.16 U/ml. The subsequent scale-up paragraph identifies the standardized preceding work as shake-flask culture. Specific confirmation volumes are not restated. The Results recommends 37 °C, 150 rpm and 36 h for further studies, while the optimized recipe has pH 7.3; no exact timestamp is independently attached to the 4.08 literal.",
+      "volumes": [],
+      "medium": {
+        "summary": "Source-reported optimized composition: starch 10.25%, peptone 5.0%, yeast extract 5.18%, pH 7.3. Percent basis is unspecified. The preceding paragraph gives maximal-response ranges in g/l; they are not converted or substituted. Remaining medium components are not separately enumerated for confirmation.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+            "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+            "claim": "The validation paragraph distinguishes predicted activity 4.16 U/ml from realized activity 4.08 U/ml, and predicted biomass 0.82 from realized biomass 0.73. Confirmatory experiments were performed in triplicate. It lists the optimized composition as 10.25% starch, 5.0% peptone and 5.18% yeast extract at pH 7.3; the percentage convention is not specified. Its preceding paragraph gives starch and yeast-extract ranges in g/l. The abstract describes the 4.16 value as enhanced activity without this predicted-versus-realized distinction.",
+            "locator": "Results and discussion: Validation of the experimental data, par0115–par0120; Abstract; Materials and methods: Data validation, par0200; independently checked in supplied PMC7388185.1 PDF: PDF p. 3 section 2.7, lines 187–210; p. 4 section 3.10, lines 375–381; p. 1 abstract",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "The article identifies the selected biodigester-digestate isolate as Bacillus aryabhattai KIIT BE-1. Results also use KIIT-BE1. Its molecular analysis reports equal 99.64% pairwise similarity to B. aryabhattai B8W22(T) and B. megaterium IAM 13418(T), and separately acknowledges limitations of its phylogenetic analysis. The source organism label is retained without an independent taxonomic resolution.",
+          "locator": "Article title; Results and discussion: Microbiological and basic biochemical analyses and Molecular phylogeny analyses, paragraphs par0055–par0070; Materials and methods: Microbial isolation and identification; independently checked in supplied PMC7388185.1 PDF: PDF p. 1 title; p. 2 sections 2.1–2.2, lines 69–97; p. 3 section 3.1, lines 235–252",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "The validation paragraph distinguishes predicted activity 4.16 U/ml from realized activity 4.08 U/ml, and predicted biomass 0.82 from realized biomass 0.73. Confirmatory experiments were performed in triplicate. It lists the optimized composition as 10.25% starch, 5.0% peptone and 5.18% yeast extract at pH 7.3; the percentage convention is not specified. Its preceding paragraph gives starch and yeast-extract ranges in g/l. The abstract describes the 4.16 value as enhanced activity without this predicted-versus-realized distinction.",
+          "locator": "Results and discussion: Validation of the experimental data, par0115–par0120; Abstract; Materials and methods: Data validation, par0200; independently checked in supplied PMC7388185.1 PDF: PDF p. 3 section 2.7, lines 187–210; p. 4 section 3.10, lines 375–381; p. 1 abstract",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "The Results selects 37 °C, 150 rpm, neutral pH and 36 h for further studies, expressly including the scaled-up bioreactor. The specific scale-up Methods instead report 100 rpm and a medium pH of 7.3. No unique corrected agitation setting or exact endpoint sampling instant is inferred from these conflicting descriptions.",
+          "locator": "Results and discussion: Enzyme production vis-à-vis physical parameters, par0080; Materials and methods: Scaled-up study, par0205; independently checked in supplied PMC7388185.1 PDF: PDF p. 2 section 2.3, lines 105–113; p. 4 section 3.11, lines 383–395",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "Following standardization in shake flasks, the Results describe the actual controlled-bioreactor experiment, pH between 6.8 and 7.7, an initial DO reduction and reported maintenance at 80%, with biomass increased 1.14-fold and activity 1.21-fold. The Methods explicitly compare the activity increase with laboratory-shaker culture. These paragraphs do not provide absolute bioreactor activity or identify the exact observed or predicted flask literals used as the denominators.",
+          "locator": "Results and discussion: Scaled-up study, par0125; Materials and methods: Scaled-up study, par0205; Conclusion, par0210; independently checked in supplied PMC7388185.1 PDF: PDF p. 3 section 2.8, lines 212–232; p. 4 section 3.11, lines 383–395; p. 5 Conclusion, lines 397–415",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "controlled-bioreactor",
+      "name": "Controlled scale-up in Methods-described 7.5-l fermenter",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual batch cultivation in a BioFlo/Celligen 115 vessel, with explicit 7.5 l nominal and 3.0 l working volumes. Specific Methods give 100 rpm, 37 °C, 1.0 vvm and medium pH 7.3. Results describe pH 6.8–7.7 and an initial DO reduction followed by reported maintenance at 80%. Earlier Results also generalize 150 rpm and 36 h to scale-up, and the abstract instead labels the operation 5 l; these discrepancies remain unresolved. Reported increases of 1.21-fold activity and 1.14-fold biomass are retained as source context, without absolute endpoint reconstruction.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "7.5",
+            "qualifier": "REPORTED",
+            "value": 7.5,
+            "unit": "l",
+            "basis": "Explicit fermenter size in the specific scale-up Methods; the conflicting abstract 5-l label is not treated as another condition.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+                "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+                "claim": "The scale-up Methods identify a 7.5 l BioFlo/Celligen 115 bench-top fermenter with 3.0 l working volume, 100 rpm, 37 °C and 1.0 vvm. The medium is described as optimized basal medium with 10.25% starch, 5.0% peptone, 5.18% yeast extract and pH 7.3. The abstract instead calls the operation 5 l. These vessel descriptions are retained as a source discrepancy.",
+                "locator": "Materials and methods: Scaled-up study, par0205; Abstract final sentence; independently checked in supplied PMC7388185.1 PDF: PDF p. 4 section 3.11, lines 383–395; p. 1 abstract final cultivation sentence",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "3.0",
+            "qualifier": "REPORTED",
+            "value": 3.0,
+            "unit": "l",
+            "basis": "Explicit working volume in the specific scale-up Methods; not inferred from nominal volume or inoculum.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+                "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+                "claim": "The scale-up Methods identify a 7.5 l BioFlo/Celligen 115 bench-top fermenter with 3.0 l working volume, 100 rpm, 37 °C and 1.0 vvm. The medium is described as optimized basal medium with 10.25% starch, 5.0% peptone, 5.18% yeast extract and pH 7.3. The abstract instead calls the operation 5 l. These vessel descriptions are retained as a source discrepancy.",
+                "locator": "Materials and methods: Scaled-up study, par0205; Abstract final sentence; independently checked in supplied PMC7388185.1 PDF: PDF p. 4 section 3.11, lines 383–395; p. 1 abstract final cultivation sentence",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "The source calls this optimized basal medium and lists 10.25% starch, 5.0% peptone, 5.18% yeast extract and pH 7.3. The percentage convention and complete remaining salt formulation are not independently restated; no conversion or unreported recipe is supplied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+            "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+            "claim": "The scale-up Methods identify a 7.5 l BioFlo/Celligen 115 bench-top fermenter with 3.0 l working volume, 100 rpm, 37 °C and 1.0 vvm. The medium is described as optimized basal medium with 10.25% starch, 5.0% peptone, 5.18% yeast extract and pH 7.3. The abstract instead calls the operation 5 l. These vessel descriptions are retained as a source discrepancy.",
+            "locator": "Materials and methods: Scaled-up study, par0205; Abstract final sentence; independently checked in supplied PMC7388185.1 PDF: PDF p. 4 section 3.11, lines 383–395; p. 1 abstract final cultivation sentence",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+            "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+            "claim": "The validation paragraph distinguishes predicted activity 4.16 U/ml from realized activity 4.08 U/ml, and predicted biomass 0.82 from realized biomass 0.73. Confirmatory experiments were performed in triplicate. It lists the optimized composition as 10.25% starch, 5.0% peptone and 5.18% yeast extract at pH 7.3; the percentage convention is not specified. Its preceding paragraph gives starch and yeast-extract ranges in g/l. The abstract describes the 4.16 value as enhanced activity without this predicted-versus-realized distinction.",
+            "locator": "Results and discussion: Validation of the experimental data, par0115–par0120; Abstract; Materials and methods: Data validation, par0200; independently checked in supplied PMC7388185.1 PDF: PDF p. 3 section 2.7, lines 187–210; p. 4 section 3.10, lines 375–381; p. 1 abstract",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "The article identifies the selected biodigester-digestate isolate as Bacillus aryabhattai KIIT BE-1. Results also use KIIT-BE1. Its molecular analysis reports equal 99.64% pairwise similarity to B. aryabhattai B8W22(T) and B. megaterium IAM 13418(T), and separately acknowledges limitations of its phylogenetic analysis. The source organism label is retained without an independent taxonomic resolution.",
+          "locator": "Article title; Results and discussion: Microbiological and basic biochemical analyses and Molecular phylogeny analyses, paragraphs par0055–par0070; Materials and methods: Microbial isolation and identification; independently checked in supplied PMC7388185.1 PDF: PDF p. 1 title; p. 2 sections 2.1–2.2, lines 69–97; p. 3 section 3.1, lines 235–252",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "The scale-up Methods identify a 7.5 l BioFlo/Celligen 115 bench-top fermenter with 3.0 l working volume, 100 rpm, 37 °C and 1.0 vvm. The medium is described as optimized basal medium with 10.25% starch, 5.0% peptone, 5.18% yeast extract and pH 7.3. The abstract instead calls the operation 5 l. These vessel descriptions are retained as a source discrepancy.",
+          "locator": "Materials and methods: Scaled-up study, par0205; Abstract final sentence; independently checked in supplied PMC7388185.1 PDF: PDF p. 4 section 3.11, lines 383–395; p. 1 abstract final cultivation sentence",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "Following standardization in shake flasks, the Results describe the actual controlled-bioreactor experiment, pH between 6.8 and 7.7, an initial DO reduction and reported maintenance at 80%, with biomass increased 1.14-fold and activity 1.21-fold. The Methods explicitly compare the activity increase with laboratory-shaker culture. These paragraphs do not provide absolute bioreactor activity or identify the exact observed or predicted flask literals used as the denominators.",
+          "locator": "Results and discussion: Scaled-up study, par0125; Materials and methods: Scaled-up study, par0205; Conclusion, par0210; independently checked in supplied PMC7388185.1 PDF: PDF p. 3 section 2.8, lines 212–232; p. 4 section 3.11, lines 383–395; p. 5 Conclusion, lines 397–415",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "The Results selects 37 °C, 150 rpm, neutral pH and 36 h for further studies, expressly including the scaled-up bioreactor. The specific scale-up Methods instead report 100 rpm and a medium pH of 7.3. No unique corrected agitation setting or exact endpoint sampling instant is inferred from these conflicting descriptions.",
+          "locator": "Results and discussion: Enzyme production vis-à-vis physical parameters, par0080; Materials and methods: Scaled-up study, par0205; independently checked in supplied PMC7388185.1 PDF: PDF p. 2 section 2.3, lines 105–113; p. 4 section 3.11, lines 383–395",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "baseline-amylase-activity",
+      "condition_id": "baseline-flask",
+      "endpoint": "OTHER",
+      "name": "Amylase activity",
+      "quantity": {
+        "reported_value": "3.2",
+        "qualifier": "REPORTED",
+        "value": 3.2,
+        "unit": "U/ml",
+        "basis": "Amylase activity concentration reported per ml; one U produces 1 μmol glucose per minute in the starch/DNS assay at 50 °C and pH 7.0. This is not protein mass concentration or production per hour of cultivation. The baseline production protocol explicitly assays culture supernatant.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+            "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+            "claim": "The production method uses 50 ml medium in a 250 ml capacity Erlenmeyer, then adds 0.5 ml overnight culture. It describes 37 °C, 150 rpm and 144 h incubation with triplicate sample harvesting. The Results time-course maximum is 3.2 U/ml at 36 h; physical-parameter sampling is every 6 h.",
+            "locator": "Materials and methods: Enzyme production, par0160; Effect of critical physical parameters on enzyme production, par0165; Results: Enzyme production vis-à-vis physical parameters, par0075; independently checked in supplied PMC7388185.1 PDF: PDF p. 2 section 2.3, lines 99–104; p. 4 sections 3.5–3.6, lines 292–305",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+            "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+            "claim": "The enzyme-production protocol separates cells and assays the enzyme in the supernatant. The confirmation and scale-up paragraphs do not separately restate their processed sample fraction. The dinitrosalicylate assay detects reducing sugar at 545 nm after starch hydrolysis: 1% w/v starch in 100 mM phosphate buffer, pH 7.0, at 50 °C. One alpha-amylase unit is the enzyme amount producing 1 μmol glucose per minute. The production results use U/ml, an activity concentration rather than a protein-mass concentration or a cultivation-time production rate.",
+            "locator": "Materials and methods: Enzyme production, par0160; Enzyme assay, par0180; independently checked in supplied PMC7388185.1 PDF: PDF p. 4 sections 3.5 and 3.8, lines 292–301 and 331–338; the rendered assay unit at line 335 is μmol",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://ars.els-cdn.com/content/image/1-s2.0-S2215017X20304082-gr3_lrg.jpg",
+            "title": "Ojha et al. (2020), publisher baseline time-course image: Enzyme Activity / Biomass (OD600)",
+            "claim": "The separately supplied publisher time-course image shows capped error bars on the enzyme-activity series, including the 36-h point. The graphic does not define the error-bar statistic or provide a numerical interval for the 3.2 U/ml prose result. Its time axis includes 2- and 4-h points before the six-hour spacing, whereas the Methods describe six-hour sampling. The right-hand axis and open-circle series are labelled Biomass (OD600); that label applies to this plotted baseline series and does not assign a wavelength or unit to the separate 0.82/0.73 confirmation prose values. No plotted concentration, biomass value or uncertainty magnitude is digitized.",
+            "locator": "Publisher JPEG under article PII S2215017X20304082, filename gr3_lrg; enzyme-activity filled-square series at 36 h, early time-axis ticks, and Biomass (OD600) open-circle legend/right axis. Identified by format and descriptive series labels because figure numbering differs from the supplied article-in-press proof.",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Maximum explicitly at 36 h in Results; the production method describes a 144-h time course and physical-optimization sampling every 6 h. The separately published Enzyme Activity / Biomass (OD600) image includes 2- and 4-h points before the six-hour spacing and shows capped error bars at the 36-h activity point. The graphic leaves their statistic undefined, and no numerical uncertainty accompanies the 3.2 U/ml prose literal. The abstract uses the display precision 3.20 U/ml. No plotted value or interval is digitized."
+    },
+    {
+      "measurement_id": "confirmed-amylase-activity",
+      "condition_id": "optimized-flask-confirmation",
+      "endpoint": "OTHER",
+      "name": "Amylase activity",
+      "quantity": {
+        "reported_value": "4.08",
+        "qualifier": "REPORTED",
+        "value": 4.08,
+        "unit": "U/ml",
+        "basis": "Amylase activity concentration reported per ml; one U produces 1 μmol glucose per minute in the starch/DNS assay at 50 °C and pH 7.0. This is not protein mass concentration or production per hour of cultivation. This is the experimentally realized confirmation result; the confirmation paragraph does not independently restate its processed sample fraction.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+            "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+            "claim": "The validation paragraph distinguishes predicted activity 4.16 U/ml from realized activity 4.08 U/ml, and predicted biomass 0.82 from realized biomass 0.73. Confirmatory experiments were performed in triplicate. It lists the optimized composition as 10.25% starch, 5.0% peptone and 5.18% yeast extract at pH 7.3; the percentage convention is not specified. Its preceding paragraph gives starch and yeast-extract ranges in g/l. The abstract describes the 4.16 value as enhanced activity without this predicted-versus-realized distinction.",
+            "locator": "Results and discussion: Validation of the experimental data, par0115–par0120; Abstract; Materials and methods: Data validation, par0200; independently checked in supplied PMC7388185.1 PDF: PDF p. 3 section 2.7, lines 187–210; p. 4 section 3.10, lines 375–381; p. 1 abstract",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+            "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+            "claim": "The Results selects 37 °C, 150 rpm, neutral pH and 36 h for further studies, expressly including the scaled-up bioreactor. The specific scale-up Methods instead report 100 rpm and a medium pH of 7.3. No unique corrected agitation setting or exact endpoint sampling instant is inferred from these conflicting descriptions.",
+            "locator": "Results and discussion: Enzyme production vis-à-vis physical parameters, par0080; Materials and methods: Scaled-up study, par0205; independently checked in supplied PMC7388185.1 PDF: PDF p. 2 section 2.3, lines 105–113; p. 4 section 3.11, lines 383–395",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+            "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+            "claim": "The enzyme-production protocol separates cells and assays the enzyme in the supernatant. The confirmation and scale-up paragraphs do not separately restate their processed sample fraction. The dinitrosalicylate assay detects reducing sugar at 545 nm after starch hydrolysis: 1% w/v starch in 100 mM phosphate buffer, pH 7.0, at 50 °C. One alpha-amylase unit is the enzyme amount producing 1 μmol glucose per minute. The production results use U/ml, an activity concentration rather than a protein-mass concentration or a cultivation-time production rate.",
+            "locator": "Materials and methods: Enzyme production, par0160; Enzyme assay, par0180; independently checked in supplied PMC7388185.1 PDF: PDF p. 4 sections 3.5 and 3.8, lines 292–301 and 331–338; the rendered assay unit at line 335 is μmol",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Realized result of triplicate confirmatory experiments in the validation paragraph. The exact sampling instant is not independently stated beside this literal; the generic further-study recommendation is 36 h. No numerical uncertainty accompanies this prose literal."
+    },
+    {
+      "measurement_id": "predicted-amylase-activity",
+      "condition_id": "optimized-flask-confirmation",
+      "endpoint": "OTHER",
+      "name": "Amylase activity",
+      "quantity": {
+        "reported_value": "4.16",
+        "qualifier": "REPORTED",
+        "value": 4.16,
+        "unit": "U/ml",
+        "basis": "Amylase activity concentration reported per ml; one U produces 1 μmol glucose per minute in the starch/DNS assay at 50 °C and pH 7.0. This is not protein mass concentration or production per hour of cultivation. This quantity is a fitted response-surface prediction, not an observed assay result.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+            "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+            "claim": "The validation paragraph distinguishes predicted activity 4.16 U/ml from realized activity 4.08 U/ml, and predicted biomass 0.82 from realized biomass 0.73. Confirmatory experiments were performed in triplicate. It lists the optimized composition as 10.25% starch, 5.0% peptone and 5.18% yeast extract at pH 7.3; the percentage convention is not specified. Its preceding paragraph gives starch and yeast-extract ranges in g/l. The abstract describes the 4.16 value as enhanced activity without this predicted-versus-realized distinction.",
+            "locator": "Results and discussion: Validation of the experimental data, par0115–par0120; Abstract; Materials and methods: Data validation, par0200; independently checked in supplied PMC7388185.1 PDF: PDF p. 3 section 2.7, lines 187–210; p. 4 section 3.10, lines 375–381; p. 1 abstract",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+            "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+            "claim": "The enzyme-production protocol separates cells and assays the enzyme in the supernatant. The confirmation and scale-up paragraphs do not separately restate their processed sample fraction. The dinitrosalicylate assay detects reducing sugar at 545 nm after starch hydrolysis: 1% w/v starch in 100 mM phosphate buffer, pH 7.0, at 50 °C. One alpha-amylase unit is the enzyme amount producing 1 μmol glucose per minute. The production results use U/ml, an activity concentration rather than a protein-mass concentration or a cultivation-time production rate.",
+            "locator": "Materials and methods: Enzyme production, par0160; Enzyme assay, par0180; independently checked in supplied PMC7388185.1 PDF: PDF p. 4 sections 3.5 and 3.8, lines 292–301 and 331–338; the rendered assay unit at line 335 is μmol",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "MODEL_PREDICTED",
+      "sampling_context": "Response-surface prediction at the reported optimum, explicitly distinguished from the realized 4.08 U/ml in the validation paragraph. It is not an independently sampled culture result."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "baseline-to-confirmation-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "baseline-flask",
+        "optimized-flask-confirmation"
+      ],
+      "measurement_ids": [
+        "baseline-amylase-activity",
+        "confirmed-amylase-activity"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The same strain and activity-assay framework connect the production time course and optimized confirmation, but medium composition changes, confirmation volume and exact endpoint time are not independently restated, and the source relative-increase wording does not identify an unambiguous numerical reference. These are optimization context, not a matched scale-only comparison.",
+      "interpretation": "Retain observed 3.2 and 4.08 U/ml separately from the predicted 4.16 U/ml. The source also states a 1.39-fold optimization improvement; it is not recomputed, reconciled or treated as a scale-only effect. The bioreactor 1.21-fold statement is not assigned either flask literal as a numerical denominator.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "The production method uses 50 ml medium in a 250 ml capacity Erlenmeyer, then adds 0.5 ml overnight culture. It describes 37 °C, 150 rpm and 144 h incubation with triplicate sample harvesting. The Results time-course maximum is 3.2 U/ml at 36 h; physical-parameter sampling is every 6 h.",
+          "locator": "Materials and methods: Enzyme production, par0160; Effect of critical physical parameters on enzyme production, par0165; Results: Enzyme production vis-à-vis physical parameters, par0075; independently checked in supplied PMC7388185.1 PDF: PDF p. 2 section 2.3, lines 99–104; p. 4 sections 3.5–3.6, lines 292–305",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "The validation paragraph distinguishes predicted activity 4.16 U/ml from realized activity 4.08 U/ml, and predicted biomass 0.82 from realized biomass 0.73. Confirmatory experiments were performed in triplicate. It lists the optimized composition as 10.25% starch, 5.0% peptone and 5.18% yeast extract at pH 7.3; the percentage convention is not specified. Its preceding paragraph gives starch and yeast-extract ranges in g/l. The abstract describes the 4.16 value as enhanced activity without this predicted-versus-realized distinction.",
+          "locator": "Results and discussion: Validation of the experimental data, par0115–par0120; Abstract; Materials and methods: Data validation, par0200; independently checked in supplied PMC7388185.1 PDF: PDF p. 3 section 2.7, lines 187–210; p. 4 section 3.10, lines 375–381; p. 1 abstract",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "The enzyme-production protocol separates cells and assays the enzyme in the supernatant. The confirmation and scale-up paragraphs do not separately restate their processed sample fraction. The dinitrosalicylate assay detects reducing sugar at 545 nm after starch hydrolysis: 1% w/v starch in 100 mM phosphate buffer, pH 7.0, at 50 °C. One alpha-amylase unit is the enzyme amount producing 1 μmol glucose per minute. The production results use U/ml, an activity concentration rather than a protein-mass concentration or a cultivation-time production rate.",
+          "locator": "Materials and methods: Enzyme production, par0160; Enzyme assay, par0180; independently checked in supplied PMC7388185.1 PDF: PDF p. 4 sections 3.5 and 3.8, lines 292–301 and 331–338; the rendered assay unit at line 335 is μmol",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+          "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+          "claim": "Following standardization in shake flasks, the Results describe the actual controlled-bioreactor experiment, pH between 6.8 and 7.7, an initial DO reduction and reported maintenance at 80%, with biomass increased 1.14-fold and activity 1.21-fold. The Methods explicitly compare the activity increase with laboratory-shaker culture. These paragraphs do not provide absolute bioreactor activity or identify the exact observed or predicted flask literals used as the denominators.",
+          "locator": "Results and discussion: Scaled-up study, par0125; Materials and methods: Scaled-up study, par0205; Conclusion, par0210; independently checked in supplied PMC7388185.1 PDF: PDF p. 3 section 2.8, lines 212–232; p. 4 section 3.11, lines 383–395; p. 5 Conclusion, lines 397–415",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://ars.els-cdn.com/content/image/1-s2.0-S2215017X20304082-gr3_lrg.jpg",
+          "title": "Ojha et al. (2020), publisher baseline time-course image: Enzyme Activity / Biomass (OD600)",
+          "claim": "The separately supplied publisher time-course image shows capped error bars on the enzyme-activity series, including the 36-h point. The graphic does not define the error-bar statistic or provide a numerical interval for the 3.2 U/ml prose result. Its time axis includes 2- and 4-h points before the six-hour spacing, whereas the Methods describe six-hour sampling. The right-hand axis and open-circle series are labelled Biomass (OD600); that label applies to this plotted baseline series and does not assign a wavelength or unit to the separate 0.82/0.73 confirmation prose values. No plotted concentration, biomass value or uncertainty magnitude is digitized.",
+          "locator": "Publisher JPEG under article PII S2215017X20304082, filename gr3_lrg; enzyme-activity filled-square series at 36 h, early time-axis ticks, and Biomass (OD600) open-circle legend/right axis. Identified by format and descriptive series labels because figure numbering differs from the supplied article-in-press proof.",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The source reports Bacillus aryabhattai KIIT BE-1, but its 16S comparison gives the same 99.64% similarity to two named species and acknowledges phylogeny limitations. No independent species resolution, taxonomy mapping or strain-collection accession is assigned.",
+    "Methods identify a 7.5 l vessel and 3.0 l working volume, while the abstract calls the scale-up operation 5 l. The Methods volumes are retained in their explicit roles and the abstract discrepancy is not silently corrected or converted into a separate observed culture.",
+    "The specific scale-up Methods report 100 rpm, whereas the Results general recommendation explicitly includes scale-up at 150 rpm. The two statements remain unresolved; no unique corrected setting is invented.",
+    "The production protocol specifies 50 ml medium before 0.5 ml inoculum in a 250 ml flask. Neither their sum nor a working volume is calculated. Those baseline volumes are not independently restated for optimized confirmation and are not silently inherited by that condition.",
+    "The Results validation paragraph identifies 4.16 U/ml as predicted and 4.08 U/ml as realized. The abstract does not preserve that distinction. The model prediction is not an observed activity measurement or the reactor endpoint.",
+    "The source reports optimized ingredients as 10.25%, 5.0% and 5.18%, without specifying a mass/volume convention there. Its preceding optimization paragraph instead gives starch and yeast-extract ranges in g/l, while the basal medium is also given in g/l. No percentage-to-concentration conversion or correction is made.",
+    "The 1.21-fold activity and 1.14-fold biomass statements are comparisons with shake-flask culture in the scale-up narrative, but the inspected prose does not bind their numerical denominators to particular observed versus predicted flask values. They remain attributed context, with no back-calculated absolute reactor result or new ratio.",
+    "The source also claims a 1.39-fold optimization increase in passages containing 3.20, 4.16 and 4.08 U/ml contexts. The record does not recalculate or reconcile this relative statement or use it as a scale-only endpoint.",
+    "The baseline activity maximum is expressly at 36 h within a method describing a 144-h time course. Methods gives six-hour sampling, while the separately published baseline image also shows early 2- and 4-h points. Both source descriptions are retained. The generic recommendation uses 36 h for further studies, but the confirmation and reactor relative-result paragraphs do not separately timestamp those exact endpoint literals.",
+    "The source states triplicate confirmation and triplicate sampling. No numerical uncertainty accompanies the selected prose activity literals. The publisher baseline time-course image visibly includes capped error bars at the 36-h activity point, but its statistic and numerical interval are undefined. Biological versus technical replicate allocation and any uncertainty for the other selected results remain unestablished; no error-bar magnitude is inferred.",
+    "The baseline production protocol explicitly assays supernatant. The confirmation and scale-up paragraphs do not separately restate sample processing, so a run-specific processed fraction is not invented for those results.",
+    "The biomass method is optical, at sequentially stated 600 and 620 nm after dilution. The unlabelled prose values 0.82 predicted and 0.73 realized are not assigned dry mass, substrate-normalized yield, or a specific wavelength, and are retained only as attributed context. The separately published baseline image explicitly labels its plotted biomass series OD600; that series-specific label does not resolve the unlabelled confirmation prose values.",
+    "The Results describes an initial DO reduction and then maintenance at 80% throughout, without an independently stated calibration/reference basis in that paragraph. This is not a reported OTR or kLa, and a precise feedback-control trajectory is not reconstructed.",
+    "This record transcribes inspected main-text quantities. No plotted values are digitized or table-derived biomass units assigned. The public XML response and supplied five-page proof lack their cited figure/table objects. The separately available publisher baseline time-course image has now been visually inspected for sampling, visible error bars and the plotted OD600 label; other graphical uncertainty and table-derived details remain unreviewed. The proof and publisher graphic are distinguished by format and descriptive series labels because their figure numbering differs.",
+    "No verified PISCES resource, process-equivalence assertion, industrial-scale operation or techno-economic conclusion is added."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+      "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+      "claim": "The article identifies the selected biodigester-digestate isolate as Bacillus aryabhattai KIIT BE-1. Results also use KIIT-BE1. Its molecular analysis reports equal 99.64% pairwise similarity to B. aryabhattai B8W22(T) and B. megaterium IAM 13418(T), and separately acknowledges limitations of its phylogenetic analysis. The source organism label is retained without an independent taxonomic resolution.",
+      "locator": "Article title; Results and discussion: Microbiological and basic biochemical analyses and Molecular phylogeny analyses, paragraphs par0055–par0070; Materials and methods: Microbial isolation and identification; independently checked in supplied PMC7388185.1 PDF: PDF p. 1 title; p. 2 sections 2.1–2.2, lines 69–97; p. 3 section 3.1, lines 235–252",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+      "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+      "claim": "The production method uses 50 ml medium in a 250 ml capacity Erlenmeyer, then adds 0.5 ml overnight culture. It describes 37 °C, 150 rpm and 144 h incubation with triplicate sample harvesting. The Results time-course maximum is 3.2 U/ml at 36 h; physical-parameter sampling is every 6 h.",
+      "locator": "Materials and methods: Enzyme production, par0160; Effect of critical physical parameters on enzyme production, par0165; Results: Enzyme production vis-à-vis physical parameters, par0075; independently checked in supplied PMC7388185.1 PDF: PDF p. 2 section 2.3, lines 99–104; p. 4 sections 3.5–3.6, lines 292–305",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+      "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+      "claim": "The validation paragraph distinguishes predicted activity 4.16 U/ml from realized activity 4.08 U/ml, and predicted biomass 0.82 from realized biomass 0.73. Confirmatory experiments were performed in triplicate. It lists the optimized composition as 10.25% starch, 5.0% peptone and 5.18% yeast extract at pH 7.3; the percentage convention is not specified. Its preceding paragraph gives starch and yeast-extract ranges in g/l. The abstract describes the 4.16 value as enhanced activity without this predicted-versus-realized distinction.",
+      "locator": "Results and discussion: Validation of the experimental data, par0115–par0120; Abstract; Materials and methods: Data validation, par0200; independently checked in supplied PMC7388185.1 PDF: PDF p. 3 section 2.7, lines 187–210; p. 4 section 3.10, lines 375–381; p. 1 abstract",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+      "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+      "claim": "The Results selects 37 °C, 150 rpm, neutral pH and 36 h for further studies, expressly including the scaled-up bioreactor. The specific scale-up Methods instead report 100 rpm and a medium pH of 7.3. No unique corrected agitation setting or exact endpoint sampling instant is inferred from these conflicting descriptions.",
+      "locator": "Results and discussion: Enzyme production vis-à-vis physical parameters, par0080; Materials and methods: Scaled-up study, par0205; independently checked in supplied PMC7388185.1 PDF: PDF p. 2 section 2.3, lines 105–113; p. 4 section 3.11, lines 383–395",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+      "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+      "claim": "The scale-up Methods identify a 7.5 l BioFlo/Celligen 115 bench-top fermenter with 3.0 l working volume, 100 rpm, 37 °C and 1.0 vvm. The medium is described as optimized basal medium with 10.25% starch, 5.0% peptone, 5.18% yeast extract and pH 7.3. The abstract instead calls the operation 5 l. These vessel descriptions are retained as a source discrepancy.",
+      "locator": "Materials and methods: Scaled-up study, par0205; Abstract final sentence; independently checked in supplied PMC7388185.1 PDF: PDF p. 4 section 3.11, lines 383–395; p. 1 abstract final cultivation sentence",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+      "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+      "claim": "Following standardization in shake flasks, the Results describe the actual controlled-bioreactor experiment, pH between 6.8 and 7.7, an initial DO reduction and reported maintenance at 80%, with biomass increased 1.14-fold and activity 1.21-fold. The Methods explicitly compare the activity increase with laboratory-shaker culture. These paragraphs do not provide absolute bioreactor activity or identify the exact observed or predicted flask literals used as the denominators.",
+      "locator": "Results and discussion: Scaled-up study, par0125; Materials and methods: Scaled-up study, par0205; Conclusion, par0210; independently checked in supplied PMC7388185.1 PDF: PDF p. 3 section 2.8, lines 212–232; p. 4 section 3.11, lines 383–395; p. 5 Conclusion, lines 397–415",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+      "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+      "claim": "The enzyme-production protocol separates cells and assays the enzyme in the supernatant. The confirmation and scale-up paragraphs do not separately restate their processed sample fraction. The dinitrosalicylate assay detects reducing sugar at 545 nm after starch hydrolysis: 1% w/v starch in 100 mM phosphate buffer, pH 7.0, at 50 °C. One alpha-amylase unit is the enzyme amount producing 1 μmol glucose per minute. The production results use U/ml, an activity concentration rather than a protein-mass concentration or a cultivation-time production rate.",
+      "locator": "Materials and methods: Enzyme production, par0160; Enzyme assay, par0180; independently checked in supplied PMC7388185.1 PDF: PDF p. 4 sections 3.5 and 3.8, lines 292–301 and 331–338; the rendered assay unit at line 335 is μmol",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+      "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+      "claim": "The biomass method dilutes fermented broth five times and measures absorbance sequentially at 600 and 620 nm with cell-free medium as blank. The prose validation values 0.82 and 0.73 are not accompanied there by a unit or a mass-calibration equation. The record does not assign dry mass, g/g yield or one optical-density wavelength to those literals.",
+      "locator": "Materials and methods: Biomass determination, par0155; Results and discussion: Validation of the experimental data, par0120; independently checked in supplied PMC7388185.1 PDF: PDF p. 4 section 3.4, lines 286–290; p. 3 section 2.7, lines 198–205",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.btre.2020.e00506",
+      "title": "Ojha et al. (2020). Response surface methodology based optimization and scale-up production of amylase from a novel bacterial strain, Bacillus aryabhattai KIIT BE-1",
+      "claim": "The primary XML copyright states © 2020 The Authors and its licence paragraph identifies CC BY 4.0. Anonymous publisher metadata independently marks the article fully open access and links the same licence.",
+      "locator": "Primary XML front/article-meta/permissions; publisher article metadata openaccessUserLicense, https://creativecommons.org/licenses/by/4.0/; independently checked in supplied PMC7388185.1 PDF: PDF p. 1 abstract licence statement and footer, CC BY 4.0 link",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7388185.1/PMC7388185.1.pdf",
+      "title": "Ojha et al. (2020), supplied PMC7388185.1 five-page article-in-press PDF",
+      "claim": "All five supplied PDF pages were read and visually inspected. The PDF carries the article title, DOI and CC BY 4.0 notice, and confirms the retained prose quantities and condition descriptions. It displays article-in-press headers and refers to numbered figures and tables without including their objects in these five pages. This source-version coverage does not establish graphical uncertainty, table-derived values, an absolute bioreactor activity, or the numerical denominator of the relative scale-up claims. SHA256 of the PDF read in memory: cfa03bd5b84ac622395edfb9c059b4ad88fb7cfd8e97cc22876f776e992f4a0a; provider MD5: 0d56d45380dca5d19f1a65bf087687e1.",
+      "locator": "Supplied PDF pages 1–5; p. 1 DOI and licence footer; p. 3 sections 2.7–2.8; p. 4 sections 3.4–3.11. Public metadata: https://pmc-oa-opendata.s3.amazonaws.com/PMC7388185.1/PMC7388185.1.json",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://ars.els-cdn.com/content/image/1-s2.0-S2215017X20304082-gr3_lrg.jpg",
+      "title": "Ojha et al. (2020), publisher baseline time-course image: Enzyme Activity / Biomass (OD600)",
+      "claim": "The separately supplied publisher time-course image shows capped error bars on the enzyme-activity series, including the 36-h point. The graphic does not define the error-bar statistic or provide a numerical interval for the 3.2 U/ml prose result. Its time axis includes 2- and 4-h points before the six-hour spacing, whereas the Methods describe six-hour sampling. The right-hand axis and open-circle series are labelled Biomass (OD600); that label applies to this plotted baseline series and does not assign a wavelength or unit to the separate 0.82/0.73 confirmation prose values. No plotted concentration, biomass value or uncertainty magnitude is digitized.",
+      "locator": "Publisher JPEG under article PII S2215017X20304082, filename gr3_lrg; enzyme-activity filled-square series at 36 h, early time-axis ticks, and Biomass (OD600) open-circle legend/right axis. Identified by format and descriptive series labels because figure numbering differs from the supplied article-in-press proof.",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "optimized-flask-confirmation",
+      "reason": "The source identifies the standardized small-scale work as shake-flask cultivation, but the confirmation paragraph does not independently restate vessel, medium, inoculum or working volumes. Baseline protocol volumes are not silently inherited."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "controlled-bioreactor",
+      "reason": "The abstract 5-l label conflicts with the specific Methods 7.5-l nominal vessel and 3.0-l working volume. No additional 5-l culture is inferred."
+    },
+    {
+      "scope": "media",
+      "reason": "Optimized percentages are not supplied with an explicit convention and differ in unit basis from nearby g/l ranges. The complete remaining optimized salt recipe is not separately enumerated in the scale-up paragraph."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "controlled-bioreactor",
+      "reason": "Only source-relative 1.21-fold activity and 1.14-fold biomass statements were found in the inspected scale-up prose. Their exact numerical reference is not identified, so no absolute or numerically bound relative measurement is entered."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Exact confirmation and scale-up result timestamps, numerical uncertainty for the selected prose activities, the reactor fold-change denominators and the unit basis of the 0.82/0.73 biomass prose values are not established in the inspected prose. The separately published baseline time-course image shows capped error bars at the 36-h enzyme-activity point without defining their statistic or numerical interval, and includes 2- and 4-h points before the six-hour spacing described in Methods. Its OD600 label belongs to the plotted baseline biomass series only. The supplied public XML and complete five-page PMC7388185.1 article-in-press PDF omit their cited figure/table objects; other graphical and table-derived details remain unreviewed, without a publication-wide absence claim."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The activity observations reflect medium optimization, while reactor absolute outcomes and exact fold-change references are not established. Conflicting agitation and volume statements further limit a matched scale-transfer interpretation."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified external PISCES resource match was established for this study."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T09:57:01Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Add KIIT BE-1 amylase cultivation scale context",
+      "history_file": "history/records/bacillus-aryabhattai-kiit-be-1-amylase-scale-context/2026-12-13T095701Z-codex-discover-yeast-fungal-725871.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T10:15:16Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Qualify KIIT baseline sampling and uncertainty from the publisher image",
+      "history_file": "history/records/bacillus-aryabhattai-kiit-be-1-amylase-scale-context/2026-12-13T101516Z-codex-researcher-6e6874.yaml"
+    }
+  ]
+}

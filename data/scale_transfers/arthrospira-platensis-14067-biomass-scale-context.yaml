@@ -1,0 +1,561 @@
+{
+  "id": "ScaleupMech:arthrospira-platensis-14067-biomass-scale-context",
+  "name": "Arthrospira platensis 14067 laboratory and greenhouse biomass scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Observed cultivation of the reported Paracas strain 14067 in laboratory 2 L batch photobioreactors and a greenhouse 1000 L fed-batch photobioreactor. The laboratory maximum specific growth rate and the greenhouse mean and maximum biomass productivities have distinct endpoint and time bases, so no quantitative cross-scale comparison is created.",
+  "organism": {
+    "reported_name": "Arthrospira platensis",
+    "strain_label": "14067",
+    "strain_identifier": "14067",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/fermentation3040059",
+        "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+        "claim": "The experimental organism is reported as Arthrospira platensis from Paracas, Peru, strain no. 14067 from Limnologie, Rennes, France. The Lonar, India strain no. 14039 is mentioned only as an earlier selection comparator, with the comparative growth data not shown. No independently verified catalogue or taxonomy mapping is added.",
+        "locator": "PDF page 3, Section 2.1, Strain, first paragraph",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Experimental cultivation contexts for the same source-reported Paracas strain. The selected measurements describe the laboratory light-intensity series and one greenhouse cultivation; the separate media, inoculum-density and iron screens, and the techno-economic model, are outside this record.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/fermentation3040059",
+        "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+        "claim": "The experimental organism is reported as Arthrospira platensis from Paracas, Peru, strain no. 14067 from Limnologie, Rennes, France. The Lonar, India strain no. 14039 is mentioned only as an earlier selection comparator, with the comparative growth data not shown. No independently verified catalogue or taxonomy mapping is added.",
+        "locator": "PDF page 3, Section 2.1, Strain, first paragraph",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/fermentation3040059",
+        "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+        "claim": "The source investigates indoor 2 L batch cultivation and a greenhouse 1000 L fed-batch run of the same reported strain. The selected laboratory endpoint is a specific growth rate, whereas the selected greenhouse endpoints are volumetric and areal biomass productivities over defined day intervals. These distinct endpoints, operating modes and exposures do not establish a matched cross-scale performance comparison or isolate volume as a causal factor. Figures 8 and 9 explicitly report no replicate or replicates, respectively.",
+        "locator": "PDF pages 3–4, Sections 2.2 and 2.3; PDF pages 10–11, Sections 3.5 and 3.6 and Figures 8 and 9 captions",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/fermentation3040059",
+        "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+        "claim": "The modified Zarrouk, Hiri and Jourdan media were screened, and Section 3.1 states that modified Zarrouk’s medium was selected for the cultivation experiments. Table 1 gives the study formulations. Sections 3.3 and 3.4 investigate separate dilution and iron-source treatments; Sections 2.2, 3.5 and 3.6 do not explicitly assign a particular dilution or iron treatment to each selected light-series or greenhouse run. The study selection is retained without reconstructing those run-specific recipes.",
+        "locator": "PDF pages 3–4, Section 2.1, Table 1 and Section 3.1, Culture Media Comparison; PDF pages 6–10, Sections 3.3 and 3.4; PDF pages 10–11, Sections 3.5 and 3.6",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "lab-light-series",
+      "name": "Laboratory 2 L batch photobioreactor light-intensity series",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Laboratory series at five reported PPFD levels, retaining the specific growth rate at the highest tested level, 430 µmol/m²/s. Temperature and agitation were controlled at 32 °C and 50 RPM; the rate calculation’s culture-time interval is unresolved.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2,
+            "unit": "L",
+            "basis": "Source reactor-size designation. Nominal capacity, actual working fill, initial medium, inoculum and final broth are not separately established; no volume ratio or fill is calculated.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation3040059",
+                "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+                "claim": "Section 2.2 describes laboratory 2 L photobioreactors and a 1000 L tubular Camargue photobioreactor in a greenhouse. These are reactor-size designations; the article does not separately identify nominal vessel capacity and measured working fill for the selected cultures. Initial medium, inoculum and final broth volumes are not resolved by those labels.",
+                "locator": "PDF page 3, Section 2.2, Culture Conditions, second and third paragraphs; PDF page 10, Sections 3.5 and 3.6",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Modified Zarrouk’s medium was selected for cultivation experiments in the study; the dilution and iron formulation of this specific light-intensity series are not explicitly assigned.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "The modified Zarrouk, Hiri and Jourdan media were screened, and Section 3.1 states that modified Zarrouk’s medium was selected for the cultivation experiments. Table 1 gives the study formulations. Sections 3.3 and 3.4 investigate separate dilution and iron-source treatments; Sections 2.2, 3.5 and 3.6 do not explicitly assign a particular dilution or iron treatment to each selected light-series or greenhouse run. The study selection is retained without reconstructing those run-specific recipes.",
+            "locator": "PDF pages 3–4, Section 2.1, Table 1 and Section 3.1, Culture Media Comparison; PDF pages 6–10, Sections 3.3 and 3.4; PDF pages 10–11, Sections 3.5 and 3.6",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation3040059",
+          "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+          "claim": "Section 2.2 describes laboratory 2 L photobioreactors and a 1000 L tubular Camargue photobioreactor in a greenhouse. These are reactor-size designations; the article does not separately identify nominal vessel capacity and measured working fill for the selected cultures. Initial medium, inoculum and final broth volumes are not resolved by those labels.",
+          "locator": "PDF page 3, Section 2.2, Culture Conditions, second and third paragraphs; PDF page 10, Sections 3.5 and 3.6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation3040059",
+          "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+          "claim": "The light-intensity experiments used 2 L photobioreactors at controlled 32 °C and 50 RPM with white LEDs. Section 3.5 identifies batch operation and five tested PPFD levels from 85 to 430 µmol/m²/s. The Section 2.2 PPFD values are volumetric averages measured over the reactor filled with ultrapure water, rather than measurements of light exposure within the growing biomass. The separate incubation-shaker settings are not assigned to this photobioreactor series.",
+          "locator": "PDF page 3, Section 2.2, second paragraph; PDF page 10, Section 3.5, Effect of Light Intensity on Spirulina Growth, sole paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation3040059",
+          "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+          "claim": "The abstract reports the maximum specific growth rate in the selected light-intensity series as 0.12/day at 430 µmol/m²/s and explicitly describes the growth rates as calculated. Section 3.5 and Figure 8 bind this series to the 2 L batch photobioreactors. Figure 8 plots growth rate against PPFD and its caption specifies no replicate. The exact rate-calculation formula, culture-time window and OD-versus-dry-weight input for this specific rate are not supplied.",
+          "locator": "PDF page 1, Abstract, light-intensity sentences; PDF page 10, Section 3.5 and actual Figure 8, axes and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation3040059",
+          "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+          "claim": "Actual Figure 8 plots specific growth rate against PPFD, with the 85 µmol/m²/s point excluded from the displayed correlation. The retained 0.12/day is the abstract literal, not a digitized point or a value calculated from the fitted line. The abstract says photoinhibition was not observed at 430 µmol/m²/s, whereas Section 3.5 interprets the curve bending near 400 µmol/m²/s as reaching photoinhibition. These statements are not resolved into an extrapolated light optimum.",
+          "locator": "PDF page 1, Abstract; PDF page 10, Section 3.5, final sentence, and actual Figure 8 with caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation3040059",
+          "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+          "claim": "Dry weight was determined from 10 mL analytical culture samples collected on pre-weighed 0.7 µm filters, rinsed with ultrapure water and dried at 80 °C overnight. Optical density was measured at 880 nm. Section 2.3 defines productivities and nutrient-consumption rates using the change in dry weight or nutrient concentration divided by the elapsed time. The 10 mL assay aliquot is not an additional cultivation volume. The precise averaging of the greenhouse interval rates and the treatment of repeated harvests in those summaries are not specified.",
+          "locator": "PDF page 4, Section 2.3, Growth Data, all three paragraphs and rate equation; PDF pages 10–11, Section 3.6",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "greenhouse-pilot",
+      "name": "Greenhouse 1000 L Camargue fed-batch cultivation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The source-labelled 40-day greenhouse run, also dated 11 March to 15 April 2015, with harvesting and medium supplementation on days 12, 21 and 27. Mean productivities over days 5–40 and maximum productivities over days 10–11 are separate summaries of this single reported cultivation.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "1000",
+            "qualifier": "REPORTED",
+            "value": 1000,
+            "unit": "L",
+            "basis": "Source reactor-size designation. Nominal capacity, actual working fill, initial medium, inoculum and final broth are not separately established; no volume ratio or fill is calculated.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation3040059",
+                "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+                "claim": "Section 2.2 describes laboratory 2 L photobioreactors and a 1000 L tubular Camargue photobioreactor in a greenhouse. These are reactor-size designations; the article does not separately identify nominal vessel capacity and measured working fill for the selected cultures. Initial medium, inoculum and final broth volumes are not resolved by those labels.",
+                "locator": "PDF page 3, Section 2.2, Culture Conditions, second and third paragraphs; PDF page 10, Sections 3.5 and 3.6",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "The study selected modified Zarrouk’s medium for cultivation experiments. The greenhouse run included medium supplementation, but its exact starting dilution, iron formulation and supplement composition and amounts are not assigned by the source.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "The modified Zarrouk, Hiri and Jourdan media were screened, and Section 3.1 states that modified Zarrouk’s medium was selected for the cultivation experiments. Table 1 gives the study formulations. Sections 3.3 and 3.4 investigate separate dilution and iron-source treatments; Sections 2.2, 3.5 and 3.6 do not explicitly assign a particular dilution or iron treatment to each selected light-series or greenhouse run. The study selection is retained without reconstructing those run-specific recipes.",
+            "locator": "PDF pages 3–4, Section 2.1, Table 1 and Section 3.1, Culture Media Comparison; PDF pages 6–10, Sections 3.3 and 3.4; PDF pages 10–11, Sections 3.5 and 3.6",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "The greenhouse experiment used the 1000 L tubular Camargue photobioreactor in fed-batch mode, with harvesting and medium supplementation on days 12, 21 and 27. Section 3.6 calls it a 40-day run and also gives dates 11 March 2015 to 15 April 2015. The printed duration, calendar dates and source day indices are retained independently; no calendar-based replacement is calculated. Feed and harvest amounts and resulting liquid volumes are not provided.",
+            "locator": "PDF page 10, Section 3.6, Spirulina Cultivation Run in a 1000 L Camargue PBR, opening paragraph continuing onto page 11",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation3040059",
+          "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+          "claim": "Section 2.2 describes laboratory 2 L photobioreactors and a 1000 L tubular Camargue photobioreactor in a greenhouse. These are reactor-size designations; the article does not separately identify nominal vessel capacity and measured working fill for the selected cultures. Initial medium, inoculum and final broth volumes are not resolved by those labels.",
+          "locator": "PDF page 3, Section 2.2, Culture Conditions, second and third paragraphs; PDF page 10, Sections 3.5 and 3.6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation3040059",
+          "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+          "claim": "The greenhouse experiment used the 1000 L tubular Camargue photobioreactor in fed-batch mode, with harvesting and medium supplementation on days 12, 21 and 27. Section 3.6 calls it a 40-day run and also gives dates 11 March 2015 to 15 April 2015. The printed duration, calendar dates and source day indices are retained independently; no calendar-based replacement is calculated. Feed and harvest amounts and resulting liquid volumes are not provided.",
+          "locator": "PDF page 10, Section 3.6, Spirulina Cultivation Run in a 1000 L Camargue PBR, opening paragraph continuing onto page 11",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation3040059",
+          "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+          "claim": "Section 3.6 reports daily average greenhouse temperatures of 19.7–27.6 °C, with separate diurnal and nocturnal ranges. Actual Figure 9 plots daily average PPFD measured inside the greenhouse on the left axis and culture dry weight on the right axis against time since inoculation. The caption states no replicates. These variable greenhouse exposures are distinct from the controlled indoor laboratory conditions; graph values and uncertainty intervals are not digitized.",
+          "locator": "PDF page 11, Section 3.6, temperature paragraph and actual Figure 9, both ordinate labels, time axis, legend and caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation3040059",
+          "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+          "claim": "Section 3.6 reports average volumetric and areal productivities of 55 mg/L/day and 6.19 g/m²/day from day 5 to day 40. These are the authors’ productivity summaries for the observed greenhouse culture, with the source calculation method described in Section 2.3. They are not final biomass concentrations, independent replicate means or quantities recalculated from Figure 9.",
+          "locator": "PDF page 11, Section 3.6, final paragraph after Figure 9, final clause; PDF page 4, Section 2.3, rate equation",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation3040059",
+          "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+          "claim": "The same paragraph reports maximum volumetric and areal productivities of 520 mg/L/day and 58.4 g/m²/day between day 10 and day 11. These maxima concern that interval, rather than the whole-run mean, and remain separate from the day 5–40 averages. No maximum is estimated from the graphic.",
+          "locator": "PDF page 11, Section 3.6, final paragraph after Figure 9, maximum clause; PDF page 4, Section 2.3, rate equation",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation3040059",
+          "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+          "claim": "Dry weight was determined from 10 mL analytical culture samples collected on pre-weighed 0.7 µm filters, rinsed with ultrapure water and dried at 80 °C overnight. Optical density was measured at 880 nm. Section 2.3 defines productivities and nutrient-consumption rates using the change in dry weight or nutrient concentration divided by the elapsed time. The 10 mL assay aliquot is not an additional cultivation volume. The precise averaging of the greenhouse interval rates and the treatment of repeated harvests in those summaries are not specified.",
+          "locator": "PDF page 4, Section 2.3, Growth Data, all three paragraphs and rate equation; PDF pages 10–11, Section 3.6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation3040059",
+          "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+          "claim": "The areal-productivity unit is reported as g/m²/day. Section 2.2 gives the reactor specific area as 8.84 m²/m³, and Section 3.6 locates it in a 60 m² greenhouse, but the article does not explicitly identify which area supplies the denominator of the retained areal productivities. Neither figure is adopted as that denominator, and no area or conversion between areal and volumetric productivity is calculated.",
+          "locator": "PDF page 3, Section 2.2, final sentence; PDF page 10, Section 3.6, opening paragraph; PDF page 11, Section 3.6, final paragraph",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "lab-max-specific-growth-rate",
+      "condition_id": "lab-light-series",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Specific growth rate",
+      "quantity": {
+        "reported_value": "0.12",
+        "qualifier": "REPORTED",
+        "value": 0.12,
+        "unit": "/day",
+        "basis": "Source-calculated specific growth rate at 430 µmol/m²/s, the maximum in the selected five-level light-intensity series. The exact formula, calculation window and OD-versus-dry-weight input are not supplied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "The abstract reports the maximum specific growth rate in the selected light-intensity series as 0.12/day at 430 µmol/m²/s and explicitly describes the growth rates as calculated. Section 3.5 and Figure 8 bind this series to the 2 L batch photobioreactors. Figure 8 plots growth rate against PPFD and its caption specifies no replicate. The exact rate-calculation formula, culture-time window and OD-versus-dry-weight input for this specific rate are not supplied.",
+            "locator": "PDF page 1, Abstract, light-intensity sentences; PDF page 10, Section 3.5 and actual Figure 8, axes and caption",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "The light-intensity experiments used 2 L photobioreactors at controlled 32 °C and 50 RPM with white LEDs. Section 3.5 identifies batch operation and five tested PPFD levels from 85 to 430 µmol/m²/s. The Section 2.2 PPFD values are volumetric averages measured over the reactor filled with ultrapure water, rather than measurements of light exposure within the growing biomass. The separate incubation-shaker settings are not assigned to this photobioreactor series.",
+            "locator": "PDF page 3, Section 2.2, second paragraph; PDF page 10, Section 3.5, Effect of Light Intensity on Spirulina Growth, sole paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "Actual Figure 8 plots specific growth rate against PPFD, with the 85 µmol/m²/s point excluded from the displayed correlation. The retained 0.12/day is the abstract literal, not a digitized point or a value calculated from the fitted line. The abstract says photoinhibition was not observed at 430 µmol/m²/s, whereas Section 3.5 interprets the curve bending near 400 µmol/m²/s as reaching photoinhibition. These statements are not resolved into an extrapolated light optimum.",
+            "locator": "PDF page 1, Abstract; PDF page 10, Section 3.5, final sentence, and actual Figure 8 with caption",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Laboratory 2 L batch light-intensity series; the 430 µmol/m²/s condition. Figure 8 specifies no replicate. No culture age or rate-fitting interval is inferred."
+    },
+    {
+      "measurement_id": "pilot-mean-volumetric-productivity",
+      "condition_id": "greenhouse-pilot",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Biomass volumetric productivity",
+      "quantity": {
+        "reported_value": "55",
+        "qualifier": "REPORTED",
+        "value": 55,
+        "unit": "mg/L/day",
+        "basis": "Source-reported average dry-biomass volumetric productivity from day 5 to day 40. The denominator is culture volume and time as reported; the working fill and harvest-accounting or averaging procedure are unresolved.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "Section 3.6 reports average volumetric and areal productivities of 55 mg/L/day and 6.19 g/m²/day from day 5 to day 40. These are the authors’ productivity summaries for the observed greenhouse culture, with the source calculation method described in Section 2.3. They are not final biomass concentrations, independent replicate means or quantities recalculated from Figure 9.",
+            "locator": "PDF page 11, Section 3.6, final paragraph after Figure 9, final clause; PDF page 4, Section 2.3, rate equation",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "Dry weight was determined from 10 mL analytical culture samples collected on pre-weighed 0.7 µm filters, rinsed with ultrapure water and dried at 80 °C overnight. Optical density was measured at 880 nm. Section 2.3 defines productivities and nutrient-consumption rates using the change in dry weight or nutrient concentration divided by the elapsed time. The 10 mL assay aliquot is not an additional cultivation volume. The precise averaging of the greenhouse interval rates and the treatment of repeated harvests in those summaries are not specified.",
+            "locator": "PDF page 4, Section 2.3, Growth Data, all three paragraphs and rate equation; PDF pages 10–11, Section 3.6",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "The greenhouse experiment used the 1000 L tubular Camargue photobioreactor in fed-batch mode, with harvesting and medium supplementation on days 12, 21 and 27. Section 3.6 calls it a 40-day run and also gives dates 11 March 2015 to 15 April 2015. The printed duration, calendar dates and source day indices are retained independently; no calendar-based replacement is calculated. Feed and harvest amounts and resulting liquid volumes are not provided.",
+            "locator": "PDF page 10, Section 3.6, Spirulina Cultivation Run in a 1000 L Camargue PBR, opening paragraph continuing onto page 11",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Greenhouse cultivation, source day interval 5–40. This is a within-run time-interval summary; Figure 9 states no replicates."
+    },
+    {
+      "measurement_id": "pilot-mean-areal-productivity",
+      "condition_id": "greenhouse-pilot",
+      "endpoint": "OTHER",
+      "name": "Biomass areal productivity",
+      "quantity": {
+        "reported_value": "6.19",
+        "qualifier": "REPORTED",
+        "value": 6.19,
+        "unit": "g/m²/day",
+        "basis": "Source-reported average dry-biomass areal productivity from day 5 to day 40. The precise area denominator is not defined; neither greenhouse floor area nor reactor specific area is substituted.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "Section 3.6 reports average volumetric and areal productivities of 55 mg/L/day and 6.19 g/m²/day from day 5 to day 40. These are the authors’ productivity summaries for the observed greenhouse culture, with the source calculation method described in Section 2.3. They are not final biomass concentrations, independent replicate means or quantities recalculated from Figure 9.",
+            "locator": "PDF page 11, Section 3.6, final paragraph after Figure 9, final clause; PDF page 4, Section 2.3, rate equation",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "The areal-productivity unit is reported as g/m²/day. Section 2.2 gives the reactor specific area as 8.84 m²/m³, and Section 3.6 locates it in a 60 m² greenhouse, but the article does not explicitly identify which area supplies the denominator of the retained areal productivities. Neither figure is adopted as that denominator, and no area or conversion between areal and volumetric productivity is calculated.",
+            "locator": "PDF page 3, Section 2.2, final sentence; PDF page 10, Section 3.6, opening paragraph; PDF page 11, Section 3.6, final paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "Dry weight was determined from 10 mL analytical culture samples collected on pre-weighed 0.7 µm filters, rinsed with ultrapure water and dried at 80 °C overnight. Optical density was measured at 880 nm. Section 2.3 defines productivities and nutrient-consumption rates using the change in dry weight or nutrient concentration divided by the elapsed time. The 10 mL assay aliquot is not an additional cultivation volume. The precise averaging of the greenhouse interval rates and the treatment of repeated harvests in those summaries are not specified.",
+            "locator": "PDF page 4, Section 2.3, Growth Data, all three paragraphs and rate equation; PDF pages 10–11, Section 3.6",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Greenhouse cultivation, source day interval 5–40. This is a within-run time-interval summary; Figure 9 states no replicates."
+    },
+    {
+      "measurement_id": "pilot-max-volumetric-productivity",
+      "condition_id": "greenhouse-pilot",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Biomass volumetric productivity",
+      "quantity": {
+        "reported_value": "520",
+        "qualifier": "REPORTED",
+        "value": 520,
+        "unit": "mg/L/day",
+        "basis": "Source-reported maximum dry-biomass volumetric productivity between day 10 and day 11. It is an interval rate, not a whole-run mean, final titer or instantaneous rate inferred from Figure 9.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "The same paragraph reports maximum volumetric and areal productivities of 520 mg/L/day and 58.4 g/m²/day between day 10 and day 11. These maxima concern that interval, rather than the whole-run mean, and remain separate from the day 5–40 averages. No maximum is estimated from the graphic.",
+            "locator": "PDF page 11, Section 3.6, final paragraph after Figure 9, maximum clause; PDF page 4, Section 2.3, rate equation",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "Dry weight was determined from 10 mL analytical culture samples collected on pre-weighed 0.7 µm filters, rinsed with ultrapure water and dried at 80 °C overnight. Optical density was measured at 880 nm. Section 2.3 defines productivities and nutrient-consumption rates using the change in dry weight or nutrient concentration divided by the elapsed time. The 10 mL assay aliquot is not an additional cultivation volume. The precise averaging of the greenhouse interval rates and the treatment of repeated harvests in those summaries are not specified.",
+            "locator": "PDF page 4, Section 2.3, Growth Data, all three paragraphs and rate equation; PDF pages 10–11, Section 3.6",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "The greenhouse experiment used the 1000 L tubular Camargue photobioreactor in fed-batch mode, with harvesting and medium supplementation on days 12, 21 and 27. Section 3.6 calls it a 40-day run and also gives dates 11 March 2015 to 15 April 2015. The printed duration, calendar dates and source day indices are retained independently; no calendar-based replacement is calculated. Feed and harvest amounts and resulting liquid volumes are not provided.",
+            "locator": "PDF page 10, Section 3.6, Spirulina Cultivation Run in a 1000 L Camargue PBR, opening paragraph continuing onto page 11",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Greenhouse cultivation, source day interval 10–11. This maximum is separate from the day 5–40 mean; Figure 9 states no replicates."
+    },
+    {
+      "measurement_id": "pilot-max-areal-productivity",
+      "condition_id": "greenhouse-pilot",
+      "endpoint": "OTHER",
+      "name": "Biomass areal productivity",
+      "quantity": {
+        "reported_value": "58.4",
+        "qualifier": "REPORTED",
+        "value": 58.4,
+        "unit": "g/m²/day",
+        "basis": "Source-reported maximum dry-biomass areal productivity between day 10 and day 11. The area denominator is unresolved, and no conversion from the volumetric productivity is made.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "The same paragraph reports maximum volumetric and areal productivities of 520 mg/L/day and 58.4 g/m²/day between day 10 and day 11. These maxima concern that interval, rather than the whole-run mean, and remain separate from the day 5–40 averages. No maximum is estimated from the graphic.",
+            "locator": "PDF page 11, Section 3.6, final paragraph after Figure 9, maximum clause; PDF page 4, Section 2.3, rate equation",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "The areal-productivity unit is reported as g/m²/day. Section 2.2 gives the reactor specific area as 8.84 m²/m³, and Section 3.6 locates it in a 60 m² greenhouse, but the article does not explicitly identify which area supplies the denominator of the retained areal productivities. Neither figure is adopted as that denominator, and no area or conversion between areal and volumetric productivity is calculated.",
+            "locator": "PDF page 3, Section 2.2, final sentence; PDF page 10, Section 3.6, opening paragraph; PDF page 11, Section 3.6, final paragraph",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation3040059",
+            "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+            "claim": "Dry weight was determined from 10 mL analytical culture samples collected on pre-weighed 0.7 µm filters, rinsed with ultrapure water and dried at 80 °C overnight. Optical density was measured at 880 nm. Section 2.3 defines productivities and nutrient-consumption rates using the change in dry weight or nutrient concentration divided by the elapsed time. The 10 mL assay aliquot is not an additional cultivation volume. The precise averaging of the greenhouse interval rates and the treatment of repeated harvests in those summaries are not specified.",
+            "locator": "PDF page 4, Section 2.3, Growth Data, all three paragraphs and rate equation; PDF pages 10–11, Section 3.6",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "Greenhouse cultivation, source day interval 10–11. This maximum is separate from the day 5–40 mean; Figure 9 states no replicates."
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "limitations": [
+    "The laboratory specific growth rate and the greenhouse volumetric and areal productivities are distinct endpoints. No matched scale comparison, scale-effect estimate, significance test or scale ratio is supplied.",
+    "The 2 L and 1000 L literals are reactor-size designations. Nominal capacity and actual working fill are not separately established; initial medium, inoculum and final broth volumes remain unresolved.",
+    "The laboratory 0.12/day is the maximum in the selected five-level PPFD series. It is not asserted to be the largest growth rate in the article or a general strain optimum; separate medium-dilution experiments are not pooled with it.",
+    "Figure 8 states no replicate and Figure 9 states no replicates. Replication from separate media or iron experiments is not transferred to these cultures, and no numerical uncertainty is inferred from the graphics.",
+    "The source gives both a 40-day greenhouse run and calendar dates 11 March to 15 April 2015. These descriptions are not reconciled. The productivity intervals remain the explicitly reported days 5–40 and 10–11.",
+    "Greenhouse harvesting and medium supplementation occurred on days 12, 21 and 27, but amounts, resulting liquid volumes and the treatment of harvests in the productivity summaries are not supplied. The average is not recalculated as a particular endpoint difference or an average of plotted rates.",
+    "The greenhouse areal denominator is not explicitly defined. The reported reactor specific area and greenhouse area do not establish which surface or footprint was used in the areal productivities.",
+    "Modified Zarrouk’s medium was selected at study level. The exact dilution, iron formulation and greenhouse supplement composition for the selected runs are unresolved; the separate optimized-medium treatments are not silently assigned to them.",
+    "The dry-weight assay and OD880 method are reported, but the specific-growth formula, its culture-time window and its OD-versus-dry-weight input are not explicit. Source-calculated rates are retained without new calculations or graph digitization.",
+    "The laboratory PPFD values were measured as volumetric averages in a reactor filled with ultrapure water. They are not direct measurements of the irradiance experienced by cells throughout a growing culture.",
+    "The abstract’s statement of no observed photoinhibition at 430 µmol/m²/s and Section 3.5’s interpretation of bending near 400 µmol/m²/s as reaching photoinhibition remain source statements, without a reconciled or extrapolated light optimum.",
+    "The indoor batch and greenhouse fed-batch modes have distinct light and temperature exposure. No common controlled exposure, continuous donor-to-recipient inoculum lineage or causal effect of volume is inferred.",
+    "The reported strain number is retained with its source provider. No independently verified culture-collection entry, species synonym or taxonomy identifier is added."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/fermentation3040059",
+      "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+      "claim": "The experimental organism is reported as Arthrospira platensis from Paracas, Peru, strain no. 14067 from Limnologie, Rennes, France. The Lonar, India strain no. 14039 is mentioned only as an earlier selection comparator, with the comparative growth data not shown. No independently verified catalogue or taxonomy mapping is added.",
+      "locator": "PDF page 3, Section 2.1, Strain, first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation3040059",
+      "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+      "claim": "Section 2.2 describes laboratory 2 L photobioreactors and a 1000 L tubular Camargue photobioreactor in a greenhouse. These are reactor-size designations; the article does not separately identify nominal vessel capacity and measured working fill for the selected cultures. Initial medium, inoculum and final broth volumes are not resolved by those labels.",
+      "locator": "PDF page 3, Section 2.2, Culture Conditions, second and third paragraphs; PDF page 10, Sections 3.5 and 3.6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation3040059",
+      "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+      "claim": "The modified Zarrouk, Hiri and Jourdan media were screened, and Section 3.1 states that modified Zarrouk’s medium was selected for the cultivation experiments. Table 1 gives the study formulations. Sections 3.3 and 3.4 investigate separate dilution and iron-source treatments; Sections 2.2, 3.5 and 3.6 do not explicitly assign a particular dilution or iron treatment to each selected light-series or greenhouse run. The study selection is retained without reconstructing those run-specific recipes.",
+      "locator": "PDF pages 3–4, Section 2.1, Table 1 and Section 3.1, Culture Media Comparison; PDF pages 6–10, Sections 3.3 and 3.4; PDF pages 10–11, Sections 3.5 and 3.6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation3040059",
+      "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+      "claim": "The light-intensity experiments used 2 L photobioreactors at controlled 32 °C and 50 RPM with white LEDs. Section 3.5 identifies batch operation and five tested PPFD levels from 85 to 430 µmol/m²/s. The Section 2.2 PPFD values are volumetric averages measured over the reactor filled with ultrapure water, rather than measurements of light exposure within the growing biomass. The separate incubation-shaker settings are not assigned to this photobioreactor series.",
+      "locator": "PDF page 3, Section 2.2, second paragraph; PDF page 10, Section 3.5, Effect of Light Intensity on Spirulina Growth, sole paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation3040059",
+      "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+      "claim": "The abstract reports the maximum specific growth rate in the selected light-intensity series as 0.12/day at 430 µmol/m²/s and explicitly describes the growth rates as calculated. Section 3.5 and Figure 8 bind this series to the 2 L batch photobioreactors. Figure 8 plots growth rate against PPFD and its caption specifies no replicate. The exact rate-calculation formula, culture-time window and OD-versus-dry-weight input for this specific rate are not supplied.",
+      "locator": "PDF page 1, Abstract, light-intensity sentences; PDF page 10, Section 3.5 and actual Figure 8, axes and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation3040059",
+      "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+      "claim": "Actual Figure 8 plots specific growth rate against PPFD, with the 85 µmol/m²/s point excluded from the displayed correlation. The retained 0.12/day is the abstract literal, not a digitized point or a value calculated from the fitted line. The abstract says photoinhibition was not observed at 430 µmol/m²/s, whereas Section 3.5 interprets the curve bending near 400 µmol/m²/s as reaching photoinhibition. These statements are not resolved into an extrapolated light optimum.",
+      "locator": "PDF page 1, Abstract; PDF page 10, Section 3.5, final sentence, and actual Figure 8 with caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation3040059",
+      "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+      "claim": "The greenhouse experiment used the 1000 L tubular Camargue photobioreactor in fed-batch mode, with harvesting and medium supplementation on days 12, 21 and 27. Section 3.6 calls it a 40-day run and also gives dates 11 March 2015 to 15 April 2015. The printed duration, calendar dates and source day indices are retained independently; no calendar-based replacement is calculated. Feed and harvest amounts and resulting liquid volumes are not provided.",
+      "locator": "PDF page 10, Section 3.6, Spirulina Cultivation Run in a 1000 L Camargue PBR, opening paragraph continuing onto page 11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation3040059",
+      "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+      "claim": "Section 3.6 reports daily average greenhouse temperatures of 19.7–27.6 °C, with separate diurnal and nocturnal ranges. Actual Figure 9 plots daily average PPFD measured inside the greenhouse on the left axis and culture dry weight on the right axis against time since inoculation. The caption states no replicates. These variable greenhouse exposures are distinct from the controlled indoor laboratory conditions; graph values and uncertainty intervals are not digitized.",
+      "locator": "PDF page 11, Section 3.6, temperature paragraph and actual Figure 9, both ordinate labels, time axis, legend and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation3040059",
+      "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+      "claim": "Dry weight was determined from 10 mL analytical culture samples collected on pre-weighed 0.7 µm filters, rinsed with ultrapure water and dried at 80 °C overnight. Optical density was measured at 880 nm. Section 2.3 defines productivities and nutrient-consumption rates using the change in dry weight or nutrient concentration divided by the elapsed time. The 10 mL assay aliquot is not an additional cultivation volume. The precise averaging of the greenhouse interval rates and the treatment of repeated harvests in those summaries are not specified.",
+      "locator": "PDF page 4, Section 2.3, Growth Data, all three paragraphs and rate equation; PDF pages 10–11, Section 3.6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation3040059",
+      "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+      "claim": "Section 3.6 reports average volumetric and areal productivities of 55 mg/L/day and 6.19 g/m²/day from day 5 to day 40. These are the authors’ productivity summaries for the observed greenhouse culture, with the source calculation method described in Section 2.3. They are not final biomass concentrations, independent replicate means or quantities recalculated from Figure 9.",
+      "locator": "PDF page 11, Section 3.6, final paragraph after Figure 9, final clause; PDF page 4, Section 2.3, rate equation",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation3040059",
+      "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+      "claim": "The same paragraph reports maximum volumetric and areal productivities of 520 mg/L/day and 58.4 g/m²/day between day 10 and day 11. These maxima concern that interval, rather than the whole-run mean, and remain separate from the day 5–40 averages. No maximum is estimated from the graphic.",
+      "locator": "PDF page 11, Section 3.6, final paragraph after Figure 9, maximum clause; PDF page 4, Section 2.3, rate equation",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation3040059",
+      "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+      "claim": "The areal-productivity unit is reported as g/m²/day. Section 2.2 gives the reactor specific area as 8.84 m²/m³, and Section 3.6 locates it in a 60 m² greenhouse, but the article does not explicitly identify which area supplies the denominator of the retained areal productivities. Neither figure is adopted as that denominator, and no area or conversion between areal and volumetric productivity is calculated.",
+      "locator": "PDF page 3, Section 2.2, final sentence; PDF page 10, Section 3.6, opening paragraph; PDF page 11, Section 3.6, final paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation3040059",
+      "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+      "claim": "The source investigates indoor 2 L batch cultivation and a greenhouse 1000 L fed-batch run of the same reported strain. The selected laboratory endpoint is a specific growth rate, whereas the selected greenhouse endpoints are volumetric and areal biomass productivities over defined day intervals. These distinct endpoints, operating modes and exposures do not establish a matched cross-scale performance comparison or isolate volume as a causal factor. Figures 8 and 9 explicitly report no replicate or replicates, respectively.",
+      "locator": "PDF pages 3–4, Sections 2.2 and 2.3; PDF pages 10–11, Sections 3.5 and 3.6 and Figures 8 and 9 captions",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation3040059",
+      "title": "Delrue et al. (2017). Optimization of Arthrospira platensis (Spirulina) Growth: From Laboratory Scale to Pilot Scale",
+      "claim": "The article-specific notice licenses the 2017 authors’ article under Creative Commons Attribution 4.0. The paper is published in Fermentation, volume 3, article 59.",
+      "locator": "PDF page 1, publication header and DOI; PDF page 14, article-specific copyright and licence notice",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "reason": "The two reactor-size labels do not distinguish nominal vessel capacity from working fill, and separate starting, inoculum and final volumes are not supplied."
+    },
+    {
+      "scope": "media",
+      "reason": "The study-selected modified Zarrouk’s medium is known, but dilution, iron formulation and greenhouse feed composition and amounts for the selected runs remain unresolved."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The laboratory specific-growth formula and time window, precise greenhouse areal denominator and averaging or harvest-accounting procedures are not explicit. The greenhouse calendar dates and printed day duration remain unreconciled."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Distinct endpoint dimensions, calculation intervals, operating modes and environmental exposures prevent a source-supported matched comparison between the selected laboratory and greenhouse results."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource mapping was established for this source."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T14:19:50Z",
+      "curator": "codex-review-yanglinensis",
+      "action": "CREATE",
+      "summary": "Curate Arthrospira 14067 laboratory and greenhouse biomass context",
+      "history_file": "history/records/arthrospira-platensis-14067-biomass-scale-context/2026-12-13T141950Z-codex-review-yanglinensis-ac7814.yaml"
+    }
+  ]
+}

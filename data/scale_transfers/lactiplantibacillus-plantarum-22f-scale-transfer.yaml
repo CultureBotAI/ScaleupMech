@@ -1,0 +1,732 @@
+{
+  "id": "ScaleupMech:lactiplantibacillus-plantarum-22f-scale-transfer",
+  "name": "Lactiplantibacillus plantarum 22F viable-cell production in 5- and 50-L fermenters",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Observed batch cultivation of Lactiplantibacillus plantarum 22F in 5-L and 50-L vessels with explicitly reported working volumes of 3.5 L and 35 L. The source-selected 12-h harvest comparison is retained separately from the later viable-cell maxima at 15 h and 18 h. The specific methods report three experiments at 5 L and two at 50 L.",
+  "organism": {
+    "reported_name": "Lactiplantibacillus plantarum",
+    "strain_label": "22F",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+        "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+        "claim": "The study identifies Lactiplantibacillus plantarum strain 22F, abbreviated L22F, and uses this strain in both fermenter-scale experiments.",
+        "locator": "Article title and Figure 3 caption; Materials and Methods: Probiotic strain and culture conditions (sec2-3); Batch fermentation of L22F in a 5 L bioreactor; Batch fermentation of L22F in a 50-L fermenter",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Observed cultivation-scale evaluation of an optimized modified medium for production of the L22F probiotic strain intended for swine-feed applications. This record covers fermentation observations; probiotic function, downstream formulation, animal efficacy and source cost comparisons are outside the paired cultivation outcome.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+        "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+        "claim": "The study identifies Lactiplantibacillus plantarum strain 22F, abbreviated L22F, and uses this strain in both fermenter-scale experiments.",
+        "locator": "Article title and Figure 3 caption; Materials and Methods: Probiotic strain and culture conditions (sec2-3); Batch fermentation of L22F in a 5 L bioreactor; Batch fermentation of L22F in a 50-L fermenter",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+        "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+        "claim": "The selected modified medium contains 9 g/L glucose, 14.1 g/L soy isolate protein and 14.1 g/L yeast extract, with the specified minerals and buffering agents. Soy isolate protein is hydrolysed before use. The 5-L and 50-L preparation substitutes food-grade minerals and buffering agents except for ammonium citrate.",
+        "locator": "Materials and Methods: Laboratory-grade and food-grade media components, minerals, and buffering agents (sec2-6); Hydrolysis of WPC and soy isolate protein (SIP) (sec2-7); Results: Optimization of medium component concentrations using RSM (sec2-20), final sentence; Batch fermentation methods (sec2-12 and sec2-13); Results: Comparison of cell viability, pH, and residual sugar levels in MM and MRS medium (sec2-22)",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+        "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+        "claim": "Table 5 explicitly pairs 12-h harvest measurements at the two fermenter scales. The accompanying Results state that yields were almost the same at 5 L and 50 L. The later time-course maxima occur at 15 h and 18 h, respectively, and are not the paired 12-h values.",
+        "locator": "Table 5 caption and all rows; Results: Batch fermentation in a 50-L fermenter (sec2-24), second paragraph; Results: Batch fermentation of L22F in a 5 L bioreactor (sec2-23)",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "batch-5l",
+      "name": "5-L vessel batch, 3.5-L reported working volume",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed 24-h modified-medium batch cultivation at 37 °C and 200 rpm, sampled every 3 h. Medium pH was adjusted to 6.5 ± 0.05 before sterilization; subsequent constant pH control is not reported and pH decreases during cultivation. The specific methods state that the experiment was performed three times. Inoculum is prepared in a separate flask; those seed-culture volumes are not assigned to this production vessel.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Source designation of the 5-L bioreactor or fermenter; distinct from its explicitly reported working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+                "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+                "claim": "The 5-L vessel is charged with 3,465 mL sterilized modified medium and 35 mL inoculum. The source explicitly reports a total working volume of 3,500 mL (3.5 L), a 24-h batch at 37 °C, sampling every 3 h, and the experiment repeated three times. Initial medium pH is adjusted to 6.5 ± 0.05.",
+                "locator": "Materials and Methods: Batch fermentation of L22F in a 5 L bioreactor (sec2-12)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "3,465",
+            "qualifier": "REPORTED",
+            "value": 3465,
+            "unit": "mL",
+            "basis": "Sterilized modified medium charged to the production vessel before inoculation.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+                "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+                "claim": "The 5-L vessel is charged with 3,465 mL sterilized modified medium and 35 mL inoculum. The source explicitly reports a total working volume of 3,500 mL (3.5 L), a 24-h batch at 37 °C, sampling every 3 h, and the experiment repeated three times. Initial medium pH is adjusted to 6.5 ± 0.05.",
+                "locator": "Materials and Methods: Batch fermentation of L22F in a 5 L bioreactor (sec2-12)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "35",
+            "qualifier": "REPORTED",
+            "value": 35,
+            "unit": "mL",
+            "basis": "Inoculum transferred from the separate flask culture; source describes 1% (35 mL).",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+                "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+                "claim": "The 5-L vessel is charged with 3,465 mL sterilized modified medium and 35 mL inoculum. The source explicitly reports a total working volume of 3,500 mL (3.5 L), a 24-h batch at 37 °C, sampling every 3 h, and the experiment repeated three times. Initial medium pH is adjusted to 6.5 ± 0.05.",
+                "locator": "Materials and Methods: Batch fermentation of L22F in a 5 L bioreactor (sec2-12)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "3,500",
+            "qualifier": "REPORTED",
+            "value": 3500,
+            "unit": "mL",
+            "basis": "Explicitly source-reported total working volume, also reported as 3.5 L; not a curator-calculated sum.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+                "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+                "claim": "The 5-L vessel is charged with 3,465 mL sterilized modified medium and 35 mL inoculum. The source explicitly reports a total working volume of 3,500 mL (3.5 L), a 24-h batch at 37 °C, sampling every 3 h, and the experiment repeated three times. Initial medium pH is adjusted to 6.5 ± 0.05.",
+                "locator": "Materials and Methods: Batch fermentation of L22F in a 5 L bioreactor (sec2-12)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Optimized modified medium (MM) used at both fermenter scales. Food-grade minerals and buffering agents replace laboratory-grade ingredients except for ammonium citrate. The selected modified formulation uses 9 g/L glucose, 14.1 g/L hydrolysed soy isolate protein and 14.1 g/L yeast extract, with the source-described minerals and buffering agents; it is distinct from the commercial MRS reference used in an earlier flask comparison.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "The selected modified medium contains 9 g/L glucose, 14.1 g/L soy isolate protein and 14.1 g/L yeast extract, with the specified minerals and buffering agents. Soy isolate protein is hydrolysed before use. The 5-L and 50-L preparation substitutes food-grade minerals and buffering agents except for ammonium citrate.",
+            "locator": "Materials and Methods: Laboratory-grade and food-grade media components, minerals, and buffering agents (sec2-6); Hydrolysis of WPC and soy isolate protein (SIP) (sec2-7); Results: Optimization of medium component concentrations using RSM (sec2-20), final sentence; Batch fermentation methods (sec2-12 and sec2-13); Results: Comparison of cell viability, pH, and residual sugar levels in MM and MRS medium (sec2-22)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+          "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+          "claim": "The study identifies Lactiplantibacillus plantarum strain 22F, abbreviated L22F, and uses this strain in both fermenter-scale experiments.",
+          "locator": "Article title and Figure 3 caption; Materials and Methods: Probiotic strain and culture conditions (sec2-3); Batch fermentation of L22F in a 5 L bioreactor; Batch fermentation of L22F in a 50-L fermenter",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+          "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+          "claim": "The 5-L vessel is charged with 3,465 mL sterilized modified medium and 35 mL inoculum. The source explicitly reports a total working volume of 3,500 mL (3.5 L), a 24-h batch at 37 °C, sampling every 3 h, and the experiment repeated three times. Initial medium pH is adjusted to 6.5 ± 0.05.",
+          "locator": "Materials and Methods: Batch fermentation of L22F in a 5 L bioreactor (sec2-12)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+          "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+          "claim": "An agitation speed of 200 rpm was selected for subsequent scale-up experiments. Figure 3 describes both fermenter cultivations at 37 °C for 24 h and 200 rpm.",
+          "locator": "Results: Effect of agitation speed on L22F cultivation (sec2-21), final sentence; Figure 3 caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+          "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+          "claim": "The selected modified medium contains 9 g/L glucose, 14.1 g/L soy isolate protein and 14.1 g/L yeast extract, with the specified minerals and buffering agents. Soy isolate protein is hydrolysed before use. The 5-L and 50-L preparation substitutes food-grade minerals and buffering agents except for ammonium citrate.",
+          "locator": "Materials and Methods: Laboratory-grade and food-grade media components, minerals, and buffering agents (sec2-6); Hydrolysis of WPC and soy isolate protein (SIP) (sec2-7); Results: Optimization of medium component concentrations using RSM (sec2-20), final sentence; Batch fermentation methods (sec2-12 and sec2-13); Results: Comparison of cell viability, pH, and residual sugar levels in MM and MRS medium (sec2-22)",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "batch-50l",
+      "name": "50-L vessel batch, 35-L reported working volume",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed 24-h modified-medium batch cultivation at 37 °C and 200 rpm, sampled every 3 h. Medium pH was adjusted to 6.5 ± 0.05 before sterilization; subsequent constant pH control is not reported and pH decreases during cultivation. The specific methods state that the experiment was performed twice. Inoculum is prepared in a separate flask; those seed-culture volumes are not assigned to this production vessel.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "L",
+            "basis": "Source designation of the 50-L bioreactor or fermenter; distinct from its explicitly reported working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+                "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+                "claim": "The 50-L vessel is charged with 34,650 mL sterilized modified medium and an inoculum dose reported as Approximately 1% (350 mL). The source explicitly reports a total working volume of 35,000 mL (35 L), a 24-h batch at 37 °C, sampling every 3 h, and the experiment repeated twice. Initial medium pH is adjusted to 6.5 ± 0.05.",
+                "locator": "Materials and Methods: Batch fermentation of L22F in a 50-L fermenter (sec2-13)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "34,650",
+            "qualifier": "REPORTED",
+            "value": 34650,
+            "unit": "mL",
+            "basis": "Sterilized modified medium charged to the production vessel before inoculation.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+                "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+                "claim": "The 50-L vessel is charged with 34,650 mL sterilized modified medium and an inoculum dose reported as Approximately 1% (350 mL). The source explicitly reports a total working volume of 35,000 mL (35 L), a 24-h batch at 37 °C, sampling every 3 h, and the experiment repeated twice. Initial medium pH is adjusted to 6.5 ± 0.05.",
+                "locator": "Materials and Methods: Batch fermentation of L22F in a 50-L fermenter (sec2-13)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "Approximately 1% (350 mL)",
+            "qualifier": "APPROXIMATE",
+            "value": 350,
+            "unit": "mL",
+            "basis": "Inoculum transferred from the separate flask culture; the source reports the approximate dose as Approximately 1% (350 mL). The numeric value transcribes its parenthetical volume, with the source approximation applying to the inoculum dose.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+                "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+                "claim": "The 50-L vessel is charged with 34,650 mL sterilized modified medium and an inoculum dose reported as Approximately 1% (350 mL). The source explicitly reports a total working volume of 35,000 mL (35 L), a 24-h batch at 37 °C, sampling every 3 h, and the experiment repeated twice. Initial medium pH is adjusted to 6.5 ± 0.05.",
+                "locator": "Materials and Methods: Batch fermentation of L22F in a 50-L fermenter (sec2-13)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "35,000",
+            "qualifier": "REPORTED",
+            "value": 35000,
+            "unit": "mL",
+            "basis": "Explicitly source-reported total working volume, also reported as 35 L; not a curator-calculated sum.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+                "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+                "claim": "The 50-L vessel is charged with 34,650 mL sterilized modified medium and an inoculum dose reported as Approximately 1% (350 mL). The source explicitly reports a total working volume of 35,000 mL (35 L), a 24-h batch at 37 °C, sampling every 3 h, and the experiment repeated twice. Initial medium pH is adjusted to 6.5 ± 0.05.",
+                "locator": "Materials and Methods: Batch fermentation of L22F in a 50-L fermenter (sec2-13)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Optimized modified medium (MM) used at both fermenter scales. Food-grade minerals and buffering agents replace laboratory-grade ingredients except for ammonium citrate. The selected modified formulation uses 9 g/L glucose, 14.1 g/L hydrolysed soy isolate protein and 14.1 g/L yeast extract, with the source-described minerals and buffering agents; it is distinct from the commercial MRS reference used in an earlier flask comparison.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "The selected modified medium contains 9 g/L glucose, 14.1 g/L soy isolate protein and 14.1 g/L yeast extract, with the specified minerals and buffering agents. Soy isolate protein is hydrolysed before use. The 5-L and 50-L preparation substitutes food-grade minerals and buffering agents except for ammonium citrate.",
+            "locator": "Materials and Methods: Laboratory-grade and food-grade media components, minerals, and buffering agents (sec2-6); Hydrolysis of WPC and soy isolate protein (SIP) (sec2-7); Results: Optimization of medium component concentrations using RSM (sec2-20), final sentence; Batch fermentation methods (sec2-12 and sec2-13); Results: Comparison of cell viability, pH, and residual sugar levels in MM and MRS medium (sec2-22)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+          "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+          "claim": "The study identifies Lactiplantibacillus plantarum strain 22F, abbreviated L22F, and uses this strain in both fermenter-scale experiments.",
+          "locator": "Article title and Figure 3 caption; Materials and Methods: Probiotic strain and culture conditions (sec2-3); Batch fermentation of L22F in a 5 L bioreactor; Batch fermentation of L22F in a 50-L fermenter",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+          "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+          "claim": "The 50-L vessel is charged with 34,650 mL sterilized modified medium and an inoculum dose reported as Approximately 1% (350 mL). The source explicitly reports a total working volume of 35,000 mL (35 L), a 24-h batch at 37 °C, sampling every 3 h, and the experiment repeated twice. Initial medium pH is adjusted to 6.5 ± 0.05.",
+          "locator": "Materials and Methods: Batch fermentation of L22F in a 50-L fermenter (sec2-13)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+          "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+          "claim": "An agitation speed of 200 rpm was selected for subsequent scale-up experiments. Figure 3 describes both fermenter cultivations at 37 °C for 24 h and 200 rpm.",
+          "locator": "Results: Effect of agitation speed on L22F cultivation (sec2-21), final sentence; Figure 3 caption",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+          "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+          "claim": "The selected modified medium contains 9 g/L glucose, 14.1 g/L soy isolate protein and 14.1 g/L yeast extract, with the specified minerals and buffering agents. Soy isolate protein is hydrolysed before use. The 5-L and 50-L preparation substitutes food-grade minerals and buffering agents except for ammonium citrate.",
+          "locator": "Materials and Methods: Laboratory-grade and food-grade media components, minerals, and buffering agents (sec2-6); Hydrolysis of WPC and soy isolate protein (SIP) (sec2-7); Results: Optimization of medium component concentrations using RSM (sec2-20), final sentence; Batch fermentation methods (sec2-12 and sec2-13); Results: Comparison of cell viability, pH, and residual sugar levels in MM and MRS medium (sec2-22)",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "harvest-viability-5l",
+      "condition_id": "batch-5l",
+      "endpoint": "BIOMASS",
+      "name": "Viable cell concentration",
+      "quantity": {
+        "reported_value": "9.26 ± 0.10",
+        "qualifier": "REPORTED",
+        "value": 9.26,
+        "unit": "log CFU/mL",
+        "basis": "Source-reported viable cell concentration in log CFU per mL, measured by drop plating on MRS agar; not dry biomass or a calculated unlogged cell yield. The Statistical analysis section describes ± as standard deviation; the condition-specific run count and its conflict with the general replication statement are retained separately.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "The 5-L Results report 9.26 ± 0.10 log CFU/mL after 12 h for viable cell concentration.",
+            "locator": "Results: Batch fermentation of L22F in a 5 L bioreactor (sec2-23), first paragraph; Figure 3a; Table 5, corresponding 12-h harvest column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Viable cells are enumerated by the drop plate technique on MRS agar; pH is measured by a pH meter, and residual reducing sugars by a DNS assay with a glucose calibration curve.",
+            "locator": "Materials and Methods: Measurement parameters (sec2-8)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Statistical analysis defines reported data as mean ± standard deviation and generally describes three independent replicates. The specific fermenter methods state three repeats for the 5-L experiment and two for the 50-L experiment.",
+            "locator": "Materials and Methods: Statistical analysis (sec2-16); Batch fermentation methods (sec2-12 and sec2-13)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "After 12 h in the 24-h batch. 12-h source-selected harvest measurement; Table 5 reports 9.26 without the uncertainty term. The 5-L experiment was repeated three times."
+    },
+    {
+      "measurement_id": "maximum-viability-5l",
+      "condition_id": "batch-5l",
+      "endpoint": "BIOMASS",
+      "name": "Time-course maximum viable cell concentration",
+      "quantity": {
+        "reported_value": "9.28 ± 0.09",
+        "qualifier": "REPORTED",
+        "value": 9.28,
+        "unit": "log CFU/mL",
+        "basis": "Source-reported viable cell concentration in log CFU per mL, measured by drop plating on MRS agar; not dry biomass or a calculated unlogged cell yield. The Statistical analysis section describes ± as standard deviation; the condition-specific run count and its conflict with the general replication statement are retained separately.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "The 5-L Results report 9.28 ± 0.09 log CFU/mL after 15 h for time-course maximum viable cell concentration.",
+            "locator": "Results: Batch fermentation of L22F in a 5 L bioreactor (sec2-23), first paragraph; Figure 3a",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Viable cells are enumerated by the drop plate technique on MRS agar; pH is measured by a pH meter, and residual reducing sugars by a DNS assay with a glucose calibration curve.",
+            "locator": "Materials and Methods: Measurement parameters (sec2-8)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Statistical analysis defines reported data as mean ± standard deviation and generally describes three independent replicates. The specific fermenter methods state three repeats for the 5-L experiment and two for the 50-L experiment.",
+            "locator": "Materials and Methods: Statistical analysis (sec2-16); Batch fermentation methods (sec2-12 and sec2-13)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "After 15 h in the 24-h batch. Later time-course maximum, reported as not significantly higher than the 12-h value; excluded from the paired harvest comparison. The 5-L experiment was repeated three times."
+    },
+    {
+      "measurement_id": "harvest-ph-5l",
+      "condition_id": "batch-5l",
+      "endpoint": "OTHER",
+      "name": "Culture pH",
+      "quantity": {
+        "reported_value": "4.04 ± 0.03",
+        "qualifier": "REPORTED",
+        "value": 4.04,
+        "unit": "pH",
+        "basis": "Source-reported culture-medium pH measured by a pH meter; dimensionless pH is preserved as the source endpoint designation. The Statistical analysis section describes ± as standard deviation; the condition-specific run count and its conflict with the general replication statement are retained separately.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "The 5-L Results report 4.04 ± 0.03 pH after 12 h for culture ph.",
+            "locator": "Results: Batch fermentation of L22F in a 5 L bioreactor (sec2-23), first paragraph; Figure 3a; Table 5, corresponding 12-h harvest column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Viable cells are enumerated by the drop plate technique on MRS agar; pH is measured by a pH meter, and residual reducing sugars by a DNS assay with a glucose calibration curve.",
+            "locator": "Materials and Methods: Measurement parameters (sec2-8)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Statistical analysis defines reported data as mean ± standard deviation and generally describes three independent replicates. The specific fermenter methods state three repeats for the 5-L experiment and two for the 50-L experiment.",
+            "locator": "Materials and Methods: Statistical analysis (sec2-16); Batch fermentation methods (sec2-12 and sec2-13)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "After 12 h in the 24-h batch. 12-h culture pH; Table 5 reports 4.04 without the uncertainty term. The 5-L experiment was repeated three times."
+    },
+    {
+      "measurement_id": "harvest-sugar-5l",
+      "condition_id": "batch-5l",
+      "endpoint": "OTHER",
+      "name": "Residual sugar concentration",
+      "quantity": {
+        "reported_value": "1.94 ± 0.19",
+        "qualifier": "REPORTED",
+        "value": 1.94,
+        "unit": "g/L",
+        "basis": "Residual reducing sugar concentration in culture medium, measured by DNS assay against a glucose standard curve; not consumed-substrate yield. The Statistical analysis section describes ± as standard deviation; the condition-specific run count and its conflict with the general replication statement are retained separately.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "The 5-L Results report 1.94 ± 0.19 g/L after 12 h for residual sugar concentration.",
+            "locator": "Results: Batch fermentation of L22F in a 5 L bioreactor (sec2-23), first paragraph; Figure 3a; Table 5, corresponding 12-h harvest column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Viable cells are enumerated by the drop plate technique on MRS agar; pH is measured by a pH meter, and residual reducing sugars by a DNS assay with a glucose calibration curve.",
+            "locator": "Materials and Methods: Measurement parameters (sec2-8)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Statistical analysis defines reported data as mean ± standard deviation and generally describes three independent replicates. The specific fermenter methods state three repeats for the 5-L experiment and two for the 50-L experiment.",
+            "locator": "Materials and Methods: Statistical analysis (sec2-16); Batch fermentation methods (sec2-12 and sec2-13)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "After 12 h in the 24-h batch. 12-h residual sugar; Table 5 reports 1.94 without the uncertainty term. The 5-L experiment was repeated three times."
+    },
+    {
+      "measurement_id": "harvest-viability-50l",
+      "condition_id": "batch-50l",
+      "endpoint": "BIOMASS",
+      "name": "Viable cell concentration",
+      "quantity": {
+        "reported_value": "9.20 ± 0.00",
+        "qualifier": "REPORTED",
+        "value": 9.2,
+        "unit": "log CFU/mL",
+        "basis": "Source-reported viable cell concentration in log CFU per mL, measured by drop plating on MRS agar; not dry biomass or a calculated unlogged cell yield. The Statistical analysis section describes ± as standard deviation; the condition-specific run count and its conflict with the general replication statement are retained separately.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "The 50-L Results report 9.20 ± 0.00 log CFU/mL after 12 h for viable cell concentration.",
+            "locator": "Results: Batch fermentation in a 50-L fermenter (sec2-24), first paragraph; Figure 3b; Table 5, corresponding 12-h harvest column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Viable cells are enumerated by the drop plate technique on MRS agar; pH is measured by a pH meter, and residual reducing sugars by a DNS assay with a glucose calibration curve.",
+            "locator": "Materials and Methods: Measurement parameters (sec2-8)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Statistical analysis defines reported data as mean ± standard deviation and generally describes three independent replicates. The specific fermenter methods state three repeats for the 5-L experiment and two for the 50-L experiment.",
+            "locator": "Materials and Methods: Statistical analysis (sec2-16); Batch fermentation methods (sec2-12 and sec2-13)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "After 12 h in the 24-h batch. 12-h source-selected harvest measurement; Table 5 reports 9.20 without the uncertainty term. The reported ± 0.00 is retained as written. The 50-L experiment was performed twice, despite the general statistical statement of three independent replicates."
+    },
+    {
+      "measurement_id": "maximum-viability-50l",
+      "condition_id": "batch-50l",
+      "endpoint": "BIOMASS",
+      "name": "Time-course maximum viable cell concentration",
+      "quantity": {
+        "reported_value": "9.27 ± 0.02",
+        "qualifier": "REPORTED",
+        "value": 9.27,
+        "unit": "log CFU/mL",
+        "basis": "Source-reported viable cell concentration in log CFU per mL, measured by drop plating on MRS agar; not dry biomass or a calculated unlogged cell yield. The Statistical analysis section describes ± as standard deviation; the condition-specific run count and its conflict with the general replication statement are retained separately.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "The 50-L Results report 9.27 ± 0.02 log CFU/mL after 18 h for time-course maximum viable cell concentration.",
+            "locator": "Results: Batch fermentation in a 50-L fermenter (sec2-24), first paragraph; Figure 3b",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Viable cells are enumerated by the drop plate technique on MRS agar; pH is measured by a pH meter, and residual reducing sugars by a DNS assay with a glucose calibration curve.",
+            "locator": "Materials and Methods: Measurement parameters (sec2-8)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Statistical analysis defines reported data as mean ± standard deviation and generally describes three independent replicates. The specific fermenter methods state three repeats for the 5-L experiment and two for the 50-L experiment.",
+            "locator": "Materials and Methods: Statistical analysis (sec2-16); Batch fermentation methods (sec2-12 and sec2-13)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "After 18 h in the 24-h batch. Later time-course maximum, reported as not significantly different from the 12-h value; excluded from the paired harvest comparison. The 50-L experiment was performed twice, despite the general statistical statement of three independent replicates."
+    },
+    {
+      "measurement_id": "harvest-ph-50l",
+      "condition_id": "batch-50l",
+      "endpoint": "OTHER",
+      "name": "Culture pH",
+      "quantity": {
+        "reported_value": "approximately 3.99 ± 0.01",
+        "qualifier": "APPROXIMATE",
+        "value": 3.99,
+        "unit": "pH",
+        "basis": "Source-reported culture-medium pH measured by a pH meter; dimensionless pH is preserved as the source endpoint designation. The Statistical analysis section describes ± as standard deviation; the condition-specific run count and its conflict with the general replication statement are retained separately.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "The 50-L Results report approximately 3.99 ± 0.01 pH after 12 h for culture ph.",
+            "locator": "Results: Batch fermentation in a 50-L fermenter (sec2-24), first paragraph; Figure 3b; Table 5, corresponding 12-h harvest column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Viable cells are enumerated by the drop plate technique on MRS agar; pH is measured by a pH meter, and residual reducing sugars by a DNS assay with a glucose calibration curve.",
+            "locator": "Materials and Methods: Measurement parameters (sec2-8)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Statistical analysis defines reported data as mean ± standard deviation and generally describes three independent replicates. The specific fermenter methods state three repeats for the 5-L experiment and two for the 50-L experiment.",
+            "locator": "Materials and Methods: Statistical analysis (sec2-16); Batch fermentation methods (sec2-12 and sec2-13)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "After 12 h in the 24-h batch. 12-h culture pH; Results qualifies this value as approximately, while Table 5 gives 3.99 without uncertainty or approximation. The 50-L experiment was performed twice, despite the general statistical statement of three independent replicates."
+    },
+    {
+      "measurement_id": "harvest-sugar-50l",
+      "condition_id": "batch-50l",
+      "endpoint": "OTHER",
+      "name": "Residual sugar concentration",
+      "quantity": {
+        "reported_value": "1.50 ± 0.51",
+        "qualifier": "REPORTED",
+        "value": 1.5,
+        "unit": "g/L",
+        "basis": "Residual reducing sugar concentration in culture medium, measured by DNS assay against a glucose standard curve; not consumed-substrate yield. The Statistical analysis section describes ± as standard deviation; the condition-specific run count and its conflict with the general replication statement are retained separately.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "The 50-L Results report 1.50 ± 0.51 g/L after 12 h for residual sugar concentration.",
+            "locator": "Results: Batch fermentation in a 50-L fermenter (sec2-24), first paragraph; Figure 3b; Table 5, corresponding 12-h harvest column",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Viable cells are enumerated by the drop plate technique on MRS agar; pH is measured by a pH meter, and residual reducing sugars by a DNS assay with a glucose calibration curve.",
+            "locator": "Materials and Methods: Measurement parameters (sec2-8)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+            "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+            "claim": "Statistical analysis defines reported data as mean ± standard deviation and generally describes three independent replicates. The specific fermenter methods state three repeats for the 5-L experiment and two for the 50-L experiment.",
+            "locator": "Materials and Methods: Statistical analysis (sec2-16); Batch fermentation methods (sec2-12 and sec2-13)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "After 12 h in the 24-h batch. 12-h residual sugar; Table 5 reports 1.50 without the uncertainty term. The 50-L experiment was performed twice, despite the general statistical statement of three independent replicates."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "harvest-viability-5l-to-50l",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "batch-5l",
+        "batch-50l"
+      ],
+      "measurement_ids": [
+        "harvest-viability-5l",
+        "harvest-viability-50l"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "Table 5 explicitly pairs the same L22F strain in modified medium at a common 12-h harvest, with the source describing yields as almost the same at the two scales. Both experiments use 37 °C and 200 rpm. Source-specific replication differs: three repeats at 5 L and two at 50 L. The comparison is the source's qualitative harvest comparison and does not establish scale as the sole cause or statistical equivalence.",
+      "interpretation": "The source reports 9.26 ± 0.10 log CFU/mL at 12 h in the 5-L vessel and 9.20 ± 0.00 log CFU/mL at 12 h in the 50-L vessel, summarized without uncertainty in Table 5. Later maxima at 15 h and 18 h are distinct measurements and are excluded from this shared-harvest comparison. No new difference, ratio or significance test is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+          "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+          "claim": "Table 5 explicitly pairs 12-h harvest measurements at the two fermenter scales. The accompanying Results state that yields were almost the same at 5 L and 50 L. The later time-course maxima occur at 15 h and 18 h, respectively, and are not the paired 12-h values.",
+          "locator": "Table 5 caption and all rows; Results: Batch fermentation in a 50-L fermenter (sec2-24), second paragraph; Results: Batch fermentation of L22F in a 5 L bioreactor (sec2-23)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+          "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+          "claim": "The study identifies Lactiplantibacillus plantarum strain 22F, abbreviated L22F, and uses this strain in both fermenter-scale experiments.",
+          "locator": "Article title and Figure 3 caption; Materials and Methods: Probiotic strain and culture conditions (sec2-3); Batch fermentation of L22F in a 5 L bioreactor; Batch fermentation of L22F in a 50-L fermenter",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+          "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+          "claim": "The selected modified medium contains 9 g/L glucose, 14.1 g/L soy isolate protein and 14.1 g/L yeast extract, with the specified minerals and buffering agents. Soy isolate protein is hydrolysed before use. The 5-L and 50-L preparation substitutes food-grade minerals and buffering agents except for ammonium citrate.",
+          "locator": "Materials and Methods: Laboratory-grade and food-grade media components, minerals, and buffering agents (sec2-6); Hydrolysis of WPC and soy isolate protein (SIP) (sec2-7); Results: Optimization of medium component concentrations using RSM (sec2-20), final sentence; Batch fermentation methods (sec2-12 and sec2-13); Results: Comparison of cell viability, pH, and residual sugar levels in MM and MRS medium (sec2-22)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+          "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+          "claim": "Statistical analysis defines reported data as mean ± standard deviation and generally describes three independent replicates. The specific fermenter methods state three repeats for the 5-L experiment and two for the 50-L experiment.",
+          "locator": "Materials and Methods: Statistical analysis (sec2-16); Batch fermentation methods (sec2-12 and sec2-13)",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The Table 5 row labelled Maximum number of cells is a summary at the stated 12-h harvest times. Results separately report higher time-course maxima at 15 h in 5 L and 18 h in 50 L; the maxima and harvest measurements are not merged.",
+    "The specific methods report three repeats for the 5-L experiment and two for the 50-L experiment. The general Statistical analysis text says three independent replicates; this does not override the explicit 50-L run count. The reported ± literals are preserved without reconstructing sample sizes or errors.",
+    "The source describes the yields as almost the same across scales, but the within-scale statements that later maxima were not significantly higher than the 12-h measurements do not constitute a cross-scale equivalence test.",
+    "The pH 6.5 ± 0.05 statement describes adjustment before sterilization and inoculation. The declining measured pH is retained; constant pH control during cultivation is not inferred.",
+    "Each source-reported nominal vessel, initial-medium, inoculum and working volume is retained separately. The working volumes are explicit source statements, not sums calculated by the curator; the parenthetical litre equivalents are also explicitly reported.",
+    "The 50-L inoculum dose is described as Approximately 1% (350 mL). Its structured qualifier is APPROXIMATE, and its complete source literal is retained alongside the transcribed parenthetical volume. The independently reported working volume remains a separate quantity.",
+    "Viability is retained in the source unit log CFU/mL. No exponentiation, volumetric cell-yield conversion, scale ratio or new statistical comparison is calculated.",
+    "No taxonomy mapping, external strain accession, PISCES resource or process/economic equivalence is inferred."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+      "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+      "claim": "The study identifies Lactiplantibacillus plantarum strain 22F, abbreviated L22F, and uses this strain in both fermenter-scale experiments.",
+      "locator": "Article title and Figure 3 caption; Materials and Methods: Probiotic strain and culture conditions (sec2-3); Batch fermentation of L22F in a 5 L bioreactor; Batch fermentation of L22F in a 50-L fermenter",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+      "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+      "claim": "Table 5 explicitly pairs 12-h harvest measurements at the two fermenter scales. The accompanying Results state that yields were almost the same at 5 L and 50 L. The later time-course maxima occur at 15 h and 18 h, respectively, and are not the paired 12-h values.",
+      "locator": "Table 5 caption and all rows; Results: Batch fermentation in a 50-L fermenter (sec2-24), second paragraph; Results: Batch fermentation of L22F in a 5 L bioreactor (sec2-23)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+      "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+      "claim": "Viable cells are enumerated by the drop plate technique on MRS agar; pH is measured by a pH meter, and residual reducing sugars by a DNS assay with a glucose calibration curve.",
+      "locator": "Materials and Methods: Measurement parameters (sec2-8)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+      "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+      "claim": "Statistical analysis defines reported data as mean ± standard deviation and generally describes three independent replicates. The specific fermenter methods state three repeats for the 5-L experiment and two for the 50-L experiment.",
+      "locator": "Materials and Methods: Statistical analysis (sec2-16); Batch fermentation methods (sec2-12 and sec2-13)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.14202/vetworld.2025.1759-1776",
+      "title": "Myo et al. (2025). Cost-effective medium optimization and functional enhancement of Lactiplantibacillus plantarum 22F for industrial-scale probiotic production in swine feed",
+      "claim": "Copyright is attributed to Myo et al. 2025. The article is distributed under Creative Commons Attribution 4.0; its data carry the stated CC0 waiver unless otherwise indicated.",
+      "locator": "Article permissions and copyright statement",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "measurement_basis",
+      "condition_id": "batch-50l",
+      "reason": "The general statement of three independent replicates conflicts with the explicit statement that the 50-L experiment was performed twice. The exact replicate structure underlying each ± value is unresolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The qualitative source statement and Table 5 establish the authors' paired harvest comparison, but neither the available cross-scale data nor within-scale non-significance statements establish statistical equivalence."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified external PISCES resource match was established for this study."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T08:44:34Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate L22F viable-cell harvest comparison at 5 L and 50 L",
+      "history_file": "history/records/lactiplantibacillus-plantarum-22f-scale-transfer/2026-12-13T084434Z-codex-discover-yeast-fungal-34c754.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T08:50:31Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Preserve the approximate 50-L inoculum dose",
+      "history_file": "history/records/lactiplantibacillus-plantarum-22f-scale-transfer/2026-12-13T085031Z-codex-researcher-e35c04.yaml"
+    }
+  ]
+}

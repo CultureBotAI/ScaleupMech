@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/halomonas-halophila-dsm4770-salty-whey-phb-scale-transfer.yaml",
+    "slug": "halomonas-halophila-dsm4770-salty-whey-phb-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T134921Z-codex-discover-yeast-fungal-bfa1e9",
+    "timestamp": "2026-12-13T13:49:21Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate DSM4770 salty-whey PHB scale transfer",
+      "details": "Add three independently reviewed actual DSM4770 cultures, preserving source means versus maxima, unequal sampling, the unexplained flask reference and the 2 L versus 500 mL volume wording. Experimental attribution remains article sourced; official DSMZ identity and collection-number metadata are context only. Private collection-scope finding resolved before CREATE. Prospective science authored by codex-discover-yeast-fungal; root executes the native writer."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/streptomyces-albulus-pl05-epsilon-polylysine-scale-context.yaml",
+    "slug": "streptomyces-albulus-pl05-epsilon-polylysine-scale-context"
+  },
+  "session": {
+    "id": "2026-12-19T182746Z-codex-researcher-ed5011",
+    "timestamp": "2026-12-19T18:27:46Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Create source-labelled PL05 cultivation-scale context",
+      "details": "Read complete original Yang2023 PMC XML, six original figures and original DOCX with two supplemental figures. Preserve distinct volume roles, source-calculated percentages, graph-only gaps, differing medium/pH/treatment/time contexts and source discrepancies; no inferred controls or unit conversions."
+    }
+  ]
+}

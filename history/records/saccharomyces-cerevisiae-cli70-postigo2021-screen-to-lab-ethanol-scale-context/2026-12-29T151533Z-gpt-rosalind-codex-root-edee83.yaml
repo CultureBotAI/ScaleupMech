@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-cli70-postigo2021-screen-to-lab-ethanol-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-cli70-postigo2021-screen-to-lab-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T151533Z-gpt-rosalind-codex-root-edee83",
+    "timestamp": "2026-12-29T15:15:33Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Reconcile Postigo2021 cli70 source evidence levels",
+      "details": "Address issues164 and165: retain volatile class totals as empirical observations with unresolved aggregation, and classify Table5 Q1/Q2 values as the authors calibrated Trolox-equivalent calculations distinct from raw measured responses. Preserve every complete quantity object, volume, non-detection, Qt discrepancy, Table6 occurrence, comparison and prior history. Independent correction review: 20261229T150653Z-postigo2021-issues164-165-successor-independent."
+    }
+  ]
+}

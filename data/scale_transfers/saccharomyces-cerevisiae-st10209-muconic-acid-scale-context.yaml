@@ -1,0 +1,792 @@
+{
+  "id": "ScaleupMech:saccharomyces-cerevisiae-st10209-muconic-acid-scale-context",
+  "name": "Saccharomyces cerevisiae ST10209 muconic-acid concentration across fed-batch scales",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Three actual ST10209 fed-batch runs retain five source-reported concentration/time observations and eight volume observations. The authors’ scale-up robustness interpretation remains context alongside unequal times, single-run data and the conflicting 10 L starting-volume statements.",
+  "organism": {
+    "reported_name": "Saccharomyces cerevisiae",
+    "strain_label": "ST10209",
+    "strain_identifier": "ST10209",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1002/bit.27992",
+        "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+        "claim": "The article explicitly identifies engineered Saccharomyces cerevisiae ST10209 as the strain used in the selected 2, 10 and 50 L fed-batch fermentations. Section 3.3 distinguishes this strain from ST8943 and other engineering intermediates. Section 2.1 states that the yeast strains derive from CEN.PK113-7D, but no collection crosswalk or complete supplementary genotype is imported here.",
+        "locator": "Abstract; Sections 2.1 Strain construction, 3.3 Combination of the beneficial metabolic engineering strategies further enhance the CCM production, and 3.4 Controlled fed-batch fermentation and scale-up; Table 1 caption",
+        "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Selected current-study 2, 10 and 50 L ST10209 cultivation results. The source compares overall production performance, but this narrow concentration cohort does not create pair-specific statistical comparisons from unmatched timepoints.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1002/bit.27992",
+        "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+        "claim": "The article explicitly identifies engineered Saccharomyces cerevisiae ST10209 as the strain used in the selected 2, 10 and 50 L fed-batch fermentations. Section 3.3 distinguishes this strain from ST8943 and other engineering intermediates. Section 2.1 states that the yeast strains derive from CEN.PK113-7D, but no collection crosswalk or complete supplementary genotype is imported here.",
+        "locator": "Abstract; Sections 2.1 Strain construction, 3.3 Combination of the beneficial metabolic engineering strategies further enhance the CCM production, and 3.4 Controlled fed-batch fermentation and scale-up; Table 1 caption",
+        "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+      },
+      {
+        "reference": "https://doi.org/10.1002/bit.27992",
+        "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+        "claim": "Figure 5 states that the data come from a single replicate. The 2 and 10 L runs ended when agitation reached its highest rate; the 50 L run ended earlier due to its high demand, without a further explanation imported here. The 10 L run lacks manual sampling between 25 and 94 h. Section 2.5 distinguishes automatic sampling in the 2 L system from manual sampling in the larger systems. Table 1 supplies no dispersion for these titers; triplicates and SD in separate strain-screening figures are not transferred.",
+        "locator": "Section 2.5 final sentence; actual Figure 5 caption and Table 1, p. 384; separate Figure 4 caption in Section 3.3",
+        "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+      },
+      {
+        "reference": "https://doi.org/10.1002/bit.27992",
+        "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+        "claim": "The authors explicitly test scalability by cultivating ST10209 in 10 and 50 L systems and describe their titers, yields and productivities collectively as higher or comparable to the 2 L results. Their overall robustness interpretation is preserved as source context. The selected five titer observations occur at unequal times and unequal run endpoints, with single-run data and different sampling. This narrow SCALE_CONTEXT record does not infer pair-specific statistical equivalence, interpolate common times or manufacture a controlled volume-only effect.",
+        "locator": "Section 3.4 final paragraph; Section 4 Discussion, scale-up interpretation; actual Table 1 and Figure 5 caption",
+        "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+      },
+      {
+        "reference": "https://doi.org/10.1002/bit.27992",
+        "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+        "claim": "The selected cohort excludes earlier ST8943 fermentations, other engineered strains, physical microplate cultures in FIT medium, biomass, PCA and ethanol endpoints, source-calculated yields/productivities and downstream recovery/economic claims. Main-paper strain-screen statistics do not describe the reactor runs. Supporting information and cited full-text methods have not been independently inspected for this draft; uninspected supplement details are not asserted.",
+        "locator": "Sections 2.1–2.5, 3.3–3.4 and 4; Table 1 column definitions; Figure 5 caption; Supporting information entry",
+        "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "st10209-2l-fedbatch",
+      "name": "ST10209 2 L working-volume fed-batch run",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual glucose-limited fed-batch cultivation with the source control targets; starting-volume roles and the single-run sampling limits are retained.",
+      "volumes": [
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "2",
+            "qualifier": "REPORTED",
+            "value": 2,
+            "unit": "L",
+            "basis": "Source-designated working volume of the fermenter in Section 2.5; distinct from starting broth and not a measured constant or final fed-batch fill.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1002/bit.27992",
+                "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+                "claim": "Section 2.5 explicitly describes 2 L working-volume controlled bioreactors and 10 and 50 L working-volume stainless-steel fermenters. These source-designated working volumes are distinct from the reported starting medium or broth amounts. They do not establish nominal vessel capacity, a constant realized fed-batch fill or final broth volume.",
+                "locator": "Section 2.5 Fed-batch fermentation, opening sentences",
+                "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+              },
+              {
+                "reference": "https://doi.org/10.1002/bit.27992",
+                "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+                "claim": "Section 2.5 gives starting batch medium of 1.3 L in the 2 L fermenter and 6.0 L in the 10 L fermenter. Figure 5 instead labels starting fermentation broth as 1.3, 5 and 25 L for the 2, 10 and 50 L systems. The 10 L medium and broth statements are retained separately without reconciliation or summing inoculum. The 25 L is an initial actual broth amount, not the 50 L working-volume designation.",
+                "locator": "Section 2.5 starting batch-medium sentence; actual Figure 5 caption, journal p. 384 / PDF p. 9",
+                "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "1.3",
+            "qualifier": "REPORTED",
+            "value": 1.3,
+            "unit": "L",
+            "basis": "Starting batch-medium amount explicitly assigned to the 2 L system; Figure 5 separately uses the same literal for starting broth. No seed volume is added.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1002/bit.27992",
+                "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+                "claim": "Section 2.5 gives starting batch medium of 1.3 L in the 2 L fermenter and 6.0 L in the 10 L fermenter. Figure 5 instead labels starting fermentation broth as 1.3, 5 and 25 L for the 2, 10 and 50 L systems. The 10 L medium and broth statements are retained separately without reconciliation or summing inoculum. The 25 L is an initial actual broth amount, not the 50 L working-volume designation.",
+                "locator": "Section 2.5 starting batch-medium sentence; actual Figure 5 caption, journal p. 384 / PDF p. 9",
+                "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+              },
+              {
+                "reference": "https://doi.org/10.1002/bit.27992",
+                "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+                "claim": "The source prepares overnight ST10209 inocula in YPD: 125 ml medium in 500-ml flasks, one for the 2 L and four for the 10 L fermenter, and five 2000 ml flasks with 500 ml medium each for the 50 L fermenter. These are upstream seed contexts. Their capacities, counts and medium amounts are not summed to create production or inoculum volumes, and a seed vessel is not another retained production scale.",
+                "locator": "Section 2.5 Fed-batch fermentation, inoculum sentence",
+                "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "quantity": {
+            "reported_value": "1.3",
+            "qualifier": "REPORTED",
+            "value": 1.3,
+            "unit": "L",
+            "basis": "Starting fermentation broth explicitly assigned to the 2 L run in Figure 5. This actual starting-broth observation is separate from the Section 2.5 initial batch-medium amount with the same literal; it is not a nominal capacity, constant or final fed-batch fill, or inferred sum of seed cultures.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1002/bit.27992",
+                "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+                "claim": "Section 2.5 gives starting batch medium of 1.3 L in the 2 L fermenter and 6.0 L in the 10 L fermenter. Figure 5 instead labels starting fermentation broth as 1.3, 5 and 25 L for the 2, 10 and 50 L systems. The 10 L medium and broth statements are retained separately without reconciliation or summing inoculum. The 25 L is an initial actual broth amount, not the 50 L working-volume designation.",
+                "locator": "Section 2.5 starting batch-medium sentence; actual Figure 5 caption, journal p. 384 / PDF p. 9",
+                "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Starting batch and glucose feed described in Section 2.5. Initial glucose amount and reactor-specific assay details remain unresolved; no microplate medium is substituted.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Section 2.5 describes the starting batch recipe with 10 g/L yeast extract, ammonium sulfate, phosphate, sodium chloride, magnesium and calcium salts and a listed trace-metal solution. Its parenthetical medium amounts explicitly identify the 2 and 10 L systems; no separate 50 L initial recipe is given. The feed contains 600 g/L glucose and the specified nutrient salts/trace-metal solution. An initial batch glucose concentration is not stated in that paragraph. The earlier microplate mineral, YPD and FIT formulations are not silently substituted for the reactor starting medium.",
+            "locator": "Sections 2.2 Medium and strain cultivation and 2.5 Fed-batch fermentation, batch recipe and feed sentences",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "The article explicitly identifies engineered Saccharomyces cerevisiae ST10209 as the strain used in the selected 2, 10 and 50 L fed-batch fermentations. Section 3.3 distinguishes this strain from ST8943 and other engineering intermediates. Section 2.1 states that the yeast strains derive from CEN.PK113-7D, but no collection crosswalk or complete supplementary genotype is imported here.",
+          "locator": "Abstract; Sections 2.1 Strain construction, 3.3 Combination of the beneficial metabolic engineering strategies further enhance the CCM production, and 3.4 Controlled fed-batch fermentation and scale-up; Table 1 caption",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "Section 2.5 explicitly describes 2 L working-volume controlled bioreactors and 10 and 50 L working-volume stainless-steel fermenters. These source-designated working volumes are distinct from the reported starting medium or broth amounts. They do not establish nominal vessel capacity, a constant realized fed-batch fill or final broth volume.",
+          "locator": "Section 2.5 Fed-batch fermentation, opening sentences",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "Section 2.5 gives starting batch medium of 1.3 L in the 2 L fermenter and 6.0 L in the 10 L fermenter. Figure 5 instead labels starting fermentation broth as 1.3, 5 and 25 L for the 2, 10 and 50 L systems. The 10 L medium and broth statements are retained separately without reconciliation or summing inoculum. The 25 L is an initial actual broth amount, not the 50 L working-volume designation.",
+          "locator": "Section 2.5 starting batch-medium sentence; actual Figure 5 caption, journal p. 384 / PDF p. 9",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "Section 2.5 describes the starting batch recipe with 10 g/L yeast extract, ammonium sulfate, phosphate, sodium chloride, magnesium and calcium salts and a listed trace-metal solution. Its parenthetical medium amounts explicitly identify the 2 and 10 L systems; no separate 50 L initial recipe is given. The feed contains 600 g/L glucose and the specified nutrient salts/trace-metal solution. An initial batch glucose concentration is not stated in that paragraph. The earlier microplate mineral, YPD and FIT formulations are not silently substituted for the reactor starting medium.",
+          "locator": "Sections 2.2 Medium and strain cultivation and 2.5 Fed-batch fermentation, batch recipe and feed sentences",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "The source prepares overnight ST10209 inocula in YPD: 125 ml medium in 500-ml flasks, one for the 2 L and four for the 10 L fermenter, and five 2000 ml flasks with 500 ml medium each for the 50 L fermenter. These are upstream seed contexts. Their capacities, counts and medium amounts are not summed to create production or inoculum volumes, and a seed vessel is not another retained production scale.",
+          "locator": "Section 2.5 Fed-batch fermentation, inoculum sentence",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "The reactor cultures are controlled at 30 °C, receive filter-sterilized air at 1 vvm, and target dissolved oxygen at 20% saturation by changing stirring speed. pH is controlled at 6.0 ± 0.1 with acid/base addition and antifoam is added on sensor demand. The 2 L vessel has two six-blade Rushton turbines and four baffles, while the 10 and 50 L systems have three turbines and different temperature-control hardware. Shared targets do not establish identical realized mixing, oxygen transfer or feeding trajectories.",
+          "locator": "Section 2.5 Fed-batch fermentation, temperature, aeration, control, impeller and sampling descriptions",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "Figure 5 states that the data come from a single replicate. The 2 and 10 L runs ended when agitation reached its highest rate; the 50 L run ended earlier due to its high demand, without a further explanation imported here. The 10 L run lacks manual sampling between 25 and 94 h. Section 2.5 distinguishes automatic sampling in the 2 L system from manual sampling in the larger systems. Table 1 supplies no dispersion for these titers; triplicates and SD in separate strain-screening figures are not transferred.",
+          "locator": "Section 2.5 final sentence; actual Figure 5 caption and Table 1, p. 384; separate Figure 4 caption in Section 3.3",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        }
+      ]
+    },
+    {
+      "condition_id": "st10209-10l-fedbatch",
+      "name": "ST10209 10 L working-volume fed-batch run",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual glucose-limited fed-batch cultivation with the source control targets; starting-volume roles and the single-run sampling limits are retained.",
+      "volumes": [
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "10",
+            "qualifier": "REPORTED",
+            "value": 10,
+            "unit": "L",
+            "basis": "Source-designated working volume of the fermenter in Section 2.5; distinct from starting broth and not a measured constant or final fed-batch fill.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1002/bit.27992",
+                "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+                "claim": "Section 2.5 explicitly describes 2 L working-volume controlled bioreactors and 10 and 50 L working-volume stainless-steel fermenters. These source-designated working volumes are distinct from the reported starting medium or broth amounts. They do not establish nominal vessel capacity, a constant realized fed-batch fill or final broth volume.",
+                "locator": "Section 2.5 Fed-batch fermentation, opening sentences",
+                "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+              },
+              {
+                "reference": "https://doi.org/10.1002/bit.27992",
+                "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+                "claim": "Section 2.5 gives starting batch medium of 1.3 L in the 2 L fermenter and 6.0 L in the 10 L fermenter. Figure 5 instead labels starting fermentation broth as 1.3, 5 and 25 L for the 2, 10 and 50 L systems. The 10 L medium and broth statements are retained separately without reconciliation or summing inoculum. The 25 L is an initial actual broth amount, not the 50 L working-volume designation.",
+                "locator": "Section 2.5 starting batch-medium sentence; actual Figure 5 caption, journal p. 384 / PDF p. 9",
+                "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "6.0",
+            "qualifier": "REPORTED",
+            "value": 6.0,
+            "unit": "L",
+            "basis": "Section 2.5 starting batch-medium amount for the 10 L system; Figure 5 instead reports starting broth 5 L. The discrepancy is unresolved.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1002/bit.27992",
+                "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+                "claim": "Section 2.5 gives starting batch medium of 1.3 L in the 2 L fermenter and 6.0 L in the 10 L fermenter. Figure 5 instead labels starting fermentation broth as 1.3, 5 and 25 L for the 2, 10 and 50 L systems. The 10 L medium and broth statements are retained separately without reconciliation or summing inoculum. The 25 L is an initial actual broth amount, not the 50 L working-volume designation.",
+                "locator": "Section 2.5 starting batch-medium sentence; actual Figure 5 caption, journal p. 384 / PDF p. 9",
+                "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Figure 5 starting fermentation-broth amount for the 10 L system, not final broth or working-volume capacity; retained alongside Methods initial medium 6.0 L without reconciliation.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1002/bit.27992",
+                "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+                "claim": "Section 2.5 gives starting batch medium of 1.3 L in the 2 L fermenter and 6.0 L in the 10 L fermenter. Figure 5 instead labels starting fermentation broth as 1.3, 5 and 25 L for the 2, 10 and 50 L systems. The 10 L medium and broth statements are retained separately without reconciliation or summing inoculum. The 25 L is an initial actual broth amount, not the 50 L working-volume designation.",
+                "locator": "Section 2.5 starting batch-medium sentence; actual Figure 5 caption, journal p. 384 / PDF p. 9",
+                "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Starting batch and glucose feed described in Section 2.5. Initial glucose amount and reactor-specific assay details remain unresolved; no microplate medium is substituted.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Section 2.5 describes the starting batch recipe with 10 g/L yeast extract, ammonium sulfate, phosphate, sodium chloride, magnesium and calcium salts and a listed trace-metal solution. Its parenthetical medium amounts explicitly identify the 2 and 10 L systems; no separate 50 L initial recipe is given. The feed contains 600 g/L glucose and the specified nutrient salts/trace-metal solution. An initial batch glucose concentration is not stated in that paragraph. The earlier microplate mineral, YPD and FIT formulations are not silently substituted for the reactor starting medium.",
+            "locator": "Sections 2.2 Medium and strain cultivation and 2.5 Fed-batch fermentation, batch recipe and feed sentences",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "The article explicitly identifies engineered Saccharomyces cerevisiae ST10209 as the strain used in the selected 2, 10 and 50 L fed-batch fermentations. Section 3.3 distinguishes this strain from ST8943 and other engineering intermediates. Section 2.1 states that the yeast strains derive from CEN.PK113-7D, but no collection crosswalk or complete supplementary genotype is imported here.",
+          "locator": "Abstract; Sections 2.1 Strain construction, 3.3 Combination of the beneficial metabolic engineering strategies further enhance the CCM production, and 3.4 Controlled fed-batch fermentation and scale-up; Table 1 caption",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "Section 2.5 explicitly describes 2 L working-volume controlled bioreactors and 10 and 50 L working-volume stainless-steel fermenters. These source-designated working volumes are distinct from the reported starting medium or broth amounts. They do not establish nominal vessel capacity, a constant realized fed-batch fill or final broth volume.",
+          "locator": "Section 2.5 Fed-batch fermentation, opening sentences",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "Section 2.5 gives starting batch medium of 1.3 L in the 2 L fermenter and 6.0 L in the 10 L fermenter. Figure 5 instead labels starting fermentation broth as 1.3, 5 and 25 L for the 2, 10 and 50 L systems. The 10 L medium and broth statements are retained separately without reconciliation or summing inoculum. The 25 L is an initial actual broth amount, not the 50 L working-volume designation.",
+          "locator": "Section 2.5 starting batch-medium sentence; actual Figure 5 caption, journal p. 384 / PDF p. 9",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "Section 2.5 describes the starting batch recipe with 10 g/L yeast extract, ammonium sulfate, phosphate, sodium chloride, magnesium and calcium salts and a listed trace-metal solution. Its parenthetical medium amounts explicitly identify the 2 and 10 L systems; no separate 50 L initial recipe is given. The feed contains 600 g/L glucose and the specified nutrient salts/trace-metal solution. An initial batch glucose concentration is not stated in that paragraph. The earlier microplate mineral, YPD and FIT formulations are not silently substituted for the reactor starting medium.",
+          "locator": "Sections 2.2 Medium and strain cultivation and 2.5 Fed-batch fermentation, batch recipe and feed sentences",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "The source prepares overnight ST10209 inocula in YPD: 125 ml medium in 500-ml flasks, one for the 2 L and four for the 10 L fermenter, and five 2000 ml flasks with 500 ml medium each for the 50 L fermenter. These are upstream seed contexts. Their capacities, counts and medium amounts are not summed to create production or inoculum volumes, and a seed vessel is not another retained production scale.",
+          "locator": "Section 2.5 Fed-batch fermentation, inoculum sentence",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "The reactor cultures are controlled at 30 °C, receive filter-sterilized air at 1 vvm, and target dissolved oxygen at 20% saturation by changing stirring speed. pH is controlled at 6.0 ± 0.1 with acid/base addition and antifoam is added on sensor demand. The 2 L vessel has two six-blade Rushton turbines and four baffles, while the 10 and 50 L systems have three turbines and different temperature-control hardware. Shared targets do not establish identical realized mixing, oxygen transfer or feeding trajectories.",
+          "locator": "Section 2.5 Fed-batch fermentation, temperature, aeration, control, impeller and sampling descriptions",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "Figure 5 states that the data come from a single replicate. The 2 and 10 L runs ended when agitation reached its highest rate; the 50 L run ended earlier due to its high demand, without a further explanation imported here. The 10 L run lacks manual sampling between 25 and 94 h. Section 2.5 distinguishes automatic sampling in the 2 L system from manual sampling in the larger systems. Table 1 supplies no dispersion for these titers; triplicates and SD in separate strain-screening figures are not transferred.",
+          "locator": "Section 2.5 final sentence; actual Figure 5 caption and Table 1, p. 384; separate Figure 4 caption in Section 3.3",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        }
+      ]
+    },
+    {
+      "condition_id": "st10209-50l-fedbatch",
+      "name": "ST10209 50 L working-volume fed-batch run",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual glucose-limited fed-batch cultivation with the source control targets; starting-volume roles and the single-run sampling limits are retained.",
+      "volumes": [
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "L",
+            "basis": "Source-designated working volume of the fermenter in Section 2.5; distinct from starting broth and not a measured constant or final fed-batch fill.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1002/bit.27992",
+                "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+                "claim": "Section 2.5 explicitly describes 2 L working-volume controlled bioreactors and 10 and 50 L working-volume stainless-steel fermenters. These source-designated working volumes are distinct from the reported starting medium or broth amounts. They do not establish nominal vessel capacity, a constant realized fed-batch fill or final broth volume.",
+                "locator": "Section 2.5 Fed-batch fermentation, opening sentences",
+                "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+              },
+              {
+                "reference": "https://doi.org/10.1002/bit.27992",
+                "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+                "claim": "Section 2.5 gives starting batch medium of 1.3 L in the 2 L fermenter and 6.0 L in the 10 L fermenter. Figure 5 instead labels starting fermentation broth as 1.3, 5 and 25 L for the 2, 10 and 50 L systems. The 10 L medium and broth statements are retained separately without reconciliation or summing inoculum. The 25 L is an initial actual broth amount, not the 50 L working-volume designation.",
+                "locator": "Section 2.5 starting batch-medium sentence; actual Figure 5 caption, journal p. 384 / PDF p. 9",
+                "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "ACTUAL_CULTURE_VOLUME",
+          "quantity": {
+            "reported_value": "25",
+            "qualifier": "REPORTED",
+            "value": 25,
+            "unit": "L",
+            "basis": "Figure 5 starting fermentation-broth amount for the 50 L system; not a separate nominal capacity, final broth or inferred sum of seed flasks.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1002/bit.27992",
+                "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+                "claim": "Section 2.5 gives starting batch medium of 1.3 L in the 2 L fermenter and 6.0 L in the 10 L fermenter. Figure 5 instead labels starting fermentation broth as 1.3, 5 and 25 L for the 2, 10 and 50 L systems. The 10 L medium and broth statements are retained separately without reconciliation or summing inoculum. The 25 L is an initial actual broth amount, not the 50 L working-volume designation.",
+                "locator": "Section 2.5 starting batch-medium sentence; actual Figure 5 caption, journal p. 384 / PDF p. 9",
+                "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+              },
+              {
+                "reference": "https://doi.org/10.1002/bit.27992",
+                "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+                "claim": "The source prepares overnight ST10209 inocula in YPD: 125 ml medium in 500-ml flasks, one for the 2 L and four for the 10 L fermenter, and five 2000 ml flasks with 500 ml medium each for the 50 L fermenter. These are upstream seed contexts. Their capacities, counts and medium amounts are not summed to create production or inoculum volumes, and a seed vessel is not another retained production scale.",
+                "locator": "Section 2.5 Fed-batch fermentation, inoculum sentence",
+                "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Starting batch and glucose feed described in Section 2.5. Initial glucose amount and reactor-specific assay details remain unresolved; no microplate medium is substituted. The 50 L initial recipe is not separately restated.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Section 2.5 describes the starting batch recipe with 10 g/L yeast extract, ammonium sulfate, phosphate, sodium chloride, magnesium and calcium salts and a listed trace-metal solution. Its parenthetical medium amounts explicitly identify the 2 and 10 L systems; no separate 50 L initial recipe is given. The feed contains 600 g/L glucose and the specified nutrient salts/trace-metal solution. An initial batch glucose concentration is not stated in that paragraph. The earlier microplate mineral, YPD and FIT formulations are not silently substituted for the reactor starting medium.",
+            "locator": "Sections 2.2 Medium and strain cultivation and 2.5 Fed-batch fermentation, batch recipe and feed sentences",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "The article explicitly identifies engineered Saccharomyces cerevisiae ST10209 as the strain used in the selected 2, 10 and 50 L fed-batch fermentations. Section 3.3 distinguishes this strain from ST8943 and other engineering intermediates. Section 2.1 states that the yeast strains derive from CEN.PK113-7D, but no collection crosswalk or complete supplementary genotype is imported here.",
+          "locator": "Abstract; Sections 2.1 Strain construction, 3.3 Combination of the beneficial metabolic engineering strategies further enhance the CCM production, and 3.4 Controlled fed-batch fermentation and scale-up; Table 1 caption",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "Section 2.5 explicitly describes 2 L working-volume controlled bioreactors and 10 and 50 L working-volume stainless-steel fermenters. These source-designated working volumes are distinct from the reported starting medium or broth amounts. They do not establish nominal vessel capacity, a constant realized fed-batch fill or final broth volume.",
+          "locator": "Section 2.5 Fed-batch fermentation, opening sentences",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "Section 2.5 gives starting batch medium of 1.3 L in the 2 L fermenter and 6.0 L in the 10 L fermenter. Figure 5 instead labels starting fermentation broth as 1.3, 5 and 25 L for the 2, 10 and 50 L systems. The 10 L medium and broth statements are retained separately without reconciliation or summing inoculum. The 25 L is an initial actual broth amount, not the 50 L working-volume designation.",
+          "locator": "Section 2.5 starting batch-medium sentence; actual Figure 5 caption, journal p. 384 / PDF p. 9",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "Section 2.5 describes the starting batch recipe with 10 g/L yeast extract, ammonium sulfate, phosphate, sodium chloride, magnesium and calcium salts and a listed trace-metal solution. Its parenthetical medium amounts explicitly identify the 2 and 10 L systems; no separate 50 L initial recipe is given. The feed contains 600 g/L glucose and the specified nutrient salts/trace-metal solution. An initial batch glucose concentration is not stated in that paragraph. The earlier microplate mineral, YPD and FIT formulations are not silently substituted for the reactor starting medium.",
+          "locator": "Sections 2.2 Medium and strain cultivation and 2.5 Fed-batch fermentation, batch recipe and feed sentences",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "The source prepares overnight ST10209 inocula in YPD: 125 ml medium in 500-ml flasks, one for the 2 L and four for the 10 L fermenter, and five 2000 ml flasks with 500 ml medium each for the 50 L fermenter. These are upstream seed contexts. Their capacities, counts and medium amounts are not summed to create production or inoculum volumes, and a seed vessel is not another retained production scale.",
+          "locator": "Section 2.5 Fed-batch fermentation, inoculum sentence",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "The reactor cultures are controlled at 30 °C, receive filter-sterilized air at 1 vvm, and target dissolved oxygen at 20% saturation by changing stirring speed. pH is controlled at 6.0 ± 0.1 with acid/base addition and antifoam is added on sensor demand. The 2 L vessel has two six-blade Rushton turbines and four baffles, while the 10 and 50 L systems have three turbines and different temperature-control hardware. Shared targets do not establish identical realized mixing, oxygen transfer or feeding trajectories.",
+          "locator": "Section 2.5 Fed-batch fermentation, temperature, aeration, control, impeller and sampling descriptions",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        },
+        {
+          "reference": "https://doi.org/10.1002/bit.27992",
+          "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+          "claim": "Figure 5 states that the data come from a single replicate. The 2 and 10 L runs ended when agitation reached its highest rate; the 50 L run ended earlier due to its high demand, without a further explanation imported here. The 10 L run lacks manual sampling between 25 and 94 h. Section 2.5 distinguishes automatic sampling in the 2 L system from manual sampling in the larger systems. Table 1 supplies no dispersion for these titers; triplicates and SD in separate strain-screening figures are not transferred.",
+          "locator": "Section 2.5 final sentence; actual Figure 5 caption and Table 1, p. 384; separate Figure 4 caption in Section 3.3",
+          "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "st10209-2l-fedbatch-ccm-92p97h",
+      "condition_id": "st10209-2l-fedbatch",
+      "endpoint": "TITER",
+      "name": "cis,cis-Muconic acid concentration",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "16.6",
+        "qualifier": "REPORTED",
+        "value": 16.6,
+        "unit": "g/L",
+        "basis": "Table 1 concentration in the 2 L ST10209 fermentation at 92.97 h. Single-replicate run; no dispersion supplied. Not a yield, rate, recovered mass or interpolated common-time result.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Section 2.4 describes HPLC determination of CCM and PCA, including an Aminex HPX-87H column at 60 °C and respective UV detection wavelengths. Its brief sample-preparation description specifically concerns diluted 72 h subcultures. That description does not independently establish reactor-sample dilution, recovery, calibration uncertainty or analytical replication. The cited Wang et al. 2020 method was not separately inspected. The selected Table 1 titers are empirical source concentration results, not source-calculated yield or productivity columns.",
+            "locator": "Section 2.4 Metabolite quantification; Section 3.4 and actual Table 1 Titer (g/L) column, p. 384",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          },
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Table 1 assigns the 2 L ST10209 run CCM titers of 16.6 g/L at 92.97 h and 22.5 g/L at 117.80 h. The two cells are separate times in the same scale-specific run. Figure 5a identifies the muconic-acid series and annotates 22.5 g/L; no plotted coordinate is digitized or substituted for a table value.",
+            "locator": "Actual Table 1, 2 L rows and Time points (h)/Titer (g/L) headers; actual Figure 5a and caption, p. 384",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          },
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Figure 5 states that the data come from a single replicate. The 2 and 10 L runs ended when agitation reached its highest rate; the 50 L run ended earlier due to its high demand, without a further explanation imported here. The 10 L run lacks manual sampling between 25 and 94 h. Section 2.5 distinguishes automatic sampling in the 2 L system from manual sampling in the larger systems. Table 1 supplies no dispersion for these titers; triplicates and SD in separate strain-screening figures are not transferred.",
+            "locator": "Section 2.5 final sentence; actual Figure 5 caption and Table 1, p. 384; separate Figure 4 caption in Section 3.3",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          }
+        ]
+      },
+      "sampling_context": "Exact Table 1 time 92.97 h. Figure 5 documents single-replicate data, differing terminal times and the 10 L manual-sampling gap; those limitations remain explicit."
+    },
+    {
+      "measurement_id": "st10209-2l-fedbatch-ccm-117p80h",
+      "condition_id": "st10209-2l-fedbatch",
+      "endpoint": "TITER",
+      "name": "cis,cis-Muconic acid concentration",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "22.5",
+        "qualifier": "REPORTED",
+        "value": 22.5,
+        "unit": "g/L",
+        "basis": "Table 1 concentration in the 2 L ST10209 fermentation at 117.80 h. Single-replicate run; no dispersion supplied. Not a yield, rate, recovered mass or interpolated common-time result.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Section 2.4 describes HPLC determination of CCM and PCA, including an Aminex HPX-87H column at 60 °C and respective UV detection wavelengths. Its brief sample-preparation description specifically concerns diluted 72 h subcultures. That description does not independently establish reactor-sample dilution, recovery, calibration uncertainty or analytical replication. The cited Wang et al. 2020 method was not separately inspected. The selected Table 1 titers are empirical source concentration results, not source-calculated yield or productivity columns.",
+            "locator": "Section 2.4 Metabolite quantification; Section 3.4 and actual Table 1 Titer (g/L) column, p. 384",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          },
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Table 1 assigns the 2 L ST10209 run CCM titers of 16.6 g/L at 92.97 h and 22.5 g/L at 117.80 h. The two cells are separate times in the same scale-specific run. Figure 5a identifies the muconic-acid series and annotates 22.5 g/L; no plotted coordinate is digitized or substituted for a table value.",
+            "locator": "Actual Table 1, 2 L rows and Time points (h)/Titer (g/L) headers; actual Figure 5a and caption, p. 384",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          },
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Figure 5 states that the data come from a single replicate. The 2 and 10 L runs ended when agitation reached its highest rate; the 50 L run ended earlier due to its high demand, without a further explanation imported here. The 10 L run lacks manual sampling between 25 and 94 h. Section 2.5 distinguishes automatic sampling in the 2 L system from manual sampling in the larger systems. Table 1 supplies no dispersion for these titers; triplicates and SD in separate strain-screening figures are not transferred.",
+            "locator": "Section 2.5 final sentence; actual Figure 5 caption and Table 1, p. 384; separate Figure 4 caption in Section 3.3",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          }
+        ]
+      },
+      "sampling_context": "Exact Table 1 time 117.80 h. Figure 5 documents single-replicate data, differing terminal times and the 10 L manual-sampling gap; those limitations remain explicit. The Figure 5 caption identifies this annotated titer as the highest achieved in its respective individual run; this is not a population maximum or a prediction for a longer run."
+    },
+    {
+      "measurement_id": "st10209-10l-fedbatch-ccm-94p25h",
+      "condition_id": "st10209-10l-fedbatch",
+      "endpoint": "TITER",
+      "name": "cis,cis-Muconic acid concentration",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "19.2",
+        "qualifier": "REPORTED",
+        "value": 19.2,
+        "unit": "g/L",
+        "basis": "Table 1 concentration in the 10 L ST10209 fermentation at 94.25 h. Single-replicate run; no dispersion supplied. Not a yield, rate, recovered mass or interpolated common-time result.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Section 2.4 describes HPLC determination of CCM and PCA, including an Aminex HPX-87H column at 60 °C and respective UV detection wavelengths. Its brief sample-preparation description specifically concerns diluted 72 h subcultures. That description does not independently establish reactor-sample dilution, recovery, calibration uncertainty or analytical replication. The cited Wang et al. 2020 method was not separately inspected. The selected Table 1 titers are empirical source concentration results, not source-calculated yield or productivity columns.",
+            "locator": "Section 2.4 Metabolite quantification; Section 3.4 and actual Table 1 Titer (g/L) column, p. 384",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          },
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Table 1 assigns the 10 L ST10209 run CCM titers of 19.2 g/L at 94.25 h and 20.8 g/L at 101.25 h. Figure 5b and Section 3.4 identify 20.8 g/L as the final titer for this current run. This is distinct from the same numerical titer attributed elsewhere to the earlier ST8943 study after 149 h.",
+            "locator": "Actual Table 1, 10 L rows and headers; Figure 5b caption and Section 3.4",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          },
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Figure 5 states that the data come from a single replicate. The 2 and 10 L runs ended when agitation reached its highest rate; the 50 L run ended earlier due to its high demand, without a further explanation imported here. The 10 L run lacks manual sampling between 25 and 94 h. Section 2.5 distinguishes automatic sampling in the 2 L system from manual sampling in the larger systems. Table 1 supplies no dispersion for these titers; triplicates and SD in separate strain-screening figures are not transferred.",
+            "locator": "Section 2.5 final sentence; actual Figure 5 caption and Table 1, p. 384; separate Figure 4 caption in Section 3.3",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          }
+        ]
+      },
+      "sampling_context": "Exact Table 1 time 94.25 h. Figure 5 documents single-replicate data, differing terminal times and the 10 L manual-sampling gap; those limitations remain explicit."
+    },
+    {
+      "measurement_id": "st10209-10l-fedbatch-ccm-101p25h",
+      "condition_id": "st10209-10l-fedbatch",
+      "endpoint": "TITER",
+      "name": "cis,cis-Muconic acid concentration",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "20.8",
+        "qualifier": "REPORTED",
+        "value": 20.8,
+        "unit": "g/L",
+        "basis": "Table 1 concentration in the 10 L ST10209 fermentation at 101.25 h. Single-replicate run; no dispersion supplied. Not a yield, rate, recovered mass or interpolated common-time result.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Section 2.4 describes HPLC determination of CCM and PCA, including an Aminex HPX-87H column at 60 °C and respective UV detection wavelengths. Its brief sample-preparation description specifically concerns diluted 72 h subcultures. That description does not independently establish reactor-sample dilution, recovery, calibration uncertainty or analytical replication. The cited Wang et al. 2020 method was not separately inspected. The selected Table 1 titers are empirical source concentration results, not source-calculated yield or productivity columns.",
+            "locator": "Section 2.4 Metabolite quantification; Section 3.4 and actual Table 1 Titer (g/L) column, p. 384",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          },
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Table 1 assigns the 10 L ST10209 run CCM titers of 19.2 g/L at 94.25 h and 20.8 g/L at 101.25 h. Figure 5b and Section 3.4 identify 20.8 g/L as the final titer for this current run. This is distinct from the same numerical titer attributed elsewhere to the earlier ST8943 study after 149 h.",
+            "locator": "Actual Table 1, 10 L rows and headers; Figure 5b caption and Section 3.4",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          },
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Figure 5 states that the data come from a single replicate. The 2 and 10 L runs ended when agitation reached its highest rate; the 50 L run ended earlier due to its high demand, without a further explanation imported here. The 10 L run lacks manual sampling between 25 and 94 h. Section 2.5 distinguishes automatic sampling in the 2 L system from manual sampling in the larger systems. Table 1 supplies no dispersion for these titers; triplicates and SD in separate strain-screening figures are not transferred.",
+            "locator": "Section 2.5 final sentence; actual Figure 5 caption and Table 1, p. 384; separate Figure 4 caption in Section 3.3",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          }
+        ]
+      },
+      "sampling_context": "Exact Table 1 time 101.25 h. Figure 5 documents single-replicate data, differing terminal times and the 10 L manual-sampling gap; those limitations remain explicit. The Figure 5 caption identifies this annotated titer as the highest achieved in its respective individual run; this is not a population maximum or a prediction for a longer run."
+    },
+    {
+      "measurement_id": "st10209-50l-fedbatch-ccm-93p75h",
+      "condition_id": "st10209-50l-fedbatch",
+      "endpoint": "TITER",
+      "name": "cis,cis-Muconic acid concentration",
+      "evidence_level": "OBSERVED",
+      "quantity": {
+        "reported_value": "15.2",
+        "qualifier": "REPORTED",
+        "value": 15.2,
+        "unit": "g/L",
+        "basis": "Table 1 concentration in the 50 L ST10209 fermentation at 93.75 h. Single-replicate run; no dispersion supplied. Not a yield, rate, recovered mass or interpolated common-time result.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Section 2.4 describes HPLC determination of CCM and PCA, including an Aminex HPX-87H column at 60 °C and respective UV detection wavelengths. Its brief sample-preparation description specifically concerns diluted 72 h subcultures. That description does not independently establish reactor-sample dilution, recovery, calibration uncertainty or analytical replication. The cited Wang et al. 2020 method was not separately inspected. The selected Table 1 titers are empirical source concentration results, not source-calculated yield or productivity columns.",
+            "locator": "Section 2.4 Metabolite quantification; Section 3.4 and actual Table 1 Titer (g/L) column, p. 384",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          },
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Table 1 assigns the 50 L ST10209 run CCM titer 15.2 g/L at 93.75 h, consistent with Figure 5c and Section 3.4. The selected result belongs to the deliberately shorter actual cultivation, not a predicted later maximum, matched-duration endpoint or downstream recovered amount.",
+            "locator": "Actual Table 1, 50 L row and headers; Figure 5c caption; Section 3.4",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          },
+          {
+            "reference": "https://doi.org/10.1002/bit.27992",
+            "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+            "claim": "Figure 5 states that the data come from a single replicate. The 2 and 10 L runs ended when agitation reached its highest rate; the 50 L run ended earlier due to its high demand, without a further explanation imported here. The 10 L run lacks manual sampling between 25 and 94 h. Section 2.5 distinguishes automatic sampling in the 2 L system from manual sampling in the larger systems. Table 1 supplies no dispersion for these titers; triplicates and SD in separate strain-screening figures are not transferred.",
+            "locator": "Section 2.5 final sentence; actual Figure 5 caption and Table 1, p. 384; separate Figure 4 caption in Section 3.3",
+            "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+          }
+        ]
+      },
+      "sampling_context": "Exact Table 1 time 93.75 h. Figure 5 documents single-replicate data, differing terminal times and the 10 L manual-sampling gap; those limitations remain explicit. The Figure 5 caption identifies this annotated titer as the highest achieved in its respective individual run; this is not a population maximum or a prediction for a longer run."
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "limitations": [
+    "The source calls 2, 10 and 50 L working-volume fermenters; those labels do not establish constant realized fills, nominal vessel capacities or final broth volumes.",
+    "The 10 L initial-medium 6.0 L and starting-broth 5 L statements are retained as unresolved source reports. No seed amount, feed volume or arithmetic is used to reconcile them.",
+    "The five concentration observations have distinct source timepoints and different terminal durations. No matched-time value, rate, fold change or statistical equivalence is inferred.",
+    "Figure 5 reports single-replicate data. No titer dispersion, independent reactor replication or cross-scale hypothesis test is supplied; separate microplate triplicates are excluded.",
+    "Automatic versus manual sampling differs, and the 10 L series has a stated gap between 25 and 94 h. Lines connecting graphical points are not interpolated measurements.",
+    "Shared temperature, pH, aeration and dissolved-oxygen targets do not establish identical realized mixing, oxygen transfer, feed profiles or a volume-only causal effect.",
+    "Section 2.5 does not state initial batch glucose concentration or separately restate the 50 L starting recipe. Upstream YPD seed cultures and microplate mineral/FIT media are not production-scale substitutes.",
+    "Section 2.4 sample preparation specifically describes 72 h subcultures. Reactor-sample dilution, assay recovery, calibration uncertainty and analytical replication are unresolved; the cited previous assay paper was not read.",
+    "The source’s higher-or-comparable statement covers titer, yield and productivity collectively. It is preserved as interpretation without asserting controlled equivalence for these selected unmatched titer observations.",
+    "Supporting-information genotype and oxygen-transfer data, earlier-strain results, biomass and byproduct endpoints, yield/productivity calculations and downstream/economic claims are outside the retained cohort."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1002/bit.27992",
+      "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+      "claim": "The article explicitly identifies engineered Saccharomyces cerevisiae ST10209 as the strain used in the selected 2, 10 and 50 L fed-batch fermentations. Section 3.3 distinguishes this strain from ST8943 and other engineering intermediates. Section 2.1 states that the yeast strains derive from CEN.PK113-7D, but no collection crosswalk or complete supplementary genotype is imported here.",
+      "locator": "Abstract; Sections 2.1 Strain construction, 3.3 Combination of the beneficial metabolic engineering strategies further enhance the CCM production, and 3.4 Controlled fed-batch fermentation and scale-up; Table 1 caption",
+      "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+    },
+    {
+      "reference": "https://doi.org/10.1002/bit.27992",
+      "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+      "claim": "Section 2.5 explicitly describes 2 L working-volume controlled bioreactors and 10 and 50 L working-volume stainless-steel fermenters. These source-designated working volumes are distinct from the reported starting medium or broth amounts. They do not establish nominal vessel capacity, a constant realized fed-batch fill or final broth volume.",
+      "locator": "Section 2.5 Fed-batch fermentation, opening sentences",
+      "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+    },
+    {
+      "reference": "https://doi.org/10.1002/bit.27992",
+      "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+      "claim": "Section 2.5 gives starting batch medium of 1.3 L in the 2 L fermenter and 6.0 L in the 10 L fermenter. Figure 5 instead labels starting fermentation broth as 1.3, 5 and 25 L for the 2, 10 and 50 L systems. The 10 L medium and broth statements are retained separately without reconciliation or summing inoculum. The 25 L is an initial actual broth amount, not the 50 L working-volume designation.",
+      "locator": "Section 2.5 starting batch-medium sentence; actual Figure 5 caption, journal p. 384 / PDF p. 9",
+      "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+    },
+    {
+      "reference": "https://doi.org/10.1002/bit.27992",
+      "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+      "claim": "Section 2.5 describes the starting batch recipe with 10 g/L yeast extract, ammonium sulfate, phosphate, sodium chloride, magnesium and calcium salts and a listed trace-metal solution. Its parenthetical medium amounts explicitly identify the 2 and 10 L systems; no separate 50 L initial recipe is given. The feed contains 600 g/L glucose and the specified nutrient salts/trace-metal solution. An initial batch glucose concentration is not stated in that paragraph. The earlier microplate mineral, YPD and FIT formulations are not silently substituted for the reactor starting medium.",
+      "locator": "Sections 2.2 Medium and strain cultivation and 2.5 Fed-batch fermentation, batch recipe and feed sentences",
+      "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+    },
+    {
+      "reference": "https://doi.org/10.1002/bit.27992",
+      "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+      "claim": "The source prepares overnight ST10209 inocula in YPD: 125 ml medium in 500-ml flasks, one for the 2 L and four for the 10 L fermenter, and five 2000 ml flasks with 500 ml medium each for the 50 L fermenter. These are upstream seed contexts. Their capacities, counts and medium amounts are not summed to create production or inoculum volumes, and a seed vessel is not another retained production scale.",
+      "locator": "Section 2.5 Fed-batch fermentation, inoculum sentence",
+      "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+    },
+    {
+      "reference": "https://doi.org/10.1002/bit.27992",
+      "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+      "claim": "The reactor cultures are controlled at 30 °C, receive filter-sterilized air at 1 vvm, and target dissolved oxygen at 20% saturation by changing stirring speed. pH is controlled at 6.0 ± 0.1 with acid/base addition and antifoam is added on sensor demand. The 2 L vessel has two six-blade Rushton turbines and four baffles, while the 10 and 50 L systems have three turbines and different temperature-control hardware. Shared targets do not establish identical realized mixing, oxygen transfer or feeding trajectories.",
+      "locator": "Section 2.5 Fed-batch fermentation, temperature, aeration, control, impeller and sampling descriptions",
+      "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+    },
+    {
+      "reference": "https://doi.org/10.1002/bit.27992",
+      "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+      "claim": "Section 2.4 describes HPLC determination of CCM and PCA, including an Aminex HPX-87H column at 60 °C and respective UV detection wavelengths. Its brief sample-preparation description specifically concerns diluted 72 h subcultures. That description does not independently establish reactor-sample dilution, recovery, calibration uncertainty or analytical replication. The cited Wang et al. 2020 method was not separately inspected. The selected Table 1 titers are empirical source concentration results, not source-calculated yield or productivity columns.",
+      "locator": "Section 2.4 Metabolite quantification; Section 3.4 and actual Table 1 Titer (g/L) column, p. 384",
+      "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+    },
+    {
+      "reference": "https://doi.org/10.1002/bit.27992",
+      "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+      "claim": "Table 1 assigns the 2 L ST10209 run CCM titers of 16.6 g/L at 92.97 h and 22.5 g/L at 117.80 h. The two cells are separate times in the same scale-specific run. Figure 5a identifies the muconic-acid series and annotates 22.5 g/L; no plotted coordinate is digitized or substituted for a table value.",
+      "locator": "Actual Table 1, 2 L rows and Time points (h)/Titer (g/L) headers; actual Figure 5a and caption, p. 384",
+      "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+    },
+    {
+      "reference": "https://doi.org/10.1002/bit.27992",
+      "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+      "claim": "Table 1 assigns the 10 L ST10209 run CCM titers of 19.2 g/L at 94.25 h and 20.8 g/L at 101.25 h. Figure 5b and Section 3.4 identify 20.8 g/L as the final titer for this current run. This is distinct from the same numerical titer attributed elsewhere to the earlier ST8943 study after 149 h.",
+      "locator": "Actual Table 1, 10 L rows and headers; Figure 5b caption and Section 3.4",
+      "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+    },
+    {
+      "reference": "https://doi.org/10.1002/bit.27992",
+      "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+      "claim": "Table 1 assigns the 50 L ST10209 run CCM titer 15.2 g/L at 93.75 h, consistent with Figure 5c and Section 3.4. The selected result belongs to the deliberately shorter actual cultivation, not a predicted later maximum, matched-duration endpoint or downstream recovered amount.",
+      "locator": "Actual Table 1, 50 L row and headers; Figure 5c caption; Section 3.4",
+      "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+    },
+    {
+      "reference": "https://doi.org/10.1002/bit.27992",
+      "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+      "claim": "Figure 5 states that the data come from a single replicate. The 2 and 10 L runs ended when agitation reached its highest rate; the 50 L run ended earlier due to its high demand, without a further explanation imported here. The 10 L run lacks manual sampling between 25 and 94 h. Section 2.5 distinguishes automatic sampling in the 2 L system from manual sampling in the larger systems. Table 1 supplies no dispersion for these titers; triplicates and SD in separate strain-screening figures are not transferred.",
+      "locator": "Section 2.5 final sentence; actual Figure 5 caption and Table 1, p. 384; separate Figure 4 caption in Section 3.3",
+      "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+    },
+    {
+      "reference": "https://doi.org/10.1002/bit.27992",
+      "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+      "claim": "The authors explicitly test scalability by cultivating ST10209 in 10 and 50 L systems and describe their titers, yields and productivities collectively as higher or comparable to the 2 L results. Their overall robustness interpretation is preserved as source context. The selected five titer observations occur at unequal times and unequal run endpoints, with single-run data and different sampling. This narrow SCALE_CONTEXT record does not infer pair-specific statistical equivalence, interpolate common times or manufacture a controlled volume-only effect.",
+      "locator": "Section 3.4 final paragraph; Section 4 Discussion, scale-up interpretation; actual Table 1 and Figure 5 caption",
+      "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+    },
+    {
+      "reference": "https://doi.org/10.1002/bit.27992",
+      "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+      "claim": "The selected cohort excludes earlier ST8943 fermentations, other engineered strains, physical microplate cultures in FIT medium, biomass, PCA and ethanol endpoints, source-calculated yields/productivities and downstream recovery/economic claims. Main-paper strain-screen statistics do not describe the reactor runs. Supporting information and cited full-text methods have not been independently inspected for this draft; uninspected supplement details are not asserted.",
+      "locator": "Sections 2.1–2.5, 3.3–3.4 and 4; Table 1 column definitions; Figure 5 caption; Supporting information entry",
+      "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+    },
+    {
+      "reference": "https://doi.org/10.1002/bit.27992",
+      "title": "Wang et al. (2022). An integrated yeast-based process for cis,cis-muconic acid production",
+      "claim": "The article-specific JATS permissions link the Creative Commons Attribution licence to version 4.0. The PDF first page grants the Attribution licence and credits the 2021 authors and Wiley publisher. The issue citation is 2022, volume 119, pages 376–387, while the paper appeared online in November 2021. These rights apply to the selected primary; no external cited-paper or catalogue rights are inferred.",
+      "locator": "JATS article metadata and permissions; PDF first-page citation/copyright notice",
+      "source_license": "CC BY 4.0; article-specific JATS permissions and PDF first-page attribution notice"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "reason": "Resolve the 10 L starting-medium/broth discrepancy and report actual volume trajectories, absolute inoculum delivery and final broth amounts without reconstructing them from seed-flask counts."
+    },
+    {
+      "scope": "media",
+      "reason": "Initial batch glucose and the separately specified 50 L starting formulation remain unreported in the inspected production Methods."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Reactor-specific analytical preparation, recovery/calibration uncertainty, biological replication and dispersion are unresolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Single-run observations at unequal times and durations support source scale context, but do not establish pair-specific equivalence or a controlled volume effect."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource mapping was established."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T15:51:59Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Curate ST10209 muconic-acid scale context",
+      "history_file": "history/records/saccharomyces-cerevisiae-st10209-muconic-acid-scale-context/2026-12-13T155159Z-codex-researcher-b92159.yaml"
+    }
+  ]
+}

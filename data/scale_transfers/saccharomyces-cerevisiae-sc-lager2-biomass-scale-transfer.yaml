@@ -1,0 +1,954 @@
+{
+  "id": "ScaleupMech:saccharomyces-cerevisiae-sc-lager2-biomass-scale-transfer",
+  "name": "Saccharomyces cerevisiae SC-Lager2 dry biomass in laboratory and duplicate pilot validations",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "The source reports low-cost-medium batch validation in a 2 L flask with 1.4 L working volume and two separately reported runs in an 83 L capacity pilot bioreactor. Table 3 retains 72-h dry-biomass concentrations of 10.0, 9.62 and 8.14 g·L−1. A distinct synthetic-medium laboratory arm is preserved as context with its source-labelled 0.5 L scale and 1.8 g/L at 72 h. Pilot working volume, the isolated Discussion 58 L label, complete final recipes and validation uncertainty remain unresolved.",
+  "organism": {
+    "reported_name": "Saccharomyces cerevisiae",
+    "strain_label": "SC-Lager2",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/fermentation11120688",
+        "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+        "claim": "The authors report Saccharomyces cerevisiae SC-Lager2 from the institutional microbial collection at Universidad de las Américas and describe it as a lager-type isolate. They report ITS accession PV582135 and discuss sequence similarity and placement near S. bayanus/pastorianus as well as S. cerevisiae. The reported organism/strain label is retained without independently resolving that phylogenetic interpretation, assigning a different species or treating the sequence accession as a strain-collection identifier.",
+        "locator": "Sections 2.1, 2.2 final paragraph and 3.2; original PDF pages 2–3 and 6–7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://www.ncbi.nlm.nih.gov/nuccore/PV582135.1",
+        "title": "NCBI nucleotide record PV582135.1; ESummary UID 2966092226",
+        "claim": "The public NCBI ESummary for PV582135.1 reports Saccharomyces cerevisiae and the isolate label LVB in its title and isolate qualifier. This differs from the paper’s reported SC-Lager2 label. The response confirms the sequence accession but does not establish that SC-Lager2 and LVB are synonyms, identify a culture-collection deposit, or resolve the paper’s molecular-identification discussion. The paper’s organism and strain label are retained.",
+        "locator": "NCBI ESummary db=nuccore, UID 2966092226: accessionversion, organism, title, subtype and subname; accessed 13 December 2026; original response SHA256 dc2d6944665511f4c360d7f44e0f55a4a94829ba93c9553e4548847e55b67802"
+      },
+      {
+        "reference": "https://www.mdpi.com/2311-5637/11/12/688/s1",
+        "title": "Rodríguez et al. (2025), Supplementary material for Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation; original fermentation-3921829-supplementary.pdf.",
+        "claim": "The highlighted tip in the authors' ITS tree is labelled SC-Lager2. That tip label contains neither an accession nor LVB. It corroborates the plotted sample label, but does not resolve the relationship to the NCBI PV582135.1 isolate label LVB, establish strain-label synonymy or a culture-collection deposit, or support an independent taxonomic reassignment.",
+        "locator": "Original supplementary PDF page 1, actual Figure S2 highlighted tree tip and caption",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Observed cultivation-scale transfer of SC-Lager2 for yeast biomass propagation using locally prepared malt extract and brewery-derived yeast extract. This record retains dry-biomass concentrations and separate source volume roles, with synthetic-medium validation as context. It does not represent beer fermentation performance, an economic assessment or a process flowsheet.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/fermentation11120688",
+        "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+        "claim": "The authors report Saccharomyces cerevisiae SC-Lager2 from the institutional microbial collection at Universidad de las Américas and describe it as a lager-type isolate. They report ITS accession PV582135 and discuss sequence similarity and placement near S. bayanus/pastorianus as well as S. cerevisiae. The reported organism/strain label is retained without independently resolving that phylogenetic interpretation, assigning a different species or treating the sequence accession as a strain-collection identifier.",
+        "locator": "Sections 2.1, 2.2 final paragraph and 3.2; original PDF pages 2–3 and 6–7",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/fermentation11120688",
+        "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+        "claim": "The authors explicitly describe direct transfer from 2 L shake flasks to an 83 L pilot bioreactor and characterize biomass yields and viability as comparable despite different hydrodynamics. They also describe semi-controlled pilot operation, differences between the two validation runs and separately prepared medium batches. This supports their qualitative transfer comparison, not statistically demonstrated equivalence or an effect caused solely by volume.",
+        "locator": "Section 4, consecutive scale-up and pilot-variability paragraphs on original PDF page 13; Section 2.6; Section 3.5; Table 3 first row",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/fermentation11120688",
+        "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+        "claim": "Biomass concentration is measured gravimetrically: harvested culture samples are centrifuged, pellets are washed and dried on pre-weighed supports to constant weight. The retained g/L or g·L−1 outputs are dry biomass concentrations. Source prose sometimes calls them biomass yield, but no substrate-mass denominator is given for these outputs and they are not encoded as mass yield.",
+        "locator": "Section 2.4.2, continuing across original PDF pages 4–5; Section 3.4; Table 3 first row",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/fermentation11120688",
+        "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+        "claim": "The source states that synthetic and low-cost kinetic results are not directly comparable because formulations were optimized and evaluated under their own conditions. It nevertheless describes their biomass concentrations side by side. The synthetic arm is therefore retained as separate context, without attributing its difference to cultivation scale or claiming direct yield equivalence.",
+        "locator": "Section 3.6, first two paragraphs and biomass-comparison paragraph, original PDF pages 9–10",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "sc-lager2-lowcost-lab",
+      "name": "Low-cost medium laboratory validation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Reported 72-h batch validation in a shake flask at pH 5.5, 100 rpm and 25°C. The source describes regular sampling without tabulating the complete dry-weight sampling schedule. This condition is separate from synthetic-medium validation.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "2 L",
+            "qualifier": "REPORTED",
+            "value": 2,
+            "unit": "L",
+            "basis": "Source flask capacity; separate from the explicitly stated working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation11120688",
+                "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+                "claim": "Low-cost validation uses a 2 L flask with an explicitly reported working volume of 1.4 L for 72 h at pH 5.5, 100 rpm and 25°C. Pilot experiments use a custom-designed 83 L stirred bioreactor with the same reported operating pH, agitation speed and temperature. An initial cell density of 1 × 10^7 cells/mL is stated for pilot inoculation as replicating the small-scale conditions; no absolute inoculum amount is supplied by that statement.",
+                "locator": "Section 2.6, both paragraphs, continuing across original PDF pages 5–6; Section 2.7 opening sentence",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "WORKING_VOLUME",
+          "quantity": {
+            "reported_value": "1.4 L",
+            "qualifier": "REPORTED",
+            "value": 1.4,
+            "unit": "L",
+            "basis": "Explicit laboratory working volume, not calculated from fill fraction or inoculum.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation11120688",
+                "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+                "claim": "Low-cost validation uses a 2 L flask with an explicitly reported working volume of 1.4 L for 72 h at pH 5.5, 100 rpm and 25°C. Pilot experiments use a custom-designed 83 L stirred bioreactor with the same reported operating pH, agitation speed and temperature. An initial cell density of 1 × 10^7 cells/mL is stated for pilot inoculation as replicating the small-scale conditions; no absolute inoculum amount is supplied by that statement.",
+                "locator": "Section 2.6, both paragraphs, continuing across original PDF pages 5–6; Section 2.7 opening sentence",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Low-cost alternative medium based on locally produced barley malt extract and extract from recovered brewery yeast biomass, with zinc supplementation discussed by the source. Exact final run-specific component concentrations and batch compositions are not established from the inspected main article; screening levels are not treated as the final recipe. The authors state that the alternative medium was prepared manually in separate batches.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "The low-cost medium uses locally prepared barley malt extract and extract obtained from recovered brewery yeast biomass. The synthetic formulation instead uses high-purity maltose monohydrate, commercial yeast extract and zinc sulfate heptahydrate. Screening and factorial conditions are not silently assigned as complete run-specific validation recipes. Main-text yeast-extract ranges disagree with Table 1, and the separate zinc-supplement statement does not unambiguously establish the final validation concentration.",
+            "locator": "Sections 2.3.1–2.3.2, Tables 1–2 and Section 3.3.2; original PDF pages 3–5 and 7",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "The authors explicitly describe direct transfer from 2 L shake flasks to an 83 L pilot bioreactor and characterize biomass yields and viability as comparable despite different hydrodynamics. They also describe semi-controlled pilot operation, differences between the two validation runs and separately prepared medium batches. This supports their qualitative transfer comparison, not statistically demonstrated equivalence or an effect caused solely by volume.",
+            "locator": "Section 4, consecutive scale-up and pilot-variability paragraphs on original PDF page 13; Section 2.6; Section 3.5; Table 3 first row",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Low-cost validation uses a 2 L flask with an explicitly reported working volume of 1.4 L for 72 h at pH 5.5, 100 rpm and 25°C. Pilot experiments use a custom-designed 83 L stirred bioreactor with the same reported operating pH, agitation speed and temperature. An initial cell density of 1 × 10^7 cells/mL is stated for pilot inoculation as replicating the small-scale conditions; no absolute inoculum amount is supplied by that statement.",
+          "locator": "Section 2.6, both paragraphs, continuing across original PDF pages 5–6; Section 2.7 opening sentence",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The first row of Table 3 reports SC-Lager2 low-cost laboratory Max Biomass as 10.0 under g·L−1 and specifies batch propagation for 72 h. Section 3.5 independently reports 10 g/L after 72 h. The table literal 10.0 is retained, while the source maximum-column label and endpoint description are both preserved; no dry-biomass time-course maximum is reconstructed from cell-count plots.",
+          "locator": "Table 3, first row, Max Biomass and Conditions columns, original PDF page 10; Section 3.5 first paragraph, page 8",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The source explicitly says pilot validation was performed in duplicate and then presents validation 1 and validation 2 individually. It supplies no numerical uncertainty for the four retained dry-biomass endpoints or unambiguous laboratory/analytical replicate counts for them. Figure 1 n = 3 and SD concern the Plackett–Burman screening treatments and are not inherited by the validation outcomes.",
+          "locator": "Section 3.5 pilot-validation paragraph; Figure 1 caption; Sections 2.4.2 and 3.4–3.5; Table 3 first row",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Actual Figures 2–4 plot cell concentration and its semilogarithmic representation, although their axes use biomass wording; they are not dry-weight concentration curves. No visible uncertainty bars appear in these validation panels. Figure 3A uses a cell-count axis whose displayed range does not encompass the prose laboratory endpoint of 1.4 × 10^10 cells/mL. The graph/prose discrepancy is left unresolved, and no point or numeric uncertainty is digitized to replace the reported dry-biomass values.",
+          "locator": "Actual original-PDF Figure 2 and Figure 3 panels A–B on page 8; Figure 4 panels A–D on page 9; Section 3.5 first paragraph",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "sc-lager2-lowcost-pilot1",
+      "name": "Low-cost medium pilot validation 1",
+      "kind": "OBSERVED_CULTURE",
+      "description": "First of the two separately reported pilot batch validations, with a 72-h endpoint. The custom stainless-steel stirred vessel has reported pH 5.5, 100 rpm and 25°C operation. Source inoculation is expressed as initial cell density, not an absolute inoculum volume. Pilot working volume remains unresolved.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "83 L",
+            "qualifier": "REPORTED",
+            "value": 83,
+            "unit": "L",
+            "basis": "Figure 4 explicitly identifies 83-liter capacity; no working volume is inferred. The isolated Discussion 58 L label is unresolved.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation11120688",
+                "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+                "claim": "Low-cost validation uses a 2 L flask with an explicitly reported working volume of 1.4 L for 72 h at pH 5.5, 100 rpm and 25°C. Pilot experiments use a custom-designed 83 L stirred bioreactor with the same reported operating pH, agitation speed and temperature. An initial cell density of 1 × 10^7 cells/mL is stated for pilot inoculation as replicating the small-scale conditions; no absolute inoculum amount is supplied by that statement.",
+                "locator": "Section 2.6, both paragraphs, continuing across original PDF pages 5–6; Section 2.7 opening sentence",
+                "source_license": "CC-BY-4.0"
+              },
+              {
+                "reference": "https://doi.org/10.3390/fermentation11120688",
+                "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+                "claim": "Figure 4 explicitly labels the pilot scale as 83-liter capacity, supporting nominal vessel volume rather than working or final broth volume. Discussion separately refers to 58 L validations without defining that volume or reconciling it with the repeated 83 L label. No working volume is inferred from either label.",
+                "locator": "Figure 4 caption, original PDF page 9; Section 4, paragraph beginning with the increase in growth rate between laboratory and 58 L validations, page 13",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Low-cost alternative medium based on locally produced barley malt extract and extract from recovered brewery yeast biomass, with zinc supplementation discussed by the source. Exact final run-specific component concentrations and batch compositions are not established from the inspected main article; screening levels are not treated as the final recipe. The authors state that the alternative medium was prepared manually in separate batches.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "The low-cost medium uses locally prepared barley malt extract and extract obtained from recovered brewery yeast biomass. The synthetic formulation instead uses high-purity maltose monohydrate, commercial yeast extract and zinc sulfate heptahydrate. Screening and factorial conditions are not silently assigned as complete run-specific validation recipes. Main-text yeast-extract ranges disagree with Table 1, and the separate zinc-supplement statement does not unambiguously establish the final validation concentration.",
+            "locator": "Sections 2.3.1–2.3.2, Tables 1–2 and Section 3.3.2; original PDF pages 3–5 and 7",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "The authors explicitly describe direct transfer from 2 L shake flasks to an 83 L pilot bioreactor and characterize biomass yields and viability as comparable despite different hydrodynamics. They also describe semi-controlled pilot operation, differences between the two validation runs and separately prepared medium batches. This supports their qualitative transfer comparison, not statistically demonstrated equivalence or an effect caused solely by volume.",
+            "locator": "Section 4, consecutive scale-up and pilot-variability paragraphs on original PDF page 13; Section 2.6; Section 3.5; Table 3 first row",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Low-cost validation uses a 2 L flask with an explicitly reported working volume of 1.4 L for 72 h at pH 5.5, 100 rpm and 25°C. Pilot experiments use a custom-designed 83 L stirred bioreactor with the same reported operating pH, agitation speed and temperature. An initial cell density of 1 × 10^7 cells/mL is stated for pilot inoculation as replicating the small-scale conditions; no absolute inoculum amount is supplied by that statement.",
+          "locator": "Section 2.6, both paragraphs, continuing across original PDF pages 5–6; Section 2.7 opening sentence",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Figure 4 explicitly labels the pilot scale as 83-liter capacity, supporting nominal vessel volume rather than working or final broth volume. Discussion separately refers to 58 L validations without defining that volume or reconciling it with the repeated 83 L label. No working volume is inferred from either label.",
+          "locator": "Figure 4 caption, original PDF page 9; Section 4, paragraph beginning with the increase in growth rate between laboratory and 58 L validations, page 13",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Table 3 first-row pilot val.1 entry is 9.62 under Max Biomass (g·L−1), with batch propagation at 72 h. Section 3.5 separately reports 9.62 g/L for the first validation. This is the first individual pilot run, not an average of the two validations.",
+          "locator": "Table 3, first row, pilot val.1 entry and Conditions column; Section 3.5 paragraph describing the first validation, original PDF page 8; Figure 4A–B caption, page 9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The source explicitly says pilot validation was performed in duplicate and then presents validation 1 and validation 2 individually. It supplies no numerical uncertainty for the four retained dry-biomass endpoints or unambiguous laboratory/analytical replicate counts for them. Figure 1 n = 3 and SD concern the Plackett–Burman screening treatments and are not inherited by the validation outcomes.",
+          "locator": "Section 3.5 pilot-validation paragraph; Figure 1 caption; Sections 2.4.2 and 3.4–3.5; Table 3 first row",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The authors explicitly describe direct transfer from 2 L shake flasks to an 83 L pilot bioreactor and characterize biomass yields and viability as comparable despite different hydrodynamics. They also describe semi-controlled pilot operation, differences between the two validation runs and separately prepared medium batches. This supports their qualitative transfer comparison, not statistically demonstrated equivalence or an effect caused solely by volume.",
+          "locator": "Section 4, consecutive scale-up and pilot-variability paragraphs on original PDF page 13; Section 2.6; Section 3.5; Table 3 first row",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "sc-lager2-lowcost-pilot2",
+      "name": "Low-cost medium pilot validation 2",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Second of the two separately reported pilot batch validations, with a 72-h endpoint. It shares the reported vessel/protocol context of validation 1 but remains a distinct run with a separately prepared medium batch; no averaging or pooled uncertainty is introduced.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "83 L",
+            "qualifier": "REPORTED",
+            "value": 83,
+            "unit": "L",
+            "basis": "Shared source pilot vessel capacity for the two separately labelled validations. This is not an independently reported working or final broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation11120688",
+                "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+                "claim": "Low-cost validation uses a 2 L flask with an explicitly reported working volume of 1.4 L for 72 h at pH 5.5, 100 rpm and 25°C. Pilot experiments use a custom-designed 83 L stirred bioreactor with the same reported operating pH, agitation speed and temperature. An initial cell density of 1 × 10^7 cells/mL is stated for pilot inoculation as replicating the small-scale conditions; no absolute inoculum amount is supplied by that statement.",
+                "locator": "Section 2.6, both paragraphs, continuing across original PDF pages 5–6; Section 2.7 opening sentence",
+                "source_license": "CC-BY-4.0"
+              },
+              {
+                "reference": "https://doi.org/10.3390/fermentation11120688",
+                "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+                "claim": "Figure 4 explicitly labels the pilot scale as 83-liter capacity, supporting nominal vessel volume rather than working or final broth volume. Discussion separately refers to 58 L validations without defining that volume or reconciling it with the repeated 83 L label. No working volume is inferred from either label.",
+                "locator": "Figure 4 caption, original PDF page 9; Section 4, paragraph beginning with the increase in growth rate between laboratory and 58 L validations, page 13",
+                "source_license": "CC-BY-4.0"
+              },
+              {
+                "reference": "https://doi.org/10.3390/fermentation11120688",
+                "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+                "claim": "The source explicitly says pilot validation was performed in duplicate and then presents validation 1 and validation 2 individually. It supplies no numerical uncertainty for the four retained dry-biomass endpoints or unambiguous laboratory/analytical replicate counts for them. Figure 1 n = 3 and SD concern the Plackett–Burman screening treatments and are not inherited by the validation outcomes.",
+                "locator": "Section 3.5 pilot-validation paragraph; Figure 1 caption; Sections 2.4.2 and 3.4–3.5; Table 3 first row",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Low-cost alternative medium based on locally produced barley malt extract and extract from recovered brewery yeast biomass, with zinc supplementation discussed by the source. Exact final run-specific component concentrations and batch compositions are not established from the inspected main article; screening levels are not treated as the final recipe. The authors state that the alternative medium was prepared manually in separate batches.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "The low-cost medium uses locally prepared barley malt extract and extract obtained from recovered brewery yeast biomass. The synthetic formulation instead uses high-purity maltose monohydrate, commercial yeast extract and zinc sulfate heptahydrate. Screening and factorial conditions are not silently assigned as complete run-specific validation recipes. Main-text yeast-extract ranges disagree with Table 1, and the separate zinc-supplement statement does not unambiguously establish the final validation concentration.",
+            "locator": "Sections 2.3.1–2.3.2, Tables 1–2 and Section 3.3.2; original PDF pages 3–5 and 7",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "The authors explicitly describe direct transfer from 2 L shake flasks to an 83 L pilot bioreactor and characterize biomass yields and viability as comparable despite different hydrodynamics. They also describe semi-controlled pilot operation, differences between the two validation runs and separately prepared medium batches. This supports their qualitative transfer comparison, not statistically demonstrated equivalence or an effect caused solely by volume.",
+            "locator": "Section 4, consecutive scale-up and pilot-variability paragraphs on original PDF page 13; Section 2.6; Section 3.5; Table 3 first row",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Low-cost validation uses a 2 L flask with an explicitly reported working volume of 1.4 L for 72 h at pH 5.5, 100 rpm and 25°C. Pilot experiments use a custom-designed 83 L stirred bioreactor with the same reported operating pH, agitation speed and temperature. An initial cell density of 1 × 10^7 cells/mL is stated for pilot inoculation as replicating the small-scale conditions; no absolute inoculum amount is supplied by that statement.",
+          "locator": "Section 2.6, both paragraphs, continuing across original PDF pages 5–6; Section 2.7 opening sentence",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Figure 4 explicitly labels the pilot scale as 83-liter capacity, supporting nominal vessel volume rather than working or final broth volume. Discussion separately refers to 58 L validations without defining that volume or reconciling it with the repeated 83 L label. No working volume is inferred from either label.",
+          "locator": "Figure 4 caption, original PDF page 9; Section 4, paragraph beginning with the increase in growth rate between laboratory and 58 L validations, page 13",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Table 3 first-row pilot val.2 entry is 8.14 under Max Biomass (g·L−1), with batch propagation at 72 h. Section 3.5 separately reports 8.14 g/L for the second validation at its 72-h endpoint. It remains a distinct observation rather than a pooled mean or uncertainty bound.",
+          "locator": "Table 3, first row, pilot val.2 entry and Conditions column; Section 3.5 final paragraph and Figure 4C–D caption, original PDF page 9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The source explicitly says pilot validation was performed in duplicate and then presents validation 1 and validation 2 individually. It supplies no numerical uncertainty for the four retained dry-biomass endpoints or unambiguous laboratory/analytical replicate counts for them. Figure 1 n = 3 and SD concern the Plackett–Burman screening treatments and are not inherited by the validation outcomes.",
+          "locator": "Section 3.5 pilot-validation paragraph; Figure 1 caption; Sections 2.4.2 and 3.4–3.5; Table 3 first row",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The authors explicitly describe direct transfer from 2 L shake flasks to an 83 L pilot bioreactor and characterize biomass yields and viability as comparable despite different hydrodynamics. They also describe semi-controlled pilot operation, differences between the two validation runs and separately prepared medium batches. This supports their qualitative transfer comparison, not statistically demonstrated equivalence or an effect caused solely by volume.",
+          "locator": "Section 4, consecutive scale-up and pilot-variability paragraphs on original PDF page 13; Section 2.6; Section 3.5; Table 3 first row",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "sc-lager2-synthetic-lab",
+      "name": "Optimized synthetic medium laboratory validation",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Separate synthetic-medium laboratory validation reported at 72 h. Figure 2 labels the scale 0.5 L; the physical role of this volume and a dedicated working volume are not established. The low-cost flask protocol is not silently inherited.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "0.5 L",
+            "qualifier": "REPORTED",
+            "value": 0.5,
+            "unit": "L",
+            "basis": "Figure 2 scale label; source does not establish whether this is capacity, medium charge or working volume. Section 3.6 also labels this arm 500 mL, without assigning its role.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/fermentation11120688",
+                "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+                "claim": "Section 3.4 reports 1.8 g/L dry biomass after 72 h for optimized synthetic-medium laboratory validation. Figure 2 labels that condition 0.5 L; Section 3.6 separately uses the scale label 500 mL. The volume role is not explicitly identified. The low-cost 2 L flask and its 1.4 L working volume are not assigned to this separate synthetic-medium condition.",
+                "locator": "Section 3.4, original PDF page 7; Figure 2 caption, page 8; Section 3.6 first paragraph, page 9",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Optimized synthetic medium made with high-purity maltose monohydrate, commercial yeast extract and zinc sulfate heptahydrate. This arm differs from the brewery-derived low-cost formulation and was optimized/evaluated under its own conditions. A complete run-specific final recipe is not inferred from screening/factorial ranges.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "The low-cost medium uses locally prepared barley malt extract and extract obtained from recovered brewery yeast biomass. The synthetic formulation instead uses high-purity maltose monohydrate, commercial yeast extract and zinc sulfate heptahydrate. Screening and factorial conditions are not silently assigned as complete run-specific validation recipes. Main-text yeast-extract ranges disagree with Table 1, and the separate zinc-supplement statement does not unambiguously establish the final validation concentration.",
+            "locator": "Sections 2.3.1–2.3.2, Tables 1–2 and Section 3.3.2; original PDF pages 3–5 and 7",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "The source states that synthetic and low-cost kinetic results are not directly comparable because formulations were optimized and evaluated under their own conditions. It nevertheless describes their biomass concentrations side by side. The synthetic arm is therefore retained as separate context, without attributing its difference to cultivation scale or claiming direct yield equivalence.",
+            "locator": "Section 3.6, first two paragraphs and biomass-comparison paragraph, original PDF pages 9–10",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Section 3.4 reports 1.8 g/L dry biomass after 72 h for optimized synthetic-medium laboratory validation. Figure 2 labels that condition 0.5 L; Section 3.6 separately uses the scale label 500 mL. The volume role is not explicitly identified. The low-cost 2 L flask and its 1.4 L working volume are not assigned to this separate synthetic-medium condition.",
+          "locator": "Section 3.4, original PDF page 7; Figure 2 caption, page 8; Section 3.6 first paragraph, page 9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The source states that synthetic and low-cost kinetic results are not directly comparable because formulations were optimized and evaluated under their own conditions. It nevertheless describes their biomass concentrations side by side. The synthetic arm is therefore retained as separate context, without attributing its difference to cultivation scale or claiming direct yield equivalence.",
+          "locator": "Section 3.6, first two paragraphs and biomass-comparison paragraph, original PDF pages 9–10",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The source explicitly says pilot validation was performed in duplicate and then presents validation 1 and validation 2 individually. It supplies no numerical uncertainty for the four retained dry-biomass endpoints or unambiguous laboratory/analytical replicate counts for them. Figure 1 n = 3 and SD concern the Plackett–Burman screening treatments and are not inherited by the validation outcomes.",
+          "locator": "Section 3.5 pilot-validation paragraph; Figure 1 caption; Sections 2.4.2 and 3.4–3.5; Table 3 first row",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Actual Figures 2–4 plot cell concentration and its semilogarithmic representation, although their axes use biomass wording; they are not dry-weight concentration curves. No visible uncertainty bars appear in these validation panels. Figure 3A uses a cell-count axis whose displayed range does not encompass the prose laboratory endpoint of 1.4 × 10^10 cells/mL. The graph/prose discrepancy is left unresolved, and no point or numeric uncertainty is digitized to replace the reported dry-biomass values.",
+          "locator": "Actual original-PDF Figure 2 and Figure 3 panels A–B on page 8; Figure 4 panels A–D on page 9; Section 3.5 first paragraph",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "sc-lager2-lowcost-lab-dry-biomass-72h",
+      "condition_id": "sc-lager2-lowcost-lab",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass concentration",
+      "quantity": {
+        "reported_value": "10.0",
+        "qualifier": "REPORTED",
+        "value": 10.0,
+        "unit": "g·L−1",
+        "basis": "Table 3 Max Biomass column; dry biomass per culture volume determined gravimetrically. A concentration, not biomass per consumed substrate or a newly calculated productivity.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "The first row of Table 3 reports SC-Lager2 low-cost laboratory Max Biomass as 10.0 under g·L−1 and specifies batch propagation for 72 h. Section 3.5 independently reports 10 g/L after 72 h. The table literal 10.0 is retained, while the source maximum-column label and endpoint description are both preserved; no dry-biomass time-course maximum is reconstructed from cell-count plots.",
+            "locator": "Table 3, first row, Max Biomass and Conditions columns, original PDF page 10; Section 3.5 first paragraph, page 8",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "Biomass concentration is measured gravimetrically: harvested culture samples are centrifuged, pellets are washed and dried on pre-weighed supports to constant weight. The retained g/L or g·L−1 outputs are dry biomass concentrations. Source prose sometimes calls them biomass yield, but no substrate-mass denominator is given for these outputs and they are not encoded as mass yield.",
+            "locator": "Section 2.4.2, continuing across original PDF pages 4–5; Section 3.4; Table 3 first row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://www.mdpi.com/2311-5637/11/12/688/s1",
+            "title": "Rodríguez et al. (2025), Supplementary material for Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation; original fermentation-3921829-supplementary.pdf.",
+            "claim": "Supplementary Table S4 explicitly assigns its Biomass concentration (72 hours) row to synthetic-medium 500 ml laboratory culture, low-cost 2 L laboratory culture, and individual 83 L prototype validations 1 and 2. The row reports 1.8 g/L, 10 g/L, 9.62 g/L and 8.14 g/L respectively, with no numerical uncertainty. The main-paper Table 3 laboratory literal 10.0 is retained separately; no value is recalculated, pooled or silently substituted. This supplementary row corroborates the existing 72-hour assignments without establishing a gravimetric time-course maximum.",
+            "locator": "Original supplementary PDF page 3, Table S4, complete column headings and Biomass concentration (72 hours) row; original PDF SHA256 86dfc6ad968d467723d2d9489e4942663a0530dd34727822aa6cfc912d02f7fd",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "72 h batch endpoint, explicitly shared in Table 3 first-row Conditions and Section 3.5. Table labels this Max Biomass; the narrative reports endpoint biomass. No dry-biomass trajectory maximum is inferred from cell-count Figures 3–4. The source supplies no unambiguous independent laboratory or analytical replicate count for this endpoint. No numeric uncertainty is reported for this retained value."
+    },
+    {
+      "measurement_id": "sc-lager2-lowcost-pilot1-dry-biomass-72h",
+      "condition_id": "sc-lager2-lowcost-pilot1",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass concentration",
+      "quantity": {
+        "reported_value": "9.62",
+        "qualifier": "REPORTED",
+        "value": 9.62,
+        "unit": "g·L−1",
+        "basis": "Table 3 Max Biomass column; dry biomass per culture volume determined gravimetrically. A concentration, not biomass per consumed substrate or a newly calculated productivity.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "Table 3 first-row pilot val.1 entry is 9.62 under Max Biomass (g·L−1), with batch propagation at 72 h. Section 3.5 separately reports 9.62 g/L for the first validation. This is the first individual pilot run, not an average of the two validations.",
+            "locator": "Table 3, first row, pilot val.1 entry and Conditions column; Section 3.5 paragraph describing the first validation, original PDF page 8; Figure 4A–B caption, page 9",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "Biomass concentration is measured gravimetrically: harvested culture samples are centrifuged, pellets are washed and dried on pre-weighed supports to constant weight. The retained g/L or g·L−1 outputs are dry biomass concentrations. Source prose sometimes calls them biomass yield, but no substrate-mass denominator is given for these outputs and they are not encoded as mass yield.",
+            "locator": "Section 2.4.2, continuing across original PDF pages 4–5; Section 3.4; Table 3 first row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://www.mdpi.com/2311-5637/11/12/688/s1",
+            "title": "Rodríguez et al. (2025), Supplementary material for Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation; original fermentation-3921829-supplementary.pdf.",
+            "claim": "Supplementary Table S4 explicitly assigns its Biomass concentration (72 hours) row to synthetic-medium 500 ml laboratory culture, low-cost 2 L laboratory culture, and individual 83 L prototype validations 1 and 2. The row reports 1.8 g/L, 10 g/L, 9.62 g/L and 8.14 g/L respectively, with no numerical uncertainty. The main-paper Table 3 laboratory literal 10.0 is retained separately; no value is recalculated, pooled or silently substituted. This supplementary row corroborates the existing 72-hour assignments without establishing a gravimetric time-course maximum.",
+            "locator": "Original supplementary PDF page 3, Table S4, complete column headings and Biomass concentration (72 hours) row; original PDF SHA256 86dfc6ad968d467723d2d9489e4942663a0530dd34727822aa6cfc912d02f7fd",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "72 h batch endpoint, explicitly shared in Table 3 first-row Conditions and Section 3.5. Table labels this Max Biomass; the narrative reports endpoint biomass. No dry-biomass trajectory maximum is inferred from cell-count Figures 3–4. Individual first pilot validation of the two source-described duplicate runs, not their mean. No numeric uncertainty is reported for this retained value."
+    },
+    {
+      "measurement_id": "sc-lager2-lowcost-pilot2-dry-biomass-72h",
+      "condition_id": "sc-lager2-lowcost-pilot2",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass concentration",
+      "quantity": {
+        "reported_value": "8.14",
+        "qualifier": "REPORTED",
+        "value": 8.14,
+        "unit": "g·L−1",
+        "basis": "Table 3 Max Biomass column; dry biomass per culture volume determined gravimetrically. A concentration, not biomass per consumed substrate or a newly calculated productivity.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "Table 3 first-row pilot val.2 entry is 8.14 under Max Biomass (g·L−1), with batch propagation at 72 h. Section 3.5 separately reports 8.14 g/L for the second validation at its 72-h endpoint. It remains a distinct observation rather than a pooled mean or uncertainty bound.",
+            "locator": "Table 3, first row, pilot val.2 entry and Conditions column; Section 3.5 final paragraph and Figure 4C–D caption, original PDF page 9",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "Biomass concentration is measured gravimetrically: harvested culture samples are centrifuged, pellets are washed and dried on pre-weighed supports to constant weight. The retained g/L or g·L−1 outputs are dry biomass concentrations. Source prose sometimes calls them biomass yield, but no substrate-mass denominator is given for these outputs and they are not encoded as mass yield.",
+            "locator": "Section 2.4.2, continuing across original PDF pages 4–5; Section 3.4; Table 3 first row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://www.mdpi.com/2311-5637/11/12/688/s1",
+            "title": "Rodríguez et al. (2025), Supplementary material for Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation; original fermentation-3921829-supplementary.pdf.",
+            "claim": "Supplementary Table S4 explicitly assigns its Biomass concentration (72 hours) row to synthetic-medium 500 ml laboratory culture, low-cost 2 L laboratory culture, and individual 83 L prototype validations 1 and 2. The row reports 1.8 g/L, 10 g/L, 9.62 g/L and 8.14 g/L respectively, with no numerical uncertainty. The main-paper Table 3 laboratory literal 10.0 is retained separately; no value is recalculated, pooled or silently substituted. This supplementary row corroborates the existing 72-hour assignments without establishing a gravimetric time-course maximum.",
+            "locator": "Original supplementary PDF page 3, Table S4, complete column headings and Biomass concentration (72 hours) row; original PDF SHA256 86dfc6ad968d467723d2d9489e4942663a0530dd34727822aa6cfc912d02f7fd",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "72 h batch endpoint, explicitly shared in Table 3 first-row Conditions and Section 3.5. Table labels this Max Biomass; the narrative reports endpoint biomass. No dry-biomass trajectory maximum is inferred from cell-count Figures 3–4. Individual second pilot validation of the two source-described duplicate runs, not their mean. No numeric uncertainty is reported for this retained value."
+    },
+    {
+      "measurement_id": "sc-lager2-synthetic-lab-dry-biomass-72h",
+      "condition_id": "sc-lager2-synthetic-lab",
+      "endpoint": "BIOMASS",
+      "name": "Dry biomass concentration",
+      "quantity": {
+        "reported_value": "1.8 g/L",
+        "qualifier": "REPORTED",
+        "value": 1.8,
+        "unit": "g/L",
+        "basis": "Source dry-weight biomass concentration after 72 h; not a substrate-normalized yield.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "Section 3.4 reports 1.8 g/L dry biomass after 72 h for optimized synthetic-medium laboratory validation. Figure 2 labels that condition 0.5 L; Section 3.6 separately uses the scale label 500 mL. The volume role is not explicitly identified. The low-cost 2 L flask and its 1.4 L working volume are not assigned to this separate synthetic-medium condition.",
+            "locator": "Section 3.4, original PDF page 7; Figure 2 caption, page 8; Section 3.6 first paragraph, page 9",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/fermentation11120688",
+            "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+            "claim": "Biomass concentration is measured gravimetrically: harvested culture samples are centrifuged, pellets are washed and dried on pre-weighed supports to constant weight. The retained g/L or g·L−1 outputs are dry biomass concentrations. Source prose sometimes calls them biomass yield, but no substrate-mass denominator is given for these outputs and they are not encoded as mass yield.",
+            "locator": "Section 2.4.2, continuing across original PDF pages 4–5; Section 3.4; Table 3 first row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://www.mdpi.com/2311-5637/11/12/688/s1",
+            "title": "Rodríguez et al. (2025), Supplementary material for Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation; original fermentation-3921829-supplementary.pdf.",
+            "claim": "Supplementary Table S4 explicitly assigns its Biomass concentration (72 hours) row to synthetic-medium 500 ml laboratory culture, low-cost 2 L laboratory culture, and individual 83 L prototype validations 1 and 2. The row reports 1.8 g/L, 10 g/L, 9.62 g/L and 8.14 g/L respectively, with no numerical uncertainty. The main-paper Table 3 laboratory literal 10.0 is retained separately; no value is recalculated, pooled or silently substituted. This supplementary row corroborates the existing 72-hour assignments without establishing a gravimetric time-course maximum.",
+            "locator": "Original supplementary PDF page 3, Table S4, complete column headings and Biomass concentration (72 hours) row; original PDF SHA256 86dfc6ad968d467723d2d9489e4942663a0530dd34727822aa6cfc912d02f7fd",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Section 3.4 reports dry biomass after 72 h for the separate optimized synthetic-medium laboratory arm. No numeric uncertainty or unambiguous independent culture/analytical replicate count is reported for this endpoint. Screening n = 3 is not borrowed."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "sc-lager2-lowcost-lab-to-pilot1",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "sc-lager2-lowcost-lab",
+        "sc-lager2-lowcost-pilot1"
+      ],
+      "measurement_ids": [
+        "sc-lager2-lowcost-lab-dry-biomass-72h",
+        "sc-lager2-lowcost-pilot1-dry-biomass-72h"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly describes transfer of SC-Lager2 in the low-cost medium from the 2 L flask to the 83 L capacity pilot vessel and calls biomass yields comparable. The selected dry-biomass observations share the reported 72-h endpoint and gravimetric concentration basis, with pH 5.5, 100 rpm and 25°C reported at both scales. This is the authors’ qualitative comparison: working volume at pilot scale, oxygen transfer, independent laboratory replication and numeric uncertainty remain unresolved; orbital and mechanical mixing differ, and pilot medium batches were separately prepared. No statistical equivalence or scale-only effect is established.",
+      "interpretation": "The table reports laboratory 10.0 and pilot validation 1 9.62 under g·L−1. Each pilot result is retained separately; no average, ratio, difference, uncertainty interval or substrate yield is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The authors explicitly describe direct transfer from 2 L shake flasks to an 83 L pilot bioreactor and characterize biomass yields and viability as comparable despite different hydrodynamics. They also describe semi-controlled pilot operation, differences between the two validation runs and separately prepared medium batches. This supports their qualitative transfer comparison, not statistically demonstrated equivalence or an effect caused solely by volume.",
+          "locator": "Section 4, consecutive scale-up and pilot-variability paragraphs on original PDF page 13; Section 2.6; Section 3.5; Table 3 first row",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Low-cost validation uses a 2 L flask with an explicitly reported working volume of 1.4 L for 72 h at pH 5.5, 100 rpm and 25°C. Pilot experiments use a custom-designed 83 L stirred bioreactor with the same reported operating pH, agitation speed and temperature. An initial cell density of 1 × 10^7 cells/mL is stated for pilot inoculation as replicating the small-scale conditions; no absolute inoculum amount is supplied by that statement.",
+          "locator": "Section 2.6, both paragraphs, continuing across original PDF pages 5–6; Section 2.7 opening sentence",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The first row of Table 3 reports SC-Lager2 low-cost laboratory Max Biomass as 10.0 under g·L−1 and specifies batch propagation for 72 h. Section 3.5 independently reports 10 g/L after 72 h. The table literal 10.0 is retained, while the source maximum-column label and endpoint description are both preserved; no dry-biomass time-course maximum is reconstructed from cell-count plots.",
+          "locator": "Table 3, first row, Max Biomass and Conditions columns, original PDF page 10; Section 3.5 first paragraph, page 8",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Table 3 first-row pilot val.1 entry is 9.62 under Max Biomass (g·L−1), with batch propagation at 72 h. Section 3.5 separately reports 9.62 g/L for the first validation. This is the first individual pilot run, not an average of the two validations.",
+          "locator": "Table 3, first row, pilot val.1 entry and Conditions column; Section 3.5 paragraph describing the first validation, original PDF page 8; Figure 4A–B caption, page 9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Biomass concentration is measured gravimetrically: harvested culture samples are centrifuged, pellets are washed and dried on pre-weighed supports to constant weight. The retained g/L or g·L−1 outputs are dry biomass concentrations. Source prose sometimes calls them biomass yield, but no substrate-mass denominator is given for these outputs and they are not encoded as mass yield.",
+          "locator": "Section 2.4.2, continuing across original PDF pages 4–5; Section 3.4; Table 3 first row",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The source explicitly says pilot validation was performed in duplicate and then presents validation 1 and validation 2 individually. It supplies no numerical uncertainty for the four retained dry-biomass endpoints or unambiguous laboratory/analytical replicate counts for them. Figure 1 n = 3 and SD concern the Plackett–Burman screening treatments and are not inherited by the validation outcomes.",
+          "locator": "Section 3.5 pilot-validation paragraph; Figure 1 caption; Sections 2.4.2 and 3.4–3.5; Table 3 first row",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "sc-lager2-lowcost-lab-to-pilot2",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "sc-lager2-lowcost-lab",
+        "sc-lager2-lowcost-pilot2"
+      ],
+      "measurement_ids": [
+        "sc-lager2-lowcost-lab-dry-biomass-72h",
+        "sc-lager2-lowcost-pilot2-dry-biomass-72h"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "SOURCE_REPORTED_COMPARABLE",
+      "comparability_basis": "The source explicitly describes transfer of SC-Lager2 in the low-cost medium from the 2 L flask to the 83 L capacity pilot vessel and calls biomass yields comparable. The selected dry-biomass observations share the reported 72-h endpoint and gravimetric concentration basis, with pH 5.5, 100 rpm and 25°C reported at both scales. This is the authors’ qualitative comparison: working volume at pilot scale, oxygen transfer, independent laboratory replication and numeric uncertainty remain unresolved; orbital and mechanical mixing differ, and pilot medium batches were separately prepared. No statistical equivalence or scale-only effect is established.",
+      "interpretation": "The table reports laboratory 10.0 and pilot validation 2 8.14 under g·L−1. Each pilot result is retained separately; no average, ratio, difference, uncertainty interval or substrate yield is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The authors explicitly describe direct transfer from 2 L shake flasks to an 83 L pilot bioreactor and characterize biomass yields and viability as comparable despite different hydrodynamics. They also describe semi-controlled pilot operation, differences between the two validation runs and separately prepared medium batches. This supports their qualitative transfer comparison, not statistically demonstrated equivalence or an effect caused solely by volume.",
+          "locator": "Section 4, consecutive scale-up and pilot-variability paragraphs on original PDF page 13; Section 2.6; Section 3.5; Table 3 first row",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Low-cost validation uses a 2 L flask with an explicitly reported working volume of 1.4 L for 72 h at pH 5.5, 100 rpm and 25°C. Pilot experiments use a custom-designed 83 L stirred bioreactor with the same reported operating pH, agitation speed and temperature. An initial cell density of 1 × 10^7 cells/mL is stated for pilot inoculation as replicating the small-scale conditions; no absolute inoculum amount is supplied by that statement.",
+          "locator": "Section 2.6, both paragraphs, continuing across original PDF pages 5–6; Section 2.7 opening sentence",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The first row of Table 3 reports SC-Lager2 low-cost laboratory Max Biomass as 10.0 under g·L−1 and specifies batch propagation for 72 h. Section 3.5 independently reports 10 g/L after 72 h. The table literal 10.0 is retained, while the source maximum-column label and endpoint description are both preserved; no dry-biomass time-course maximum is reconstructed from cell-count plots.",
+          "locator": "Table 3, first row, Max Biomass and Conditions columns, original PDF page 10; Section 3.5 first paragraph, page 8",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Table 3 first-row pilot val.2 entry is 8.14 under Max Biomass (g·L−1), with batch propagation at 72 h. Section 3.5 separately reports 8.14 g/L for the second validation at its 72-h endpoint. It remains a distinct observation rather than a pooled mean or uncertainty bound.",
+          "locator": "Table 3, first row, pilot val.2 entry and Conditions column; Section 3.5 final paragraph and Figure 4C–D caption, original PDF page 9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Biomass concentration is measured gravimetrically: harvested culture samples are centrifuged, pellets are washed and dried on pre-weighed supports to constant weight. The retained g/L or g·L−1 outputs are dry biomass concentrations. Source prose sometimes calls them biomass yield, but no substrate-mass denominator is given for these outputs and they are not encoded as mass yield.",
+          "locator": "Section 2.4.2, continuing across original PDF pages 4–5; Section 3.4; Table 3 first row",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The source explicitly says pilot validation was performed in duplicate and then presents validation 1 and validation 2 individually. It supplies no numerical uncertainty for the four retained dry-biomass endpoints or unambiguous laboratory/analytical replicate counts for them. Figure 1 n = 3 and SD concern the Plackett–Burman screening treatments and are not inherited by the validation outcomes.",
+          "locator": "Section 3.5 pilot-validation paragraph; Figure 1 caption; Sections 2.4.2 and 3.4–3.5; Table 3 first row",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "comparison_id": "sc-lager2-synthetic-versus-lowcost-lab-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "sc-lager2-synthetic-lab",
+        "sc-lager2-lowcost-lab"
+      ],
+      "measurement_ids": [
+        "sc-lager2-synthetic-lab-dry-biomass-72h",
+        "sc-lager2-lowcost-lab-dry-biomass-72h"
+      ],
+      "endpoint": "BIOMASS",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "Both are source-reported SC-Lager2 dry-biomass concentrations at 72 h, but the media, reported cultivation scales and independently optimized conditions differ. Section 3.6 explicitly cautions against direct comparability of the synthetic and low-cost kinetic results and direct yield equivalence. The side-by-side biomass observations are context only, with no matched quantitative scale-effect claim.",
+      "interpretation": "The synthetic arm’s 1.8 g/L remains separate from the low-cost laboratory Table 3 entry 10.0 g·L−1. No concentration ratio, yield advantage or statistical significance for this specific pair is inferred.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Section 3.4 reports 1.8 g/L dry biomass after 72 h for optimized synthetic-medium laboratory validation. Figure 2 labels that condition 0.5 L; Section 3.6 separately uses the scale label 500 mL. The volume role is not explicitly identified. The low-cost 2 L flask and its 1.4 L working volume are not assigned to this separate synthetic-medium condition.",
+          "locator": "Section 3.4, original PDF page 7; Figure 2 caption, page 8; Section 3.6 first paragraph, page 9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The first row of Table 3 reports SC-Lager2 low-cost laboratory Max Biomass as 10.0 under g·L−1 and specifies batch propagation for 72 h. Section 3.5 independently reports 10 g/L after 72 h. The table literal 10.0 is retained, while the source maximum-column label and endpoint description are both preserved; no dry-biomass time-course maximum is reconstructed from cell-count plots.",
+          "locator": "Table 3, first row, Max Biomass and Conditions columns, original PDF page 10; Section 3.5 first paragraph, page 8",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "The source states that synthetic and low-cost kinetic results are not directly comparable because formulations were optimized and evaluated under their own conditions. It nevertheless describes their biomass concentrations side by side. The synthetic arm is therefore retained as separate context, without attributing its difference to cultivation scale or claiming direct yield equivalence.",
+          "locator": "Section 3.6, first two paragraphs and biomass-comparison paragraph, original PDF pages 9–10",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/fermentation11120688",
+          "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+          "claim": "Biomass concentration is measured gravimetrically: harvested culture samples are centrifuged, pellets are washed and dried on pre-weighed supports to constant weight. The retained g/L or g·L−1 outputs are dry biomass concentrations. Source prose sometimes calls them biomass yield, but no substrate-mass denominator is given for these outputs and they are not encoded as mass yield.",
+          "locator": "Section 2.4.2, continuing across original PDF pages 4–5; Section 3.4; Table 3 first row",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "The paper identifies S. cerevisiae SC-Lager2 while discussing ITS similarity/placement near S. bayanus/pastorianus. Its reported label and sequence accession PV582135 are preserved. The external NCBI PV582135.1 response reports S. cerevisiae isolate LVB; the relationship between the two isolate labels remains unresolved. A matching sequence accession does not establish a synonym or culture-collection deposit, and no independent taxonomic reassignment is made.",
+    "The low-cost laboratory vessel is explicitly 2 L with 1.4 L working volume. Figure 4 explicitly identifies 83-liter pilot capacity, while Discussion once refers to 58 L validations. Neither a 58 L working-volume interpretation nor a correction to that wording is inferred. Initial medium, absolute inoculum and final broth amounts remain unreported in the inspected main source.",
+    "The synthetic arm’s 0.5 L Figure 2 label and 500 mL Section 3.6 label do not establish a volume role. The alternative-medium flask’s 1.4 L working volume, 2 L capacity and operating protocol are not assigned to the synthetic arm.",
+    "The pilot experiments are described as duplicate validation but are individually reported as validations 1 and 2. Their 9.62 and 8.14 g·L−1 values are not pooled. Laboratory/analytical replication and numeric uncertainty for the retained dry-biomass endpoints are not specified unambiguously; Figure 1 n = 3 and SD belong to a different screening experiment.",
+    "Table 3 labels the selected low-cost entries Max Biomass, while Section 3.5 supplies 72-h endpoint concentrations. Figures 2–4 display cell-count rather than gravimetric biomass trajectories. No true dry-biomass time-course maximum or uncertainty interval is reconstructed from these plots.",
+    "The source sometimes calls g/L dry-biomass concentration a yield. The retained endpoint is BIOMASS with culture-volume basis, not YIELD, productivity or biomass per consumed carbon source. No new ratio, unit conversion or substrate denominator is calculated.",
+    "Actual Figures 2–4 have no visible validation error bars. Figure 3A’s displayed cell-count range does not encompass the corresponding prose endpoint; later prose also differs between 4.7 and 4.74 × 10^9 cells/mL for pilot validation 2. These cell-count and graphical conflicts are not silently repaired; cell densities and derived growth rates are outside the structured subset.",
+    "The source reports common pH, temperature and agitation speed for the low-cost laboratory/pilot protocol but acknowledges different hydrodynamics, semi-controlled pilot operation and separately prepared medium batches. Equal rpm does not establish matched mixing or oxygen transfer; source explanations of run variability remain hypotheses.",
+    "The qualitative source claim of comparable low-cost biomass performance is retained with its common 72-h and dry-weight basis. It does not establish statistical equivalence, a volume-only causal effect or independent-run reproducibility beyond the two individually described pilot validations.",
+    "The synthetic medium has different ingredients and independently optimized conditions. Its biomass endpoint is contextual and is not combined with the low-cost transfer pair, despite broad improvement language elsewhere in the article.",
+    "A complete final run-specific validation recipe is not established. Main-paper Section 2.3.2 gives a yeast-extract range differing from Table 1, and a separate 2 mg/L zinc statement coexists with screening/factorial ranges. The subsequently recovered supplementary material was inspected: Figure S1 depicts zinc sulfate entering the low-cost medium, while Table S5 states no additional supplementation in its low-cost micronutrient cell. This discrepancy remains unresolved; no final validation-batch zinc presence, dose or complete composition is inferred. Earlier reviews retain their historical source-access scope.",
+    "Main-paper bibliographic and CC BY 4.0 attribution are retained. Cross-study Table 3 rows, viability, cell-count/rate estimates, costs and brewing-performance claims are outside the structured subset. No verified PISCES mapping, source full text or supplementary file is included."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/fermentation11120688",
+      "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+      "claim": "The authors report Saccharomyces cerevisiae SC-Lager2 from the institutional microbial collection at Universidad de las Américas and describe it as a lager-type isolate. They report ITS accession PV582135 and discuss sequence similarity and placement near S. bayanus/pastorianus as well as S. cerevisiae. The reported organism/strain label is retained without independently resolving that phylogenetic interpretation, assigning a different species or treating the sequence accession as a strain-collection identifier.",
+      "locator": "Sections 2.1, 2.2 final paragraph and 3.2; original PDF pages 2–3 and 6–7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation11120688",
+      "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+      "claim": "The low-cost medium uses locally prepared barley malt extract and extract obtained from recovered brewery yeast biomass. The synthetic formulation instead uses high-purity maltose monohydrate, commercial yeast extract and zinc sulfate heptahydrate. Screening and factorial conditions are not silently assigned as complete run-specific validation recipes. Main-text yeast-extract ranges disagree with Table 1, and the separate zinc-supplement statement does not unambiguously establish the final validation concentration.",
+      "locator": "Sections 2.3.1–2.3.2, Tables 1–2 and Section 3.3.2; original PDF pages 3–5 and 7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation11120688",
+      "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+      "claim": "Low-cost validation uses a 2 L flask with an explicitly reported working volume of 1.4 L for 72 h at pH 5.5, 100 rpm and 25°C. Pilot experiments use a custom-designed 83 L stirred bioreactor with the same reported operating pH, agitation speed and temperature. An initial cell density of 1 × 10^7 cells/mL is stated for pilot inoculation as replicating the small-scale conditions; no absolute inoculum amount is supplied by that statement.",
+      "locator": "Section 2.6, both paragraphs, continuing across original PDF pages 5–6; Section 2.7 opening sentence",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation11120688",
+      "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+      "claim": "Figure 4 explicitly labels the pilot scale as 83-liter capacity, supporting nominal vessel volume rather than working or final broth volume. Discussion separately refers to 58 L validations without defining that volume or reconciling it with the repeated 83 L label. No working volume is inferred from either label.",
+      "locator": "Figure 4 caption, original PDF page 9; Section 4, paragraph beginning with the increase in growth rate between laboratory and 58 L validations, page 13",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation11120688",
+      "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+      "claim": "Biomass concentration is measured gravimetrically: harvested culture samples are centrifuged, pellets are washed and dried on pre-weighed supports to constant weight. The retained g/L or g·L−1 outputs are dry biomass concentrations. Source prose sometimes calls them biomass yield, but no substrate-mass denominator is given for these outputs and they are not encoded as mass yield.",
+      "locator": "Section 2.4.2, continuing across original PDF pages 4–5; Section 3.4; Table 3 first row",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation11120688",
+      "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+      "claim": "The first row of Table 3 reports SC-Lager2 low-cost laboratory Max Biomass as 10.0 under g·L−1 and specifies batch propagation for 72 h. Section 3.5 independently reports 10 g/L after 72 h. The table literal 10.0 is retained, while the source maximum-column label and endpoint description are both preserved; no dry-biomass time-course maximum is reconstructed from cell-count plots.",
+      "locator": "Table 3, first row, Max Biomass and Conditions columns, original PDF page 10; Section 3.5 first paragraph, page 8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation11120688",
+      "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+      "claim": "Table 3 first-row pilot val.1 entry is 9.62 under Max Biomass (g·L−1), with batch propagation at 72 h. Section 3.5 separately reports 9.62 g/L for the first validation. This is the first individual pilot run, not an average of the two validations.",
+      "locator": "Table 3, first row, pilot val.1 entry and Conditions column; Section 3.5 paragraph describing the first validation, original PDF page 8; Figure 4A–B caption, page 9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation11120688",
+      "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+      "claim": "Table 3 first-row pilot val.2 entry is 8.14 under Max Biomass (g·L−1), with batch propagation at 72 h. Section 3.5 separately reports 8.14 g/L for the second validation at its 72-h endpoint. It remains a distinct observation rather than a pooled mean or uncertainty bound.",
+      "locator": "Table 3, first row, pilot val.2 entry and Conditions column; Section 3.5 final paragraph and Figure 4C–D caption, original PDF page 9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation11120688",
+      "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+      "claim": "Section 3.4 reports 1.8 g/L dry biomass after 72 h for optimized synthetic-medium laboratory validation. Figure 2 labels that condition 0.5 L; Section 3.6 separately uses the scale label 500 mL. The volume role is not explicitly identified. The low-cost 2 L flask and its 1.4 L working volume are not assigned to this separate synthetic-medium condition.",
+      "locator": "Section 3.4, original PDF page 7; Figure 2 caption, page 8; Section 3.6 first paragraph, page 9",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation11120688",
+      "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+      "claim": "The source explicitly says pilot validation was performed in duplicate and then presents validation 1 and validation 2 individually. It supplies no numerical uncertainty for the four retained dry-biomass endpoints or unambiguous laboratory/analytical replicate counts for them. Figure 1 n = 3 and SD concern the Plackett–Burman screening treatments and are not inherited by the validation outcomes.",
+      "locator": "Section 3.5 pilot-validation paragraph; Figure 1 caption; Sections 2.4.2 and 3.4–3.5; Table 3 first row",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation11120688",
+      "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+      "claim": "Actual Figures 2–4 plot cell concentration and its semilogarithmic representation, although their axes use biomass wording; they are not dry-weight concentration curves. No visible uncertainty bars appear in these validation panels. Figure 3A uses a cell-count axis whose displayed range does not encompass the prose laboratory endpoint of 1.4 × 10^10 cells/mL. The graph/prose discrepancy is left unresolved, and no point or numeric uncertainty is digitized to replace the reported dry-biomass values.",
+      "locator": "Actual original-PDF Figure 2 and Figure 3 panels A–B on page 8; Figure 4 panels A–D on page 9; Section 3.5 first paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation11120688",
+      "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+      "claim": "The authors explicitly describe direct transfer from 2 L shake flasks to an 83 L pilot bioreactor and characterize biomass yields and viability as comparable despite different hydrodynamics. They also describe semi-controlled pilot operation, differences between the two validation runs and separately prepared medium batches. This supports their qualitative transfer comparison, not statistically demonstrated equivalence or an effect caused solely by volume.",
+      "locator": "Section 4, consecutive scale-up and pilot-variability paragraphs on original PDF page 13; Section 2.6; Section 3.5; Table 3 first row",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation11120688",
+      "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+      "claim": "The source states that synthetic and low-cost kinetic results are not directly comparable because formulations were optimized and evaluated under their own conditions. It nevertheless describes their biomass concentrations side by side. The synthetic arm is therefore retained as separate context, without attributing its difference to cultivation scale or claiming direct yield equivalence.",
+      "locator": "Section 3.6, first two paragraphs and biomass-comparison paragraph, original PDF pages 9–10",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/fermentation11120688",
+      "title": "Rodríguez et al. (2025). Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation",
+      "claim": "The article identifies Rodríguez and colleagues, publication 12 December 2025, Fermentation 11(12), 688 and DOI 10.3390/fermentation11120688. Its original first page credits the authors and states the Creative Commons Attribution 4.0 licence.",
+      "locator": "Original PDF first page, bibliographic and copyright/licence blocks",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ncbi.nlm.nih.gov/nuccore/PV582135.1",
+      "title": "NCBI nucleotide record PV582135.1; ESummary UID 2966092226",
+      "claim": "The public NCBI ESummary for PV582135.1 reports Saccharomyces cerevisiae and the isolate label LVB in its title and isolate qualifier. This differs from the paper’s reported SC-Lager2 label. The response confirms the sequence accession but does not establish that SC-Lager2 and LVB are synonyms, identify a culture-collection deposit, or resolve the paper’s molecular-identification discussion. The paper’s organism and strain label are retained.",
+      "locator": "NCBI ESummary db=nuccore, UID 2966092226: accessionversion, organism, title, subtype and subname; accessed 13 December 2026; original response SHA256 dc2d6944665511f4c360d7f44e0f55a4a94829ba93c9553e4548847e55b67802"
+    },
+    {
+      "reference": "https://www.mdpi.com/2311-5637/11/12/688/s1",
+      "title": "Rodríguez et al. (2025), Supplementary material for Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation; original fermentation-3921829-supplementary.pdf.",
+      "claim": "Supplementary Table S4 explicitly assigns its Biomass concentration (72 hours) row to synthetic-medium 500 ml laboratory culture, low-cost 2 L laboratory culture, and individual 83 L prototype validations 1 and 2. The row reports 1.8 g/L, 10 g/L, 9.62 g/L and 8.14 g/L respectively, with no numerical uncertainty. The main-paper Table 3 laboratory literal 10.0 is retained separately; no value is recalculated, pooled or silently substituted. This supplementary row corroborates the existing 72-hour assignments without establishing a gravimetric time-course maximum.",
+      "locator": "Original supplementary PDF page 3, Table S4, complete column headings and Biomass concentration (72 hours) row; original PDF SHA256 86dfc6ad968d467723d2d9489e4942663a0530dd34727822aa6cfc912d02f7fd",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.mdpi.com/2311-5637/11/12/688/s1",
+      "title": "Rodríguez et al. (2025), Supplementary material for Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation; original fermentation-3921829-supplementary.pdf.",
+      "claim": "The highlighted tip in the authors' ITS tree is labelled SC-Lager2. That tip label contains neither an accession nor LVB. It corroborates the plotted sample label, but does not resolve the relationship to the NCBI PV582135.1 isolate label LVB, establish strain-label synonymy or a culture-collection deposit, or support an independent taxonomic reassignment.",
+      "locator": "Original supplementary PDF page 1, actual Figure S2 highlighted tree tip and caption",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.mdpi.com/2311-5637/11/12/688/s1",
+      "title": "Rodríguez et al. (2025), Supplementary material for Low-Cost Production Process of Saccharomyces cerevisiae Yeast for Craft Beer Fermentation; original fermentation-3921829-supplementary.pdf.",
+      "claim": "Supplementary Figure S1 depicts a zinc sulfate input into the low-cost medium, whereas Table S5 states that no additional supplementation was added in the low-cost micronutrient-source cell. These source descriptions conflict. Neither is used to resolve the main-paper zinc statements or to infer the presence, concentration or final composition of any particular validation batch.",
+      "locator": "Original supplementary PDF page 1, actual Figure S1 zinc sulfate arrow to Low cost Media; page 4, Table S5, Micronutrients source row and Low-cost alternative media column",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "The paper’s organism and strain label are preserved. External NCBI metadata for the reported sequence accession PV582135.1 identifies isolate LVB, leaving its relationship to SC-Lager2 and the paper’s molecular-identification interpretation unresolved. No strain-label synonym, collection identifier or taxonomic reassignment is inferred."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "sc-lager2-lowcost-lab",
+      "reason": "Absolute inoculum, initial medium and final broth quantities are not established beyond the explicit 1.4 L working volume; no value is inferred from initial cell density."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "sc-lager2-lowcost-pilot1",
+      "reason": "83 L is capacity. Actual working, initial-medium, inoculum and final-broth volumes remain unresolved; the isolated Discussion 58 L label is not assigned as a working volume."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "sc-lager2-lowcost-pilot2",
+      "reason": "The second validation shares the 83 L capacity label but has no separately established working, initial-medium, inoculum or final-broth volume. Discussion 58 L remains unresolved."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "sc-lager2-synthetic-lab",
+      "reason": "The source-labelled 0.5 L/500 mL scale lacks an explicit volume role. Nominal and working volumes are not inferred."
+    },
+    {
+      "scope": "media",
+      "reason": "Main-paper ranges and the supplementary zinc descriptions do not unambiguously specify the complete final recipe or composition of each validation batch. Figure S1 depicts zinc sulfate entering low-cost medium, while Table S5 states no additional supplementation in that medium's micronutrient cell. The actual run-specific zinc presence and amount remain unresolved after supplementary source inspection."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Dry-weight normalization is reported, but the complete gravimetric sampling schedule, assay replicate independence and numerical uncertainty for the selected endpoints are not supplied in the inspected main article."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Qualitative source comparability for the low-cost transfer coexists with incomplete physical/oxygen-transfer control and separate medium batches. Synthetic-medium comparisons are explicitly not directly comparable; no source statistical equivalence is established for the selected biomass pairs."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource mapping was established for this reported SC-Lager2 biomass cultivation comparison."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T12:25:08Z",
+      "curator": "codex-review-yanglinensis",
+      "action": "CREATE",
+      "summary": "Curate SC-Lager2 laboratory and pilot biomass observations",
+      "history_file": "history/records/saccharomyces-cerevisiae-sc-lager2-biomass-scale-transfer/2026-12-13T122508Z-codex-review-yanglinensis-770c3e.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T12:36:37Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Document the unresolved SC-Lager2 accession isolate label",
+      "history_file": "history/records/saccharomyces-cerevisiae-sc-lager2-biomass-scale-transfer/2026-12-13T123637Z-codex-researcher-263e19.yaml"
+    },
+    {
+      "timestamp": "2026-12-13T13:52:59Z",
+      "curator": "codex-researcher",
+      "action": "EDIT",
+      "summary": "Add independently reviewed SC-Lager2 supplementary source coverage",
+      "history_file": "history/records/saccharomyces-cerevisiae-sc-lager2-biomass-scale-transfer/2026-12-13T135259Z-codex-researcher-13992a.yaml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/tetraselmis-sp-kmmcc1293-biomass-scale-transfer.yaml",
+    "slug": "tetraselmis-sp-kmmcc1293-biomass-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T134917Z-codex-discover-yeast-fungal-16cf44",
+    "timestamp": "2026-12-13T13:49:17Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-yeast-fungal",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate KMMCC 1293 design-specific dry-biomass scale comparisons",
+      "details": "Preserve nine quantities, four actual cultures and two within-design comparisons, with volume roles, sampling day, replication, caption and temperature-operation limits. Paper equivalence and independently inspected collection resource/genus evidence remain separate. Two private collection-verification follow-ups were independently resolved before CREATE, preserving all earlier inputs and reviews. Fungal agent authored the input; root executes the writer."
+    }
+  ]
+}

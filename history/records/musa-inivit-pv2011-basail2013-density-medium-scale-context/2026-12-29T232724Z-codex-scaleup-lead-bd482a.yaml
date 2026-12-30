@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/musa-inivit-pv2011-basail2013-density-medium-scale-context.yaml",
+    "slug": "musa-inivit-pv2011-basail2013-density-medium-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T232724Z-codex-scaleup-lead-bd482a",
+    "timestamp": "2026-12-29T23:27:24Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore prose spacing and distinguish access notes from licences",
+      "details": "Address issue #98 by restoring missing spaces in 17 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged. Address #92 by omitting 2 unverified source_license fields and retaining access context in limitations. Preserve the 2015 rights uncertainty and apply the publisher's CC BY 4.0 grant only to the 964 citations to its 2013 article."
+    }
+  ]
+}

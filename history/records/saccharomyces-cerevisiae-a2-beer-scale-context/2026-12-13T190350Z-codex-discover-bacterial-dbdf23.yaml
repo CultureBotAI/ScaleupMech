@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-a2-beer-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-a2-beer-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T190350Z-codex-discover-bacterial-dbdf23",
+    "timestamp": "2026-12-13T19:03:50Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-discover-bacterial",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Add cultivation-scale evidence for source-reported Saccharomyces cerevisiae A2",
+      "details": "Retain A2 cultivation-scale context with nine exact source quantities. The commercial malt and hopping description applies to the starter; the laboratory production charge is reported as 10°Brix wort. Keep the pilot recipe, unequal clocks, assay and replicate limits explicit. The seven-string issue55 correction and original reviews remain private provenance, with no new cross-scale calculation or canonical finding ancestry. Scientific authorship is attributed to codex-discover-bacterial; root operates the native writer. The accepted independent private report is review-a2-starter-production-scope-resolved.json. Structural native validation and the later canonical scientific review remain distinct."
+    }
+  ]
+}

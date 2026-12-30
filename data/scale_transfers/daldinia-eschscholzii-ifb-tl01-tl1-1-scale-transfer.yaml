@@ -1,0 +1,652 @@
+{
+  "id": "ScaleupMech:daldinia-eschscholzii-ifb-tl01-tl1-1-scale-transfer",
+  "name": "Daldinia eschscholzii IFB-TL01 TL1-1 production in 5-, 50- and 500-L bioreactors",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Observed submerged production of TL1-1 by Daldinia eschscholzii IFB-TL01 across 5-, 50- and 500-L vessels, with scale-specific agitation and aeration optimization. The selected reported concentrations are 546.39, 745.58 and 873.63 mg/L; the initial 50-L 1.2-VVM run is retained separately. Working volumes are not reconstructed, and the 50-L seed stage used to inoculate 500 L is kept distinct from 50-L production.",
+  "organism": {
+    "reported_name": "Daldinia eschscholzii",
+    "strain_label": "IFB-TL01",
+    "strain_identifier": "CCTCCM 207198",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+        "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+        "claim": "The source identifies the producing fungus as Daldinia eschscholzii IFB-TL01 (CCTCCM 207198), obtained from Tenodera aridifolia gut and supplied by Nanjing University.",
+        "locator": "Methods: Microorganism (Sec3); Abbreviations: D. eschscholzii",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Observed cultivation-scale development for TL1-1, the source abbreviation for 2,3-dihydro-5-hydroxy-2-methylchromen-4-one. Production uses optimized M5 medium, whereas PDB supports seed preparation. The separate 50-L secondary-seed stage contains 40 L PDB plus 4 L preliminary seed broth and supplies inoculum to the 500-L production vessel; these reported components are not summed or assigned to the 50-L production condition.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+        "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+        "claim": "The source explicitly describes production in 5-L, scale-up to 50-L with further aeration adjustment, and production in 500-L using the optimized medium. It separately reports the selected production concentrations at those scales; the initial 50-L run at 1.2 VVM is distinct from the selected 0.9-VVM run.",
+        "locator": "Results: Effects of DO on cell growth and TL1-1 production by optimization of agitation speed in 5-L bioreactor (Sec13); Effects of DO on cell growth and TL1-1 production by adjustment of aeration rate in 50-L bioreactor (Sec14); Scale-up TL1-1 production in 500-L bioreactor (Sec15)",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+        "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+        "claim": "For 500-L inoculation, a separate 50-L secondary-seed vessel contains 40 L PDB and receives 4 L preliminary seed broth; seed cultivation is at 28 °C for 24 h, 150 rpm and 1.0 VVM. Its broth inoculates the 500-L production vessel at 14% (v/v). These seed-stage volumes and controls are distinct from the 50-L production aeration experiment.",
+        "locator": "Methods: Scale-up of the fermentation process (Sec8)",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+        "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+        "claim": "The source defines TL1-1 as 2,3-dihydro-5-hydroxy-2-methylchromen-4-one.",
+        "locator": "Abbreviations: TL1-1",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "production-5l-230rpm",
+      "name": "5-L production, 230 rpm and 1.2 VVM",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed submerged cultivation in a stirred bioreactor with two layers of six flat-blade disk turbine impellers. The selected condition uses 230 rpm and 1.2 VVM at 28 °C. Methods describes 120 h of cultivation, samples every 12 h and 0.08% (v/v) antifoam. It receives 400 mL seed broth into 2.9 L production medium; a working-volume total is not supplied.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Source-labelled stirred production-vessel capacity; a working liquid volume is not assigned.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+                "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+                "claim": "The source identifies this 5-L production condition and its agitation/aeration setup, as distinct from seed preparation and other aeration treatments.",
+                "locator": "Methods: Optimization of agitation speed in 5-L bioreactor (Sec6); Results: Effects of DO on cell growth and TL1-1 production by optimization of agitation speed in 5-L bioreactor (Sec13); Figure 3",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "2.9",
+            "qualifier": "REPORTED",
+            "value": 2.9,
+            "unit": "L",
+            "basis": "Production medium present in the 5-L vessel before seed inoculation.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+                "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+                "claim": "The 5-L vessel contains 2.9 L medium and receives 400 mL seed broth; Methods does not state their total as a working volume.",
+                "locator": "Methods: Optimization of agitation speed in 5-L bioreactor (Sec6)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "400",
+            "qualifier": "REPORTED",
+            "value": 400,
+            "unit": "mL",
+            "basis": "Seed broth added to the 5-L production vessel, kept separate from initial medium.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+                "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+                "claim": "The 5-L vessel contains 2.9 L medium and receives 400 mL seed broth; Methods does not state their total as a working volume.",
+                "locator": "Methods: Optimization of agitation speed in 5-L bioreactor (Sec6)",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Optimized M5 production medium with source-selected mannitol at 32 g/L. The complete M5 recipe is not supplied in the main article. PDB is used for seed preparation and is not the assigned production medium.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "M5 is selected as the basic production medium and mannitol at 32 g/L as the carbon source. Bioreactor development uses the optimized production medium. The seven screened medium compositions are described as data not shown, so the complete M5 formula is not supplied in the main article.",
+            "locator": "Methods: Optimization of fermentation media in shake flask (Sec4); Optimization of agitation speed in 5-L bioreactor (Sec6); Results: Effects of fermentation medium on production of TL1-1 (Sec11); Scale-up TL1-1 production in 500-L bioreactor (Sec15)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "The source identifies the producing fungus as Daldinia eschscholzii IFB-TL01 (CCTCCM 207198), obtained from Tenodera aridifolia gut and supplied by Nanjing University.",
+          "locator": "Methods: Microorganism (Sec3); Abbreviations: D. eschscholzii",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "The source identifies this 5-L production condition and its agitation/aeration setup, as distinct from seed preparation and other aeration treatments.",
+          "locator": "Methods: Optimization of agitation speed in 5-L bioreactor (Sec6); Results: Effects of DO on cell growth and TL1-1 production by optimization of agitation speed in 5-L bioreactor (Sec13); Figure 3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "M5 is selected as the basic production medium and mannitol at 32 g/L as the carbon source. Bioreactor development uses the optimized production medium. The seven screened medium compositions are described as data not shown, so the complete M5 formula is not supplied in the main article.",
+          "locator": "Methods: Optimization of fermentation media in shake flask (Sec4); Optimization of agitation speed in 5-L bioreactor (Sec6); Results: Effects of fermentation medium on production of TL1-1 (Sec11); Scale-up TL1-1 production in 500-L bioreactor (Sec15)",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "production-50l-12vvm",
+      "name": "Initial 50-L production, 130 rpm and 1.2 VVM",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed initial transfer to a stirred 50-L production vessel with three turbine impellers. Agitation is 130 rpm, selected using the source-described similar blade and linear-velocity scale-up criterion, and aeration is 1.2 VVM. The Results reports DO approximately 60–100% after 48 h and lower product accumulation than its shake-flask reference. Samples are collected every 24 h. This condition is distinct from the 0.9-VVM production run and from the separate secondary-seed vessel.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "L",
+            "basis": "Source-labelled stirred production-vessel capacity; a working liquid volume is not assigned.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+                "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+                "claim": "The source identifies this 50-L production condition and its agitation/aeration setup, as distinct from seed preparation and other aeration treatments.",
+                "locator": "Methods: Adjustment of aeration rate in 50-L bioreactor (Sec7); Results: Effects of DO on cell growth and TL1-1 production by adjustment of aeration rate in 50-L bioreactor (Sec14), first paragraph; Figures 4 and 5",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Optimized M5 production medium with source-selected mannitol at 32 g/L. The complete M5 recipe is not supplied in the main article. PDB is used for seed preparation and is not the assigned production medium.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "M5 is selected as the basic production medium and mannitol at 32 g/L as the carbon source. Bioreactor development uses the optimized production medium. The seven screened medium compositions are described as data not shown, so the complete M5 formula is not supplied in the main article.",
+            "locator": "Methods: Optimization of fermentation media in shake flask (Sec4); Optimization of agitation speed in 5-L bioreactor (Sec6); Results: Effects of fermentation medium on production of TL1-1 (Sec11); Scale-up TL1-1 production in 500-L bioreactor (Sec15)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "The source identifies the producing fungus as Daldinia eschscholzii IFB-TL01 (CCTCCM 207198), obtained from Tenodera aridifolia gut and supplied by Nanjing University.",
+          "locator": "Methods: Microorganism (Sec3); Abbreviations: D. eschscholzii",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "The source identifies this 50-L production condition and its agitation/aeration setup, as distinct from seed preparation and other aeration treatments.",
+          "locator": "Methods: Adjustment of aeration rate in 50-L bioreactor (Sec7); Results: Effects of DO on cell growth and TL1-1 production by adjustment of aeration rate in 50-L bioreactor (Sec14), first paragraph; Figures 4 and 5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "M5 is selected as the basic production medium and mannitol at 32 g/L as the carbon source. Bioreactor development uses the optimized production medium. The seven screened medium compositions are described as data not shown, so the complete M5 formula is not supplied in the main article.",
+          "locator": "Methods: Optimization of fermentation media in shake flask (Sec4); Optimization of agitation speed in 5-L bioreactor (Sec6); Results: Effects of fermentation medium on production of TL1-1 (Sec11); Scale-up TL1-1 production in 500-L bioreactor (Sec15)",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "production-50l-09vvm",
+      "name": "Selected 50-L production, 130 rpm and 0.9 VVM",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed aeration-adjusted production in the stirred 50-L vessel with three turbine impellers, at 130 rpm and 0.9 VVM. The source reports DO less than 10% during 48–168 h and TL1-1 at 168 h. Samples are collected every 24 h. The Methods subsection does not independently restate temperature, initial pH or working volume for this production run; the separate 50-L seed-stage settings are not imported.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "50",
+            "qualifier": "REPORTED",
+            "value": 50,
+            "unit": "L",
+            "basis": "Source-labelled stirred production-vessel capacity; a working liquid volume is not assigned.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+                "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+                "claim": "The source identifies this 50-L production condition and its agitation/aeration setup, as distinct from seed preparation and other aeration treatments.",
+                "locator": "Methods: Adjustment of aeration rate in 50-L bioreactor (Sec7); Results: Effects of DO on cell growth and TL1-1 production by adjustment of aeration rate in 50-L bioreactor (Sec14), aeration-adjustment paragraphs; Figure 5",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Optimized M5 production medium with source-selected mannitol at 32 g/L. The complete M5 recipe is not supplied in the main article. PDB is used for seed preparation and is not the assigned production medium.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "M5 is selected as the basic production medium and mannitol at 32 g/L as the carbon source. Bioreactor development uses the optimized production medium. The seven screened medium compositions are described as data not shown, so the complete M5 formula is not supplied in the main article.",
+            "locator": "Methods: Optimization of fermentation media in shake flask (Sec4); Optimization of agitation speed in 5-L bioreactor (Sec6); Results: Effects of fermentation medium on production of TL1-1 (Sec11); Scale-up TL1-1 production in 500-L bioreactor (Sec15)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "The source identifies the producing fungus as Daldinia eschscholzii IFB-TL01 (CCTCCM 207198), obtained from Tenodera aridifolia gut and supplied by Nanjing University.",
+          "locator": "Methods: Microorganism (Sec3); Abbreviations: D. eschscholzii",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "The source identifies this 50-L production condition and its agitation/aeration setup, as distinct from seed preparation and other aeration treatments.",
+          "locator": "Methods: Adjustment of aeration rate in 50-L bioreactor (Sec7); Results: Effects of DO on cell growth and TL1-1 production by adjustment of aeration rate in 50-L bioreactor (Sec14), aeration-adjustment paragraphs; Figure 5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "M5 is selected as the basic production medium and mannitol at 32 g/L as the carbon source. Bioreactor development uses the optimized production medium. The seven screened medium compositions are described as data not shown, so the complete M5 formula is not supplied in the main article.",
+          "locator": "Methods: Optimization of fermentation media in shake flask (Sec4); Optimization of agitation speed in 5-L bioreactor (Sec6); Results: Effects of fermentation medium on production of TL1-1 (Sec11); Scale-up TL1-1 production in 500-L bioreactor (Sec15)",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "production-500l-09vvm",
+      "name": "500-L production, 70 rpm and 0.9 VVM",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Observed cultivation at 28 °C for 192 h in a stirred 500-L vessel with three turbine impellers, at 70 rpm and 0.9 VVM. The source reports DO from 0 to 10% during 24–168 h and TL1-1 concentration at 168 h; samples are collected every 24 h. Inoculation is 14% (v/v) secondary seed from a separate 50-L seed stage. No absolute production-vessel liquid volume is inferred from that ratio.",
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "quantity": {
+            "reported_value": "500",
+            "qualifier": "REPORTED",
+            "value": 500,
+            "unit": "L",
+            "basis": "Source-labelled stirred production-vessel capacity; a working liquid volume is not assigned.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+                "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+                "claim": "The source identifies this 500-L production condition and its agitation/aeration setup, as distinct from seed preparation and other aeration treatments.",
+                "locator": "Methods: Scale-up of the fermentation process (Sec8); Results: Scale-up TL1-1 production in 500-L bioreactor (Sec15); Figure 6",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "Optimized M5 production medium with source-selected mannitol at 32 g/L. The complete M5 recipe is not supplied in the main article. PDB is used for seed preparation and is not the assigned production medium.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "M5 is selected as the basic production medium and mannitol at 32 g/L as the carbon source. Bioreactor development uses the optimized production medium. The seven screened medium compositions are described as data not shown, so the complete M5 formula is not supplied in the main article.",
+            "locator": "Methods: Optimization of fermentation media in shake flask (Sec4); Optimization of agitation speed in 5-L bioreactor (Sec6); Results: Effects of fermentation medium on production of TL1-1 (Sec11); Scale-up TL1-1 production in 500-L bioreactor (Sec15)",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "The source identifies the producing fungus as Daldinia eschscholzii IFB-TL01 (CCTCCM 207198), obtained from Tenodera aridifolia gut and supplied by Nanjing University.",
+          "locator": "Methods: Microorganism (Sec3); Abbreviations: D. eschscholzii",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "The source identifies this 500-L production condition and its agitation/aeration setup, as distinct from seed preparation and other aeration treatments.",
+          "locator": "Methods: Scale-up of the fermentation process (Sec8); Results: Scale-up TL1-1 production in 500-L bioreactor (Sec15); Figure 6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "M5 is selected as the basic production medium and mannitol at 32 g/L as the carbon source. Bioreactor development uses the optimized production medium. The seven screened medium compositions are described as data not shown, so the complete M5 formula is not supplied in the main article.",
+          "locator": "Methods: Optimization of fermentation media in shake flask (Sec4); Optimization of agitation speed in 5-L bioreactor (Sec6); Results: Effects of fermentation medium on production of TL1-1 (Sec11); Scale-up TL1-1 production in 500-L bioreactor (Sec15)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "For 500-L inoculation, a separate 50-L secondary-seed vessel contains 40 L PDB and receives 4 L preliminary seed broth; seed cultivation is at 28 °C for 24 h, 150 rpm and 1.0 VVM. Its broth inoculates the 500-L production vessel at 14% (v/v). These seed-stage volumes and controls are distinct from the 50-L production aeration experiment.",
+          "locator": "Methods: Scale-up of the fermentation process (Sec8)",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "tl1-1-production-5l-230rpm",
+      "condition_id": "production-5l-230rpm",
+      "endpoint": "TITER",
+      "name": "TL1-1 concentration",
+      "quantity": {
+        "reported_value": "546.39",
+        "qualifier": "REPORTED",
+        "value": 546.39,
+        "unit": "mg/L",
+        "basis": "Source-reported TL1-1 concentration for the fermentation culture, quantified after whole-broth pretreatment by HPLC. Although the prose sometimes calls this yield or production, its reported unit is mg/L and no substrate-normalized yield denominator is supplied. The numeric standard deviation is not given with this literal.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "The source reports TL1-1 at 546.39 mg/L for this production condition.",
+            "locator": "Results: Effects of DO on cell growth and TL1-1 production by optimization of agitation speed in 5-L bioreactor (Sec13), final paragraph; Figure 3c",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "TL1-1 is quantified by HPLC after pretreatment of whole fermentation broth. The source provides a standard calibration range of 62.5–750.0 mg/L and a calibration equation, while referring the broth pretreatment to earlier work.",
+            "locator": "Methods: Measurement of fungus growth, residual sugar and TL1-1 production (Sec9)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "Methods states that all data obtained in the work are means of triplicate experiments and that error bars indicate corresponding standard deviations. Numerical SD values are not supplied alongside the selected prose titers.",
+            "locator": "Methods: Investigation of fermentation conditions in shake flask (Sec5), final sentence; Figures 3, 5 and 6",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Selected 230-rpm, 1.2-VVM condition. Methods describes a 120-h experiment sampled every 12 h; the precise sampling instant attached to the prose titer is not independently specified and is not inferred from the cultivation duration. The source generally describes means of triplicate experiments and SD error bars; separate biological/technical replicate allocation is not stated."
+    },
+    {
+      "measurement_id": "tl1-1-production-50l-12vvm",
+      "condition_id": "production-50l-12vvm",
+      "endpoint": "TITER",
+      "name": "TL1-1 concentration",
+      "quantity": {
+        "reported_value": "510.13",
+        "qualifier": "REPORTED",
+        "value": 510.13,
+        "unit": "mg/L",
+        "basis": "Source-reported TL1-1 concentration for the fermentation culture, quantified after whole-broth pretreatment by HPLC. Although the prose sometimes calls this yield or production, its reported unit is mg/L and no substrate-normalized yield denominator is supplied. The numeric standard deviation is not given with this literal.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "The source reports TL1-1 at 510.13 mg/L for this production condition.",
+            "locator": "Results: Effects of DO on cell growth and TL1-1 production by adjustment of aeration rate in 50-L bioreactor (Sec14), first paragraph; Figure 5b",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "TL1-1 is quantified by HPLC after pretreatment of whole fermentation broth. The source provides a standard calibration range of 62.5–750.0 mg/L and a calibration equation, while referring the broth pretreatment to earlier work.",
+            "locator": "Methods: Measurement of fungus growth, residual sugar and TL1-1 production (Sec9)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "Methods states that all data obtained in the work are means of triplicate experiments and that error bars indicate corresponding standard deviations. Numerical SD values are not supplied alongside the selected prose titers.",
+            "locator": "Methods: Investigation of fermentation conditions in shake flask (Sec5), final sentence; Figures 3, 5 and 6",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Initial 130-rpm, 1.2-VVM production run. The Results does not explicitly assign a sampling instant to the 510.13-mg/L literal. It is not substituted for the selected 0.9-VVM result. The source generally describes means of triplicate experiments and SD error bars; separate biological/technical replicate allocation is not stated."
+    },
+    {
+      "measurement_id": "tl1-1-production-50l-09vvm",
+      "condition_id": "production-50l-09vvm",
+      "endpoint": "TITER",
+      "name": "TL1-1 concentration",
+      "quantity": {
+        "reported_value": "745.58",
+        "qualifier": "REPORTED",
+        "value": 745.58,
+        "unit": "mg/L",
+        "basis": "Source-reported TL1-1 concentration for the fermentation culture, quantified after whole-broth pretreatment by HPLC. Although the prose sometimes calls this yield or production, its reported unit is mg/L and no substrate-normalized yield denominator is supplied. The numeric standard deviation is not given with this literal.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "The source reports TL1-1 at 745.58 mg/L for this production condition.",
+            "locator": "Results: Effects of DO on cell growth and TL1-1 production by adjustment of aeration rate in 50-L bioreactor (Sec14), aeration-adjustment paragraph; Figure 5b",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "TL1-1 is quantified by HPLC after pretreatment of whole fermentation broth. The source provides a standard calibration range of 62.5–750.0 mg/L and a calibration equation, while referring the broth pretreatment to earlier work.",
+            "locator": "Methods: Measurement of fungus growth, residual sugar and TL1-1 production (Sec9)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "Methods states that all data obtained in the work are means of triplicate experiments and that error bars indicate corresponding standard deviations. Numerical SD values are not supplied alongside the selected prose titers.",
+            "locator": "Methods: Investigation of fermentation conditions in shake flask (Sec5), final sentence; Figures 3, 5 and 6",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Explicitly at 168 h in the 130-rpm, 0.9-VVM production run. The source generally describes means of triplicate experiments and SD error bars; separate biological/technical replicate allocation is not stated."
+    },
+    {
+      "measurement_id": "tl1-1-production-500l-09vvm",
+      "condition_id": "production-500l-09vvm",
+      "endpoint": "TITER",
+      "name": "TL1-1 concentration",
+      "quantity": {
+        "reported_value": "873.63",
+        "qualifier": "REPORTED",
+        "value": 873.63,
+        "unit": "mg/L",
+        "basis": "Source-reported TL1-1 concentration for the fermentation culture, quantified after whole-broth pretreatment by HPLC. Although the prose sometimes calls this yield or production, its reported unit is mg/L and no substrate-normalized yield denominator is supplied. The numeric standard deviation is not given with this literal.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "The source reports TL1-1 at 873.63 mg/L for this production condition.",
+            "locator": "Results: Scale-up TL1-1 production in 500-L bioreactor (Sec15); Figure 6",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "TL1-1 is quantified by HPLC after pretreatment of whole fermentation broth. The source provides a standard calibration range of 62.5–750.0 mg/L and a calibration equation, while referring the broth pretreatment to earlier work.",
+            "locator": "Methods: Measurement of fungus growth, residual sugar and TL1-1 production (Sec9)",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+            "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+            "claim": "Methods states that all data obtained in the work are means of triplicate experiments and that error bars indicate corresponding standard deviations. Numerical SD values are not supplied alongside the selected prose titers.",
+            "locator": "Methods: Investigation of fermentation conditions in shake flask (Sec5), final sentence; Figures 3, 5 and 6",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "OBSERVED",
+      "sampling_context": "Explicitly at 168 h in the 70-rpm, 0.9-VVM production run. Methods describes cultivation for 192 h, so this is not relabelled a final 192-h concentration. The source generally describes means of triplicate experiments and SD error bars; separate biological/technical replicate allocation is not stated."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "selected-production-scales",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "production-5l-230rpm",
+        "production-50l-09vvm",
+        "production-500l-09vvm"
+      ],
+      "measurement_ids": [
+        "tl1-1-production-5l-230rpm",
+        "tl1-1-production-50l-09vvm",
+        "tl1-1-production-500l-09vvm"
+      ],
+      "endpoint": "TITER",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "The study explicitly follows the same IFB-TL01 strain and optimized-medium production strategy across observed 5-, 50- and 500-L cultures. These condition and measurement IDs represent that source-reported development sequence. However, agitation, aeration, geometry and seed preparation change; working volumes and the exact 5-L sampling time are unresolved. The article does not provide a matched quantitative comparison isolating scale across these three selected titers, so that comparability is not asserted.",
+      "interpretation": "The selected source outcomes are 546.39 mg/L in 5 L, 745.58 mg/L at 168 h in 50 L, and 873.63 mg/L at 168 h in 500 L. The initial 50-L 1.2-VVM observation is retained separately as context for the aeration adjustment. These observations demonstrate cultivation at the reported scales; they do not establish an isolated scale effect or statistical equivalence, and no numerical ratio or difference is derived.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "The source explicitly describes production in 5-L, scale-up to 50-L with further aeration adjustment, and production in 500-L using the optimized medium. It separately reports the selected production concentrations at those scales; the initial 50-L run at 1.2 VVM is distinct from the selected 0.9-VVM run.",
+          "locator": "Results: Effects of DO on cell growth and TL1-1 production by optimization of agitation speed in 5-L bioreactor (Sec13); Effects of DO on cell growth and TL1-1 production by adjustment of aeration rate in 50-L bioreactor (Sec14); Scale-up TL1-1 production in 500-L bioreactor (Sec15)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "The source identifies the producing fungus as Daldinia eschscholzii IFB-TL01 (CCTCCM 207198), obtained from Tenodera aridifolia gut and supplied by Nanjing University.",
+          "locator": "Methods: Microorganism (Sec3); Abbreviations: D. eschscholzii",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "M5 is selected as the basic production medium and mannitol at 32 g/L as the carbon source. Bioreactor development uses the optimized production medium. The seven screened medium compositions are described as data not shown, so the complete M5 formula is not supplied in the main article.",
+          "locator": "Methods: Optimization of fermentation media in shake flask (Sec4); Optimization of agitation speed in 5-L bioreactor (Sec6); Results: Effects of fermentation medium on production of TL1-1 (Sec11); Scale-up TL1-1 production in 500-L bioreactor (Sec15)",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+          "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+          "claim": "For 500-L inoculation, a separate 50-L secondary-seed vessel contains 40 L PDB and receives 4 L preliminary seed broth; seed cultivation is at 28 °C for 24 h, 150 rpm and 1.0 VVM. Its broth inoculates the 500-L production vessel at 14% (v/v). These seed-stage volumes and controls are distinct from the 50-L production aeration experiment.",
+          "locator": "Methods: Scale-up of the fermentation process (Sec8)",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "Nominal production-vessel capacities are distinct from liquid volumes. At 5 L, 2.9 L medium and 400 mL seed broth are reported separately; no total working volume is explicitly stated or calculated here. Production working volumes for 50 L and 500 L are not established.",
+    "The 40 L PDB and 4 L preliminary inoculum belong to a separate 50-L secondary-seed stage for the 500-L run. They do not describe the 50-L production vessel. The 14% (v/v) inoculation of the 500-L production vessel is not converted into an absolute inoculum or working volume.",
+    "The full M5 recipe is not supplied in the main article; mannitol at 32 g/L and use of the optimized medium are reported. PDB seed medium is not substituted for the production-medium description.",
+    "The 5-L Methods specifies a 120-h cultivation, but the exact sampling time of its prose value 546.39 mg/L is not independently specified. The selected 50-L and 500-L values are explicitly at 168 h; the 500-L experiment continues to 192 h. These are not all common-time or final-broth measurements.",
+    "The initial 50-L 1.2-VVM run reports 510.13 mg/L without an explicit sampling instant for that literal in the Results. It is distinct from the selected 50-L 0.9-VVM run, which reports 745.58 mg/L at 168 h.",
+    "Scale-up includes changes in agitation, aeration, vessel geometry and seed preparation. The source documents a development sequence, but a matched comparison isolating the effect of vessel scale on the three selected titers is not established. No new cross-scale ratio, difference or significance claim is calculated.",
+    "The source reports low-DO intervals as process observations associated with selected operating conditions. These do not constitute measured kLa or OTR values, and no oxygen-transfer coefficient is inferred.",
+    "The source uses yield or production for several mg/L TL1-1 values. They are retained as concentration endpoints, without inventing a substrate-normalized yield denominator or productivity.",
+    "The general replication statement says means of triplicate experiments with SD error bars. The selected prose titers have no numerical SD, and the allocation of biological versus technical replication for each production scale is not separately specified.",
+    "The stated HPLC calibration range is 62.5–750.0 mg/L, while the reported 500-L titer is 873.63 mg/L. The main article does not separately explain sample dilution or extrapolation for that result; the source value is retained without claiming independent analytical validation.",
+    "The 500-L Results names a shake-flask reference of 763.24 mg/L, whereas the earlier oxygen-vector control paragraph gives 763.49 mg/L. These literals are not treated as an interchangeable matched control, and neither is inserted into the production-scale comparison.",
+    "The source-reported approximately 15.4-fold comparison uses the initial M1 result of 53.27 mg/L, a different medium context. It is not used as a scale-only relative measurement or recalculated.",
+    "The source-reported strain collection string is preserved without independent collection-catalog verification, a taxonomy mapping or a PISCES/process-equivalence claim."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+      "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+      "claim": "The source identifies the producing fungus as Daldinia eschscholzii IFB-TL01 (CCTCCM 207198), obtained from Tenodera aridifolia gut and supplied by Nanjing University.",
+      "locator": "Methods: Microorganism (Sec3); Abbreviations: D. eschscholzii",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+      "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+      "claim": "The source explicitly describes production in 5-L, scale-up to 50-L with further aeration adjustment, and production in 500-L using the optimized medium. It separately reports the selected production concentrations at those scales; the initial 50-L run at 1.2 VVM is distinct from the selected 0.9-VVM run.",
+      "locator": "Results: Effects of DO on cell growth and TL1-1 production by optimization of agitation speed in 5-L bioreactor (Sec13); Effects of DO on cell growth and TL1-1 production by adjustment of aeration rate in 50-L bioreactor (Sec14); Scale-up TL1-1 production in 500-L bioreactor (Sec15)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+      "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+      "claim": "For 500-L inoculation, a separate 50-L secondary-seed vessel contains 40 L PDB and receives 4 L preliminary seed broth; seed cultivation is at 28 °C for 24 h, 150 rpm and 1.0 VVM. Its broth inoculates the 500-L production vessel at 14% (v/v). These seed-stage volumes and controls are distinct from the 50-L production aeration experiment.",
+      "locator": "Methods: Scale-up of the fermentation process (Sec8)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+      "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+      "claim": "TL1-1 is quantified by HPLC after pretreatment of whole fermentation broth. The source provides a standard calibration range of 62.5–750.0 mg/L and a calibration equation, while referring the broth pretreatment to earlier work.",
+      "locator": "Methods: Measurement of fungus growth, residual sugar and TL1-1 production (Sec9)",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+      "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+      "claim": "Methods states that all data obtained in the work are means of triplicate experiments and that error bars indicate corresponding standard deviations. Numerical SD values are not supplied alongside the selected prose titers.",
+      "locator": "Methods: Investigation of fermentation conditions in shake flask (Sec5), final sentence; Figures 3, 5 and 6",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.1186/s40643-016-0134-4",
+      "title": "Wei et al. (2017). Dissolved oxygen control strategy for improvement of TL1-1 production in submerged fermentation by Daldinia eschscholzii",
+      "claim": "The article is distributed under Creative Commons Attribution 4.0, with copyright attributed to The Author(s) 2017.",
+      "locator": "Article permissions; publisher Rights and permissions; PDF first page",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "condition_id": "production-5l-230rpm",
+      "reason": "Initial medium and inoculum volumes are explicit, but their total is not reported as a working volume; no sum is calculated."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "production-50l-12vvm",
+      "reason": "The initial 50-L production run lacks an explicitly reported working, initial-medium or absolute inoculum volume; separate seed-stage volumes are not assigned to it."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "production-50l-09vvm",
+      "reason": "The selected 50-L production run lacks an explicitly reported working, initial-medium or absolute inoculum volume; separate seed-stage volumes are not assigned to it."
+    },
+    {
+      "scope": "volumes",
+      "condition_id": "production-500l-09vvm",
+      "reason": "Production working, initial-medium and absolute inoculum volumes are not explicitly reported. The 14% inoculation ratio and secondary-seed components are not converted into these quantities."
+    },
+    {
+      "scope": "media",
+      "reason": "The main article identifies optimized M5 and mannitol 32 g/L but does not supply the complete M5 recipe. The seed medium is a distinct PDB formulation."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The exact sampling instants for the 5-L 546.39-mg/L and initial 50-L 510.13-mg/L prose values, numerical SDs, scale-specific replicate structure and high-titer HPLC dilution handling are not explicitly established."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The observed scale-up sequence changes operating conditions and durations; matched quantitative scale-effect comparability is not established. The differing shake-flask reference literals are not merged."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified external PISCES resource match was established for this study."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T09:00:52Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Add Daldinia IFB-TL01 TL1-1 scale-transfer evidence",
+      "history_file": "history/records/daldinia-eschscholzii-ifb-tl01-tl1-1-scale-transfer/2026-12-13T090052Z-codex-discover-yeast-fungal-5f96ff.yaml"
+    }
+  ]
+}

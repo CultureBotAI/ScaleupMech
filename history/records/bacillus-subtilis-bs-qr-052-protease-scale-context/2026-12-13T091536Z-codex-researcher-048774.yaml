@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/bacillus-subtilis-bs-qr-052-protease-scale-context.yaml",
+    "slug": "bacillus-subtilis-bs-qr-052-protease-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T091536Z-codex-researcher-048774",
+    "timestamp": "2026-12-13T09:15:36Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Scope BS-QR-052 assay fractions to their documented procedures",
+      "details": "Resolve issue18 by retaining basal supernatant attribution while leaving verification and scale-up processed fractions unspecified; qualify repeated assay evidence and process context, preserve all reported activities and normalization limits."
+    }
+  ]
+}

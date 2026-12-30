@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/ganoderma-formosanum-atcc76537-tyrosinase-inhibition-scale-transfer.yaml",
+    "slug": "ganoderma-formosanum-atcc76537-tyrosinase-inhibition-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T173633Z-codex-researcher-2b7cb9",
+    "timestamp": "2026-12-13T17:36:33Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Clarify actual applied CREATE provenance for issue 51",
+      "details": "This append-only provenance clarification identifies the original CREATE history/records/ganoderma-formosanum-atcc76537-tyrosinase-inhibition-scale-transfer/2026-12-13T172209Z-codex-discover-yeast-fungal-27238c.yaml (SHA-256 af98ed041407ba71d2292ac17e7862de0df34642fad5e4de73e2174497c25e43). The native transaction was executed by Codex root with --apply and returned exit 0 at 2026-12-13T17:22:10.035581+00:00; its recorded CREATE timestamp is 2026-12-13T17:22:09Z. The original trailing dry-run execution claim was stale prose copied from the earlier validation command. The actual successful apply, original curator attribution and immutable original event are retained. This EDIT adds a factual clarification and its inline history reference; every scientific field, complete quantity and original history entry remains unchanged. Independent canonical provenance finding 20261213T172955Z-create-history-provenance-initial/F1 and https://github.com/CultureBotAI/ScaleupMech/issues/51 identify the discrepancy. Root's actual execution receipt is formosanum-atcc76537-native-apply-v1-receipt.json; neither this clarification nor schema validation adds an independent scientific verdict."
+    }
+  ]
+}

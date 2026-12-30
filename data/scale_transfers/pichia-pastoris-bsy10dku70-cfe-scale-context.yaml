@@ -1,0 +1,619 @@
+{
+  "id": "ScaleupMech:pichia-pastoris-bsy10dku70-cfe-scale-context",
+  "name": "Pichia pastoris BSY10dKU70-derived single-copy CFE scale context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Actual 24 h batch endpoints for the single-copy pGAPGUT1-CFE derivative of Pichia pastoris BSY10dKU70: 114.2% relative activity in the 5-L test and 144.6 ± 4.7% in the 100-L initial-medium demonstration batch. Percentages retain the modified-YPD flask reference and source-calculation limits. Sequential medium preparation, inoculum amounts, changed media/controls and unknown independent replication remain distinct; the later fed-batch result and model prediction are excluded.",
+  "organism": {
+    "reported_name": "Pichia pastoris",
+    "strain_label": "BSY10dKU70",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/life13091885",
+        "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+        "claim": "The source expression host is Pichia pastoris BSY10dKU70. The selected fermentation cultures are derivatives containing an integrated single copy of pGAPGUT1-CFE, with constitutive pGAP expression and GUT1-targeted integration in the KU70-deficient host. CFE is the fumonisin esterase encoded by the source Caulobacter sp. ATCC 55552 sequence; Caulobacter is the protein-sequence donor, not the cultivated production organism. Colony Nr. 1 is explicitly a qPCR calibrator, but the production Methods do not assign a numbered colony to either retained run. No new derivative strain name, accession or taxonomy mapping is invented.",
+        "locator": "Sections 2.1–2.3; Section 2.5 opening; Section 3.1; Sections 2.7 and 2.8, single-copy production culture descriptions",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Constitutive production of the Caulobacter-sequence fumonisin esterase CFE by a single-copy engineered yeast derivative. The record retains relative supernatant-activity scale context for two 24 h batch endpoints, not purified protein yield, toxin production, modeled performance or a process-cost comparison.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3390/life13091885",
+        "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+        "claim": "The source expression host is Pichia pastoris BSY10dKU70. The selected fermentation cultures are derivatives containing an integrated single copy of pGAPGUT1-CFE, with constitutive pGAP expression and GUT1-targeted integration in the KU70-deficient host. CFE is the fumonisin esterase encoded by the source Caulobacter sp. ATCC 55552 sequence; Caulobacter is the protein-sequence donor, not the cultivated production organism. Colony Nr. 1 is explicitly a qPCR calibrator, but the production Methods do not assign a numbered colony to either retained run. No new derivative strain name, accession or taxonomy mapping is invented.",
+        "locator": "Sections 2.1–2.3; Section 2.5 opening; Section 3.1; Sections 2.7 and 2.8, single-copy production culture descriptions",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/life13091885",
+        "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+        "claim": "Relative activity uses the fermentation-supernatant FE activity from the modified YPD reference as 100%. That reference medium is 1% yeast extract, 2% peptone and 4% dextrose; the reference fermentation is performed in triplicate in the flask optimization workflow described with 20 mL medium, 100 mL baffled flasks, 2 mL inoculum, 28°C, 200 rpm and 24 h. It is distinct from the 2%-dextrose YPD used for general culture maintenance. The retained percentages share this source reference and are not percentages relative to each other or absolute protein concentrations.",
+        "locator": "Section 2.6 Optimization of a Novel Fermentation Medium, second paragraph; Section 3.3 Optimization of a Novel Fermentation Media for Enzyme Production, second paragraph; Table 3 caption; Section 2.1 for the separate maintenance YPD",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/life13091885",
+        "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+        "claim": "The enzyme assay uses diluted crude fermentation supernatant with fumonisin B1 substrate, followed by HPLC-FLD analysis of FB1 and hydrolysis products. Section 2.9.4 calculates relative activity by the sample/control ratio of XFB1 multiplied by their dilution factors. Equation 4 explicitly prints cFB1/(cFB1 + cpHFB1 + cHFB1), whereas the assay description discusses reaction conversion below 30%. This printed numerator and the conversion-oriented wording are retained as an unresolved calculation-basis issue; no correction to one minus that fraction, absolute enzyme unit or protein mass concentration is inferred. Table A3 explicitly lists dilution factors 300 for YPD, 500 for Optimal 5-L scale and 1000 for Batch 100-L scale.",
+        "locator": "Sections 2.9.2 Enzyme Activity Measurement, 2.9.3 HPLC-FLD Analysis and 2.9.4 Calculation of the Relative Activity %, Equations 3–4; Appendix Table A3, YPD/Optimal 5-L scale/Batch 100-L scale rows",
+        "source_license": "CC-BY-4.0"
+      },
+      {
+        "reference": "https://doi.org/10.3390/life13091885",
+        "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+        "claim": "Both selected quantities are source-calculated relative activities from actual cultures, at 24 h, referenced to the modified-YPD flask control. The medium changes from 6% dextrose/4% inactivated yeast to 2%/3%, and aeration, agitation and documented sampling differ. Tank pressure of 0.8 bar is reported only for the larger run; the smaller-run pressure is unreported, so an actual between-run pressure difference is not established. The source demonstrates scalability but does not provide a matched statistical comparison of these two observations. Its proposed aeration/backpressure explanations remain hypotheses, and the 100-L prediction comparison is not used as evidence of a scale-only effect.",
+        "locator": "Sections 2.7–2.8; Section 3.3 fifth paragraph; Section 3.4.2 sole paragraph; Section 3.3 second paragraph for the relative-activity reference",
+        "source_license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "cfe-5l-batch-24h",
+      "name": "Single-copy CFE producer 5 L test at 24 h",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual batch test of the BSY10dKU70-derived single-copy pGAPGUT1-CFE producer. The complete prepared medium reaches 5 L before the separately reported 500 mL inoculum. The 24 h supernatant activity comes from the 6% dextrose/4% inactivated-yeast formulation. A numbered production clone and independent fermenter replicate count are not assigned.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Source Univessel Glass 5 L fermenter designation; kept separate from the independently reported prepared-medium amount, without assuming a measured working volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/life13091885",
+                "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+                "claim": "The 5-L test uses an Univessel Glass 5 L double-wall fermenter. It begins with 4.5 L dextrose-free medium; addition of separately sterilized dextrose solution reaches a stated 5 L final prepared-medium volume before inoculation with 500 mL overnight culture. The two medium amounts are sequential preparation states, not additive components. The word final here precedes inoculation and does not denote harvested broth. No resulting working or final culture amount is calculated.",
+                "locator": "Section 2.7 Test Fermentation in a 5 L Fermenter, sole paragraph, medium preparation and inoculation sentences",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          },
+          "component": "fermenter"
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "4.5",
+            "qualifier": "REPORTED",
+            "value": 4.5,
+            "unit": "L",
+            "basis": "Dextrose-free medium precursor before separately sterilized dextrose addition. This is an earlier preparation state of the same medium, not additive to the completed 5-L amount.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/life13091885",
+                "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+                "claim": "The 5-L test uses an Univessel Glass 5 L double-wall fermenter. It begins with 4.5 L dextrose-free medium; addition of separately sterilized dextrose solution reaches a stated 5 L final prepared-medium volume before inoculation with 500 mL overnight culture. The two medium amounts are sequential preparation states, not additive components. The word final here precedes inoculation and does not denote harvested broth. No resulting working or final culture amount is calculated.",
+                "locator": "Section 2.7 Test Fermentation in a 5 L Fermenter, sole paragraph, medium preparation and inoculation sentences",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          },
+          "component": "dextrose-free medium precursor"
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "Completed prepared-medium volume after dextrose addition and before inoculation. Source final volume refers to medium preparation, not final harvested broth.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/life13091885",
+                "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+                "claim": "The 5-L test uses an Univessel Glass 5 L double-wall fermenter. It begins with 4.5 L dextrose-free medium; addition of separately sterilized dextrose solution reaches a stated 5 L final prepared-medium volume before inoculation with 500 mL overnight culture. The two medium amounts are sequential preparation states, not additive components. The word final here precedes inoculation and does not denote harvested broth. No resulting working or final culture amount is calculated.",
+                "locator": "Section 2.7 Test Fermentation in a 5 L Fermenter, sole paragraph, medium preparation and inoculation sentences",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          },
+          "component": "completed medium before inoculation"
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "500",
+            "qualifier": "REPORTED",
+            "value": 500,
+            "unit": "mL",
+            "basis": "Overnight single-copy pGAPGUT1-CFE production culture in YPD added to the test fermenter. No conversion or sum with medium volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/life13091885",
+                "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+                "claim": "The 5-L test uses an Univessel Glass 5 L double-wall fermenter. It begins with 4.5 L dextrose-free medium; addition of separately sterilized dextrose solution reaches a stated 5 L final prepared-medium volume before inoculation with 500 mL overnight culture. The two medium amounts are sequential preparation states, not additive components. The word final here precedes inoculation and does not denote harvested broth. No resulting working or final culture amount is calculated.",
+                "locator": "Section 2.7 Test Fermentation in a 5 L Fermenter, sole paragraph, medium preparation and inoculation sentences",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "50 mM citric acid, 300 mM NH4OH, 6 w/v% dextrose and 4 w/v% inactivated yeast in tap water; 0.2 mL antifoam and pH 6.0. This formulation differs from the demonstration batch.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/life13091885",
+            "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+            "claim": "The selected 5-L test medium contains 50 mM citric acid, 300 mM NH4OH, 6 w/v% dextrose and 4 w/v% inactivated yeast in tap water, with pH adjusted to 6.0 and 0.2 mL antifoam. Cultivation is at 28°C, 300 rpm and 0.5 L air min−1 L media−1, with pH maintained at 6.0 by NH4OH. At 24 h a 10 mL sample is centrifuged and analyzed for FE activity. The medium and physical controls differ from the 100-L arm.",
+            "locator": "Section 2.7, sole paragraph, medium composition, control and sampling sentences",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "The source expression host is Pichia pastoris BSY10dKU70. The selected fermentation cultures are derivatives containing an integrated single copy of pGAPGUT1-CFE, with constitutive pGAP expression and GUT1-targeted integration in the KU70-deficient host. CFE is the fumonisin esterase encoded by the source Caulobacter sp. ATCC 55552 sequence; Caulobacter is the protein-sequence donor, not the cultivated production organism. Colony Nr. 1 is explicitly a qPCR calibrator, but the production Methods do not assign a numbered colony to either retained run. No new derivative strain name, accession or taxonomy mapping is invented.",
+          "locator": "Sections 2.1–2.3; Section 2.5 opening; Section 3.1; Sections 2.7 and 2.8, single-copy production culture descriptions",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "The 5-L test uses an Univessel Glass 5 L double-wall fermenter. It begins with 4.5 L dextrose-free medium; addition of separately sterilized dextrose solution reaches a stated 5 L final prepared-medium volume before inoculation with 500 mL overnight culture. The two medium amounts are sequential preparation states, not additive components. The word final here precedes inoculation and does not denote harvested broth. No resulting working or final culture amount is calculated.",
+          "locator": "Section 2.7 Test Fermentation in a 5 L Fermenter, sole paragraph, medium preparation and inoculation sentences",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "The selected 5-L test medium contains 50 mM citric acid, 300 mM NH4OH, 6 w/v% dextrose and 4 w/v% inactivated yeast in tap water, with pH adjusted to 6.0 and 0.2 mL antifoam. Cultivation is at 28°C, 300 rpm and 0.5 L air min−1 L media−1, with pH maintained at 6.0 by NH4OH. At 24 h a 10 mL sample is centrifuged and analyzed for FE activity. The medium and physical controls differ from the 100-L arm.",
+          "locator": "Section 2.7, sole paragraph, medium composition, control and sampling sentences",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "Relative activity uses the fermentation-supernatant FE activity from the modified YPD reference as 100%. That reference medium is 1% yeast extract, 2% peptone and 4% dextrose; the reference fermentation is performed in triplicate in the flask optimization workflow described with 20 mL medium, 100 mL baffled flasks, 2 mL inoculum, 28°C, 200 rpm and 24 h. It is distinct from the 2%-dextrose YPD used for general culture maintenance. The retained percentages share this source reference and are not percentages relative to each other or absolute protein concentrations.",
+          "locator": "Section 2.6 Optimization of a Novel Fermentation Medium, second paragraph; Section 3.3 Optimization of a Novel Fermentation Media for Enzyme Production, second paragraph; Table 3 caption; Section 2.1 for the separate maintenance YPD",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "The 5-L Methods reports a single 10 mL sample at 24 h without a production-run replicate count. The 100-L Methods reports 3 × 10 mL samples at 24 h and again at 48 h; this establishes sample multiplicity, not three independent fermentations. The selected scale-up ±4.7 statistic is not defined as SD or SE in the retained Results/Methods. Triplicate reference/flask validation cultures, qPCR triplicates and regression statistics are separate scopes.",
+          "locator": "Section 2.7 final sentence; Section 2.8 final sampling sentences; Section 3.4.2; Sections 2.4–2.6 for separate replication statements; Tables 4–5 for model statistics",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "condition_id": "cfe-100l-batch-24h",
+      "name": "Single-copy CFE producer 100 L initial-medium batch stage at 24 h",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual first 24 h batch stage in the 160 L vessel, using 100 L initial medium and a separate 5 L production inoculum. The culture later enters a further feeding stage, but only the pre-feed batch endpoint is selected. Its medium is 2% dextrose/3% inactivated yeast; three sampled aliquots are not treated as independent fermentation replicates.",
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "quantity": {
+            "reported_value": "160",
+            "qualifier": "REPORTED",
+            "value": 160,
+            "unit": "L",
+            "basis": "Source fermenter vessel-size designation, separate from the 100-L initial medium and 5-L inoculum; no working or final-broth role assigned.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/life13091885",
+                "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+                "claim": "The demonstration run uses a 160 L fermenter and explicitly 100 L initial medium. The fermenter contains 96 L dextrose-free medium before separately sterilized dextrose is added; inoculation then uses 5 L of a 24 h culture. The 96 and 100 L values are sequential preparation states, not quantities to sum. The stated vessel size is separate from medium and inoculum; no post-inoculation working or final broth amount is inferred.",
+                "locator": "Section 2.8 Scaling-Up of the Fermentation to 100 L, sole paragraph, initial-medium preparation and inoculation sentences",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          },
+          "component": "fermenter"
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "96",
+            "qualifier": "REPORTED",
+            "value": 96,
+            "unit": "L",
+            "basis": "Dextrose-free medium precursor before dextrose addition. This is a preparation stage within the reported 100-L initial medium, not an extra volume to add.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/life13091885",
+                "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+                "claim": "The demonstration run uses a 160 L fermenter and explicitly 100 L initial medium. The fermenter contains 96 L dextrose-free medium before separately sterilized dextrose is added; inoculation then uses 5 L of a 24 h culture. The 96 and 100 L values are sequential preparation states, not quantities to sum. The stated vessel size is separate from medium and inoculum; no post-inoculation working or final broth amount is inferred.",
+                "locator": "Section 2.8 Scaling-Up of the Fermentation to 100 L, sole paragraph, initial-medium preparation and inoculation sentences",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          },
+          "component": "dextrose-free medium precursor"
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "L",
+            "basis": "Source explicitly reported initial medium amount before the separately described inoculation. Not a calculated post-inoculation or final broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/life13091885",
+                "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+                "claim": "The demonstration run uses a 160 L fermenter and explicitly 100 L initial medium. The fermenter contains 96 L dextrose-free medium before separately sterilized dextrose is added; inoculation then uses 5 L of a 24 h culture. The 96 and 100 L values are sequential preparation states, not quantities to sum. The stated vessel size is separate from medium and inoculum; no post-inoculation working or final broth amount is inferred.",
+                "locator": "Section 2.8 Scaling-Up of the Fermentation to 100 L, sole paragraph, initial-medium preparation and inoculation sentences",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          },
+          "component": "completed medium before inoculation"
+        },
+        {
+          "kind": "INOCULUM_VOLUME",
+          "quantity": {
+            "reported_value": "5",
+            "qualifier": "REPORTED",
+            "value": 5,
+            "unit": "L",
+            "basis": "24 h single-copy pGAPGUT1-CFE production culture in YPD added to the demonstration fermenter. Not the separate 5-L test endpoint condition.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3390/life13091885",
+                "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+                "claim": "The demonstration run uses a 160 L fermenter and explicitly 100 L initial medium. The fermenter contains 96 L dextrose-free medium before separately sterilized dextrose is added; inoculation then uses 5 L of a 24 h culture. The 96 and 100 L values are sequential preparation states, not quantities to sum. The stated vessel size is separate from medium and inoculum; no post-inoculation working or final broth amount is inferred.",
+                "locator": "Section 2.8 Scaling-Up of the Fermentation to 100 L, sole paragraph, initial-medium preparation and inoculation sentences",
+                "source_license": "CC-BY-4.0"
+              }
+            ]
+          }
+        }
+      ],
+      "medium": {
+        "summary": "50 mM citric acid, 300 mM NH4OH, 2 w/v% dextrose and 3 w/v% inactivated yeast in tap water; 500 mL antifoam and pH 6.0. Later glucose additions and feeding are outside the retained 24 h batch endpoint.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/life13091885",
+            "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+            "claim": "The demonstration initial medium contains 50 mM citric acid, 300 mM NH4OH, 2 w/v% dextrose, 3 w/v% inactivated yeast and 500 mL antifoam in tap water. The run is at 28°C, 150 rpm, 1 L air min−1 L media−1 and 0.8 bar tank pressure, with pH maintained at 6.0. The retained endpoint is the first 24 h batch stage, before further glucose addition and the additional 24 h feed phase. The full run is fed-batch, but the selected batch endpoint is not the later 48 h endpoint.",
+            "locator": "Section 2.8, sole paragraph; Section 3.4.2 Scale-Up to Demonstration Scale, sole paragraph",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "The source expression host is Pichia pastoris BSY10dKU70. The selected fermentation cultures are derivatives containing an integrated single copy of pGAPGUT1-CFE, with constitutive pGAP expression and GUT1-targeted integration in the KU70-deficient host. CFE is the fumonisin esterase encoded by the source Caulobacter sp. ATCC 55552 sequence; Caulobacter is the protein-sequence donor, not the cultivated production organism. Colony Nr. 1 is explicitly a qPCR calibrator, but the production Methods do not assign a numbered colony to either retained run. No new derivative strain name, accession or taxonomy mapping is invented.",
+          "locator": "Sections 2.1–2.3; Section 2.5 opening; Section 3.1; Sections 2.7 and 2.8, single-copy production culture descriptions",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "The demonstration run uses a 160 L fermenter and explicitly 100 L initial medium. The fermenter contains 96 L dextrose-free medium before separately sterilized dextrose is added; inoculation then uses 5 L of a 24 h culture. The 96 and 100 L values are sequential preparation states, not quantities to sum. The stated vessel size is separate from medium and inoculum; no post-inoculation working or final broth amount is inferred.",
+          "locator": "Section 2.8 Scaling-Up of the Fermentation to 100 L, sole paragraph, initial-medium preparation and inoculation sentences",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "The demonstration initial medium contains 50 mM citric acid, 300 mM NH4OH, 2 w/v% dextrose, 3 w/v% inactivated yeast and 500 mL antifoam in tap water. The run is at 28°C, 150 rpm, 1 L air min−1 L media−1 and 0.8 bar tank pressure, with pH maintained at 6.0. The retained endpoint is the first 24 h batch stage, before further glucose addition and the additional 24 h feed phase. The full run is fed-batch, but the selected batch endpoint is not the later 48 h endpoint.",
+          "locator": "Section 2.8, sole paragraph; Section 3.4.2 Scale-Up to Demonstration Scale, sole paragraph",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "Relative activity uses the fermentation-supernatant FE activity from the modified YPD reference as 100%. That reference medium is 1% yeast extract, 2% peptone and 4% dextrose; the reference fermentation is performed in triplicate in the flask optimization workflow described with 20 mL medium, 100 mL baffled flasks, 2 mL inoculum, 28°C, 200 rpm and 24 h. It is distinct from the 2%-dextrose YPD used for general culture maintenance. The retained percentages share this source reference and are not percentages relative to each other or absolute protein concentrations.",
+          "locator": "Section 2.6 Optimization of a Novel Fermentation Medium, second paragraph; Section 3.3 Optimization of a Novel Fermentation Media for Enzyme Production, second paragraph; Table 3 caption; Section 2.1 for the separate maintenance YPD",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "The 5-L Methods reports a single 10 mL sample at 24 h without a production-run replicate count. The 100-L Methods reports 3 × 10 mL samples at 24 h and again at 48 h; this establishes sample multiplicity, not three independent fermentations. The selected scale-up ±4.7 statistic is not defined as SD or SE in the retained Results/Methods. Triplicate reference/flask validation cultures, qPCR triplicates and regression statistics are separate scopes.",
+          "locator": "Section 2.7 final sentence; Section 2.8 final sampling sentences; Section 3.4.2; Sections 2.4–2.6 for separate replication statements; Tables 4–5 for model statistics",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "cfe-5l-ra-24h",
+      "condition_id": "cfe-5l-batch-24h",
+      "endpoint": "OTHER",
+      "name": "Relative fumonisin esterase activity at 24 h",
+      "quantity": {
+        "reported_value": "114.2",
+        "qualifier": "REPORTED",
+        "value": 114.2,
+        "unit": "%",
+        "basis": "Source-calculated relative activity of crude fermentation supernatant, with modified-YPD flask reference activity defined as 100%. Preserves printed Equations 3–4 and their unresolved FB1-fraction/ conversion interpretation; not a percent relative to the other scale, absolute enzyme unit or protein concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/life13091885",
+            "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+            "claim": "The final sentence of Section 3.3 reports RA% = 114.2% for the actual 5 L test with 6% dextrose and 4% inactivated yeast. Section 2.7 identifies its 24 h sampling. This is the source-calculated relative activity of an actual cultivation sample, not the response-surface prediction or the preceding flask validation mean. No numerical uncertainty is supplied for this 5-L value.",
+            "locator": "Section 3.3, fifth paragraph, final sentence beginning Scaling up using the 6% dextrose; Section 2.7, final sampling sentence; Table A3 Optimal, 5-L scale row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life13091885",
+            "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+            "claim": "Relative activity uses the fermentation-supernatant FE activity from the modified YPD reference as 100%. That reference medium is 1% yeast extract, 2% peptone and 4% dextrose; the reference fermentation is performed in triplicate in the flask optimization workflow described with 20 mL medium, 100 mL baffled flasks, 2 mL inoculum, 28°C, 200 rpm and 24 h. It is distinct from the 2%-dextrose YPD used for general culture maintenance. The retained percentages share this source reference and are not percentages relative to each other or absolute protein concentrations.",
+            "locator": "Section 2.6 Optimization of a Novel Fermentation Medium, second paragraph; Section 3.3 Optimization of a Novel Fermentation Media for Enzyme Production, second paragraph; Table 3 caption; Section 2.1 for the separate maintenance YPD",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life13091885",
+            "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+            "claim": "The enzyme assay uses diluted crude fermentation supernatant with fumonisin B1 substrate, followed by HPLC-FLD analysis of FB1 and hydrolysis products. Section 2.9.4 calculates relative activity by the sample/control ratio of XFB1 multiplied by their dilution factors. Equation 4 explicitly prints cFB1/(cFB1 + cpHFB1 + cHFB1), whereas the assay description discusses reaction conversion below 30%. This printed numerator and the conversion-oriented wording are retained as an unresolved calculation-basis issue; no correction to one minus that fraction, absolute enzyme unit or protein mass concentration is inferred. Table A3 explicitly lists dilution factors 300 for YPD, 500 for Optimal 5-L scale and 1000 for Batch 100-L scale.",
+            "locator": "Sections 2.9.2 Enzyme Activity Measurement, 2.9.3 HPLC-FLD Analysis and 2.9.4 Calculation of the Relative Activity %, Equations 3–4; Appendix Table A3, YPD/Optimal 5-L scale/Batch 100-L scale rows",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life13091885",
+            "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+            "claim": "The 5-L Methods reports a single 10 mL sample at 24 h without a production-run replicate count. The 100-L Methods reports 3 × 10 mL samples at 24 h and again at 48 h; this establishes sample multiplicity, not three independent fermentations. The selected scale-up ±4.7 statistic is not defined as SD or SE in the retained Results/Methods. Triplicate reference/flask validation cultures, qPCR triplicates and regression statistics are separate scopes.",
+            "locator": "Section 2.7 final sentence; Section 2.8 final sampling sentences; Section 3.4.2; Sections 2.4–2.6 for separate replication statements; Tables 4–5 for model statistics",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "24 h test fermentation; one 10 mL sample is described. No numerical uncertainty or independent production-run replicate count is supplied."
+    },
+    {
+      "measurement_id": "cfe-100l-ra-24h",
+      "condition_id": "cfe-100l-batch-24h",
+      "endpoint": "OTHER",
+      "name": "Relative fumonisin esterase activity at 24 h",
+      "quantity": {
+        "reported_value": "144.6 ± 4.7",
+        "qualifier": "REPORTED",
+        "value": 144.6,
+        "unit": "%",
+        "basis": "Source-calculated relative activity of crude fermentation supernatant, with modified-YPD flask reference activity defined as 100%. Preserves printed Equations 3–4 and their unresolved FB1-fraction/ conversion interpretation; not a percent relative to the other scale, absolute enzyme unit or protein concentration.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3390/life13091885",
+            "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+            "claim": "Section 3.4.2 reports relative activity 144.6 ± 4.7% after the first 24 h batch cultivation at the 100-L demonstration scale using 2% dextrose and 3% inactivated yeast. The later 571.5 ± 22.6% result follows an additional 24 h feeding stage and is excluded from the selected pair. The source compares the first value with its separate 90.5% prediction, not with a statistically matched 5-L replicate set.",
+            "locator": "Section 3.4.2, sole paragraph, first three sentences; Section 2.8, 24 h sampling and subsequent feeding sentences; Table A3 Batch, 100-L scale row",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life13091885",
+            "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+            "claim": "Relative activity uses the fermentation-supernatant FE activity from the modified YPD reference as 100%. That reference medium is 1% yeast extract, 2% peptone and 4% dextrose; the reference fermentation is performed in triplicate in the flask optimization workflow described with 20 mL medium, 100 mL baffled flasks, 2 mL inoculum, 28°C, 200 rpm and 24 h. It is distinct from the 2%-dextrose YPD used for general culture maintenance. The retained percentages share this source reference and are not percentages relative to each other or absolute protein concentrations.",
+            "locator": "Section 2.6 Optimization of a Novel Fermentation Medium, second paragraph; Section 3.3 Optimization of a Novel Fermentation Media for Enzyme Production, second paragraph; Table 3 caption; Section 2.1 for the separate maintenance YPD",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life13091885",
+            "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+            "claim": "The enzyme assay uses diluted crude fermentation supernatant with fumonisin B1 substrate, followed by HPLC-FLD analysis of FB1 and hydrolysis products. Section 2.9.4 calculates relative activity by the sample/control ratio of XFB1 multiplied by their dilution factors. Equation 4 explicitly prints cFB1/(cFB1 + cpHFB1 + cHFB1), whereas the assay description discusses reaction conversion below 30%. This printed numerator and the conversion-oriented wording are retained as an unresolved calculation-basis issue; no correction to one minus that fraction, absolute enzyme unit or protein mass concentration is inferred. Table A3 explicitly lists dilution factors 300 for YPD, 500 for Optimal 5-L scale and 1000 for Batch 100-L scale.",
+            "locator": "Sections 2.9.2 Enzyme Activity Measurement, 2.9.3 HPLC-FLD Analysis and 2.9.4 Calculation of the Relative Activity %, Equations 3–4; Appendix Table A3, YPD/Optimal 5-L scale/Batch 100-L scale rows",
+            "source_license": "CC-BY-4.0"
+          },
+          {
+            "reference": "https://doi.org/10.3390/life13091885",
+            "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+            "claim": "The 5-L Methods reports a single 10 mL sample at 24 h without a production-run replicate count. The 100-L Methods reports 3 × 10 mL samples at 24 h and again at 48 h; this establishes sample multiplicity, not three independent fermentations. The selected scale-up ±4.7 statistic is not defined as SD or SE in the retained Results/Methods. Triplicate reference/flask validation cultures, qPCR triplicates and regression statistics are separate scopes.",
+            "locator": "Section 2.7 final sentence; Section 2.8 final sampling sentences; Section 3.4.2; Sections 2.4–2.6 for separate replication statements; Tables 4–5 for model statistics",
+            "source_license": "CC-BY-4.0"
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "First 24 h batch stage, before additional glucose/feed. Source describes 3 × 10 mL samples, not three independent fermentations. The ± statistic is not defined; it is not assigned SD or SE."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "cfe-24h-relative-activity-context",
+      "kind": "CONTEXT_ONLY",
+      "condition_ids": [
+        "cfe-5l-batch-24h",
+        "cfe-100l-batch-24h"
+      ],
+      "measurement_ids": [
+        "cfe-5l-ra-24h",
+        "cfe-100l-ra-24h"
+      ],
+      "endpoint": "OTHER",
+      "comparability": "NOT_ESTABLISHED",
+      "comparability_basis": "Both actual yeast-culture results are source-calculated supernatant relative activities at 24 h with the modified-YPD flask reference defined as 100%. The medium composition, aeration, agitation and documented sampling differ. Only the larger run reports tank pressure (0.8 bar); the smaller-run pressure is unreported, leaving the actual pressure difference unresolved. The source does not test this pair as matched cross-scale replicates; its 100-L significance wording concerns a separate model prediction. Its backpressure explanation remains hypothetical. A shared endpoint name and percentage unit do not establish equivalence or scale-only causality.",
+      "interpretation": "Retain the source 114.2% and 144.6 ± 4.7% batch activities as context without a new ratio, absolute activity, statistical inference or correction to the printed calculation. Do not substitute the later 48 h fed-batch result or the 90.5% prediction.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "Both selected quantities are source-calculated relative activities from actual cultures, at 24 h, referenced to the modified-YPD flask control. The medium changes from 6% dextrose/4% inactivated yeast to 2%/3%, and aeration, agitation and documented sampling differ. Tank pressure of 0.8 bar is reported only for the larger run; the smaller-run pressure is unreported, so an actual between-run pressure difference is not established. The source demonstrates scalability but does not provide a matched statistical comparison of these two observations. Its proposed aeration/backpressure explanations remain hypotheses, and the 100-L prediction comparison is not used as evidence of a scale-only effect.",
+          "locator": "Sections 2.7–2.8; Section 3.3 fifth paragraph; Section 3.4.2 sole paragraph; Section 3.3 second paragraph for the relative-activity reference",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "Relative activity uses the fermentation-supernatant FE activity from the modified YPD reference as 100%. That reference medium is 1% yeast extract, 2% peptone and 4% dextrose; the reference fermentation is performed in triplicate in the flask optimization workflow described with 20 mL medium, 100 mL baffled flasks, 2 mL inoculum, 28°C, 200 rpm and 24 h. It is distinct from the 2%-dextrose YPD used for general culture maintenance. The retained percentages share this source reference and are not percentages relative to each other or absolute protein concentrations.",
+          "locator": "Section 2.6 Optimization of a Novel Fermentation Medium, second paragraph; Section 3.3 Optimization of a Novel Fermentation Media for Enzyme Production, second paragraph; Table 3 caption; Section 2.1 for the separate maintenance YPD",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "The enzyme assay uses diluted crude fermentation supernatant with fumonisin B1 substrate, followed by HPLC-FLD analysis of FB1 and hydrolysis products. Section 2.9.4 calculates relative activity by the sample/control ratio of XFB1 multiplied by their dilution factors. Equation 4 explicitly prints cFB1/(cFB1 + cpHFB1 + cHFB1), whereas the assay description discusses reaction conversion below 30%. This printed numerator and the conversion-oriented wording are retained as an unresolved calculation-basis issue; no correction to one minus that fraction, absolute enzyme unit or protein mass concentration is inferred. Table A3 explicitly lists dilution factors 300 for YPD, 500 for Optimal 5-L scale and 1000 for Batch 100-L scale.",
+          "locator": "Sections 2.9.2 Enzyme Activity Measurement, 2.9.3 HPLC-FLD Analysis and 2.9.4 Calculation of the Relative Activity %, Equations 3–4; Appendix Table A3, YPD/Optimal 5-L scale/Batch 100-L scale rows",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "The final sentence of Section 3.3 reports RA% = 114.2% for the actual 5 L test with 6% dextrose and 4% inactivated yeast. Section 2.7 identifies its 24 h sampling. This is the source-calculated relative activity of an actual cultivation sample, not the response-surface prediction or the preceding flask validation mean. No numerical uncertainty is supplied for this 5-L value.",
+          "locator": "Section 3.3, fifth paragraph, final sentence beginning Scaling up using the 6% dextrose; Section 2.7, final sampling sentence; Table A3 Optimal, 5-L scale row",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "Section 3.4.2 reports relative activity 144.6 ± 4.7% after the first 24 h batch cultivation at the 100-L demonstration scale using 2% dextrose and 3% inactivated yeast. The later 571.5 ± 22.6% result follows an additional 24 h feeding stage and is excluded from the selected pair. The source compares the first value with its separate 90.5% prediction, not with a statistically matched 5-L replicate set.",
+          "locator": "Section 3.4.2, sole paragraph, first three sentences; Section 2.8, 24 h sampling and subsequent feeding sentences; Table A3 Batch, 100-L scale row",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://doi.org/10.3390/life13091885",
+          "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+          "claim": "The 5-L Methods reports a single 10 mL sample at 24 h without a production-run replicate count. The 100-L Methods reports 3 × 10 mL samples at 24 h and again at 48 h; this establishes sample multiplicity, not three independent fermentations. The selected scale-up ±4.7 statistic is not defined as SD or SE in the retained Results/Methods. Triplicate reference/flask validation cultures, qPCR triplicates and regression statistics are separate scopes.",
+          "locator": "Section 2.7 final sentence; Section 2.8 final sampling sentences; Section 3.4.2; Sections 2.4–2.6 for separate replication statements; Tables 4–5 for model statistics",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "BSY10dKU70 is the reported host label; the cultivated producer contains a single integrated pGAPGUT1-CFE cassette. No unique production-clone number is given. Colony Nr. 1 is a qPCR calibrator and is not assumed to be either production inoculum.",
+    "Caulobacter sp. ATCC 55552 is the enzyme-sequence donor, not the production organism. Escherichia coli vector amplification and other strains are outside the selected cultures.",
+    "Vessel designations are separate from completed initial medium, precursor medium and inoculum. The 4.5-to-5 L and 96-to-100 L descriptions are sequential preparation states, not quantities to sum. No post-inoculation working culture amount is calculated.",
+    "The source final 5 L volume is reached during medium preparation before inoculation and is not a final broth volume. The actual final production volumes remain unreported.",
+    "The relative-activity control is modified YPD with 4% dextrose in the flask optimization workflow, not the general 2%-dextrose YPD maintenance medium and not the other selected scale.",
+    "Equations 3–4 use sample/control dilution factors and a printed FB1 numerator, while the assay describes conversion below 30%. The calculation interpretation remains unresolved. Reported percentages are preserved without correcting that numerator or deriving absolute activity or protein mass.",
+    "The smaller and larger batch media differ in dextrose/inactivated-yeast concentrations and antifoam amount; aeration, agitation and documented sampling also differ. The larger run reports 0.8 bar tank pressure, but smaller-run pressure is unreported, so a pressure difference is not established. The proposed backpressure explanation remains hypothetical. Neither matched conditions nor volume alone as a cause is established.",
+    "The 5-L value has no numerical uncertainty. The 100-L ± statistic is undefined, and 3 × 10 mL samples do not establish independent fermentation replication. Flask/reference/qPCR replication is not transferred to these production runs.",
+    "The 24 h demonstration batch endpoint is before further glucose addition and the next 24 h feed. The 48 h 571.5 ± 22.6% fed-batch endpoint and abstract 471.5 ± 22.6% improvement wording are excluded rather than conflated with the retained batch pair.",
+    "The 90.5% prediction uses a different optimized composition from the implemented 3% inactivated-yeast demonstration medium. Model/experimental validation wording around the separate flask value and the source-calculated 21.3 mg L−1 expression estimate are outside the retained pair.",
+    "Actual Figure 4 is a model surface with flask observations; Figures A2/A3 are a DOE gel and representative HPLC trace. They supply no retained 5-L/100-L endpoint or numerical uncertainty. No graph, band or peak is digitized.",
+    "Only source methods, source-calculated activities and their limits are represented. No detailed cost model, purified-product recovery, PISCES equivalence, external-study performance or unverified taxonomy mapping is included."
+  ],
+  "research_gaps": [
+    {
+      "scope": "strain",
+      "reason": "The host label and engineered single-copy producer are explicit, but the numbered production clone and any additional unique derivative accession are not supplied."
+    },
+    {
+      "scope": "volumes",
+      "reason": "Post-inoculation working and final broth amounts are not reported; successive medium preparation amounts and inoculum volumes must not be summed into inferred culture volumes."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Relative activity retains the source modified-YPD denominator and dilution calculation. Printed FB1 fraction versus conversion wording, the scale-up ± statistic and independent production replication remain unresolved; no absolute activity or protein-mass result is inferred."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Different media/controls and sampling, plus the source prediction comparison rather than a matched scale test, prevent established comparability of the selected 24 h relative activities."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only external PISCES resource is established for this producer and selected cultivation comparison."
+    }
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3390/life13091885",
+      "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+      "claim": "The source expression host is Pichia pastoris BSY10dKU70. The selected fermentation cultures are derivatives containing an integrated single copy of pGAPGUT1-CFE, with constitutive pGAP expression and GUT1-targeted integration in the KU70-deficient host. CFE is the fumonisin esterase encoded by the source Caulobacter sp. ATCC 55552 sequence; Caulobacter is the protein-sequence donor, not the cultivated production organism. Colony Nr. 1 is explicitly a qPCR calibrator, but the production Methods do not assign a numbered colony to either retained run. No new derivative strain name, accession or taxonomy mapping is invented.",
+      "locator": "Sections 2.1–2.3; Section 2.5 opening; Section 3.1; Sections 2.7 and 2.8, single-copy production culture descriptions",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life13091885",
+      "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+      "claim": "The 5-L test uses an Univessel Glass 5 L double-wall fermenter. It begins with 4.5 L dextrose-free medium; addition of separately sterilized dextrose solution reaches a stated 5 L final prepared-medium volume before inoculation with 500 mL overnight culture. The two medium amounts are sequential preparation states, not additive components. The word final here precedes inoculation and does not denote harvested broth. No resulting working or final culture amount is calculated.",
+      "locator": "Section 2.7 Test Fermentation in a 5 L Fermenter, sole paragraph, medium preparation and inoculation sentences",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life13091885",
+      "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+      "claim": "The demonstration run uses a 160 L fermenter and explicitly 100 L initial medium. The fermenter contains 96 L dextrose-free medium before separately sterilized dextrose is added; inoculation then uses 5 L of a 24 h culture. The 96 and 100 L values are sequential preparation states, not quantities to sum. The stated vessel size is separate from medium and inoculum; no post-inoculation working or final broth amount is inferred.",
+      "locator": "Section 2.8 Scaling-Up of the Fermentation to 100 L, sole paragraph, initial-medium preparation and inoculation sentences",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life13091885",
+      "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+      "claim": "The selected 5-L test medium contains 50 mM citric acid, 300 mM NH4OH, 6 w/v% dextrose and 4 w/v% inactivated yeast in tap water, with pH adjusted to 6.0 and 0.2 mL antifoam. Cultivation is at 28°C, 300 rpm and 0.5 L air min−1 L media−1, with pH maintained at 6.0 by NH4OH. At 24 h a 10 mL sample is centrifuged and analyzed for FE activity. The medium and physical controls differ from the 100-L arm.",
+      "locator": "Section 2.7, sole paragraph, medium composition, control and sampling sentences",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life13091885",
+      "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+      "claim": "The demonstration initial medium contains 50 mM citric acid, 300 mM NH4OH, 2 w/v% dextrose, 3 w/v% inactivated yeast and 500 mL antifoam in tap water. The run is at 28°C, 150 rpm, 1 L air min−1 L media−1 and 0.8 bar tank pressure, with pH maintained at 6.0. The retained endpoint is the first 24 h batch stage, before further glucose addition and the additional 24 h feed phase. The full run is fed-batch, but the selected batch endpoint is not the later 48 h endpoint.",
+      "locator": "Section 2.8, sole paragraph; Section 3.4.2 Scale-Up to Demonstration Scale, sole paragraph",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life13091885",
+      "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+      "claim": "Relative activity uses the fermentation-supernatant FE activity from the modified YPD reference as 100%. That reference medium is 1% yeast extract, 2% peptone and 4% dextrose; the reference fermentation is performed in triplicate in the flask optimization workflow described with 20 mL medium, 100 mL baffled flasks, 2 mL inoculum, 28°C, 200 rpm and 24 h. It is distinct from the 2%-dextrose YPD used for general culture maintenance. The retained percentages share this source reference and are not percentages relative to each other or absolute protein concentrations.",
+      "locator": "Section 2.6 Optimization of a Novel Fermentation Medium, second paragraph; Section 3.3 Optimization of a Novel Fermentation Media for Enzyme Production, second paragraph; Table 3 caption; Section 2.1 for the separate maintenance YPD",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life13091885",
+      "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+      "claim": "The enzyme assay uses diluted crude fermentation supernatant with fumonisin B1 substrate, followed by HPLC-FLD analysis of FB1 and hydrolysis products. Section 2.9.4 calculates relative activity by the sample/control ratio of XFB1 multiplied by their dilution factors. Equation 4 explicitly prints cFB1/(cFB1 + cpHFB1 + cHFB1), whereas the assay description discusses reaction conversion below 30%. This printed numerator and the conversion-oriented wording are retained as an unresolved calculation-basis issue; no correction to one minus that fraction, absolute enzyme unit or protein mass concentration is inferred. Table A3 explicitly lists dilution factors 300 for YPD, 500 for Optimal 5-L scale and 1000 for Batch 100-L scale.",
+      "locator": "Sections 2.9.2 Enzyme Activity Measurement, 2.9.3 HPLC-FLD Analysis and 2.9.4 Calculation of the Relative Activity %, Equations 3–4; Appendix Table A3, YPD/Optimal 5-L scale/Batch 100-L scale rows",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life13091885",
+      "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+      "claim": "The final sentence of Section 3.3 reports RA% = 114.2% for the actual 5 L test with 6% dextrose and 4% inactivated yeast. Section 2.7 identifies its 24 h sampling. This is the source-calculated relative activity of an actual cultivation sample, not the response-surface prediction or the preceding flask validation mean. No numerical uncertainty is supplied for this 5-L value.",
+      "locator": "Section 3.3, fifth paragraph, final sentence beginning Scaling up using the 6% dextrose; Section 2.7, final sampling sentence; Table A3 Optimal, 5-L scale row",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life13091885",
+      "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+      "claim": "Section 3.4.2 reports relative activity 144.6 ± 4.7% after the first 24 h batch cultivation at the 100-L demonstration scale using 2% dextrose and 3% inactivated yeast. The later 571.5 ± 22.6% result follows an additional 24 h feeding stage and is excluded from the selected pair. The source compares the first value with its separate 90.5% prediction, not with a statistically matched 5-L replicate set.",
+      "locator": "Section 3.4.2, sole paragraph, first three sentences; Section 2.8, 24 h sampling and subsequent feeding sentences; Table A3 Batch, 100-L scale row",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life13091885",
+      "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+      "claim": "The 5-L Methods reports a single 10 mL sample at 24 h without a production-run replicate count. The 100-L Methods reports 3 × 10 mL samples at 24 h and again at 48 h; this establishes sample multiplicity, not three independent fermentations. The selected scale-up ±4.7 statistic is not defined as SD or SE in the retained Results/Methods. Triplicate reference/flask validation cultures, qPCR triplicates and regression statistics are separate scopes.",
+      "locator": "Section 2.7 final sentence; Section 2.8 final sampling sentences; Section 3.4.2; Sections 2.4–2.6 for separate replication statements; Tables 4–5 for model statistics",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life13091885",
+      "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+      "claim": "Actual Figure 4 is a fitted response surface of the flask medium-optimization model with experimental blue markers, not a plotted pair of 5-L and 100-L observations. Figure A2 is the DOE/YPD supernatant gel, and Figure A3 is a representative HPLC trace; neither supplies a retained scale endpoint or its uncertainty. No surface value, gel-band amount or chromatographic peak is digitized. The 90.5% model prediction and the separate 48 h fed-batch result are excluded from the selected numerical pair.",
+      "locator": "Actual Figure 4 and caption; Appendix Figures A2–A3 and captions; Sections 3.3, 3.4.1 and 3.4.2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life13091885",
+      "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+      "claim": "Both selected quantities are source-calculated relative activities from actual cultures, at 24 h, referenced to the modified-YPD flask control. The medium changes from 6% dextrose/4% inactivated yeast to 2%/3%, and aeration, agitation and documented sampling differ. Tank pressure of 0.8 bar is reported only for the larger run; the smaller-run pressure is unreported, so an actual between-run pressure difference is not established. The source demonstrates scalability but does not provide a matched statistical comparison of these two observations. Its proposed aeration/backpressure explanations remain hypotheses, and the 100-L prediction comparison is not used as evidence of a scale-only effect.",
+      "locator": "Sections 2.7–2.8; Section 3.3 fifth paragraph; Section 3.4.2 sole paragraph; Section 3.3 second paragraph for the relative-activity reference",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://doi.org/10.3390/life13091885",
+      "title": "Incze, Poppe and Bata (2023). Optimization Workflow of Fumonisin Esterase Production for Biocatalytic Degradation of Fumonisin B1",
+      "claim": "The primary article identifies Incze, Poppe and Bata, Life 2023 13(9):1885, DOI 10.3390/life13091885, and explicitly attributes copyright to the authors under CC BY 4.0. The selected experiment concerns production of a fumonisin-degrading enzyme, not cultivation of the bacterial protein donor or a toxin-producing mold. No source file or figure is redistributed in this record.",
+      "locator": "Article title and publication metadata; article permissions; Sections 2.1 and 2.7–2.8",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T12:25:07Z",
+      "curator": "codex-discover-yeast-fungal",
+      "action": "CREATE",
+      "summary": "Curate Pichia CFE relative-activity scale context",
+      "history_file": "history/records/pichia-pastoris-bsy10dku70-cfe-scale-context/2026-12-13T122507Z-codex-discover-yeast-fungal-6ebc7e.yaml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/ocimum-basilicum-cmc-mehring2020-triterpenoid-productivity-scale-transfer.yaml",
+    "slug": "ocimum-basilicum-cmc-mehring2020-triterpenoid-productivity-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-28T205235Z-gpt-rosalind-codex-root-b864c1",
+    "timestamp": "2026-12-28T20:52:35Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate complete available Mehring2020 basil CMC study",
+      "details": "Retain separately identified CMC and DDC cultivation, morphology, biomass, triterpenoid productivity and elicitation outcomes from the complete available main study. Preserve literal values, source-reported folds, unknown control and reactor fills, unavailable supplement limits and qualified or conflicting interpretations. Independent review: 20261228T204619Z-mehring2020-basil-context-successor-independent."
+    }
+  ]
+}

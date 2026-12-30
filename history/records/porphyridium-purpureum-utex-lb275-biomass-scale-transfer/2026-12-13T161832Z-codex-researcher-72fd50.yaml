@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/porphyridium-purpureum-utex-lb275-biomass-scale-transfer.yaml",
+    "slug": "porphyridium-purpureum-utex-lb275-biomass-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T161832Z-codex-researcher-72fd50",
+    "timestamp": "2026-12-13T16:18:32Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate UTEX LB275 day-14 biomass scale transfer",
+      "details": "Add three actual cultivation stages with seven quantities and two source-reported higher biomass comparisons. Keep nominal carboy, medium amount, working bag and aggregate five-bag culture volumes separate. Preserve day-14 calibrated biomass, SD and stage-specific sample hierarchy, sequential inoculum and mass-transfer limitations. No volume sum, isolated scale effect or equivalence is inferred. Root authored the scientific input; codex-discover-yeast-fungal independently reviewed all retained claims and actual figures/table."
+    }
+  ]
+}

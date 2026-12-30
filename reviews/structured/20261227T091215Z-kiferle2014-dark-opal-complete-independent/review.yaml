@@ -1,0 +1,989 @@
+schema_version: 1.0.0
+review_id: 20261227T091215Z-kiferle2014-dark-opal-complete-independent
+kind: record
+repository: CultureBotAI/ScaleupMech
+title: Complete independent scientific review of Kiferle2014 Dark Opal
+started_at: '2026-12-27T09:02:03.264693Z'
+finished_at: '2026-12-27T09:12:15.669543Z'
+reviewer:
+  identity: /root/review_awad
+  kind: agent
+  model: GPT-Rosalind
+  independence: independent
+  independence_basis: Root authored the candidate. I independently read the complete
+    ten-page primary and all actual tables/figures, and assessed the whole current
+    record and every local evidence placement. I did not edit the candidate. The older
+    private narrow reviewer was /root/review_yanglinensis; neither that acceptance
+    nor root structural checks supplies this scientific verdict.
+skill: .claude/skills/review-yaml-record/SKILL.md
+completion: completed
+verdict: needs_curation
+scientific_review: true
+summary: 'The full review confirms one material completeness finding: RA/CAD sample
+  preservation and the explicit no-oven-before-extraction boundary are missing at
+  eight shared claims and one sampling context. All reported quantity cores, table
+  letters, vessel distinctions and bounded comparisons are otherwise supported. Root
+  should correct the scoped omission and obtain a complete successor before admission.'
+scope:
+  description: Complete frozen Dark Opal candidate against all ten primary pages,
+    Tables 1–2 and Figures 1–7, including qualitative results, preparation and source
+    contradictions.
+  selection: Thirteen scientific fields plus empty history metadata; six contexts,
+    48 measurements, five medium-volume observations, ten typed comparisons and one
+    narrative RA contrast; 53 quantities, 57 whole EvidenceItems at 331 placements,
+    2,149 leaves, 22 gaps and 27 limitations.
+  coverage: full
+  population_size: 1
+  reviewed_target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  exclusions:
+  - target: Genovese, thesis, prior 2011 and other cited studies as independent target
+      outcomes
+    reason: Their contextual references are assessed but their quantities are not
+      added to Dark Opal.
+  - target: Graph digitization, new ratios/unit conversions, reconstructed capacities
+      or corrected source units
+    reason: Unreported quantitative results and unresolved source conflicts are not
+      silently manufactured.
+  - target: Other issue 99 targets, canonical save, native admission and publication
+    reason: Outside this single-target scientific review and reviewer write authority.
+targets:
+- target_id: ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/expanded-candidate.json
+  label: Complete Kiferle2014 Dark Opal candidate
+  kind: generated
+  owner_paths:
+  - repository: CultureBotAI/ScaleupMech
+    path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/build_candidate.py
+    role: Complete scientific candidate producer
+  - repository: CultureBotAI/ScaleupMech
+    path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/correct_context_coverage.py
+    role: Bounded initial-context and narrative-comparison correction
+  - repository: CultureBotAI/ScaleupMech
+    path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/correct_volume_gap.py
+    role: Bounded initial-volume gap correction
+source:
+  git_revision: 780ccda5d7ac52bcdea5aad51c83a281324905e8
+  state: working_tree
+  inputs:
+  - path: .claude/skills/curate-scale-transfer/SKILL.md
+    sha256: 15fca523e4368cc466fd470e63a1be16da98e0f714ec7e7f0dc7eab73d7d1166
+    role: context
+  - path: .claude/skills/manage-identifiers/SKILL.md
+    sha256: 484dcb52fbca592d19e426b6178939eda05f0a592c6a75d998428ee05b6f2852
+    role: context
+  - path: .claude/skills/review-yaml-record/SKILL.md
+    sha256: dc0617b3fffe86dd0307c7bfe001d289fe534075395392ba3224ca83048e5e31
+    role: context
+  - path: .temp/oa-20261213/arslan2018-narince-root-source-v1/native_support.py
+    sha256: b379f1bfdaa330fdf5a385efb9329a99fc0221c601de44c79800ed8a9743dfc8
+    role: context
+  - path: .temp/oa-20261213/basil-kiferle2014-root-private-integration-v1.json
+    sha256: b782578a643f693894f23358ce15b46d95cf3b466cab294849dc21729c2af5ae
+    role: context
+  - path: .temp/oa-20261213/basil-kiferle2014-yanglinensis-review-v2/dark-opal/review-initial.json
+    sha256: 2a8e569d4ad2bd8f4dacddeab5207c2f32b0966a1885ef791649f42f450e84a8
+    role: context
+  - path: .temp/oa-20261213/basil-kiferle2014-yanglinensis-successor-v2/dark-opal/review-resolved.json
+    sha256: de81c4e5f5835bc30f7a19a5b96a9e7489ed134409bca27ff45192f0f93574b5
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/ancestry-search.json
+    sha256: 0587c9d6341a6e921ea0ea38d8ff6b946cff5eb02ce4664371e5235c7cbed5ba
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/audit-command.json
+    sha256: 87985bfc2ac4eed8a1de15d3b5b86909a8be2f694adf418712370344d361f582
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/audit-retry-command.json
+    sha256: 797ae133db24e2363c990b023da9a32fc8b8d23b58b3c6578b060d4c3b57ef0d
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/audit.py
+    sha256: 0ad55d9576f8727611d8983f76415be9ab3a0afc6f52af7f58983aa0c3a39643
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/author.py
+    sha256: 8961f63f0d4b5fab93df88a8d3e60c0f38ff459f63aa7153ac9e564f6d791edc
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/controls-command.json
+    sha256: ff853d7d6b4dcdea1656c23eb3aca38dd16061fc44b92051afd9b05c0ab7ab46
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/controls.json
+    sha256: 852e2929da810ba30571e879048f3250a34dbbf53704eb5706760f0fd50c2403
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/controls.py
+    sha256: 88aeffe851cf72dbd5de5a2034a667bb31c2f97980f03f1ce314926f6bdc8c93
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/coverage.json
+    sha256: 3b921ae9d82faab0e00ea1f5086290eef9b222da8a7cc450bb0b342514182141
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/finding-occurrences.json
+    sha256: 2396c82455c99ee2c8d1506d1947652d48965977f05d820b36e592ba85d277ee
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/inspect-command.json
+    sha256: 847db9114fc4ba681bce4a685811b900773daaf372ddf12cb4eaf34d747f0941
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/inspection.json
+    sha256: e97fa775c1e2aa854f38c82b5aebbf53eb7750aa3350c3bdea29d2246a5a9c93
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/intake-proof.json
+    sha256: da7992168f9f1d8a3b78b34e3a7bbdc3a15db4118ed75986290f07dd3f440791
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/preparation-absence-search.json
+    sha256: 6eb9a22af9d64d046e4527a1840e9bda58bc90870228367f5fbebb4bfdcecc96
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/prior-scope.json
+    sha256: 3140db03d563eb8bdbc9214fb344bf2453b138062ceca74266971daf68f26c0e
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/proof.json
+    sha256: d6347dafb8e99545bd68d52d7c733e46db0a9d35f9070e26fe119524133823fb
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/reviewer-diagnostics.json
+    sha256: a158a451ed5a3f28512be68db1bbea915b4ad0232ef8a8b49c074c73c2695fdf
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/search-repair.json
+    sha256: afe66fb75593521ec424cabb39bfc0ade000a1cf6cb13699c7aecd99c399b64e
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/source-assessment.json
+    sha256: c3a55e55dc9bbea28ff7eb8fa026be6cc0b35a231043e0c9e94173008511666e
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/start.json
+    sha256: d1bcbe526b3d05d2f8ac8c2240484000aff3b93e6c6a09bbda000d6c556496d7
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/support.py
+    sha256: 6db95ae5f12152bdc09d3d3ce73bc25de1dd10996442402b0496449d6ea1ff62
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/targets.json
+    sha256: 724b134fda1c09fe26629ddf23678128167baaf9d1adcb70ab624c2849fd3d90
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/build_candidate.py
+    sha256: 80296c0d1deeaa443b925cb7938b54d7228d3062fd065e566a2c26f8ca0132ae
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/candidate-build-completion.json
+    sha256: 56352ab068e95fec63170520a9adf65bad39c1da7c572a5fbec36f82231f5761
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/candidate-context-completion.json
+    sha256: 49813901badd7288626c5094c6dd126e10b8ae8b23cc4f36852a01daa41201be
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/candidate-context-delta.json
+    sha256: a488faee1ba03d808e7dbf6a634e489618d7a924b304d235cd0a2fcda11ee8a7
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/candidate-correction-completion.json
+    sha256: e31b46aab0b5cfaecd460cb4f8c4493657fd827a2e190819da4b302d50a909fe
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/candidate-volume-gap-delta.json
+    sha256: 0b7b57e5f23cc6cea6f91c6e1b1c1d0948c3261a8ae0846e261d86aa4b0beb96
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/canonical-absence.json
+    sha256: 02a8f60769333555cadb65d5a364ac5ab0ddf868f8401f8db8fce5dd155d2219
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/correct_context_coverage.py
+    sha256: 8e5100519690d8e4a860ade0819e9197658972382f54d26de830fdb8652c83c4
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/correct_volume_gap.py
+    sha256: 04e528d7f59b3250943b1cf178cb9de79554d1e138b7672bb434fae685df66e2
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/expanded-candidate.json
+    sha256: b51f0221b0eb2d3c06b990d7db8d1589fce7098f899b9e8ae815245190ee902f
+    role: review_target
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/intake.json
+    sha256: 37452967bedaea8b298ec562240c1e6962916c76775305b60bb05aab591fe362
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/issue99.json
+    sha256: a35a3b2c339307979ba2e1cd26b08e906ae6c204bfb43bf729888e147da5395c
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/library-get-cache-access.json
+    sha256: 57fbb22918fcbf582b974f1d1b6d46e3f72f9f053650bc78317fc8ca9e215585
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/library-get.json
+    sha256: 6eeb8288767ff10f45bc319ef15cb505ddbcbebd8133943bd5de5925148987d0
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/library-ingest.json
+    sha256: 43b99b5351bfcf40eeeb8fc32364d327cbc0a98354fed041abea5c9cc3e92b25
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/library-registration-completion.json
+    sha256: 6bba956eccceee0d46890b136b6169e3f622ac1b656d904f2a213da067ee2e7f
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/native-preview-command-context-corrected.json
+    sha256: c88759bbeba622d3aba0140351164bc0d3fb9f9c58fd34908b783456533b9825
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/native-preview-command-lock-access.json
+    sha256: b72688373f0e873e2b9d1b80c96ca2785df716173d58ec83325f88f1eb6a7463
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/native-preview-command-volume-gap-corrected.json
+    sha256: 8181b34943a91e4a2866a0bb833b4ed3da450b53dac2f0dd28c3e156b38fba3c
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/native-preview-command.json
+    sha256: d904af2a106cc8f643cb49b2a45577baad85e1a8f6dedcccd7d20e40bfe40be6
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/native-preview-completion.json
+    sha256: e05163864c21ebc376db8895884016d0f84a141ecc4f4abc3e190ea6f1ce7240
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/prepare.py
+    sha256: 78b9f8747213b1cd49b2a577236372277f29a28299bac254011875d199e82023
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/prepare_review.py
+    sha256: 0ebb88afdb55da3ec91110a7dfb64eb04b5202e26612fb73e505de361dc17e20
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/preview_candidate.py
+    sha256: cf7edbfd1580b17911b2b05888dab21f35b8e2fc2d309d1816b64dbcd62c495b
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/primary-reading-and-scope.json
+    sha256: c22c891b50385a3e73261afb09d5c2499d7a5d4e4bc88268b797e0c206613273
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/publisher-original-check.json
+    sha256: be3615e8e8b1ab43e2ea2a7441f31f2ccabac3441893964009e7b3f1dd183820
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/reading-views/page-02.jpg
+    sha256: 8fd75592960d65233d7d620a450dd38fbf8b4ac12fcb447231fd99649d34f0f7
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/reading-views/page-04.jpg
+    sha256: b386d92b49374fb32fdd4cc3fc4cac9ca65668bcf1b02b14b5cf8817bb7376cd
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/reading-views/page-05.jpg
+    sha256: 6d4b69d58a4c74a0619465d041ca89f4bf78709b8d6a24b2d2c93cb063ddc340
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/reading-views/page-06.jpg
+    sha256: c75f2ceb6db7f979773045940da844c6cc26bf75f1da9fb852204f867b5f3317
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/reading-views/page-07.jpg
+    sha256: ca2f09ecd239e6f3bde65b563e6835e0cf590f16b996aee88e168c18a997c620
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/register_source.py
+    sha256: 70e52ba77826b43ea93579f448b7bc25c79bf6e945a424665da17326885cabbf
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/render-page-02.json
+    sha256: bd2fadb5d8f82b54c8fcc282d098ad09bc902e5878b1cde4fd6562a0919a6ce0
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/render-page-04.json
+    sha256: 6457b008e36f732037b63ea7fed86ece64b1f29453187dc83e0a71f86886a36b
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/render-page-05.json
+    sha256: b346bff89a918c73d0bef66f312470c65e0d0d3be7aa98ab7ac7356701b1dcd6
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/render-page-06.json
+    sha256: 34fbdaf3a6d721e4ebe46bd50860039d343346b19da3484953ec1f30c7501591
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/render-page-07.json
+    sha256: 45677817eb93f8c116640d32cd21e80e180041a4304f40231c98b1695695dfa8
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/root-author-readback.json
+    sha256: 16dcf602c9fb73b9ff6085867236ab9b247f84658c9e9723badd4ef884269d0a
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/scientific-input-manifest.json
+    sha256: 3ef532cd6699047ae6e1bfd79404f1999d509a6d7f82f5c8669c3818113a9ac5
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/scientific-review-request.json
+    sha256: 56ba9044ad1974848647626e1f74983cb124f0024c3001ad5a2cc646c2d1e5ab
+    role: context
+  - path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/support.py
+    sha256: 78e8a8f4cb14fd30479a9fe4d25a85461cc4b57f24135f1f8da3af7a21de4040
+    role: context
+  - path: .temp/oa-20261213/ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context-source-scopes-corrected.json
+    sha256: 81883d26cee61bdfdb7bdb6771de33f1aa223893195f9580b056a4c1152ba431
+    role: context
+  - path: AGENTS.md
+    sha256: 121383a325204eccff91e11e7f7ee309f8fdfb78c106050c498ff88a0fb911f2
+    role: context
+  - path: README.md
+    sha256: 6215f397e65e6c245d82d4ff97e4aaa3d7162d4f16b509724b7ee24a552430fc
+    role: context
+  - path: docs/record-review-profile.md
+    sha256: f2faaf44603e804e377f10f63d9ed5a523b8557e610f68c20bf02c24a02fd0d4
+    role: context
+  - path: docs/record-reviews.md
+    sha256: eaedec5783b40925a3f0e159dfd1202c315a12e98c8859526378ceea5c547822
+    role: context
+  - path: justfile
+    sha256: 32dbaefb92028101a0f0cf33abc3be0d7fe6ea125ea055f056519045210c25d8
+    role: context
+  - path: schema/record_review.yaml
+    sha256: 229baf9b69118a1fe318e4c31085c0820e4e3d1365e7b04d6ace451b7c35f9bb
+    role: context
+  - path: scripts/record_review.py
+    sha256: 95a4ec41e38ec47ba3578e76838c46a0adbf47e49ad3636524735d08cfcb1c4d
+    role: context
+  - path: src/scaleupmech/schema/scaleupmech.yaml
+    sha256: f6837fbd7cbf708bb6abc30dcb327d126b9a114473c2c4edf261c44d866d9061
+    role: context
+  - path: src/scaleupmech/validate.py
+    sha256: 429b74dbbe4aac82e1adf31f60f00e7c5c0cccbe6730d42bb93c9e6bfb3dbd3e
+    role: context
+checks:
+- check_id: C1
+  name: Own maintained inspection before judgment
+  status: passed
+  required: true
+  summary: Immediate outer exit 0 / c97d32; exact target and owner metadata bound
+    before assessment.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E14
+  command: .venv/bin/python -B scripts/record_review.py inspect --targets .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/targets.json
+  exit_code: 0
+- check_id: C2
+  name: Fresh complete primary and visual assessment
+  status: passed
+  required: true
+  summary: All ten pages, two tables and Figures 1–7 were freshly read; existing five
+    page views were inspected in place. No inherited narrow acceptance was used as
+    full science.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E1
+  - E2
+  - E3
+  - E4
+  - E5
+  - E6
+  - E7
+  - E8
+  - E9
+- check_id: C3
+  name: Complete representation and quantity audit
+  status: passed
+  required: true
+  summary: Final audit immediate outer exit 0 / 3d80c7. All 53 quantities,35 table
+    cells/letters,331 evidence placements,13 fields and ten original cores were checked.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E10
+  - E11
+  command: .venv/bin/python -B .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/audit.py
+  exit_code: 0
+- check_id: C4
+  name: Scientific completeness of RA preparation
+  status: failed
+  required: true
+  summary: F1 remains open at nine exact text paths. Full-source assessment and actual-candidate
+    omission control confirm missing sample handling and no-oven boundary; numerical
+    results remain supported.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E7
+  - E12
+  - E13
+- check_id: C5
+  name: Focused fresh-process source-boundary controls
+  status: passed
+  required: true
+  summary: 'Nine cases met expectations at immediate outer exit 0 / 975785: actual
+    numeric pass, actual preparation rejection, illustrative scoped repair pass and
+    six intended adverse rejections. No setup failure was counted as a guard rejection.'
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E13
+  command: .venv/bin/python -B .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/controls.py
+  exit_code: 0
+- check_id: C6
+  name: Ignored-inclusive ancestry, exact inputs and structural history
+  status: passed
+  required: true
+  summary: No canonical predecessor was found. All 55 direct inputs and HEAD/index/canonical
+    fingerprint remained exact; both structural correction inverses reconstruct the
+    historical candidate hashes in memory.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E11
+  - E15
+  - E16
+- check_id: C7
+  name: Current supported structural preview receipt
+  status: passed
+  required: true
+  summary: Root actual child exit 0 reports applied:false for the current candidate.
+    Three earlier failed attempts remain separate historical observations. No writer
+    was replayed.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E18
+- check_id: C8
+  name: Maintained report validation and exact rendering
+  status: passed
+  required: true
+  summary: Maintained validate_review succeeds before authoritative YAML is written,
+    and Markdown is generated by the same maintained helper. Final CLI validation
+    and exact render are separately recorded before sealing.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E14
+- check_id: C9
+  name: Broad native/vendored admission gates
+  status: not_applicable
+  required: false
+  summary: This private scientific review does not admit a native record. The later
+    authorized admission must run its own required gates; no corpus replay is claimed.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E18
+- check_id: D1
+  name: Historical reviewer absence-search failure
+  status: failed
+  required: false
+  summary: 'Initial audit immediate outer exit 1 / bd1350: the unbounded oven token
+    matched provenance. It is retained as a reviewer diagnostic, not a native or scientific
+    defect. The sparse word-boundary repair has three fresh regressions and the final
+    audit passes.'
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E20
+  command: .venv/bin/python -B .temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/audit.py
+    [historical pre-repair bytes]
+  exit_code: 1
+evidence:
+- evidence_id: E1
+  kind: primary_source
+  reference: /Users/marcin/agent-work/ScaleupMech/coordination-20261213/sources/Kiferle-2014-sweet-basil-s10535-014-0434-5.pdf
+  locator: Complete ten-page article; printed pp.601–602 title, Abstract and stock-culture
+    Methods
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: The exact DOI/title and source-reported Ocimum basilicum L. Dark Opal cultivar
+    agree. Seed supplier and nodal-stock origin are stated, but no accession or clone
+    identifier is supplied. Genovese, the thesis version, earlier studies and the
+    unrelated cambial-cell record are not independent Dark Opal outcomes. No article-specific
+    reuse grant was established.
+  snapshot_sha256: 1265e8d24bc8da21df3f71803896585888424376f376e40ae8fec1098145f9c6
+- evidence_id: E2
+  kind: primary_source
+  reference: /Users/marcin/agent-work/ScaleupMech/coordination-20261213/sources/Kiferle-2014-sweet-basil-s10535-014-0434-5.pdf
+  locator: Printed p.602 actual Table 1 and Figure 1 A–E; pp.602–603 apparatus and
+    incubation Methods
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: Five medium amounts, author-calculated headspaces, E values, loadings,
+    materials and printed dimensions agree. Medium is not nominal capacity; no component
+    sum or conversion is made. E is exchange frequency, not airflow. Stock pH 5.8,
+    solid-only agar, shared experimental nutrients, RITA immersion and Growtek ventilation
+    remain separately attributed.
+  snapshot_sha256: 1265e8d24bc8da21df3f71803896585888424376f376e40ae8fec1098145f9c6
+- evidence_id: E3
+  kind: primary_source
+  reference: /Users/marcin/agent-work/ScaleupMech/coordination-20261213/sources/Kiferle-2014-sweet-basil-s10535-014-0434-5.pdf
+  locator: Printed p.606 actual Table 2, all Dark Opal rows and complete caption/ANOVA
+    grid; p.603 sampling and statistics
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: All 35 means and letter groups agree, with the seven correct endpoints
+    and units. The source supplies n=12 without numerical cell errors or a resolved
+    independent-unit hierarchy. The single SDM interaction star is undefined in the
+    caption. A representative run from two repeats is reported; Figure 5 SE/n=3 is
+    not transferred or multiplied.
+  snapshot_sha256: 1265e8d24bc8da21df3f71803896585888424376f376e40ae8fec1098145f9c6
+- evidence_id: E4
+  kind: primary_source
+  reference: /Users/marcin/agent-work/ScaleupMech/coordination-20261213/sources/Kiferle-2014-sweet-basil-s10535-014-0434-5.pdf
+  locator: Printed pp.604–605 actual Figures 2–5, all axes, legends, panels and captions;
+    pp.603–606 Results
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: Dark Opal B/D gas and growth panels retain distinct CO₂ concentration,
+    dry-mass source-calculated rates, ethylene and biomass endpoints. Day 14/21/28
+    and end-dark versus daytime/6-hour sampling remain distinct. Dark Opal photosynthetic
+    activity and RITA plateau are described from day 21. Unprinted graph heights and
+    SE are not digitized. The day-14 PCCV25 CO₂ point conflicts with the below-500
+    prose generalization and is explicitly qualified.
+  snapshot_sha256: 1265e8d24bc8da21df3f71803896585888424376f376e40ae8fec1098145f9c6
+- evidence_id: E5
+  kind: primary_source
+  reference: /Users/marcin/agent-work/ScaleupMech/coordination-20261213/sources/Kiferle-2014-sweet-basil-s10535-014-0434-5.pdf
+  locator: Printed p.606 initial-mass paragraph and Figure 6 D–F; pp.607–608 Discussion
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: Initial Dark Opal masses are 11 mg fresh and 0.9 mg dry, without vessel-specific
+    allocation. Growtek basal red callus, greener and altered leaves and hyperhydricity
+    are qualitative observations; no counted incidence is supplied. The source reports
+    no observed callus in other vessels. Figure 6 RITA panel C is Genovese and is
+    not used as a Dark Opal image.
+  snapshot_sha256: 1265e8d24bc8da21df3f71803896585888424376f376e40ae8fec1098145f9c6
+- evidence_id: E6
+  kind: primary_source
+  reference: /Users/marcin/agent-work/ScaleupMech/coordination-20261213/sources/Kiferle-2014-sweet-basil-s10535-014-0434-5.pdf
+  locator: Printed p.606 final Results paragraph; p.607 actual Figure 7, black bars
+    and caption
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: Dark Opal RITA has the printed 100.2 mg g⁻¹(d.m.) value and group b; four
+    other systems have c, n=4, LSD P≤0.05. Their absolute bar heights are not printed.
+    The pooled 44 summary is not allocated to individual Dark Opal systems, and no
+    numerical uncertainty is inferred. A cited narrative comparison accurately preserves
+    the relation without fabricating four quantities.
+  snapshot_sha256: 1265e8d24bc8da21df3f71803896585888424376f376e40ae8fec1098145f9c6
+- evidence_id: E7
+  kind: primary_source
+  reference: /Users/marcin/agent-work/ScaleupMech/coordination-20261213/sources/Kiferle-2014-sweet-basil-s10535-014-0434-5.pdf
+  locator: Printed p.603 right column, RA/CAD sample preparation and analysis paragraph
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: 'The samples underwent a tap-water wash, deionized rinse and gentle drying,
+    followed by liquid-nitrogen freezing and storage at −80 °C; analyses occurred
+    within a few weeks. The authors deliberately omitted oven drying before extraction
+    because preceding desiccation reduced RA. Dry-mass normalization came from subsamples.
+    These are assay-material and preservation boundaries, not cultivation temperatures.
+    Current RA evidence and sampling context omit them: F1.'
+  snapshot_sha256: 1265e8d24bc8da21df3f71803896585888424376f376e40ae8fec1098145f9c6
+- evidence_id: E8
+  kind: primary_source
+  reference: /Users/marcin/agent-work/ScaleupMech/coordination-20261213/sources/Kiferle-2014-sweet-basil-s10535-014-0434-5.pdf
+  locator: Printed pp.607–608 Discussion; pp.609–610 reference list
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: Discussion PN values use fresh mass and lack an explicit cultivar assignment,
+    unlike the dry-mass Methods/Figure 3. Approximate plantlet mass and pooled shoot-number
+    prose are not replacement Dark Opal measurements. Ventilation, sugar use, hypoxia,
+    nutrient and ethylene mechanisms remain author interpretations. Earlier cited
+    studies and their recipes/values are excluded rather than imported.
+  snapshot_sha256: 1265e8d24bc8da21df3f71803896585888424376f376e40ae8fec1098145f9c6
+- evidence_id: E9
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/source-assessment.json
+  locator: Ten fresh page-level assessments; five exact original supplied image pins;
+    actual source-read observations
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: The entire ten-page primary, both tables and all seven figures were independently
+    read in this review. The existing images were inspected in place. No prior narrow
+    acceptance was transferred, and no new source copy or disposable render was created.
+  snapshot_sha256: c3a55e55dc9bbea28ff7eb8fa026be6cc0b35a231043e0c9e94173008511666e
+- evidence_id: E10
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/coverage.json
+  locator: Thirteen scientific field hashes plus empty history; 53 quantities; 57
+    EvidenceItems and all 331 local paths
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: Complete current coverage includes six contexts, 48 measurements, five
+    medium-volume observations, ten comparisons, 22 gaps, 27 limitations and 2,149
+    scalar leaves. Every duplicated evidence object is indexed once with all placements.
+    The shared RA item is marked incomplete; hashes alone are not scientific support.
+  snapshot_sha256: 3b921ae9d82faab0e00ea1f5086290eef9b222da8a7cc450bb0b342514182141
+- evidence_id: E11
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/proof.json
+  locator: Independent numeric oracle, original-core preservation, two exact structural
+    inverses and current freeze
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: All 35 Table 2 cells/letters, five medium/headspace/E triplets, two initial
+    masses and the printed RITA RA value passed independently transcribed checks.
+    All ten original cores are unchanged. Both structural corrections reverse exactly
+    in RAM. The current target has no source_license keys; all 165 inherited unverified
+    fields were removed. No issue 99-wide resolution is claimed.
+  snapshot_sha256: d6347dafb8e99545bd68d52d7c733e46db0a9d35f9070e26fe119524133823fb
+- evidence_id: E12
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/finding-occurrences.json
+  locator: F1 source locator, missing concepts and nine exact affected paths
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: Eight copies of the shared RA claim and measurement 47 sampling context
+    omit the preparation/preservation boundary. The full-record search and semantic
+    reading establish the omission. A scoped text/evidence correction can preserve
+    all numerical cores, all five volumes and every existing source conflict.
+  snapshot_sha256: 2396c82455c99ee2c8d1506d1947652d48965977f05d820b36e592ba85d277ee
+- evidence_id: E13
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/controls.json
+  locator: Nine fresh child processes; real mutation paths and expected outcomes
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: The actual numerical baseline passes; the actual candidate fails the preparation-completeness
+    oracle; an illustrative RAM-only correction passes. Six further omission or quantity/role/licence
+    mutations reject at the expected guard. No setup failure is counted as a substantive
+    rejection; the illustrative wording is not an accepted root correction.
+  snapshot_sha256: 852e2929da810ba30571e879048f3250a34dbbf53704eb5706760f0fd50c2403
+- evidence_id: E14
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/inspection.json
+  locator: Own maintained inspection before assessment; exact generated target and
+    maintained owners
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: The candidate was inspected before scientific judgment. Root owns the builder,
+    bounded context/volume correction producers, canonical saving and later native
+    admission. The reviewer writes only the assigned private directory.
+  snapshot_sha256: e97fa775c1e2aa854f38c82b5aebbf53eb7750aa3350c3bdea29d2246a5a9c93
+- evidence_id: E15
+  kind: search
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/ancestry-search.json
+  locator: Ignored- and hidden-inclusive canonical target search
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: The local data/history/reviews search found no exact canonical target predecessor.
+    No canonical previous occurrence is invented.
+  snapshot_sha256: 0587c9d6341a6e921ea0ea38d8ff6b946cff5eb02ce4664371e5235c7cbed5ba
+  search_scope: rg --no-ignore --hidden -l -i -e kiferle -e dark.opal data history
+    reviews; exact target ancestry, ignored files included; no network or issue mutation.
+- evidence_id: E16
+  kind: prior_review
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/prior-scope.json
+  locator: Pinned older Dark Opal private adverse and resolving reports
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: The older review by /root/review_yanglinensis assessed the narrow fresh-mass
+    draft and four source-scope issues. Its representative-run, non-Growtek callus,
+    two-page locator and stock-pH corrections remain intact. Those observations are
+    private history, not canonical ancestry or acceptance of the complete expansion.
+  snapshot_sha256: 3140db03d563eb8bdbc9214fb344bf2453b138062ceca74266971daf68f26c0e
+- evidence_id: E17
+  kind: record_content
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/issue99.json
+  locator: Captured exact issue 99 body/state and target-specific 165-field entry
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: Issue99 covers multiple drafts. Removing unsupported source_license content
+    from this Dark Opal target is appropriate while retaining attribution and uncertainty.
+    This review neither closes the issue nor accepts its other targets.
+  snapshot_sha256: a35a3b2c339307979ba2e1cd26b08e906ae6c204bfb43bf729888e147da5395c
+- evidence_id: E18
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/native-preview-completion.json
+  locator: Exact current candidate and successful supported unapplied CREATE receipt
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: The inspected root preview has actual child exit 0 and applied:false. Earlier
+    lock, missing-volume-gap and missing-medium-gap failures are retained; their later
+    structural repairs do not establish scientific completeness. No native admission
+    was performed or replayed.
+  snapshot_sha256: e05163864c21ebc376db8895884016d0f84a141ecc4f4abc3e190ea6f1ce7240
+- evidence_id: E19
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/library-ingest.json
+  locator: Recorded actual child exit2 and exact original object pin
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: The local registration is durable but publication remains pending. Public
+    archive access is not a licence, and this receipt does not establish successful
+    Drive sharing or authorize redistribution.
+  snapshot_sha256: 43b99b5351bfcf40eeeb8fc32364d327cbc0a98354fed041abea5c9cc3e92b25
+- evidence_id: E20
+  kind: validation
+  reference: /Users/marcin/agent-work/ScaleupMech/researcher-20261213/.temp/oa-20261213/kiferle2014-dark-opal-complete-independent-v1/reviewer-diagnostics.json
+  locator: Source-reader, display and failed absence-search observations
+  accessed_at: '2026-12-27T09:12:15.669543Z'
+  support: supports
+  summary: The unavailable fitz import was replaced by successful pdftotext and supplied
+    image inspection. Truncated exploratory displays were not credited as full reads.
+    The first audit search matched provenance through unbounded oven; the sparse repair
+    and three fresh word-boundary regressions are preserved. The final audit passed
+    without changing candidate or source.
+  snapshot_sha256: a158a451ed5a3f28512be68db1bbea915b4ad0232ef8a8b49c074c73c2695fdf
+assessments:
+- assessment_id: A1
+  area: identity
+  topic: /id, /name, /organism and source identity
+  outcome: supported
+  summary: Source-reported Dark Opal is preserved without accession or taxonomy inference.
+    DOI and complete source match. Genovese and outside studies are appropriately
+    excluded from this target.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E1
+  - E9
+  - E10
+- assessment_id: A2
+  area: scope
+  topic: /record_kind, /description and /process_context
+  outcome: supported
+  summary: SCALE_CONTEXT correctly describes five observed culture systems and their
+    initial state. The record does not claim a sequential transfer, isolated volume
+    effect or common independent-unit hierarchy. The RA relation is supported narrative
+    despite lacking four typed absolute results.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E1
+  - E2
+  - E6
+  - E10
+- assessment_id: A3
+  area: evidence
+  topic: All six /conditions and five local volumes
+  outcome: supported
+  summary: Vessel geometry/material, media, loading, incubation and immersion/ventilation
+    are source-supported. Stock pH is not silently reassigned. Medium amounts and
+    source-calculated headspace remain distinct. Initial-state missing medium and
+    volume are explicit gaps, not borrowed from a later vessel.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E2
+  - E5
+  - E10
+  - E11
+- assessment_id: A4
+  area: quantity
+  topic: All 48 /measurements and 53 Quantity objects
+  outcome: supported
+  summary: The 35 Table 2 means, five calculated headspaces, five E observations,
+    two initial masses and one RA value retain printed literals, units, evidence levels
+    and correct biological context. The five medium quantities also agree. Numerical
+    transcription passed; RA handling remains the separate F1 omission.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E2
+  - E3
+  - E5
+  - E6
+  - E7
+  - E10
+  - E11
+- assessment_id: A5
+  area: evidence
+  topic: Statistical labels, time and denominator distinctions
+  outcome: supported
+  summary: All 35 letters and complete ANOVA grid are retained, including the undefined
+    single star. Table 2 n=12, graphical n=3 and RA n=4 remain separate. The representative
+    run is not pooled. Fresh/dry bases, per-shoot versus vessel quantities and graph-only
+    uncertainties are not interchanged.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E3
+  - E4
+  - E6
+  - E8
+  - E10
+- assessment_id: A6
+  area: scope
+  topic: Ten /comparisons and qualitative RA contrast
+  outcome: supported
+  summary: Four fresh-mass contrasts and six other endpoint families reference actual
+    measurement/condition IDs and disjoint groups only. Shared letters do not imply
+    equivalence. RA b-versus-c narrative is defensible because four absolute concentrations
+    are unprinted; no ratio or missing control is invented.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E3
+  - E6
+  - E10
+  - E11
+- assessment_id: A7
+  area: completeness
+  topic: Qualitative physiology, growth and morphology outcomes
+  outcome: supported
+  summary: Graphical sampling, delayed Dark Opal photosynthetic activity, RITA plateau/ethylene
+    pattern, Growtek quality defects and basal callus are represented with limits.
+    Source conflicts and proposed mechanisms remain qualified. No additional outcome
+    omission was confirmed after the full source assessment.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E4
+  - E5
+  - E8
+  - E9
+  - E10
+- assessment_id: A8
+  area: completeness
+  topic: RA/CAD preparation in eight claims and /measurements/47/sampling_context
+  outcome: concern
+  summary: F1 is confirmed. Cryogenic preservation, storage/analysis timing and the
+    explicit no-oven-before-extraction boundary materially qualify the RA result.
+    Reporting the dry-mass denominator alone does not supply this information. This
+    is missing representation, not a wrong RA value or an assertion that the source
+    experiment failed.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E7
+  - E10
+  - E12
+  - E13
+- assessment_id: A9
+  area: evidence
+  topic: All 57 distinct EvidenceItems and 331 placements
+  outcome: supported
+  summary: Every unique claim and locator was read and every local list mapped. Table-specific
+    measurement evidence and context comparisons align; the repeated RA claim remains
+    incomplete at eight locations. Broader context text retains explicit cultivar
+    and system labels rather than assigning every described result to every local
+    condition.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E1
+  - E2
+  - E3
+  - E4
+  - E5
+  - E6
+  - E7
+  - E8
+  - E10
+  - E12
+- assessment_id: A10
+  area: completeness
+  topic: All 22 /research_gaps and 27 /limitations
+  outcome: supported
+  summary: Missing independent-unit hierarchy, volume roles, source-unit/plot conflicts,
+    detection scope and graph-only values are genuine reporting limits. Existing initial
+    media/volume gaps are appropriate. They do not substitute for the explicitly reported
+    RA preparation that F1 requires.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E2
+  - E3
+  - E4
+  - E6
+  - E7
+  - E8
+  - E10
+- assessment_id: A11
+  area: provenance
+  topic: /pisces_links, source rights and empty /curation_history
+  outcome: supported
+  summary: No PISCES process content or applied history is asserted. Licence uncertainty
+    is outside source_license, with citation retained. Scoped issue 99 remediation
+    is supported; broader issue closure and completed Drive sharing are not claimed.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E1
+  - E17
+  - E18
+  - E19
+- assessment_id: A12
+  area: provenance
+  topic: Original preservation, historical scope, owners and frozen state
+  outcome: supported
+  summary: All ten original numerical/basis cores survive; evidence and scope expanded.
+    Historical structural previews reconstruct by sparse inverses. The narrow private
+    reviews are not canonical ancestors. Current target, source, all named inputs,
+    HEAD/index and canonical corpus remain unchanged.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  evidence_ids:
+  - E10
+  - E11
+  - E14
+  - E15
+  - E16
+  - E20
+findings:
+- finding_id: F1
+  issue_key: scaleupmech.kiferle2014-dark-opal-ra-sample-preservation
+  category: completeness
+  severity: major
+  status: open
+  certainty: confirmed
+  title: RA evidence omits the reported sample-preservation and no-oven boundary
+  description: The complete expansion retains one/two shoots per sample and dry-mass
+    normalization but omits the wash/rinse and gentle-drying sequence, liquid-nitrogen
+    freezing, −80 °C storage, analysis within a few weeks, and explicit avoidance
+    of oven drying before extraction. Printed p.603 explains that prior desiccation
+    reduced RA. These are material preparation conditions for the reported chemical
+    result and cross-system RA narrative; the dry-mass denominator must not imply
+    oven-dried extraction material. Preserve the 100.2 value, n=4, groups, subsample
+    basis and all existing source limitations.
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  field_paths:
+  - /process_context/evidence/19/claim
+  - /conditions/0/evidence/14/claim
+  - /conditions/1/evidence/14/claim
+  - /conditions/2/evidence/14/claim
+  - /conditions/3/evidence/14/claim
+  - /conditions/4/evidence/14/claim
+  - /measurements/47/quantity/evidence/0/claim
+  - /evidence/19/claim
+  - /measurements/47/sampling_context
+  evidence_ids:
+  - E7
+  - E10
+  - E12
+  - E13
+  rule_id: ScaleupMech complete source-supported preparation, material and measurement
+    context
+  normalization_reason: Major missing representation in an explicitly complete scientific
+    expansion. The source singles out handling as consequential for RA recovery. No
+    numerical transcription, cultivar identity or source experiment is declared invalid.
+  owner_paths:
+  - repository: CultureBotAI/ScaleupMech
+    path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/build_candidate.py
+    role: Complete scientific candidate producer
+  - repository: CultureBotAI/ScaleupMech
+    path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/correct_context_coverage.py
+    role: Bounded initial-context and narrative-comparison correction
+  - repository: CultureBotAI/ScaleupMech
+    path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/correct_volume_gap.py
+    role: Bounded initial-volume gap correction
+actions:
+- action_id: A-F1
+  description: Root should add a concise source-faithful preparation account at the
+    eight shared RA claim placements and the local RA sampling context, through a
+    bounded maintained correction with a sparse inverse. Equivalent paraphrases are
+    acceptable. Preserve the original source and this review; do not apply the reviewer
+    illustrative fixture as an unexamined correction.
+  finding_ids:
+  - F1
+  target_ids:
+  - ScaleupMech:ocimum-basilicum-dark-opal-kiferle2014-shoot-fresh-mass-scale-context
+  owner_paths:
+  - repository: CultureBotAI/ScaleupMech
+    path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/build_candidate.py
+    role: Complete scientific candidate producer
+  - repository: CultureBotAI/ScaleupMech
+    path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/correct_context_coverage.py
+    role: Bounded initial-context and narrative-comparison correction
+  - repository: CultureBotAI/ScaleupMech
+    path: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/correct_volume_gap.py
+    role: Bounded initial-volume gap correction
+  generator: .temp/oa-20261213/kiferle2014-dark-opal-complete-root-v1/build_candidate.py
+  acceptance_checks:
+  - Retain the complete p.603 wash/rinse, gentle drying, liquid-nitrogen, −80 °C and
+    few-weeks sequence, with the explicit no-oven-before-extraction boundary and its
+    source-reported RA rationale.
+  - Keep the method scoped to RA/CAD sample preparation, separate from cultivation
+    and pigment assay conditions; retain subsample dry-mass normalization.
+  - Preserve all 53 quantity literals/values/units/qualifiers/bases, all five whole
+    volume objects, comparison identities and all existing source conflicts. Evidence
+    and RA sampling text may change as disclosed.
+  - Verify each mapped occurrence with valid-path omission/scope controls and an exact
+    sparse inverse; rerun a supported unapplied preview.
+  - After canonical adverse registration, obtain a complete independent successor
+    retaining this stable key, exact canonical previous occurrence and full affected-field
+    scope.
+limitations:
+- F1 is a confirmed preparation-completeness defect; a structural preview pass does
+  not resolve it. The RAM wording used in controls is illustrative and is not a root
+  correction or successor acceptance.
+- Printed Growtek/RITA dimensions, Figure 2 prose/plot conflict, Discussion fresh-mass
+  PN versus dry-mass Methods/Figure 3, undefined single-star threshold and cultivar-ambiguous
+  summaries remain unresolved source limits.
+- Table 2 n=12, Figures 2–5 n=3 and Figure 7 n=4 do not establish a shared independent-unit
+  hierarchy. No numerical table uncertainty, missing graph points, absent RA concentrations
+  or volume roles were invented.
+- The source reports qualitative morphology and proposed physiological mechanisms,
+  not counted symptom frequencies, controlled single-factor causes or a volume-only
+  scale effect.
+- The ignored-inclusive canonical search found no target predecessor. Earlier four
+  private source-scope findings are historical and remain corrected; no canonical
+  ancestry is fabricated. Issue99 is assessed only for this target, without closing
+  its other scopes.
+- Article-specific reuse rights remain unverified. The local library ingest returned
+  2 and publication pending; no new acquisition, source transport or completed Drive
+  sharing is claimed.
+- An optional fitz import failed with exit 1/7f0ffe; pdftotext and existing page views
+  completed source reading. Exploratory truncated displays were replaced by bounded
+  reads, and their unavailable output is not presented as complete evidence.
+- The first reviewer audit failed on an unbounded search token matching provenance
+  (exit 1/bd1350). Its exact inverse, three fresh search regressions and successful
+  final audit (0/3d80c7) are retained. This is separate from F1.
+- Only the assigned private directory was written. No source, corpus, session, fixture
+  or full retry copies or hardlinks were created. No new render was made or retired;
+  the five root-owned JPGs remain unchanged.
+- Broad native/vendored gates, canonical persistence and public issue/admission work
+  remain root responsibilities. This completed adverse scientific review does not
+  grant native admission.

@@ -1,11 +1,14 @@
 """Scale-transfer semantics and safe native authoring; all scientific fixtures are synthetic."""
 
+import json
+import math
 import subprocess
 from argparse import Namespace
 from copy import deepcopy
 from pathlib import Path
 
 import pytest
+import yaml
 from kg_microbe_history.scaffold import build_record
 
 from scaleupmech.cli import new_history
@@ -420,6 +423,121 @@ def test_invalid_timestamps(record, timestamp):
         validate_record(record)
 
 
+def test_quantity_number_paths_preserve_types_and_source_strings():
+    for parent in ("measurements", "volumes"):
+        for field in ("value", "lower_bound", "upper_bound"):
+            for token in ("9e-05", "-1e-05", "1E+5", "-0e0", "5e-324", "1.7976931348623157e+308"):
+                quantity_text = '{"quantity":{"reported_value":"1e5","' + field + '":' + token + '}}'
+                if parent == "measurements":
+                    text = '{"measurements":[' + quantity_text + ']}'
+                    result = load(text)["measurements"][0]["quantity"]
+                else:
+                    text = '{"conditions":[{"volumes":[' + quantity_text + ']}]}'
+                    result = load(text)["conditions"][0]["volumes"][0]["quantity"]
+                expected = json.loads(token)
+                assert type(result[field]) is float
+                assert result[field] == expected
+                if expected == 0:
+                    assert math.copysign(1, result[field]) == math.copysign(1, expected)
+                assert result["reported_value"] == "1e5"
+                assert load(json.dumps(load(text))) == load(text)
+
+
+@pytest.mark.parametrize("parent", ["measurements", "volumes"])
+@pytest.mark.parametrize("field", ["value", "lower_bound", "upper_bound"])
+@pytest.mark.parametrize("token", ['"9e-05"', "'9e-05'", "!!str 9e-05"])
+def test_quantity_paths_do_not_convert_quoted_or_explicit_strings(parent, field, token):
+    quantity_text = '{"quantity":{"' + field + '":' + token + '}}'
+    if parent == "measurements":
+        value = load('{"measurements":[' + quantity_text + ']}')["measurements"][0]
+    else:
+        value = load('{"conditions":[{"volumes":[' + quantity_text + ']}]}')
+        value = value["conditions"][0]["volumes"][0]
+    assert value["quantity"][field] == "9e-05"
+    assert type(value["quantity"][field]) is str
+
+
+@pytest.mark.parametrize("label", ["1e5", "NaN", "Infinity", "-Infinity"])
+@pytest.mark.parametrize("suffix", ["", " # YAML comment\n"])
+def test_complete_legacy_flow_yaml_identity_is_unchanged(record, label, suffix):
+    text = json.dumps(record).replace('"Fixture strain"', label) + suffix
+    expected = deepcopy(record)
+    expected["organism"]["strain_label"] = label
+    decoded = load(text)
+    assert decoded == expected
+    validate_record(decoded)
+    assert load("organism:\n  strain_label: " + label)["organism"]["strain_label"] == label
+
+
+def test_quantity_resolution_preserves_nonquantity_alias_identity(record):
+    record["name"] = "alias-source"
+    record["organism"]["strain_label"] = "alias-reference"
+    text = json.dumps(record).replace('"alias-source"', "&label 1e5")
+    text = text.replace('"alias-reference"', "*label")
+    decoded = load(text)
+    expected = deepcopy(record)
+    expected["name"] = expected["organism"]["strain_label"] = "1e5"
+    assert decoded == expected
+    validate_record(decoded)
+    # An alias keeps the interpretation of its original node, not a new use-site type.
+    text = text.replace('"value": 2.0', '"value": *label')
+    assert load(text)["measurements"][0]["quantity"]["value"] == "1e5"
+
+
+def test_quantity_exponent_aliases_round_trip_in_complete_records(record):
+    first = record["measurements"][0]
+    first["quantity"].update(value=9e-05, reported_value="9e-05")
+    second = deepcopy(first)
+    second["measurement_id"] = "second-titer"
+    record["measurements"].append(second)
+    text = json.dumps(record)
+    assert text.count('"value": 9e-05') == 2
+    text = text.replace('"value": 9e-05', '"value": &number 9e-05', 1)
+    text = text.replace('"value": 9e-05', '"value": *number', 1)
+    decoded = load(text)
+    assert decoded == record
+    validate_record(decoded)
+    assert load(json.dumps(decoded)) == record
+
+
+@pytest.mark.parametrize("location", ["measurement", "volume"])
+def test_complete_quantity_ranges_keep_exponent_bounds(record, location):
+    q = record["measurements"][0]["quantity"] if location == "measurement" else record["conditions"][0]["volumes"][0]["quantity"]
+    q.pop("value")
+    q.update(qualifier="RANGE", lower_bound=1e-05, upper_bound=9e-05, reported_value="1e-05–9e-05")
+    decoded = load(json.dumps(record))
+    assert decoded == record
+    validate_record(decoded)
+
+
+@pytest.mark.parametrize("text", ['{"nested":{"x":1,"x":2}}', "outer:\n  x: 1\n  x: 2", "1: value", "true: value"])
+def test_quantity_resolution_retains_strict_mapping_keys(text):
+    with pytest.raises(ValueError, match="duplicate or non-string YAML key"):
+        load(text)
+
+
+@pytest.mark.parametrize("token", ["1e309", "-1e309", ".inf", "-.inf", ".nan"])
+def test_quantity_exponents_keep_nonfinite_validation(record, token):
+    text = json.dumps(record)
+    assert text.count('"value": 2.0') == 1
+    decoded = load(text.replace('"value": 2.0', '"value": ' + token))
+    with pytest.raises(ValueError, match="numeric values must be finite"):
+        validate_record(decoded)
+
+
+def test_quantity_resolution_preserves_yaml_loader_and_unrelated_fields():
+    text = '{"measurements":[{"quantity":{"value":9e-05}}]}'
+    assert yaml.safe_load(text)["measurements"][0]["quantity"]["value"] == "9e-05"
+    assert load(text)["measurements"][0]["quantity"]["value"] == 9e-05
+    assert yaml.safe_load(text)["measurements"][0]["quantity"]["value"] == "9e-05"
+    assert load("at: 2026-12-15T00:00:00Z")["at"] == "2026-12-15T00:00:00Z"
+    assert not isinstance(yaml.safe_load("at: 2026-12-15")["at"], str)
+    assert load('value: 1e5\nquantity: {value: 1e5}') == {"value": "1e5", "quantity": {"value": "1e5"}}
+    # The internal path marker is not a newly accepted explicit YAML tag.
+    with pytest.raises(yaml.constructor.ConstructorError):
+        load("label: !<tag:scaleupmech:quantity-number> 1e5")
+
+
 def test_duplicate_yaml_keys_are_rejected():
     with pytest.raises(ValueError, match="duplicate"):
         load("id: one\nid: two\n")
@@ -520,6 +638,52 @@ def test_history_writer_dry_run_apply_and_append_only(repo, record):
     assert len(list((repo / "history").rglob("*.yaml"))) == 2
 
 
+@pytest.mark.parametrize("input_spelling", ["json-exponent", "decimal"])
+def test_history_writer_preserves_exponent_numbers(repo, record, input_spelling):
+    record.pop("curation_history")
+    first = record["measurements"][0]
+    first["quantity"].update(value=9e-05, reported_value="9.00 × 10−05")
+    second = deepcopy(first)
+    second.update(measurement_id="negative-titer", name="Synthetic negative endpoint")
+    second["quantity"].update(value=-1e-05, reported_value="−1.00 × 10−05")
+    record["measurements"].append(second)
+    text = json.dumps(record, ensure_ascii=False)
+    if input_spelling == "decimal":
+        for old, new in [("9e-05", "0.00009"), ("-1e-05", "-0.00001")]:
+            assert text.count('"value": ' + old) == 1
+            text = text.replace('"value": ' + old, '"value": ' + new)
+    assert json.loads(text) == record
+    source = repo / "input.yaml"
+    source.write_text(text)
+    args = Namespace(
+        record="data/scale_transfers/fixture.yaml",
+        input=str(source),
+        actor="fixture",
+        actor_type="human",
+        summary="Create synthetic exponent test",
+        details="Synthetic fixture only",
+        action="CREATE",
+        model=None,
+        agent_tool=None,
+        apply=False,
+    )
+    assert new_history(repo, args)["applied"] is False
+    assert not (repo / args.record).exists()
+    assert not list((repo / "history").rglob("*.yaml"))
+    args.apply = True
+    assert new_history(repo, args)["applied"] is True
+    assert validate_repository(repo) == 1
+    staged = (repo / args.record).read_text()
+    assert '"value": 9e-05' in staged
+    assert '"value": -1e-05' in staged
+    saved = load(staged)
+    assert saved == json.loads(staged)
+    assert {key: value for key, value in saved.items() if key != "curation_history"} == record
+    assert len(saved["curation_history"]) == 1
+    assert len(list((repo / "history").rglob("*.yaml"))) == 1
+    assert all(type(m["quantity"]["value"]) is float for m in saved["measurements"])
+
+
 def test_history_writer_invalid_input_changes_nothing(repo, record):
     import json
 
@@ -570,6 +734,24 @@ def test_pin_and_installed_dependency_share_revision():
     assert (
         config["tool"]["uv"]["sources"]["kg-microbe-orchestration"]["rev"]
         == (root / "scripts/.vendored_canon_ref").read_text().strip()
+    )
+
+
+def test_native_ci_budget_covers_observed_full_history_replay():
+    """Keep the known successful history workload from starving later gates."""
+    import yaml
+
+    root = Path(__file__).resolve().parents[1]
+    workflow = yaml.load(
+        (root / ".github/workflows/validate-strict.yaml").read_text(), Loader=yaml.BaseLoader
+    )
+    job = workflow["jobs"]["validate-strict"]
+    # Issue #75, job 151253497071: 108 bases took 21:49:58–22:04:25 UTC.
+    # Reserve five minutes for setup, native checks, governance and runner variance.
+    observed_replay_seconds = 14 * 60 + 27
+    remaining_gate_reserve_seconds = 5 * 60
+    assert int(job["timeout-minutes"]) * 60 >= (
+        observed_replay_seconds + remaining_gate_reserve_seconds
     )
 
 
@@ -674,4 +856,142 @@ def test_pisces_identity_rejects_terminal_newlines(record, fields):
     for field in fields:
         link[field] += "\n"
     with pytest.raises(Exception):
+        validate_record(record)
+
+
+@pytest.mark.parametrize(
+    "joined",
+    ["shoots,height", "before;after", "endpoints.Detailed", "sourcecalculations",
+     "andwashed", "andcarbohydrate", "twofermentationtrials", "Initialmedium", "andacclimatization",
+     "printed49", "Printed24509", "approximately20days", "Chapter2", "cycle4",
+     "Temperature25±1°C", "roughly83%"],
+)
+def test_joined_curator_prose_reports_record_and_nested_path(record, joined):
+    claim = record["measurements"][0]["quantity"]["evidence"][0]
+    claim["claim"] = f"Text {joined} in a curator note."
+    with pytest.raises(ValueError, match=r"ScaleupMech:fixture /measurements/0/quantity/evidence/0/claim: possible missing space") as error:
+        validate_record(record)
+    assert joined in str(error.value)
+
+
+def test_prose_preserves_source_notation_and_nonprose_fields(record):
+    record["limitations"] = [
+        "Coef.Conting.Cramer and Coef.Conting.Pearson, Front.Microbiol.2016, "
+        "Cbiomass,max and cis,cis-Muconic acid. The comma in 0,75 and groups a,b stay.",
+        "Trans,trans-muconic acid and cis,trans-muconic acid",
+        "https://example.org/source,table and standalone terms like orchid and androgen",
+    ]
+    record["organism"]["reported_name"] = "Reported,label"
+    record["evidence"][0].update(title="Title,subtitle", locator="Chapter,paragraph")
+    record["measurements"][0]["quantity"].update(reported_value="Printed,value", unit="Print,unit")
+    record["curation_history"][0]["summary"] = "Historical,immutable"
+    before = deepcopy(record)
+    validate_record(record)
+    assert record == before
+    record["limitations"][0] += " Curator,comment."
+    with pytest.raises(ValueError, match="/limitations/0: possible missing space"):
+        validate_record(record)
+
+
+def test_number_join_check_preserves_labels_and_embedded_metadata(record):
+    record["conditions"][0]["name"] = "Gas exchange: approximately1cm² taped opening"
+    record["evidence"][0].update(title="Chapter2", locator="printed49")
+    record["measurements"][0]["quantity"].update(reported_value="printed49", unit="cycle4")
+    metadata = json.dumps({"literals": ["approximately23PU"], "conditions": "temperature16/22/28°C"})
+    record["limitations"] = [
+        "Printed 49; approximately 20days; Chapter 2; cycle 4; Temperature 25±1°C; roughly 83%.",
+        "Metadata: " + metadata + " End of curator note.",
+        'Metadata: ["printed49", {"literal": "Chapter2"}] followed by {"label": "cycle4"}.',
+        "https://example.org/printed49 stays a URL.",
+    ]
+    before = deepcopy(record)
+    validate_record(record)
+    assert record == before
+    # Excluding labels from the new rule must not disable their earlier checks.
+    record["conditions"][0]["name"] = "Curator,comment"
+    with pytest.raises(ValueError, match="/conditions/0/name: possible missing space"):
+        validate_record(record)
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        'printed49 before {"label": "cycle4"}',
+        '{"label": "cycle4"} then approximately20days',
+        '{"url":"https://example.org/"}printed49',
+        '["https://example.org/"]approximately20days',
+        '{"label": "printed49"',  # An incomplete object is not verified metadata.
+        'Literal [printed49] is not JSON metadata.',
+    ],
+)
+def test_number_join_checks_prose_around_metadata(record, text):
+    record["limitations"] = [text]
+    before = deepcopy(record)
+    with pytest.raises(ValueError, match="/limitations/0: possible missing space"):
+        validate_record(record)
+    assert record == before
+
+
+@pytest.mark.parametrize("apply", [False, True])
+@pytest.mark.parametrize("joined", ["Synthetic,medium", "Printed24509 source page"])
+def test_history_refuses_joined_prose_before_staging(repo, record, apply, joined):
+    record.pop("curation_history")
+    record["conditions"][0]["medium"]["summary"] = joined
+    source = repo / "input.yaml"
+    source.write_text(json.dumps(record))
+    args = Namespace(
+        record="data/scale_transfers/fixture.yaml", input=str(source), actor="fixture",
+        actor_type="human", summary="Synthetic test", details="Fixture only",
+        action="CREATE", model=None, agent_tool=None, apply=apply,
+    )
+    with pytest.raises(ValueError, match="/conditions/0/medium/summary: possible missing space"):
+        new_history(repo, args)
+    assert not (repo / args.record).exists()
+    assert not list((repo / "history").rglob("*.yaml"))
+
+
+@pytest.mark.parametrize("joined", ["Synthetic,example", "Printed24509 source page"])
+def test_joined_prose_in_an_existing_record_can_be_repaired(repo, record, joined):
+    record.pop("curation_history")
+    source = repo / "input.yaml"
+    source.write_text(json.dumps(record))
+    args = Namespace(
+        record="data/scale_transfers/fixture.yaml", input=str(source), actor="fixture",
+        actor_type="human", summary="Synthetic test", details="Fixture only",
+        action="CREATE", model=None, agent_tool=None, apply=True,
+    )
+    new_history(repo, args)
+    target = repo / args.record
+    original = load(target.read_text())
+    old = deepcopy(original)
+    old["description"] = joined
+    target.write_text(json.dumps(old))
+    with pytest.raises(ValueError, match="/description: possible missing space"):
+        validate_repository(repo)
+    args.action = "EDIT"
+    source.write_text(json.dumps(old))
+    with pytest.raises(ValueError, match="possible missing space"):
+        new_history(repo, args)
+    assert load(target.read_text()) == old
+    source.write_text(json.dumps(original))
+    new_history(repo, args)
+    saved = load(target.read_text())
+    assert saved["curation_history"][:-1] == original["curation_history"]
+    assert saved["description"] == original["description"]
+    assert validate_repository(repo) == 1
+
+
+def test_prose_in_links_is_checked_without_changing_external_labels(record):
+    record["pisces_links"] = [{
+        "resource_identifier": "SFID-999999999",
+        "label": "External,label",
+        "url": "https://projectpisces.org/flowsheets/999999999",
+        "relation": "CONTEXT_ONLY",
+        "scope": "Synthetic link for testing only",
+        "accessed_at": "2026-11-09T00:00:00Z",
+        "evidence": evidence(),
+    }]
+    validate_record(record)
+    record["pisces_links"][0]["evidence"][0]["claim"] = "Curator,claim"
+    with pytest.raises(ValueError, match="/pisces_links/0/evidence/0/claim: possible missing space"):
         validate_record(record)

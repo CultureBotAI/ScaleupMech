@@ -1,0 +1,596 @@
+{
+  "id": "ScaleupMech:phaeodactylum-tricornutum-n017-industrial-biomass-productivity-scale-context",
+  "name": "Phaeodactylum tricornutum N017 industrial biomass productivity and propagation context",
+  "record_kind": "SCALE_CONTEXT",
+  "description": "Five reported propagation/industrial contexts retain six quantities: separate 5 L, 100 L, two stage-specific 800 L designations and per-reactor 15 m³, plus the directly reported industrial volumetric biomass productivity mean and standard deviation. Earlier-stage growth data are not shown, so no quantitative scale comparison is inferred.",
+  "organism": {
+    "reported_name": "Phaeodactylum tricornutum",
+    "strain_label": "N017",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+        "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+        "claim": "Methods explicitly names Phaeodactylum tricornutum (N017) from Necton’s culture collection. The separate N-01, N-02 and N-03 labels identify the three industrial reactors within this strain cohort, not additional strain identifiers. No current collection accession, sequence or taxonomic synonym is inferred.",
+        "locator": "Materials and methods, section 2.1, p. 2; Table 1 caption and strain block, p. 5.",
+        "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "Observed strain-specific propagation followed by seasonal industrial semi-continuous cultivation; selected endpoint is a reported biomass-productivity calculation, not downstream pigment production.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+        "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+        "claim": "The inoculum protocol uses source-designated 5 L round-bottom flasks containing sterilized natural seawater supplemented with NutriBloom® plus at an average nitrate concentration of 4 mM. Flasks receive natural sunlight, controlled temperature 23 ± 2 °C and constant filtered air with CO2 (1%, v v−1). Two such flasks inoculate the 100 L flat panel. The exact liquid amount and transferred inoculum volume are not specified, and flask counts are not independent growth replicates.",
+        "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2; actual Figure 1 cultivation sequence.",
+        "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+        "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+        "claim": "The observed propagation sequence proceeds from the 100 L flat panel to an 800 L flat panel, then to two 800 L flat panels for Phaeodactylum tricornutum, before inoculation of an industrial 15 m³ tubular photobioreactor. These are separate stages; component or panel counts are not summed to manufacture a culture volume. All flat panels use NutriBloom® plus with nitrate concentration 4 mM, constant filtered aeration, and pH 8.0–8.2 controlled by CO2 injection. Each scale-up step takes a reported 7–15 days depending on site conditions. Section 2.1 explicitly says scale-up data are not shown, so industrial productivity is not assigned to any propagation stage.",
+        "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2, including paragraph continuing at top of right column; actual Figure 1 and caption.",
+        "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+        "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+        "claim": "Actual industrial cultivation of Phaeodactylum tricornutum uses three independent source-designated 15 m³ tubular photobioreactors, N-01, N-02 and N-03, under semi-continuous operation. The apparatus comprises tubes and a degassing tank. Its pH set point is 8.0 with CO2 control and its cooling set point is 26 °C; these set points do not establish identical realized temperatures or radiation among runs. The article describes harvest and medium renewal. Section 2.2.2 does not separately give a complete industrial-medium formulation, so the explicitly flask/flat-panel nutrient preparation is not silently promoted to a verified complete industrial recipe.",
+        "locator": "Materials and methods, section 2.2.2, p. 2; Results sections 3.1–3.3, pp. 3–5; actual Figure 2 and Table 1.",
+        "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+      },
+      {
+        "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+        "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+        "claim": "The source reports earlier propagation and industrial cultivation, but does not show growth outcomes for the earlier scale-up stages. Its p > 0.05 statement compares the two species’ industrial productivities under different seasonal programs, not this strain’s flask-to-industrial productivity or equivalence across scales. Literature comparisons and downstream fucoxanthin processing are separate. Figure 4 also distinguishes some combined-reactor pigment samples from individual reactor biomass curves; pooled pigment measurements are not assigned to the selected biomass-productivity mean. No quantitative cross-scale comparison is created.",
+        "locator": "Section 2.1, p. 2; Results sections 3.1–3.4, pp. 3–5; actual Table 1 and Figure 4 caption, pp. 5–6.",
+        "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "n017-starter-flasks",
+      "name": "Starting round-bottom flasks",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Each of the two source-designated flasks; no aggregate or transferred inoculum amount. This is an actual propagation stage with growth outcomes not shown.",
+      "medium": {
+        "summary": "Sterilized natural seawater with NutriBloom® plus, average nitrate 4 mM. The full proprietary formulation is not supplied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+            "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+            "claim": "The inoculum protocol uses source-designated 5 L round-bottom flasks containing sterilized natural seawater supplemented with NutriBloom® plus at an average nitrate concentration of 4 mM. Flasks receive natural sunlight, controlled temperature 23 ± 2 °C and constant filtered air with CO2 (1%, v v−1). Two such flasks inoculate the 100 L flat panel. The exact liquid amount and transferred inoculum volume are not specified, and flask counts are not independent growth replicates.",
+            "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2; actual Figure 1 cultivation sequence.",
+            "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "Each of the two source-designated flasks; no aggregate or transferred inoculum amount.",
+          "quantity": {
+            "reported_value": "5",
+            "value": 5,
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "Each of the two source-designated flasks; no aggregate or transferred inoculum amount. Source designation retained without inferred nominal/working/fill role or unit conversion.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+                "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+                "claim": "The inoculum protocol uses source-designated 5 L round-bottom flasks containing sterilized natural seawater supplemented with NutriBloom® plus at an average nitrate concentration of 4 mM. Flasks receive natural sunlight, controlled temperature 23 ± 2 °C and constant filtered air with CO2 (1%, v v−1). Two such flasks inoculate the 100 L flat panel. The exact liquid amount and transferred inoculum volume are not specified, and flask counts are not independent growth replicates.",
+                "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2; actual Figure 1 cultivation sequence.",
+                "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+              },
+              {
+                "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+                "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+                "claim": "The 5 L, 100 L, 800 L and 15 m³ values designate reported cultivation vessels or systems. They do not separately identify nominal capacity versus actual liquid fill, initial medium or final broth. Equation 2 later names PBRV as volume (15,000 L); that distinct source expression is acknowledged without a curator unit conversion or duplicate typed volume. Table 1’s Volume harvested (m³) describes accumulated harvest over each production period, not a cultivation-system fill. Tube and degassing-tank volumes are not added.",
+                "locator": "Materials and methods, sections 2.1–2.2, p. 2; section 2.3, Equation 2 and variable definition, p. 3; actual Table 1 column headings and caption, p. 5.",
+                "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+              }
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "Methods explicitly names Phaeodactylum tricornutum (N017) from Necton’s culture collection. The separate N-01, N-02 and N-03 labels identify the three industrial reactors within this strain cohort, not additional strain identifiers. No current collection accession, sequence or taxonomic synonym is inferred.",
+          "locator": "Materials and methods, section 2.1, p. 2; Table 1 caption and strain block, p. 5.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "The inoculum protocol uses source-designated 5 L round-bottom flasks containing sterilized natural seawater supplemented with NutriBloom® plus at an average nitrate concentration of 4 mM. Flasks receive natural sunlight, controlled temperature 23 ± 2 °C and constant filtered air with CO2 (1%, v v−1). Two such flasks inoculate the 100 L flat panel. The exact liquid amount and transferred inoculum volume are not specified, and flask counts are not independent growth replicates.",
+          "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2; actual Figure 1 cultivation sequence.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "The 5 L, 100 L, 800 L and 15 m³ values designate reported cultivation vessels or systems. They do not separately identify nominal capacity versus actual liquid fill, initial medium or final broth. Equation 2 later names PBRV as volume (15,000 L); that distinct source expression is acknowledged without a curator unit conversion or duplicate typed volume. Table 1’s Volume harvested (m³) describes accumulated harvest over each production period, not a cultivation-system fill. Tube and degassing-tank volumes are not added.",
+          "locator": "Materials and methods, sections 2.1–2.2, p. 2; section 2.3, Equation 2 and variable definition, p. 3; actual Table 1 column headings and caption, p. 5.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        }
+      ]
+    },
+    {
+      "condition_id": "n017-first-flat-panel",
+      "name": "First outdoor flat panel",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The flat panel inoculated from two flasks; exact liquid fill unresolved. This is an actual propagation stage with growth outcomes not shown.",
+      "medium": {
+        "summary": "Flat-panel NutriBloom® plus, nitrate concentration 4 mM; complete proprietary formulation not supplied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+            "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+            "claim": "The observed propagation sequence proceeds from the 100 L flat panel to an 800 L flat panel, then to two 800 L flat panels for Phaeodactylum tricornutum, before inoculation of an industrial 15 m³ tubular photobioreactor. These are separate stages; component or panel counts are not summed to manufacture a culture volume. All flat panels use NutriBloom® plus with nitrate concentration 4 mM, constant filtered aeration, and pH 8.0–8.2 controlled by CO2 injection. Each scale-up step takes a reported 7–15 days depending on site conditions. Section 2.1 explicitly says scale-up data are not shown, so industrial productivity is not assigned to any propagation stage.",
+            "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2, including paragraph continuing at top of right column; actual Figure 1 and caption.",
+            "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "The flat panel inoculated from two flasks; exact liquid fill unresolved.",
+          "quantity": {
+            "reported_value": "100",
+            "value": 100,
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "The flat panel inoculated from two flasks; exact liquid fill unresolved. Source designation retained without inferred nominal/working/fill role or unit conversion.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+                "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+                "claim": "The observed propagation sequence proceeds from the 100 L flat panel to an 800 L flat panel, then to two 800 L flat panels for Phaeodactylum tricornutum, before inoculation of an industrial 15 m³ tubular photobioreactor. These are separate stages; component or panel counts are not summed to manufacture a culture volume. All flat panels use NutriBloom® plus with nitrate concentration 4 mM, constant filtered aeration, and pH 8.0–8.2 controlled by CO2 injection. Each scale-up step takes a reported 7–15 days depending on site conditions. Section 2.1 explicitly says scale-up data are not shown, so industrial productivity is not assigned to any propagation stage.",
+                "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2, including paragraph continuing at top of right column; actual Figure 1 and caption.",
+                "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+              },
+              {
+                "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+                "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+                "claim": "The 5 L, 100 L, 800 L and 15 m³ values designate reported cultivation vessels or systems. They do not separately identify nominal capacity versus actual liquid fill, initial medium or final broth. Equation 2 later names PBRV as volume (15,000 L); that distinct source expression is acknowledged without a curator unit conversion or duplicate typed volume. Table 1’s Volume harvested (m³) describes accumulated harvest over each production period, not a cultivation-system fill. Tube and degassing-tank volumes are not added.",
+                "locator": "Materials and methods, sections 2.1–2.2, p. 2; section 2.3, Equation 2 and variable definition, p. 3; actual Table 1 column headings and caption, p. 5.",
+                "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+              }
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "Methods explicitly names Phaeodactylum tricornutum (N017) from Necton’s culture collection. The separate N-01, N-02 and N-03 labels identify the three industrial reactors within this strain cohort, not additional strain identifiers. No current collection accession, sequence or taxonomic synonym is inferred.",
+          "locator": "Materials and methods, section 2.1, p. 2; Table 1 caption and strain block, p. 5.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "The observed propagation sequence proceeds from the 100 L flat panel to an 800 L flat panel, then to two 800 L flat panels for Phaeodactylum tricornutum, before inoculation of an industrial 15 m³ tubular photobioreactor. These are separate stages; component or panel counts are not summed to manufacture a culture volume. All flat panels use NutriBloom® plus with nitrate concentration 4 mM, constant filtered aeration, and pH 8.0–8.2 controlled by CO2 injection. Each scale-up step takes a reported 7–15 days depending on site conditions. Section 2.1 explicitly says scale-up data are not shown, so industrial productivity is not assigned to any propagation stage.",
+          "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2, including paragraph continuing at top of right column; actual Figure 1 and caption.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "The 5 L, 100 L, 800 L and 15 m³ values designate reported cultivation vessels or systems. They do not separately identify nominal capacity versus actual liquid fill, initial medium or final broth. Equation 2 later names PBRV as volume (15,000 L); that distinct source expression is acknowledged without a curator unit conversion or duplicate typed volume. Table 1’s Volume harvested (m³) describes accumulated harvest over each production period, not a cultivation-system fill. Tube and degassing-tank volumes are not added.",
+          "locator": "Materials and methods, sections 2.1–2.2, p. 2; section 2.3, Equation 2 and variable definition, p. 3; actual Table 1 column headings and caption, p. 5.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        }
+      ]
+    },
+    {
+      "condition_id": "n017-expansion-flat-panel",
+      "name": "Initial 800 L flat-panel expansion",
+      "kind": "OBSERVED_CULTURE",
+      "description": "The single expansion stage after the 100 L flat panel; not the later split cohort. This is an actual propagation stage with growth outcomes not shown.",
+      "medium": {
+        "summary": "Flat-panel NutriBloom® plus, nitrate concentration 4 mM; complete proprietary formulation not supplied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+            "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+            "claim": "The observed propagation sequence proceeds from the 100 L flat panel to an 800 L flat panel, then to two 800 L flat panels for Phaeodactylum tricornutum, before inoculation of an industrial 15 m³ tubular photobioreactor. These are separate stages; component or panel counts are not summed to manufacture a culture volume. All flat panels use NutriBloom® plus with nitrate concentration 4 mM, constant filtered aeration, and pH 8.0–8.2 controlled by CO2 injection. Each scale-up step takes a reported 7–15 days depending on site conditions. Section 2.1 explicitly says scale-up data are not shown, so industrial productivity is not assigned to any propagation stage.",
+            "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2, including paragraph continuing at top of right column; actual Figure 1 and caption.",
+            "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "The single expansion stage after the 100 L flat panel; not the later split cohort.",
+          "quantity": {
+            "reported_value": "800",
+            "value": 800,
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "The single expansion stage after the 100 L flat panel; not the later split cohort. Source designation retained without inferred nominal/working/fill role or unit conversion.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+                "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+                "claim": "The observed propagation sequence proceeds from the 100 L flat panel to an 800 L flat panel, then to two 800 L flat panels for Phaeodactylum tricornutum, before inoculation of an industrial 15 m³ tubular photobioreactor. These are separate stages; component or panel counts are not summed to manufacture a culture volume. All flat panels use NutriBloom® plus with nitrate concentration 4 mM, constant filtered aeration, and pH 8.0–8.2 controlled by CO2 injection. Each scale-up step takes a reported 7–15 days depending on site conditions. Section 2.1 explicitly says scale-up data are not shown, so industrial productivity is not assigned to any propagation stage.",
+                "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2, including paragraph continuing at top of right column; actual Figure 1 and caption.",
+                "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+              },
+              {
+                "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+                "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+                "claim": "The 5 L, 100 L, 800 L and 15 m³ values designate reported cultivation vessels or systems. They do not separately identify nominal capacity versus actual liquid fill, initial medium or final broth. Equation 2 later names PBRV as volume (15,000 L); that distinct source expression is acknowledged without a curator unit conversion or duplicate typed volume. Table 1’s Volume harvested (m³) describes accumulated harvest over each production period, not a cultivation-system fill. Tube and degassing-tank volumes are not added.",
+                "locator": "Materials and methods, sections 2.1–2.2, p. 2; section 2.3, Equation 2 and variable definition, p. 3; actual Table 1 column headings and caption, p. 5.",
+                "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+              }
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "Methods explicitly names Phaeodactylum tricornutum (N017) from Necton’s culture collection. The separate N-01, N-02 and N-03 labels identify the three industrial reactors within this strain cohort, not additional strain identifiers. No current collection accession, sequence or taxonomic synonym is inferred.",
+          "locator": "Materials and methods, section 2.1, p. 2; Table 1 caption and strain block, p. 5.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "The observed propagation sequence proceeds from the 100 L flat panel to an 800 L flat panel, then to two 800 L flat panels for Phaeodactylum tricornutum, before inoculation of an industrial 15 m³ tubular photobioreactor. These are separate stages; component or panel counts are not summed to manufacture a culture volume. All flat panels use NutriBloom® plus with nitrate concentration 4 mM, constant filtered aeration, and pH 8.0–8.2 controlled by CO2 injection. Each scale-up step takes a reported 7–15 days depending on site conditions. Section 2.1 explicitly says scale-up data are not shown, so industrial productivity is not assigned to any propagation stage.",
+          "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2, including paragraph continuing at top of right column; actual Figure 1 and caption.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "The 5 L, 100 L, 800 L and 15 m³ values designate reported cultivation vessels or systems. They do not separately identify nominal capacity versus actual liquid fill, initial medium or final broth. Equation 2 later names PBRV as volume (15,000 L); that distinct source expression is acknowledged without a curator unit conversion or duplicate typed volume. Table 1’s Volume harvested (m³) describes accumulated harvest over each production period, not a cultivation-system fill. Tube and degassing-tank volumes are not added.",
+          "locator": "Materials and methods, sections 2.1–2.2, p. 2; section 2.3, Equation 2 and variable definition, p. 3; actual Table 1 column headings and caption, p. 5.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        }
+      ]
+    },
+    {
+      "condition_id": "n017-split-flat-panels",
+      "name": "Split flat-panel inoculum cohort",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Each of the two later flat panels for this strain, not their summed volume. This is an actual propagation stage with growth outcomes not shown.",
+      "medium": {
+        "summary": "Flat-panel NutriBloom® plus, nitrate concentration 4 mM; complete proprietary formulation not supplied.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+            "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+            "claim": "The observed propagation sequence proceeds from the 100 L flat panel to an 800 L flat panel, then to two 800 L flat panels for Phaeodactylum tricornutum, before inoculation of an industrial 15 m³ tubular photobioreactor. These are separate stages; component or panel counts are not summed to manufacture a culture volume. All flat panels use NutriBloom® plus with nitrate concentration 4 mM, constant filtered aeration, and pH 8.0–8.2 controlled by CO2 injection. Each scale-up step takes a reported 7–15 days depending on site conditions. Section 2.1 explicitly says scale-up data are not shown, so industrial productivity is not assigned to any propagation stage.",
+            "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2, including paragraph continuing at top of right column; actual Figure 1 and caption.",
+            "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "Each of the two later flat panels for this strain, not their summed volume.",
+          "quantity": {
+            "reported_value": "800",
+            "value": 800,
+            "qualifier": "REPORTED",
+            "unit": "L",
+            "basis": "Each of the two later flat panels for this strain, not their summed volume. Source designation retained without inferred nominal/working/fill role or unit conversion.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+                "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+                "claim": "The observed propagation sequence proceeds from the 100 L flat panel to an 800 L flat panel, then to two 800 L flat panels for Phaeodactylum tricornutum, before inoculation of an industrial 15 m³ tubular photobioreactor. These are separate stages; component or panel counts are not summed to manufacture a culture volume. All flat panels use NutriBloom® plus with nitrate concentration 4 mM, constant filtered aeration, and pH 8.0–8.2 controlled by CO2 injection. Each scale-up step takes a reported 7–15 days depending on site conditions. Section 2.1 explicitly says scale-up data are not shown, so industrial productivity is not assigned to any propagation stage.",
+                "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2, including paragraph continuing at top of right column; actual Figure 1 and caption.",
+                "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+              },
+              {
+                "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+                "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+                "claim": "The 5 L, 100 L, 800 L and 15 m³ values designate reported cultivation vessels or systems. They do not separately identify nominal capacity versus actual liquid fill, initial medium or final broth. Equation 2 later names PBRV as volume (15,000 L); that distinct source expression is acknowledged without a curator unit conversion or duplicate typed volume. Table 1’s Volume harvested (m³) describes accumulated harvest over each production period, not a cultivation-system fill. Tube and degassing-tank volumes are not added.",
+                "locator": "Materials and methods, sections 2.1–2.2, p. 2; section 2.3, Equation 2 and variable definition, p. 3; actual Table 1 column headings and caption, p. 5.",
+                "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+              }
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "Methods explicitly names Phaeodactylum tricornutum (N017) from Necton’s culture collection. The separate N-01, N-02 and N-03 labels identify the three industrial reactors within this strain cohort, not additional strain identifiers. No current collection accession, sequence or taxonomic synonym is inferred.",
+          "locator": "Materials and methods, section 2.1, p. 2; Table 1 caption and strain block, p. 5.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "The observed propagation sequence proceeds from the 100 L flat panel to an 800 L flat panel, then to two 800 L flat panels for Phaeodactylum tricornutum, before inoculation of an industrial 15 m³ tubular photobioreactor. These are separate stages; component or panel counts are not summed to manufacture a culture volume. All flat panels use NutriBloom® plus with nitrate concentration 4 mM, constant filtered aeration, and pH 8.0–8.2 controlled by CO2 injection. Each scale-up step takes a reported 7–15 days depending on site conditions. Section 2.1 explicitly says scale-up data are not shown, so industrial productivity is not assigned to any propagation stage.",
+          "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2, including paragraph continuing at top of right column; actual Figure 1 and caption.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "The 5 L, 100 L, 800 L and 15 m³ values designate reported cultivation vessels or systems. They do not separately identify nominal capacity versus actual liquid fill, initial medium or final broth. Equation 2 later names PBRV as volume (15,000 L); that distinct source expression is acknowledged without a curator unit conversion or duplicate typed volume. Table 1’s Volume harvested (m³) describes accumulated harvest over each production period, not a cultivation-system fill. Tube and degassing-tank volumes are not added.",
+          "locator": "Materials and methods, sections 2.1–2.2, p. 2; section 2.3, Equation 2 and variable definition, p. 3; actual Table 1 column headings and caption, p. 5.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        }
+      ]
+    },
+    {
+      "condition_id": "n017-industrial-tubular",
+      "name": "Industrial tubular reactor cohort",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Each of three independent industrial tubular photobioreactors; not total facility or accumulated harvested volume. The actual industrial mean spans the source reactor-specific periods.",
+      "medium": {
+        "summary": "Semi-continuous culture with fresh-medium renewal; a complete independently specified industrial recipe is absent in the retained Methods subsection.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+            "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+            "claim": "Actual industrial cultivation of Phaeodactylum tricornutum uses three independent source-designated 15 m³ tubular photobioreactors, N-01, N-02 and N-03, under semi-continuous operation. The apparatus comprises tubes and a degassing tank. Its pH set point is 8.0 with CO2 control and its cooling set point is 26 °C; these set points do not establish identical realized temperatures or radiation among runs. The article describes harvest and medium renewal. Section 2.2.2 does not separately give a complete industrial-medium formulation, so the explicitly flask/flat-panel nutrient preparation is not silently promoted to a verified complete industrial recipe.",
+            "locator": "Materials and methods, section 2.2.2, p. 2; Results sections 3.1–3.3, pp. 3–5; actual Figure 2 and Table 1.",
+            "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "REPORTED_VOLUME_UNSPECIFIED",
+          "component": "Each of three independent industrial tubular photobioreactors; not total facility or accumulated harvested volume.",
+          "quantity": {
+            "reported_value": "15",
+            "value": 15,
+            "qualifier": "REPORTED",
+            "unit": "m³",
+            "basis": "Each of three independent industrial tubular photobioreactors; not total facility or accumulated harvested volume. Source designation retained without inferred nominal/working/fill role or unit conversion.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+                "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+                "claim": "Actual industrial cultivation of Phaeodactylum tricornutum uses three independent source-designated 15 m³ tubular photobioreactors, N-01, N-02 and N-03, under semi-continuous operation. The apparatus comprises tubes and a degassing tank. Its pH set point is 8.0 with CO2 control and its cooling set point is 26 °C; these set points do not establish identical realized temperatures or radiation among runs. The article describes harvest and medium renewal. Section 2.2.2 does not separately give a complete industrial-medium formulation, so the explicitly flask/flat-panel nutrient preparation is not silently promoted to a verified complete industrial recipe.",
+                "locator": "Materials and methods, section 2.2.2, p. 2; Results sections 3.1–3.3, pp. 3–5; actual Figure 2 and Table 1.",
+                "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+              },
+              {
+                "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+                "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+                "claim": "The 5 L, 100 L, 800 L and 15 m³ values designate reported cultivation vessels or systems. They do not separately identify nominal capacity versus actual liquid fill, initial medium or final broth. Equation 2 later names PBRV as volume (15,000 L); that distinct source expression is acknowledged without a curator unit conversion or duplicate typed volume. Table 1’s Volume harvested (m³) describes accumulated harvest over each production period, not a cultivation-system fill. Tube and degassing-tank volumes are not added.",
+                "locator": "Materials and methods, sections 2.1–2.2, p. 2; section 2.3, Equation 2 and variable definition, p. 3; actual Table 1 column headings and caption, p. 5.",
+                "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+              }
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "Methods explicitly names Phaeodactylum tricornutum (N017) from Necton’s culture collection. The separate N-01, N-02 and N-03 labels identify the three industrial reactors within this strain cohort, not additional strain identifiers. No current collection accession, sequence or taxonomic synonym is inferred.",
+          "locator": "Materials and methods, section 2.1, p. 2; Table 1 caption and strain block, p. 5.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "Actual industrial cultivation of Phaeodactylum tricornutum uses three independent source-designated 15 m³ tubular photobioreactors, N-01, N-02 and N-03, under semi-continuous operation. The apparatus comprises tubes and a degassing tank. Its pH set point is 8.0 with CO2 control and its cooling set point is 26 °C; these set points do not establish identical realized temperatures or radiation among runs. The article describes harvest and medium renewal. Section 2.2.2 does not separately give a complete industrial-medium formulation, so the explicitly flask/flat-panel nutrient preparation is not silently promoted to a verified complete industrial recipe.",
+          "locator": "Materials and methods, section 2.2.2, p. 2; Results sections 3.1–3.3, pp. 3–5; actual Figure 2 and Table 1.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "The 5 L, 100 L, 800 L and 15 m³ values designate reported cultivation vessels or systems. They do not separately identify nominal capacity versus actual liquid fill, initial medium or final broth. Equation 2 later names PBRV as volume (15,000 L); that distinct source expression is acknowledged without a curator unit conversion or duplicate typed volume. Table 1’s Volume harvested (m³) describes accumulated harvest over each production period, not a cultivation-system fill. Tube and degassing-tank volumes are not added.",
+          "locator": "Materials and methods, sections 2.1–2.2, p. 2; section 2.3, Equation 2 and variable definition, p. 3; actual Table 1 column headings and caption, p. 5.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "Table 1 directly reports Phaeodactylum tricornutum Mean ± Stdev volumetric productivity as 0.11 ± 0.04 g L−1 day−1. The caption identifies three independent tubular photobioreactors for each microalga and n = 3 for the reported mean and standard deviation. The value is transcribed exactly from the table; individual displayed entries are not newly averaged. No confidence interval, standard error, maximum concentration or areal-productivity value is substituted.",
+          "locator": "Actual Table 1, species-specific Mean ± Stdev row, Volumetric productivity column, caption and headers, p. 5; Results section 3.3.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "The N017 production series is reported as January 3–April 4, 2018, with 89 days for the overall production period. Table 1 and Results give reactor-specific durations of 40, 48 and 30 days for N-01, N-02 and N-03. Figure 4 instead captions this species’ experiments as January–March. These are retained as distinct source accounts; the selected mean is across the three reactor productivity entries, not an endpoint at a common 89-day harvest.",
+          "locator": "Results section 3.1, pp. 3–4; section 3.3 and Table 1, p. 5; actual Figure 2 and caption, p. 3, and Figure 4 caption, p. 6.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        },
+        {
+          "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+          "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+          "claim": "Dry weight is determined by filtering culture through 0.7-μm microfibre filters, washing with ammonium formate (31.5 g L−1), and drying at 60 °C for 72 h or until constant weight before gravimetry. Methods says samples are taken at different time points without a complete schedule. Equation 1 defines volumetric biomass productivity from X2 − X1 over t2 − t1, with X described as accumulated biomass harvested between sampling points. The printed rate is on a g L−1 day−1 basis, but complete liquid-volume normalization and all harvest/culture accounting are not explicit in that definition. The selected table mean is a source-reported calculation; no rate or denominator is reconstructed here.",
+          "locator": "Materials and methods, section 2.3, pp. 2–3; actual Equation 1 and variable definitions, p. 3; Table 1, p. 5.",
+          "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "n017-industrial-mean-volumetric-biomass-productivity",
+      "condition_id": "n017-industrial-tubular",
+      "endpoint": "VOLUMETRIC_RATE",
+      "name": "Mean volumetric biomass productivity across three industrial reactors",
+      "quantity": {
+        "reported_value": "0.11 ± 0.04",
+        "value": 0.11,
+        "qualifier": "REPORTED",
+        "unit": "g L−1 day−1",
+        "basis": "Table 1 source-calculated volumetric biomass productivity, Mean ± Stdev across three independent tubular reactors (n = 3), retaining the stated per-liquid-volume and per-day rate basis. Exact averaging and harvest-volume accounting are not reconstructed; this is not biomass concentration or areal productivity.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+            "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+            "claim": "Table 1 directly reports Phaeodactylum tricornutum Mean ± Stdev volumetric productivity as 0.11 ± 0.04 g L−1 day−1. The caption identifies three independent tubular photobioreactors for each microalga and n = 3 for the reported mean and standard deviation. The value is transcribed exactly from the table; individual displayed entries are not newly averaged. No confidence interval, standard error, maximum concentration or areal-productivity value is substituted.",
+            "locator": "Actual Table 1, species-specific Mean ± Stdev row, Volumetric productivity column, caption and headers, p. 5; Results section 3.3.",
+            "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+            "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+            "claim": "Dry weight is determined by filtering culture through 0.7-μm microfibre filters, washing with ammonium formate (31.5 g L−1), and drying at 60 °C for 72 h or until constant weight before gravimetry. Methods says samples are taken at different time points without a complete schedule. Equation 1 defines volumetric biomass productivity from X2 − X1 over t2 − t1, with X described as accumulated biomass harvested between sampling points. The printed rate is on a g L−1 day−1 basis, but complete liquid-volume normalization and all harvest/culture accounting are not explicit in that definition. The selected table mean is a source-reported calculation; no rate or denominator is reconstructed here.",
+            "locator": "Materials and methods, section 2.3, pp. 2–3; actual Equation 1 and variable definitions, p. 3; Table 1, p. 5.",
+            "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+          },
+          {
+            "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+            "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+            "claim": "The N017 production series is reported as January 3–April 4, 2018, with 89 days for the overall production period. Table 1 and Results give reactor-specific durations of 40, 48 and 30 days for N-01, N-02 and N-03. Figure 4 instead captions this species’ experiments as January–March. These are retained as distinct source accounts; the selected mean is across the three reactor productivity entries, not an endpoint at a common 89-day harvest.",
+            "locator": "Results section 3.1, pp. 3–4; section 3.3 and Table 1, p. 5; actual Figure 2 and caption, p. 3, and Figure 4 caption, p. 6.",
+            "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+          }
+        ]
+      },
+      "evidence_level": "REPORTED_CALCULATION",
+      "sampling_context": "The N017 production series is reported as January 3–April 4, 2018, with 89 days for the overall production period. Table 1 and Results give reactor-specific durations of 40, 48 and 30 days for N-01, N-02 and N-03. Figure 4 instead captions this species’ experiments as January–March. These are retained as distinct source accounts; the selected mean is across the three reactor productivity entries, not an endpoint at a common 89-day harvest."
+    }
+  ],
+  "comparisons": [],
+  "pisces_links": [],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+      "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+      "claim": "Methods explicitly names Phaeodactylum tricornutum (N017) from Necton’s culture collection. The separate N-01, N-02 and N-03 labels identify the three industrial reactors within this strain cohort, not additional strain identifiers. No current collection accession, sequence or taxonomic synonym is inferred.",
+      "locator": "Materials and methods, section 2.1, p. 2; Table 1 caption and strain block, p. 5.",
+      "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+      "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+      "claim": "The inoculum protocol uses source-designated 5 L round-bottom flasks containing sterilized natural seawater supplemented with NutriBloom® plus at an average nitrate concentration of 4 mM. Flasks receive natural sunlight, controlled temperature 23 ± 2 °C and constant filtered air with CO2 (1%, v v−1). Two such flasks inoculate the 100 L flat panel. The exact liquid amount and transferred inoculum volume are not specified, and flask counts are not independent growth replicates.",
+      "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2; actual Figure 1 cultivation sequence.",
+      "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+      "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+      "claim": "The observed propagation sequence proceeds from the 100 L flat panel to an 800 L flat panel, then to two 800 L flat panels for Phaeodactylum tricornutum, before inoculation of an industrial 15 m³ tubular photobioreactor. These are separate stages; component or panel counts are not summed to manufacture a culture volume. All flat panels use NutriBloom® plus with nitrate concentration 4 mM, constant filtered aeration, and pH 8.0–8.2 controlled by CO2 injection. Each scale-up step takes a reported 7–15 days depending on site conditions. Section 2.1 explicitly says scale-up data are not shown, so industrial productivity is not assigned to any propagation stage.",
+      "locator": "Materials and methods, sections 2.1 and 2.2.1, p. 2, including paragraph continuing at top of right column; actual Figure 1 and caption.",
+      "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+      "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+      "claim": "Actual industrial cultivation of Phaeodactylum tricornutum uses three independent source-designated 15 m³ tubular photobioreactors, N-01, N-02 and N-03, under semi-continuous operation. The apparatus comprises tubes and a degassing tank. Its pH set point is 8.0 with CO2 control and its cooling set point is 26 °C; these set points do not establish identical realized temperatures or radiation among runs. The article describes harvest and medium renewal. Section 2.2.2 does not separately give a complete industrial-medium formulation, so the explicitly flask/flat-panel nutrient preparation is not silently promoted to a verified complete industrial recipe.",
+      "locator": "Materials and methods, section 2.2.2, p. 2; Results sections 3.1–3.3, pp. 3–5; actual Figure 2 and Table 1.",
+      "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+      "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+      "claim": "The 5 L, 100 L, 800 L and 15 m³ values designate reported cultivation vessels or systems. They do not separately identify nominal capacity versus actual liquid fill, initial medium or final broth. Equation 2 later names PBRV as volume (15,000 L); that distinct source expression is acknowledged without a curator unit conversion or duplicate typed volume. Table 1’s Volume harvested (m³) describes accumulated harvest over each production period, not a cultivation-system fill. Tube and degassing-tank volumes are not added.",
+      "locator": "Materials and methods, sections 2.1–2.2, p. 2; section 2.3, Equation 2 and variable definition, p. 3; actual Table 1 column headings and caption, p. 5.",
+      "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+      "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+      "claim": "Table 1 directly reports Phaeodactylum tricornutum Mean ± Stdev volumetric productivity as 0.11 ± 0.04 g L−1 day−1. The caption identifies three independent tubular photobioreactors for each microalga and n = 3 for the reported mean and standard deviation. The value is transcribed exactly from the table; individual displayed entries are not newly averaged. No confidence interval, standard error, maximum concentration or areal-productivity value is substituted.",
+      "locator": "Actual Table 1, species-specific Mean ± Stdev row, Volumetric productivity column, caption and headers, p. 5; Results section 3.3.",
+      "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+      "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+      "claim": "Dry weight is determined by filtering culture through 0.7-μm microfibre filters, washing with ammonium formate (31.5 g L−1), and drying at 60 °C for 72 h or until constant weight before gravimetry. Methods says samples are taken at different time points without a complete schedule. Equation 1 defines volumetric biomass productivity from X2 − X1 over t2 − t1, with X described as accumulated biomass harvested between sampling points. The printed rate is on a g L−1 day−1 basis, but complete liquid-volume normalization and all harvest/culture accounting are not explicit in that definition. The selected table mean is a source-reported calculation; no rate or denominator is reconstructed here.",
+      "locator": "Materials and methods, section 2.3, pp. 2–3; actual Equation 1 and variable definitions, p. 3; Table 1, p. 5.",
+      "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+      "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+      "claim": "The N017 production series is reported as January 3–April 4, 2018, with 89 days for the overall production period. Table 1 and Results give reactor-specific durations of 40, 48 and 30 days for N-01, N-02 and N-03. Figure 4 instead captions this species’ experiments as January–March. These are retained as distinct source accounts; the selected mean is across the three reactor productivity entries, not an endpoint at a common 89-day harvest.",
+      "locator": "Results section 3.1, pp. 3–4; section 3.3 and Table 1, p. 5; actual Figure 2 and caption, p. 3, and Figure 4 caption, p. 6.",
+      "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+    },
+    {
+      "reference": "https://doi.org/10.1016/j.algal.2021.102322",
+      "title": "Pereira et al. (2021). Fucoxanthin production from Tisochrysis lutea and Phaeodactylum tricornutum at industrial scale",
+      "claim": "The source reports earlier propagation and industrial cultivation, but does not show growth outcomes for the earlier scale-up stages. Its p > 0.05 statement compares the two species’ industrial productivities under different seasonal programs, not this strain’s flask-to-industrial productivity or equivalence across scales. Literature comparisons and downstream fucoxanthin processing are separate. Figure 4 also distinguishes some combined-reactor pigment samples from individual reactor biomass curves; pooled pigment measurements are not assigned to the selected biomass-productivity mean. No quantitative cross-scale comparison is created.",
+      "locator": "Section 2.1, p. 2; Results sections 3.1–3.4, pp. 3–5; actual Table 1 and Figure 4 caption, pp. 5–6.",
+      "source_license": "CC BY 4.0, article-specific first-page notice; copyright 2021 The Author(s), published by Elsevier B.V."
+    }
+  ],
+  "limitations": [
+    "The article supplies the Necton strain label; no external collection mapping or modern taxonomy is inferred. Reactor identifiers N-01/N-02/N-03 remain distinct from the strain.",
+    "Five source vessel/system designations are retained without adding panels, reactors or components, converting units or importing accumulated harvest volume as a fill.",
+    "The two 800 L conditions are sequential stages with different panel counts, not duplicate claims of one simultaneous culture.",
+    "No propagation-stage growth endpoint is supplied. Industrial values cannot fill those gaps.",
+    "The N017 production series is reported as January 3–April 4, 2018, with 89 days for the overall production period. Table 1 and Results give reactor-specific durations of 40, 48 and 30 days for N-01, N-02 and N-03. Figure 4 instead captions this species’ experiments as January–March. These are retained as distinct source accounts; the selected mean is across the three reactor productivity entries, not an endpoint at a common 89-day harvest.",
+    "The printed mean and standard deviation are retained exactly, including source rounding. Three independent industrial reactor runs do not imply independent propagation replicates or matched sampling periods.",
+    "Equation 1 describes accumulated harvested biomass differences and sampling times. The printed volumetric rate basis is preserved while incomplete liquid-volume normalization, harvest accounting and interval weighting remain explicit.",
+    "Flask and flat-panel nutrient statements do not establish an independently complete industrial medium. Environmental conditions and pH/cooling settings differ by stage and species.",
+    "The between-species p > 0.05 statement is not within-strain scale equivalence. The conclusion’s higher areal-productivity wording addresses a distinct endpoint and does not redefine the selected volumetric mean.",
+    "Cultivation evidence is retained; downstream extraction, processing, economic design, pooled pigment samples and literature-only cultures are outside this projection. Underlying cited studies and the supplier formulation were not read.",
+    "Article-specific CC BY 4.0 was read on page 1. Exact registered source bytes were reused; historical pending publication is not described as shared."
+  ],
+  "research_gaps": [
+    {
+      "scope": "measurements",
+      "condition_id": "n017-starter-flasks",
+      "reason": "The source explicitly describes scale-up data as not shown; no strain-specific growth endpoint is assigned to this propagation stage."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "n017-first-flat-panel",
+      "reason": "The source explicitly describes scale-up data as not shown; no strain-specific growth endpoint is assigned to this propagation stage."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "n017-expansion-flat-panel",
+      "reason": "The source explicitly describes scale-up data as not shown; no strain-specific growth endpoint is assigned to this propagation stage."
+    },
+    {
+      "scope": "measurements",
+      "condition_id": "n017-split-flat-panels",
+      "reason": "The source explicitly describes scale-up data as not shown; no strain-specific growth endpoint is assigned to this propagation stage."
+    },
+    {
+      "scope": "volumes",
+      "reason": "Vessel/system designations do not separately establish nominal, working, initial-medium, inoculum or final-broth liquid amounts. Harvest volume and stage counts do not supply these roles."
+    },
+    {
+      "scope": "media",
+      "reason": "The proprietary supplement formulation is not supplied, and the industrial subsection does not independently establish a complete medium recipe."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "The reported calculation has a stated volumetric/time unit, but complete normalization, interval weighting, exact sample schedule and harvest/culture accounting are unresolved."
+    },
+    {
+      "scope": "comparability",
+      "reason": "Earlier-stage growth outcomes are not shown; seasonal between-species tests and comparisons with literature do not establish a within-strain scale effect."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No strain-specific PISCES resource metadata was verified. No process-equivalence link is assigned."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T21:18:43Z",
+      "curator": "codex-researcher",
+      "action": "CREATE",
+      "summary": "Add cultivation-scale context for source-reported Phaeodactylum tricornutum N017",
+      "history_file": "history/records/phaeodactylum-tricornutum-n017-industrial-biomass-productivity-scale-context/2026-12-13T211843Z-codex-researcher-5f65d5.yaml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/streptomyces-albulus-r6-epsilon-polylysine-scale-context.yaml",
+    "slug": "streptomyces-albulus-r6-epsilon-polylysine-scale-context"
+  },
+  "session": {
+    "id": "2026-12-19T133154Z-codex-researcher-01ee9f",
+    "timestamp": "2026-12-19T13:31:54Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Create S. albulus R6 cultivation-scale context record",
+      "details": "Curated Wang et al. (2019; first online 2018), DOI 10.1002/mbo3.728, from the full open-access primary XML, tables, main and supplementary figures, and supplementary Table S1. Preserve reported Streptomyces albulus R6 identity, 23 cultivation or assay contexts, 60 measurements and 23 separately typed volume observations. Retain distinct flask media, reactor pH strategies, pH optimization groups, six reported subculture generations, MIC and qualitative physiology context. Keep exact literals, calculated-rate bases, time and uncertainty limits, source conflicts and comparator-strain boundaries. Six comparisons remain context only; no matched scale effect or industrial cultivation is inferred. Independent scientific review 20261219T132905Z-r6-mbo3728-chronology-successor-scientific-fungal resolves the earlier completeness and preadaptation chronology findings against this exact target and its retained source ledger with a six-leaf correction overlay. Admit the accepted scientific projection unchanged through the maintained CREATE history transaction."
+    }
+  ]
+}

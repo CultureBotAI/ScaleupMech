@@ -1,0 +1,544 @@
+{
+  "id": "ScaleupMech:kluyveromyces-marxianus-dsm7239-ssm-growth-rate-scale-transfer",
+  "name": "Kluyveromyces marxianus DSM 7239 growth-rate comparison from microtiter culture to flask",
+  "record_kind": "OBSERVED_SCALE_TRANSFER",
+  "description": "Observed DSM 7239 cultures on SSM with 50 g/L lactose at 37 °C: 350 μL microtiter working volume and 40 mL medium in a 100 mL flask. Source-calculated maximum specific growth rates are 0.31 and 0.48 h−1. The paper explicitly reports higher flask rates. Separate volume roles, replication, timing and strain-specific source-label limits are preserved; other fermentation arms are excluded.",
+  "organism": {
+    "reported_name": "Kluyveromyces marxianus",
+    "strain_label": "DSM 7239",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+        "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+        "claim": "Section 2.1 identifies wild-type Kluyveromyces marxianus DSM 7239 as one of three strains obtained from DSMZ. This record retains DSM 7239 alone at 37 °C on SSM with 50 g/L lactose. The other strains are separate cultures, not replicates or synonyms of this strain. Experimental attribution comes from the paper.",
+        "locator": "Section 2.1 Strains and maintenance, sole paragraph; Table 1 and Table 5, DSM 7239 blocks",
+        "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+      },
+      {
+        "reference": "https://www.dsmz.de/collection/catalogue/details/culture/DSM-7239",
+        "title": "Official DSMZ catalogue, Kluyveromyces marxianus DSM 7239",
+        "claim": "The official DSMZ page independently gives Name: Kluyveromyces marxianus and DSM No.: 7239. This verifies the collection designation and species label only. The paper supplies the cultivation experiments; catalogue maintenance conditions, origin, other collection numbers and historical labels are not imported.",
+        "locator": "Official catalogue Name and DSM No. fields and copyright footer; directly read 13 December 2026",
+        "source_license": "© DSMZ, 2026, according to the page footer; no open licence established for this metadata, and the article licence is not applied to it"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+        "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+        "claim": "The selected Methods and Table 1/Table 5 headers identify DSM 7239. Section 3.1 paragraph 9 prints DSM 7329 for a different, high-lactose result, and the Conclusion prints KDSM 7239. These source-label variants are not treated as newly verified accessions or additional cultures. The selected 50 g/L lactose rows remain assigned to their explicit DSM 7239 headers.",
+        "locator": "Section 2.1; Table 1 and Table 5 DSM 7239 blocks; Section 3.1 Microtiter plate growth assays, paragraph 9; Section 5 Conclusions, opening sentence",
+        "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+      }
+    ]
+  },
+  "process_context": {
+    "summary": "One actual microtiter-to-flask growth-rate comparison for wild-type DSM 7239. The retained endpoint is calculated from growth observations; the paper’s enzyme assays, high-lactose and actual whey fermentations are separate cohorts.",
+    "evidence": [
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+        "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+        "claim": "Section 2.1 identifies wild-type Kluyveromyces marxianus DSM 7239 as one of three strains obtained from DSMZ. This record retains DSM 7239 alone at 37 °C on SSM with 50 g/L lactose. The other strains are separate cultures, not replicates or synonyms of this strain. Experimental attribution comes from the paper.",
+        "locator": "Section 2.1 Strains and maintenance, sole paragraph; Table 1 and Table 5, DSM 7239 blocks",
+        "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+        "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+        "claim": "The selected cultures use semi-synthetic medium (SSM) with 50 g/L lactose at 37 °C. Section 2.3 gives the basal SSM as 5 g/L yeast extract, 0.7 g/L MgSO4, 1 g/L KH2PO4, 0.1 g/L K2HPO4 and 5 g/L (NH4)2SO4, with pH 5.5. The lactose stock is sterilized separately. This is the SSM cohort, not cheese whey permeate or later 130 g/L lactose medium. The formulation pH does not establish active pH control or matching pH trajectories.",
+        "locator": "Section 2.3 Preparation of culture media, sole paragraph; Table 1 DSM 7239/Lactose 50/37 °C columns; Section 3.3 Flask fermentation tests, paragraph 1; Table 5 caption and DSM 7239/37 °C row",
+        "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+        "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+        "claim": "The retained endpoint is maximum specific growth rate μmax calculated during exponential growth. Section 2.7.1 determines the rate by linear regression of ln OD600 against time in hours. These are source calculations from actual cultures, not final optical density, gravimetric biomass concentration, ethanol production, lag duration or a simulated scale result. The source does not state the exact fitted interval or regression uncertainty for the selected table cells.",
+        "locator": "Section 2.4 Growth curves in microtiter plates, rate-calculation sentence; Section 2.7.1 Determination of cell biomass, final sentence",
+        "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+        "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+        "claim": "Section 3.3 explicitly presents flask scale-up on SSM with 50 g/L lactose from the microtiter tests. The Discussion states that flask μmax values on this medium are higher than microtiter values, while microcultivation is useful for anticipating physiological temperature response. Tables 1 and 5 support the separate DSM 7239, 37 °C pair 0.31 and 0.48 h−1. The directional interpretation is source-reported; no pair-specific significance test, equivalence, new fold change or causal volume effect is inferred. Predictive usefulness of the screen does not turn either culture into a model.",
+        "locator": "Section 3.3 Flask fermentation tests, paragraph 1; Section 4 Discussion, paragraph 9 beginning Regarding flask fermentation on SSM-50 g/L lactose; Table 1 DSM 7239/Lactose 50/37 °C and Table 5 DSM 7239/37 °C rate cells",
+        "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+      },
+      {
+        "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+        "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+        "claim": "Section 2.4 describes 15 h growth monitoring, whereas Section 3.1 paragraph 4 assigns final OD600 to 16 h. Neither observation duration is the fitted μmax interval. The low-sugar Methods literal 2 g/L differs from Table 1’s 20 g/L label; the selected 50 g/L lactose is consistently identified. General statistical methods and tests of other endpoints do not supply a significance test for this interscale growth-rate pair. The separate enzyme kinetics, 130 g/L lactose and actual whey cultures, other strains and temperatures, industrial simulation and techno-economic content are excluded.",
+        "locator": "Section 2.4; Section 3.1 Microtiter plate growth assays, paragraph 4; Table 1 caption; Section 2.8 Statistical methods; Sections 3.2–3.5 headings and cohort descriptions; Section 4 Discussion, paragraph 9",
+        "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condition_id": "dsm7239-microtiter-lactose50-37c",
+      "name": "DSM 7239 at 37 °C in the microtiter lactose-50 culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual culture in a round-bottom well with gas-permeable film, 350 μL working volume and starting OD600 0.1. Monitoring is stated as 15 h in Methods and final OD600 as 16 h in Results; the reported rate is exponential-phase, not either final-time endpoint. Cultivation agitation and oxygen-transfer conditions are unspecified.",
+      "medium": {
+        "summary": "Semi-synthetic medium with 50 g/L lactose, reported formulation pH 5.5; selected temperature 37 °C. No actual whey or lactose-rich substitute is used in this pair.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+            "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+            "claim": "The selected cultures use semi-synthetic medium (SSM) with 50 g/L lactose at 37 °C. Section 2.3 gives the basal SSM as 5 g/L yeast extract, 0.7 g/L MgSO4, 1 g/L KH2PO4, 0.1 g/L K2HPO4 and 5 g/L (NH4)2SO4, with pH 5.5. The lactose stock is sterilized separately. This is the SSM cohort, not cheese whey permeate or later 130 g/L lactose medium. The formulation pH does not establish active pH control or matching pH trajectories.",
+            "locator": "Section 2.3 Preparation of culture media, sole paragraph; Table 1 DSM 7239/Lactose 50/37 °C columns; Section 3.3 Flask fermentation tests, paragraph 1; Table 5 caption and DSM 7239/37 °C row",
+            "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "WORKING_VOLUME",
+          "component": "microtiter culture well",
+          "quantity": {
+            "reported_value": "350",
+            "qualifier": "REPORTED",
+            "value": 350,
+            "unit": "μL",
+            "basis": "Explicit growth-culture working volume in Section 2.4; not nominal well capacity, seed volume or the separate enzyme-assay reaction volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+                "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+                "claim": "Growth testing uses 350 μL explicitly identified as working volume in a sterile round-bottom 96-well microtiter plate covered with gas-permeable transparent film and monitored using a Sunrise absorbance reader. Section 2.4 states 15 h monitoring, triplicate conditions and averages of at least two independent experiments. It does not specify cultivation agitation or oxygen-transfer measurements. The shaking program in Section 2.5.2 belongs to a separate enzyme-reaction assay and is not assigned to this growth culture.",
+                "locator": "Section 2.4 Growth curves in microtiter plates, sole paragraph; Section 2.5.2 Kinetics of o-nitrophenyl-β-galactose hydrolysis, separate assay",
+                "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+              }
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "Section 2.1 identifies wild-type Kluyveromyces marxianus DSM 7239 as one of three strains obtained from DSMZ. This record retains DSM 7239 alone at 37 °C on SSM with 50 g/L lactose. The other strains are separate cultures, not replicates or synonyms of this strain. Experimental attribution comes from the paper.",
+          "locator": "Section 2.1 Strains and maintenance, sole paragraph; Table 1 and Table 5, DSM 7239 blocks",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "The selected cultures use semi-synthetic medium (SSM) with 50 g/L lactose at 37 °C. Section 2.3 gives the basal SSM as 5 g/L yeast extract, 0.7 g/L MgSO4, 1 g/L KH2PO4, 0.1 g/L K2HPO4 and 5 g/L (NH4)2SO4, with pH 5.5. The lactose stock is sterilized separately. This is the SSM cohort, not cheese whey permeate or later 130 g/L lactose medium. The formulation pH does not establish active pH control or matching pH trajectories.",
+          "locator": "Section 2.3 Preparation of culture media, sole paragraph; Table 1 DSM 7239/Lactose 50/37 °C columns; Section 3.3 Flask fermentation tests, paragraph 1; Table 5 caption and DSM 7239/37 °C row",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "The general growth-kinetics inoculum protocol starts with a colony from YPDA, an overnight preculture in YPD and washing at least twice with water before inoculating the appropriate medium at initial OD600 0.1. The microtiter method explicitly repeats that starting OD600. Section 2.6 refers to the previously described washed preculture for flasks. An absolute transferred inoculum volume is not supplied for the selected pair; 4 mL YPD in a 15 mL tube describes the preceding culture, not either retained production-scale volume.",
+          "locator": "Section 2.2 Inoculum preparation, sole paragraph; Section 2.4 Growth curves in microtiter plates, opening sentences; Section 2.6 Flask growth tests, opening sentences",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "Growth testing uses 350 μL explicitly identified as working volume in a sterile round-bottom 96-well microtiter plate covered with gas-permeable transparent film and monitored using a Sunrise absorbance reader. Section 2.4 states 15 h monitoring, triplicate conditions and averages of at least two independent experiments. It does not specify cultivation agitation or oxygen-transfer measurements. The shaking program in Section 2.5.2 belongs to a separate enzyme-reaction assay and is not assigned to this growth culture.",
+          "locator": "Section 2.4 Growth curves in microtiter plates, sole paragraph; Section 2.5.2 Kinetics of o-nitrophenyl-β-galactose hydrolysis, separate assay",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "Table 1 assigns μmax 0.31 h−1 to the DSM 7239 block, Lactose 50 row, 37 °C column. Its footnote defines means with n = 3 and RSD < 15%, without a cell-specific numerical uncertainty. The Methods separately describes triplicate conditions and averaging over at least two independent experiments; their aggregation is not reconstructed. Figure 1A identifies this strain/temperature/carbon-source cohort, while Figure 1B is maximum OD600, a distinct endpoint. Table 1 is the numerical authority.",
+          "locator": "Table 1, DSM 7239 block, Lactose 50 row, μmax (h−1), 37 °C column, full caption and footnote; Section 2.4, final two sentences; actual Figure 1A–B and caption",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "Section 2.4 describes 15 h growth monitoring, whereas Section 3.1 paragraph 4 assigns final OD600 to 16 h. Neither observation duration is the fitted μmax interval. The low-sugar Methods literal 2 g/L differs from Table 1’s 20 g/L label; the selected 50 g/L lactose is consistently identified. General statistical methods and tests of other endpoints do not supply a significance test for this interscale growth-rate pair. The separate enzyme kinetics, 130 g/L lactose and actual whey cultures, other strains and temperatures, industrial simulation and techno-economic content are excluded.",
+          "locator": "Section 2.4; Section 3.1 Microtiter plate growth assays, paragraph 4; Table 1 caption; Section 2.8 Statistical methods; Sections 3.2–3.5 headings and cohort descriptions; Section 4 Discussion, paragraph 9",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "The selected Methods and Table 1/Table 5 headers identify DSM 7239. Section 3.1 paragraph 9 prints DSM 7329 for a different, high-lactose result, and the Conclusion prints KDSM 7239. These source-label variants are not treated as newly verified accessions or additional cultures. The selected 50 g/L lactose rows remain assigned to their explicit DSM 7239 headers.",
+          "locator": "Section 2.1; Table 1 and Table 5 DSM 7239 blocks; Section 3.1 Microtiter plate growth assays, paragraph 9; Section 5 Conclusions, opening sentence",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        }
+      ]
+    },
+    {
+      "condition_id": "dsm7239-flask-lactose50-37c",
+      "name": "DSM 7239 at 37 °C in the lactose-50 flask culture",
+      "kind": "OBSERVED_CULTURE",
+      "description": "Actual culture at 37 °C and 200 rpm in a 100 mL flask with 40 mL medium. The washed-preculture protocol is retained without an absolute inoculum volume. Figure 3E identifies the matching trajectory; Table 5 supplies the exponential-phase rate. Other plotted endpoints and their timepoints remain separate.",
+      "medium": {
+        "summary": "Semi-synthetic medium with 50 g/L lactose, reported formulation pH 5.5; selected temperature 37 °C. No actual whey or lactose-rich substitute is used in this pair.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+            "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+            "claim": "The selected cultures use semi-synthetic medium (SSM) with 50 g/L lactose at 37 °C. Section 2.3 gives the basal SSM as 5 g/L yeast extract, 0.7 g/L MgSO4, 1 g/L KH2PO4, 0.1 g/L K2HPO4 and 5 g/L (NH4)2SO4, with pH 5.5. The lactose stock is sterilized separately. This is the SSM cohort, not cheese whey permeate or later 130 g/L lactose medium. The formulation pH does not establish active pH control or matching pH trajectories.",
+            "locator": "Section 2.3 Preparation of culture media, sole paragraph; Table 1 DSM 7239/Lactose 50/37 °C columns; Section 3.3 Flask fermentation tests, paragraph 1; Table 5 caption and DSM 7239/37 °C row",
+            "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+          }
+        ]
+      },
+      "volumes": [
+        {
+          "kind": "NOMINAL_VESSEL_VOLUME",
+          "component": "Erlenmeyer flask",
+          "quantity": {
+            "reported_value": "100",
+            "qualifier": "REPORTED",
+            "value": 100,
+            "unit": "mL",
+            "basis": "Source-reported flask size, separate from the medium amount and final broth volume.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+                "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+                "claim": "The selected flask arm is DSM 7239 at 37 °C in 40 mL SSM with 50 g/L lactose. Section 2.6 uses 100 mL Erlenmeyer flasks and agitation at 200 rpm. The vessel designation and medium amount are separate volume roles: the paper does not call 40 mL a final broth amount or explicitly a working volume. Analytical sample amounts are separate, and no inoculum is added to manufacture an unreported culture volume.",
+                "locator": "Section 2.6 Flask growth tests, sole paragraph; Table 5 caption and DSM 7239/37 °C row",
+                "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "INITIAL_MEDIUM_VOLUME",
+          "component": "Erlenmeyer flask",
+          "quantity": {
+            "reported_value": "40",
+            "qualifier": "REPORTED",
+            "value": 40,
+            "unit": "mL",
+            "basis": "Source-reported medium amount in Section 2.6 and Table 5 caption. Working or final broth volume is not explicitly assigned; no inoculum is added by calculation.",
+            "evidence": [
+              {
+                "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+                "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+                "claim": "The selected flask arm is DSM 7239 at 37 °C in 40 mL SSM with 50 g/L lactose. Section 2.6 uses 100 mL Erlenmeyer flasks and agitation at 200 rpm. The vessel designation and medium amount are separate volume roles: the paper does not call 40 mL a final broth amount or explicitly a working volume. Analytical sample amounts are separate, and no inoculum is added to manufacture an unreported culture volume.",
+                "locator": "Section 2.6 Flask growth tests, sole paragraph; Table 5 caption and DSM 7239/37 °C row",
+                "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+              }
+            ]
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "Section 2.1 identifies wild-type Kluyveromyces marxianus DSM 7239 as one of three strains obtained from DSMZ. This record retains DSM 7239 alone at 37 °C on SSM with 50 g/L lactose. The other strains are separate cultures, not replicates or synonyms of this strain. Experimental attribution comes from the paper.",
+          "locator": "Section 2.1 Strains and maintenance, sole paragraph; Table 1 and Table 5, DSM 7239 blocks",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "The selected cultures use semi-synthetic medium (SSM) with 50 g/L lactose at 37 °C. Section 2.3 gives the basal SSM as 5 g/L yeast extract, 0.7 g/L MgSO4, 1 g/L KH2PO4, 0.1 g/L K2HPO4 and 5 g/L (NH4)2SO4, with pH 5.5. The lactose stock is sterilized separately. This is the SSM cohort, not cheese whey permeate or later 130 g/L lactose medium. The formulation pH does not establish active pH control or matching pH trajectories.",
+          "locator": "Section 2.3 Preparation of culture media, sole paragraph; Table 1 DSM 7239/Lactose 50/37 °C columns; Section 3.3 Flask fermentation tests, paragraph 1; Table 5 caption and DSM 7239/37 °C row",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "The general growth-kinetics inoculum protocol starts with a colony from YPDA, an overnight preculture in YPD and washing at least twice with water before inoculating the appropriate medium at initial OD600 0.1. The microtiter method explicitly repeats that starting OD600. Section 2.6 refers to the previously described washed preculture for flasks. An absolute transferred inoculum volume is not supplied for the selected pair; 4 mL YPD in a 15 mL tube describes the preceding culture, not either retained production-scale volume.",
+          "locator": "Section 2.2 Inoculum preparation, sole paragraph; Section 2.4 Growth curves in microtiter plates, opening sentences; Section 2.6 Flask growth tests, opening sentences",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "The selected flask arm is DSM 7239 at 37 °C in 40 mL SSM with 50 g/L lactose. Section 2.6 uses 100 mL Erlenmeyer flasks and agitation at 200 rpm. The vessel designation and medium amount are separate volume roles: the paper does not call 40 mL a final broth amount or explicitly a working volume. Analytical sample amounts are separate, and no inoculum is added to manufacture an unreported culture volume.",
+          "locator": "Section 2.6 Flask growth tests, sole paragraph; Table 5 caption and DSM 7239/37 °C row",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "Table 5 assigns μmax 0.48 h−1 to DSM 7239 at 37 °C. Section 3.3 paragraph 5 describes its values as means of three independent experiments. This rate cell is unstarred and therefore has RSD < 10% according to the table footnote. Its numerical SD or confidence interval is not stated. Biomass at 24 h, lactose at 10 h and yield confidence intervals belong to different columns. Actual Figure 3E is the corresponding strain at 37 °C; its OD600, pH, lactose and ethanol trajectories do not independently give the retained μmax or a fixed sampling time for it.",
+          "locator": "Table 5, DSM 7239 block, 37 °C row, μmax (h−1) column, caption and footnotes; Section 3.3 Flask fermentation tests, paragraphs 2 and 5; actual Figure 3E and caption",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "The selected Methods and Table 1/Table 5 headers identify DSM 7239. Section 3.1 paragraph 9 prints DSM 7329 for a different, high-lactose result, and the Conclusion prints KDSM 7239. These source-label variants are not treated as newly verified accessions or additional cultures. The selected 50 g/L lactose rows remain assigned to their explicit DSM 7239 headers.",
+          "locator": "Section 2.1; Table 1 and Table 5 DSM 7239 blocks; Section 3.1 Microtiter plate growth assays, paragraph 9; Section 5 Conclusions, opening sentence",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "measurement_id": "dsm7239-microtiter-lactose50-37c-mumax",
+      "condition_id": "dsm7239-microtiter-lactose50-37c",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Maximum specific growth rate (μmax)",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "0.31",
+        "qualifier": "REPORTED",
+        "value": 0.31,
+        "unit": "h−1",
+        "basis": "Table 1 mean μmax for DSM 7239, Lactose 50, 37 °C, derived from exponential-phase OD600 growth. Table footnote: n = 3, RSD < 15%. Methods separately gives triplicate conditions and averages of at least two independent experiments; exact aggregation is unresolved. No numerical SD, fit uncertainty or composite uncertainty literal is reconstructed.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+            "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+            "claim": "Table 1 assigns μmax 0.31 h−1 to the DSM 7239 block, Lactose 50 row, 37 °C column. Its footnote defines means with n = 3 and RSD < 15%, without a cell-specific numerical uncertainty. The Methods separately describes triplicate conditions and averaging over at least two independent experiments; their aggregation is not reconstructed. Figure 1A identifies this strain/temperature/carbon-source cohort, while Figure 1B is maximum OD600, a distinct endpoint. Table 1 is the numerical authority.",
+            "locator": "Table 1, DSM 7239 block, Lactose 50 row, μmax (h−1), 37 °C column, full caption and footnote; Section 2.4, final two sentences; actual Figure 1A–B and caption",
+            "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+            "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+            "claim": "The retained endpoint is maximum specific growth rate μmax calculated during exponential growth. Section 2.7.1 determines the rate by linear regression of ln OD600 against time in hours. These are source calculations from actual cultures, not final optical density, gravimetric biomass concentration, ethanol production, lag duration or a simulated scale result. The source does not state the exact fitted interval or regression uncertainty for the selected table cells.",
+            "locator": "Section 2.4 Growth curves in microtiter plates, rate-calculation sentence; Section 2.7.1 Determination of cell biomass, final sentence",
+            "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+          }
+        ]
+      },
+      "sampling_context": "Exponential growth phase; exact regression bounds unspecified. Methods 15 h monitoring and Results 16 h final OD600 are preserved separately and do not fix a sampling time for μmax."
+    },
+    {
+      "measurement_id": "dsm7239-flask-lactose50-37c-mumax",
+      "condition_id": "dsm7239-flask-lactose50-37c",
+      "endpoint": "SPECIFIC_RATE",
+      "name": "Maximum specific growth rate (μmax)",
+      "evidence_level": "REPORTED_CALCULATION",
+      "quantity": {
+        "reported_value": "0.48",
+        "qualifier": "REPORTED",
+        "value": 0.48,
+        "unit": "h−1",
+        "basis": "Table 5 mean μmax for DSM 7239 at 37 °C on SSM with 50 g/L lactose, derived from exponential-phase OD600 growth. Section 3.3 gives three independent experiments; the unstarred cell falls under RSD < 10%. Rate-specific SD or confidence interval is not supplied. Yield uncertainty and biomass/other-product timing footnotes are not assigned to this column.",
+        "evidence": [
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+            "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+            "claim": "Table 5 assigns μmax 0.48 h−1 to DSM 7239 at 37 °C. Section 3.3 paragraph 5 describes its values as means of three independent experiments. This rate cell is unstarred and therefore has RSD < 10% according to the table footnote. Its numerical SD or confidence interval is not stated. Biomass at 24 h, lactose at 10 h and yield confidence intervals belong to different columns. Actual Figure 3E is the corresponding strain at 37 °C; its OD600, pH, lactose and ethanol trajectories do not independently give the retained μmax or a fixed sampling time for it.",
+            "locator": "Table 5, DSM 7239 block, 37 °C row, μmax (h−1) column, caption and footnotes; Section 3.3 Flask fermentation tests, paragraphs 2 and 5; actual Figure 3E and caption",
+            "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+          },
+          {
+            "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+            "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+            "claim": "The retained endpoint is maximum specific growth rate μmax calculated during exponential growth. Section 2.7.1 determines the rate by linear regression of ln OD600 against time in hours. These are source calculations from actual cultures, not final optical density, gravimetric biomass concentration, ethanol production, lag duration or a simulated scale result. The source does not state the exact fitted interval or regression uncertainty for the selected table cells.",
+            "locator": "Section 2.4 Growth curves in microtiter plates, rate-calculation sentence; Section 2.7.1 Determination of cell biomass, final sentence",
+            "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+          }
+        ]
+      },
+      "sampling_context": "Exponential growth phase; exact fitted interval unspecified. Table 5’s separate 10 h and 24 h concentration/yield columns are not μmax timepoints."
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "dsm7239-lactose50-37c-growth-rate-transfer",
+      "kind": "OBSERVED_TRANSFER",
+      "condition_ids": [
+        "dsm7239-microtiter-lactose50-37c",
+        "dsm7239-flask-lactose50-37c"
+      ],
+      "measurement_ids": [
+        "dsm7239-microtiter-lactose50-37c-mumax",
+        "dsm7239-flask-lactose50-37c-mumax"
+      ],
+      "endpoint": "SPECIFIC_RATE",
+      "comparability": "SOURCE_REPORTED_DIFFERENT",
+      "comparability_basis": "The paper explicitly compares the microtiter and flask SSM-50 g/L lactose cultures and describes higher flask μmax. The selected DSM 7239 cells at 37 °C report 0.31 and 0.48 h−1 using an exponential-phase OD600 rate definition. The same strain, medium target and temperature support this source-defined comparison, while well/flask geometry, film coverage, reported liquid-volume roles and agitation differ or are unspecified. Exact regression windows and replicate aggregation are unresolved. No pair-specific significance, equivalence, matched oxygen transfer or volume-only causal effect is established.",
+      "interpretation": "Retain the source-reported direction for this strain-specific rate pair. The microculture screen’s usefulness for anticipating temperature response is an interpretation of observations, not a simulation. No new difference, ratio, ethanol scale-transfer endpoint or causal mechanism is calculated.",
+      "evidence": [
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "Section 3.3 explicitly presents flask scale-up on SSM with 50 g/L lactose from the microtiter tests. The Discussion states that flask μmax values on this medium are higher than microtiter values, while microcultivation is useful for anticipating physiological temperature response. Tables 1 and 5 support the separate DSM 7239, 37 °C pair 0.31 and 0.48 h−1. The directional interpretation is source-reported; no pair-specific significance test, equivalence, new fold change or causal volume effect is inferred. Predictive usefulness of the screen does not turn either culture into a model.",
+          "locator": "Section 3.3 Flask fermentation tests, paragraph 1; Section 4 Discussion, paragraph 9 beginning Regarding flask fermentation on SSM-50 g/L lactose; Table 1 DSM 7239/Lactose 50/37 °C and Table 5 DSM 7239/37 °C rate cells",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "Table 1 assigns μmax 0.31 h−1 to the DSM 7239 block, Lactose 50 row, 37 °C column. Its footnote defines means with n = 3 and RSD < 15%, without a cell-specific numerical uncertainty. The Methods separately describes triplicate conditions and averaging over at least two independent experiments; their aggregation is not reconstructed. Figure 1A identifies this strain/temperature/carbon-source cohort, while Figure 1B is maximum OD600, a distinct endpoint. Table 1 is the numerical authority.",
+          "locator": "Table 1, DSM 7239 block, Lactose 50 row, μmax (h−1), 37 °C column, full caption and footnote; Section 2.4, final two sentences; actual Figure 1A–B and caption",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "Table 5 assigns μmax 0.48 h−1 to DSM 7239 at 37 °C. Section 3.3 paragraph 5 describes its values as means of three independent experiments. This rate cell is unstarred and therefore has RSD < 10% according to the table footnote. Its numerical SD or confidence interval is not stated. Biomass at 24 h, lactose at 10 h and yield confidence intervals belong to different columns. Actual Figure 3E is the corresponding strain at 37 °C; its OD600, pH, lactose and ethanol trajectories do not independently give the retained μmax or a fixed sampling time for it.",
+          "locator": "Table 5, DSM 7239 block, 37 °C row, μmax (h−1) column, caption and footnotes; Section 3.3 Flask fermentation tests, paragraphs 2 and 5; actual Figure 3E and caption",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "The retained endpoint is maximum specific growth rate μmax calculated during exponential growth. Section 2.7.1 determines the rate by linear regression of ln OD600 against time in hours. These are source calculations from actual cultures, not final optical density, gravimetric biomass concentration, ethanol production, lag duration or a simulated scale result. The source does not state the exact fitted interval or regression uncertainty for the selected table cells.",
+          "locator": "Section 2.4 Growth curves in microtiter plates, rate-calculation sentence; Section 2.7.1 Determination of cell biomass, final sentence",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "The selected cultures use semi-synthetic medium (SSM) with 50 g/L lactose at 37 °C. Section 2.3 gives the basal SSM as 5 g/L yeast extract, 0.7 g/L MgSO4, 1 g/L KH2PO4, 0.1 g/L K2HPO4 and 5 g/L (NH4)2SO4, with pH 5.5. The lactose stock is sterilized separately. This is the SSM cohort, not cheese whey permeate or later 130 g/L lactose medium. The formulation pH does not establish active pH control or matching pH trajectories.",
+          "locator": "Section 2.3 Preparation of culture media, sole paragraph; Table 1 DSM 7239/Lactose 50/37 °C columns; Section 3.3 Flask fermentation tests, paragraph 1; Table 5 caption and DSM 7239/37 °C row",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "Growth testing uses 350 μL explicitly identified as working volume in a sterile round-bottom 96-well microtiter plate covered with gas-permeable transparent film and monitored using a Sunrise absorbance reader. Section 2.4 states 15 h monitoring, triplicate conditions and averages of at least two independent experiments. It does not specify cultivation agitation or oxygen-transfer measurements. The shaking program in Section 2.5.2 belongs to a separate enzyme-reaction assay and is not assigned to this growth culture.",
+          "locator": "Section 2.4 Growth curves in microtiter plates, sole paragraph; Section 2.5.2 Kinetics of o-nitrophenyl-β-galactose hydrolysis, separate assay",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "The selected flask arm is DSM 7239 at 37 °C in 40 mL SSM with 50 g/L lactose. Section 2.6 uses 100 mL Erlenmeyer flasks and agitation at 200 rpm. The vessel designation and medium amount are separate volume roles: the paper does not call 40 mL a final broth amount or explicitly a working volume. Analytical sample amounts are separate, and no inoculum is added to manufacture an unreported culture volume.",
+          "locator": "Section 2.6 Flask growth tests, sole paragraph; Table 5 caption and DSM 7239/37 °C row",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        },
+        {
+          "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+          "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+          "claim": "Section 2.4 describes 15 h growth monitoring, whereas Section 3.1 paragraph 4 assigns final OD600 to 16 h. Neither observation duration is the fitted μmax interval. The low-sugar Methods literal 2 g/L differs from Table 1’s 20 g/L label; the selected 50 g/L lactose is consistently identified. General statistical methods and tests of other endpoints do not supply a significance test for this interscale growth-rate pair. The separate enzyme kinetics, 130 g/L lactose and actual whey cultures, other strains and temperatures, industrial simulation and techno-economic content are excluded.",
+          "locator": "Section 2.4; Section 3.1 Microtiter plate growth assays, paragraph 4; Table 1 caption; Section 2.8 Statistical methods; Sections 3.2–3.5 headings and cohort descriptions; Section 4 Discussion, paragraph 9",
+          "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+        }
+      ]
+    }
+  ],
+  "pisces_links": [],
+  "limitations": [
+    "Experimental identity is attributed to the article. The independently read DSMZ entry corroborates only the species label and DSM designation; no catalogue cultivation parameters, origin, alternative accession or taxonomy mapping is imported.",
+    "350 μL is explicit culture working volume. The 100 mL flask designation and 40 mL medium amount have distinct roles. Absolute inoculum, final broth and nominal plate-well capacities are not invented; seed and analytical volumes are excluded.",
+    "Both rates are author calculations from exponential-phase OD600 observations. No final OD, cell mass, lag duration, ethanol endpoint, model prediction or inferred fitted interval is substituted.",
+    "Microtiter Methods reports triplicate conditions and averages of at least two independent experiments; Table 1 labels means with n = 3. Their aggregation is unresolved. The flask table means are from three independent experiments. The rate cells supply RSD thresholds without numerical SDs.",
+    "Methods 15 h monitoring and Results 16 h final OD600 remain distinct from exponential-phase rate timing. Table 5’s biomass/yield/compound timepoint and confidence-interval footnotes concern other columns.",
+    "The excluded low-sugar concentration is 2 g/L in Methods and 20 g/L in Table 1. Both sources consistently identify 50 g/L lactose for the selected pair.",
+    "DSM 7239 is the explicit selected Methods/table label. The high-lactose prose has DSM 7329 and the Conclusion KDSM 7239. These variants are preserved as source-label limits and are not used to rename this cohort or invent synonym accessions.",
+    "The source reports higher flask μmax and the physiological usefulness of the microcultivation screen. It gives no rate-pair significance or equivalence result. General statistical procedures and findings for other endpoints do not establish such a result.",
+    "Flask agitation is 200 rpm; microtiter cultivation agitation and oxygen transfer are unreported. Film, geometry and unverified physical exposure prevent an inference that volume alone caused the difference. Formulation pH 5.5 is not a matched controlled pH trajectory.",
+    "Actual Figure 1 and Figure 3E were inspected for strain, temperature and endpoint membership. Tables 1 and 5 are the rate authorities. No heatmap intensity, plotted slope, uncertainty or timepoint is digitized.",
+    "Other strains, temperatures, sugars, lactose-rich media, actual whey cultures and enzyme assays remain outside the selected quantitative set. Industrial model and techno-economic statements are not evidence of an observed manufacturing-scale culture."
+  ],
+  "evidence": [
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+      "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+      "claim": "Section 2.1 identifies wild-type Kluyveromyces marxianus DSM 7239 as one of three strains obtained from DSMZ. This record retains DSM 7239 alone at 37 °C on SSM with 50 g/L lactose. The other strains are separate cultures, not replicates or synonyms of this strain. Experimental attribution comes from the paper.",
+      "locator": "Section 2.1 Strains and maintenance, sole paragraph; Table 1 and Table 5, DSM 7239 blocks",
+      "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+    },
+    {
+      "reference": "https://www.dsmz.de/collection/catalogue/details/culture/DSM-7239",
+      "title": "Official DSMZ catalogue, Kluyveromyces marxianus DSM 7239",
+      "claim": "The official DSMZ page independently gives Name: Kluyveromyces marxianus and DSM No.: 7239. This verifies the collection designation and species label only. The paper supplies the cultivation experiments; catalogue maintenance conditions, origin, other collection numbers and historical labels are not imported.",
+      "locator": "Official catalogue Name and DSM No. fields and copyright footer; directly read 13 December 2026",
+      "source_license": "© DSMZ, 2026, according to the page footer; no open licence established for this metadata, and the article licence is not applied to it"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+      "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+      "claim": "The selected cultures use semi-synthetic medium (SSM) with 50 g/L lactose at 37 °C. Section 2.3 gives the basal SSM as 5 g/L yeast extract, 0.7 g/L MgSO4, 1 g/L KH2PO4, 0.1 g/L K2HPO4 and 5 g/L (NH4)2SO4, with pH 5.5. The lactose stock is sterilized separately. This is the SSM cohort, not cheese whey permeate or later 130 g/L lactose medium. The formulation pH does not establish active pH control or matching pH trajectories.",
+      "locator": "Section 2.3 Preparation of culture media, sole paragraph; Table 1 DSM 7239/Lactose 50/37 °C columns; Section 3.3 Flask fermentation tests, paragraph 1; Table 5 caption and DSM 7239/37 °C row",
+      "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+      "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+      "claim": "The general growth-kinetics inoculum protocol starts with a colony from YPDA, an overnight preculture in YPD and washing at least twice with water before inoculating the appropriate medium at initial OD600 0.1. The microtiter method explicitly repeats that starting OD600. Section 2.6 refers to the previously described washed preculture for flasks. An absolute transferred inoculum volume is not supplied for the selected pair; 4 mL YPD in a 15 mL tube describes the preceding culture, not either retained production-scale volume.",
+      "locator": "Section 2.2 Inoculum preparation, sole paragraph; Section 2.4 Growth curves in microtiter plates, opening sentences; Section 2.6 Flask growth tests, opening sentences",
+      "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+      "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+      "claim": "Growth testing uses 350 μL explicitly identified as working volume in a sterile round-bottom 96-well microtiter plate covered with gas-permeable transparent film and monitored using a Sunrise absorbance reader. Section 2.4 states 15 h monitoring, triplicate conditions and averages of at least two independent experiments. It does not specify cultivation agitation or oxygen-transfer measurements. The shaking program in Section 2.5.2 belongs to a separate enzyme-reaction assay and is not assigned to this growth culture.",
+      "locator": "Section 2.4 Growth curves in microtiter plates, sole paragraph; Section 2.5.2 Kinetics of o-nitrophenyl-β-galactose hydrolysis, separate assay",
+      "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+      "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+      "claim": "The selected flask arm is DSM 7239 at 37 °C in 40 mL SSM with 50 g/L lactose. Section 2.6 uses 100 mL Erlenmeyer flasks and agitation at 200 rpm. The vessel designation and medium amount are separate volume roles: the paper does not call 40 mL a final broth amount or explicitly a working volume. Analytical sample amounts are separate, and no inoculum is added to manufacture an unreported culture volume.",
+      "locator": "Section 2.6 Flask growth tests, sole paragraph; Table 5 caption and DSM 7239/37 °C row",
+      "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+      "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+      "claim": "The retained endpoint is maximum specific growth rate μmax calculated during exponential growth. Section 2.7.1 determines the rate by linear regression of ln OD600 against time in hours. These are source calculations from actual cultures, not final optical density, gravimetric biomass concentration, ethanol production, lag duration or a simulated scale result. The source does not state the exact fitted interval or regression uncertainty for the selected table cells.",
+      "locator": "Section 2.4 Growth curves in microtiter plates, rate-calculation sentence; Section 2.7.1 Determination of cell biomass, final sentence",
+      "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+      "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+      "claim": "Table 1 assigns μmax 0.31 h−1 to the DSM 7239 block, Lactose 50 row, 37 °C column. Its footnote defines means with n = 3 and RSD < 15%, without a cell-specific numerical uncertainty. The Methods separately describes triplicate conditions and averaging over at least two independent experiments; their aggregation is not reconstructed. Figure 1A identifies this strain/temperature/carbon-source cohort, while Figure 1B is maximum OD600, a distinct endpoint. Table 1 is the numerical authority.",
+      "locator": "Table 1, DSM 7239 block, Lactose 50 row, μmax (h−1), 37 °C column, full caption and footnote; Section 2.4, final two sentences; actual Figure 1A–B and caption",
+      "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+      "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+      "claim": "Table 5 assigns μmax 0.48 h−1 to DSM 7239 at 37 °C. Section 3.3 paragraph 5 describes its values as means of three independent experiments. This rate cell is unstarred and therefore has RSD < 10% according to the table footnote. Its numerical SD or confidence interval is not stated. Biomass at 24 h, lactose at 10 h and yield confidence intervals belong to different columns. Actual Figure 3E is the corresponding strain at 37 °C; its OD600, pH, lactose and ethanol trajectories do not independently give the retained μmax or a fixed sampling time for it.",
+      "locator": "Table 5, DSM 7239 block, 37 °C row, μmax (h−1) column, caption and footnotes; Section 3.3 Flask fermentation tests, paragraphs 2 and 5; actual Figure 3E and caption",
+      "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+      "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+      "claim": "Section 3.3 explicitly presents flask scale-up on SSM with 50 g/L lactose from the microtiter tests. The Discussion states that flask μmax values on this medium are higher than microtiter values, while microcultivation is useful for anticipating physiological temperature response. Tables 1 and 5 support the separate DSM 7239, 37 °C pair 0.31 and 0.48 h−1. The directional interpretation is source-reported; no pair-specific significance test, equivalence, new fold change or causal volume effect is inferred. Predictive usefulness of the screen does not turn either culture into a model.",
+      "locator": "Section 3.3 Flask fermentation tests, paragraph 1; Section 4 Discussion, paragraph 9 beginning Regarding flask fermentation on SSM-50 g/L lactose; Table 1 DSM 7239/Lactose 50/37 °C and Table 5 DSM 7239/37 °C rate cells",
+      "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+      "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+      "claim": "Section 2.4 describes 15 h growth monitoring, whereas Section 3.1 paragraph 4 assigns final OD600 to 16 h. Neither observation duration is the fitted μmax interval. The low-sugar Methods literal 2 g/L differs from Table 1’s 20 g/L label; the selected 50 g/L lactose is consistently identified. General statistical methods and tests of other endpoints do not supply a significance test for this interscale growth-rate pair. The separate enzyme kinetics, 130 g/L lactose and actual whey cultures, other strains and temperatures, industrial simulation and techno-economic content are excluded.",
+      "locator": "Section 2.4; Section 3.1 Microtiter plate growth assays, paragraph 4; Table 1 caption; Section 2.8 Statistical methods; Sections 3.2–3.5 headings and cohort descriptions; Section 4 Discussion, paragraph 9",
+      "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+      "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+      "claim": "The selected Methods and Table 1/Table 5 headers identify DSM 7239. Section 3.1 paragraph 9 prints DSM 7329 for a different, high-lactose result, and the Conclusion prints KDSM 7239. These source-label variants are not treated as newly verified accessions or additional cultures. The selected 50 g/L lactose rows remain assigned to their explicit DSM 7239 headers.",
+      "locator": "Section 2.1; Table 1 and Table 5 DSM 7239 blocks; Section 3.1 Microtiter plate growth assays, paragraph 9; Section 5 Conclusions, opening sentence",
+      "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+    },
+    {
+      "reference": "https://doi.org/10.3389/fmicb.2025.1663736",
+      "title": "De Micco et al. (2025). Physiological characterization of Kluyveromyces marxianus strains for the development of a microbial platform to obtain bioethanol from cheese whey permeate",
+      "claim": "The article-specific JATS permissions identify copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano and link the Creative Commons Attribution licence to version 4.0. This applies to the inspected article evidence; no third-party licence exception is identified in the inspected Figures 1 and 3 captions.",
+      "locator": "JATS article-meta/permissions and licence href http://creativecommons.org/licenses/by/4.0/; Figure 1 and Figure 3 captions",
+      "source_license": "CC BY 4.0; article-specific JATS permissions, copyright 2025 De Micco, Radice, Di Fidio, Agrimi and Pisano"
+    }
+  ],
+  "research_gaps": [
+    {
+      "scope": "volumes",
+      "reason": "Final culture amounts, absolute inoculum and nominal microplate-well capacity are not provided for the selected pair; the reported working and initial-medium roles are kept separate."
+    },
+    {
+      "scope": "measurement_basis",
+      "reason": "Exact exponential-fit bounds and fit uncertainty are not supplied. The microtiter table n = 3 and Methods independent-experiment averaging statements do not establish one reconstructable aggregation. Only RSD thresholds are given for the selected rates."
+    },
+    {
+      "scope": "comparability",
+      "reason": "The explicit source comparison lacks a pair-specific significance/equivalence test and matched oxygen-transfer or physical-exposure evidence. Source direction is retained without a volume-only mechanism."
+    },
+    {
+      "scope": "pisces",
+      "reason": "No verified context-only PISCES resource mapping is established for this strain-specific cohort."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-13T14:59:36Z",
+      "curator": "codex-discover-bacterial",
+      "action": "CREATE",
+      "summary": "Curate DSM7239 lactose growth-rate scale transfer",
+      "history_file": "history/records/kluyveromyces-marxianus-dsm7239-ssm-growth-rate-scale-transfer/2026-12-13T145936Z-codex-discover-bacterial-ae73b8.yaml"
+    }
+  ]
+}

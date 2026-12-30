@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/chlamydomonas-reinhardtii-cc1690-schoepp2013-biomass-productivity-scale-context.yaml",
+    "slug": "chlamydomonas-reinhardtii-cc1690-schoepp2013-biomass-productivity-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T233323Z-codex-scaleup-lead-3dec12",
+    "timestamp": "2026-12-29T23:33:23Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore prose spacing and distinguish access notes from licences",
+      "details": "Address issue #98 by restoring missing spaces in 52 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged. Address #92 by omitting 97 unverified source_license fields and retaining access context in limitations."
+    }
+  ]
+}

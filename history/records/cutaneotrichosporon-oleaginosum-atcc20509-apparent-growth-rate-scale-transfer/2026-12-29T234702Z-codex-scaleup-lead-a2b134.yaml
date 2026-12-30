@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/cutaneotrichosporon-oleaginosum-atcc20509-apparent-growth-rate-scale-transfer.yaml",
+    "slug": "cutaneotrichosporon-oleaginosum-atcc20509-apparent-growth-rate-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-29T234702Z-codex-scaleup-lead-a2b134",
+    "timestamp": "2026-12-29T23:47:02Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 321 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}

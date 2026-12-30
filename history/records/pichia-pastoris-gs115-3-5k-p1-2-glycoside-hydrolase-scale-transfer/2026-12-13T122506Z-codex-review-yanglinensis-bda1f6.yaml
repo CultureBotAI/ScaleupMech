@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/pichia-pastoris-gs115-3-5k-p1-2-glycoside-hydrolase-scale-transfer.yaml",
+    "slug": "pichia-pastoris-gs115-3-5k-p1-2-glycoside-hydrolase-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T122506Z-codex-review-yanglinensis-bda1f6",
+    "timestamp": "2026-12-13T12:25:06Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-review-yanglinensis",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate GS115-3.5K-P1-2 glycoside-hydrolase activity scale transfer",
+      "details": "Preserve the exact source producer, six scaled-unit activity literals, unequal induction timepoints, separate initial and harvested volume roles, assay replication and source ambiguity. Exclude derived protein mass and earlier biocatalysis controls."
+    }
+  ]
+}

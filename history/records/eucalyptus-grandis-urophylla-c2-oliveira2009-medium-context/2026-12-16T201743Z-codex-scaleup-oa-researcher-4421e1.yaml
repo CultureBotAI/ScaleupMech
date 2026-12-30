@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/eucalyptus-grandis-urophylla-c2-oliveira2009-medium-context.yaml",
+    "slug": "eucalyptus-grandis-urophylla-c2-oliveira2009-medium-context"
+  },
+  "session": {
+    "id": "2026-12-16T201743Z-codex-scaleup-oa-researcher-4421e1",
+    "timestamp": "2026-12-16T20:17:43Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-oa-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Oliveira2009 Eucalyptus hybrid clone C2 cultivation context",
+      "details": "Retain the source-labelled Eucalyptus grandis x E. urophylla clone C2 only within its reported medium-comparison scope: four contexts, three measurements and one context-only comparison. Preserve missing clone identifier mapping, exact formulation and outcome literals, setup volumes and study limitations. Do not extend C1-only experiments or an isolated scale effect to C2."
+    }
+  ]
+}

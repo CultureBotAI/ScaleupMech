@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/lactobacillus-plantarum-atcc8014-bbp-scale-context.yaml",
+    "slug": "lactobacillus-plantarum-atcc8014-bbp-scale-context"
+  },
+  "session": {
+    "id": "2026-12-13T091420Z-codex-researcher-69c175",
+    "timestamp": "2026-12-13T09:14:20Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Preserve visible ATCC8014 error bars and their undefined statistic",
+      "details": "Resolve issue17 by distinguishing visible Figure2 error bars from absent numerical uncertainty in the prose maximum; retain exact values, source timing and model parameters without digitizing intervals."
+    }
+  ]
+}

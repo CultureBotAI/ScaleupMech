@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/chlorella-vulgaris-mt01-heterotrophic-scale-transfer.yaml",
+    "slug": "chlorella-vulgaris-mt01-heterotrophic-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-13T112533Z-codex-researcher-caaba8",
+    "timestamp": "2026-12-13T11:25:33Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Classify MT01 dry biomass endpoints for corpus retrieval",
+      "details": "Issue 26: change only dw-5l and dw-200l endpoint categories to BIOMASS. Preserve all source quantities, timing, assay limitations and comparison scope; retain earlier reviews unchanged."
+    }
+  ]
+}

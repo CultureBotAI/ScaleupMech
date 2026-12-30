@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/starmerella-bombicola-disva66-canonico2021-ethanol-scale-context.yaml",
+    "slug": "starmerella-bombicola-disva66-canonico2021-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T235118Z-codex-scaleup-lead-9c3598",
+    "timestamp": "2026-12-29T23:51:18Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 40 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}

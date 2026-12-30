@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/oenococcus-oeni-2pw22-franques2018-cohort-winery-scale-context.yaml",
+    "slug": "oenococcus-oeni-2pw22-franques2018-cohort-winery-scale-context"
+  },
+  "session": {
+    "id": "2026-12-27T163633Z-gpt-rosalind-codex-root-ec799c",
+    "timestamp": "2026-12-27T16:36:33Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "gpt-rosalind-codex-root",
+        "model": "gpt-rosalind",
+        "agent_tool": "codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct Franques2018 2pw22 source scope for issues106 and108",
+      "details": "Address issues106 and108: mark the final Carignan malate concentration contrast unestablished, preserve relative completion timing, remove unsupported CH11 control fill amounts and add explicit volume gaps, and omit PDF-only rights from every HTML Table3 citation. Preserve all source measurements, Table4 samples, Figure2 strain scope and prior history. Confirmed source findings: 20261227T163100Z-franques2018-issues106-108-original-independent."
+    }
+  ]
+}
