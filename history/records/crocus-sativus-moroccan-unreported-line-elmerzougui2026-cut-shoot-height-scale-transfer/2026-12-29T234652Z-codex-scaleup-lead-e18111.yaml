@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/crocus-sativus-moroccan-unreported-line-elmerzougui2026-cut-shoot-height-scale-transfer.yaml",
+    "slug": "crocus-sativus-moroccan-unreported-line-elmerzougui2026-cut-shoot-height-scale-transfer"
+  },
+  "session": {
+    "id": "2026-12-29T234652Z-codex-scaleup-lead-e18111",
+    "timestamp": "2026-12-29T23:46:52Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 47 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}

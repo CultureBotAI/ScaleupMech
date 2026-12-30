@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-cli1057-postigo2022-ethanol-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-cli1057-postigo2022-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T235040Z-codex-scaleup-lead-4b353d",
+    "timestamp": "2026-12-29T23:50:40Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 301 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}

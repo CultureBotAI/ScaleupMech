@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/elaeis-hybrid-b35-1733-gomes2026-biochemical-stage-scale-context.yaml",
+    "slug": "elaeis-hybrid-b35-1733-gomes2026-biochemical-stage-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T234721Z-codex-scaleup-lead-28fde8",
+    "timestamp": "2026-12-29T23:47:21Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 201 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}

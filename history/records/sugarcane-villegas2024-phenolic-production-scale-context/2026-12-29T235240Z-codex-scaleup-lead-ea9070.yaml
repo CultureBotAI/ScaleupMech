@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/sugarcane-villegas2024-phenolic-production-scale-context.yaml",
+    "slug": "sugarcane-villegas2024-phenolic-production-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T235240Z-codex-scaleup-lead-ea9070",
+    "timestamp": "2026-12-29T23:52:40Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 597 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}

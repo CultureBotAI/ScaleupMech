@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/juglans-neotropica-rocano2017-shoot-number-scale-context.yaml",
+    "slug": "juglans-neotropica-rocano2017-shoot-number-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T234813Z-codex-scaleup-lead-c0e557",
+    "timestamp": "2026-12-29T23:48:13Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 184 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/arracacia-xanthorrhiza-amarela-senador-amaral-marques2026-culture-system-context.yaml",
+    "slug": "arracacia-xanthorrhiza-amarela-senador-amaral-marques2026-culture-system-context"
+  },
+  "session": {
+    "id": "2026-12-29T234430Z-codex-scaleup-lead-b1001b",
+    "timestamp": "2026-12-29T23:44:30Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 223 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}

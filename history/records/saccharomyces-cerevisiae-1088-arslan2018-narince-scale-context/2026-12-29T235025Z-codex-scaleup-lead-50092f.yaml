@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-1088-arslan2018-narince-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-1088-arslan2018-narince-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T235025Z-codex-scaleup-lead-50092f",
+    "timestamp": "2026-12-29T23:50:25Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 3 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}

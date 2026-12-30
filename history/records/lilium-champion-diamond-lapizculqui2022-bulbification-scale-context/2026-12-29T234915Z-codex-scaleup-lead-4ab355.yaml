@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/lilium-champion-diamond-lapizculqui2022-bulbification-scale-context.yaml",
+    "slug": "lilium-champion-diamond-lapizculqui2022-bulbification-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T234915Z-codex-scaleup-lead-4ab355",
+    "timestamp": "2026-12-29T23:49:15Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 113 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}

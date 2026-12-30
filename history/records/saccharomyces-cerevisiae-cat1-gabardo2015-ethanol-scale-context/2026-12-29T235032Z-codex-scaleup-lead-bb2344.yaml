@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/saccharomyces-cerevisiae-cat1-gabardo2015-ethanol-scale-context.yaml",
+    "slug": "saccharomyces-cerevisiae-cat1-gabardo2015-ethanol-scale-context"
+  },
+  "session": {
+    "id": "2026-12-29T235032Z-codex-scaleup-lead-bb2344",
+    "timestamp": "2026-12-29T23:50:32Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-lead",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore word boundaries in curator prose",
+      "details": "Address issue #98 by restoring missing spaces in 155 prose fields. Keep identifiers, reported values, units, locators, source labels and existing history unchanged."
+    }
+  ]
+}
