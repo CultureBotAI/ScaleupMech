@@ -1,6 +1,6 @@
 # ScaleupMech agent instructions
 
-Read the README and `just --list`. ScaleupMech owns organism/strain cultivation-scale evidence, not process flowsheets or techno-economic models. Keep the repository private until the user explicitly decides otherwise.
+Read the README and `just --list`. ScaleupMech owns organism/strain cultivation-scale evidence, not process flowsheets or techno-economic models. The repository is public by the user's decision of 2026-12-26 (issue #8). Only the user changes its visibility.
 
 - Verify current files and remote revisions before reporting facts or status. Absence searches must include ignored files (`rg --no-ignore --hidden`).
 - Work only in clones/worktrees under `~/agent-work/ScaleupMech/`. Retain source caches, helper scripts, review batches and handoffs there, never `/tmp`, `/private/tmp` or `$TMPDIR`. Disposable test fixtures are the exception. Push authorized commits the same day and verify exact remote heads; do not force-push.
