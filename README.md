@@ -24,7 +24,7 @@ just check-vendored
 
 Records live at `data/scale_transfers/<slug>.yaml`, with schema `src/scaleupmech/schema/scaleupmech.yaml`. Numeric fields must be finite; volumes must be positive. Quantity literals, units and bases are retained as reported, without new unit conversions, ratios or inferred missing results. These structural checks do not establish scientific truth.
 
-Check the draft’s prose for missing spaces before running the history helper. The preview and repository validator flag likely punctuation joins and a limited set of fused words. The diagnostic identifies the record, field path and passage. Read that passage against the source before editing. Keep printed labels, values, units and source locations verbatim. Run the preview again after correcting the draft. The check can miss joins, particularly around numbers, so review the full prose as well.
+Check the draft’s prose for missing spaces before running the history helper. The preview and repository validator flag likely punctuation joins, a limited set of fused words, and joins between numerals and the curator words printed, approximately, chapter, cycle, temperature and roughly. The diagnostic identifies the record, field path and passage. Read that passage against the source before editing. Keep printed labels, values, units and source locations verbatim. The numeral rule excludes names and complete embedded JSON metadata, while still checking surrounding prose; these excluded fields need separate review. Run the preview again after correcting the draft. This limited vocabulary can miss other joins, so review the full prose as well.
 
 Prepare a complete draft outside the record inventory and author its canonical history through:
 

@@ -854,7 +854,9 @@ def test_pisces_identity_rejects_terminal_newlines(record, fields):
 @pytest.mark.parametrize(
     "joined",
     ["shoots,height", "before;after", "endpoints.Detailed", "sourcecalculations",
-     "andwashed", "andcarbohydrate", "twofermentationtrials", "Initialmedium", "andacclimatization"],
+     "andwashed", "andcarbohydrate", "twofermentationtrials", "Initialmedium", "andacclimatization",
+     "printed49", "Printed24509", "approximately20days", "Chapter2", "cycle4",
+     "Temperature25±1°C", "roughly83%"],
 )
 def test_joined_curator_prose_reports_record_and_nested_path(record, joined):
     claim = record["measurements"][0]["quantity"]["evidence"][0]
@@ -883,10 +885,50 @@ def test_prose_preserves_source_notation_and_nonprose_fields(record):
         validate_record(record)
 
 
+def test_number_join_check_preserves_labels_and_embedded_metadata(record):
+    record["conditions"][0]["name"] = "Gas exchange: approximately1cm² taped opening"
+    record["evidence"][0].update(title="Chapter2", locator="printed49")
+    record["measurements"][0]["quantity"].update(reported_value="printed49", unit="cycle4")
+    metadata = json.dumps({"literals": ["approximately23PU"], "conditions": "temperature16/22/28°C"})
+    record["limitations"] = [
+        "Printed 49; approximately 20days; Chapter 2; cycle 4; Temperature 25±1°C; roughly 83%.",
+        "Metadata: " + metadata + " End of curator note.",
+        'Metadata: ["printed49", {"literal": "Chapter2"}] followed by {"label": "cycle4"}.',
+        "https://example.org/printed49 stays a URL.",
+    ]
+    before = deepcopy(record)
+    validate_record(record)
+    assert record == before
+    # Excluding labels from the new rule must not disable their earlier checks.
+    record["conditions"][0]["name"] = "Curator,comment"
+    with pytest.raises(ValueError, match="/conditions/0/name: possible missing space"):
+        validate_record(record)
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        'printed49 before {"label": "cycle4"}',
+        '{"label": "cycle4"} then approximately20days',
+        '{"url":"https://example.org/"}printed49',
+        '["https://example.org/"]approximately20days',
+        '{"label": "printed49"',  # An incomplete object is not verified metadata.
+        'Literal [printed49] is not JSON metadata.',
+    ],
+)
+def test_number_join_checks_prose_around_metadata(record, text):
+    record["limitations"] = [text]
+    before = deepcopy(record)
+    with pytest.raises(ValueError, match="/limitations/0: possible missing space"):
+        validate_record(record)
+    assert record == before
+
+
 @pytest.mark.parametrize("apply", [False, True])
-def test_history_refuses_joined_prose_before_staging(repo, record, apply):
+@pytest.mark.parametrize("joined", ["Synthetic,medium", "Printed24509 source page"])
+def test_history_refuses_joined_prose_before_staging(repo, record, apply, joined):
     record.pop("curation_history")
-    record["conditions"][0]["medium"]["summary"] = "Synthetic,medium"
+    record["conditions"][0]["medium"]["summary"] = joined
     source = repo / "input.yaml"
     source.write_text(json.dumps(record))
     args = Namespace(
@@ -900,7 +942,8 @@ def test_history_refuses_joined_prose_before_staging(repo, record, apply):
     assert not list((repo / "history").rglob("*.yaml"))
 
 
-def test_joined_prose_in_an_existing_record_can_be_repaired(repo, record):
+@pytest.mark.parametrize("joined", ["Synthetic,example", "Printed24509 source page"])
+def test_joined_prose_in_an_existing_record_can_be_repaired(repo, record, joined):
     record.pop("curation_history")
     source = repo / "input.yaml"
     source.write_text(json.dumps(record))
@@ -913,7 +956,7 @@ def test_joined_prose_in_an_existing_record_can_be_repaired(repo, record):
     target = repo / args.record
     original = load(target.read_text())
     old = deepcopy(original)
-    old["description"] = "Synthetic,example"
+    old["description"] = joined
     target.write_text(json.dumps(old))
     with pytest.raises(ValueError, match="/description: possible missing space"):
         validate_repository(repo)

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 
 _PROSE_FIELDS = {
@@ -28,6 +29,28 @@ _JOIN = re.compile(
     r"medium|biomass|results?|yields?|growth|assays?|treatments?|control|trials?))\b",
 )
 
+# Curator words found joined to page numbers, quantities and chapter/cycle
+# numbers in issues 98 and 184. Do not generalize to arbitrary scientific names.
+_NUMBER_JOIN = re.compile(
+    r"\b(?i:printed|approximately|chapter|cycle|temperature|roughly)(?=[0-9])"
+)
+
+
+def _mask_embedded_metadata(text: str) -> str:
+    """Mask complete JSON objects/arrays, retaining offsets and surrounding prose."""
+    decoder = json.JSONDecoder()
+    result = list(text)
+    end = 0
+    for start in re.finditer(r"[\[{]", text):
+        if start.start() < end:
+            continue
+        try:
+            _, end = decoder.raw_decode(text, start.start())
+        except json.JSONDecodeError:
+            continue
+        result[start.start():end] = " " * (end - start.start())
+    return "".join(result)
+
 
 def _prose(value, path="", field=""):
     if isinstance(value, dict):
@@ -46,6 +69,13 @@ def validate_prose(record: dict) -> None:
     for path, text in _prose(record):
         masked = _LITERAL.sub(lambda match: " " * len(match[0]), text)
         match = _JOIN.search(masked)
+        # Names can be compact labels. Embedded metadata and source literals
+        # need their own review; this added rule applies to the surrounding prose.
+        # Keep the existing punctuation/word checks unchanged, including names.
+        if match is None and not path.endswith("/name") and _NUMBER_JOIN.search(text):
+            prose = _mask_embedded_metadata(text)
+            prose = _LITERAL.sub(lambda item: " " * len(item[0]), prose)
+            match = _NUMBER_JOIN.search(prose)
         if match:
             sample = text[max(0, match.start() - 20) : match.end() + 20]
             raise ValueError(
