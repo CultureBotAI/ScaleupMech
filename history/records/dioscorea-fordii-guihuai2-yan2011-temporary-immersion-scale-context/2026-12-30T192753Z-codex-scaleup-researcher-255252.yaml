@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/dioscorea-fordii-guihuai2-yan2011-temporary-immersion-scale-context.yaml",
+    "slug": "dioscorea-fordii-guihuai2-yan2011-temporary-immersion-scale-context"
+  },
+  "session": {
+    "id": "2026-12-30T192753Z-codex-scaleup-researcher-255252",
+    "timestamp": "2026-12-30T19:27:53Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore spaces between curator words and numerals (issue 184).",
+      "details": "Insert 3 missing spaces in the issue 184 prose scope after source-context review. Preserve all printed labels, quoted wording, numeric strings, units, structured locators and prior history. This is a local-only editorial correction; no new record or measurement."
+    }
+  ]
+}

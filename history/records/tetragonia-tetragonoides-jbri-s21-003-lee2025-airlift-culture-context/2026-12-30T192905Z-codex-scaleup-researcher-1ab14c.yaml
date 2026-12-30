@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/scale_transfers/tetragonia-tetragonoides-jbri-s21-003-lee2025-airlift-culture-context.yaml",
+    "slug": "tetragonia-tetragonoides-jbri-s21-003-lee2025-airlift-culture-context"
+  },
+  "session": {
+    "id": "2026-12-30T192905Z-codex-scaleup-researcher-1ab14c",
+    "timestamp": "2026-12-30T19:29:05Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-scaleup-researcher",
+        "model": "GPT-Rosalind",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restore spaces between curator words and numerals (issue 184).",
+      "details": "Insert 4 missing spaces in the issue 184 prose scope after source-context review. Preserve all printed labels, quoted wording, numeric strings, units, structured locators and prior history. This is a local-only editorial correction; no new record or measurement."
+    }
+  ]
+}
