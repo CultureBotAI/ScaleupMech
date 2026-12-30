@@ -1,9 +1,11 @@
 """Scale-transfer semantics and safe native authoring; all scientific fixtures are synthetic."""
 
+import json
 import subprocess
 from argparse import Namespace
 from copy import deepcopy
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
+from unittest.mock import patch
 
 import pytest
 from kg_microbe_history.scaffold import build_record
@@ -471,9 +473,32 @@ def repo(tmp_path):
     return root
 
 
-def test_history_writer_dry_run_apply_and_append_only(repo, record):
-    import json
+def test_pages_record_links_use_posix_paths(repo, record):
+    relative = PureWindowsPath("data/scale_transfers/fixture.yaml")
+    repo.joinpath(*relative.parts).write_text(json.dumps(record), encoding="utf-8")
+    with (
+        patch("scaleupmech.pages.validate_repository", return_value=1),
+        patch.object(Path, "relative_to", return_value=relative),
+    ):
+        (row,) = catalogue(repo, "a" * 40)["records"]
+    assert row["url"].endswith("/data/scale_transfers/fixture.yaml")
 
+
+def test_pages_rejects_unvalidated_nested_record(repo):
+    nested = repo / "data/scale_transfers/nested"
+    nested.mkdir()
+    (nested / "fixture.yaml").write_text("{}", encoding="utf-8")
+    with pytest.raises(ValueError, match="validated 0.*found 1"):
+        catalogue(repo, "a" * 40)
+
+
+def test_pages_rejects_missing_validated_record(repo):
+    with patch("scaleupmech.pages.validate_repository", return_value=1):
+        with pytest.raises(ValueError, match="validated 1.*found 0"):
+            catalogue(repo, "a" * 40)
+
+
+def test_history_writer_dry_run_apply_and_append_only(repo, record):
     record.pop("curation_history")
     source = repo / "input.yaml"
     source.write_text(json.dumps(record))
@@ -521,8 +546,6 @@ def test_history_writer_dry_run_apply_and_append_only(repo, record):
 
 
 def test_history_writer_invalid_input_changes_nothing(repo, record):
-    import json
-
     record.pop("curation_history")
     record["evidence"] = []
     source = repo / "input.yaml"
