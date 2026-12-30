@@ -2,6 +2,7 @@
 
 import json
 import subprocess
+import sys
 from argparse import Namespace
 from copy import deepcopy
 from pathlib import Path, PureWindowsPath
@@ -498,11 +499,17 @@ def test_pages_rejects_missing_validated_record(repo):
             catalogue(repo, "a" * 40)
 
 
-def test_history_writer_dry_run_apply_and_append_only(repo, record):
+@pytest.mark.parametrize("revision", ["", "main", "a" * 39, "a" * 41, "g" * 40, "a" * 40 + "/x"])
+def test_pages_rejects_invalid_revision(tmp_path, revision):
+    with pytest.raises(ValueError, match="full source commit"):
+        catalogue(tmp_path, revision)
+
+
+def create_args(repo, record):
     record.pop("curation_history")
     source = repo / "input.yaml"
-    source.write_text(json.dumps(record))
-    args = Namespace(
+    source.write_text(json.dumps(record), encoding="utf-8")
+    return Namespace(
         record="data/scale_transfers/fixture.yaml",
         input=str(source),
         actor="fixture",
@@ -514,6 +521,27 @@ def test_history_writer_dry_run_apply_and_append_only(repo, record):
         agent_tool=None,
         apply=False,
     )
+
+
+def test_pages_command(repo, record):
+    record["name"] = "Synthetic café"
+    args = create_args(repo, record)
+    args.apply = True
+    new_history(repo, args)
+    output = repo / "tree-records.json"
+    revision = "b" * 40
+    subprocess.run(
+        [sys.executable, "-m", "scaleupmech.pages", revision, output.name],
+        cwd=repo, check=True,
+    )
+    text = output.read_text(encoding="utf-8")
+    assert record["name"] in text
+    assert json.loads(text) == catalogue(repo, revision)
+
+
+def test_history_writer_dry_run_apply_and_append_only(repo, record):
+    args = create_args(repo, record)
+    source = Path(args.input)
     result = new_history(repo, args)
     revision = "a" * 40
     assert catalogue(repo, revision)["records"] == []
