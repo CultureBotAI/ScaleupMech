@@ -474,14 +474,24 @@ def repo(tmp_path):
     return root
 
 
-def test_pages_record_links_use_posix_paths(repo, record):
-    relative = PureWindowsPath("data/scale_transfers/fixture.yaml")
-    repo.joinpath(*relative.parts).write_text(json.dumps(record), encoding="utf-8")
-    with (
-        patch("scaleupmech.pages.validate_repository", return_value=1),
-        patch.object(Path, "relative_to", return_value=relative),
-    ):
-        (row,) = catalogue(repo, "a" * 40)["records"]
+@pytest.mark.parametrize("windows_roots", [("data", "history"), ("history",)])
+def test_pages_record_links_use_posix_paths(repo, record, windows_roots):
+    args = create_args(repo, record)
+    args.apply = True
+    new_history(repo, args)
+    revision = "a" * 40
+    expected = catalogue(repo, revision)
+    relative_to = Path.relative_to
+
+    def windows_relative_to(path, *args, **kwargs):
+        relative = relative_to(path, *args, **kwargs)
+        if args == (repo,) and relative.suffix == ".yaml" and relative.parts[0] in windows_roots:
+            return PureWindowsPath(relative)
+        return relative
+
+    with patch.object(Path, "relative_to", windows_relative_to):
+        assert catalogue(repo, revision) == expected
+    (row,) = expected["records"]
     assert row["url"].endswith("/data/scale_transfers/fixture.yaml")
 
 

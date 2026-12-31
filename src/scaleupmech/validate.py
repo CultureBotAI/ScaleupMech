@@ -322,8 +322,8 @@ def validate_repository(root: Path) -> int:
         if path.stem != record["id"].split(":", 1)[1]:
             raise ValueError("record filename must match its identifier slug")
         ids.add(record["id"])
-        referenced |= validate_history_links(root, record, str(path.relative_to(root)))
-    sidecars = {str(path.relative_to(root)) for path in (root / "history").rglob("*.yaml")}
+        referenced |= validate_history_links(root, record, path.relative_to(root).as_posix())
+    sidecars = {path.relative_to(root).as_posix() for path in (root / "history").rglob("*.yaml")}
     if sidecars != referenced:
         raise ValueError(
             f"unreferenced or missing history sidecars: {sorted(sidecars ^ referenced)}"
