@@ -11,7 +11,7 @@ from unittest.mock import patch
 import pytest
 from kg_microbe_history.scaffold import build_record
 
-from scaleupmech.cli import new_history
+from scaleupmech.cli import new_history, repository_root
 from scaleupmech.pages import catalogue
 from scaleupmech.validate import (
     load,
@@ -555,6 +555,70 @@ def create_args(repo, record):
         agent_tool=None,
         apply=False,
     )
+
+
+@pytest.fixture
+def latin1_reads(repo, monkeypatch):
+    """Give implicit fixture reads a Latin-1 default even on UTF-8-only runners."""
+    read_text = Path.read_text
+
+    def read(path, encoding=None, **kwargs):
+        if encoding is None and path.is_relative_to(repo):
+            encoding = "latin-1"
+        return read_text(path, encoding=encoding, **kwargs)
+
+    monkeypatch.setattr(Path, "read_text", read)
+
+
+@pytest.mark.parametrize("matching", [True, False], ids=["equal", "unequal"])
+def test_pages_history_summary_with_latin1_default(repo, record, latin1_reads, matching):
+    args = create_args(repo, record)
+    args.summary = "Café"
+    args.apply = True
+    new_history(repo, args)
+    source = repo / args.record
+    saved = json.loads(source.read_bytes())
+    event = saved["curation_history"][0]
+    sidecar = json.loads((repo / event["history_file"]).read_bytes())
+    assert event["summary"] == sidecar["events"][0]["summary"] == args.summary
+    if matching:
+        assert len(catalogue(repo, "a" * 40)["records"]) == 1
+    else:
+        event["summary"] = args.summary.encode("utf-8").decode("latin-1")
+        source.write_text(json.dumps(saved, ensure_ascii=False), encoding="utf-8")
+        with pytest.raises(ValueError, match="inline event differs from canonical history event"):
+            catalogue(repo, "a" * 40)
+
+
+def test_history_writer_preserves_utf8_with_latin1_default(repo, record, latin1_reads):
+    record["name"] = "Café"
+    args = create_args(repo, record)
+    args.summary = "Création"
+    args.apply = True
+    Path(args.input).write_text(json.dumps(record, ensure_ascii=False), encoding="utf-8")
+    new_history(repo, args)
+    source = repo / args.record
+    assert json.loads(source.read_bytes())["name"] == record["name"]
+    args.action = "EDIT"
+    args.summary = "Révision"
+    Path(args.input).write_bytes(source.read_bytes())
+    new_history(repo, args)
+    events = json.loads(source.read_bytes())["curation_history"]
+    assert [event["summary"] for event in events] == ["Création", "Révision"]
+
+
+def test_git_repository_path_with_latin1_default(repo, monkeypatch):
+    root = repo.rename(repo.with_name("café"))
+    monkeypatch.chdir(root)
+    run = subprocess.run
+
+    def latin1_run(*args, **kwargs):
+        if kwargs.get("text"):
+            kwargs.setdefault("encoding", "latin-1")
+        return run(*args, **kwargs)
+
+    monkeypatch.setattr(subprocess, "run", latin1_run)
+    assert repository_root() == root.resolve()
 
 
 def test_pages_command(repo, record):

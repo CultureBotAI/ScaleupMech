@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -26,11 +27,13 @@ from .validate import (
 )
 
 
+def _git_path(*args: str) -> Path:
+    result = subprocess.run(["git", *args], check=True, capture_output=True)
+    return Path(os.fsdecode(result.stdout.rstrip(b"\r\n")))
+
+
 def repository_root() -> Path:
-    result = subprocess.run(
-        ["git", "rev-parse", "--show-toplevel"], check=True, capture_output=True, text=True
-    )
-    return Path(result.stdout.strip()).resolve()
+    return _git_path("rev-parse", "--show-toplevel").resolve()
 
 
 def new_history(root: Path, args) -> dict:
@@ -45,20 +48,15 @@ def new_history(root: Path, args) -> dict:
     settings = RepositorySettings.from_environment(environ={"SCALEUPMECH_ROOT": str(root)})
     settings.get_target("scaleupmech").open()
     # One native lock across worktrees of this Git repository.
-    common = subprocess.run(
-        ["git", "-C", str(root), "rev-parse", "--git-common-dir"],
-        check=True,
-        capture_output=True,
-        text=True,
-    ).stdout.strip()
+    common = _git_path("-C", str(root), "rev-parse", "--git-common-dir")
     lock_root = (root / common).resolve() / "scaleupmech-locks"
     with LockManager({"locks_dir": str(lock_root)}).lock("scaleupmech", "new-history"):
         validate_inventory_roots(root)
         validate_path_components(root, str(target_path))
-        record = load(Path(args.input).read_text())
+        record = load(Path(args.input).read_text(encoding="utf-8"))
         if record.get("id") != f"ScaleupMech:{target_path.stem}":
             raise ValueError("record ID must match target filename")
-        old = load(target.read_text()) if target.exists() else None
+        old = load(target.read_text(encoding="utf-8")) if target.exists() else None
         if old is not None:
             validate_record(old)
             validate_history_links(root, old, str(target_path))

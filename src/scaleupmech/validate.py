@@ -287,7 +287,7 @@ def validate_history_links(root: Path, record: dict, record_path: str, proposed=
         source = root / relative
         sidecar = proposed.get(relative)
         if sidecar is None:
-            sidecar = load(source.read_text())
+            sidecar = load(source.read_text(encoding="utf-8"))
         validate_history(sidecar)
         if sidecar["target"]["path"] != record_path:
             raise ValueError("history sidecar target differs from record path")
