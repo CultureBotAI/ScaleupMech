@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import math
 import re
+from collections.abc import Callable
 from datetime import datetime, timedelta
 from functools import lru_cache
 from importlib.resources import files
@@ -305,24 +306,35 @@ def validate_history_links(root: Path, record: dict, record_path: str, proposed=
     return referenced
 
 
-def validate_repository(root: Path) -> int:
+def validate_repository(
+    root: Path, *, on_record: Callable[[str, dict], None] | None = None
+) -> int:
+    """Visit checked records in path order. Use the results only after validation returns."""
     validator()
     validator("HistoryRecord")
     validate_inventory_roots(root)
     ids = set()
     referenced = set()
-    paths = sorted((root / "data/scale_transfers").glob("*.yaml"))
+    inventory = root / "data/scale_transfers"
+    paths = sorted(inventory.rglob("*.yaml"))
     for path in paths:
+        if path.parent != inventory:
+            continue  # Nested files count toward discovery but are outside the native layout.
         if path.is_symlink():
             raise ValueError(f"record must not be a symlink: {path}")
-        record = load(path.read_text())
+        record = load(path.read_text(encoding="utf-8"))
         validate_record(record)
         if record["id"] in ids:
             raise ValueError(f"duplicate record identifier: {record['id']}")
         if path.stem != record["id"].split(":", 1)[1]:
             raise ValueError("record filename must match its identifier slug")
         ids.add(record["id"])
-        referenced |= validate_history_links(root, record, path.relative_to(root).as_posix())
+        relative = path.relative_to(root).as_posix()
+        referenced |= validate_history_links(root, record, relative)
+        if on_record is not None:
+            on_record(relative, record)
+    if len(ids) != len(paths):
+        raise ValueError(f"Inventory validated {len(ids)} records but found {len(paths)} YAML files")
     sidecars = {path.relative_to(root).as_posix() for path in (root / "history").rglob("*.yaml")}
     if sidecars != referenced:
         raise ValueError(

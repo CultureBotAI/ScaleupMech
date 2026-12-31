@@ -509,6 +509,30 @@ def test_pages_rejects_missing_validated_record(repo):
             catalogue(repo, "a" * 40)
 
 
+@pytest.mark.parametrize("replacement", ["fixture.yaml", "nested/other.yaml"])
+def test_pages_uses_validated_record_after_equal_count_swap(repo, record, replacement):
+    args = create_args(repo, record)
+    args.apply = True
+    new_history(repo, args)
+    original = repo / args.record
+    swapped = original.parent / replacement
+    swapped.parent.mkdir(exist_ok=True)
+    revision = "a" * 40
+    expected = catalogue(repo, revision)
+
+    def validate_then_swap(root, **kwargs):
+        count = validate_repository(root, **kwargs)
+        original.unlink()
+        swapped.write_text("id: unchecked\nname: Unreviewed\nrecord_kind: invalid\n", encoding="utf-8")
+        assert count == len(list(original.parent.rglob("*.yaml"))) == 1
+        return count
+
+    with patch("scaleupmech.pages.validate_repository", validate_then_swap):
+        actual = catalogue(repo, revision)
+    assert swapped.read_text(encoding="utf-8").startswith("id: unchecked")
+    assert actual == expected
+
+
 @pytest.mark.parametrize("revision", ["", "main", "a" * 39, "a" * 41, "g" * 40, "a" * 40 + "/x"])
 def test_pages_rejects_invalid_revision(tmp_path, revision):
     with pytest.raises(ValueError, match="full source commit"):
