@@ -1,10 +1,12 @@
 """Check the links visitors use on the public ScaleupMech landing page."""
 
+from contextlib import ExitStack
 from html.parser import HTMLParser
 from pathlib import Path
+from runpy import run_path
 from unittest import TestCase
+from unittest.mock import MagicMock, call, patch
 from urllib.parse import unquote, urlsplit
-
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
@@ -61,3 +63,45 @@ class PagesTests(TestCase):
         self.assertIn("src/scaleupmech/schema/scaleupmech.yaml", resources)
         self.assertIn("data/scale_transfers", resources)
         self.assertTrue(any(path.startswith("docs/record-review") for path in resources))
+
+
+class TreeBrowserCheckTests(TestCase):
+    """Exercise the browser check without installing Chrome or opening a socket."""
+
+    def setUp(self):
+        stack = ExitStack()
+        self.addCleanup(stack.close)
+        api = MagicMock()
+        stack.enter_context(patch.dict("sys.modules", {"playwright.sync_api": api}))
+        server = stack.enter_context(patch("http.server.ThreadingHTTPServer"))
+        self.thread = stack.enter_context(patch("threading.Thread")).return_value
+        self.main = run_path(str(ROOT / "scripts/adhoc/check_pages_tree.py"))["main"]
+        self.server = server.return_value.__enter__.return_value
+        self.launch = api.sync_playwright.return_value.__enter__.return_value.chromium.launch
+        self.page = self.launch.return_value.new_page.return_value
+        self.page.locator.return_value.count.return_value = 0
+        self.page.locator.return_value.inner_text.return_value = "ScaleupMech:fixture"
+        self.page.get_by_role.return_value.get_attribute.return_value = (
+            "https://example.invalid/fixture.yaml"
+        )
+        self.read = stack.enter_context(
+            patch.object(Path, "read_text", return_value='{"records": []}')
+        )
+
+    def test_tree_check_waits_for_relationship_note(self):
+        self.main()
+        self.page.get_by_text.assert_has_calls([
+            call("Open the source record for its annotations and references.", exact=True),
+            call().wait_for(),
+        ])
+
+    def test_tree_check_reads_catalogue_as_utf8(self):
+        self.main()
+        self.read.assert_called_once_with(encoding="utf-8")
+
+    def test_tree_check_stops_server_on_launch_failure(self):
+        self.launch.side_effect = RuntimeError("Chrome unavailable")
+        with self.assertRaisesRegex(RuntimeError, "Chrome unavailable"):
+            self.main()
+        self.server.shutdown.assert_called_once_with()
+        self.thread.join.assert_called_once_with()

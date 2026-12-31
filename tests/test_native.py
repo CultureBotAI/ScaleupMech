@@ -1,14 +1,17 @@
 """Scale-transfer semantics and safe native authoring; all scientific fixtures are synthetic."""
 
+import json
 import subprocess
+import sys
 from argparse import Namespace
 from copy import deepcopy
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
+from unittest.mock import patch
 
 import pytest
 from kg_microbe_history.scaffold import build_record
 
-from scaleupmech.cli import new_history
+from scaleupmech.cli import new_history, repository_root
 from scaleupmech.pages import catalogue
 from scaleupmech.validate import (
     load,
@@ -471,13 +474,76 @@ def repo(tmp_path):
     return root
 
 
-def test_history_writer_dry_run_apply_and_append_only(repo, record):
-    import json
+@pytest.mark.parametrize("windows_roots", [("data", "history"), ("history",)])
+def test_pages_record_links_use_posix_paths(repo, record, windows_roots):
+    args = create_args(repo, record)
+    args.apply = True
+    new_history(repo, args)
+    revision = "a" * 40
+    expected = catalogue(repo, revision)
+    relative_to = Path.relative_to
 
+    def windows_relative_to(path, *args, **kwargs):
+        relative = relative_to(path, *args, **kwargs)
+        if args == (repo,) and relative.suffix == ".yaml" and relative.parts[0] in windows_roots:
+            return PureWindowsPath(relative)
+        return relative
+
+    with patch.object(Path, "relative_to", windows_relative_to):
+        assert catalogue(repo, revision) == expected
+    (row,) = expected["records"]
+    assert row["url"].endswith("/data/scale_transfers/fixture.yaml")
+
+
+def test_pages_rejects_unvalidated_nested_record(repo):
+    nested = repo / "data/scale_transfers/nested"
+    nested.mkdir()
+    (nested / "fixture.yaml").write_text("{}", encoding="utf-8")
+    with pytest.raises(ValueError, match="validated 0.*found 1"):
+        catalogue(repo, "a" * 40)
+
+
+def test_pages_rejects_missing_validated_record(repo):
+    with patch("scaleupmech.pages.validate_repository", return_value=1):
+        with pytest.raises(ValueError, match="validated 1.*found 0"):
+            catalogue(repo, "a" * 40)
+
+
+@pytest.mark.parametrize("replacement", ["fixture.yaml", "nested/other.yaml"])
+def test_pages_uses_validated_record_after_equal_count_swap(repo, record, replacement):
+    args = create_args(repo, record)
+    args.apply = True
+    new_history(repo, args)
+    original = repo / args.record
+    swapped = original.parent / replacement
+    swapped.parent.mkdir(exist_ok=True)
+    revision = "a" * 40
+    expected = catalogue(repo, revision)
+
+    def validate_then_swap(root, **kwargs):
+        count = validate_repository(root, **kwargs)
+        original.unlink()
+        swapped.write_text("id: unchecked\nname: Unreviewed\nrecord_kind: invalid\n", encoding="utf-8")
+        assert count == len(list(original.parent.rglob("*.yaml"))) == 1
+        return count
+
+    with patch("scaleupmech.pages.validate_repository", validate_then_swap):
+        actual = catalogue(repo, revision)
+    assert swapped.read_text(encoding="utf-8").startswith("id: unchecked")
+    assert actual == expected
+
+
+@pytest.mark.parametrize("revision", ["", "main", "a" * 39, "a" * 41, "g" * 40, "a" * 40 + "/x"])
+def test_pages_rejects_invalid_revision(tmp_path, revision):
+    with pytest.raises(ValueError, match="full source commit"):
+        catalogue(tmp_path, revision)
+
+
+def create_args(repo, record):
     record.pop("curation_history")
     source = repo / "input.yaml"
-    source.write_text(json.dumps(record))
-    args = Namespace(
+    source.write_text(json.dumps(record), encoding="utf-8")
+    return Namespace(
         record="data/scale_transfers/fixture.yaml",
         input=str(source),
         actor="fixture",
@@ -489,6 +555,91 @@ def test_history_writer_dry_run_apply_and_append_only(repo, record):
         agent_tool=None,
         apply=False,
     )
+
+
+@pytest.fixture
+def latin1_reads(repo, monkeypatch):
+    """Give implicit fixture reads a Latin-1 default even on UTF-8-only runners."""
+    read_text = Path.read_text
+
+    def read(path, encoding=None, **kwargs):
+        if encoding is None and path.is_relative_to(repo):
+            encoding = "latin-1"
+        return read_text(path, encoding=encoding, **kwargs)
+
+    monkeypatch.setattr(Path, "read_text", read)
+
+
+@pytest.mark.parametrize("matching", [True, False], ids=["equal", "unequal"])
+def test_pages_history_summary_with_latin1_default(repo, record, latin1_reads, matching):
+    args = create_args(repo, record)
+    args.summary = "Café"
+    args.apply = True
+    new_history(repo, args)
+    source = repo / args.record
+    saved = json.loads(source.read_bytes())
+    event = saved["curation_history"][0]
+    sidecar = json.loads((repo / event["history_file"]).read_bytes())
+    assert event["summary"] == sidecar["events"][0]["summary"] == args.summary
+    if matching:
+        assert len(catalogue(repo, "a" * 40)["records"]) == 1
+    else:
+        event["summary"] = args.summary.encode("utf-8").decode("latin-1")
+        source.write_text(json.dumps(saved, ensure_ascii=False), encoding="utf-8")
+        with pytest.raises(ValueError, match="inline event differs from canonical history event"):
+            catalogue(repo, "a" * 40)
+
+
+def test_history_writer_preserves_utf8_with_latin1_default(repo, record, latin1_reads):
+    record["name"] = "Café"
+    args = create_args(repo, record)
+    args.summary = "Création"
+    args.apply = True
+    Path(args.input).write_text(json.dumps(record, ensure_ascii=False), encoding="utf-8")
+    new_history(repo, args)
+    source = repo / args.record
+    assert json.loads(source.read_bytes())["name"] == record["name"]
+    args.action = "EDIT"
+    args.summary = "Révision"
+    Path(args.input).write_bytes(source.read_bytes())
+    new_history(repo, args)
+    events = json.loads(source.read_bytes())["curation_history"]
+    assert [event["summary"] for event in events] == ["Création", "Révision"]
+
+
+def test_git_repository_path_with_latin1_default(repo, monkeypatch):
+    root = repo.rename(repo.with_name("café"))
+    monkeypatch.chdir(root)
+    run = subprocess.run
+
+    def latin1_run(*args, **kwargs):
+        if kwargs.get("text"):
+            kwargs.setdefault("encoding", "latin-1")
+        return run(*args, **kwargs)
+
+    monkeypatch.setattr(subprocess, "run", latin1_run)
+    assert repository_root() == root.resolve()
+
+
+def test_pages_command(repo, record):
+    record["name"] = "Synthetic café"
+    args = create_args(repo, record)
+    args.apply = True
+    new_history(repo, args)
+    output = repo / "tree-records.json"
+    revision = "b" * 40
+    subprocess.run(
+        [sys.executable, "-m", "scaleupmech.pages", revision, output.name],
+        cwd=repo, check=True,
+    )
+    text = output.read_text(encoding="utf-8")
+    assert record["name"] in text
+    assert json.loads(text) == catalogue(repo, revision)
+
+
+def test_history_writer_dry_run_apply_and_append_only(repo, record):
+    args = create_args(repo, record)
+    source = Path(args.input)
     result = new_history(repo, args)
     revision = "a" * 40
     assert catalogue(repo, revision)["records"] == []
@@ -521,8 +672,6 @@ def test_history_writer_dry_run_apply_and_append_only(repo, record):
 
 
 def test_history_writer_invalid_input_changes_nothing(repo, record):
-    import json
-
     record.pop("curation_history")
     record["evidence"] = []
     source = repo / "input.yaml"

@@ -4,19 +4,22 @@ import json
 import re
 from pathlib import Path
 
-from .validate import load, validate_repository
+from .validate import validate_repository
 
 
 def catalogue(root: Path, revision: str) -> dict:
     if not re.fullmatch(r"[0-9a-f]{40}", revision):
         raise ValueError("A full source commit is required for record links")
-    validate_repository(root)
     rows = []
-    for source in sorted((root / "data/scale_transfers").glob("*.yaml")):
-        record = load(source.read_text(encoding="utf-8"))
+
+    def add_row(path: str, record: dict) -> None:
         rows.append({"id": record["id"], "label": record["name"], "group": "Record kind",
                      "categories": [record["record_kind"]],
-                     "url": f"https://github.com/CultureBotAI/ScaleupMech/blob/{revision}/{source.relative_to(root)}"})
+                     "url": f"https://github.com/CultureBotAI/ScaleupMech/blob/{revision}/{path}"})
+
+    validated = validate_repository(root, on_record=add_row)
+    if len(rows) != validated:
+        raise ValueError(f"Pages validated {validated} records but found {len(rows)} catalogue rows")
     return {"title": "ScaleupMech records", "records": rows}
 
 
